@@ -195,6 +195,8 @@ def narrate(previous, facts, key, prompt, schema, urgent=False, cap="élevé", a
         return old or {"available": False, "reason": "IA indisponible à ce passage"}
     levels = ["faible", "moyen", "élevé"]
     if levels.index(text["confiance"]) > levels.index(cap):  # l'IA ne peut pas être plus sûre que les données
+        text["confiance_note"] = (f"L'IA proposait « {text['confiance']} » ; ramené à « {cap} » "
+                                  "car les données disponibles ne permettent pas davantage.")
         text["confiance"] = cap
     if allowed is not None:  # joueurs clés : uniquement des joueurs présents dans les données
         ok = {news.normalize(n) for n in allowed}
