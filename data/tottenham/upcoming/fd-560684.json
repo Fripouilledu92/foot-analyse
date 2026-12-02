@@ -580,7 +580,7 @@
     {
      "assists": 3,
      "competition": "PL",
-     "goals": 5,
+     "goals": 6,
      "player": "Oliver McBurnie"
     },
     {
@@ -610,14 +610,14 @@
    ],
    "standing": {
     "competition": "Premier League",
-    "draw": 5,
+    "draw": 6,
     "goal_difference": 3,
-    "goals_against": 13,
-    "goals_for": 16,
+    "goals_against": 14,
+    "goals_for": 17,
     "lost": 3,
     "matchday": 13,
-    "played": 12,
-    "points": 17,
+    "played": 13,
+    "points": 18,
     "points_gap": {
      "18e (premier relégable)": 8,
      "1er": -12,
@@ -633,19 +633,63 @@
    "events": [
     {
      "categorie": "contrat_transfert",
-     "cle": "rumeurs-transfert-udogie-milan",
-     "confirme": false,
+     "cle": "rumeurs-transfert-richarlison",
+     "confirme": true,
      "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 22,
+     "nb_sources": 36,
      "personnes": [
-      "De Zerbi",
-      "Destiny Udogie",
-      "Mancini"
+      "Richarlison",
+      "Roberto De Zerbi"
      ],
-     "resume": "Destiny Udogie veut la Juventus : prêt avec option d'achat.",
+     "resume": "Crystal Palace et Sunderland ciblent l'attaquant de Tottenham Richarlison.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "de-zerbi-priorite-fulham-puis-arsenal",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham-Fulham, désormais De Zerbi vise l'Europe : le pronostic.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "bataille-transfert-richarlison",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 38,
+     "personnes": [
+      "Mauricio Pochettino",
+      "Richarlison",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Pochettino envisage de relancer en janvier Richarlison, écarté de Tottenham depuis août.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "de-zerbi-ecarte-depart-kulusevski",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Dejan Kulusevski",
+      "Roberto De Zerbi"
+     ],
+     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -668,7 +712,7 @@
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 35,
+     "nb_sources": 36,
      "personnes": [
       "Ashley Robertson",
       "James Maddison",
@@ -676,21 +720,6 @@
       "Thomas Meunier"
      ],
      "resume": "Tottenham s'impose à Sunderland grâce à James Maddison.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "de-zerbi-ecarte-depart-kulusevski",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 7,
-     "personnes": [
-      "Dejan Kulusevski",
-      "Roberto De Zerbi"
-     ],
-     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
      "ton": "positif"
     },
     {
@@ -721,21 +750,6 @@
      ],
      "resume": "Roberto De Zerbi salue un Tottenham totalement différent, désormais en quête d'une place en Ligue des champions.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "bataille-transfert-richarlison",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 32,
-     "personnes": [
-      "Mauricio Pochettino",
-      "Richarlison"
-     ],
-     "resume": "Pochettino envisage de relancer en janvier Richarlison, écarté de Tottenham depuis août.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1081,15 +1095,15 @@
        "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
        "key": "stake",
        "label": "Enjeu du match",
-       "raw": "2 pt d'écart avec la ligne la plus proche : 6e (Europe)",
-       "value": 80,
+       "raw": "3 pt d'écart avec la ligne la plus proche : 6e (Europe)",
+       "value": 70,
        "weight": 35
       },
       {
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "2 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -1121,7 +1135,7 @@
      "confidence": "faible",
      "coverage_pct": 65,
      "kind": "estimation",
-     "value": 83
+     "value": 78
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -1280,12 +1294,12 @@
     "played": 12,
     "points": 18,
     "points_gap": {
-     "18e (premier relégable)": 9,
-     "1er": -11,
-     "4e (dernière place en Ligue des champions)": -4,
-     "6e (Europe)": -2
+     "18e (premier relégable)": 8,
+     "1er": -12,
+     "4e (dernière place en Ligue des champions)": -5,
+     "6e (Europe)": -3
     },
-    "position": 8,
+    "position": 10,
     "teams": 20,
     "won": 5
    }
@@ -1323,5 +1337,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-02T20:18:24Z"
+ "updated_at": "2026-12-02T20:51:22Z"
 }
