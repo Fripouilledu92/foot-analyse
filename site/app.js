@@ -4,7 +4,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $("#main"), tip = $("#tip");
-const state = { teams: [], slug: null, tab: "equipes", data: {}, player: null, season: null, confirmedOnly: false };
+const state = { teams: [], slug: null, tab: "equipes", data: {}, player: null, season: null, confirmedOnly: false, pos: "all", sort: "minutes" };
 let uid = 0;
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -144,7 +144,7 @@ function heat(grid, homeName, awayName) {
   const max = Math.max(...grid.flat()), top = max;
   let k = 0;
   return `<div class="heat"><div class="ax"></div>${[0, 1, 2, 3, 4].map((a) => `<div class="ax">${a}</div>`).join("")}
-    ${grid.map((row, h) => `<div class="ax">${h}</div>` + row.map((p, a) => `<div class="cell ${p / max > 0.55 ? "hi" : ""} ${p === top ? "top" : ""}" style="--p:${Math.round((100 * p) / max)};--k:${k++}"
+    ${grid.map((row, h) => `<div class="ax">${h}</div>` + row.map((p, a) => `<div class="cell ${p / max > 0.55 ? "hi" : ""} ${p === top ? "best" : ""}" style="--p:${Math.round((100 * p) / max)};--k:${k++}"
       data-tip="${esc(homeName)} ${h} – ${a} ${esc(awayName)} : ${fr(p)} %">${p >= 1 ? fr(p, 0) : ""}</div>`).join("")).join("")}</div>
     <p class="fine">Lignes : buts de ${esc(homeName)}. Colonnes : buts de ${esc(awayName)}. Valeurs en %, score le plus probable encadré.</p>`;
 }
@@ -245,40 +245,43 @@ function renderDiagnostic(d) {
   const scorers = Object.entries(sc).sort((a, b) => b[1].goals - a[1].goals || b[1].assists - a[1].assists).slice(0, 8);
   const smax = Math.max(1, ...scorers.map(([, v]) => v.goals + v.assists));
   let i = 0;
+  const alerts = [...(nm?.facts?.breaking || []), ...(f.breaking || []).filter((b) => !(nm?.facts?.breaking || []).some((x) => x.key && x.key === b.key))];
+  // Ordre : ce qui change une décision d'abord (alertes, prochain match, notes), le détail ensuite.
   return `
+  ${breakingBanner(alerts, i++)}
   ${nm ? `<section class="card tap" style="--i:${i++}" data-goto="matchs"><div class="eyebrow">Prochain match · ${esc(nm.competition)} ${nm.frozen ? pill("frozen", "Analyse figée", LOCK) : pill("", "gel dans " + countdown(nm.freeze_at))}</div>
       <div class="row" style="justify-content:space-between"><div class="grow"><div class="vs">${esc(short(nm.home ? d.team.name : nm.opponent))} <span>–</span> ${esc(short(nm.home ? nm.opponent : d.team.name))}</div>
-        <p class="sub">${dateTime(nm.kickoff)} · ${nm.home ? "à domicile" : "à l'extérieur"}</p></div>
+        <p class="sub">${dateTime(nm.kickoff)} · ${nm.home ? "à domicile" : "à l'extérieur"} · touche pour l'analyse complète</p></div>
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
   <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note." })}</section>
   <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même." }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
-  ${winCard(f.win_stats, d.team.name, i++)}
-  ${Object.values(f.standings || {}).map((s) => standingCard(s, i++)).join("")}
-  <section class="card c8" style="--i:${i++}"><div class="eyebrow">Forme de l'équipe ${pill("fait", "Fait")}</div>
-    <h2>Points pris sur 5 matchs glissants</h2><p class="sub">Maximum 15. En dessous : l'écart de buts de chaque match.</p>
-    ${areaChart(pts, { max: 15, mid: 7.5, bars })}</section>
+  <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
   <section class="card c4" style="--i:${i++}"><div class="eyebrow">5 derniers matchs ${pill("fait", "Fait")}</div>
     <div class="big">${na(f.form_last5?.points)}<small>pts sur 15</small></div>
     <div class="last5">${last5.map((r) => `<div class="${esc(r.result)}" data-tip="${day(r.date)} · ${esc(r.competition)} · ${r.home ? "domicile" : "extérieur"}"><b>${r.goals_for}-${r.goals_against}</b><span>${esc(short(r.opponent))}</span></div>`).join("")}</div>
     <h3>Domicile</h3>${seq(f.form_home_last5?.sequence)}<h3>Extérieur</h3>${seq(f.form_away_last5?.sequence)}
     <p class="fine">Hors coupe nationale, non couverte par la source gratuite.</p></section>
-  <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
-  <section class="card c4" style="--i:${i++}"><div class="eyebrow">Encadrement</div><h2>${na(st.coach)}</h2><p class="sub">${esc(st.coach_source || "")}</p>
-    <div class="rings" style="margin-top:16px">
-      <div>${ring(c14.value ?? null, { size: 104, sub: "/100", color: "var(--green)", tipText: c14.definition || c14.reason || "" })}<div class="lab">Critère 14<br>Motivation de l'entraîneur</div></div>
-      <div>${ring(c15.value ?? null, { size: 104, tipText: c15.reason || "" })}<div class="lab">Critère 15<br>Motivation de l'adjoint</div></div></div>
-    <p class="fine">${c14.value != null ? `Estimation, confiance ${esc(c14.confidence)} : ${c14.declarations} déclarations confirmées, ${c14.positives} positives, ${c14.negatives} négatives.` : esc(c14.reason || "")} Adjoint : ${esc(c15.reason || "N/A")}.</p></section>
+  <section class="card" style="--i:${i++}"><div class="eyebrow">Blessés, suspendus, problèmes internes</div>
+    ${[...(f.absences || []), ...(f.internal_issues || [])].map(eventRow).join("") || `<p class="note">Aucune information de ce type dans la presse suivie sur 14 jours. Cela ne prouve pas qu'il n'y a aucun absent.</p>`}</section>
+  ${winCard(f.win_stats, d.team.name, i++)}
+  ${Object.values(f.standings || {}).map((s) => standingCard(s, i++)).join("")}
+  <section class="card" style="--i:${i++}"><div class="eyebrow">Forme de l'équipe ${pill("fait", "Fait")}</div>
+    <h2>Points pris sur 5 matchs glissants</h2><p class="sub">Maximum 15. En dessous : l'écart de buts de chaque match.</p>
+    ${areaChart(pts, { max: 15, mid: 7.5, bars })}</section>
   <section class="card c6" style="--i:${i++}"><div class="eyebrow">Buteurs ${pill("fait", "Fait")}</div><h2>Buts et passes décisives</h2>
     ${scorers.length ? hbars(scorers.map(([n, v]) => ({ label: n, value: `${v.goals} + ${v.assists}`, tip: `${n} : ${v.goals} buts, ${v.assists} passes décisives`,
       parts: [{ value: v.goals, color: "var(--blue)" }, { value: v.assists, color: "color-mix(in srgb, var(--blue) 38%, transparent)" }] })), { max: smax })
       + `<p class="fine">Bleu plein : buts. Bleu clair : passes décisives. Toutes compétitions couvertes.</p>` : `<p class="note">N/A</p>`}
     ${f.players_note ? `<p class="fine">Notes des joueurs : ${esc(f.players_note)}.</p>` : ""}</section>
-  <section class="card c6" style="--i:${i++}"><div class="eyebrow">Blessés, suspendus, problèmes internes</div>
-    ${[...(f.absences || []), ...(f.internal_issues || [])].map(eventRow).join("") || `<p class="note">Aucune information de ce type dans la presse suivie sur 14 jours. Cela ne prouve pas qu'il n'y a aucun absent.</p>`}</section>
+  <section class="card c6" style="--i:${i++}"><div class="eyebrow">Encadrement</div><h2>${na(st.coach)}</h2><p class="sub">${esc(st.coach_source || "")}</p>
+    <div class="rings" style="margin-top:16px">
+      <div>${ring(c14.value ?? null, { size: 104, sub: "/100", color: "var(--green)", tipText: c14.definition || c14.reason || "" })}<div class="lab">Critère 14<br>Motivation de l'entraîneur</div></div>
+      <div>${ring(c15.value ?? null, { size: 104, tipText: c15.reason || "" })}<div class="lab">Critère 15<br>Motivation de l'adjoint</div></div></div>
+    <p class="fine">${c14.value != null ? `Estimation, confiance ${esc(c14.confidence)} : ${c14.declarations} déclarations confirmées, ${c14.positives} positives, ${c14.negatives} négatives.` : esc(c14.reason || "")} Adjoint : ${esc(c15.reason || "N/A")}.</p></section>
   <section class="card" style="--i:${i++}"><div class="eyebrow">Impact des annonces</div><h2>Ce que chaque annonce a changé</h2>
     <p class="sub">Une annonce non confirmée ne modifie jamais l'analyse.</p>
-    ${(f.announcements || []).map(eventRow).join("") || `<p class="note">Aucune annonce notable.</p>`}
+    <details class="more"><summary>Voir les ${(f.announcements || []).length} annonces notables</summary>${(f.announcements || []).map(eventRow).join("") || `<p class="note">Aucune annonce notable.</p>`}</details>
     <p class="fine">${f.minor_announcements ?? 0} autres annonces jugées sans impact notable : rien n'a été changé. Diagnostic mis à jour ${dateTime(diag.updated_at)}. Sources : ${esc(diag.sources)}</p></section>`;
 }
 
@@ -290,12 +293,13 @@ function renderMatch(p, team, i) {
   const head = `<div class="eyebrow">${esc(p.competition)} · ${dateTime(p.kickoff)} · ${p.home ? "à domicile" : "à l'extérieur"}
       ${p.frozen ? pill("frozen", "Analyse figée", LOCK) : pill("", "gel dans " + countdown(p.freeze_at))}</div>
     <div class="vs">${esc(short(homeName))} <span>–</span> ${esc(short(awayName))}</div>
-    <p class="sub">${p.frozen ? `Figée depuis ${dateTime(p.frozen_at)}, 3 h avant le coup d'envoi. Dernière mise à jour ${dateTime(p.updated_at)}.` : `Modifiable jusqu'à ${dateTime(p.freeze_at)}. Dernière mise à jour ${dateTime(p.updated_at)}.`}</p>`;
+    <p class="sub">${p.frozen ? `Figée depuis ${dateTime(p.frozen_at)}, 30 minutes avant le coup d'envoi. Dernière mise à jour ${dateTime(p.updated_at)}.` : `Modifiable jusqu'à ${dateTime(p.freeze_at)}. Dernière mise à jour ${dateTime(p.updated_at)}.`}</p>`;
   if (!p.facts) return `<section class="card" style="--i:${i}">${head}<p class="note" style="margin-top:14px">${esc(p.note || "Analyse indisponible.")}</p></section>`;
   const f = p.facts, m = f.model, o = f.opponent, t = f.team;
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const model = m.available ? `
     <h3>Probabilités à 90 minutes ${pill("", "Estimation")} ${conf(m.confidence)}</h3>${probDonut(p, team)}
+    ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}
     <h3>Indicateurs</h3><div class="rings">
       <div>${ring((xgT / Math.max(3, xgT, xgO)) * 100, { text: fr(xgT, 2), sub: "buts", tipText: `Buts attendus ${team.name}` })}<div class="lab">Buts attendus<br>${esc(short(team.name))}</div></div>
       <div>${ring((xgO / Math.max(3, xgT, xgO)) * 100, { text: fr(xgO, 2), sub: "buts", color: "var(--orange)", tipText: `Buts attendus ${p.opponent}` })}<div class="lab">Buts attendus<br>${esc(short(p.opponent))}</div></div>
@@ -304,7 +308,7 @@ function renderMatch(p, team, i) {
       <div>${ring(p.home ? m.home_clean_sheet : m.away_clean_sheet, { text: Math.round(p.home ? m.home_clean_sheet : m.away_clean_sheet) + "%", color: "var(--green)" })}<div class="lab">${esc(short(team.name))}<br>sans encaisser</div></div></div>
     <h3>Scores probables</h3>
     ${m.score_grid ? heat(m.score_grid, short(homeName), short(awayName)) : `<div class="chips">${m.likely_scores.map((s) => `<span class="chip">${esc(short(homeName))} ${s.home}-${s.away} ${esc(short(awayName))} · ${fr(s.probability)} %</span>`).join("")}</div>`}
-    <p class="fine">${esc(m.method)}</p>`
+    <p class="fine">${esc(m.adjustment ? m.method.replace(" Ne tient compte ni des absents ni de la forme récente.", " Corrigé d'après la composition officielle ; ne tient pas compte de la forme récente.") : m.method)}</p>`
     : `<p class="note" style="margin-top:14px">Probabilités : N/A. ${esc(m.reason)}.</p>`;
   const cmp = tape(t.profile ? compareRows(p) : [
     { label: "Points par match", team: perGame(t.standing, "points"), opp: perGame(o.standing, "points") },
@@ -318,14 +322,18 @@ function renderMatch(p, team, i) {
     <p class="fine" style="margin-top:4px">${(isTeam ? p.home : !p.home) ? "À domicile" : "À l'extérieur"} ${seq(x.form_venue_last5?.sequence)}</p>
     <p class="fine">Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
   const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée sur l'adversaire.</p>`);
-  return `<section class="card" style="--i:${i}">${head}${model}
+  const pr = probs(p);
+  const peek = pr ? `${short(team.name)} ${fr(pr.team, 0)} % · nul ${fr(pr.draw, 0)} % · ${short(p.opponent)} ${fr(pr.opp, 0)} %` : "probabilités N/A";
+  return `${breakingBanner(f.breaking, i)}<section class="card" style="--i:${i}">${head}
+    <details class="more fold" ${i === 0 ? "open" : ""}><summary><span>Analyse complète</span><small>${esc(peek)}</small></summary>${model}
+    ${lineupBlock(p, team)}
     ${t.profile ? duel(p, team) : ""}
     <h3>Face à face ${pill("fait", "Fait")}</h3>${cmp}
     ${t.profile ? history(p, team) : ""}
     <div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
     <h3>Analyse</h3>${narrative(p.narrative, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])}
     ${p.narrative?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${p.narrative.joueurs_cles.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}
-    <h3>Infos sur l'adversaire</h3>${oppEvents}</section>`;
+    <h3>Infos sur l'adversaire</h3>${oppEvents}</details></section>`;
 }
 
 function renderMatchs(d) {
@@ -345,7 +353,10 @@ function renderJoueurs(d) {
   const seasons = Object.keys(r.players_by_season || {}).sort().reverse();
   if (!seasons.length) return `<section class="card"><p class="note">Aucun match noté pour l'instant.</p></section>`;
   if (!seasons.includes(state.season)) state.season = seasons[0];
-  const players = r.players_by_season[state.season], sel = players.find((p) => p.id === state.player) || players[0];
+  const sorters = { minutes: (p) => -p.minutes, forme: (p) => -(p.form_overall ?? -1), buts: (p) => -p.goals, passes: (p) => -p.assists, saison: (p) => -(p.season_overall ?? -1) };
+  const all = r.players_by_season[state.season];
+  const players = all.filter((p) => state.pos === "all" || p.position === state.pos).sort((a, b) => sorters[state.sort](a) - sorters[state.sort](b));
+  const sel = players.find((p) => p.id === state.player) || players[0] || all[0];  // le détail suit le filtre
   state.player = sel.id;
   const label = (s) => `${s}-${String(Number(s) + 1).slice(2)}`, crits = r.method.criteria;
   const seasonMatches = r.matches.filter((m) => String(m.season) === state.season);
@@ -359,8 +370,11 @@ function renderJoueurs(d) {
     <div class="row" style="justify-content:space-between"><h2>Forme des joueurs</h2>
       <label class="sub">Saison <select id="season">${seasons.map((s) => `<option value="${s}" ${s === state.season ? "selected" : ""}>${label(s)}</option>`).join("")}</select></label></div>
     <p class="sub">Note de 0 à 100 : position parmi les joueurs du même poste, 50 étant la médiane. Touche un joueur pour son détail.</p>
+    <div class="filters"><div class="chips">${[["all", "Tous"], ["G", "Gardiens"], ["D", "Défenseurs"], ["M", "Milieux"], ["F", "Attaquants"]].map(([k, l]) => `<button class="chip pick ${state.pos === k ? "on" : ""}" data-pos="${k}">${l}</button>`).join("")}</div>
+      <label>Trier par <select id="sort">${[["minutes", "temps de jeu"], ["forme", "forme"], ["buts", "buts"], ["passes", "passes décisives"], ["saison", "note de saison"]].map(([k, l]) => `<option value="${k}" ${state.sort === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+      <input id="search" type="search" placeholder="Chercher un joueur" aria-label="Chercher un joueur"></div>
     <div class="scroll" style="margin-top:10px"><table><tr><th>Joueur</th><th>Forme, 5 derniers</th><th>Tendance</th><th>Poste</th><th class="r">Matchs</th><th class="r">Min.</th><th class="r">Buts</th><th class="r">Passes</th><th class="r">Saison</th></tr>
-    ${players.map((p) => `<tr class="pick ${p.id === sel.id ? "sel" : ""}" data-player="${p.id}"><td style="white-space:nowrap">${esc(p.name)}</td>
+    ${players.map((p) => `<tr class="pick ${p.id === sel.id ? "sel" : ""}" data-player="${p.id}" data-name="${esc(p.name.toLowerCase())}"><td style="white-space:nowrap">${esc(p.name)}</td>
       <td style="white-space:nowrap"><span class="scorebar"><i style="width:${p.form_overall ?? 0}%;background:${tone(p.form_overall)}"></i></span><b class="num">${na(p.form_overall)}</b></td><td>${sparkline(series(p.id).slice(-12))}</td>
       <td class="sub">${esc(POS[p.position] || p.position)}</td><td class="r">${p.matches}</td><td class="r">${p.minutes}</td><td class="r">${p.goals}</td><td class="r">${p.assists}</td><td class="r">${na(p.season_overall)}</td></tr>`).join("")}</table></div>
     <p class="fine">Référence : ${Object.entries(r.method.reference_size).map(([k, v]) => `${v} ${esc(k)}s`).join(", ")}. Source : ${esc(r.source)}.</p></section>
@@ -405,6 +419,28 @@ function renderVerification(d) {
       <td class="num">${m.predicted ? `${fr(m.predicted.home_win)} / ${fr(m.predicted.draw)} / ${fr(m.predicted.away_win)} %<br><span class="sub">favori : ${esc(lab[m.favorite])}</span>` : "N/A"}</td>
       <td><b class="num">${m.score.home}-${m.score.away}</b></td><td>${m.predicted ? (m.favorite_correct ? pill("ok", "Juste") : pill("no", "Faux")) : "N/A"}</td><td class="sub">${m.predicted ? (m.score_in_top5 ? "dans les 5 prévus" : "hors des 5 prévus") : "N/A"}</td></tr>`).join("")}</table></div>
     <p class="fine">${esc(v.note)}</p></section>`;
+}
+
+// ---------- alertes de dernière minute ----------
+function breakingBanner(items, i = 0) {
+  if (!items || !items.length) return "";
+  return `<section class="card breaking" style="--i:${i}"><div class="flash"><i></i>Dernière minute</div>
+    ${items.map((b) => `<div class="alert ${b.confirmed ? "" : "unsure"}">
+      <div class="h">${b.confirmed ? pill("frozen", "Confirmé") : pill("", "Non confirmé")} ${pill("", b.kind === "composition" ? "Composition officielle" : "Presse")} ${b.team ? pill("", short(b.team)) : ""} <span>${dateTime(b.time)}</span></div>
+      <h2>${esc(b.title)}</h2><p class="d">${esc(b.detail)}</p><p class="e">${esc(b.effect)}</p>
+      ${(b.sources || []).filter((s) => s.media).length ? `<p class="e">Sources : ${b.sources.filter((s) => s.media).map((s) => (s.link ? `<a href="${safeLink(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.media)}</a>` : esc(s.media)) + ` (${esc(s.reliability)})`).join(" · ")}</p>` : ""}
+    </div>`).join("")}</section>`;
+}
+
+function lineupBlock(p, team) {
+  const lu = p.facts.lineup;
+  if (!lu) return `<h3>Composition officielle</h3><p class="note">Pas encore publiée. Elle paraît environ une heure avant le coup d'envoi et sera analysée automatiquement.</p>`;
+  const side = (x, color) => (!x ? `<div class="grow"><p class="note">N/A</p></div>` : `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(x.team))} · ${na(x.formation)}</p>
+    <div class="chips" style="margin:8px 0">${x.starters.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>
+    ${x.key_players.length ? `<table>${x.key_players.map((k) => `<tr><td>${esc(k.name)}<br><span class="sub">${k.goals} buts · ${k.assists} passes déc.</span></td><td style="text-align:right">${k.status === "titulaire" ? pill("ok", "Titulaire") : pill("no", k.status === "remplaçant" ? "Remplaçant" : "Absent")}</td></tr>`).join("")}</table>` : `<p class="fine">Joueurs décisifs : N/A.</p>`}
+    ${x.usual_starters_in_xi != null ? `<p class="fine">${x.usual_starters_in_xi} titulaires habituels sur 11.</p>` : ""}</div>`);
+  return `<h3>Composition officielle ${pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(lu.team, "var(--blue)")}${side(lu.opponent, "var(--orange)")}</div>
+    <p class="fine">Publiée ${dateTime((lu.team || lu.opponent || {}).captured_at)}. Source : composition officielle via api-football.com.</p>`;
 }
 
 // ---------- notes de synthèse : forme, motivation, victoires ----------
@@ -503,7 +539,7 @@ function renderEquipes() {
     const s = t.summary || {};
     return `<section class="card c6 tap teamcard" style="--i:${i}" data-team="${esc(t.slug)}">
       <div class="eyebrow">${s.standing ? `${esc(s.standing.competition)} · ${s.standing.position}e sur ${s.standing.teams} · ${s.standing.points} pts` : "Classement N/A"}</div>
-      <h2>${esc(t.name)}</h2>
+      <h2>${esc(t.name)} ${s.breaking ? `<span class="pill no" style="vertical-align:4px">${s.breaking} alerte${s.breaking > 1 ? "s" : ""}</span>` : ""}</h2>
       <p class="sub">${s.next ? `Prochain match : ${esc(short(s.next.opponent))}, ${dateTime(s.next.kickoff)} (${s.next.home ? "domicile" : "extérieur"})` : "Aucun match à venir connu"}</p>
       <div class="rings" style="margin:18px 0 6px;grid-template-columns:repeat(3,1fr)">
         <div>${ring(s.form?.value ?? null, { size: 104, stroke: 12, sub: "/100", color: tone(s.form?.value) })}<div class="lab">Forme<br>globale</div></div>
@@ -557,6 +593,10 @@ function render() {
   }));
   main.querySelectorAll("[data-goto]").forEach((el) => el.addEventListener("click", () => setTab(el.dataset.goto)));
   $("#season")?.addEventListener("change", (e) => { state.season = e.target.value; state.player = null; render(); });
+  $("#sort")?.addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  main.querySelectorAll("[data-pos]").forEach((b) => b.addEventListener("click", () => { state.pos = b.dataset.pos; render(); }));
+  $("#search")?.addEventListener("input", (e) => { const q = e.target.value.trim().toLowerCase();
+    main.querySelectorAll("tr[data-name]").forEach((tr) => { tr.hidden = q !== "" && !tr.dataset.name.includes(q); }); });
   $("#confirmed")?.addEventListener("change", (e) => { state.confirmedOnly = e.target.checked; render(); });
 }
 
@@ -567,16 +607,20 @@ async function loadTeam(slug) {
   state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches };
 }
 
+function stamp(meta) {
+  const age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null, stale = age === null || age > 3;
+  $("#updated").innerHTML = `<i class="dot ${stale ? "stale" : ""}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
+    + (age !== null && age > 3 ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
+    + ((meta.errors || []).length ? ` <span class="err">· ${meta.errors.length} erreur(s) au dernier passage : ${esc(meta.errors[0])}</span>` : "");
+}
+
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
   state.teams = index.teams; state.repo = index.repo;
-  const meta = index.meta || {}, age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null, stale = age === null || age > 3;
-  $("#updated").innerHTML = `<i class="dot ${stale ? "stale" : ""}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
-    + (age !== null && age > 3 ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
-    + ((meta.errors || []).length ? ` <span class="err">· ${meta.errors.length} erreur(s) au dernier passage : ${esc(meta.errors[0])}</span>` : "");
-  const select = $("#team-select");
-  select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
+  const meta = index.meta || {};
+  stamp(meta);
+  const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
   select.hidden = state.teams.length < 2;
   select.addEventListener("change", async () => { state.slug = select.value; state.player = null; state.season = null; if (!state.data[state.slug]) await loadTeam(state.slug); render(); });
   $("#tabs").addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (b) setTab(b.dataset.tab); });
@@ -584,6 +628,15 @@ async function start() {
   state.slug = state.teams[0].slug;
   await loadTeam(state.slug);
   moveThumb(); render();
+  // Le site se met à jour tout seul : toutes les 3 minutes, on regarde si une nouvelle collecte est arrivée.
+  let seen = meta.updated_at;
+  setInterval(async () => {
+    if (document.hidden) return;
+    const fresh = await getJSON("data/index.json");
+    if (!fresh || !fresh.meta || fresh.meta.updated_at === seen) return;
+    seen = fresh.meta.updated_at; state.teams = fresh.teams; state.data = {};
+    await loadTeam(state.slug); stamp(fresh.meta); render();
+  }, 180e3);
 }
 
 start();

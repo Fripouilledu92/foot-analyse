@@ -127,7 +127,7 @@ def analyze_team(team, errors, max_calls=None):
 
     # Pour économiser le quota : on attend d'avoir quelques titres, sauf si l'un d'eux patiente depuis 3 heures.
     waiting = c.iso(c.NOW - timedelta(hours=3))
-    if len(todo) < MIN_BATCH and not any(i["first_seen_at"] <= waiting for i in todo):
+    if len(todo) < MIN_BATCH and not match_soon(tdir) and not any(i["first_seen_at"] <= waiting for i in todo):
         todo = []
 
     calls = 0
@@ -178,6 +178,14 @@ def analyze_team(team, errors, max_calls=None):
                   and (i["published_at"] or i["first_seen_at"]) >= limit)
     print(f"{team['slug']} : {calls} appel(s) IA, {len(done)} titres analysés, {pending} en attente, "
           f"{len(events)} événements dont {sum(e['confirmed'] for e in events)} confirmés")
+
+
+def match_soon(tdir, hours=4):
+    """Vrai si un match de cette équipe commence dans les prochaines heures."""
+    soon, now = c.iso(c.NOW + timedelta(hours=hours)), c.iso(c.NOW)
+    dates = [m["utc_date"] for m in c.read(tdir / "matches.json", {"matches": []})["matches"]]
+    dates += [fx["utc_date"] for fx in c.read(tdir / "af_fixtures.json", {}).values()]
+    return any(now <= d <= soon for d in dates)
 
 
 def build_events(by_id, done):

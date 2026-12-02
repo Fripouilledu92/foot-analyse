@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<title>Analyse foot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="top-row">
+    <h1 id="team-name">Analyse foot</h1>
+    <select id="team-select" aria-label="Équipe" hidden></select>
+  </div>
+  <p class="updated" id="updated">Chargement…</p>
+  <nav class="seg" id="tabs" role="tablist">
+    <span class="thumb" id="thumb"></span>
+    <button role="tab" data-tab="equipes" aria-selected="true">Mes équipes</button>
+    <button role="tab" data-tab="diagnostic" aria-selected="false">Diagnostic</button>
+    <button role="tab" data-tab="matchs" aria-selected="false">Matchs à venir</button>
+    <button role="tab" data-tab="joueurs" aria-selected="false">Joueurs</button>
+    <button role="tab" data-tab="presse" aria-selected="false">Presse</button>
+    <button role="tab" data-tab="verification" aria-selected="false">Vérification</button>
+  </nav>
+</div></header>
+<main id="main"></main>
+<footer>
+  <span class="pill fait">Fait</span>donnée publiée par une source
+  <span class="pill">Estimation</span>calcul à partir des données
+  <span class="pill opinion">Opinion IA</span>texte rédigé par IA
+  <p style="margin-top:8px">Sources : football-data.org, api-football.com, presse via Google Actualités. Usage personnel.</p>
+</footer>
+<div id="tip" class="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

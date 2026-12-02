@@ -29,6 +29,7 @@ PAUSE = 6.5  # secondes entre deux appels : les deux services limitent à 10 par
 FINISHED = {"FT", "AET", "PEN"}  # match terminé
 DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien à capturer
 MATCH_LENGTH = timedelta(minutes=105)
+LINEUP_BEFORE = timedelta(minutes=80)
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
 REFRESH_DAY = timedelta(hours=12)
 
@@ -234,6 +235,16 @@ def collect_api_football(teams):
                         fx["missed"] = True
                         errors.append(f"{t['slug']} : match {fid} non capturé à temps")
                 continue
+            if kickoff - LINEUP_BEFORE <= NOW < kickoff + timedelta(minutes=20) and not fx.get("lineup_at"):
+                try:  # la composition officielle paraît environ une heure avant le match
+                    resp = af_get("/fixtures", id=fid)
+                    if resp and any(lu.get("startXI") for lu in resp[0].get("lineups", [])):
+                        write(DATA / t["slug"] / "lineups" / f"{fid}.json", {
+                            "source": "api-football.com", "captured_at": iso(NOW),
+                            "teams": resp[0]["teams"], "lineups": resp[0]["lineups"]})
+                        fx["lineup_at"] = iso(NOW)
+                except RuntimeError as e:
+                    errors.append(f"{t['slug']} composition {fid} : {e}")
             if NOW < kickoff + MATCH_LENGTH:
                 continue
             if fx.get("captured_at") and NOW < kickoff + FINAL_AFTER:

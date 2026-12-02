@@ -1,0 +1,14 @@
+name = "foot-analyse"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+preview_urls = false
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+GH_REPO = "Fripouilledu92/foot-analyse"
+# "closed" : le site refuse tout le monde. À passer à "open" seulement une fois
+# l'accès privé Cloudflare Access activé sur l'adresse du site.
+GATE = "closed"

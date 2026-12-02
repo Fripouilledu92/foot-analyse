@@ -6,7 +6,7 @@ Trois natures d'information, toujours séparées :
   estimation    probabilités issues d'un modèle de Poisson (buts marqués et encaissés)
   opinion       texte rédigé par IA à partir des seuls faits et estimations fournis
 
-RÈGLE DE GEL : l'analyse d'un match n'est plus modifiée à partir de 3 heures avant
+RÈGLE DE GEL : l'analyse d'un match n'est plus modifiée à partir de 30 minutes avant
 le coup d'envoi. Le fichier reste tel quel, et l'historique du dépôt en garde la date.
 Après le match, le pronostic figé est comparé au résultat dans verdicts.json.
 """
@@ -19,10 +19,11 @@ from datetime import timedelta
 
 import analyze
 import collect as c
+import lineups
 import news
 import scores
 
-FREEZE = timedelta(hours=3)
+FREEZE = timedelta(minutes=30)
 HORIZON = timedelta(days=14)
 MAX_UPCOMING = 4
 EVENT_WINDOW = timedelta(days=14)
@@ -104,7 +105,7 @@ def poisson(lmbda, k):
     return math.exp(-lmbda) * lmbda ** k / math.factorial(k)
 
 
-def model(code, home_id, away_id, comps):
+def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
     """Probabilités à 90 minutes d'après les buts marqués et encaissés dans la compétition."""
     comp = comps.get(code)
     done = [m for m in (comp["matches"] if comp else []) if m["status"] == "FINISHED" and m["home_goals"] is not None]
@@ -126,7 +127,7 @@ def model(code, home_id, away_id, comps):
     att_a, def_a, n_a = strengths(away_id)
     if not n_h or not n_a:
         return {"available": False, "reason": "une des deux équipes n'a aucun match dans cette compétition"}
-    lh, la = avg_home * att_h * def_a, avg_away * att_a * def_h
+    lh, la = avg_home * att_h * def_a * f_home, avg_away * att_a * def_h * f_away
     grid = {(h, a): poisson(lh, h) * poisson(la, a) for h in range(MAX_GOALS + 1) for a in range(MAX_GOALS + 1)}
     total = sum(grid.values())
     grid = {k: v / total for k, v in grid.items()}
@@ -271,6 +272,7 @@ def diagnose(team, tdir, comps, standings, results, next_match=None):
                                    scores.rest_days(team["fd_id"], comps, next_match["kickoff"]), scores.desire(players))}
     facts = {
         "team": team["name"],
+        "breaking": lineups.breaking([e for e in events_all if e["impact"] == "fort"], None, None, None, team["name"], ""),
         "form_score": scores.form_score(results, scores.league_average(comps), players),
         "motivation_next": nxt,
         "win_stats": scores.win_stats(results, ranks(standings, comps)),
@@ -407,6 +409,22 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
                           for code_ in comps
                           for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                           if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
+    # Composition officielle : un fait, qui peut corriger l'estimation.
+    lu = lineups.load(tdir, m)
+    team_lu = opp_lu = None
+    if lu:
+        team_lu = lineups.check(lu, team.get("af_id"), True, scorers, sum(r["goals_for"] for r in results),
+                                lineups.usual_starters(players))
+        opp_lu = lineups.check(lu, team.get("af_id"), False, opp_scorers, sum(r["goals_for"] for r in opp_results))
+    f_team, f_opp = (team_lu or {}).get("factor", 1.0), (opp_lu or {}).get("factor", 1.0)
+    if estimate["available"] and (f_team < 1 or f_opp < 1):
+        before = {k: estimate[k] for k in ("home_win", "draw", "away_win")}
+        fh, fa = (f_team, f_opp) if m["home"] else (f_opp, f_team)
+        hid, aid = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
+        estimate = {**model(code, hid, aid, comps, fh, fa), "confidence": "faible",
+                    "adjustment": {"before": before, "factor_home": fh, "factor_away": fa,
+                                   "reason": "composition officielle : buts attendus réduits de la moitié de la part "
+                                             "des buts marquée par les joueurs décisifs non titulaires"}}
     opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
     own_events = recent_events(tdir)
 
@@ -418,7 +436,12 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
                        recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
                        m["kickoff"]) if opp_id else None
+    alerts = lineups.breaking(recent_events(tdir, ("fort",)),
+                              recent_events(opp_dir, ("fort",)) if (opp_dir / "events.json").exists() else None,
+                              team_lu, opp_lu, team["name"], m["opponent"])
     facts = {
+        "breaking": alerts,
+        "lineup": {"team": team_lu, "opponent": opp_lu} if lu else None,
         "head_to_head": scores.head_to_head(team["fd_id"], opp_id, comps) if opp_id else None,
         "common_opponents": scores.common_opponents(team["fd_id"], opp_id, comps) if opp_id else None,
         "match": {"competition": m["competition"], "round": m["round"], "kickoff": m["kickoff"],
@@ -442,15 +465,17 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     key = {"model": {k: v for k, v in estimate.items() if k != "score_grid"}, "team": (facts["team"]["standing"], (facts["team"]["form_last5"] or {}).get("sequence")),
            "opp": (facts["opponent"]["standing"], (facts["opponent"]["form_last5"] or {}).get("sequence")),
            "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in own_events + (opp_events or [])),
-           "scores": [(x or {}).get(k, {}).get("value") for x in (team_prof, opp_prof) for k in ("form_score", "motivation")]}
+           "scores": [(x or {}).get(k, {}).get("value") for x in (team_prof, opp_prof) for k in ("form_score", "motivation")],
+           "breaking": sorted((b["kind"], b["team"], b["title"], b["confirmed"]) for b in alerts)}
     narrative = narrate(old, facts, key,
                         f"Tu es analyste football. Rédige l'analyse d'avant-match de {team['name']} "
                         f"contre {m['opponent']}. Champs : enjeux pour les deux équipes, rapport de force, "
                         "points clés sur l'adversaire, joueurs clés (uniquement des noms présents dans les données), "
                         "scénario probable, conclusion avec niveau de confiance et sa justification. Appuie-toi sur les profils "
                         "(note de forme, motivation et leurs composantes, statistiques de victoire), les confrontations "
-                        "directes et les adversaires communs quand ils sont fournis.\n" + RULES,
-                        PREVIEW_SCHEMA, urgent=freeze_at - c.NOW <= REWRITE_AFTER,
+                        "directes et les adversaires communs quand ils sont fournis. S'il y a des alertes de dernière minute "
+                        "(champ breaking) ou une composition officielle (champ lineup), commence la conclusion par elles.\n" + RULES,
+                        PREVIEW_SCHEMA, urgent=bool(alerts) or freeze_at - c.NOW <= REWRITE_AFTER,
                         cap=estimate["confidence"] if estimate["available"] else "faible",
                         allowed=[x["player"] for x in scorers + opp_scorers])
     save(path, {"key": m["key"], "kickoff": m["kickoff"], "competition": m["competition"], "round": m["round"],

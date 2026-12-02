@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble le site dans dist/ : les pages + une copie des données utiles.
+"""Assemble le site dans public/ : les pages + une copie des données utiles.
 
 Seules les données affichées sont copiées (pas les fichiers bruts de match).
 """
@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE, DATA, DIST = ROOT / "site", ROOT / "data", ROOT / "dist"
+SITE, DATA, DIST = ROOT / "site", ROOT / "data", ROOT / "public"
 
 
 def read(path, default=None):
@@ -25,6 +25,14 @@ def dump(path, obj):
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
+def _plus_days(iso, days):
+    from datetime import datetime, timedelta
+    try:
+        return (datetime.fromisoformat(iso.replace("Z", "+00:00")) + timedelta(days=days)).strftime("%Y-%m-%d")
+    except ValueError:
+        return "9999-12-31"
+
+
 def main():
     teams = read(ROOT / "config" / "teams.json")
     if not teams:
@@ -34,7 +42,6 @@ def main():
     DIST.mkdir()
     for name in ("index.html", "style.css", "app.js"):
         shutil.copy(SITE / name, DIST / name)
-    (DIST / "_headers").write_text("/*\n  X-Robots-Tag: noindex, nofollow\n  Cache-Control: no-cache\n", encoding="utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     for t in teams:
         src, out = DATA / t["slug"], DIST / "data" / t["slug"]
@@ -44,6 +51,17 @@ def main():
                 dump(out / f"{name}.json", obj)
         upcoming = [p for p in (read(f) for f in sorted((src / "upcoming").glob("*.json"))) if p]
         dump(out / "upcoming.json", sorted(upcoming, key=lambda p: p["kickoff"]))
+    # Calendrier des coups d'envoi proches : il sert au déclencheur pour accélérer autour des matchs.
+    kickoffs = set()
+    for t in teams:
+        for m in (read(DATA / t["slug"] / "matches.json") or {}).get("matches", []):
+            kickoffs.add(m["utc_date"])
+        for fx in (read(DATA / t["slug"] / "af_fixtures.json") or {}).values():
+            kickoffs.add(fx["utc_date"])
+    meta = read(DATA / "meta.json", {})
+    now = meta.get("updated_at", "")
+    dump(DIST / "data" / "schedule.json", {"kickoffs": sorted(k for k in kickoffs if now[:10] <= k[:10] <= _plus_days(now, 4))})
+
     def summary(t):
         facts = (read(DATA / t["slug"] / "diagnosis.json") or {}).get("facts") or {}
         nxt = facts.get("motivation_next") or {}
@@ -53,14 +71,19 @@ def main():
                 "next": {k: nxt.get(k) for k in ("opponent", "kickoff", "competition", "home")} if nxt else None,
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
-                "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct")}
+                "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
+                "breaking": len(facts.get("breaking") or []) + len(((nxt_file(t) or {}).get("facts") or {}).get("breaking") or [])}
+
+    def nxt_file(t):
+        files = [p for p in (read(f) for f in sorted((DATA / t["slug"] / "upcoming").glob("*.json"))) if p and not p.get("frozen")]
+        return min(files, key=lambda p: p["kickoff"]) if files else None
 
     dump(DIST / "data" / "index.json", {
         "repo": os.environ.get("GITHUB_REPOSITORY"),
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})
     size = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())
-    print(f"dist/ prêt : {sum(1 for f in DIST.rglob('*') if f.is_file())} fichiers, {size // 1024} Ko")
+    print(f"public/ prêt : {sum(1 for f in DIST.rglob('*') if f.is_file())} fichiers, {size // 1024} Ko")
 
 
 if __name__ == "__main__":
