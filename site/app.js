@@ -1,10 +1,11 @@
 "use strict";
-// Site statique : lit les fichiers JSON produits par la collecte et les affiche.
+// Site statique : lit les fichiers JSON produits par la collecte et les dessine.
 // Tout texte venant des données est échappé avant affichage.
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $("#main"), tip = $("#tip");
 const state = { teams: [], slug: null, tab: "diagnostic", data: {}, player: null, season: null, confirmedOnly: false };
+let uid = 0;
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 const na = (v, suffix = "") => (v === null || v === undefined || v === "" ? "N/A" : esc(v) + suffix);
@@ -12,16 +13,16 @@ const safeLink = (u) => (/^https?:\/\//.test(u || "") ? esc(u) : "#");
 const fmt = (iso, opts) => (iso ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", ...opts }).format(new Date(iso)) : "N/A");
 const dateTime = (iso) => fmt(iso, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 const day = (iso) => fmt(iso, { day: "numeric", month: "short" });
-const tag = (kind, label) => `<span class="tag ${kind}">${esc(label)}</span>`;
-const conf = (c) => (c ? tag("estimation", "confiance " + c) : "");
-const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<span class="${esc(r)}">${esc(r)}</span>`).join("")}</span>` : "N/A");
+const fr = (n, d = 1) => (n === null || n === undefined ? "N/A" : Number(n).toLocaleString("fr-FR", { maximumFractionDigits: d }));
+const pill = (kind, label, icon = "") => `<span class="pill ${kind}">${icon}${esc(label)}</span>`;
+const conf = (c) => (c ? pill("", "confiance " + c) : "");
+const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<i class="${esc(r)}">${esc(r)}</i>`).join("")}</span>` : `<span class="sub">N/A</span>`);
 const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : "") + n);
+const short = (name) => String(name || "").replace(/\b(FC|AC|AS|SS|SSC|US|ACF|BC|CFC|Calcio|Balompié|19\d\d)\b/g, "").replace(/\s+/g, " ").trim();
+const LOCK = `<svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 1a2.5 2.5 0 0 0-2.5 2.5V5H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-.5V3.5A2.5 2.5 0 0 0 6 1Zm1.3 4H4.7V3.5a1.3 1.3 0 0 1 2.6 0V5Z"/></svg>`;
 
 async function getJSON(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.json() : null;
-  } catch { return null; }
+  try { const r = await fetch(path, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch { return null; }
 }
 
 // ---------- infobulle ----------
@@ -29,220 +30,309 @@ function bindTips(root) {
   root.querySelectorAll("[data-tip]").forEach((el) => {
     el.addEventListener("pointermove", (e) => {
       tip.textContent = el.dataset.tip; tip.hidden = false;
-      const x = Math.min(e.clientX + 12, window.innerWidth - tip.offsetWidth - 8);
-      tip.style.left = x + "px"; tip.style.top = e.clientY + 14 + "px";
+      tip.style.left = Math.max(8, Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8)) + "px";
+      tip.style.top = Math.min(e.clientY + 16, window.innerHeight - tip.offsetHeight - 8) + "px";
     });
     el.addEventListener("pointerleave", () => { tip.hidden = true; });
   });
 }
 
-// ---------- graphiques (SVG, sans bibliothèque) ----------
-function lineChart(points, { max, min = 0, color = "var(--team)", unit = "" }) {
-  // points : [{label, value|null, tip}]
-  const W = 640, H = 200, L = 30, R = 10, T = 10, B = 24;
+// ---------- graphiques ----------
+function ring(value, { size = 96, stroke = 10, color = "var(--blue)", text, sub = "", tipText = "" } = {}) {
+  const r = (size - stroke) / 2, has = value !== null && value !== undefined;
+  const fs = Math.round(size * 0.27);
+  return `<div class="ring" style="width:${size}px;height:${size}px" ${tipText ? `data-tip="${esc(tipText)}"` : ""}>
+    <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+      <circle class="track" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke-width="${stroke}"/>
+      ${has ? `<circle class="arc" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${color}" stroke-width="${stroke}" stroke-linecap="round" pathLength="100" style="--len:${Math.max(0.5, Math.min(100, value))}"/>` : ""}
+    </svg>
+    <div class="mid"><div><b style="font-size:${fs}px">${has ? esc(text ?? Math.round(value)) : "N/A"}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</div></div></div>`;
+}
+
+function donut(parts, center, sub) {
+  // parts : [{value, color, tip}] en pourcentage, total 100
+  const size = 190, stroke = 22, r = (size - stroke) / 2, gap = 1.4;
+  let start = 0;
+  const arcs = parts.map((p) => {
+    const len = Math.max(0.1, p.value - gap), s = start + gap / 2; start += p.value;
+    return `<circle class="arc" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${p.color}" stroke-width="${stroke}" pathLength="100"
+      stroke-dashoffset="${-s}" style="--len:${len}" data-tip="${esc(p.tip)}"/>`;
+  }).join("");
+  return `<div class="ring" style="width:${size}px;height:${size}px"><svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+    <circle class="track" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke-width="${stroke}"/>${arcs}</svg>
+    <div class="mid"><div><b style="font-size:44px">${esc(center)}</b><span>${esc(sub)}</span></div></div></div>`;
+}
+
+function smooth(pts) {
+  // Courbe lissée passant par tous les points (Catmull-Rom vers Bézier), sans dépasser les valeurs.
+  if (pts.length < 2) return pts.length ? `M${pts[0][0]},${pts[0][1]}` : "";
+  let d = `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+    const lo = Math.min(p1[1], p2[1]), hi = Math.max(p1[1], p2[1]), clamp = (y) => Math.max(lo, Math.min(hi, y));
+    d += `C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${clamp(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${clamp(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`;
+  }
+  return d;
+}
+
+function areaChart(points, { max, min = 0, color = "var(--blue)", mid = null, height = 220, bars = null } = {}) {
+  // points : [{label, value|null, tip}] ; bars (facultatif) : [{value, color}] dessinés sous la courbe
   if (!points.some((p) => p.value !== null)) return `<p class="note">Pas encore de données à tracer.</p>`;
+  const W = 720, L = 30, R = 14, T = 14, barH = bars ? 84 : 0, B = 26 + barH, H = height + barH, id = "g" + ++uid;
   const x = (i) => L + (points.length === 1 ? (W - L - R) / 2 : (i * (W - L - R)) / (points.length - 1));
-  const y = (v) => T + (H - T - B) * (1 - (v - min) / (max - min));
-  const ticks = [min, (min + max) / 2, max];
-  let path = "", pen = false;
-  points.forEach((p, i) => {
-    if (p.value === null) { pen = false; return; }
-    path += `${pen ? "L" : "M"}${x(i).toFixed(1)},${y(p.value).toFixed(1)}`; pen = true;
-  });
-  const step = Math.ceil(points.length / 8);
-  return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution dans le temps">
-    ${ticks.map((t) => `<line class="gridline" x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}"/><text x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${t}${unit}</text>`).join("")}
-    <path d="${path}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round"/>
-    ${points.map((p, i) => (p.value === null ? "" : `<circle cx="${x(i)}" cy="${y(p.value)}" r="4" fill="${color}" stroke="var(--surface)" stroke-width="2"/>`)).join("")}
-    ${points.map((p, i) => `<rect x="${x(i) - 12}" y="${T}" width="24" height="${H - T - B}" fill="transparent" data-tip="${esc(p.tip)}"/>`).join("")}
+  const y = (v) => T + (H - T - B) * (1 - (v - min) / (max - min)), base = H - B;
+  const segs = []; let cur = [];
+  points.forEach((p, i) => { if (p.value === null) { if (cur.length) segs.push(cur); cur = []; } else cur.push([x(i), y(p.value)]); });
+  if (cur.length) segs.push(cur);
+  const step = Math.ceil(points.length / 7), bw = Math.max(3, Math.min(18, ((W - L - R) / points.length) * 0.62));
+  const bmax = bars ? Math.min(4, Math.max(1, ...bars.map((b) => Math.abs(b.value)))) : 1,  // au-delà de 4 buts d'écart, la barre est plafonnée
+     bmid = base + 12 + barH / 2 - 6;
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Évolution dans le temps">
+    <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${color}" stop-opacity="0.34"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></linearGradient></defs>
+    ${[min, (min + max) / 2, max].map((t) => `<line class="gridline" x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" ${t === mid ? 'stroke-dasharray="4 4"' : ""}/><text x="${L - 8}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}
+    ${segs.map((s) => `<path class="fade" d="${smooth(s)}L${s[s.length - 1][0]},${base}L${s[0][0]},${base}Z" fill="url(#${id})"/>
+      <path class="draw" d="${smooth(s)}" pathLength="1" fill="none" stroke="${color}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`).join("")}
+    ${bars ? `<line class="gridline" x1="${L}" x2="${W - R}" y1="${bmid}" y2="${bmid}"/>` + bars.map((b, i) => {
+      const h = b.value === 0 ? 3 : (Math.min(bmax, Math.abs(b.value)) / bmax) * (barH / 2 - 4);
+      return `<rect class="fade" x="${x(i) - bw / 2}" y="${b.value > 0 ? bmid - h : b.value < 0 ? bmid : bmid - 1.5}" width="${bw}" height="${h}" rx="${Math.min(3, bw / 2)}" fill="${b.color}"/>`;
+    }).join("") : ""}
+    ${points.map((p, i) => `<g><rect class="hit" x="${x(i) - (W - L - R) / points.length / 2}" y="0" width="${(W - L - R) / points.length}" height="${H - 22}" data-tip="${esc(p.tip)}"/>
+      <g class="guide"><line x1="${x(i)}" x2="${x(i)}" y1="${T}" y2="${H - 26}" stroke="var(--text3)" stroke-width="1"/>
+      ${p.value === null ? "" : `<circle cx="${x(i)}" cy="${y(p.value)}" r="5.5" fill="${color}" stroke="var(--card)" stroke-width="3"/>`}</g></g>`).join("")}
     ${points.map((p, i) => (i % step ? "" : `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${esc(p.label)}</text>`)).join("")}
   </svg>`;
 }
 
+function sparkline(values) {
+  const v = values.filter((n) => n !== null);
+  if (v.length < 2) return "";
+  const W = 84, H = 26, pts = v.map((n, i) => [3 + (i * (W - 6)) / (v.length - 1), 3 + (H - 6) * (1 - n / 100)]);
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}"><path d="${smooth(pts)}" fill="none" stroke="var(--blue)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="${pts[pts.length - 1][0]}" cy="${pts[pts.length - 1][1]}" r="2.6" fill="var(--blue)"/></svg>`;
+}
+
 function radar(axes) {
-  // axes : [{label, value|null, tip}] sur une échelle 0-100
-  const S = 600, C = S / 2, Rr = 150, n = axes.length;
-  const pt = (i, v) => {
-    const a = -Math.PI / 2 + (2 * Math.PI * i) / n;
-    return [C + Math.cos(a) * Rr * (v / 100), C + Math.sin(a) * Rr * (v / 100)];
-  };
-  const ring = (v) => axes.map((_, i) => pt(i, v).map((z) => z.toFixed(1)).join(",")).join(" ");
+  const S = 620, C = S / 2, Rr = 190, n = axes.length, id = "g" + ++uid;
+  const pt = (i, v) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / n; return [C + Math.cos(a) * Rr * (v / 100), C + Math.sin(a) * Rr * (v / 100)]; };
+  const ringPts = (v) => axes.map((_, i) => pt(i, v).map((z) => z.toFixed(1)).join(",")).join(" ");
   // Le tracé ne relie que les critères mesurés : un N/A n'est pas un zéro.
   const poly = axes.map((a, i) => (a.value === null ? null : pt(i, a.value).map((z) => z.toFixed(1)).join(","))).filter(Boolean).join(" ");
-  return `<svg viewBox="0 0 ${S} ${S}" role="img" aria-label="Radar des 16 critères">
-    ${[25, 50, 75, 100].map((v) => `<polygon points="${ring(v)}" fill="none" class="${v === 50 ? "axis" : "gridline"}" stroke-dasharray="${v === 50 ? "4 3" : ""}"/>`).join("")}
+  return `<svg class="chart" viewBox="0 0 ${S} ${S}" role="img" aria-label="Radar des 16 critères">
+    <defs><radialGradient id="${id}"><stop offset="0" stop-color="var(--blue)" stop-opacity="0.08"/><stop offset="1" stop-color="var(--blue)" stop-opacity="0.42"/></radialGradient></defs>
+    ${[25, 50, 75, 100].map((v) => `<polygon points="${ringPts(v)}" fill="${v === 100 ? "var(--card2)" : "none"}" fill-opacity="0.5" stroke="${v === 50 ? "var(--text3)" : "var(--hair)"}" ${v === 50 ? 'stroke-dasharray="5 5"' : ""}/>`).join("")}
     ${axes.map((_, i) => { const [x, y] = pt(i, 100); return `<line class="gridline" x1="${C}" y1="${C}" x2="${x}" y2="${y}"/>`; }).join("")}
-    <polygon points="${poly}" fill="var(--team)" fill-opacity="0.18" stroke="var(--team)" stroke-width="2" stroke-linejoin="round"/>
+    <g class="radar-poly"><polygon points="${poly}" fill="url(#${id})" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/>
+    ${axes.map((a, i) => { if (a.value === null) return ""; const [x, y] = pt(i, a.value); return `<circle cx="${x}" cy="${y}" r="5" fill="var(--blue)" stroke="var(--card)" stroke-width="2.5"/>`; }).join("")}</g>
     ${axes.map((a, i) => {
-      const [x, y] = pt(i, a.value ?? 0), [lx, ly] = pt(i, 112);
-      const anchor = Math.abs(lx - C) < 12 ? "middle" : lx > C ? "start" : "end";
-      const dot = a.value === null ? ""
-        : `<circle cx="${x}" cy="${y}" r="4" fill="var(--team)" stroke="var(--surface)" stroke-width="2"/>`;
-      return `${dot}<text x="${lx}" y="${ly + 4}" text-anchor="${anchor}">${esc(a.label)}${a.value === null ? " (N/A)" : ""}</text>
-        <circle cx="${lx}" cy="${ly}" r="26" fill="transparent" data-tip="${esc(a.tip)}"/>`;
+      const [lx, ly] = pt(i, 113), anchor = Math.abs(lx - C) < 14 ? "middle" : lx > C ? "start" : "end";
+      return `<text x="${lx}" y="${ly}" text-anchor="${anchor}" style="font-size:13px;font-weight:600;fill:var(--text2)">${esc(a.label)}</text>
+        <text x="${lx}" y="${ly + 16}" text-anchor="${anchor}" style="font-size:13px;font-weight:700;fill:${a.value === null ? "var(--text3)" : "var(--text)"}">${a.value === null ? "N/A" : a.value}</text>
+        <circle cx="${lx}" cy="${ly + 4}" r="30" fill="transparent" data-tip="${esc(a.tip)}"/>`;
     }).join("")}
   </svg>`;
 }
 
-function compare(rows, teamName, oppName) {
-  // Une ligne par mesure, chacune sur sa propre échelle : jamais deux unités sur un même axe.
-  const body = rows.map((r) => {
-    const vals = [r.team, r.opp].filter((v) => v !== null && v !== undefined);
-    const max = Math.max(...vals, 0.0001);
-    const bar = (v, color, who) => (v === null || v === undefined
-      ? `<div class="row"><span class="muted">N/A</span></div>`
-      : `<div class="row" data-tip="${esc(who)} : ${esc(r.label)} = ${v}"><div class="bar" style="width:${(70 * v) / max}%;background:${color}"></div><span>${v}</span></div>`);
-    return `<div>${esc(r.label)}</div><div class="bars">${bar(r.team, "var(--team)", teamName)}${bar(r.opp, "var(--opp)", oppName)}</div>`;
-  }).join("");
-  return `<p class="small"><span class="swatch" style="background:var(--team)"></span>${esc(teamName)}
-    &nbsp; <span class="swatch" style="background:var(--opp)"></span>${esc(oppName)}</p><div class="cmp">${body}</div>`;
+function tape(rows, a, b) {
+  return `<div class="key"><span>${esc(a)}</span><span>${esc(b)}</span></div><div class="tape">${rows.map((r) => {
+    const max = Math.max(r.team ?? 0, r.opp ?? 0, 0.0001), w = (v) => (v === null || v === undefined ? 0 : Math.max(3, (100 * v) / max));
+    return `<div data-tip="${esc(r.label)} · ${esc(a)} ${fr(r.team, 2)} · ${esc(b)} ${fr(r.opp, 2)}"><div class="l">${esc(r.label)}</div><div class="b">
+      <b>${fr(r.team, 2)}</b><div class="h left"><i style="width:${w(r.team)}%"></i></div><div class="h right"><i style="width:${w(r.opp)}%"></i></div><b>${fr(r.opp, 2)}</b></div></div>`;
+  }).join("")}</div>`;
 }
 
-const SHORT = { 1: "Agressivité déf.", 2: "Agressivité off.", 3: "Vision", 4: "Passes", 5: "Joga bonito", 6: "Envie", 7: "Ouvertures",
-  8: "Frappes", 9: "Tacles", 10: "Placement off.", 11: "Placement déf.", 12: "Plac. gardien", 13: "Envie gardien", 14: "Entraîneur",
-  15: "Adjoint", 16: "Possession" };
+function heat(grid, homeName, awayName) {
+  const max = Math.max(...grid.flat()), top = max;
+  let k = 0;
+  return `<div class="heat"><div class="ax"></div>${[0, 1, 2, 3, 4].map((a) => `<div class="ax">${a}</div>`).join("")}
+    ${grid.map((row, h) => `<div class="ax">${h}</div>` + row.map((p, a) => `<div class="cell ${p / max > 0.55 ? "hi" : ""} ${p === top ? "top" : ""}" style="--p:${Math.round((100 * p) / max)};--k:${k++}"
+      data-tip="${esc(homeName)} ${h} – ${a} ${esc(awayName)} : ${fr(p)} %">${p >= 1 ? fr(p, 0) : ""}</div>`).join("")).join("")}</div>
+    <p class="fine">Lignes : buts de ${esc(homeName)}. Colonnes : buts de ${esc(awayName)}. Valeurs en %, score le plus probable encadré.</p>`;
+}
 
-// ---------- onglets ----------
-function narrativeBlock(n, fields) {
+function hbars(rows, { max = 100, median = false } = {}) {
+  return `<div class="hbars">${rows.map((r, k) => `<div class="hbar" ${r.tip ? `data-tip="${esc(r.tip)}"` : ""}>
+    <div class="n">${esc(r.label)}${r.sub ? `<small>${esc(r.sub)}</small>` : ""}</div>
+    <div class="t" style="--k:${k}">${(r.parts || []).map((p) => `<i style="width:${Math.max(0, (100 * p.value) / max)}%;background:${p.color}"></i>`).join("")}${median ? "<u></u>" : ""}</div>
+    <b>${esc(r.value)}</b></div>`).join("")}</div>`;
+}
+
+// ---------- blocs communs ----------
+function narrative(n, lead, fields) {
   if (!n || !n.available) return `<p class="note">Texte d'analyse indisponible${n && n.reason ? " : " + esc(n.reason) : ""}.</p>`;
-  return `<p>${tag("opinion", "Opinion IA")} ${conf(n.confiance)} <span class="muted small">rédigé le ${dateTime(n.generated_at)}</span></p>
-    ${n.confiance_note ? `<p class="note">${esc(n.confiance_note)}</p>` : ""}
-    ${fields.map(([k, label]) => (n[k] ? `<h3>${esc(label)}</h3><p>${esc(n[k])}</p>` : "")).join("")}`;
+  return `<div class="eyebrow">${pill("opinion", "Opinion IA")} ${conf(n.confiance)} <span>rédigé ${dateTime(n.generated_at)}</span></div>
+    ${n[lead] ? `<p class="quote">${esc(n[lead])}</p>` : ""}
+    ${n.confiance_note ? `<p class="fine">${esc(n.confiance_note)}</p>` : ""}
+    <div class="prose">${fields.map(([k, label]) => (n[k] ? `<h3>${esc(label)}</h3><p>${esc(n[k])}</p>` : "")).join("")}</div>`;
 }
 
 function eventRow(e) {
-  const src = (e.sources || []).slice(0, 4).map((s) =>
-    `<a href="${safeLink(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.media || s.domain)}</a> <span class="muted">(${esc(s.reliability)}, ${day(s.published_at)})</span>`).join(" · ");
-  return `<div class="event">
-    <div>${e.confirmed ?? e.confirme ? tag("ok", "Confirmé") : tag("no", "Non confirmé")} ${tag("estimation", "impact " + e.impact)}
-      <span class="muted small">${esc(e.category || e.categorie)} · ${esc(e.reliability || e.fiabilite)}</span></div>
-    <div>${esc(e.summary_fr || e.resume)}</div>
-    ${e.decision ? `<div class="small"><b>Décision :</b> ${esc(e.decision)}</div>` : ""}
-    ${e.why_fr || e.pourquoi ? `<div class="small muted">${tag("opinion", "Opinion IA")} ${esc(e.why_fr || e.pourquoi)}</div>` : ""}
-    ${src ? `<div class="small">Sources : ${src}${e.source_count > 4 ? ` <span class="muted">et ${e.source_count - 4} autres</span>` : ""}</div>` : ""}
-  </div>`;
+  const ok = e.confirmed ?? e.confirme, impact = e.impact;
+  const src = (e.sources || []).slice(0, 4).map((s) => `<a href="${safeLink(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.media || s.domain)}</a> (${esc(s.reliability)}, ${day(s.published_at)})`).join(" · ");
+  return `<div class="event ${ok ? "ok" : ""} ${!ok && impact === "fort" ? "fort" : ""}"><i></i><div>
+    <div class="h">${ok ? pill("ok", "Confirmé") : pill("no", "Non confirmé")} ${pill("", "impact " + impact)} ${pill("", e.category || e.categorie)}</div>
+    <div class="s">${esc(e.summary_fr || e.resume)}</div>
+    ${e.decision ? `<div class="m"><b>Décision :</b> ${esc(e.decision)}</div>` : ""}
+    ${e.why_fr || e.pourquoi ? `<div class="m">${esc(e.why_fr || e.pourquoi)}</div>` : ""}
+    <div class="m">${esc(e.reliability || e.fiabilite)}${src ? " · " + src : ""}${e.source_count > 4 ? ` et ${e.source_count - 4} autres` : ""}</div></div></div>`;
 }
 
-function standingTile(code, s) {
+function standingCard(s, i) {
   if (!s) return "";
-  const gaps = Object.entries(s.points_gap || {}).map(([k, v]) => `${esc(k)} : ${signed(v)} pt`).join("<br>");
-  return `<div class="tile"><div class="label">${esc(s.competition)} ${tag("fait", "Fait")}</div>
-    <div class="value">${s.position}<span class="sub">e sur ${s.teams}</span></div>
-    <div class="sub">${s.points} pts en ${s.played} matchs (${s.won} V, ${s.draw} N, ${s.lost} D)<br>${gaps}</div></div>`;
+  const league = s.teams <= 24;
+  const zones = league
+    ? [[4, "var(--blue)", "Ligue des champions"], [2, "var(--teal)", "Europe"], [s.teams - 9, "var(--gray)", ""], [3, "var(--red)", "Relégation"]]
+    : [[8, "var(--blue)", "Qualifié direct"], [16, "var(--teal)", "Barrages"], [s.teams - 24, "var(--red)", "Éliminé"]];
+  const x = ((s.position - 0.5) / s.teams) * 100;
+  return `<section class="card c6" style="--i:${i}"><div class="eyebrow">${esc(s.competition)} ${pill("fait", "Fait")}</div>
+    <div class="row" style="align-items:flex-end;justify-content:space-between">
+      <div class="big">${s.position}<small>e sur ${s.teams}</small></div>
+      <div style="text-align:right"><div class="big" style="font-size:2rem">${s.points}<small>pts</small></div><div class="sub num">${s.won} V · ${s.draw} N · ${s.lost} D · ${signed(s.goal_difference)}</div></div>
+    </div>
+    <div class="track-pos" data-tip="${s.position}e sur ${s.teams}">${zones.map(([n, c]) => `<span style="flex:${n};background:${c}"></span>`).join("")}<em style="--x:${x}%"></em></div>
+    <div class="zones">${zones.filter((z) => z[2]).map(([, c, l]) => `<span><i style="background:${c}"></i>${esc(l)}</span>`).join("")}</div>
+    <div class="gaps">${Object.entries(s.points_gap || {}).map(([k, v]) => `<div><b>${signed(v)} pt</b>${esc(k)}</div>`).join("")}</div></section>`;
 }
 
-function teamFormChart(matches, fdId) {
-  const done = (matches?.matches || []).filter((m) => m.status === "FINISHED" && m.score && m.score.home !== null);
-  const rows = done.map((m) => {
+function seasonRows(matches, fdId) {
+  return (matches?.matches || []).filter((m) => m.status === "FINISHED" && m.score && m.score.home !== null).map((m) => {
     const home = m.home.id === fdId, gf = home ? m.score.home : m.score.away, ga = home ? m.score.away : m.score.home;
-    return { date: m.utc_date, opp: home ? m.away.name : m.home.name, home, gf, ga, pts: gf > ga ? 3 : gf === ga ? 1 : 0, comp: m.competition };
+    return { date: m.utc_date, opp: home ? m.away.name : m.home.name, home, gf, ga, pts: gf > ga ? 3 : gf === ga ? 1 : 0, comp: m.competition, res: gf > ga ? "V" : gf === ga ? "N" : "D" };
   });
-  const pts = rows.map((r, i) => {
-    const last = rows.slice(Math.max(0, i - 4), i + 1);
-    return { label: day(r.date), value: i < 4 ? null : last.reduce((a, b) => a + b.pts, 0),
-      tip: `${day(r.date)} · ${r.home ? "dom." : "ext."} ${r.opp} ${r.gf}-${r.ga} (${r.comp})` + (i < 4 ? "" : ` · ${last.reduce((a, b) => a + b.pts, 0)} pts sur 5 matchs`) };
-  });
-  return lineChart(pts, { max: 15, unit: "" });
 }
 
+function nextMatch(d) { return (d.upcoming || []).find((p) => new Date(p.kickoff) > Date.now() - 2.5 * 3600e3); }
+
+function countdown(iso) {
+  const ms = new Date(iso) - Date.now();
+  if (ms <= 0) return "maintenant";
+  const h = Math.floor(ms / 3600e3), dd = Math.floor(h / 24);
+  return dd ? `${dd} j ${h % 24} h` : h ? `${h} h ${Math.floor((ms % 3600e3) / 60e3)} min` : `${Math.floor(ms / 60e3)} min`;
+}
+
+function probs(p) {
+  const m = p.facts?.model;
+  if (!m?.available) return null;
+  return { team: p.home ? m.home_win : m.away_win, draw: m.draw, opp: p.home ? m.away_win : m.home_win };
+}
+
+function probDonut(p, team) {
+  const pr = probs(p), fav = pr.team >= pr.opp && pr.team >= pr.draw ? ["team", short(team.name)] : pr.opp >= pr.draw ? ["opp", short(p.opponent)] : ["draw", "Match nul"];
+  return `<div class="row">${donut([
+    { value: pr.team, color: "var(--blue)", tip: `Victoire ${team.name} : ${fr(pr.team)} %` },
+    { value: pr.draw, color: "var(--gray)", tip: `Match nul : ${fr(pr.draw)} %` },
+    { value: pr.opp, color: "var(--orange)", tip: `Victoire ${p.opponent} : ${fr(pr.opp)} %` }], Math.round(pr[fav[0]]) + " %", fav[1])}
+    <div class="legend3 grow">
+      <div><i style="background:var(--blue)"></i><span>Victoire ${esc(short(team.name))}</span><b>${fr(pr.team)} %</b></div>
+      <div><i style="background:var(--gray)"></i><span>Match nul</span><b>${fr(pr.draw)} %</b></div>
+      <div><i style="background:var(--orange)"></i><span>Victoire ${esc(short(p.opponent))}</span><b>${fr(pr.opp)} %</b></div>
+    </div></div>`;
+}
+
+// ---------- Diagnostic ----------
 function renderDiagnostic(d) {
   const diag = d.diagnosis;
   if (!diag) return `<section class="card"><p class="note">Diagnostic pas encore disponible.</p></section>`;
-  const f = diag.facts, st = f.staff || {};
-  const crit = (c, label) => (c && c.value !== null
-    ? `<div class="tile"><div class="label">${esc(label)} ${tag("estimation", "Estimation")}</div><div class="value">${c.value}<span class="sub">/100</span></div><div class="sub">confiance ${esc(c.confidence)} · ${esc(c.definition || "")}</div></div>`
-    : `<div class="tile"><div class="label">${esc(label)}</div><div class="value">N/A</div><div class="sub">${esc(c?.reason || "")}</div></div>`);
+  const f = diag.facts, st = f.staff || {}, rows = seasonRows(d.matches, d.team.fd_id), nm = nextMatch(d);
+  const c14 = st.criterion_14_coach_motivation || {}, c15 = st.criterion_15_assistant_motivation || {};
+  const last5 = (f.form_last5?.detail || []);
+  const pts = rows.map((r, i) => {
+    const last = rows.slice(Math.max(0, i - 4), i + 1), sum = last.reduce((a, b) => a + b.pts, 0);
+    return { label: day(r.date), value: i < 4 ? null : sum, tip: `${day(r.date)} · ${r.home ? "domicile" : "extérieur"} · ${short(r.opp)} ${r.gf}-${r.ga} (${r.comp})${i < 4 ? "" : ` · ${sum} pts sur 5 matchs`}` };
+  });
+  const bars = rows.map((r) => ({ value: r.gf - r.ga, color: r.res === "V" ? "var(--green)" : r.res === "D" ? "var(--red)" : "var(--gray)" }));
+  const sc = {};
+  (f.scorers || []).forEach((s) => { const o = (sc[s.player] ||= { goals: 0, assists: 0 }); o.goals += s.goals || 0; o.assists += s.assists || 0; });
+  const scorers = Object.entries(sc).sort((a, b) => b[1].goals - a[1].goals || b[1].assists - a[1].assists).slice(0, 8);
+  const smax = Math.max(1, ...scorers.map(([, v]) => v.goals + v.assists));
+  let i = 0;
   return `
-  <section class="card"><h2>Situation</h2>
-    <div class="grid">
-      ${Object.entries(f.standings || {}).map(([k, s]) => standingTile(k, s)).join("")}
-      <div class="tile"><div class="label">5 derniers matchs ${tag("fait", "Fait")}</div><div class="value">${seq(f.form_last5?.sequence)}</div>
-        <div class="sub">${na(f.form_last5?.points)} pts · ${na(f.form_last5?.goals_for)} buts pour, ${na(f.form_last5?.goals_against)} contre<br>
-        Domicile ${seq(f.form_home_last5?.sequence)}<br>Extérieur ${seq(f.form_away_last5?.sequence)}</div></div>
-    </div>
-    <p class="muted small">Résultats hors coupe nationale (non couverte par la source gratuite).</p>
-  </section>
-  <section class="card"><h2>Forme de l'équipe</h2>
-    <p class="muted small">Points pris sur les 5 derniers matchs, match après match (maximum 15). ${tag("fait", "Fait")}</p>
-    ${teamFormChart(d.matches, d.team.fd_id)}
-  </section>
-  <section class="card"><h2>Conclusion</h2>
-    ${narrativeBlock(diag.narrative, [["conclusion_fr", "Conclusion"], ["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}
-  </section>
-  <section class="card"><h2>Buteurs ${tag("fait", "Fait")}</h2>
-    ${(f.scorers || []).length ? `<div class="scroll"><table><tr><th>Joueur</th><th>Compétition</th><th class="num">Buts</th><th class="num">Passes déc.</th><th class="num">Matchs</th></tr>
-      ${f.scorers.map((s) => `<tr><td>${esc(s.player)}</td><td>${esc(s.competition)}</td><td class="num">${na(s.goals)}</td><td class="num">${na(s.assists)}</td><td class="num">${na(s.played)}</td></tr>`).join("")}</table></div>` : `<p class="note">N/A</p>`}
-    ${f.players_note ? `<p class="note">Notes des joueurs : ${esc(f.players_note)}. Voir l'onglet Joueurs pour l'historique.</p>` : ""}
-  </section>
-  <section class="card"><h2>Blessés, suspendus, problèmes internes</h2>
-    ${[...(f.absences || []), ...(f.internal_issues || [])].map(eventRow).join("") || `<p class="note">Aucune information de ce type dans la presse suivie sur 14 jours. Cela ne prouve pas qu'il n'y a aucun absent.</p>`}
-  </section>
-  <section class="card"><h2>Encadrement</h2>
-    <p>Entraîneur : <b>${na(st.coach)}</b> <span class="muted small">${esc(st.coach_source || "")}</span></p>
-    <div class="grid">${crit(st.criterion_14_coach_motivation, "Critère 14 · Motivation de l'entraîneur")}${crit(st.criterion_15_assistant_motivation, "Critère 15 · Motivation de l'adjoint")}</div>
-  </section>
-  <section class="card"><h2>Impact des annonces</h2>
-    <p class="muted small">Chaque annonce notable des 14 derniers jours, et ce qu'elle a changé. Une annonce non confirmée ne modifie jamais l'analyse.</p>
+  ${nm ? `<section class="card tap" style="--i:${i++}" data-goto="matchs"><div class="eyebrow">Prochain match · ${esc(nm.competition)} ${nm.frozen ? pill("frozen", "Analyse figée", LOCK) : pill("", "gel dans " + countdown(nm.freeze_at))}</div>
+      <div class="row" style="justify-content:space-between"><div class="grow"><div class="vs">${esc(short(nm.home ? d.team.name : nm.opponent))} <span>–</span> ${esc(short(nm.home ? nm.opponent : d.team.name))}</div>
+        <p class="sub">${dateTime(nm.kickoff)} · ${nm.home ? "à domicile" : "à l'extérieur"}</p></div>
+        ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
+      </div></section>` : ""}
+  ${Object.values(f.standings || {}).map((s) => standingCard(s, i++)).join("")}
+  <section class="card c8" style="--i:${i++}"><div class="eyebrow">Forme de l'équipe ${pill("fait", "Fait")}</div>
+    <h2>Points pris sur 5 matchs glissants</h2><p class="sub">Maximum 15. En dessous : l'écart de buts de chaque match.</p>
+    ${areaChart(pts, { max: 15, mid: 7.5, bars })}</section>
+  <section class="card c4" style="--i:${i++}"><div class="eyebrow">5 derniers matchs ${pill("fait", "Fait")}</div>
+    <div class="big">${na(f.form_last5?.points)}<small>pts sur 15</small></div>
+    <div class="last5">${last5.map((r) => `<div class="${esc(r.result)}" data-tip="${day(r.date)} · ${esc(r.competition)} · ${r.home ? "domicile" : "extérieur"}"><b>${r.goals_for}-${r.goals_against}</b><span>${esc(short(r.opponent))}</span></div>`).join("")}</div>
+    <h3>Domicile</h3>${seq(f.form_home_last5?.sequence)}<h3>Extérieur</h3>${seq(f.form_away_last5?.sequence)}
+    <p class="fine">Hors coupe nationale, non couverte par la source gratuite.</p></section>
+  <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
+  <section class="card c4" style="--i:${i++}"><div class="eyebrow">Encadrement</div><h2>${na(st.coach)}</h2><p class="sub">${esc(st.coach_source || "")}</p>
+    <div class="rings" style="margin-top:16px">
+      <div>${ring(c14.value ?? null, { size: 104, sub: "/100", color: "var(--green)", tipText: c14.definition || c14.reason || "" })}<div class="lab">Critère 14<br>Motivation de l'entraîneur</div></div>
+      <div>${ring(c15.value ?? null, { size: 104, tipText: c15.reason || "" })}<div class="lab">Critère 15<br>Motivation de l'adjoint</div></div></div>
+    <p class="fine">${c14.value != null ? `Estimation, confiance ${esc(c14.confidence)} : ${c14.declarations} déclarations confirmées, ${c14.positives} positives, ${c14.negatives} négatives.` : esc(c14.reason || "")} Adjoint : ${esc(c15.reason || "N/A")}.</p></section>
+  <section class="card c6" style="--i:${i++}"><div class="eyebrow">Buteurs ${pill("fait", "Fait")}</div><h2>Buts et passes décisives</h2>
+    ${scorers.length ? hbars(scorers.map(([n, v]) => ({ label: n, value: `${v.goals} + ${v.assists}`, tip: `${n} : ${v.goals} buts, ${v.assists} passes décisives`,
+      parts: [{ value: v.goals, color: "var(--blue)" }, { value: v.assists, color: "color-mix(in srgb, var(--blue) 38%, transparent)" }] })), { max: smax })
+      + `<p class="fine">Bleu plein : buts. Bleu clair : passes décisives. Toutes compétitions couvertes.</p>` : `<p class="note">N/A</p>`}
+    ${f.players_note ? `<p class="fine">Notes des joueurs : ${esc(f.players_note)}.</p>` : ""}</section>
+  <section class="card c6" style="--i:${i++}"><div class="eyebrow">Blessés, suspendus, problèmes internes</div>
+    ${[...(f.absences || []), ...(f.internal_issues || [])].map(eventRow).join("") || `<p class="note">Aucune information de ce type dans la presse suivie sur 14 jours. Cela ne prouve pas qu'il n'y a aucun absent.</p>`}</section>
+  <section class="card" style="--i:${i++}"><div class="eyebrow">Impact des annonces</div><h2>Ce que chaque annonce a changé</h2>
+    <p class="sub">Une annonce non confirmée ne modifie jamais l'analyse.</p>
     ${(f.announcements || []).map(eventRow).join("") || `<p class="note">Aucune annonce notable.</p>`}
-    <p class="muted small">${f.minor_announcements ?? 0} autres annonces jugées sans impact notable : rien n'a été changé.</p>
-    <p class="muted small">Diagnostic mis à jour le ${dateTime(diag.updated_at)}. Sources : ${esc(diag.sources)}</p>
-  </section>`;
+    <p class="fine">${f.minor_announcements ?? 0} autres annonces jugées sans impact notable : rien n'a été changé. Diagnostic mis à jour ${dateTime(diag.updated_at)}. Sources : ${esc(diag.sources)}</p></section>`;
 }
 
-function perGame(s, key) { return s && s.played ? Math.round((100 * s[key]) / s.played) / 100 : null; }
+// ---------- Matchs à venir ----------
+const perGame = (s, key) => (s && s.played ? Math.round((100 * s[key]) / s.played) / 100 : null);
 
-function renderMatch(p, team) {
-  const when = dateTime(p.kickoff), place = p.home ? "à domicile" : "à l'extérieur";
-  const head = `<h2>${esc(team.name)} – ${esc(p.opponent)} <span class="muted small">${esc(p.competition)} · ${when} · ${place}</span></h2>`;
-  const freeze = p.frozen
-    ? `<p>${tag("frozen", "Analyse figée")} depuis le ${dateTime(p.frozen_at)} (3 h avant le coup d'envoi). Dernière mise à jour : ${dateTime(p.updated_at)}.</p>`
-    : `<p class="muted small">Analyse modifiable jusqu'au ${dateTime(p.freeze_at)}, puis figée. Dernière mise à jour : ${dateTime(p.updated_at)}.</p>`;
-  if (!p.facts) return `<section class="card">${head}${freeze}<p class="note">${esc(p.note || "Analyse indisponible.")}</p></section>`;
+function renderMatch(p, team, i) {
+  const homeName = p.home ? team.name : p.opponent, awayName = p.home ? p.opponent : team.name;
+  const head = `<div class="eyebrow">${esc(p.competition)} · ${dateTime(p.kickoff)} · ${p.home ? "à domicile" : "à l'extérieur"}
+      ${p.frozen ? pill("frozen", "Analyse figée", LOCK) : pill("", "gel dans " + countdown(p.freeze_at))}</div>
+    <div class="vs">${esc(short(homeName))} <span>–</span> ${esc(short(awayName))}</div>
+    <p class="sub">${p.frozen ? `Figée depuis ${dateTime(p.frozen_at)}, 3 h avant le coup d'envoi. Dernière mise à jour ${dateTime(p.updated_at)}.` : `Modifiable jusqu'à ${dateTime(p.freeze_at)}. Dernière mise à jour ${dateTime(p.updated_at)}.`}</p>`;
+  if (!p.facts) return `<section class="card" style="--i:${i}">${head}<p class="note" style="margin-top:14px">${esc(p.note || "Analyse indisponible.")}</p></section>`;
   const f = p.facts, m = f.model, o = f.opponent, t = f.team;
-  const teamP = m.available ? (p.home ? m.home_win : m.away_win) : null, oppP = m.available ? (p.home ? m.away_win : m.home_win) : null;
+  const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const model = m.available ? `
-    <p>${tag("estimation", "Estimation")} ${conf(m.confidence)} <span class="muted small">à 90 minutes</span></p>
-    <div class="probbar" role="img" aria-label="Probabilités : ${esc(team.name)} ${teamP} %, nul ${m.draw} %, ${esc(p.opponent)} ${oppP} %">
-      <div class="t" style="flex:${teamP}" data-tip="Victoire ${esc(team.name)} : ${teamP} %">${teamP} %</div>
-      <div class="n" style="flex:${m.draw}" data-tip="Match nul : ${m.draw} %">${m.draw} %</div>
-      <div class="o" style="flex:${oppP}" data-tip="Victoire ${esc(p.opponent)} : ${oppP} %">${oppP} %</div></div>
-    <div class="problegend"><span>Victoire ${esc(team.name)}</span><span>Nul</span><span>Victoire ${esc(p.opponent)}</span></div>
-    <div class="grid" style="margin-top:12px">
-      <div class="tile"><div class="label">Buts attendus</div><div class="value">${p.home ? m.expected_goals.home : m.expected_goals.away} – ${p.home ? m.expected_goals.away : m.expected_goals.home}</div><div class="sub">${esc(team.name)} – ${esc(p.opponent)}</div></div>
-      <div class="tile"><div class="label">Plus de 2,5 buts</div><div class="value">${m.over_2_5} %</div></div>
-      <div class="tile"><div class="label">Les deux équipes marquent</div><div class="value">${m.both_score} %</div></div>
-      <div class="tile"><div class="label">${esc(team.name)} sans encaisser</div><div class="value">${p.home ? m.home_clean_sheet : m.away_clean_sheet} %</div></div>
-    </div>
-    <h3>Scores les plus probables</h3>
-    <div class="chips">${m.likely_scores.map((s) => `<span class="chip">${esc(p.home ? team.name : p.opponent)} ${s.home}-${s.away} ${esc(p.home ? p.opponent : team.name)} · ${s.probability} %</span>`).join("")}</div>
-    <p class="muted small">${esc(m.method)}</p>`
-    : `<p class="note">Probabilités : N/A. ${esc(m.reason)}.</p>`;
-  const cmp = compare([
+    <h3>Probabilités à 90 minutes ${pill("", "Estimation")} ${conf(m.confidence)}</h3>${probDonut(p, team)}
+    <h3>Indicateurs</h3><div class="rings">
+      <div>${ring((xgT / Math.max(3, xgT, xgO)) * 100, { text: fr(xgT, 2), sub: "buts", tipText: `Buts attendus ${team.name}` })}<div class="lab">Buts attendus<br>${esc(short(team.name))}</div></div>
+      <div>${ring((xgO / Math.max(3, xgT, xgO)) * 100, { text: fr(xgO, 2), sub: "buts", color: "var(--orange)", tipText: `Buts attendus ${p.opponent}` })}<div class="lab">Buts attendus<br>${esc(short(p.opponent))}</div></div>
+      <div>${ring(m.over_2_5, { text: Math.round(m.over_2_5) + "%", color: "var(--teal)" })}<div class="lab">Plus de<br>2,5 buts</div></div>
+      <div>${ring(m.both_score, { text: Math.round(m.both_score) + "%", color: "var(--teal)" })}<div class="lab">Les deux<br>marquent</div></div>
+      <div>${ring(p.home ? m.home_clean_sheet : m.away_clean_sheet, { text: Math.round(p.home ? m.home_clean_sheet : m.away_clean_sheet) + "%", color: "var(--green)" })}<div class="lab">${esc(short(team.name))}<br>sans encaisser</div></div></div>
+    <h3>Scores probables</h3>
+    ${m.score_grid ? heat(m.score_grid, short(homeName), short(awayName)) : `<div class="chips">${m.likely_scores.map((s) => `<span class="chip">${esc(short(homeName))} ${s.home}-${s.away} ${esc(short(awayName))} · ${fr(s.probability)} %</span>`).join("")}</div>`}
+    <p class="fine">${esc(m.method)}</p>`
+    : `<p class="note" style="margin-top:14px">Probabilités : N/A. ${esc(m.reason)}.</p>`;
+  const cmp = tape([
     { label: "Points par match", team: perGame(t.standing, "points"), opp: perGame(o.standing, "points") },
     { label: "Buts marqués par match", team: perGame(t.standing, "goals_for"), opp: perGame(o.standing, "goals_for") },
     { label: "Buts encaissés par match", team: perGame(t.standing, "goals_against"), opp: perGame(o.standing, "goals_against") },
-    { label: "Points sur 5 matchs", team: t.form_last5?.points ?? null, opp: o.form_last5?.points ?? null },
-  ], team.name, p.opponent);
-  const side = (x, label) => `<div><h3>${esc(label)}</h3>
-    <p class="small">Classement : ${x.standing ? `${x.standing.position}e, ${x.standing.points} pts` : "N/A"}<br>
-    5 derniers : ${seq(x.form_last5?.sequence)}<br>${p.home === (x === t) ? "À domicile" : "À l'extérieur"} : ${seq(x.form_venue_last5?.sequence)}<br>
-    Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
+    { label: "Points sur les 5 derniers matchs", team: t.form_last5?.points ?? null, opp: o.form_last5?.points ?? null },
+  ], short(team.name), short(p.opponent));
+  const side = (x, isTeam) => `<div class="grow"><p class="sub" style="font-weight:600;color:${isTeam ? "var(--blue)" : "var(--orange)"}">${esc(short(isTeam ? team.name : p.opponent))}</p>
+    <p class="sub">${x.standing ? `${x.standing.position}e · ${x.standing.points} pts` : "Classement N/A"}</p>
+    <p style="margin:8px 0 4px">${seq(x.form_last5?.sequence)}</p>
+    <p class="fine" style="margin-top:4px">${(isTeam ? p.home : !p.home) ? "À domicile" : "À l'extérieur"} ${seq(x.form_venue_last5?.sequence)}</p>
+    <p class="fine">Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
   const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée sur l'adversaire.</p>`);
-  return `<section class="card">${head}${freeze}
-    ${model}
-    <h3>Comparaison ${tag("fait", "Fait")}</h3>${cmp}
-    <div class="two">${side(t, team.name)}${side(o, p.opponent)}</div>
-    <h3>Analyse</h3>
-    ${narrativeBlock(p.narrative, [["conclusion_fr", "Conclusion"], ["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])}
+  return `<section class="card" style="--i:${i}">${head}${model}
+    <h3>Face à face ${pill("fait", "Fait")}</h3>${cmp}
+    <div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
+    <h3>Analyse</h3>${narrative(p.narrative, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])}
     ${p.narrative?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${p.narrative.joueurs_cles.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}
-    <h3>Infos sur l'adversaire</h3>${oppEvents}
-  </section>`;
+    <h3>Infos sur l'adversaire</h3>${oppEvents}</section>`;
 }
 
 function renderMatchs(d) {
   const list = (d.upcoming || []).filter((p) => new Date(p.kickoff) > Date.now() - 3 * 3600e3);
-  return list.map((p) => renderMatch(p, d.team)).join("") || `<section class="card"><p class="note">Aucun match à venir dans les 14 jours.</p></section>`;
+  return list.map((p, i) => renderMatch(p, d.team, i)).join("") || `<section class="card"><p class="note">Aucun match à venir dans les 14 jours.</p></section>`;
 }
+
+// ---------- Joueurs ----------
+const SHORT = { 1: "Agressivité déf.", 2: "Agressivité off.", 3: "Vision", 4: "Passes", 5: "Joga bonito", 6: "Envie", 7: "Ouvertures", 8: "Frappes", 9: "Tacles",
+  10: "Placement off.", 11: "Placement déf.", 12: "Plac. gardien", 13: "Envie gardien", 14: "Entraîneur", 15: "Adjoint", 16: "Possession" };
+const POS = { G: "Gardien", D: "Défenseur", M: "Milieu", F: "Attaquant" };
+const tone = (v) => (v === null || v === undefined ? "var(--gray)" : v >= 60 ? "var(--green)" : v >= 40 ? "var(--blue)" : "var(--orange)");
 
 function renderJoueurs(d) {
   const r = d.ratings;
@@ -250,78 +340,100 @@ function renderJoueurs(d) {
   const seasons = Object.keys(r.players_by_season || {}).sort().reverse();
   if (!seasons.length) return `<section class="card"><p class="note">Aucun match noté pour l'instant.</p></section>`;
   if (!seasons.includes(state.season)) state.season = seasons[0];
-  const players = r.players_by_season[state.season];
-  const sel = players.find((p) => p.id === state.player) || players[0];
+  const players = r.players_by_season[state.season], sel = players.find((p) => p.id === state.player) || players[0];
   state.player = sel.id;
-  const label = (s) => `${s}-${String(Number(s) + 1).slice(2)}`;
-  const posName = { G: "Gardien", D: "Défenseur", M: "Milieu", F: "Attaquant" };
-  const crits = r.method.criteria;
-  const axes = crits.map((c) => {
-    const v = sel.form_criteria[String(c.id)];
-    return { label: `${c.id}. ${SHORT[c.id] || c.name}`, value: v ?? null,
-      tip: `${c.name} : ${v ?? "N/A"}${v === null || v === undefined ? "" : "/100"} · ${c.definition}` };
-  });
-  const rows = r.matches.filter((m) => String(m.season) === state.season)
-    .map((m) => ({ m, p: m.players.find((x) => x.id === sel.id) })).filter((x) => x.p);
+  const label = (s) => `${s}-${String(Number(s) + 1).slice(2)}`, crits = r.method.criteria;
+  const seasonMatches = r.matches.filter((m) => String(m.season) === state.season);
+  const series = (id) => seasonMatches.map((m) => m.players.find((x) => x.id === id)).filter(Boolean).map((p) => p.overall.value ?? null);
+  const axes = crits.map((c) => { const v = sel.form_criteria[String(c.id)] ?? null; return { label: SHORT[c.id] || c.name, value: v, tip: `${c.id}. ${c.name} : ${v ?? "N/A"}${v === null ? "" : "/100"} · ${c.definition}` }; });
+  const rows = seasonMatches.map((m) => ({ m, p: m.players.find((x) => x.id === sel.id) })).filter((x) => x.p);
   const evo = rows.map(({ m, p }) => ({ label: day(m.date), value: p.overall.value ?? null,
-    tip: `${day(m.date)} · ${m.home ? "dom." : "ext."} ${m.opponent} ${m.goals_for}-${m.goals_against} · ${p.minutes} min · note ${p.overall.value ?? "N/A"} · fournisseur ${p.provider_rating ?? "N/A"}` }));
+    tip: `${day(m.date)} · ${m.home ? "dom." : "ext."} ${short(m.opponent)} ${m.goals_for}-${m.goals_against} · ${p.minutes} min · note ${p.overall.value ?? "N/A"} · fournisseur ${p.provider_rating ?? "N/A"}` }));
   return `
-  <section class="card"><h2>Joueurs</h2>
-    <div class="filters"><label>Saison <select id="season">${seasons.map((s) => `<option value="${s}" ${s === state.season ? "selected" : ""}>${label(s)}</option>`).join("")}</select></label>
-      <span class="muted">Clique sur un joueur pour voir son détail.</span></div>
-    <p class="muted small">Note de 0 à 100 : position parmi les joueurs du même poste (50 = médiane). ${tag("estimation", "Estimation")} Référence : ${Object.entries(r.method.reference_size).map(([k, v]) => `${v} ${esc(k)}s`).join(", ")}.</p>
-    <div class="scroll"><table><tr><th>Joueur</th><th>Poste</th><th class="num">Matchs</th><th class="num">Minutes</th><th class="num">Buts</th><th class="num">Passes déc.</th><th class="num">Forme (5 derniers)</th><th class="num">Saison</th><th class="num">Note fournisseur</th></tr>
-    ${players.map((p) => `<tr class="pick ${p.id === sel.id ? "sel" : ""}" data-player="${p.id}"><td>${esc(p.name)}</td><td>${esc(posName[p.position] || p.position)}</td><td class="num">${p.matches}</td><td class="num">${p.minutes}</td><td class="num">${p.goals}</td><td class="num">${p.assists}</td><td class="num">${na(p.form_overall)}</td><td class="num">${na(p.season_overall)}</td><td class="num">${na(p.form_provider_rating)}</td></tr>`).join("")}</table></div>
-  </section>
-  <section class="card" id="player-detail"><h2>${esc(sel.name)} <span class="muted small">${esc(posName[sel.position] || "")} · saison ${label(state.season)}</span></h2>
-    <div class="two">
-      <div><h3>Les 16 critères, moyenne des ${sel.form_matches} derniers matchs</h3>${radar(axes)}
-        <p class="muted small">Le trait pointillé marque 50, la médiane du poste. Un critère N/A n'est pas tracé.</p></div>
-      <div><h3>Évolution de la note globale</h3>${lineChart(evo, { max: 100, min: 0 })}
-        <h3>Détail des critères</h3>
-        <div class="scroll"><table><tr><th>Critère</th><th class="num">Valeur</th><th>Nature</th><th>Confiance</th></tr>
-        ${crits.map((c) => { const v = sel.form_criteria[String(c.id)]; return `<tr data-tip="${esc(c.definition)}"><td>${c.id}. ${esc(c.name)}</td><td class="num">${na(v)}</td><td>${esc(c.kind || "N/A")}</td><td>${esc(c.confidence || "N/A")}</td></tr>`; }).join("")}</table></div></div>
-    </div>
-    <p class="muted small">Source : ${esc(r.source)}. Critères 14 et 15 : voir l'onglet Diagnostic.</p>
-  </section>`;
+  <section class="card" style="--i:0"><div class="eyebrow">Effectif ${pill("", "Estimation")}</div>
+    <div class="row" style="justify-content:space-between"><h2>Forme des joueurs</h2>
+      <label class="sub">Saison <select id="season">${seasons.map((s) => `<option value="${s}" ${s === state.season ? "selected" : ""}>${label(s)}</option>`).join("")}</select></label></div>
+    <p class="sub">Note de 0 à 100 : position parmi les joueurs du même poste, 50 étant la médiane. Touche un joueur pour son détail.</p>
+    <div class="scroll" style="margin-top:10px"><table><tr><th>Joueur</th><th>Forme, 5 derniers</th><th>Tendance</th><th>Poste</th><th class="r">Matchs</th><th class="r">Min.</th><th class="r">Buts</th><th class="r">Passes</th><th class="r">Saison</th></tr>
+    ${players.map((p) => `<tr class="pick ${p.id === sel.id ? "sel" : ""}" data-player="${p.id}"><td style="white-space:nowrap">${esc(p.name)}</td>
+      <td style="white-space:nowrap"><span class="scorebar"><i style="width:${p.form_overall ?? 0}%;background:${tone(p.form_overall)}"></i></span><b class="num">${na(p.form_overall)}</b></td><td>${sparkline(series(p.id).slice(-12))}</td>
+      <td class="sub">${esc(POS[p.position] || p.position)}</td><td class="r">${p.matches}</td><td class="r">${p.minutes}</td><td class="r">${p.goals}</td><td class="r">${p.assists}</td><td class="r">${na(p.season_overall)}</td></tr>`).join("")}</table></div>
+    <p class="fine">Référence : ${Object.entries(r.method.reference_size).map(([k, v]) => `${v} ${esc(k)}s`).join(", ")}. Source : ${esc(r.source)}.</p></section>
+  <section class="card c6" id="player-detail" style="--i:1"><div class="eyebrow">${esc(POS[sel.position] || "")} · saison ${label(state.season)}</div>
+    <div class="row" style="justify-content:space-between"><div class="grow"><h2 style="font-size:1.7rem">${esc(sel.name)}</h2>
+      <p class="sub num">${sel.matches} matchs · ${sel.minutes} min · ${sel.goals} buts · ${sel.assists} passes déc.</p></div>
+      ${ring(sel.form_overall ?? null, { size: 108, stroke: 12, sub: "forme", color: tone(sel.form_overall), tipText: `Moyenne des ${sel.form_matches} derniers matchs. Note du fournisseur : ${sel.form_provider_rating ?? "N/A"}` })}</div>
+    <h3>Les 16 critères, moyenne des ${sel.form_matches} derniers matchs</h3>${radar(axes)}
+    <p class="fine">Le trait pointillé marque 50, la médiane du poste. Un critère N/A n'est pas tracé.</p></section>
+  <section class="card c6" style="--i:2"><div class="eyebrow">Évolution ${pill("", "Estimation")}</div><h2>Note globale, match après match</h2>
+    ${areaChart(evo, { max: 100, mid: 50, height: 200 })}
+    <h3>Détail des critères</h3>
+    ${hbars(crits.map((c) => { const v = sel.form_criteria[String(c.id)] ?? null; return { label: `${c.id}. ${SHORT[c.id] || c.name}`, sub: v === null ? "non mesuré" : `${c.kind} · confiance ${c.confidence}`,
+      value: v === null ? "N/A" : String(v), tip: `${c.name} · ${c.definition}`, parts: v === null ? [] : [{ value: v, color: tone(v) }] }; }), { max: 100, median: true })}
+    <p class="fine">Critères 14 et 15 : voir l'onglet Diagnostic. Le repère vertical marque la médiane.</p></section>`;
 }
 
+// ---------- Presse ----------
 function renderPresse(d) {
-  const all = d.events?.events || [];
-  const list = all.filter((e) => !state.confirmedOnly || e.confirmed);
-  return `<section class="card"><h2>Presse et déclarations</h2>
-    <div class="filters"><label><input type="checkbox" id="confirmed" ${state.confirmedOnly ? "checked" : ""}> Seulement les informations confirmées</label>
-      <span class="muted">${list.length} sur ${all.length} événements (30 jours)</span></div>
-    <p class="muted small">${esc(d.events?.note || "")} Les titres sur la vie privée sont écartés.</p>
+  const all = d.events?.events || [], list = all.filter((e) => !state.confirmedOnly || e.confirmed), okN = all.filter((e) => e.confirmed).length;
+  return `<section class="card" style="--i:0"><div class="eyebrow">Presse et déclarations · 30 jours</div>
+    <div class="row"><div class="rings" style="grid-template-columns:repeat(2,104px)">
+      <div>${ring(all.length ? (100 * okN) / all.length : null, { size: 96, text: String(okN), sub: "confirmés", color: "var(--green)" })}</div>
+      <div>${ring(all.length ? 100 : null, { size: 96, text: String(all.length), sub: "événements", color: "var(--gray)" })}</div></div>
+      <div class="grow"><h2>Ce qui se dit autour de l'équipe</h2><p class="sub">${esc(d.events?.note || "")} Les titres sur la vie privée sont écartés.</p>
+      <div class="filters"><label><input type="checkbox" id="confirmed" ${state.confirmedOnly ? "checked" : ""}> Seulement les informations confirmées</label></div></div></div>
     ${list.map(eventRow).join("") || `<p class="note">Aucun événement.</p>`}</section>`;
 }
 
+// ---------- Vérification ----------
 function renderVerification(d) {
   const v = d.verdicts;
-  if (!v || !v.matches.length) return `<section class="card"><h2>Vérification des pronostics</h2><p class="note">Aucun match figé n'est encore terminé. Ce tableau se remplira après chaque match.</p></section>`;
-  const s = v.summary, lab = { home_win: "victoire domicile", draw: "nul", away_win: "victoire extérieur" };
-  return `<section class="card"><h2>Vérification des pronostics</h2>
-    <div class="grid"><div class="tile"><div class="label">Matchs jugés</div><div class="value">${s.judged}</div></div>
-      <div class="tile"><div class="label">Favori du modèle gagnant</div><div class="value">${s.favorite_correct}<span class="sub"> sur ${s.judged}</span></div></div>
-      <div class="tile"><div class="label">Score de Brier moyen</div><div class="value">${na(s.mean_brier)}</div><div class="sub">0 = parfait · 0,667 = hasard</div></div></div>
-    <div class="scroll"><table><tr><th>Match</th><th>Figé le</th><th>Pronostic (dom. / nul / ext.)</th><th>Score</th><th>Favori juste</th><th>Score prévu</th></tr>
-    ${v.matches.map((m) => `<tr><td>${day(m.kickoff)} · ${m.home ? "dom." : "ext."} ${esc(m.opponent)}<br><span class="muted">${esc(m.competition)}</span></td><td>${dateTime(m.frozen_at)}</td>
-      <td>${m.predicted ? `${m.predicted.home_win} / ${m.predicted.draw} / ${m.predicted.away_win} %<br><span class="muted">favori : ${esc(lab[m.favorite])}</span>` : "N/A"}</td>
-      <td>${m.score.home}-${m.score.away}</td><td>${m.predicted ? (m.favorite_correct ? tag("ok", "Oui") : tag("no", "Non")) : "N/A"}</td><td>${m.predicted ? (m.score_in_top5 ? "dans les 5" : "hors des 5") : "N/A"}</td></tr>`).join("")}</table></div>
-    <p class="muted small">${esc(v.note)}</p></section>`;
+  if (!v || !v.matches.length) return `<section class="card" style="--i:0"><div class="eyebrow">Vérification des pronostics</div><h2>Rien à vérifier pour l'instant</h2>
+    <p class="sub">Aucun match figé n'est encore terminé. Après chaque match, le pronostic figé sera comparé ici au résultat.</p></section>`;
+  const s = v.summary, lab = { home_win: "domicile", draw: "nul", away_win: "extérieur" };
+  return `<section class="card" style="--i:0"><div class="eyebrow">Vérification des pronostics</div><h2>Les pronostics figés étaient-ils bons ?</h2>
+    <div class="rings" style="margin:18px 0">
+      <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 120, stroke: 13, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}</div>
+      <div>${ring(s.mean_brier === null ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 120, stroke: 13, text: fr(s.mean_brier, 3), sub: "Brier moyen", tipText: "0 = parfait · 0,667 = hasard" })}</div></div>
+    <div class="scroll"><table><tr><th>Match</th><th>Figé</th><th>Pronostic dom. / nul / ext.</th><th>Score</th><th>Favori</th><th>Score prévu</th></tr>
+    ${v.matches.map((m) => `<tr><td>${day(m.kickoff)} · ${m.home ? "dom." : "ext."} ${esc(short(m.opponent))}<br><span class="sub">${esc(m.competition)}</span></td><td class="sub">${dateTime(m.frozen_at)}</td>
+      <td class="num">${m.predicted ? `${fr(m.predicted.home_win)} / ${fr(m.predicted.draw)} / ${fr(m.predicted.away_win)} %<br><span class="sub">favori : ${esc(lab[m.favorite])}</span>` : "N/A"}</td>
+      <td><b class="num">${m.score.home}-${m.score.away}</b></td><td>${m.predicted ? (m.favorite_correct ? pill("ok", "Juste") : pill("no", "Faux")) : "N/A"}</td><td class="sub">${m.predicted ? (m.score_in_top5 ? "dans les 5 prévus" : "hors des 5 prévus") : "N/A"}</td></tr>`).join("")}</table></div>
+    <p class="fine">${esc(v.note)}</p></section>`;
 }
 
+// ---------- mise en page ----------
 const RENDER = { diagnostic: renderDiagnostic, matchs: renderMatchs, joueurs: renderJoueurs, presse: renderPresse, verification: renderVerification };
+let observer;
+
+function reveal() {
+  observer?.disconnect();
+  observer = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); observer.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  main.querySelectorAll(".card").forEach((c) => observer.observe(c));
+}
+
+function moveThumb() {
+  const b = $('#tabs button[aria-selected="true"]'), t = $("#thumb");
+  if (!b) return;
+  t.style.width = b.offsetWidth + "px"; t.style.transform = `translateX(${b.offsetLeft}px)`;
+}
+
+function setTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === tab)));
+  moveThumb(); render(); window.scrollTo({ top: 0 });
+}
 
 function render() {
   const d = state.data[state.slug];
-  if (!d) { main.innerHTML = `<section class="card"><p class="note">Données indisponibles.</p></section>`; return; }
+  if (!d) { main.innerHTML = `<section class="card in"><p class="note">Données indisponibles.</p></section>`; return; }
   $("#team-name").textContent = d.team.name;
   main.innerHTML = RENDER[state.tab](d);
-  bindTips(main);
+  bindTips(main); reveal();
   main.querySelectorAll("[data-player]").forEach((tr) => tr.addEventListener("click", () => {
     state.player = Number(tr.dataset.player); render(); $("#player-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }));
+  main.querySelectorAll("[data-goto]").forEach((el) => el.addEventListener("click", () => setTab(el.dataset.goto)));
   $("#season")?.addEventListener("change", (e) => { state.season = e.target.value; state.player = null; render(); });
   $("#confirmed")?.addEventListener("change", (e) => { state.confirmedOnly = e.target.checked; render(); });
 }
@@ -337,24 +449,19 @@ async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
   state.teams = index.teams;
-  const meta = index.meta || {};
-  const age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null;
-  $("#updated").innerHTML = `Dernière collecte : ${dateTime(meta.updated_at)}`
+  const meta = index.meta || {}, age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null, stale = age === null || age > 3;
+  $("#updated").innerHTML = `<i class="dot ${stale ? "stale" : ""}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
     + (age !== null && age > 3 ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
     + ((meta.errors || []).length ? ` <span class="err">· ${meta.errors.length} erreur(s) au dernier passage : ${esc(meta.errors[0])}</span>` : "");
   const select = $("#team-select");
   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
   select.hidden = state.teams.length < 2;
   select.addEventListener("change", async () => { state.slug = select.value; state.player = null; state.season = null; if (!state.data[state.slug]) await loadTeam(state.slug); render(); });
-  $("#tabs").addEventListener("click", (e) => {
-    const b = e.target.closest("button[data-tab]"); if (!b) return;
-    state.tab = b.dataset.tab;
-    document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x === b)));
-    render(); window.scrollTo({ top: 0 });
-  });
+  $("#tabs").addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (b) setTab(b.dataset.tab); });
+  window.addEventListener("resize", moveThumb);
   state.slug = state.teams[0].slug;
   await loadTeam(state.slug);
-  render();
+  moveThumb(); render();
 }
 
 start();

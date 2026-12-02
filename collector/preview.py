@@ -157,6 +157,8 @@ def model(code, home_id, away_id, comps):
         "home_clean_sheet": pct(lambda h, a: a == 0), "away_clean_sheet": pct(lambda h, a: h == 0),
         "likely_scores": [{"home": h, "away": a, "probability": round(100 * v, 1)}
                           for (h, a), v in sorted(grid.items(), key=lambda kv: -kv[1])[:5]],
+        # Grille des scores de 0-0 à 4-4 (lignes : buts à domicile, colonnes : buts à l'extérieur), en %.
+        "score_grid": [[round(100 * grid[(h, a)], 1) for a in range(5)] for h in range(5)],
     }
 
 
@@ -408,7 +410,7 @@ def preview(team, tdir, m, comps, standings, results, first):
                      "presse de l'adversaire suivie seulement pour le prochain match"},
         "model": estimate,
     }
-    key = {"model": estimate, "team": (facts["team"]["standing"], (facts["team"]["form_last5"] or {}).get("sequence")),
+    key = {"model": {k: v for k, v in estimate.items() if k != "score_grid"}, "team": (facts["team"]["standing"], (facts["team"]["form_last5"] or {}).get("sequence")),
            "opp": (facts["opponent"]["standing"], (facts["opponent"]["form_last5"] or {}).get("sequence")),
            "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in own_events + (opp_events or []))}
     narrative = narrate(old, facts, key,
