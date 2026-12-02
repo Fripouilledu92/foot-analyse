@@ -17,7 +17,7 @@ import sys
 import collect as c
 import news
 
-COMPETITIONS = ["SA", "PL", "PD", "BL1", "FL1", "DED", "PPL", "ELC", "BSA"]
+COMPETITIONS = ["SA", "PL", "PD", "BL1", "FL1", "DED", "PPL", "ELC", "BSA", "CL"]  # CL en dernier : club d'un championnat non couvert
 REF = {"SA": ("Italy", "Serie A"), "PL": ("England", "Premier League"), "PD": ("Spain", "La Liga"),
        "BL1": ("Germany", "Bundesliga"), "FL1": ("France", "Ligue 1"), "ELC": ("England", "Championship"),
        "DED": ("Netherlands", "Eredivisie"), "PPL": ("Portugal", "Primeira Liga"), "BSA": ("Brazil", "Serie A")}
@@ -92,10 +92,12 @@ def main():
     if common != fd["name"]:
         query_news += f' OR ("{common}" (football OR calcio OR fútbol OR Fußball))'
     entry = {"slug": slug, "name": fd["name"], "fd_id": fd["id"], "af_id": af[0]["id"], "news_query": query_news,
-             "competitions": [fd["competition"]], "ref_leagues": [list(REF[fd["competition"]])] if fd["competition"] in REF else []}
+             "competitions": [] if fd["competition"] == "CL" else [fd["competition"]], "ref_leagues": [list(REF[fd["competition"]])] if fd["competition"] in REF else []}
     teams.append(entry)
     c.TEAMS_FILE.write_text(json.dumps(teams, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("Équipe ajoutée :", json.dumps(entry, ensure_ascii=False))
+    if fd["competition"] == "CL":
+        print("Attention : championnat national non couvert. Suivi limité à la Ligue des champions pour le calendrier et le classement.")
     print(f"Championnat : {fd['competition']}. Elle apparaîtra sur le site après le prochain passage de la collecte.")
 
 
