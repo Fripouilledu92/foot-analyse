@@ -91,11 +91,11 @@ h3 { font-size: 0.95rem; font-weight: 600; margin: 20px 0 8px; }
 .seq { display: inline-flex; gap: 4px; vertical-align: middle; }
 .seq i { width: 22px; height: 22px; border-radius: 7px; display: grid; place-items: center; font-style: normal; font-size: 0.68rem; font-weight: 700; color: #fff; }
 .seq .V { background: var(--green); } .seq .N { background: var(--gray); } .seq .D { background: var(--red); }
-.last5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 10px; }
-.last5 div { border-radius: 14px; padding: 10px 4px 8px; text-align: center; color: #fff; }
+.last5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; margin-top: 10px; }
+.last5 div { border-radius: 12px; padding: 9px 2px 7px; text-align: center; color: #fff; min-width: 0; overflow: hidden; }
 .last5 .V { background: var(--green); } .last5 .N { background: var(--gray); } .last5 .D { background: var(--red); }
-.last5 b { display: block; font-size: 1.15rem; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
-.last5 span { display: block; font-size: 0.66rem; font-weight: 600; opacity: 0.92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.last5 b { display: block; font-size: clamp(0.85rem, 2.6vw, 1.1rem); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.last5 span { display: block; font-size: 0.6rem; padding: 0 2px; font-weight: 600; opacity: 0.92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- anneaux ---------- */
 .ring { position: relative; flex: none; }
@@ -269,3 +269,6 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 }
 @media (prefers-reduced-transparency: reduce) { .top, .tip { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; } }
 @media (prefers-contrast: more) { .card { border: 1px solid var(--text2); } .top { background: var(--card); } }
+
+.card { overflow-wrap: anywhere; }
+.c4 .big { font-size: clamp(2rem, 5vw, 2.8rem); }

@@ -332,14 +332,14 @@ function renderMatch(p, team, i) {
   const n = p.narrative;
   return `${breakingBanner(f.breaking, i)}<section class="card" style="--i:${i}">${head}
     <details class="more fold" ${i === 0 ? "open" : ""}><summary><span>${i === 0 ? "Analyse du match" : "Ouvrir l'analyse"}</span><small>${esc(peek)}</small></summary>
-    ${sec("Probabilités", probsHtml, true)}
+    ${sec("Probabilités, forme et face à face", `<h3>.</h3><h3 style="margin-top:0">Probabilités</h3>${probsHtml}
+        ${t.profile ? `<h3>Forme et motivation des deux équipes</h3>` + duel(p, team).replace(/^\s*<h3>[\s\S]*?<\/h3>/, "") : ""}
+        <h3>Face à face chiffré ${pill("fait", "Fait")}</h3>${cmp}<div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
+        ${t.profile ? history(p, team) : ""}`, true)}
     ${sec("Conclusion et analyse", narrative(n, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])
-      + (n?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${n.joueurs_cles.map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""), true)}
-    ${sec("Composition officielle", lineupBlock(p, team), Boolean(f.lineup))}
-    ${t.profile ? sec("Forme et motivation des deux équipes", duel(p, team)) : ""}
-    ${sec("Face à face chiffré", `<div style="margin-top:8px">${cmp}</div><div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>`)}
-    ${sec("Buts attendus et scores probables", indic)}
-    ${t.profile ? sec("Confrontations et adversaires communs", history(p, team)) : ""}
+      + (n?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${n.joueurs_cles.map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""))}
+    ${sec("Buts attendus et scores probables", indic || `<p class="note">N/A : pas de modèle chiffré pour ce match.</p>`)}
+    ${sec("Composition officielle", lineupBlock(p, team))}
     ${sec("Infos sur l'adversaire", fbNote + oppEvents)}
     </details></section>`;
 }

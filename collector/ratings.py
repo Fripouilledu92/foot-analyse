@@ -4,7 +4,7 @@
 Principe : pour chaque critère, on calcule un indicateur par 90 minutes, puis on
 le situe parmi toutes les prestations connues au même poste (centile, 0 à 100).
 50 = prestation médiane pour ce poste. Aucun barème inventé : la référence est
-l'ensemble des matchs stockés (équipe suivie et adversaires).
+l'ensemble des matchs de la saison en cours stockés (équipe suivie, adversaires, autres matchs des mêmes compétitions).
 
 Trois natures de valeur :
   fait        donnée publiée telle quelle (possession, note du fournisseur)
@@ -228,8 +228,15 @@ def rate(s, possession, reference):
 
 
 def load_matches(team_dir):
-    files = sorted((team_dir / "match_stats").glob("*.json")) + sorted((team_dir / "history").glob("*/*.json"))
-    matches = [m for m in (c.read(f, None) for f in files) if m and m.get("players")]
+    """Matchs de la SAISON EN COURS uniquement : ceux de l'équipe, plus les autres matchs des mêmes
+    compétitions (dossier _reference), qui servent de base de comparaison par poste."""
+    season = c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1
+    files = sorted((team_dir / "match_stats").glob("*.json")) + sorted((c.DATA / "_reference").glob("*.json"))
+    seen, matches = set(), []
+    for m in (c.read(f, None) for f in files):
+        if m and m.get("players") and m["league"].get("season") == season and m["fixture"]["id"] not in seen:
+            seen.add(m["fixture"]["id"])
+            matches.append(m)
     return sorted(matches, key=lambda m: m["fixture"]["date"])
 
 
@@ -254,6 +261,8 @@ def build(team, team_dir):
     out_matches, by_player = [], {}
     for m in matches:
         tid = team["af_id"]
+        if tid not in (m["teams"]["home"]["id"], m["teams"]["away"]["id"]):
+            continue  # match de référence : il nourrit la comparaison, pas la fiche de l'équipe
         home = m["teams"]["home"]["id"] == tid
         possession = team_stat(m, tid, "Ball Possession")
         season = m["league"]["season"]

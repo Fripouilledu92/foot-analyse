@@ -29,6 +29,7 @@ PAUSE = 6.5  # secondes entre deux appels : les deux services limitent à 10 par
 FINISHED = {"FT", "AET", "PEN"}  # match terminé
 DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien à capturer
 MATCH_LENGTH = timedelta(minutes=105)
+REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
 LINEUP_BEFORE = timedelta(minutes=80)
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
 REFRESH_DAY = timedelta(hours=12)
@@ -208,6 +209,10 @@ def collect_api_football(teams):
 
     # 1. Liste des matchs du jour, une fois par date (deux fois pour aujourd'hui et demain).
     days = read(DATA / "_state" / "af_days.json", {})
+    if days.get("_v") != 2:  # changement de format : on relit les listes du jour
+        days = {"_v": 2}
+    pool = read(DATA / "_state" / "pool.json", {})
+    ref_leagues = {tuple(x) for t in teams for x in t.get("ref_leagues", [])}
     index = {t["slug"]: read(DATA / t["slug"] / "af_fixtures.json", {}) for t in by_af.values()}
     for d in window:
         seen = days.get(d)
@@ -222,13 +227,17 @@ def collect_api_football(teams):
             continue
         days[d] = iso(NOW)
         for f in fixtures:
+            if (f["league"]["country"], f["league"]["name"]) in ref_leagues:  # base de comparaison de la saison
+                px = pool.setdefault(str(f["fixture"]["id"]), {"tries": 0})
+                px.update({"utc_date": iso(parse(f["fixture"]["date"]).astimezone(timezone.utc)),
+                           "status": f["fixture"]["status"]["short"], "league": f["league"]["name"]})
             for side in ("home", "away"):
                 t = by_af.get(f["teams"][side]["id"])
                 if t:
                     upsert(index[t["slug"]], f)
     if not any(e.startswith("liste") for e in errors):
         days["_teams"] = sorted(by_af)
-    for d in [k for k in days if k != "_teams" and k < window[0]]:
+    for d in [k for k in days if k[:1] != "_" and k < window[0]]:
         del days[d]
     write(DATA / "_state" / "af_days.json", days)
 
@@ -287,6 +296,45 @@ def collect_api_football(teams):
             fx["has_player_stats"] = bool(f.get("players"))
             fx["final"] = NOW >= kickoff + FINAL_AFTER
         write(DATA / t["slug"] / "af_fixtures.json", idx)
+    collect_reference(pool, window, {fid for idx in index.values() for fid in idx})
+
+
+def collect_reference(pool, window, tracked):
+    """Capture les autres matchs terminés des mêmes compétitions, pour comparer les joueurs
+    à ceux de la saison en cours. Limité à quelques matchs par passage pour ménager le quota."""
+    done = 0
+    for fid, px in sorted(pool.items(), key=lambda kv: kv[1]["utc_date"]):
+        if px.get("captured") or px.get("dropped") or fid in tracked:
+            continue
+        if px["utc_date"][:10] not in window or px["status"] in DEAD or px["tries"] >= 4:
+            px["dropped"] = px["utc_date"][:10] < window[0] or px["status"] in DEAD or px["tries"] >= 4
+            continue
+        if NOW < parse(px["utc_date"]) + timedelta(minutes=150) or done >= REF_PER_RUN:
+            continue
+        done += 1
+        px["tries"] += 1
+        try:
+            resp = af_get("/fixtures", id=fid)
+        except RuntimeError as e:
+            errors.append(f"référence {fid} : {e}")
+            break
+        f = resp[0] if resp else None
+        if not f or f["fixture"]["status"]["short"] not in FINISHED or not f.get("players"):
+            continue
+        write(DATA / "_reference" / f"{fid}.json", {
+            "source": "api-football.com", "captured_at": iso(NOW),
+            "fixture": {"id": f["fixture"]["id"], "date": f["fixture"]["date"]},
+            "league": {k: f["league"].get(k) for k in ("name", "country", "season", "round")},
+            "teams": {s: {"id": f["teams"][s]["id"], "name": f["teams"][s]["name"]} for s in ("home", "away")},
+            "goals": f["goals"],
+            "statistics": [{"team": {"id": t["team"]["id"]}, "statistics": t["statistics"]} for t in f.get("statistics", [])],
+            "players": [{"team": {"id": t["team"]["id"], "name": t["team"]["name"]},
+                         "players": [{"player": {"id": p["player"]["id"], "name": p["player"]["name"]},
+                                      "statistics": p["statistics"][:1]} for p in t["players"]]} for t in f["players"]]})
+        px["captured"] = True
+    for fid in [k for k, px in pool.items() if px["utc_date"][:10] < window[0]]:
+        del pool[fid]
+    write(DATA / "_state" / "pool.json", pool)
 
 
 def upsert(idx, f):

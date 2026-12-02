@@ -228,12 +228,12 @@ def save(path, content):
 # ---------- diagnostic de l'équipe ----------
 
 def coach_name(tdir, af_id):
-    files = sorted((tdir / "match_stats").glob("*.json")) or sorted((tdir / "history").glob("*/*.json"))
-    for f in reversed(files):
+    """Entraîneur actuel : d'abord la dernière feuille de match de la saison, sinon l'effectif officiel."""
+    for f in reversed(sorted((tdir / "match_stats").glob("*.json"))):
         for lu in c.read(f, {}).get("lineups", []):
             if lu["team"]["id"] == af_id and (lu.get("coach") or {}).get("name"):
-                return lu["coach"]["name"], "match_stats" in str(f)
-    return None, False
+                return lu["coach"]["name"], True
+    return c.read(tdir / "squad.json", {}).get("coach"), False
 
 
 def coach_motivation(events_all, coach):
@@ -294,8 +294,7 @@ def diagnose(team, tdir, comps, standings, results, next_match=None):
         "internal_issues": [brief(e) for e in strong if e["category"] in ("discipline", "vie_du_groupe")],
         "contracts": [brief(e) for e in strong if e["category"] == "contrat_transfert"],
         "staff": {"coach": coach,
-                  "coach_source": None if not coach else ("dernier match capturé" if coach_current else
-                                                          "historique 2024-25, à confirmer au prochain match"),
+                  "coach_source": None if not coach else ("dernière feuille de match" if coach_current else "effectif officiel"),
                   "criterion_14_coach_motivation": coach_motivation(events_all, coach),
                   "criterion_15_assistant_motivation": {
                       "value": None, "reason": "aucune déclaration publique de l'adjoint dans la presse suivie"}},
