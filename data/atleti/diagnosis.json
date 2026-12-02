@@ -3,20 +3,6 @@
   "absences": [
    {
     "categorie": "blessure",
-    "cle": "absence-cristian-romero",
-    "confirme": false,
-    "date": "2026-12-02",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "fort",
-    "nb_sources": 1,
-    "personnes": [
-     "Cristián Romero"
-    ],
-    "resume": "Les raisons pour lesquelles Cristián Romero ne joue pas aujourd'hui avec l'Atlético de Madrid contre Barcelone.",
-    "ton": "negatif"
-   },
-   {
-    "categorie": "blessure",
     "cle": "arrivee-barcelone-avant-match",
     "confirme": false,
     "date": "2026-12-02",
@@ -50,8 +36,10 @@
     "date": "2026-12-02",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "fort",
-    "nb_sources": 5,
+    "nb_sources": 7,
     "personnes": [
+     "Cristian Romero",
+     "Diego Simeone",
      "Pablo Barrios"
     ],
     "resume": "Pablo Barrios, the new addition: Atleti's squad for Camp Nou.",
@@ -71,6 +59,48 @@
    }
   ],
   "announcements": [
+   {
+    "categorie": "contrat_transfert",
+    "cle": "recherche-lateral-mercato-hiver",
+    "confirme": false,
+    "date": "2026-12-02",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 5,
+    "personnes": [
+     "Lisandro Martínez"
+    ],
+    "pourquoi": "Le recrutement d'un latéral en hiver peut modifier les options tactiques et l'équilibre de l'équipe.",
+    "resume": "L'Atlético de Madrid cible un latéral : \"Il y a une très bonne entente pour qu'il arrive en hiver\".",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXZLLWgzMzN3dWpnRXRSMmlUUklDS3ZMR003M20zQ2lCdFdqOWE0cVFyZlowbmpCdjJzaUc0TXhfZjZ0b3NCOXdDcDJtR3MzeUU3eDZmNDh4Qlp1WHhmNVVwYWpyNUQ3YmpjdkxMX1lUUFVQa243UUpyZmR2blNzYlhoeFJTM2tkQzhzVW1vVllURHFEOGszdmx5bHRqeFpoOE5yMU5fNnNOeHU2dnRiaWZ30gGyAUFVX3lxTE81dkstaDMzM3d1amdFdFIyaVRSSUNLdkxHTTczbTNDaUJ0V2o5YTRxUXJmWjBuakJ2MnNpRzRNeF9mNnRvc0I5d0NwMm1HczN5RTd4NmY0OHhCWnVYeGY1VXBhanI1RDdiamN2TExfWVRQVVBrbjdRSnJmZHZuU3NiWGh4UlMza2RDOHNVbW9WWVREcUQ4azN2bHlsdGp4Wmg4TnIxTl82c054dTZ2dGJpZnc?oc=5",
+      "media": "MARCA",
+      "published_at": "2026-12-02T12:09:16Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSUhIMTB2QmNJYkx6X1l6TGRlRTRJa0FUOWNiRm1RZDd5cFNHTGlTZWNvN0F3UzVtVHEzbFFiUUoxd3ZUZzBtMkcxMzRIMXJVRDlmRDdDWDEtdVZSMjNXdzBNSVVPb05BYnU4TTQwU3oxTEZ0dm8tR2ZuckM0QmxkMUdDQzBIRXRLVlhqc2VoS1dxYzNHTy0yNTdNLTE0NElGdlo3Vm9LbGhDUFgyOW50Znlydw?oc=5",
+      "media": "OLBG",
+      "published_at": "2026-12-01T12:22:43Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWxoRHQ1UmpwSXBPejRXaEtIeXBkTjljWEljQTBRaVYtQVhSa3B3MmxfbkFJN3ZVZEJONkhpXzV0SjVCUTY0YWEzYkUyTWY3ZGFxcDA3RlU1a0hEeVN4dW9XMnBGVmN3dGZWNkhka2xvdVRTTmdrZkV4T1d2aFdTRHNpbHZPUGJpM2RTTHY0OTItdGpnbFRmN2RIbnlzX3M1NjI4alF5N1RVOTMxalh0S3REZngxMFdqTnMtVGhBY0JNcHhfRHM3R1c4WGVraG8?oc=5",
+      "media": "El Desmarque",
+      "published_at": "2026-12-02T09:00:30Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTTd4b1hhTldSMzhXbm1FZUJINmFjenRqdU5iWkZyWVpCd0paYkUwZHlqZXM4cXVxMjcxWVZSWFBpekJuc0FQLUhNMmI5Mk50ZnBlVGxuQnBNOUZDNkdVdkRRVzRRMEMzeHZPZkJZVldfcF9PMHVGMnZqaUFZb2NCUjBpODNIWUppZWhFZWpZQkpqQThPRGo4YzNxRl9QekJsY3VkTDN0cUZoNzNZODVsdXFkLThoNXlDbl9ROFNlQ09nbndkTTFlUXAtaFA2Z9IB4gFBVV95cUxPMlh5YW5IVTVmbk8wTUdRel81cUdNYkc4MXZZd1Y2enVhNy1NMTNTNjlFdHE3aktmQ3JlNHBTNGpYWUFYM3JUU2NHcmUwX3VzMzh6Ym92TnRZYVZfck1KUmZLS1BBYzNWNDdaWlUxcE92LWlpYjJTYXVvdElRQlUtSl80WWNmQmNJX0xZNl85N3hzTzdYdm5VUEstQ29ZVi1mVmRTSGVhRnRKTXpfcWtXYlNYN0NwRGVhN2RfVVRSZTFmeUtsMFY0b2pRNmVmY3Q0N28yRnV5cXZpME5QeHdlb3ln?oc=5",
+      "media": "La Razón",
+      "published_at": "2026-12-02T12:30:18Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "positif"
+   },
    {
     "categorie": "avant_match",
     "cle": "compositions-barcelona-atletico-de-madrid",
@@ -121,12 +151,13 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 53,
+    "nb_sources": 64,
     "personnes": [
      "Diego Simeone",
      "Hansi Flick",
-     "Julian Alvarez",
+     "Julián Álvarez",
      "Lamine Yamal",
+     "Raphinha",
      "Robin Le Normand"
     ],
     "pourquoi": "Il s'agit d'un match de championnat important contre un concurrent direct.",
@@ -212,7 +243,7 @@
     "impact": "moyen",
     "nb_sources": 4,
     "personnes": [
-     "Julian Alvarez"
+     "Julián Álvarez"
     ],
     "pourquoi": "L'intérêt de grands clubs pour un joueur majeur peut perturber la stabilité de l'effectif.",
     "resume": "Le PSG consulte l'Atlético de Madrid pour Julian Alvarez au milieu d'une crise de blessures ; Arsenal reste attentif.",
@@ -357,20 +388,27 @@
     "ton": "neutre"
    },
    {
-    "categorie": "blessure",
+    "categorie": "avant_match",
     "cle": "absence-cristian-romero",
     "confirme": false,
     "date": "2026-12-02",
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "fort",
-    "nb_sources": 1,
+    "nb_sources": 2,
     "personnes": [
-     "Cristián Romero"
+     "Cristián Romero",
+     "Diego Simeone"
     ],
-    "pourquoi": "L'absence d'un joueur cadre affaiblit l'équipe pour une rencontre importante.",
-    "resume": "Les raisons pour lesquelles Cristián Romero ne joue pas aujourd'hui avec l'Atlético de Madrid contre Barcelone.",
+    "pourquoi": "L'état de santé et la disponibilité d'un joueur important influencent directement la composition de l'équipe.",
+    "resume": "Simeone révèle le statut de Cuti Romero et l'approche de l'Atlético à Barcelone.",
     "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVmRxTWo1Nm5pWUl5NlhDRzEtVGZjeXFrSkxzak1xTHRkaDF2LVlyZUNjR1pTVXVwUmtVcXJEWjJLbnBVY0FLRGFPMVktQWJ1Z1lQcDdWVkhDRzRUdjVEcnRUdG5LSC1HYUMzT3U1NXNxTUFaOWpVUHJPbzd1a3VTWDZKSy1WbkFxMjFoY1NQNGpFelQxLTl1QlBzYVFqY1BhQUZSdHRlZmR1UTR2cEpMMUVXeFhSbDlHQ2NHV1I3LUdtcHpWQkltVVVURXE0TWVOUGY0OU5SeU0teGR2SDhuUVpfVWFUWHZC?oc=5",
+      "media": "Into the Calderon",
+      "published_at": "2026-12-01T12:33:22Z",
+      "reliability": "non classé"
+     },
      {
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tM1ZEZFZBbmJpcElqY1l0Yl9taFd1TUdoZ1ZKaUE1WjkwMVE3VnYyQkk4MFJRdzJKZWxNWWc4TG4wRUljSDVibW1RVzZIbEtuSkRJ?oc=5",
       "media": "شبكة تواصل الإخبارية",
@@ -378,7 +416,7 @@
       "reliability": "non classé"
      }
     ],
-    "ton": "negatif"
+    "ton": "neutre"
    },
    {
     "categorie": "blessure",
@@ -410,13 +448,13 @@
       "reliability": "non classé"
      },
      {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11YVk5UU14VnRZZHpCMnUyMnVWeVZsYnA4MGVJR2djZmdoWkl0SEh3ZWtfMjctSVZKUzI5SFZmWjNVLXAxVkl1VFdUZ0h6UUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEQ2Q5ejFCQ2ZWTGxQNC10N29iaGJ0VFRrM05MYzRRR0V3VnIxWDdNSklGVE9JaVA3YjJjS21vZmhrbEs0VHVDZlhPd29mdFU?oc=5",
       "media": "懂球帝",
       "published_at": "2026-12-01T19:48:00Z",
       "reliability": "non classé"
      },
      {
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBEQ2Q5ejFCQ2ZWTGxQNC10N29iaGJ0VFRrM05MYzRRR0V3VnIxWDdNSklGVE9JaVA3YjJjS21vZmhrbEs0VHVDZlhPd29mdFU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11YVk5UU14VnRZZHpCMnUyMnVWeVZsYnA4MGVJR2djZmdoWkl0SEh3ZWtfMjctSVZKUzI5SFZmWjNVLXAxVkl1VFdUZ0h6UUE?oc=5",
       "media": "懂球帝",
       "published_at": "2026-12-01T19:48:00Z",
       "reliability": "non classé"
@@ -465,40 +503,6 @@
     "ton": "positif"
    },
    {
-    "categorie": "contrat_transfert",
-    "cle": "recherche-lateral-mercato-hiver",
-    "confirme": false,
-    "date": "2026-12-02",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "moyenne (un seul média reconnu)",
-    "impact": "moyen",
-    "nb_sources": 3,
-    "personnes": [],
-    "pourquoi": "Le recrutement d'un latéral en hiver peut modifier les options tactiques et l'équilibre de l'équipe.",
-    "resume": "L'Atlético de Madrid cible un latéral : \"Il y a une très bonne entente pour qu'il arrive en hiver\".",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXZLLWgzMzN3dWpnRXRSMmlUUklDS3ZMR003M20zQ2lCdFdqOWE0cVFyZlowbmpCdjJzaUc0TXhfZjZ0b3NCOXdDcDJtR3MzeUU3eDZmNDh4Qlp1WHhmNVVwYWpyNUQ3YmpjdkxMX1lUUFVQa243UUpyZmR2blNzYlhoeFJTM2tkQzhzVW1vVllURHFEOGszdmx5bHRqeFpoOE5yMU5fNnNOeHU2dnRiaWZ30gGyAUFVX3lxTE81dkstaDMzM3d1amdFdFIyaVRSSUNLdkxHTTczbTNDaUJ0V2o5YTRxUXJmWjBuakJ2MnNpRzRNeF9mNnRvc0I5d0NwMm1HczN5RTd4NmY0OHhCWnVYeGY1VXBhanI1RDdiamN2TExfWVRQVVBrbjdRSnJmZHZuU3NiWGh4UlMza2RDOHNVbW9WWVREcUQ4azN2bHlsdGp4Wmg4TnIxTl82c054dTZ2dGJpZnc?oc=5",
-      "media": "MARCA",
-      "published_at": "2026-12-02T12:09:16Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWxoRHQ1UmpwSXBPejRXaEtIeXBkTjljWEljQTBRaVYtQVhSa3B3MmxfbkFJN3ZVZEJONkhpXzV0SjVCUTY0YWEzYkUyTWY3ZGFxcDA3RlU1a0hEeVN4dW9XMnBGVmN3dGZWNkhka2xvdVRTTmdrZkV4T1d2aFdTRHNpbHZPUGJpM2RTTHY0OTItdGpnbFRmN2RIbnlzX3M1NjI4alF5N1RVOTMxalh0S3REZngxMFdqTnMtVGhBY0JNcHhfRHM3R1c4WGVraG8?oc=5",
-      "media": "El Desmarque",
-      "published_at": "2026-12-02T09:00:30Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTTd4b1hhTldSMzhXbm1FZUJINmFjenRqdU5iWkZyWVpCd0paYkUwZHlqZXM4cXVxMjcxWVZSWFBpekJuc0FQLUhNMmI5Mk50ZnBlVGxuQnBNOUZDNkdVdkRRVzRRMEMzeHZPZkJZVldfcF9PMHVGMnZqaUFZb2NCUjBpODNIWUppZWhFZWpZQkpqQThPRGo4YzNxRl9QekJsY3VkTDN0cUZoNzNZODVsdXFkLThoNXlDbl9ROFNlQ09nbndkTTFlUXAtaFA2Z9IB4gFBVV95cUxPMlh5YW5IVTVmbk8wTUdRel81cUdNYkc4MXZZd1Y2enVhNy1NMTNTNjlFdHE3aktmQ3JlNHBTNGpYWUFYM3JUU2NHcmUwX3VzMzh6Ym92TnRZYVZfck1KUmZLS1BBYzNWNDdaWlUxcE92LWlpYjJTYXVvdElRQlUtSl80WWNmQmNJX0xZNl85N3hzTzdYdm5VUEstQ29ZVi1mVmRTSGVhRnRKTXpfcWtXYlNYN0NwRGVhN2RfVVRSZTFmeUtsMFY0b2pRNmVmY3Q0N28yRnV5cXZpME5QeHdlb3ln?oc=5",
-      "media": "La Razón",
-      "published_at": "2026-12-02T12:30:18Z",
-      "reliability": "non classé"
-     }
-    ],
-    "ton": "positif"
-   },
-   {
     "categorie": "blessure",
     "cle": "pablo-barrios-retour-groupe-camp-nou",
     "confirme": false,
@@ -506,13 +510,27 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "fort",
-    "nb_sources": 5,
+    "nb_sources": 7,
     "personnes": [
+     "Cristian Romero",
+     "Diego Simeone",
      "Pablo Barrios"
     ],
     "pourquoi": "Le retour d'un joueur dans le groupe peut modifier les options tactiques et renforcer l'équipe pour le match.",
     "resume": "Pablo Barrios, the new addition: Atleti's squad for Camp Nou.",
     "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGRvUlJ4cGEySzVkNEtDeTAtYjJwMU80bjVHWXg3WGVWbGh0RDQ4S3NsbEp2WkhsTUJzTVp5ZDFvZnVITVlRUWRic2hTbnV2OTUxX2xNTzlWQktKVlFidk9XV3FJNXd3OG9peHZCSzlfY1dJN0xRMWx4OUFvTlR6RXBFSUVOS05IUjBHYmhMNHlHOFpxOU9OT2F2MUIxX1dpclpEUGltVkI3N2dfRnlXRVh2cUpWUDBuNG5XQjFfMFlDdldVNU1qYVVaM3RCMjA?oc=5",
+      "media": "Comuniate",
+      "published_at": "2026-12-01T12:30:07Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSE92dWl3akxSZ2hoUGF5aFI2a09VaUFBczYtdUNJTTVXaGw5Q2QzbE9feXpaS0NtTUthcjhJTUI4eEdGbHJSVGZJM3FQcFJjdkNoMjg3Zmd5RWhoOTliQWI1QXlFNEJ3MDBHb0JCNzJ1d1puY3ZFQXhvMy14aVJqeGs2ZnhOSTk5eExKX09QSVh2aGhubzVjX2tDYnlCbk5JSXhfbmYyMkNpMHdBVXpfTmhDbUNpWEdiODNaSElFWDFBTk40R2J2cE56ZVkxdw?oc=5",
+      "media": "Mais Que Um Jogo",
+      "published_at": "2026-12-01T16:23:00Z",
+      "reliability": "non classé"
+     },
      {
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnA1OXdtd2R0YUhyZVNJLVQ3Z0M2U0JpU2RTSmozeTN6WkswWnBKbHZTcHlrSU9SUDlqYjY0bDRKYkpOdEJScmFOYlZfWlZjMkZlWWRDbDZnT1ZldDhJQnhwWE1uN2d0WHFVWmF4VnF3V0FhN2ZIVGM2TnpOd0dfcG8xSlk2U3ZVTHB5WmM4bGlKVzJJVUE?oc=5",
       "media": "Yahoo",
@@ -523,18 +541,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3hEb241cGdsd1VKSkpnOE5WRHZoNU9qb0tOMnQzbWF0SkhLdGtGbEpHd1E4aFo3RUlacENUd1lGUzVmMjkybjNvTkpsWlpxOHJ5UXB3Vkh1bUswemt2cjR4amZBLVVIQnM3RHUwUUlZdnR0MVRpd0gzNDhMRmI0YmxyZlZkc25rVS1wRE4xa2dVWG0xVzZB?oc=5",
       "media": "Yahoo Sports",
       "published_at": "2026-12-02T10:52:00Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXhsakFXUm1sOGtleFhJekFfZkVkWmJYeU9Ca2NjV3ZRLUlTbG9BcVlBUzhFMkVHM2JTOVl4bmlRMzVJbzVzRW1OYThXRGlMd2RvcEdqbDRETzh3NE56N3BVaEJhZkJ6b1MtZ0ppRm1hRlpuVUlhRmxOeUxoN0NHQmwyQnN1RjM4QzlVVlFUT2w4MWhUZFpLejg4OW5PaVE?oc=5",
-      "media": "OneFootball",
-      "published_at": "2026-12-02T10:55:41Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWDFqcFdLSlIyOFNsUEllNUxZN2N6T1huTmdWek94YnppSTZ1Zl9vWlJGRWttSUVhQ3UzM21VR3otcVo5UVFHSGVnRmxkeEJqbXJGNXQzU0VlNFNXbExTZ19uWno5TnJKNEU3SlJJWVFGbXlFbXpDSG5oUllXd25mSkxTWTdzSnFWYlBEQWJ1NTVFLWE0b0pGOGxfSWNKWGQwenpjWVk1U0E?oc=5",
-      "media": "OneFootball",
-      "published_at": "2026-12-02T10:59:19Z",
       "reliability": "non classé"
      }
     ],
@@ -548,13 +554,20 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 1,
+    "nb_sources": 2,
     "personnes": [
-     "Amad Diallo"
+     "Amad Diallo",
+     "Kang In Lee"
     ],
-    "pourquoi": "Une rumeur de transfert peut influencer l'effectif futur du club.",
-    "resume": "Amad Diallo à l'Atlético de Madrid : les conseils de deux anciens Éléphants.",
+    "pourquoi": "L'intérêt pour un joueur peut potentiellement mener à des mouvements sur le marché des transferts.",
+    "resume": "Kang-in Lee séduit l'Atlético de Madrid.",
     "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1JESUxSbjBPTThxQy1mTGVMZXc1U0JzVGlJMkJnWk4zYWNZTkt1NkVfeUNPWlNCcl9fYlYxQlQ0OGx6NTNERFk4a2VkR3hPTnBjZnl5N191WGZLMHE1cnJ5WFlFZWVJS1pMUFdwVWpsWVBqR0JuQTgzY3JZcDJsazVoQVo4T2kyT3pDZGZSMVFnTl9mdEs0d1BBT0JlV3owT1lPTmMzNnpUWXhNU2Z6Yk9STDlQU1R1NGVod1Vaa285eVV5cWfSAcsBQVVfeXFMTmJsSS1GOVZMZ3FVQXNaSDdzRnhKRkREV19sZXp0OEpldmt4UDcxdWhjRG1Dc09jcHRWOEJfSDRJMVZSX1o3eVNqempBYXRvU3FFREQwQjFmcWZ4NlN6bExjMkYwbnlvMUppVkRsRmRhRFZLZUhDUF9wQmY5aUdsWUtVOF9IREc3d3lCZVdnM3lHYy1ua3UwLU5qb3hMMkpaVGlBZE9vNG1iTXNBQ3NZZ3BDWXE2UmhIS0pqX1FiME8tSzdZM0dEakFUUTg?oc=5",
+      "media": "Superdeporte",
+      "published_at": "2026-12-01T12:30:15Z",
+      "reliability": "non classé"
+     },
      {
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZC1YUVlqT0pVM21xaGdtRFVOSjEtMWNDWkdVQVVTNFBxdW9jTl83d1Zna2FFNURvWW1iRHgzc0J0Z1FzTG9IendmYkotR1RVeGhiTGs5c0RJdlBYdWtvN3ZxZjAtMDloS2ZoZnNBbW1NQXRDd01QUEhmQlp4YkstVm1mTVViVWVfWEJRb1U0cEFmblZlQTFFMURrQnM?oc=5",
       "media": "AfricaFoot",
@@ -562,7 +575,7 @@
       "reliability": "non classé"
      }
     ],
-    "ton": "neutre"
+    "ton": "positif"
    },
    {
     "categorie": "avant_match",
@@ -903,55 +916,22 @@
     "ton": "positif"
    }
   ],
-  "breaking": [
-   {
-    "confirmed": false,
-    "detail": "Pablo Barrios, the new addition: Atleti's squad for Camp Nou.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "pablo-barrios-retour-groupe-camp-nou",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRnA1OXdtd2R0YUhyZVNJLVQ3Z0M2U0JpU2RTSmozeTN6WkswWnBKbHZTcHlrSU9SUDlqYjY0bDRKYkpOdEJScmFOYlZfWlZjMkZlWWRDbDZnT1ZldDhJQnhwWE1uN2d0WHFVWmF4VnF3V0FhN2ZIVGM2TnpOd0dfcG8xSlk2U3ZVTHB5WmM4bGlKVzJJVUE?oc=5",
-      "media": "Yahoo",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM3hEb241cGdsd1VKSkpnOE5WRHZoNU9qb0tOMnQzbWF0SkhLdGtGbEpHd1E4aFo3RUlacENUd1lGUzVmMjkybjNvTkpsWlpxOHJ5UXB3Vkh1bUswemt2cjR4amZBLVVIQnM3RHUwUUlZdnR0MVRpd0gzNDhMRmI0YmxyZlZkc25rVS1wRE4xa2dVWG0xVzZB?oc=5",
-      "media": "Yahoo Sports",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXhsakFXUm1sOGtleFhJekFfZkVkWmJYeU9Ca2NjV3ZRLUlTbG9BcVlBUzhFMkVHM2JTOVl4bmlRMzVJbzVzRW1OYThXRGlMd2RvcEdqbDRETzh3NE56N3BVaEJhZkJ6b1MtZ0ppRm1hRlpuVUlhRmxOeUxoN0NHQmwyQnN1RjM4QzlVVlFUT2w4MWhUZFpLejg4OW5PaVE?oc=5",
-      "media": "OneFootball",
-      "reliability": "non classé"
-     }
-    ],
-    "team": "Club Atlético de Madrid",
-    "time": "2026-12-02T10:51:00Z",
-    "title": "Blessure, forfait ou retour"
-   },
-   {
-    "confirmed": false,
-    "detail": "Les raisons pour lesquelles Cristián Romero ne joue pas aujourd'hui avec l'Atlético de Madrid contre Barcelone.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "absence-cristian-romero",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tM1ZEZFZBbmJpcElqY1l0Yl9taFd1TUdoZ1ZKaUE1WjkwMVE3VnYyQkk4MFJRdzJKZWxNWWc4TG4wRUljSDVibW1RVzZIbEtuSkRJ?oc=5",
-      "media": "شبكة تواصل الإخبارية",
-      "reliability": "non classé"
-     }
-    ],
-    "team": "Club Atlético de Madrid",
-    "time": "2026-12-02T17:08:05Z",
-    "title": "Blessure, forfait ou retour"
-   }
-  ],
+  "breaking": [],
   "contracts": [
+   {
+    "categorie": "contrat_transfert",
+    "cle": "recherche-lateral-mercato-hiver",
+    "confirme": false,
+    "date": "2026-12-02",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 5,
+    "personnes": [
+     "Lisandro Martínez"
+    ],
+    "resume": "L'Atlético de Madrid cible un latéral : \"Il y a une très bonne entente pour qu'il arrive en hiver\".",
+    "ton": "positif"
+   },
    {
     "categorie": "contrat_transfert",
     "cle": "psg-consulte-atletico-julian-alvarez",
@@ -961,7 +941,7 @@
     "impact": "moyen",
     "nb_sources": 4,
     "personnes": [
-     "Julian Alvarez"
+     "Julián Álvarez"
     ],
     "resume": "Le PSG consulte l'Atlético de Madrid pour Julian Alvarez au milieu d'une crise de blessures ; Arsenal reste attentif.",
     "ton": "neutre"
@@ -1014,29 +994,18 @@
    },
    {
     "categorie": "contrat_transfert",
-    "cle": "recherche-lateral-mercato-hiver",
-    "confirme": false,
-    "date": "2026-12-02",
-    "fiabilite": "moyenne (un seul média reconnu)",
-    "impact": "moyen",
-    "nb_sources": 3,
-    "personnes": [],
-    "resume": "L'Atlético de Madrid cible un latéral : \"Il y a une très bonne entente pour qu'il arrive en hiver\".",
-    "ton": "positif"
-   },
-   {
-    "categorie": "contrat_transfert",
     "cle": "piste-amad-diallo-atletico",
     "confirme": false,
     "date": "2026-12-02",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 1,
+    "nb_sources": 2,
     "personnes": [
-     "Amad Diallo"
+     "Amad Diallo",
+     "Kang In Lee"
     ],
-    "resume": "Amad Diallo à l'Atlético de Madrid : les conseils de deux anciens Éléphants.",
-    "ton": "neutre"
+    "resume": "Kang-in Lee séduit l'Atlético de Madrid.",
+    "ton": "positif"
    },
    {
     "categorie": "contrat_transfert",
@@ -1329,7 +1298,7 @@
     "ton": "negatif"
    }
   ],
-  "minor_announcements": 10,
+  "minor_announcements": 11,
   "motivation_next": {
    "competition": "Primera Division",
    "components": [
@@ -1657,18 +1626,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "L'Atlético de Madrid réalise une solide saison en championnat tout en cherchant à progresser sur la scène européenne. La rencontre à venir contre le FC Barcelona constitue un test important pour la suite de la compétition.",
+  "conclusion_fr": "L'Atlético de Madrid aborde ce prochain match avec une série positive de victoires. Les estimations indiquent un niveau de performance global stable en championnat. La rencontre face au FC Barcelona servira de test majeur pour évaluer les ambitions du club.",
   "confiance": "moyen",
-  "contexte_fr": "Le prochain match oppose l'Atlético de Madrid au FC Barcelona en Primera Division à l'extérieur. Le modèle estime la motivation à 62 sur la base d'un enjeu de 5 points d'écart avec le leader. Des discussions de transfert sont en cours, notamment avec la Fiorentina pour Dodò.",
-  "facts_hash": "40b9af50bc14",
-  "forme_fr": "L'Atlético de Madrid totalise 34 points en 14 matchs de Primera Division et occupe la 2e place du classement. Sur les 5 derniers matchs toutes compétitions confondues, l'équipe affiche 3 victoires et 2 défaites. La dynamique récente montre une moyenne de 1,8 point par match.",
-  "generated_at": "2026-12-02T17:45:39Z",
+  "contexte_fr": "L'Atlético de Madrid se prépare à affronter le FC Barcelona en Primera Division dans le cadre d'un choc important. Le modèle statistique estime la motivation de l'équipe à 62 sur la base de ses derniers résultats. Plusieurs rumeurs de transferts et de mouvements d'effectif circulent autour du club pour le mercato d'hiver.",
+  "facts_hash": "1ebcadee1d4f",
+  "forme_fr": "Le Club Atlético de Madrid affiche une dynamique récente correcte avec trois victoires consécutives toutes compétitions confondues. L'équipe totalise 9 points sur 15 possibles sur ses cinq derniers matchs. Son bilan global de la saison en Primera Division est solide avec 11 victoires en 14 rencontres.",
+  "generated_at": "2026-12-02T19:48:17Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "La défense récente concède 1,2 but par match sur les 5 dernières rencontres, ce qui est supérieur à la moyenne globale de la saison. En Ligue des champions, l'équipe se trouve à la 18e place avec 7 points en 5 matchs. Le modèle statistique indique une baisse de régime dans la dynamique par rapport aux 5 matchs précédents.",
-  "points_forts_fr": "L'attaque performe bien avec des joueurs comme Álex Baena et Alejandro Grimaldo qui comptent 6 buts chacun en championnat. L'équipe reste sur une série de 3 victoires consécutives toutes compétitions confondues. Les statistiques globales indiquent un pourcentage de victoires de 68,4 pour cent cette saison."
+  "points_faibles_fr": "La défense récente concède 1,2 but par match, ce qui est supérieur aux standards habituels du club. La dynamique de régularité montre une baisse par rapport au début de saison. Enfin, la situation est compliquée en Ligue des champions où l'équipe occupe la 18e place.",
+  "points_forts_fr": "L'attaque se montre performante avec une moyenne de 1,8 but par match sur les cinq dernières rencontres. L'équipe s'appuie sur des individualités efficaces comme Álex Baena et Alejandro Grimaldo, auteurs de 6 buts chacun en Liga. La solidité à l'extérieur est également un point notable avec une moyenne de 2,2 points par match."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Atlético de Madrid",
- "updated_at": "2026-12-02T19:33:36Z"
+ "updated_at": "2026-12-02T19:48:17Z"
 }
