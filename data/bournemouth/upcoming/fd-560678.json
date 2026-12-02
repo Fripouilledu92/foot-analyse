@@ -3,8 +3,24 @@
  "facts": {
   "breaking": [],
   "common_opponents": {
-   "count": 7,
+   "count": 8,
    "matches": [
+    {
+     "date": "2026-12-02T19:30:00Z",
+     "opp": {
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": true,
+      "result": "N"
+     },
+     "opponent": "Nottingham Forest FC",
+     "team": {
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "result": "V"
+     }
+    },
     {
      "date": "2026-11-29T14:05:00Z",
      "opp": {
@@ -119,7 +135,7 @@
     }
    ],
    "opp_points_per_game": 1.0,
-   "team_points_per_game": 1.71
+   "team_points_per_game": 1.88
   },
   "head_to_head": [],
   "lineup": null,
@@ -133,28 +149,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.1,
-   "away_win": 27.4,
-   "both_score": 51.7,
+   "away_clean_sheet": 22.3,
+   "away_win": 27.1,
+   "both_score": 51.1,
    "confidence": "moyen",
-   "draw": 25.7,
+   "draw": 25.8,
    "expected_goals": {
-    "away": 1.09,
-    "home": 1.51
+    "away": 1.07,
+    "home": 1.5
    },
-   "home_clean_sheet": 33.6,
-   "home_win": 46.9,
+   "home_clean_sheet": 34.2,
+   "home_win": 47.1,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.2
+     "probability": 12.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 11.2
+     "probability": 11.5
     },
     {
      "away": 1,
@@ -164,39 +180,39 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.5
+     "probability": 8.6
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.1
+     "probability": 8.2
     }
    ],
    "matches_used": {
-    "away": 12,
+    "away": 13,
     "home": 12
    },
    "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 48.2,
+   "over_2_5": 47.5,
    "score_grid": [
     [
-     7.4,
-     8.1,
+     7.6,
+     8.2,
      4.4,
      1.6,
      0.4
     ],
     [
-     11.2,
-     12.2,
-     6.7,
+     11.5,
+     12.3,
+     6.6,
      2.4,
-     0.7
+     0.6
     ],
     [
-     8.5,
+     8.6,
      9.2,
-     5.0,
+     4.9,
      1.8,
      0.5
     ],
@@ -205,12 +221,12 @@
      4.6,
      2.5,
      0.9,
-     0.3
+     0.2
     ],
     [
      1.6,
-     1.8,
-     1.0,
+     1.7,
+     0.9,
      0.3,
      0.1
     ]
@@ -222,15 +238,6 @@
    "fallback": null,
    "form_last5": {
     "detail": [
-     {
-      "competition": "PL",
-      "date": "2026-10-25T14:00:00Z",
-      "goals_against": 1,
-      "goals_for": 1,
-      "home": true,
-      "opponent": "Brentford FC",
-      "result": "N"
-     },
      {
       "competition": "PL",
       "date": "2026-10-31T15:00:00Z",
@@ -266,13 +273,22 @@
       "home": false,
       "opponent": "Crystal Palace FC",
       "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-12-02T19:30:00Z",
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": true,
+      "opponent": "Nottingham Forest FC",
+      "result": "N"
      }
     ],
     "goals_against": 6,
     "goals_for": 8,
     "matches": 5,
     "points": 8,
-    "sequence": "NNDVV"
+    "sequence": "NDVVN"
    },
    "form_venue_last5": {
     "detail": [
@@ -344,8 +360,8 @@
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats de la saison",
-       "raw": "1.42 pt par match sur 12 matchs",
-       "value": 47,
+       "raw": "1.38 pt par match sur 13 matchs",
+       "value": 46,
        "weight": 15
       },
       {
@@ -408,8 +424,8 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "2 victoire(s) de suite",
-       "value": 75,
+       "raw": "dernier match nul",
+       "value": 50,
        "weight": 15
       },
       {
@@ -432,7 +448,7 @@
      "confidence": "faible",
      "coverage_pct": 65,
      "kind": "estimation",
-     "value": 67
+     "value": 62
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -452,40 +468,40 @@
      },
      "by_competition": {
       "PL": {
-       "clean_sheet_pct": 33.3,
-       "draw": 5,
-       "failed_to_score_pct": 25.0,
+       "clean_sheet_pct": 30.8,
+       "draw": 6,
+       "failed_to_score_pct": 23.1,
        "goals_against_per_game": 1.08,
-       "goals_for_per_game": 1.33,
+       "goals_for_per_game": 1.31,
        "lost": 3,
-       "played": 12,
-       "points_per_game": 1.42,
-       "scored_2_plus_pct": 50.0,
-       "unbeaten_pct": 75.0,
-       "win_pct": 33.3,
+       "played": 13,
+       "points_per_game": 1.38,
+       "scored_2_plus_pct": 46.2,
+       "unbeaten_pct": 76.9,
+       "win_pct": 30.8,
        "won": 4
       }
      },
      "home": {
-      "clean_sheet_pct": 50.0,
-      "draw": 4,
-      "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 0.83,
-      "goals_for_per_game": 1.5,
+      "clean_sheet_pct": 42.9,
+      "draw": 5,
+      "failed_to_score_pct": 14.3,
+      "goals_against_per_game": 0.86,
+      "goals_for_per_game": 1.43,
       "lost": 0,
-      "played": 6,
-      "points_per_game": 1.67,
-      "scored_2_plus_pct": 66.7,
+      "played": 7,
+      "points_per_game": 1.57,
+      "scored_2_plus_pct": 57.1,
       "unbeaten_pct": 100.0,
-      "win_pct": 33.3,
+      "win_pct": 28.6,
       "won": 2
      },
      "last10": {
-      "clean_sheet_pct": 20.0,
+      "clean_sheet_pct": 10.0,
       "draw": 5,
-      "failed_to_score_pct": 30.0,
-      "goals_against_per_game": 1.3,
-      "goals_for_per_game": 1.3,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 1.4,
+      "goals_for_per_game": 1.4,
       "lost": 3,
       "played": 10,
       "points_per_game": 1.1,
@@ -509,39 +525,39 @@
       "won": 2
      },
      "overall": {
-      "clean_sheet_pct": 33.3,
-      "draw": 5,
-      "failed_to_score_pct": 25.0,
+      "clean_sheet_pct": 30.8,
+      "draw": 6,
+      "failed_to_score_pct": 23.1,
       "goals_against_per_game": 1.08,
-      "goals_for_per_game": 1.33,
+      "goals_for_per_game": 1.31,
       "lost": 3,
-      "played": 12,
-      "points_per_game": 1.42,
-      "scored_2_plus_pct": 50.0,
-      "unbeaten_pct": 75.0,
-      "win_pct": 33.3,
+      "played": 13,
+      "points_per_game": 1.38,
+      "scored_2_plus_pct": 46.2,
+      "unbeaten_pct": 76.9,
+      "win_pct": 30.8,
       "won": 4
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 2,
-      "current_winless": 0,
-      "current_wins": 2,
+      "current_unbeaten": 3,
+      "current_winless": 1,
+      "current_wins": 0,
       "longest_unbeaten": 4,
       "longest_wins": 2
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 42.9,
-      "draw": 3,
-      "failed_to_score_pct": 28.6,
+      "clean_sheet_pct": 37.5,
+      "draw": 4,
+      "failed_to_score_pct": 25.0,
       "goals_against_per_game": 1.0,
-      "goals_for_per_game": 1.43,
+      "goals_for_per_game": 1.38,
       "lost": 1,
-      "played": 7,
-      "points_per_game": 1.71,
-      "scored_2_plus_pct": 57.1,
-      "unbeaten_pct": 85.7,
-      "win_pct": 42.9,
+      "played": 8,
+      "points_per_game": 1.62,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 87.5,
+      "win_pct": 37.5,
       "won": 3
      },
      "vs_top_half": {
@@ -603,7 +619,7 @@
     "played": 13,
     "points": 18,
     "points_gap": {
-     "18e (premier relégable)": 8,
+     "18e (premier relégable)": 9,
      "1er": -14,
      "4e (dernière place en Ligue des champions)": -5,
      "6e (Europe)": -2
@@ -616,13 +632,28 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "bournemouth-brighton-dec-2026",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 50,
+     "personnes": [
+      "Evanilson",
+      "Marco Rose"
+     ],
+     "resume": "Bournemouth - Brighton, Premier League, match en direct le 02/12/2026",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "serie-11-victoires-consecutives",
      "confirme": true,
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 52,
+     "nb_sources": 54,
      "personnes": [
       "Alex Scott",
       "António Silva",
@@ -650,18 +681,29 @@
     },
     {
      "categorie": "avant_match",
-     "cle": "bournemouth-brighton-dec-2026",
-     "confirme": true,
+     "cle": "d337d41e7802d028",
+     "confirme": false,
      "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 41,
-     "personnes": [
-      "Evanilson",
-      "Marco Rose"
-     ],
-     "resume": "Bournemouth - Brighton, Premier League, match en direct le 02/12/2026",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Score en direct du match Bournemouth contre Hull du 5 décembre 2026.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "def27136923a86d5",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Justin Kluivert"
+     ],
+     "resume": "Faits marquants et buts de la défaite 1-0 de Bournemouth sur la pelouse de Tottenham.",
+     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -699,18 +741,18 @@
      "ton": "positif"
     },
     {
-     "categorie": "contrat_transfert",
-     "cle": "def27136923a86d5",
+     "categorie": "resultat_match",
+     "cle": "b6eaa9a4209a7cef",
      "confirme": false,
      "date": "2026-12-02",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "fort",
-     "nb_sources": 3,
+     "nb_sources": 2,
      "personnes": [
-      "Justin Kluivert"
+      "Kluivert"
      ],
-     "resume": "Chelsea veut le milieu de Bournemouth, mais Liverpool pourrait passer à l'action.",
-     "ton": "neutre"
+     "resume": "Faits marquants et buts de la victoire 2-1 de Bournemouth sur le terrain d'Arsenal.",
+     "ton": "positif"
     },
     {
      "categorie": "autre",
@@ -725,32 +767,6 @@
      ],
      "resume": "Pourquoi Evanilson est l'attaquant le plus efficace de la Premier League.",
      "ton": "positif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "d337d41e7802d028",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Bournemouth s'impose 3-0 face à l'AC Milan.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "discipline",
-     "cle": "b6eaa9a4209a7cef",
-     "confirme": false,
-     "date": "2026-11-30",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Kluivert"
-     ],
-     "resume": "L'entraîneur de Bournemouth explique que Kluivert a reçu un carton jaune-rouge pour avoir réclamé des cartons à deux reprises.",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -1065,29 +1081,29 @@
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 50.0,
-      "draw": 0,
+      "draw": 1,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.17,
+      "goals_against_per_game": 0.5,
       "goals_for_per_game": 2.0,
-      "lost": 1,
+      "lost": 0,
       "played": 6,
-      "points_per_game": 2.5,
+      "points_per_game": 2.67,
       "scored_2_plus_pct": 83.3,
-      "unbeaten_pct": 83.3,
+      "unbeaten_pct": 100.0,
       "win_pct": 83.3,
       "won": 5
      },
      "vs_top_half": {
       "clean_sheet_pct": 16.7,
-      "draw": 3,
+      "draw": 2,
       "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 1.33,
+      "goals_against_per_game": 2.0,
       "goals_for_per_game": 1.33,
-      "lost": 2,
+      "lost": 3,
       "played": 6,
-      "points_per_game": 1.0,
+      "points_per_game": 0.83,
       "scored_2_plus_pct": 50.0,
-      "unbeaten_pct": 66.7,
+      "unbeaten_pct": 50.0,
       "win_pct": 16.7,
       "won": 1
      }
@@ -1130,7 +1146,7 @@
     "played": 13,
     "points": 22,
     "points_gap": {
-     "18e (premier relégable)": 12,
+     "18e (premier relégable)": 13,
      "1er": -10,
      "4e (dernière place en Ligue des champions)": -1,
      "6e (Europe)": 2
@@ -1174,5 +1190,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-02T21:33:08Z"
+ "updated_at": "2026-12-02T21:47:57Z"
 }
