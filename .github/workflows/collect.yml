@@ -37,6 +37,11 @@ jobs:
       - name: Calculer les notes
         if: always()
         run: python collector/ratings.py
+      - name: Diagnostic et analyses d'avant-match
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python collector/preview.py
       - name: Enregistrer les données
         if: always()
         run: |

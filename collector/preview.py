@@ -1,0 +1,491 @@
+#!/usr/bin/env python3
+"""Diagnostic de l'équipe et analyse de ses prochains matchs.
+
+Trois natures d'information, toujours séparées :
+  faits         classement, résultats, buteurs, événements sourcés
+  estimation    probabilités issues d'un modèle de Poisson (buts marqués et encaissés)
+  opinion       texte rédigé par IA à partir des seuls faits et estimations fournis
+
+RÈGLE DE GEL : l'analyse d'un match n'est plus modifiée à partir de 3 heures avant
+le coup d'envoi. Le fichier reste tel quel, et l'historique du dépôt en garde la date.
+Après le match, le pronostic figé est comparé au résultat dans verdicts.json.
+"""
+import hashlib
+import json
+import math
+import os
+import sys
+from datetime import timedelta
+
+import analyze
+import collect as c
+import news
+
+FREEZE = timedelta(hours=3)
+HORIZON = timedelta(days=14)
+MAX_UPCOMING = 4
+EVENT_WINDOW = timedelta(days=14)
+SHRINK = 5            # matchs fictifs « moyens » ajoutés à chaque équipe pour calmer les petits échantillons
+MAX_GOALS = 8
+REWRITE_AFTER = timedelta(hours=2)   # délai minimal entre deux rédactions IA d'un même texte
+GENERIC = {"ac", "fc", "us", "ss", "as", "bc", "cf", "cfc", "ssc", "acf", "calcio", "club", "football",
+           "1907", "1909", "1913", "de", "real"}
+
+TEXT = {"type": "STRING"}
+PREVIEW_SCHEMA = {"type": "OBJECT", "properties": {
+    "enjeux_fr": TEXT, "rapport_de_force_fr": TEXT, "adversaire_fr": TEXT,
+    "joueurs_cles": {"type": "ARRAY", "items": TEXT}, "scenario_fr": TEXT, "conclusion_fr": TEXT,
+    "confiance": {"type": "STRING", "enum": ["faible", "moyen", "élevé"]},
+    "pourquoi_confiance_fr": TEXT,
+}, "required": ["enjeux_fr", "rapport_de_force_fr", "adversaire_fr", "joueurs_cles", "scenario_fr",
+                "conclusion_fr", "confiance", "pourquoi_confiance_fr"]}
+DIAG_SCHEMA = {"type": "OBJECT", "properties": {
+    "forme_fr": TEXT, "points_forts_fr": TEXT, "points_faibles_fr": TEXT, "contexte_fr": TEXT,
+    "conclusion_fr": TEXT, "confiance": {"type": "STRING", "enum": ["faible", "moyen", "élevé"]},
+}, "required": ["forme_fr", "points_forts_fr", "points_faibles_fr", "contexte_fr", "conclusion_fr", "confiance"]}
+
+RULES = """Règles absolues :
+- Utilise UNIQUEMENT les données JSON ci-dessous. N'ajoute aucun joueur, chiffre, blessure ou déclaration qui n'y figure pas.
+- Si une donnée vaut null ou est absente, écris « N/A » et baisse la confiance.
+- Les événements avec "confirme": false ne doivent RIEN changer à ton analyse : tu peux les citer comme non confirmés, sans en tirer de conclusion.
+- Les probabilités viennent d'un modèle statistique simple : présente-les comme des estimations, jamais comme des certitudes.
+- Français simple, phrases courtes, 2 à 4 phrases par champ. Pas de conseil de pari.
+"""
+
+
+# ---------- petites fonctions ----------
+
+def tokens(name):
+    return {t for t in news.normalize(name).split() if t not in GENERIC and len(t) > 2}
+
+
+def same_team(a, b):
+    return bool(tokens(a) & tokens(b))
+
+
+def outcome(gf, ga):
+    return "V" if gf > ga else "D" if gf < ga else "N"
+
+
+def team_results(team_id, comps):
+    """Matchs terminés d'une équipe, toutes compétitions couvertes, du plus ancien au plus récent."""
+    out = []
+    for code, comp in comps.items():
+        for m in comp["matches"]:
+            if m["status"] != "FINISHED" or m["home_goals"] is None or team_id not in (m["home_id"], m["away_id"]):
+                continue
+            home = m["home_id"] == team_id
+            gf, ga = (m["home_goals"], m["away_goals"]) if home else (m["away_goals"], m["home_goals"])
+            out.append({"date": m["utc_date"], "competition": code, "home": home,
+                        "opponent": m["away"] if home else m["home"], "goals_for": gf, "goals_against": ga,
+                        "result": outcome(gf, ga)})
+    return sorted(out, key=lambda r: r["date"])
+
+
+def form(results, n=5):
+    last = results[-n:]
+    if not last:
+        return None
+    return {"matches": len(last), "sequence": "".join(r["result"] for r in last),
+            "points": sum({"V": 3, "N": 1, "D": 0}[r["result"]] for r in last),
+            "goals_for": sum(r["goals_for"] for r in last), "goals_against": sum(r["goals_against"] for r in last),
+            "detail": [{k: r[k] for k in ("date", "competition", "home", "opponent", "goals_for",
+                                          "goals_against", "result")} for r in last]}
+
+
+def standing(code, team_id, standings):
+    comp = standings.get(code)
+    if not comp or not comp["tables"]:
+        return None
+    table = comp["tables"][0]["table"]
+    row = next((r for r in table if r["team_id"] == team_id), None)
+    if not row:
+        return None
+
+    def gap(pos):
+        other = next((r for r in table if r["position"] == pos), None)
+        return None if not other else row["points"] - other["points"]
+    marks = ({"1er": 1, "4e (dernière place en Ligue des champions)": 4, "6e (Europe)": 6,
+              "18e (premier relégable)": 18} if len(table) <= 24 else
+             {"8e (qualification directe)": 8, "24e (dernier barragiste)": 24, "25e (premier éliminé)": 25})
+    return {"competition": comp["name"], "teams": len(table), "matchday": comp.get("matchday"),
+            **{k: row[k] for k in ("position", "played", "won", "draw", "lost", "points", "goals_for",
+                                   "goals_against", "goal_difference")},
+            "points_gap": {label: gap(pos) for label, pos in marks.items()}}
+
+
+def poisson(lmbda, k):
+    return math.exp(-lmbda) * lmbda ** k / math.factorial(k)
+
+
+def model(code, home_id, away_id, comps):
+    """Probabilités à 90 minutes d'après les buts marqués et encaissés dans la compétition."""
+    comp = comps.get(code)
+    done = [m for m in (comp["matches"] if comp else []) if m["status"] == "FINISHED" and m["home_goals"] is not None]
+    if len(done) < 20:
+        return {"available": False, "reason": "trop peu de matchs joués dans cette compétition pour estimer"}
+    avg_home = sum(m["home_goals"] for m in done) / len(done)
+    avg_away = sum(m["away_goals"] for m in done) / len(done)
+    avg = (avg_home + avg_away) / 2
+
+    def strengths(tid):
+        gf = ga = n = 0
+        for m in done:
+            if m["home_id"] == tid:
+                gf, ga, n = gf + m["home_goals"], ga + m["away_goals"], n + 1
+            elif m["away_id"] == tid:
+                gf, ga, n = gf + m["away_goals"], ga + m["home_goals"], n + 1
+        return (gf + SHRINK * avg) / (n + SHRINK) / avg, (ga + SHRINK * avg) / (n + SHRINK) / avg, n
+    att_h, def_h, n_h = strengths(home_id)
+    att_a, def_a, n_a = strengths(away_id)
+    if not n_h or not n_a:
+        return {"available": False, "reason": "une des deux équipes n'a aucun match dans cette compétition"}
+    lh, la = avg_home * att_h * def_a, avg_away * att_a * def_h
+    grid = {(h, a): poisson(lh, h) * poisson(la, a) for h in range(MAX_GOALS + 1) for a in range(MAX_GOALS + 1)}
+    total = sum(grid.values())
+    grid = {k: v / total for k, v in grid.items()}
+    pct = lambda cond: round(100 * sum(v for (h, a), v in grid.items() if cond(h, a)), 1)
+    return {
+        "available": True, "kind": "estimation",
+        "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, "
+                  "avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
+        "confidence": "moyen" if min(n_h, n_a) >= 10 else "faible",
+        "matches_used": {"home": n_h, "away": n_a},
+        "expected_goals": {"home": round(lh, 2), "away": round(la, 2)},
+        "home_win": pct(lambda h, a: h > a), "draw": pct(lambda h, a: h == a), "away_win": pct(lambda h, a: h < a),
+        "over_2_5": pct(lambda h, a: h + a > 2), "both_score": pct(lambda h, a: h > 0 and a > 0),
+        "home_clean_sheet": pct(lambda h, a: a == 0), "away_clean_sheet": pct(lambda h, a: h == 0),
+        "likely_scores": [{"home": h, "away": a, "probability": round(100 * v, 1)}
+                          for (h, a), v in sorted(grid.items(), key=lambda kv: -kv[1])[:5]],
+    }
+
+
+def recent_events(tdir, impacts=("fort", "moyen")):
+    limit = c.iso(c.NOW - EVENT_WINDOW)
+    return [e for e in c.read(tdir / "events.json", {"events": []})["events"]
+            if e["last_date"] >= limit and e["impact"] in impacts]
+
+
+def brief(e):
+    return {"cle": e["key"], "categorie": e["category"], "personnes": e["persons"], "resume": e["summary_fr"],
+            "ton": e["tone"], "impact": e["impact"], "confirme": e["confirmed"], "fiabilite": e["reliability"],
+            "date": e["last_date"][:10], "nb_sources": e["source_count"]}
+
+
+def digest(obj):
+    return hashlib.sha1(json.dumps(obj, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+
+
+def narrate(previous, facts, key, prompt, schema, urgent=False, cap="élevé", allowed=None):
+    """Rédige le texte IA seulement si les faits ont changé, et pas plus souvent que REWRITE_AFTER."""
+    old = (previous or {}).get("narrative")
+    if old and not old.get("available"):
+        old = None
+    h = digest(key)
+    if old and old.get("facts_hash") == h:
+        return old
+    if old and not urgent and c.parse(old["generated_at"]) > c.NOW - REWRITE_AFTER:
+        return old
+    if not analyze.KEY:
+        return old or {"available": False, "reason": "clé IA absente"}
+    try:
+        text, used = analyze.ask(prompt + "\n\nDonnées :\n" + json.dumps(facts, ensure_ascii=False), schema)
+    except (analyze.QuotaError, RuntimeError) as e:
+        print(f"texte IA non produit ({e})")
+        return old or {"available": False, "reason": "IA indisponible à ce passage"}
+    levels = ["faible", "moyen", "élevé"]
+    if levels.index(text["confiance"]) > levels.index(cap):  # l'IA ne peut pas être plus sûre que les données
+        text["confiance"] = cap
+    if allowed is not None:  # joueurs clés : uniquement des joueurs présents dans les données
+        ok = {news.normalize(n) for n in allowed}
+        text["joueurs_cles"] = [n for n in text.get("joueurs_cles", []) if news.normalize(n) in ok]
+    return {"available": True, "kind": "opinion rédigée par IA à partir des faits ci-dessus",
+            "model": used, "generated_at": c.iso(c.NOW), "facts_hash": h, **text}
+
+
+def save(path, content):
+    """N'écrit (et ne change l'heure de mise à jour) que si le contenu a réellement changé."""
+    old = c.read(path, None)
+    if old and {k: v for k, v in old.items() if k != "updated_at"} == content:
+        return
+    c.write(path, {**content, "updated_at": c.iso(c.NOW)})
+
+
+# ---------- diagnostic de l'équipe ----------
+
+def coach_name(tdir, af_id):
+    files = sorted((tdir / "match_stats").glob("*.json")) or sorted((tdir / "history").glob("*/*.json"))
+    for f in reversed(files):
+        for lu in c.read(f, {}).get("lineups", []):
+            if lu["team"]["id"] == af_id and (lu.get("coach") or {}).get("name"):
+                return lu["coach"]["name"], "match_stats" in str(f)
+    return None, False
+
+
+def coach_motivation(events_all, coach):
+    if not coach:
+        return {"value": None, "reason": "entraîneur non identifié dans les données"}
+    surname = news.normalize(coach).split()[-1]
+    said = [e for e in events_all if e["category"] == "declaration" and e["confirmed"]
+            and any(surname in news.normalize(p).split() for p in e["persons"])]
+    if len(said) < 3:
+        return {"value": None, "reason": f"moins de 3 déclarations confirmées de {coach} sur 14 jours"}
+    pos = sum(e["tone"] == "positif" for e in said)
+    neg = sum(e["tone"] == "negatif" for e in said)
+    return {"value": round(50 + 50 * (pos - neg) / len(said)), "kind": "estimation", "confidence": "faible",
+            "definition": "ton des déclarations publiques confirmées sur 14 jours (50 = neutre), jugé par IA sur les titres",
+            "declarations": len(said), "positives": pos, "negatives": neg}
+
+
+def diagnose(team, tdir, comps, standings, results):
+    limit = c.iso(c.NOW - EVENT_WINDOW)
+    events_all = [e for e in c.read(tdir / "events.json", {"events": []})["events"] if e["last_date"] >= limit]
+    strong = [e for e in events_all if e["impact"] in ("fort", "moyen")]
+    ratings = c.read(tdir / "ratings.json", {})
+    season = str(c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1)
+    players = ratings.get("players_by_season", {}).get(season, [])
+    coach, coach_current = coach_name(tdir, team.get("af_id"))
+    scorers = []
+    for code in comps:
+        for s in c.read(c.DATA / "_scorers" / f"{code}.json", {"scorers": []})["scorers"]:
+            if s["team_id"] == team["fd_id"]:
+                scorers.append({**{k: s[k] for k in ("player", "goals", "assists", "played")}, "competition": code})
+    facts = {
+        "team": team["name"],
+        "standings": {code: standing(code, team["fd_id"], standings) for code in comps},
+        "form_last5": form(results),
+        "form_home_last5": form([r for r in results if r["home"]]),
+        "form_away_last5": form([r for r in results if not r["home"]]),
+        "season_record": {"played": len(results), "sequence": "".join(r["result"] for r in results),
+                          "goals_for": sum(r["goals_for"] for r in results),
+                          "goals_against": sum(r["goals_against"] for r in results)},
+        "scorers": sorted(scorers, key=lambda s: -s["goals"]),
+        "players_in_form": ([{k: p[k] for k in ("name", "position", "form_matches", "form_overall",
+                                                "form_provider_rating", "goals", "assists")}
+                             for p in sorted(players, key=lambda p: -(p["form_overall"] or 0))[:8]]
+                            if players else None),
+        "players_note": None if players else "aucun match de la saison en cours n'a encore été noté",
+        "absences": [brief(e) for e in events_all if e["category"] in ("blessure", "suspension")],
+        "internal_issues": [brief(e) for e in strong if e["category"] in ("discipline", "vie_du_groupe")],
+        "contracts": [brief(e) for e in strong if e["category"] == "contrat_transfert"],
+        "staff": {"coach": coach,
+                  "coach_source": None if not coach else ("dernier match capturé" if coach_current else
+                                                          "historique 2024-25, à confirmer au prochain match"),
+                  "criterion_14_coach_motivation": coach_motivation(events_all, coach),
+                  "criterion_15_assistant_motivation": {
+                      "value": None, "reason": "aucune déclaration publique de l'adjoint dans la presse suivie"}},
+        # Impact des annonces : chaque annonce notable et ce qu'elle a changé, ou non.
+        "announcements": [{**brief(e), "decision": (
+            "prise en compte dans l'analyse" if e["confirmed"] else
+            "non confirmée : n'a rien modifié"), "pourquoi": e["why_fr"],
+            "sources": [{k: s[k] for k in ("media", "reliability", "published_at", "link")} for s in e["sources"][:4]]}
+            for e in strong],
+        "minor_announcements": sum(e["impact"] == "faible" for e in events_all),
+    }
+    key = {"standings": facts["standings"], "form": (facts["form_last5"] or {}).get("sequence"),
+           "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in strong),
+           "players": facts["players_in_form"]}
+    path = tdir / "diagnosis.json"
+    narrative = narrate(c.read(path, None), facts, key,
+                        f"Tu es analyste football. Rédige le diagnostic actuel de {team['name']}.\n" + RULES,
+                        DIAG_SCHEMA, cap="élevé" if players else "moyen")
+    save(path, {"team": team["name"], "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+                "facts": facts, "narrative": narrative})
+
+
+# ---------- matchs à venir ----------
+
+def upcoming_matches(team, tdir):
+    out = []
+    for m in c.read(tdir / "matches.json", {"matches": []})["matches"]:
+        if m["status"] in ("SCHEDULED", "TIMED"):
+            home = m["home"]["id"] == team["fd_id"]
+            opp = m["away"] if home else m["home"]
+            out.append({"key": f"fd-{m['fd_id']}", "kickoff": m["utc_date"], "code": m["competition"],
+                        "competition": m["competition_name"], "round": m.get("stage"), "home": home,
+                        "opponent": opp["name"], "opponent_fd_id": opp["id"]})
+    for fid, fx in c.read(tdir / "af_fixtures.json", {}).items():
+        if fx["status"] not in ("NS", "TBD"):
+            continue
+        if any(o["kickoff"][:10] == fx["utc_date"][:10] for o in out):
+            continue  # déjà connu par football-data.org
+        home = fx["home"]["id"] == team.get("af_id")
+        out.append({"key": f"af-{fid}", "kickoff": fx["utc_date"], "code": None, "competition": fx["league"],
+                    "round": fx.get("round"), "home": home,
+                    "opponent": (fx["away"] if home else fx["home"])["name"], "opponent_fd_id": None})
+    out.sort(key=lambda m: m["kickoff"])
+    return [m for m in out if c.parse(m["kickoff"]) <= c.NOW + HORIZON][:MAX_UPCOMING]
+
+
+def find_domestic(name, standings, own_code):
+    """Retrouve un adversaire de coupe dans le championnat couvert, par son nom."""
+    for code, comp in standings.items():
+        if code != own_code:
+            continue
+        for t in comp["tables"]:
+            for r in t["table"]:
+                if same_team(r["team"], name):
+                    return r["team_id"]
+    return None
+
+
+def preview(team, tdir, m, comps, standings, results, first):
+    path = tdir / "upcoming" / f"{m['key']}.json"
+    old = c.read(path, None)
+    kickoff = c.parse(m["kickoff"])
+    freeze_at = kickoff - FREEZE
+    if old and old.get("frozen"):
+        return
+    if c.NOW >= freeze_at:
+        if old:  # on fige la dernière version produite avant l'heure limite, sans y toucher
+            old["frozen"], old["frozen_at"] = True, c.iso(freeze_at)
+            c.write(path, old)
+        else:
+            c.write(path, {"key": m["key"], "kickoff": m["kickoff"], "competition": m["competition"],
+                           "opponent": m["opponent"], "home": m["home"], "frozen": True,
+                           "frozen_at": c.iso(freeze_at), "updated_at": None,
+                           "note": "Aucune analyse n'avait été produite avant l'heure du gel."})
+        return
+
+    def size(code):
+        tables = standings.get(code, {}).get("tables") or [{"table": []}]
+        return len(tables[0]["table"])
+    domestic = next((code for code in comps if 0 < size(code) <= 24), None)
+    code, opp_id, cup = m["code"], m["opponent_fd_id"], False
+    if code is None:  # coupe nationale : on se rabat sur le championnat si l'adversaire y joue
+        cup, code = True, domestic
+        opp_id = find_domestic(m["opponent"], standings, domestic) if domestic else None
+    opp_results = team_results(opp_id, comps) if opp_id else []
+    if opp_id and code:
+        home_id, away_id = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
+        estimate = model(code, home_id, away_id, comps)
+        if estimate["available"] and cup:
+            estimate["confidence"] = "faible"
+            estimate["method"] += " Match de coupe estimé d'après le championnat : indication seulement."
+    else:
+        estimate = {"available": False,
+                    "reason": "adversaire absent des compétitions couvertes par les données gratuites"}
+
+    opp_dir = c.DATA / "_opponents" / news.normalize(m["opponent"]).replace(" ", "-")
+    if first:  # la presse de l'adversaire n'est suivie que pour le prochain match
+        pseudo = {"slug": str(opp_dir.relative_to(c.DATA)), "name": m["opponent"],
+                  "news_query": f'"{m["opponent"]}"'}
+        try:
+            news.collect_team(pseudo, c.read(c.TEAMS_FILE.parent / "sources.json", {}))
+            if analyze.KEY:
+                analyze.analyze_team(pseudo, [], max_calls=2)
+        except Exception as e:
+            print(f"presse adversaire non mise à jour ({type(e).__name__} {e})")
+    scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "competition": code_}
+                      for code_ in comps
+                      for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
+                      if x["team_id"] == team["fd_id"]), key=lambda x: -(x["goals"] or 0))
+    opp_scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "competition": code_}
+                          for code_ in comps
+                          for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
+                          if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
+    opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
+    own_events = recent_events(tdir)
+
+    facts = {
+        "match": {"competition": m["competition"], "round": m["round"], "kickoff": m["kickoff"],
+                  "home_team": team["name"] if m["home"] else m["opponent"],
+                  "away_team": m["opponent"] if m["home"] else team["name"],
+                  "knockout": cup or (m["round"] not in (None, "REGULAR_SEASON", "LEAGUE_STAGE"))},
+        "team": {"name": team["name"], "standing": standing(m["code"], team["fd_id"], standings) if m["code"] else None,
+                 "form_last5": form(results),
+                 "form_venue_last5": form([r for r in results if r["home"] == m["home"]]),
+                 "scorers": scorers, "events": [brief(e) for e in own_events]},
+        "opponent": {"name": m["opponent"],
+                     "standing": standing(code, opp_id, standings) if (opp_id and code) else None,
+                     "form_last5": form(opp_results) if opp_id else None,
+                     "form_venue_last5": form([r for r in opp_results if r["home"] != m["home"]]) if opp_id else None,
+                     "scorers": opp_scorers,
+                     "events": None if opp_events is None else [brief(e) for e in opp_events],
+                     "events_note": None if opp_events is not None else
+                     "presse de l'adversaire suivie seulement pour le prochain match"},
+        "model": estimate,
+    }
+    key = {"model": estimate, "team": (facts["team"]["standing"], (facts["team"]["form_last5"] or {}).get("sequence")),
+           "opp": (facts["opponent"]["standing"], (facts["opponent"]["form_last5"] or {}).get("sequence")),
+           "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in own_events + (opp_events or []))}
+    narrative = narrate(old, facts, key,
+                        f"Tu es analyste football. Rédige l'analyse d'avant-match de {team['name']} "
+                        f"contre {m['opponent']}. Champs : enjeux pour les deux équipes, rapport de force, "
+                        "points clés sur l'adversaire, joueurs clés (uniquement des noms présents dans les données), "
+                        "scénario probable, conclusion avec niveau de confiance et sa justification.\n" + RULES,
+                        PREVIEW_SCHEMA, urgent=freeze_at - c.NOW <= REWRITE_AFTER,
+                        cap=estimate["confidence"] if estimate["available"] else "faible",
+                        allowed=[x["player"] for x in scorers + opp_scorers])
+    save(path, {"key": m["key"], "kickoff": m["kickoff"], "competition": m["competition"], "round": m["round"],
+                "opponent": m["opponent"], "home": m["home"], "frozen": False, "freeze_at": c.iso(freeze_at),
+                "facts": facts, "narrative": narrative})
+
+
+# ---------- vérification après coup ----------
+
+def verdicts(team, tdir):
+    scores = {f"fd-{m['fd_id']}": (m["score"] or {}) for m in c.read(tdir / "matches.json", {"matches": []})["matches"]
+              if m["status"] == "FINISHED"}
+    for fid, fx in c.read(tdir / "af_fixtures.json", {}).items():
+        if fx["status"] in c.FINISHED:
+            scores[f"af-{fid}"] = fx["goals"]
+    rows = []
+    for f in sorted((tdir / "upcoming").glob("*.json")):
+        p = c.read(f, {})
+        s = scores.get(p.get("key"))
+        if not p.get("frozen") or not s or s.get("home") is None:
+            continue
+        est = (p.get("facts") or {}).get("model") or {}
+        row = {"key": p["key"], "kickoff": p["kickoff"], "competition": p["competition"], "opponent": p["opponent"],
+               "home": p["home"], "frozen_at": p["frozen_at"], "score": {"home": s["home"], "away": s["away"]}}
+        actual = "home_win" if s["home"] > s["away"] else "away_win" if s["home"] < s["away"] else "draw"
+        row["actual"] = actual
+        if est.get("available"):
+            probs = {k: est[k] / 100 for k in ("home_win", "draw", "away_win")}
+            favorite = max(probs, key=probs.get)
+            row.update({"predicted": {k: est[k] for k in probs}, "favorite": favorite,
+                        "favorite_correct": favorite == actual,
+                        "score_in_top5": any(x["home"] == s["home"] and x["away"] == s["away"]
+                                             for x in est["likely_scores"]),
+                        "brier": round(sum((probs[k] - (k == actual)) ** 2 for k in probs), 3)})
+        else:
+            row["predicted"] = None
+        rows.append(row)
+    rows.sort(key=lambda r: r["kickoff"])
+    judged = [r for r in rows if r.get("predicted")]
+    c.write(tdir / "verdicts.json", {
+        "note": "Comparaison des pronostics figés avec les résultats à 90 minutes. "
+                "Brier : 0 = parfait, 0,667 = pronostic au hasard, 2 = pire possible.",
+        "summary": {"judged": len(judged),
+                    "favorite_correct": sum(r["favorite_correct"] for r in judged),
+                    "mean_brier": round(sum(r["brier"] for r in judged) / len(judged), 3) if judged else None},
+        "matches": rows})
+
+
+def main():
+    teams = c.read(c.TEAMS_FILE, None)
+    if not teams:
+        sys.exit(f"Liste d'équipes introuvable ou vide : {c.TEAMS_FILE}")
+    comps = {f.stem: c.read(f, {"matches": []}) for f in sorted((c.DATA / "_matches").glob("*.json"))}
+    standings = {f.stem: c.read(f, {"tables": []}) for f in sorted((c.DATA / "_standings").glob("*.json"))}
+    for team in teams:
+        if not team.get("fd_id"):
+            continue
+        tdir = c.DATA / team["slug"]
+        own = {code: comp for code, comp in comps.items()
+               if any(team["fd_id"] in (m["home_id"], m["away_id"]) for m in comp["matches"])}
+        results = team_results(team["fd_id"], own)
+        diagnose(team, tdir, own, standings, results)
+        todo = upcoming_matches(team, tdir)
+        first = True
+        for m in todo:
+            before = c.NOW < c.parse(m["kickoff"]) - FREEZE
+            preview(team, tdir, m, own, standings, results, first and before)
+            first = first and not before
+        verdicts(team, tdir)
+        print(f"{team['slug']} : diagnostic à jour, {len(todo)} match(s) à venir")
+
+
+if __name__ == "__main__":
+    main()

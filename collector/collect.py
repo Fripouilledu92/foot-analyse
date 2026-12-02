@@ -33,6 +33,8 @@ FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les 
 REFRESH_DAY = timedelta(hours=12)
 
 NOW = datetime.now(timezone.utc)
+if os.environ.get("FAKE_NOW"):  # pour les tests uniquement : simuler une heure
+    NOW = datetime.fromisoformat(os.environ["FAKE_NOW"].replace("Z", "+00:00"))
 errors = []  # problèmes rencontrés pendant ce passage
 calls = {"football_data": 0, "api_football": 0}
 _last_call = {}
@@ -152,6 +154,34 @@ def collect_football_data(teams):
         write(DATA / "_standings" / f"{code}.json",
               {"source": "football-data.org", "competition": code, "name": name,
                "matchday": (j.get("season") or {}).get("currentMatchday"), "tables": tables})
+
+        # Tous les matchs de la compétition : forme de chaque équipe et buts domicile/extérieur.
+        try:
+            j = fd_get(f"/competitions/{code}/matches?season={season}")
+        except RuntimeError as e:
+            errors.append(f"matchs {code} : {e}")
+            continue
+        write(DATA / "_matches" / f"{code}.json", {
+            "source": "football-data.org", "competition": code, "name": name,
+            "matches": [{
+                "utc_date": m["utcDate"], "status": m["status"], "stage": m.get("stage"),
+                "matchday": m.get("matchday"),
+                "home_id": m["homeTeam"]["id"], "home": m["homeTeam"]["name"],
+                "away_id": m["awayTeam"]["id"], "away": m["awayTeam"]["name"],
+                "home_goals": m["score"]["fullTime"]["home"], "away_goals": m["score"]["fullTime"]["away"],
+            } for m in j.get("matches", []) if m["homeTeam"].get("id") and m["awayTeam"].get("id")]})
+
+        # Buteurs de la compétition (fait publié par la source).
+        try:
+            j = fd_get(f"/competitions/{code}/scorers?limit=100")
+        except RuntimeError as e:
+            errors.append(f"buteurs {code} : {e}")
+            continue
+        write(DATA / "_scorers" / f"{code}.json", {
+            "source": "football-data.org", "competition": code,
+            "scorers": [{"player": x["player"]["name"], "team_id": x["team"]["id"], "team": x["team"]["name"],
+                         "goals": x.get("goals"), "assists": x.get("assists"), "played": x.get("playedMatches")}
+                        for x in j.get("scorers", [])]})
 
 
 # ---------- API-Football : stats détaillées, fenêtre de 3 jours ----------

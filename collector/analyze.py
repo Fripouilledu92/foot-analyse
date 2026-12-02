@@ -79,11 +79,11 @@ class QuotaError(Exception):
     pass
 
 
-def ask(prompt):
+def ask(prompt, schema=SCHEMA):
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
-                             "responseSchema": SCHEMA},
+                             "responseSchema": schema},
     }).encode()
     failures = []
     for model in MODELS:
@@ -112,7 +112,8 @@ def valid(a, batch_ids):
             and isinstance(a.get("persons"), list))
 
 
-def analyze_team(team, errors):
+def analyze_team(team, errors, max_calls=None):
+    max_calls = MAX_CALLS if max_calls is None else max_calls
     tdir = c.DATA / team["slug"]
     news = c.read(tdir / "news.json", {"items": []})["items"]
     store = c.read(tdir / "news_analysis.json", {"items": {}, "tries": {}})
@@ -130,7 +131,7 @@ def analyze_team(team, errors):
         todo = []
 
     calls = 0
-    while todo and calls < MAX_CALLS:
+    while todo and calls < max_calls:
         batch, todo = todo[:BATCH], todo[BATCH:]
         known = sorted({a["event_key"] for a in done.values() if a.get("event_key")})[-80:]
         lines = "\n".join(f"{i['id']} | {i['lang']} | {i['media']} | {i['title']}" for i in batch)
