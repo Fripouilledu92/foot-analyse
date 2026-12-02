@@ -491,6 +491,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
                         cap=estimate["confidence"] if estimate["available"] else "faible",
                         allowed=[x["player"] for x in scorers + opp_scorers])
     save(path, {"key": m["key"], "kickoff": m["kickoff"], "competition": m["competition"], "round": m["round"],
+                "opponent_fd_id": opp_id,
                 "opponent": m["opponent"], "home": m["home"], "frozen": False, "freeze_at": c.iso(freeze_at),
                 "facts": facts, "narrative": narrative})
 

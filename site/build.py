@@ -81,13 +81,39 @@ def main():
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
                 "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
+                "colors": (read(DATA / t["slug"] / "squad.json") or {}).get("colors"),
+                "short": (read(DATA / t["slug"] / "squad.json") or {}).get("short"),
                 "breaking": len(facts.get("breaking") or []) + len(((nxt_file(t) or {}).get("facts") or {}).get("breaking") or [])}
 
     def nxt_file(t):
         files = [p for p in (read(f) for f in sorted((DATA / t["slug"] / "upcoming").glob("*.json"))) if p and not p.get("frozen")]
         return min(files, key=lambda p: p["kickoff"]) if files else None
 
+    # Les prochains matchs, toutes équipes confondues, du plus proche au plus lointain.
+    coming = {}
+    for t in teams:
+        tdir = DATA / t["slug"]
+        for p in (read(f) for f in sorted((tdir / "upcoming").glob("*.json"))):
+            if not p or p["kickoff"] < now:
+                continue
+            m = (p.get("facts") or {}).get("model") or {}
+            home = {"id": t.get("fd_id"), "name": t["name"]} if p["home"] else {"id": p.get("opponent_fd_id"), "name": p["opponent"]}
+            away = {"id": p.get("opponent_fd_id"), "name": p["opponent"]} if p["home"] else {"id": t.get("fd_id"), "name": t["name"]}
+            entry = {"kickoff": p["kickoff"], "competition": p["competition"], "home": home, "away": away, "slug": t["slug"],
+                     "frozen": bool(p.get("frozen")),
+                     "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None}
+            k = (p["kickoff"], tuple(sorted(x["name"][:6] for x in (home, away))))
+            if k not in coming or (entry["probs"] and not coming[k]["probs"]):
+                coming[k] = entry
+        for m in (read(tdir / "matches.json") or {}).get("matches", []):
+            if m["status"] in ("SCHEDULED", "TIMED") and m["utc_date"] >= now:
+                k = (m["utc_date"], tuple(sorted(x["name"][:6] for x in (m["home"], m["away"]))))
+                coming.setdefault(k, {"kickoff": m["utc_date"], "competition": m["competition_name"], "home": m["home"],
+                                      "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None})
+    upcoming15 = sorted(coming.values(), key=lambda e: e["kickoff"])[:15]
+
     dump(DIST / "data" / "index.json", {
+        "next": upcoming15,
         "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})

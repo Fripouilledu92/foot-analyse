@@ -265,6 +265,30 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .chg > i { align-self: stretch; border-radius: 4px; background: var(--gray); } .chg.up > i { background: var(--green); } .chg.down > i { background: var(--red); }
 .chg .l { font-size: 0.82rem; color: var(--text2); } .chg .v { font-size: 1rem; font-variant-numeric: tabular-nums; }
 
+/* ---------- écussons, couleurs de club, calendrier ---------- */
+.crest { position: relative; display: inline-grid; place-items: center; width: var(--s); height: var(--s); flex: none; border-radius: 28%;
+  background: rgba(255, 255, 255, 0.94); vertical-align: middle; margin: 0 8px 0 0; overflow: hidden; box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.08); }
+.crest b { font-size: calc(var(--s) * 0.36); font-weight: 700; color: #3a3a3c; letter-spacing: -0.02em; }
+.crest img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; background: rgba(255, 255, 255, 1); }
+.vs .crest { margin: 0 10px 4px 0; } .vs .crest:last-child { margin: 0 0 4px 10px; }
+.band { display: flex; align-items: center; gap: 6px; margin: -22px -22px 0; padding: 18px 22px; border-radius: var(--r) var(--r) 0 0; }
+.band h2 { font-size: 1.45rem; margin: 0; color: inherit; } .band p { font-size: 0.8rem; opacity: 0.9; font-weight: 500; }
+.teamhead { display: flex; align-items: center; gap: 10px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12); }
+.teamhead h2 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); letter-spacing: -0.025em; color: inherit; margin: 0; } .teamhead p { opacity: 0.92; font-weight: 500; font-size: 0.9rem; }
+@media (max-width: 760px) { .band { margin: -18px -18px 0; padding: 16px 18px; border-radius: 20px 20px 0 0; } }
+.fxs { margin-top: 10px; }
+.fx { display: grid; grid-template-columns: 92px minmax(0, 1fr) minmax(120px, 190px); gap: 14px; align-items: center; padding: 12px 8px; border-bottom: 0.5px solid var(--hair);
+  border-radius: 12px; transition: background 120ms, transform 100ms ease-out; }
+.fx:last-child { border-bottom: 0; } .fx:hover { background: var(--card2); }
+.fx .when b { display: block; font-size: 0.82rem; } .fx .when span { color: var(--text2); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.fx .who { display: grid; gap: 6px; min-width: 0; } .fx .who span { display: flex; align-items: center; font-weight: 600; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fx .odds { text-align: right; font-size: 0.76rem; color: var(--text2); }
+.mini { display: flex; gap: 2px; height: 8px; border-radius: 99px; overflow: hidden; margin-bottom: 5px; } .mini i { display: block; height: 100%; border-radius: 99px; min-width: 3px; }
+@media (max-width: 560px) { .fx { grid-template-columns: 70px minmax(0, 1fr); } .fx .odds { grid-column: 2; text-align: left; } }
+[hidden] { display: none !important; }
+/* Rendu sans animation : après un filtre, un tri ou un rafraîchissement, tout s'affiche directement. */
+.still .card, .still .card * { transition: none !important; animation: none !important; }
+
 @media (prefers-reduced-motion: reduce) {
   .card { transform: none; transition: opacity 200ms ease; transition-delay: 0s; }
   .ring .arc, .draw, .fade, .gd i, .hbar .t i, .tape .h i, .heat .cell, .radar-poly, .track-pos em, .seg .thumb { transition: none !important; }
