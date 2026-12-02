@@ -26,6 +26,9 @@ jobs:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: python collector/collect.py
+      - name: Calculer les notes
+        if: always()
+        run: python collector/ratings.py
       - name: Enregistrer les données
         if: always()
         run: |
