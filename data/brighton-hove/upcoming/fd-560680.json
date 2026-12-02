@@ -624,7 +624,105 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "blessure",
+     "cle": "bournemouth-brighton-point-medical",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Aperçu du match de Premier League entre Bournemouth et Brighton avec les dernières nouvelles sur les équipes et les blessures.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "conference-presse-hurzeler-bournemouth-brighton",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Fabian Hurzeler"
+     ],
+     "resume": "Conférence de presse de Fabian Hurzeler avant Bournemouth vs Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transferts-gariba-kluivert",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Hafiz Gariba",
+      "Shane Kluivert"
+     ],
+     "resume": "Rumeurs de transferts concernant Brighton : Hafiz Gariba et Shane Kluivert.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "bournemouth-brighton-dec-2026",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Compositions pour Bournemouth vs Brighton en Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-brighton-rumeurs-mises-a-jour",
+     "confirme": false,
+     "date": "2026-11-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Mises à jour en direct, transferts, dernières nouvelles et rumeurs concernant Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-newcastle-resultat-match",
+     "confirme": true,
+     "date": "2026-11-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 22,
+     "personnes": [
+      "Elanga",
+      "Harvey Barnes",
+      "Lukas Hornicek",
+      "Matthias Jaissle"
+     ],
+     "resume": "Le Newcastle dégonfle le soufflet de Brighton.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-apres-brighton-newcastle",
+     "confirme": true,
+     "date": "2026-11-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "De Cuyper",
+      "Fabian Hurzeler"
+     ],
+     "resume": "Ce qu'ont déclaré Hurzeler et De Cuyper après la défaite de Brighton face à Newcastle.",
+     "ton": "neutre"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -805,7 +903,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "0 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -1043,10 +1141,34 @@
  "key": "fd-560680",
  "kickoff": "2026-12-05T17:30:00Z",
  "narrative": {
-  "available": false,
-  "reason": "clé IA absente"
+  "adversaire_fr": "Nottingham Forest FC pointe à la 15e place de Premier League et possède une défense récente perfectible avec 1.6 but encaissé par match sur ses 5 dernières rencontres. L'équipe reste néanmoins sur une victoire encourageante face à Chelsea FC.",
+  "available": true,
+  "conclusion_fr": "Il n'y a pas de composition officielle ni d'alerte de dernière minute confirmée. Le niveau de confiance est moyen en raison des estimations statistiques et des résultats récents en dents de scie.",
+  "confiance": "moyen",
+  "enjeux_fr": "Brighton & Hove Albion FC cherche à conforter sa place dans le top 4 et sa qualification pour la Ligue des champions. Nottingham Forest FC lutte pour s'éloigner de la zone de relégation et capitaliser sur ses récents succès.",
+  "facts_hash": "cc095a64a3ce",
+  "generated_at": "2026-12-02T17:45:39Z",
+  "joueurs_cles": [
+   "Pascal Groß",
+   "Jack Hinshelwood",
+   "Charalampos Kostoulas",
+   "Yasin Ayari",
+   "Maxim De Cuyper",
+   "Malick Yalcouyé",
+   "Diego Gómez",
+   "Luka Vušković",
+   "Morgan Gibbs-White",
+   "Liam Delap",
+   "Dan Ndoye",
+   "Igor Jesus"
+  ],
+  "kind": "opinion rédigée par IA à partir des faits ci-dessus",
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "Le modèle statistique indique une forte probabilité de victoire pour Brighton, mais la forme récente de l'équipe montre des résultats irréguliers et des données de motivation limitées.",
+  "rapport_de_force_fr": "Brighton présente un bilan global supérieur avec 7 victoires en 12 matchs contre 3 pour Nottingham Forest. Le modèle statistique donne l'avantage à Brighton avec une estimation de 56.7% de victoires à l'extérieur.",
+  "scenario_fr": "Brighton devrait monopoliser le ballon et imposer son rythme offensif malgré des difficultés récentes. Nottingham Forest procèdera probablement par contres pour exploiter les espaces laissés par les visiteurs."
  },
  "opponent": "Nottingham Forest FC",
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-02T17:38:20Z"
+ "updated_at": "2026-12-02T17:45:39Z"
 }
