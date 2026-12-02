@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Analyse foot</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1 id="team-name">Analyse foot</h1>
+    <select id="team-select" aria-label="Équipe" hidden></select>
+  </div>
+  <p class="updated" id="updated">Chargement…</p>
+  <nav class="tabs" id="tabs" role="tablist">
+    <button role="tab" data-tab="diagnostic" aria-selected="true">Diagnostic</button>
+    <button role="tab" data-tab="matchs" aria-selected="false">Matchs à venir</button>
+    <button role="tab" data-tab="joueurs" aria-selected="false">Joueurs</button>
+    <button role="tab" data-tab="presse" aria-selected="false">Presse</button>
+    <button role="tab" data-tab="verification" aria-selected="false">Vérification</button>
+  </nav>
+</header>
+<main id="main"></main>
+<footer class="legend">
+  <span class="tag fait">Fait</span> donnée publiée par une source
+  <span class="tag estimation">Estimation</span> calcul à partir des données
+  <span class="tag opinion">Opinion</span> texte rédigé par IA
+  <p>Sources : football-data.org, api-football.com, presse via Google Actualités. Usage personnel.</p>
+</footer>
+<div id="tip" class="tip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
