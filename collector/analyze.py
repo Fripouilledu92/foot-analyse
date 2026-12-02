@@ -20,6 +20,7 @@ import urllib.request
 from datetime import timedelta
 
 import collect as c
+import news
 
 KEY = os.environ.get("GEMINI_API_KEY", "")
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-flash-latest").split(",")
@@ -193,13 +194,13 @@ def build_events(by_id, done):
     events = []
     for key, pairs in groups.items():
         pairs.sort(key=lambda p: (ORDER[p[0]["reliability"]], p[0]["published_at"] or ""))
-        best_item, best = pairs[0]  # la description vient de la source la plus fiable
+        best = representative([a for i, a in pairs if i["reliability"] == pairs[0][0]["reliability"]])
         official = {i["domain"] for i, _ in pairs if i["reliability"] == "officiel"}
         recognized = {i["domain"] for i, _ in pairs if i["reliability"] == "reconnu"}
         confirmed = bool(official) or len(recognized) >= 2
         dates = sorted(i["published_at"] or i["first_seen_at"] for i, _ in pairs)
         events.append({
-            "key": key, "category": best["category"], "persons": sorted({p for _, a in pairs for p in a["persons"]}),
+            "key": key, "category": best["category"], "persons": merge_names(p for _, a in pairs for p in a["persons"]),
             "summary_fr": best["summary_fr"], "tone": best["tone"], "impact": best["impact"],
             "why_fr": best["why_fr"], "kind": "interprétation IA d'après les titres",
             "confirmed": confirmed,
@@ -215,6 +216,34 @@ def build_events(by_id, done):
         })
     events.sort(key=lambda e: e["last_date"], reverse=True)
     return events
+
+
+def words(text):
+    return {w for w in news.normalize(text).split() if len(w) > 3}
+
+
+def representative(analyses):
+    """Parmi les sources les plus fiables, le résumé le plus proche de tous les autres."""
+    sample = analyses[:60]
+    count = {}
+    for a in sample:
+        for w in words(a["summary_fr"]):
+            count[w] = count.get(w, 0) + 1
+
+    def score(a):
+        ws = words(a["summary_fr"])
+        return sum(count[w] for w in ws) / (len(ws) or 1)
+    return max(sample, key=score)
+
+
+def merge_names(names):
+    """« Fabregas », « Cesc Fabregas » et « Cesc Fàbregas » désignent la même personne."""
+    kept = {}
+    for name in sorted(set(names), key=len, reverse=True):
+        key = news.normalize(name)
+        if key and not any(key in other.split() or key == other or f" {key} " in f" {other} " for other in kept):
+            kept[key] = name
+    return sorted(kept.values())
 
 
 def main():
