@@ -10,6 +10,8 @@ config/sources.json :
   non classé  tout le reste : ne doit jamais modifier une analyse à lui seul
 """
 import hashlib
+import time
+import urllib.error
 import re
 import sys
 import unicodedata
@@ -68,8 +70,15 @@ def collect_team(team, sources):
     days = NORMAL_DAYS if known else FIRST_RUN_DAYS
     added = 0
     for lang, edition in EDITIONS.items():
+        time.sleep(1.5)  # on espace les demandes pour ne pas saturer la source
         try:
             root = fetch_feed(team["news_query"], days, edition)
+        except urllib.error.HTTPError as e:
+            if e.code == 429:  # trop de demandes : ce n'est pas une panne, on reprendra au prochain passage
+                print(f"{team['slug']} presse {lang} : limite de la source atteinte, reprise au prochain passage")
+                continue
+            errors.append(f"{team['slug']} presse {lang} : HTTP {e.code}")
+            continue
         except Exception as e:  # une langue en panne ne bloque pas les autres
             errors.append(f"{team['slug']} presse {lang} : {type(e).__name__} {e}")
             continue
