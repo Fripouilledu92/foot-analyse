@@ -473,7 +473,7 @@
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "personnes": [],
      "resume": "Eintracht Francfort - Borussia Dortmund, match de Coupe d'Allemagne en direct le 02/12/2026.",
      "ton": "neutre"
@@ -538,15 +538,16 @@
     {
      "categorie": "blessure",
      "cle": "blessure-karetsas-absence-coupe",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
      "personnes": [
-      "Karetsas"
+      "Konstantinos Karetsas",
+      "Niko Kovac"
      ],
-     "resume": "Nouveau coup dur : Karetsas manquera au BVB au moins pour la coupe.",
+     "resume": "Niko Kovac cherche des réponses après une nouvelle blessure de Konstantinos Karetsas au Borussia Dortmund.",
      "ton": "negatif"
     },
     {
@@ -556,10 +557,80 @@
      "date": "2026-12-01",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 9,
      "personnes": [],
-     "resume": "En principe intransférable : le Milan va-t-il recruter un joueur clé du BVB cet hiver ?",
+     "resume": "L'AC Milan va-t-il recruter un cadre du Borussia Dortmund cet hiver ?",
      "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "depart-potentiel-nwaneri-arsenal",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 10,
+     "personnes": [
+      "Ethan Nwaneri",
+      "Niko Kovac"
+     ],
+     "resume": "Dortmund risque-t-il de perdre dès cet hiver Ethan Nwaneri, prêté par Arsenal ?",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "suivi-espoir-serie-a-depart-guirassy",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Serhou Guirassy"
+     ],
+     "resume": "Serhou Guirassy sur le départ ? Le BVB suivrait un espoir de Serie A.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "bvb-bayer-leverkusen-defaite-bundesliga",
+     "confirme": true,
+     "date": "2026-11-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 18,
+     "personnes": [
+      "Felix Nmecha",
+      "Serhou Guirassy"
+     ],
+     "resume": "Le Borussia Dortmund craque face au Bayer Leverkusen.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "critique-arbitrage-bvb-leverkusen",
+     "confirme": true,
+     "date": "2026-11-29",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "'Personne ne peut me dire que c'est hors-jeu' : Le BVB, indigné par l'arbitre après sa première défaite en Bundesliga.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "analyse-defaite-bvb-leverkusen",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Patrick Kleinmann"
+     ],
+     "resume": "Les raisons de la défaite du BVB : 'Manque d'ambiance et passivité étrange'.",
+     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -742,7 +813,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "0 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "2 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -987,5 +1058,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-02T18:07:52Z"
+ "updated_at": "2026-12-02T18:18:21Z"
 }
