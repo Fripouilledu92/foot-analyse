@@ -266,10 +266,13 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .chg .l { font-size: 0.82rem; color: var(--text2); } .chg .v { font-size: 1rem; font-variant-numeric: tabular-nums; }
 
 /* ---------- écussons, couleurs de club, calendrier ---------- */
-.crest { position: relative; display: inline-grid; place-items: center; width: var(--s); height: var(--s); flex: none; border-radius: 28%;
-  background: rgba(255, 255, 255, 0.94); vertical-align: middle; margin: 0 8px 0 0; overflow: hidden; box-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.08); }
-.crest b { font-size: calc(var(--s) * 0.36); font-weight: 700; color: #3a3a3c; letter-spacing: -0.02em; }
-.crest img { position: absolute; inset: 9%; width: 82%; height: 82%; object-fit: contain; background: rgba(255, 255, 255, 1); }
+.crest { display: inline-grid; place-items: center; width: var(--s); height: var(--s); flex: none; vertical-align: middle; margin: 0 8px 0 0; }
+.crest img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.crest b { display: none; }
+.crest.none { border-radius: 28%; background: var(--card2); }
+.crest.none b { display: block; font-size: calc(var(--s) * 0.36); font-weight: 700; color: var(--text2); letter-spacing: -0.02em; }
+.band .crest.none, .teamhead .crest.none { background: rgba(255, 255, 255, 0.22); } .band .crest.none b, .teamhead .crest.none b { color: inherit; }
+.band .crest img, .teamhead .crest img { filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.25)); }
 .vs .crest { margin: 0 10px 4px 0; } .vs .crest:last-child { margin: 0 0 4px 10px; }
 .band { display: flex; align-items: center; gap: 6px; margin: -22px -22px 0; padding: 18px 22px; border-radius: var(--r) var(--r) 0 0; }
 .band h2 { font-size: 1.45rem; margin: 0; color: inherit; } .band p { font-size: 0.8rem; opacity: 0.9; font-weight: 500; }
