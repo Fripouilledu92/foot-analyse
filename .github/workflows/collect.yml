@@ -29,6 +29,11 @@ jobs:
       - name: Collecter la presse
         if: always()
         run: python collector/news.py
+      - name: Analyser la presse
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python collector/analyze.py
       - name: Calculer les notes
         if: always()
         run: python collector/ratings.py
