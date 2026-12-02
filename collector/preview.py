@@ -26,7 +26,7 @@ import scores
 
 FREEZE = timedelta(minutes=30)
 HORIZON = timedelta(days=14)
-MAX_UPCOMING = 4
+MAX_UPCOMING = 3
 EVENT_WINDOW = timedelta(days=14)
 SHRINK = 5            # matchs fictifs « moyens » ajoutés à chaque équipe pour calmer les petits échantillons
 MAX_GOALS = 8
@@ -557,7 +557,8 @@ def main():
         first = True
         for m in todo:
             before = c.NOW < c.parse(m["kickoff"]) - FREEZE
-            preview(team, tdir, m, own, standings, results, first and before, players)
+            soon = c.parse(m["kickoff"]) - c.NOW <= timedelta(hours=48)  # presse de l'adversaire : seulement à l'approche du match
+            preview(team, tdir, m, own, standings, results, first and before and soon, players)
             first = first and not before
         verdicts(team, tdir)
         print(f"{team['slug']} : diagnostic à jour, {len(todo)} match(s) à venir")

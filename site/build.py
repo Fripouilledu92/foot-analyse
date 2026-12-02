@@ -48,7 +48,7 @@ def main():
     season = str(int(stamp[:4]) if int(stamp[5:7]) >= 7 else int(stamp[:4]) - 1)
     for t in teams:
         src, out = DATA / t["slug"], DIST / "data" / t["slug"]
-        for name in ("diagnosis", "events", "verdicts", "matches", "squad"):
+        for name in ("diagnosis", "events", "verdicts", "matches", "squad", "changes"):
             obj = read(src / f"{name}.json")
             if obj is not None:
                 dump(out / f"{name}.json", obj)

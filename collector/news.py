@@ -34,6 +34,7 @@ EDITIONS = {  # langue : paramètres de l'édition Google Actualités
 KEEP_DAYS = 45
 FIRST_RUN_DAYS = 7
 NORMAL_DAYS = 2
+QUIET_TTL = timedelta(hours=3)
 errors = []
 
 
@@ -63,9 +64,20 @@ def fetch_feed(query, days, edition):
         return ET.fromstring(r.read())
 
 
-def collect_team(team, sources):
+def match_near(tdir, hours=6):
+    lo, hi = c.iso(c.NOW - timedelta(hours=4)), c.iso(c.NOW + timedelta(hours=hours))
+    dates = [m["utc_date"] for m in c.read(tdir / "matches.json", {"matches": []})["matches"]]
+    dates += [fx["utc_date"] for fx in c.read(tdir / "af_fixtures.json", {}).values()]
+    return any(lo <= d <= hi for d in dates)
+
+
+def collect_team(team, sources, force=False):
     path = c.DATA / team["slug"] / "news.json"
     store = c.read(path, {"items": []})
+    # Hors période de match, la presse d'une équipe n'est relue que toutes les 3 heures.
+    last = store.get("fetched_at")
+    if not force and last and c.parse(last) > c.NOW - QUIET_TTL and not match_near(c.DATA / team["slug"]):
+        return 0, len(store["items"])
     known = {i["id"]: i for i in store["items"]}
     days = NORMAL_DAYS if known else FIRST_RUN_DAYS
     added = 0
@@ -108,7 +120,7 @@ def collect_team(team, sources):
     limit = c.iso(c.NOW - timedelta(days=KEEP_DAYS))
     items = [i for i in known.values() if (i["published_at"] or i["first_seen_at"]) >= limit]
     items.sort(key=lambda i: (i["published_at"] or i["first_seen_at"], i["id"]), reverse=True)
-    c.write(path, {"source": "Google Actualités (flux RSS) : titres et liens uniquement",
+    c.write(path, {"fetched_at": c.iso(c.NOW), "source": "Google Actualités (flux RSS) : titres et liens uniquement",
                    "query": team["news_query"], "items": items})
     return added, len(items)
 

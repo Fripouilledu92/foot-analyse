@@ -254,6 +254,7 @@ function renderDiagnostic(d) {
         <p class="sub">${dateTime(nm.kickoff)} · ${nm.home ? "à domicile" : "à l'extérieur"} · touche pour l'analyse complète</p></div>
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
+  ${changesCard(d, i++)}
   <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note." })}</section>
   <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même." }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
   <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
@@ -467,6 +468,26 @@ function lineupBlock(p, team) {
     <p class="fine">Publiée ${dateTime((lu.team || lu.opponent || {}).captured_at)}. Source : composition officielle via api-football.com.</p>`;
 }
 
+// ---------- changements depuis la dernière collecte ----------
+function changesCard(d, i) {
+  const e = (d.changes?.entries || [])[0];
+  if (!e) return `<section class="card" style="--i:${i}"><div class="eyebrow">Depuis la dernière collecte</div><p class="note">Aucun changement enregistré pour l'instant. Ce bloc se remplit dès qu'un chiffre bouge entre deux collectes.</p></section>`;
+  const fav = e.items.filter((x) => x.favorable === true).length, unf = e.items.filter((x) => x.favorable === false).length;
+  const row = (x) => { const cls = x.favorable === true ? "up" : x.favorable === false ? "down" : "flat";
+    const val = x.before === null || x.before === undefined ? esc(x.after ?? "") + (typeof x.after === "number" ? esc(x.unit) : "")
+      : `<span class="sub">${esc(x.before)}${esc(x.unit)}</span> → <b>${esc(x.after)}${esc(x.unit)}</b>`;
+    return `<div class="chg ${cls}"><i></i><div><div class="l">${esc(x.label)}</div><div class="v">${val}</div></div>
+      <span class="pill ${x.favorable === true ? "ok" : x.favorable === false ? "no" : ""}">${x.favorable === true ? "Favorable" : x.favorable === false ? "Défavorable" : "Neutre"}</span></div>`; };
+  const group = (scope, title) => { const it = e.items.filter((x) => x.scope === scope); return it.length ? `<h3>${title}</h3>${it.map(row).join("")}` : ""; };
+  const older = (d.changes.entries || []).slice(1, 6);
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Depuis la dernière collecte ${pill("fait", "Fait")}</div>
+    <h2>${fav > unf ? "Évolution plutôt favorable" : unf > fav ? "Évolution plutôt défavorable" : "Évolution équilibrée"}</h2>
+    <p class="sub">${fav} changement(s) favorable(s), ${unf} défavorable(s), ${e.items.length - fav - unf} neutre(s). Entre ${dateTime(e.since)} et ${dateTime(e.at)}.</p>
+    ${group("match", "Pour les matchs à venir")}${group("forme", "Pour la forme générale")}${group("info", "Informations")}
+    ${older.length ? `<details class="more"><summary>Voir les changements précédents</summary>${older.map((o) => `<h3>${dateTime(o.at)}</h3>${o.items.map(row).join("")}`).join("")}</details>` : ""}
+    <p class="fine">${esc(d.changes.note || "")}</p></section>`;
+}
+
 // ---------- notes de synthèse : forme, motivation, victoires ----------
 function components(score) {
   return (score?.components || []).map((c) => `<div class="comp">
@@ -626,9 +647,9 @@ function render() {
 
 async function loadTeam(slug) {
   const base = `data/${slug}/`;
-  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad] = await Promise.all(
-    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad"].map((n) => getJSON(`${base}${n}.json`)));
-  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad };
+  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes] = await Promise.all(
+    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad", "changes"].map((n) => getJSON(`${base}${n}.json`)));
+  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes };
 }
 
 function stamp(meta) {

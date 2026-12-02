@@ -3,14 +3,17 @@
 // 1. Il sert le site. Les pages et les données sont lues dans le dossier public/
 //    du dépôt GitHub privé, donc le site est à jour dès que la collecte a écrit.
 // 2. Il déclenche la collecte : toutes les 45 minutes en temps normal, toutes les
-//    15 minutes autour d'un match (de 2 h 15 avant à 3 h 15 après le coup d'envoi).
+//    15 minutes autour d'un match (voir WINDOWS). Le rythme de base se règle avec BASE_MINUTES.
 //
 // Réglages (wrangler.toml) : GH_REPO = "compte/depot", GATE = "closed" tant que
 // l'accès privé Cloudflare Access n'est pas activé. Secret : GH_TOKEN.
 
 const TYPES = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8",
   json: "application/json; charset=utf-8", txt: "text/plain; charset=utf-8", svg: "image/svg+xml" };
-const BEFORE = 135 * 60e3, AFTER = 195 * 60e3;
+const MIN = 60e3;
+// Autour d'un match : toutes les 15 minutes de 1 h 45 avant à 30 minutes après le coup d'envoi
+// (composition, alertes, gel), puis de nouveau de 1 h 45 à 2 h 45 après (stats du match terminé).
+const WINDOWS = [[-105 * MIN, 30 * MIN], [105 * MIN, 165 * MIN]];
 
 function github(env, path, init = {}) {
   return fetch(`https://api.github.com/repos/${env.GH_REPO}/${path}`, {
@@ -54,9 +57,12 @@ async function schedule(event, env) {
   let near = false;
   try {
     const r = await github(env, "contents/public/data/schedule.json?ref=main");
-    if (r.ok) near = ((await r.json()).kickoffs || []).some((k) => { const t = Date.parse(k); return now >= t - BEFORE && now <= t + AFTER; });
+    if (r.ok) near = ((await r.json()).kickoffs || []).some((k) => { const d = now - Date.parse(k); return WINDOWS.some(([a, b]) => d >= a && d <= b); });
   } catch { /* sans calendrier, on garde le rythme normal */ }
-  if (!near && slot % 3 !== 0) return; // rythme normal : un passage sur trois, soit toutes les 45 minutes
+  // Rythme normal : toutes les BASE_MINUTES le jour, toutes les 3 heures la nuit (23 h à 6 h UTC).
+  const hour = new Date(now).getUTCHours(), night = hour >= 23 || hour < 6;
+  const every = night ? 12 : Math.max(1, Math.round(Number(env.BASE_MINUTES || 45) / 15));
+  if (!near && slot % every !== 0) return;
   const r = await github(env, "actions/workflows/collect.yml/dispatches", {
     method: "POST", headers: { Accept: "application/vnd.github+json", "content-type": "application/json" },
     body: JSON.stringify({ ref: "main" }),

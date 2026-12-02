@@ -260,6 +260,11 @@ details.sec > summary::after { color: var(--blue); }
 details.sec .secbody { padding: 0 0 18px; }
 details.sec .secbody > h3:first-child { margin-top: 0; }
 
+.chg { display: grid; grid-template-columns: 4px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 0.5px solid var(--hair); }
+.chg:last-of-type { border-bottom: 0; }
+.chg > i { align-self: stretch; border-radius: 4px; background: var(--gray); } .chg.up > i { background: var(--green); } .chg.down > i { background: var(--red); }
+.chg .l { font-size: 0.82rem; color: var(--text2); } .chg .v { font-size: 1rem; font-variant-numeric: tabular-nums; }
+
 @media (prefers-reduced-motion: reduce) {
   .card { transform: none; transition: opacity 200ms ease; transition-delay: 0s; }
   .ring .arc, .draw, .fade, .gd i, .hbar .t i, .tape .h i, .heat .cell, .radar-poly, .track-pos em, .seg .thumb { transition: none !important; }

@@ -29,6 +29,8 @@ PAUSE = 6.5  # secondes entre deux appels : les deux services limitent à 10 par
 FINISHED = {"FT", "AET", "PEN"}  # match terminé
 DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien à capturer
 MATCH_LENGTH = timedelta(minutes=105)
+FD_TTL = timedelta(hours=3)
+AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour : au-delà du premier seuil, plus de matchs de référence
 REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
 LINEUP_BEFORE = timedelta(minutes=80)
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
@@ -95,7 +97,23 @@ def fd_get(path):
     return fetch("football_data", FD + path, {"X-Auth-Token": FD_KEY})
 
 
+def af_used(add=0):
+    """Compteur du jour pour API-Football (100 requêtes gratuites par jour)."""
+    path = DATA / "_state" / "af_budget.json"
+    b = read(path, {})
+    today = NOW.strftime("%Y-%m-%d")
+    if b.get("date") != today:
+        b = {"date": today, "calls": 0}
+    if add:
+        b["calls"] += add
+        write(path, b)
+    return b["calls"]
+
+
 def af_get(path, **params):
+    if af_used() >= AF_HARD:
+        raise RuntimeError("quota API-Football du jour presque épuisé, appel reporté")
+    af_used(1)
     url = AF + path + "?" + urllib.parse.urlencode(params)
     j = fetch("api_football", url, {"x-apisports-key": AF_KEY})
     if j.get("errors"):  # ce service répond 200 même en cas de refus
@@ -106,33 +124,77 @@ def af_get(path, **params):
 # ---------- football-data.org : calendrier, résultats, classements ----------
 
 def collect_football_data(teams):
+    """Une lecture par compétition (et non plus par équipe) : le coût ne grandit pas avec le nombre d'équipes.
+
+    Calendrier et scores : relus à chaque passage seulement si un match de la compétition est en cours ou
+    proche, sinon toutes les 3 heures. Classement et buteurs : toutes les 3 heures, ou dès qu'un match vient
+    de se terminer.
+    """
     season = NOW.year if NOW.month >= 7 else NOW.year - 1
-    competitions = {}
+    codes = sorted({code for t in teams for code in t.get("competitions", [])} | {"CL"})
+    stale = iso(NOW - FD_TTL)
+    for code in codes:
+        path = DATA / "_matches" / f"{code}.json"
+        old = read(path, None)
+        live = bool(old) and any(iso(NOW - timedelta(hours=3, minutes=30)) <= m["utc_date"] <= iso(NOW + timedelta(minutes=20))
+                                 for m in old["matches"])
+        comp = old
+        if not old or old.get("fetched_at", "") < stale or live:
+            try:
+                j = fd_get(f"/competitions/{code}/matches?season={season}")
+                comp = {
+                    "source": "football-data.org", "competition": code, "fetched_at": iso(NOW),
+                    "name": (j.get("competition") or {}).get("name") or (old or {}).get("name") or code,
+                    "matches": [{
+                        "id": m["id"], "utc_date": m["utcDate"], "status": m["status"], "stage": m.get("stage"),
+                        "matchday": m.get("matchday"),
+                        "home_id": m["homeTeam"]["id"], "home": m["homeTeam"]["name"],
+                        "away_id": m["awayTeam"]["id"], "away": m["awayTeam"]["name"],
+                        "home_goals": m["score"]["fullTime"]["home"], "away_goals": m["score"]["fullTime"]["away"],
+                    } for m in j.get("matches", []) if m["homeTeam"].get("id") and m["awayTeam"].get("id")]}
+                write(path, comp)
+            except RuntimeError as e:
+                errors.append(f"matchs {code} : {e}")
+        if not comp:
+            continue
+        finished = sum(m["status"] == "FINISHED" for m in comp["matches"])
+        table_path = DATA / "_standings" / f"{code}.json"
+        table = read(table_path, None)
+        if table and table.get("fetched_at", "") >= stale and table.get("finished") == finished:
+            continue
+        try:
+            j = fd_get(f"/competitions/{code}/standings")
+            tables = [{"group": s.get("group"), "table": [{
+                "position": r["position"], "team_id": r["team"]["id"], "team": r["team"]["name"],
+                "played": r["playedGames"], "won": r["won"], "draw": r["draw"], "lost": r["lost"],
+                "points": r["points"], "goals_for": r["goalsFor"], "goals_against": r["goalsAgainst"],
+                "goal_difference": r["goalDifference"]} for r in s["table"]]}
+                for s in j.get("standings", []) if s.get("type") == "TOTAL"]
+            write(table_path, {"source": "football-data.org", "competition": code, "name": comp["name"],
+                               "fetched_at": iso(NOW), "finished": finished,
+                               "matchday": (j.get("season") or {}).get("currentMatchday"), "tables": tables})
+            j = fd_get(f"/competitions/{code}/scorers?limit=100")
+            write(DATA / "_scorers" / f"{code}.json", {
+                "source": "football-data.org", "competition": code,
+                "scorers": [{"player": x["player"]["name"], "team_id": x["team"]["id"], "team": x["team"]["name"],
+                             "goals": x.get("goals"), "assists": x.get("assists"), "played": x.get("playedMatches")}
+                            for x in j.get("scorers", [])]})
+        except RuntimeError as e:
+            errors.append(f"classement ou buteurs {code} : {e}")
+
+    comps = {f.stem: read(f, {"matches": []}) for f in sorted((DATA / "_matches").glob("*.json"))}
     for t in teams:
         if not t.get("fd_id"):
             continue
-        try:
-            j = fd_get(f"/teams/{t['fd_id']}/matches?season={season}")
-        except RuntimeError as e:
-            errors.append(f"{t['slug']} calendrier : {e}")
-            continue
-        matches = []
-        for m in j.get("matches", []):
-            competitions[m["competition"]["code"]] = m["competition"]["name"]
-            matches.append({
-                "fd_id": m["id"],
-                "utc_date": m["utcDate"],
-                "status": m["status"],
-                "competition": m["competition"]["code"],
-                "competition_name": m["competition"]["name"],
-                "matchday": m.get("matchday"),
-                "stage": m.get("stage"),
-                "home": {"id": m["homeTeam"]["id"], "name": m["homeTeam"]["name"]},
-                "away": {"id": m["awayTeam"]["id"], "name": m["awayTeam"]["name"]},
-                "score": m["score"].get("fullTime"),
-                "half_time": m["score"].get("halfTime"),
-                "winner": m["score"].get("winner"),
-            })
+        matches = [{
+            "fd_id": m.get("id"), "utc_date": m["utc_date"], "status": m["status"],
+            "competition": code, "competition_name": comp.get("name", code),
+            "matchday": m.get("matchday"), "stage": m.get("stage"),
+            "home": {"id": m["home_id"], "name": m["home"]}, "away": {"id": m["away_id"], "name": m["away"]},
+            "score": {"home": m["home_goals"], "away": m["away_goals"]},
+        } for code, comp in comps.items() for m in comp["matches"] if t["fd_id"] in (m["home_id"], m["away_id"])]
+        matches.sort(key=lambda m: m["utc_date"])
+        write(DATA / t["slug"] / "matches.json", {"source": "football-data.org", "season": season, "matches": matches})
         squad_path = DATA / t["slug"] / "squad.json"
         if read(squad_path, {}).get("fetched_on") != NOW.strftime("%Y-%m-%d"):
             try:  # l'effectif change peu : une lecture par jour suffit
@@ -145,57 +207,6 @@ def collect_football_data(teams):
                               for p in sq.get("squad", [])]})
             except RuntimeError as e:
                 errors.append(f"{t['slug']} effectif : {e}")
-        matches.sort(key=lambda m: m["utc_date"])
-        write(DATA / t["slug"] / "matches.json",
-              {"source": "football-data.org", "season": season, "matches": matches})
-
-    for code, name in sorted(competitions.items()):
-        try:
-            j = fd_get(f"/competitions/{code}/standings")
-        except RuntimeError as e:
-            errors.append(f"classement {code} : {e}")
-            continue
-        tables = []
-        for s in j.get("standings", []):
-            if s.get("type") != "TOTAL":
-                continue
-            tables.append({"group": s.get("group"), "table": [{
-                "position": r["position"], "team_id": r["team"]["id"], "team": r["team"]["name"],
-                "played": r["playedGames"], "won": r["won"], "draw": r["draw"], "lost": r["lost"],
-                "points": r["points"], "goals_for": r["goalsFor"], "goals_against": r["goalsAgainst"],
-                "goal_difference": r["goalDifference"],
-            } for r in s["table"]]})
-        write(DATA / "_standings" / f"{code}.json",
-              {"source": "football-data.org", "competition": code, "name": name,
-               "matchday": (j.get("season") or {}).get("currentMatchday"), "tables": tables})
-
-        # Tous les matchs de la compétition : forme de chaque équipe et buts domicile/extérieur.
-        try:
-            j = fd_get(f"/competitions/{code}/matches?season={season}")
-        except RuntimeError as e:
-            errors.append(f"matchs {code} : {e}")
-            continue
-        write(DATA / "_matches" / f"{code}.json", {
-            "source": "football-data.org", "competition": code, "name": name,
-            "matches": [{
-                "utc_date": m["utcDate"], "status": m["status"], "stage": m.get("stage"),
-                "matchday": m.get("matchday"),
-                "home_id": m["homeTeam"]["id"], "home": m["homeTeam"]["name"],
-                "away_id": m["awayTeam"]["id"], "away": m["awayTeam"]["name"],
-                "home_goals": m["score"]["fullTime"]["home"], "away_goals": m["score"]["fullTime"]["away"],
-            } for m in j.get("matches", []) if m["homeTeam"].get("id") and m["awayTeam"].get("id")]})
-
-        # Buteurs de la compétition (fait publié par la source).
-        try:
-            j = fd_get(f"/competitions/{code}/scorers?limit=100")
-        except RuntimeError as e:
-            errors.append(f"buteurs {code} : {e}")
-            continue
-        write(DATA / "_scorers" / f"{code}.json", {
-            "source": "football-data.org", "competition": code,
-            "scorers": [{"player": x["player"]["name"], "team_id": x["team"]["id"], "team": x["team"]["name"],
-                         "goals": x.get("goals"), "assists": x.get("assists"), "played": x.get("playedMatches")}
-                        for x in j.get("scorers", [])]})
 
 
 # ---------- API-Football : stats détaillées, fenêtre de 3 jours ----------
@@ -204,6 +215,12 @@ def collect_api_football(teams):
     by_af = {t["af_id"]: t for t in teams if t.get("af_id")}
     if not by_af:
         return
+    try:  # on recale notre compteur sur celui du fournisseur (cet appel ne compte pas dans le quota)
+        remote = fetch("api_football", AF + "/status", {"x-apisports-key": AF_KEY})["response"]["requests"]["current"]
+        if remote > af_used():
+            af_used(remote - af_used())
+    except Exception:
+        pass
     today = NOW.date()
     window = [str(today - timedelta(days=1)), str(today), str(today + timedelta(days=1))]
 
@@ -309,7 +326,7 @@ def collect_reference(pool, window, tracked):
         if px["utc_date"][:10] not in window or px["status"] in DEAD or px["tries"] >= 4:
             px["dropped"] = px["utc_date"][:10] < window[0] or px["status"] in DEAD or px["tries"] >= 4
             continue
-        if NOW < parse(px["utc_date"]) + timedelta(minutes=150) or done >= REF_PER_RUN:
+        if NOW < parse(px["utc_date"]) + timedelta(minutes=150) or done >= REF_PER_RUN or af_used() >= AF_SOFT:
             continue
         done += 1
         px["tries"] += 1

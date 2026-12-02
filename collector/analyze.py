@@ -79,7 +79,14 @@ class QuotaError(Exception):
     pass
 
 
+AI_PER_RUN = int(os.environ.get("MAX_AI_PER_RUN", "12"))  # plafond d'appels IA par passage, toutes équipes confondues
+_asked = [0]
+
+
 def ask(prompt, schema=SCHEMA):
+    if _asked[0] >= AI_PER_RUN:
+        raise QuotaError("plafond d'appels IA du passage atteint")
+    _asked[0] += 1
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
