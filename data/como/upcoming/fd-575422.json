@@ -1,7 +1,26 @@
 {
  "competition": "UEFA Champions League",
  "facts": {
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Côme est éliminé de la Coupe d'Italie après une défaite 2-0 à domicile contre Cremonese, avec des tensions signalées entre Pecchia et Fabregas.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "tensions-pecchia-fabregas-apres-match",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYTROLWZXWEZndzhrTVJqZ0VOdGhTTGI3NnJNVXJpOXA2RDNfZEdtbEE1aGJPUlFjQlpxbzRZTTd0aEZrdVFlc1ZtUEcxVWxMWFpySzJFelV3bThxR0lCcGNGbTNyY2l1dm4zakVGdjVlRkphQjVuVS1JSEVycHRvQnlKaEgtYXd0R0QwNjE0MDJBWF9OTS15TlZOTm0yLUkyRjZVR2NnZGp5dl91N01lU3UzaUlqMTVOMll6QmZzazBWYjVKcV9Kb2g4RjhPTlBvY1E?oc=5",
+      "media": "CalcioNapoli24",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Como 1907",
+    "time": "2026-12-02T22:15:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 1,
    "matches": [
@@ -460,6 +479,38 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "resultat-como-cremonese-0-2-coppa-italia",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Berti",
+      "Cesc Fabregas",
+      "Fellipe Jack",
+      "Sanchez"
+     ],
+     "resume": "Côme s'incline 0-2 face à Cremonese et Fabregas est éliminé de la Coupe d'Italie.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-fabregas-apres-match-cremonese",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Cesc Fabregas",
+      "Diao"
+     ],
+     "resume": "Fabregas minimise la situation en évoquant de la malchance et l'impossibilité de toujours gagner.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "avant-match-coppa-italia",
      "confirme": true,
@@ -482,6 +533,21 @@
      ],
      "resume": "Compo officielles pour le match de Coupe d'Italie entre Côme et Cremonese.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "tensions-pecchia-fabregas-apres-match",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Cesc Fabregas",
+      "Pecchia"
+     ],
+     "resume": "Côme est éliminé de la Coupe d'Italie après une défaite 2-0 à domicile contre Cremonese, avec des tensions signalées entre Pecchia et Fabregas.",
+     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -534,7 +600,7 @@
      "nb_sources": 11,
      "personnes": [
       "Addai",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao"
      ],
      "resume": "Fabregas annonce que Diao revient mais ne sera pas titulaire, et que Caqueret et Addai récupèrent.",
@@ -565,7 +631,7 @@
      "impact": "moyen",
      "nb_sources": 14,
      "personnes": [
-      "Cesc Fabregas"
+      "Cesc Fàbregas"
      ],
      "resume": "Cesc Fabregas vise les quarts de finale en Coppa Italia.",
      "ton": "neutre"
@@ -614,7 +680,7 @@
      "impact": "fort",
      "nb_sources": 10,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Chalobah",
       "Nico Paz"
      ],
@@ -661,7 +727,7 @@
      "nb_sources": 36,
      "personnes": [
       "Anastasios Douvikas",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Nico Paz"
      ],
      "resume": "Como 1907 s'impose 3-0 contre la Juventus.",
@@ -916,8 +982,8 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclarations confirmées : 2 positives, 0 négatives",
-       "value": 67,
+       "raw": "7 déclarations confirmées : 2 positives, 0 négatives",
+       "value": 64,
        "weight": 25
       },
       {
@@ -948,7 +1014,7 @@
      "confidence": "faible",
      "coverage_pct": 90,
      "kind": "estimation",
-     "value": 75
+     "value": 74
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1185,28 +1251,34 @@
  "key": "fd-575422",
  "kickoff": "2026-12-09T17:45:00Z",
  "narrative": {
-  "adversaire_fr": "Le Real Betis Balompié totalise 12 points en Ligue des Champions avec 10 buts marqués et 6 encaissés. Lors de ses cinq derniers matchs dans la compétition, l'équipe a obtenu 4 victoires et 1 défaite.",
+  "adversaire_fr": "Real Betis Balompié possède 12 points en 5 matchs de Ligue des Champions, avec 10 buts marqués et 6 encaissés. Lors de ses cinq derniers matchs dans la compétition, le Betis a enchaîné 4 victoires et 1 défaite.",
   "available": true,
-  "conclusion_fr": "Aucune composition officielle ni alerte de dernière minute n'est disponible. Le niveau de confiance est faible en raison des incertitudes sur les compositions et de la nature estimée des données statistiques.",
+  "conclusion_fr": "Le niveau de confiance est faible en raison des données parcellaires sur certains profils et de la complexité de cette confrontation européenne. La prudence reste de mise malgré l'estimation du modèle statistique.",
   "confiance": "faible",
-  "enjeux_fr": "Como 1907 et le Real Betis Balompié s'affrontent en Ligue des Champions. Les deux équipes comptent 12 points après 5 matchs et luttent pour la qualification directe dans le top 8, avec seulement 2 points d'écart.",
-  "facts_hash": "0b3139882284",
-  "generated_at": "2026-12-02T17:45:39Z",
+  "enjeux_fr": "Como 1907 et Real Betis Balompié comptent chacun 12 points dans la phase de ligue de l'UEFA Champions League. Les deux équipes se situent près de la huitième place, avec un écart de 2 points pour la qualification directe.",
+  "facts_hash": "2f458e7122ca",
+  "generated_at": "2026-12-02T22:33:17Z",
   "joueurs_cles": [
+   "Cucho Hernández",
+   "Bartra",
+   "Isco",
+   "Troy Parrott",
    "Anastasios Douvikas",
    "Nico Paz",
    "Martin Baturina",
-   "Cucho Hernández",
-   "Isco"
+   "Jacobo Ramón",
+   "Assane Diao",
+   "Lucas Da Cunha",
+   "Maximo Perrone"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car le modèle statistique repose sur des estimations et la couverture de certains aspects est limitée, notamment l'absence de notes de forme individuelles complètes.",
-  "rapport_de_force_fr": "Le modèle statistique estime une légère faveur pour Como 1907 avec 44.9 pour cent de chances de victoire à l'extérieur contre 34.2 pour cent pour le Real Betis Balompié. Les deux formations affichent une dynamique similaire en Ligue des Champions avec 4 victoires et 1 défaite.",
-  "scenario_fr": "Le modèle anticipe un match très offensif avec une forte probabilité de voir les deux équipes marquer et plus de 2.5 buts. Les scores les plus probables incluent une victoire de Como 1907 ou un score parité."
+  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de motivation et de forme des joueurs affichent des valeurs nulles ou non évaluées, et le modèle statistique indique lui-même une confiance faible.",
+  "rapport_de_force_fr": "Le modèle statistique estime une probabilité de victoire de 44.9 pour cent pour Como 1907 et de 34.2 pour cent pour Real Betis Balompié, avec 20.9 pour cent de match nul. Les deux formations affichent un bilan identique de 4 victoires et 1 défaite dans la compétition.",
+  "scenario_fr": "Le modèle statistique prévoit une rencontre ouverte avec une forte probabilité de voir les deux équipes marquer et plus de 2.5 buts dans le match. Les scores les plus probables incluent une victoire de Côme 2 à 1 ou un match nul 1 partout."
  },
  "opponent": "Real Betis Balompié",
  "opponent_fd_id": 90,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-02T22:17:10Z"
+ "updated_at": "2026-12-02T22:33:17Z"
 }
