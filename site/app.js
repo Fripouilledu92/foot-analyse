@@ -4,7 +4,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $("#main"), tip = $("#tip");
-const state = { teams: [], slug: null, tab: "diagnostic", data: {}, player: null, season: null, confirmedOnly: false };
+const state = { teams: [], slug: null, tab: "equipes", data: {}, player: null, season: null, confirmedOnly: false };
 let uid = 0;
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -251,6 +251,9 @@ function renderDiagnostic(d) {
         <p class="sub">${dateTime(nm.kickoff)} · ${nm.home ? "à domicile" : "à l'extérieur"}</p></div>
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
+  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note." })}</section>
+  <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même." }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
+  ${winCard(f.win_stats, d.team.name, i++)}
   ${Object.values(f.standings || {}).map((s) => standingCard(s, i++)).join("")}
   <section class="card c8" style="--i:${i++}"><div class="eyebrow">Forme de l'équipe ${pill("fait", "Fait")}</div>
     <h2>Points pris sur 5 matchs glissants</h2><p class="sub">Maximum 15. En dessous : l'écart de buts de chaque match.</p>
@@ -303,7 +306,7 @@ function renderMatch(p, team, i) {
     ${m.score_grid ? heat(m.score_grid, short(homeName), short(awayName)) : `<div class="chips">${m.likely_scores.map((s) => `<span class="chip">${esc(short(homeName))} ${s.home}-${s.away} ${esc(short(awayName))} · ${fr(s.probability)} %</span>`).join("")}</div>`}
     <p class="fine">${esc(m.method)}</p>`
     : `<p class="note" style="margin-top:14px">Probabilités : N/A. ${esc(m.reason)}.</p>`;
-  const cmp = tape([
+  const cmp = tape(t.profile ? compareRows(p) : [
     { label: "Points par match", team: perGame(t.standing, "points"), opp: perGame(o.standing, "points") },
     { label: "Buts marqués par match", team: perGame(t.standing, "goals_for"), opp: perGame(o.standing, "goals_for") },
     { label: "Buts encaissés par match", team: perGame(t.standing, "goals_against"), opp: perGame(o.standing, "goals_against") },
@@ -316,7 +319,9 @@ function renderMatch(p, team, i) {
     <p class="fine">Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
   const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée sur l'adversaire.</p>`);
   return `<section class="card" style="--i:${i}">${head}${model}
+    ${t.profile ? duel(p, team) : ""}
     <h3>Face à face ${pill("fait", "Fait")}</h3>${cmp}
+    ${t.profile ? history(p, team) : ""}
     <div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
     <h3>Analyse</h3>${narrative(p.narrative, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])}
     ${p.narrative?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${p.narrative.joueurs_cles.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}
@@ -402,8 +407,120 @@ function renderVerification(d) {
     <p class="fine">${esc(v.note)}</p></section>`;
 }
 
+// ---------- notes de synthèse : forme, motivation, victoires ----------
+function components(score) {
+  return (score?.components || []).map((c) => `<div class="comp">
+    <div class="top2"><span>${esc(c.label)}<small>poids ${c.weight} %</small></span><b>${c.value === null ? "N/A" : c.value}</b></div>
+    <div class="t">${c.value === null ? "" : `<i style="width:${c.value}%;background:${tone(c.value)}"></i>`}</div>
+    <p>${esc(c.raw || "Donnée non disponible : cette composante est sortie du calcul, elle ne compte pas pour zéro.")}</p><p>${esc(c.definition)}</p></div>`).join("");
+}
+
+function scoreBlock(score, { eyebrow, title, sub = "", size = 132 }) {
+  const v = score?.value ?? null;
+  return `<div class="eyebrow">${esc(eyebrow)} ${pill("", "Estimation")} ${conf(score?.confidence)}</div>
+    <div class="row" style="flex-wrap:nowrap">${ring(v, { size, stroke: 14, sub: "/100", color: tone(v) })}
+      <div class="grow"><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p>
+      ${v === null ? `<p class="fine">${esc(score?.reason || "N/A")}</p>` : score.coverage_pct < 100 ? `<p class="fine">Calculée sur ${score.coverage_pct} % des composantes, les autres sont N/A.</p>` : ""}</div></div>
+    <details class="more"><summary>Voir le détail du calcul</summary>${components(score)}</details>`;
+}
+
+function winCard(w, name, i) {
+  if (!w) return `<section class="card" style="--i:${i}"><div class="eyebrow">Statistiques de victoire</div><p class="note">Aucun match terminé dans les compétitions couvertes.</p></section>`;
+  const o = w.overall, st = w.streaks || {}, pct = (r) => (r ? r.win_pct : null);
+  const names = { SA: "Serie A", CL: "Ligue des champions", PL: "Premier League", PD: "Liga", BL1: "Bundesliga", FL1: "Ligue 1" };
+  const rows = [
+    ...Object.entries(w.by_competition || {}).map(([k, r]) => [names[k] || k, r]),
+    ["Contre le haut du classement", w.vs_top_half], ["Contre le bas du classement", w.vs_bottom_half],
+    ["10 derniers matchs", w.last10], ["5 derniers matchs", w.last5]].filter(([, r]) => r);
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Statistiques de victoire ${pill("fait", "Fait")}</div>
+    <h2>${esc(short(name))} gagne ${fr(o.win_pct)} % de ses matchs</h2><p class="sub num">${o.won} victoires, ${o.draw} nuls, ${o.lost} défaites en ${o.played} matchs · ${fr(o.points_per_game, 2)} point par match</p>
+    <div class="rings" style="margin-top:18px">
+      <div>${ring(o.win_pct, { size: 108, stroke: 12, text: Math.round(o.win_pct) + "%", color: "var(--green)" })}<div class="lab">Victoires<br>en général</div></div>
+      <div>${ring(pct(w.home), { size: 108, stroke: 12, text: w.home ? Math.round(w.home.win_pct) + "%" : null, color: "var(--blue)" })}<div class="lab">Victoires<br>à domicile</div></div>
+      <div>${ring(pct(w.away), { size: 108, stroke: 12, text: w.away ? Math.round(w.away.win_pct) + "%" : null, color: "var(--teal)" })}<div class="lab">Victoires<br>à l'extérieur</div></div>
+      <div>${ring(o.unbeaten_pct, { size: 108, stroke: 12, text: Math.round(o.unbeaten_pct) + "%", color: "var(--gray)" })}<div class="lab">Matchs<br>sans défaite</div></div></div>
+    <h3>Taux de victoire selon le contexte</h3>
+    ${hbars(rows.map(([label, r]) => ({ label, sub: `${r.won} V · ${r.draw} N · ${r.lost} D`, value: fr(r.win_pct, 0) + " %", tip: `${label} : ${r.won} victoires sur ${r.played} matchs`, parts: [{ value: r.win_pct, color: "var(--green)" }] })), { max: 100 })}
+    <div class="stat3">
+      <div><b>${st.current_wins || 0}</b>victoires de suite, en cours</div>
+      <div><b>${st.current_unbeaten || 0}</b>matchs sans défaite, en cours</div>
+      <div><b>${st.longest_wins || 0}</b>plus longue série de victoires</div>
+      <div><b>${fr(o.clean_sheet_pct, 0)} %</b>matchs sans encaisser</div>
+      <div><b>${fr(o.scored_2_plus_pct, 0)} %</b>matchs avec 2 buts ou plus</div>
+      <div><b>${fr(o.failed_to_score_pct, 0)} %</b>matchs sans marquer</div></div>
+    <p class="fine">Compétitions couvertes par la source gratuite uniquement, hors coupe nationale.</p></section>`;
+}
+
+function duel(p, team) {
+  const t = p.facts.team.profile, o = p.facts.opponent.profile, a = short(team.name), b = short(p.opponent);
+  if (!t) return "";
+  const pair = (label, x, y) => `<div><div class="rings" style="grid-template-columns:1fr 1fr">
+      <div>${ring(x?.value ?? null, { size: 100, stroke: 11, color: "var(--blue)", sub: "/100" })}<div class="lab">${esc(a)}</div></div>
+      <div>${ring(y?.value ?? null, { size: 100, stroke: 11, color: "var(--orange)", sub: "/100" })}<div class="lab">${esc(b)}</div></div></div>
+    <p style="text-align:center;font-weight:600;margin-top:8px">${esc(label)}</p>
+    <details class="more"><summary>Détail ${esc(a)}</summary>${components(x)}</details>
+    ${y ? `<details class="more" style="margin-top:0"><summary>Détail ${esc(b)}</summary>${components(y)}</details>` : `<p class="fine" style="text-align:center">${esc(b)} : N/A, équipe hors des compétitions couvertes.</p>`}</div>`;
+  return `<h3>Forme et motivation ${pill("", "Estimation")}</h3><div class="duo">${pair("Note de forme globale", t.form_score, o?.form_score)}${pair("Motivation pour ce match", t.motivation, o?.motivation)}</div>
+    <p class="fine">La motivation ne se mesure pas : cette note additionne ce qui la rend probable (enjeu, déclarations, série, fraîcheur). Confiance toujours faible.</p>`;
+}
+
+function compareRows(p) {
+  const t = p.facts.team, o = p.facts.opponent, tp = t.profile || {}, op = o.profile || {}, tw = tp.win_stats || {}, ow = op.win_stats || {};
+  const venueT = p.home ? tw.home : tw.away, venueO = p.home ? ow.away : ow.home, g = (r, k) => (r ? r[k] : null);
+  return [
+    { label: "Note de forme globale", team: tp.form_score?.value ?? null, opp: op.form_score?.value ?? null },
+    { label: "Motivation pour ce match", team: tp.motivation?.value ?? null, opp: op.motivation?.value ?? null },
+    { label: "Victoires, en % des matchs", team: g(tw.overall, "win_pct"), opp: g(ow.overall, "win_pct") },
+    { label: `Victoires ${p.home ? "à domicile" : "à l'extérieur"} pour ${short(t.name)}, ${p.home ? "à l'extérieur" : "à domicile"} pour l'adversaire, en %`, team: g(venueT, "win_pct"), opp: g(venueO, "win_pct") },
+    { label: "Points par match", team: g(tw.overall, "points_per_game"), opp: g(ow.overall, "points_per_game") },
+    { label: "Points sur les 5 derniers matchs", team: t.form_last5?.points ?? null, opp: o.form_last5?.points ?? null },
+    { label: "Buts marqués par match", team: g(tw.overall, "goals_for_per_game"), opp: g(ow.overall, "goals_for_per_game") },
+    { label: "Buts encaissés par match (moins = mieux)", team: g(tw.overall, "goals_against_per_game"), opp: g(ow.overall, "goals_against_per_game") },
+    { label: "Matchs sans encaisser, en %", team: g(tw.overall, "clean_sheet_pct"), opp: g(ow.overall, "clean_sheet_pct") },
+    { label: "Matchs avec 2 buts ou plus, en %", team: g(tw.overall, "scored_2_plus_pct"), opp: g(ow.overall, "scored_2_plus_pct") },
+    { label: "Victoires contre la 1re moitié du classement, en %", team: g(tw.vs_top_half, "win_pct"), opp: g(ow.vs_top_half, "win_pct") },
+    { label: "Victoires de suite, en cours", team: tw.streaks?.current_wins ?? null, opp: ow.streaks?.current_wins ?? null },
+    { label: "Jours de repos avant le match", team: tp.rest_days ?? null, opp: op.rest_days ?? null },
+  ];
+}
+
+function history(p, team) {
+  const h = p.facts.head_to_head, c = p.facts.common_opponents, a = short(team.name), b = short(p.opponent);
+  const res = (r) => `<span class="res ${esc(r.result)}">${r.goals_for}-${r.goals_against}</span> <span class="sub">${r.home ? "dom." : "ext."}</span>`;
+  const h2h = h === null ? "" : `<h3>Confrontations directes cette saison ${pill("fait", "Fait")}</h3>` + (h.length
+    ? `<div class="chips">${h.map((r) => `<span class="chip">${day(r.date)} · ${res(r)} ${esc(r.competition)}</span>`).join("")}</div>`
+    : `<p class="note">Les deux équipes ne se sont pas encore rencontrées cette saison dans les compétitions couvertes.</p>`);
+  const common = !c ? "" : `<h3>Contre les mêmes adversaires ${pill("fait", "Fait")}</h3>
+    <p class="sub">Sur ${c.count} match(s) comparables : ${esc(a)} prend ${fr(c.team_points_per_game, 2)} point par match, ${esc(b)} ${fr(c.opp_points_per_game, 2)}.</p>
+    <div class="scroll"><table><tr><th>Adversaire commun</th><th>${esc(a)}</th><th>${esc(b)}</th></tr>
+    ${c.matches.map((m) => `<tr><td>${esc(short(m.opponent))}</td><td>${res(m.team)}</td><td>${res(m.opp)}</td></tr>`).join("")}</table></div>`;
+  return h2h + common;
+}
+
+// ---------- Mes équipes ----------
+function renderEquipes() {
+  const cards = state.teams.map((t, i) => {
+    const s = t.summary || {};
+    return `<section class="card c6 tap teamcard" style="--i:${i}" data-team="${esc(t.slug)}">
+      <div class="eyebrow">${s.standing ? `${esc(s.standing.competition)} · ${s.standing.position}e sur ${s.standing.teams} · ${s.standing.points} pts` : "Classement N/A"}</div>
+      <h2>${esc(t.name)}</h2>
+      <p class="sub">${s.next ? `Prochain match : ${esc(short(s.next.opponent))}, ${dateTime(s.next.kickoff)} (${s.next.home ? "domicile" : "extérieur"})` : "Aucun match à venir connu"}</p>
+      <div class="rings" style="margin:18px 0 6px;grid-template-columns:repeat(3,1fr)">
+        <div>${ring(s.form?.value ?? null, { size: 104, stroke: 12, sub: "/100", color: tone(s.form?.value) })}<div class="lab">Forme<br>globale</div></div>
+        <div>${ring(s.motivation?.value ?? null, { size: 104, stroke: 12, sub: "/100", color: tone(s.motivation?.value) })}<div class="lab">Motivation<br>prochain match</div></div>
+        <div>${ring(s.win_pct ?? null, { size: 104, stroke: 12, text: s.win_pct == null ? null : Math.round(s.win_pct) + "%", color: "var(--green)" })}<div class="lab">Victoires<br>cette saison</div></div></div>
+      <div class="row" style="justify-content:space-between;margin-top:10px">${seq(s.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
+  }).join("");
+  const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;
+  return cards + `<section class="card c6" style="--i:${state.teams.length}"><div class="eyebrow">Ajouter une équipe</div><h2>Suivre une nouvelle équipe</h2>
+    <p class="sub">Il suffit de donner son nom. Le système la retrouve, puis la collecte s'en occupe toute seule.</p>
+    <div class="prose"><h3>Comment faire</h3><p>1. Ouvre ${url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">la page « Ajouter une équipe »</a>` : "l'onglet Actions du dépôt GitHub, puis « Ajouter une équipe »"}.<br>
+      2. Clique sur « Run workflow », écris le nom (par exemple Bologna) et valide.<br>3. L'équipe apparaît ici après le passage suivant.</p>
+      <h3>Championnats possibles</h3><p>Serie A, Premier League, Liga, Bundesliga, Ligue 1, Eredivisie, Primeira Liga, Championship, Série A brésilienne.</p></div></section>`;
+}
+
 // ---------- mise en page ----------
-const RENDER = { diagnostic: renderDiagnostic, matchs: renderMatchs, joueurs: renderJoueurs, presse: renderPresse, verification: renderVerification };
+const RENDER = { equipes: renderEquipes, diagnostic: renderDiagnostic, matchs: renderMatchs, joueurs: renderJoueurs, presse: renderPresse, verification: renderVerification };
 let observer;
 
 function reveal() {
@@ -427,8 +544,13 @@ function setTab(tab) {
 function render() {
   const d = state.data[state.slug];
   if (!d) { main.innerHTML = `<section class="card in"><p class="note">Données indisponibles.</p></section>`; return; }
-  $("#team-name").textContent = d.team.name;
+  $("#team-name").textContent = state.tab === "equipes" ? "Mes équipes" : d.team.name;
   main.innerHTML = RENDER[state.tab](d);
+  main.querySelectorAll("[data-team]").forEach((el) => el.addEventListener("click", async () => {
+    state.slug = el.dataset.team; state.player = null; state.season = null; $("#team-select").value = state.slug;
+    if (!state.data[state.slug]) await loadTeam(state.slug);
+    setTab("diagnostic");
+  }));
   bindTips(main); reveal();
   main.querySelectorAll("[data-player]").forEach((tr) => tr.addEventListener("click", () => {
     state.player = Number(tr.dataset.player); render(); $("#player-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -448,7 +570,7 @@ async function loadTeam(slug) {
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
-  state.teams = index.teams;
+  state.teams = index.teams; state.repo = index.repo;
   const meta = index.meta || {}, age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null, stale = age === null || age > 3;
   $("#updated").innerHTML = `<i class="dot ${stale ? "stale" : ""}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
     + (age !== null && age > 3 ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")

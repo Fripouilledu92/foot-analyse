@@ -4,6 +4,7 @@
 Seules les données affichées sont copiées (pas les fichiers bruts de match).
 """
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
@@ -43,8 +44,20 @@ def main():
                 dump(out / f"{name}.json", obj)
         upcoming = [p for p in (read(f) for f in sorted((src / "upcoming").glob("*.json"))) if p]
         dump(out / "upcoming.json", sorted(upcoming, key=lambda p: p["kickoff"]))
+    def summary(t):
+        facts = (read(DATA / t["slug"] / "diagnosis.json") or {}).get("facts") or {}
+        nxt = facts.get("motivation_next") or {}
+        table = next((s for s in (facts.get("standings") or {}).values() if s and s["teams"] <= 24), None)
+        return {"form": {k: (facts.get("form_score") or {}).get(k) for k in ("value", "confidence")},
+                "motivation": {k: nxt.get(k) for k in ("value", "confidence")},
+                "next": {k: nxt.get(k) for k in ("opponent", "kickoff", "competition", "home")} if nxt else None,
+                "last5": (facts.get("form_last5") or {}).get("sequence"),
+                "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
+                "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct")}
+
     dump(DIST / "data" / "index.json", {
-        "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id")} for t in teams],
+        "repo": os.environ.get("GITHUB_REPOSITORY"),
+        "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})
     size = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())
     print(f"dist/ prêt : {sum(1 for f in DIST.rglob('*') if f.is_file())} fichiers, {size // 1024} Ko")

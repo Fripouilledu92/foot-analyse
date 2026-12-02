@@ -20,6 +20,7 @@ from datetime import timedelta
 import analyze
 import collect as c
 import news
+import scores
 
 FREEZE = timedelta(hours=3)
 HORIZON = timedelta(days=14)
@@ -65,21 +66,6 @@ def same_team(a, b):
 
 def outcome(gf, ga):
     return "V" if gf > ga else "D" if gf < ga else "N"
-
-
-def team_results(team_id, comps):
-    """Matchs terminés d'une équipe, toutes compétitions couvertes, du plus ancien au plus récent."""
-    out = []
-    for code, comp in comps.items():
-        for m in comp["matches"]:
-            if m["status"] != "FINISHED" or m["home_goals"] is None or team_id not in (m["home_id"], m["away_id"]):
-                continue
-            home = m["home_id"] == team_id
-            gf, ga = (m["home_goals"], m["away_goals"]) if home else (m["away_goals"], m["home_goals"])
-            out.append({"date": m["utc_date"], "competition": code, "home": home,
-                        "opponent": m["away"] if home else m["home"], "goals_for": gf, "goals_against": ga,
-                        "result": outcome(gf, ga)})
-    return sorted(out, key=lambda r: r["date"])
 
 
 def form(results, n=5):
@@ -162,6 +148,28 @@ def model(code, home_id, away_id, comps):
     }
 
 
+def ranks(standings, comps):
+    """Rang actuel de chaque équipe dans le championnat (compétition de 24 équipes au plus)."""
+    for code in comps:
+        tables = standings.get(code, {}).get("tables") or []
+        if tables and 0 < len(tables[0]["table"]) <= 24:
+            return {r["team_id"]: r["position"] for r in tables[0]["table"]}
+    return None
+
+
+def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None):
+    """Forme globale, motivation pour ce match et statistiques de victoire d'une équipe."""
+    rest = scores.rest_days(team_id, comps, kickoff)
+    return {"form_score": scores.form_score(results, scores.league_average(comps), players),
+            "motivation": scores.motivation(results, stand, knockout, events, rest, scores.desire(players)),
+            "win_stats": scores.win_stats(results, ranks(standings, comps)),
+            "rest_days": rest}
+
+
+def is_knockout(m):
+    return m["code"] is None or m["round"] not in (None, "REGULAR_SEASON", "LEAGUE_STAGE")
+
+
 def recent_events(tdir, impacts=("fort", "moyen")):
     limit = c.iso(c.NOW - EVENT_WINDOW)
     return [e for e in c.read(tdir / "events.json", {"events": []})["events"]
@@ -241,7 +249,7 @@ def coach_motivation(events_all, coach):
             "declarations": len(said), "positives": pos, "negatives": neg}
 
 
-def diagnose(team, tdir, comps, standings, results):
+def diagnose(team, tdir, comps, standings, results, next_match=None):
     limit = c.iso(c.NOW - EVENT_WINDOW)
     events_all = [e for e in c.read(tdir / "events.json", {"events": []})["events"] if e["last_date"] >= limit]
     strong = [e for e in events_all if e["impact"] in ("fort", "moyen")]
@@ -254,8 +262,18 @@ def diagnose(team, tdir, comps, standings, results):
         for s in c.read(c.DATA / "_scorers" / f"{code}.json", {"scorers": []})["scorers"]:
             if s["team_id"] == team["fd_id"]:
                 scorers.append({**{k: s[k] for k in ("player", "goals", "assists", "played")}, "competition": code})
+    nxt = None
+    if next_match:
+        stand = standing(next_match["code"], team["fd_id"], standings) if next_match["code"] else None
+        nxt = {"opponent": next_match["opponent"], "kickoff": next_match["kickoff"],
+               "competition": next_match["competition"], "home": next_match["home"],
+               **scores.motivation(results, stand, is_knockout(next_match), events_all,
+                                   scores.rest_days(team["fd_id"], comps, next_match["kickoff"]), scores.desire(players))}
     facts = {
         "team": team["name"],
+        "form_score": scores.form_score(results, scores.league_average(comps), players),
+        "motivation_next": nxt,
+        "win_stats": scores.win_stats(results, ranks(standings, comps)),
         "standings": {code: standing(code, team["fd_id"], standings) for code in comps},
         "form_last5": form(results),
         "form_home_last5": form([r for r in results if r["home"]]),
@@ -288,7 +306,8 @@ def diagnose(team, tdir, comps, standings, results):
     }
     key = {"standings": facts["standings"], "form": (facts["form_last5"] or {}).get("sequence"),
            "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in strong),
-           "players": facts["players_in_form"]}
+           "players": facts["players_in_form"], "form": facts["form_score"].get("value"),
+           "motivation": (nxt or {}).get("value")}
     path = tdir / "diagnosis.json"
     narrative = narrate(c.read(path, None), facts, key,
                         f"Tu es analyste football. Rédige le diagnostic actuel de {team['name']}.\n" + RULES,
@@ -333,7 +352,7 @@ def find_domestic(name, standings, own_code):
     return None
 
 
-def preview(team, tdir, m, comps, standings, results, first):
+def preview(team, tdir, m, comps, standings, results, first, players=None):
     path = tdir / "upcoming" / f"{m['key']}.json"
     old = c.read(path, None)
     kickoff = c.parse(m["kickoff"])
@@ -359,7 +378,7 @@ def preview(team, tdir, m, comps, standings, results, first):
     if code is None:  # coupe nationale : on se rabat sur le championnat si l'adversaire y joue
         cup, code = True, domestic
         opp_id = find_domestic(m["opponent"], standings, domestic) if domestic else None
-    opp_results = team_results(opp_id, comps) if opp_id else []
+    opp_results = scores.team_results(opp_id, comps) if opp_id else []
     if opp_id and code:
         home_id, away_id = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
         estimate = model(code, home_id, away_id, comps)
@@ -391,17 +410,27 @@ def preview(team, tdir, m, comps, standings, results, first):
     opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
     own_events = recent_events(tdir)
 
+    knockout = is_knockout(m)
+    team_stand = standing(m["code"], team["fd_id"], standings) if m["code"] else None
+    opp_stand = standing(code, opp_id, standings) if (opp_id and code) else None
+    team_prof = profile(team["fd_id"], results, comps, standings, team_stand, knockout,
+                        recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players)
+    opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
+                       recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
+                       m["kickoff"]) if opp_id else None
     facts = {
+        "head_to_head": scores.head_to_head(team["fd_id"], opp_id, comps) if opp_id else None,
+        "common_opponents": scores.common_opponents(team["fd_id"], opp_id, comps) if opp_id else None,
         "match": {"competition": m["competition"], "round": m["round"], "kickoff": m["kickoff"],
                   "home_team": team["name"] if m["home"] else m["opponent"],
                   "away_team": m["opponent"] if m["home"] else team["name"],
-                  "knockout": cup or (m["round"] not in (None, "REGULAR_SEASON", "LEAGUE_STAGE"))},
-        "team": {"name": team["name"], "standing": standing(m["code"], team["fd_id"], standings) if m["code"] else None,
+                  "knockout": knockout},
+        "team": {"name": team["name"], "standing": team_stand, "profile": team_prof,
                  "form_last5": form(results),
                  "form_venue_last5": form([r for r in results if r["home"] == m["home"]]),
                  "scorers": scorers, "events": [brief(e) for e in own_events]},
         "opponent": {"name": m["opponent"],
-                     "standing": standing(code, opp_id, standings) if (opp_id and code) else None,
+                     "standing": opp_stand, "profile": opp_prof,
                      "form_last5": form(opp_results) if opp_id else None,
                      "form_venue_last5": form([r for r in opp_results if r["home"] != m["home"]]) if opp_id else None,
                      "scorers": opp_scorers,
@@ -412,12 +441,15 @@ def preview(team, tdir, m, comps, standings, results, first):
     }
     key = {"model": {k: v for k, v in estimate.items() if k != "score_grid"}, "team": (facts["team"]["standing"], (facts["team"]["form_last5"] or {}).get("sequence")),
            "opp": (facts["opponent"]["standing"], (facts["opponent"]["form_last5"] or {}).get("sequence")),
-           "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in own_events + (opp_events or []))}
+           "events": sorted((e["key"], e["confirmed"], e["impact"]) for e in own_events + (opp_events or [])),
+           "scores": [(x or {}).get(k, {}).get("value") for x in (team_prof, opp_prof) for k in ("form_score", "motivation")]}
     narrative = narrate(old, facts, key,
                         f"Tu es analyste football. Rédige l'analyse d'avant-match de {team['name']} "
                         f"contre {m['opponent']}. Champs : enjeux pour les deux équipes, rapport de force, "
                         "points clés sur l'adversaire, joueurs clés (uniquement des noms présents dans les données), "
-                        "scénario probable, conclusion avec niveau de confiance et sa justification.\n" + RULES,
+                        "scénario probable, conclusion avec niveau de confiance et sa justification. Appuie-toi sur les profils "
+                        "(note de forme, motivation et leurs composantes, statistiques de victoire), les confrontations "
+                        "directes et les adversaires communs quand ils sont fournis.\n" + RULES,
                         PREVIEW_SCHEMA, urgent=freeze_at - c.NOW <= REWRITE_AFTER,
                         cap=estimate["confidence"] if estimate["available"] else "faible",
                         allowed=[x["player"] for x in scorers + opp_scorers])
@@ -479,13 +511,16 @@ def main():
         tdir = c.DATA / team["slug"]
         own = {code: comp for code, comp in comps.items()
                if any(team["fd_id"] in (m["home_id"], m["away_id"]) for m in comp["matches"])}
-        results = team_results(team["fd_id"], own)
-        diagnose(team, tdir, own, standings, results)
+        results = scores.team_results(team["fd_id"], own)
         todo = upcoming_matches(team, tdir)
+        coming = [m for m in todo if c.parse(m["kickoff"]) > c.NOW]
+        diagnose(team, tdir, own, standings, results, coming[0] if coming else None)
+        season = str(c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1)
+        players = c.read(tdir / "ratings.json", {}).get("players_by_season", {}).get(season, [])
         first = True
         for m in todo:
             before = c.NOW < c.parse(m["kickoff"]) - FREEZE
-            preview(team, tdir, m, own, standings, results, first and before)
+            preview(team, tdir, m, own, standings, results, first and before, players)
             first = first and not before
         verdicts(team, tdir)
         print(f"{team['slug']} : diagnostic à jour, {len(todo)} match(s) à venir")

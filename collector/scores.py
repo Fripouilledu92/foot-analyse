@@ -1,0 +1,267 @@
+#!/usr/bin/env python3
+"""Notes de synthèse d'une équipe : forme globale, motivation, statistiques de victoire.
+
+Ce sont des ESTIMATIONS construites à partir de faits (résultats, classement,
+déclarations confirmées). Chaque note est livrée avec ses composantes, leur poids,
+la valeur brute et la définition, pour qu'on puisse toujours voir d'où elle vient.
+
+La motivation ne se mesure pas directement. La note ci-dessous additionne ce qui
+la rend probable (enjeu au classement, série en cours, ton des déclarations,
+fraîcheur). Sa confiance est donc toujours « faible ».
+"""
+from datetime import timedelta
+
+import collect as c
+import news
+
+POINTS = {"V": 3, "N": 1, "D": 0}
+
+
+def clamp(v, lo=0, hi=100):
+    return max(lo, min(hi, v))
+
+
+def outcome(gf, ga):
+    return "V" if gf > ga else "D" if gf < ga else "N"
+
+
+def team_results(team_id, comps):
+    """Matchs terminés d'une équipe, toutes compétitions couvertes, du plus ancien au plus récent."""
+    out = []
+    for code, comp in comps.items():
+        for m in comp["matches"]:
+            if m["status"] != "FINISHED" or m["home_goals"] is None or team_id not in (m["home_id"], m["away_id"]):
+                continue
+            home = m["home_id"] == team_id
+            gf, ga = (m["home_goals"], m["away_goals"]) if home else (m["away_goals"], m["home_goals"])
+            out.append({"date": m["utc_date"], "competition": code, "home": home,
+                        "opponent": m["away"] if home else m["home"],
+                        "opponent_id": m["away_id"] if home else m["home_id"],
+                        "goals_for": gf, "goals_against": ga, "result": outcome(gf, ga)})
+    return sorted(out, key=lambda r: r["date"])
+
+
+def league_average(comps):
+    """Buts marqués par équipe et par match, sur l'ensemble des compétitions fournies."""
+    goals = games = 0
+    for comp in comps.values():
+        for m in comp["matches"]:
+            if m["status"] == "FINISHED" and m["home_goals"] is not None:
+                goals += m["home_goals"] + m["away_goals"]
+                games += 1
+    return goals / (2 * games) if games else None
+
+
+def record(rows):
+    """Bilan chiffré d'une liste de matchs."""
+    n = len(rows)
+    if not n:
+        return None
+    w = sum(r["result"] == "V" for r in rows)
+    d = sum(r["result"] == "N" for r in rows)
+    gf, ga = sum(r["goals_for"] for r in rows), sum(r["goals_against"] for r in rows)
+    pct = lambda k: round(100 * k / n, 1)
+    return {"played": n, "won": w, "draw": d, "lost": n - w - d, "win_pct": pct(w), "unbeaten_pct": pct(w + d),
+            "points_per_game": round((3 * w + d) / n, 2),
+            "goals_for_per_game": round(gf / n, 2), "goals_against_per_game": round(ga / n, 2),
+            "clean_sheet_pct": pct(sum(r["goals_against"] == 0 for r in rows)),
+            "failed_to_score_pct": pct(sum(r["goals_for"] == 0 for r in rows)),
+            "scored_2_plus_pct": pct(sum(r["goals_for"] >= 2 for r in rows))}
+
+
+def streaks(rows):
+    seq = [r["result"] for r in rows]
+    if not seq:
+        return None
+
+    def run(ok):
+        n = 0
+        for s in reversed(seq):
+            if not ok(s):
+                break
+            n += 1
+        return n
+
+    def longest(ok):
+        best = cur = 0
+        for s in seq:
+            cur = cur + 1 if ok(s) else 0
+            best = max(best, cur)
+        return best
+    return {"current_wins": run(lambda s: s == "V"), "current_unbeaten": run(lambda s: s != "D"),
+            "current_winless": run(lambda s: s != "V"), "current_losses": run(lambda s: s == "D"),
+            "longest_wins": longest(lambda s: s == "V"), "longest_unbeaten": longest(lambda s: s != "D")}
+
+
+def win_stats(results, ranks=None):
+    """Statistiques de victoire : général, domicile, extérieur, par compétition, selon le niveau de l'adversaire."""
+    if not results:
+        return None
+    out = {"overall": record(results), "home": record([r for r in results if r["home"]]),
+           "away": record([r for r in results if not r["home"]]),
+           "last5": record(results[-5:]), "last10": record(results[-10:]),
+           "by_competition": {code: record([r for r in results if r["competition"] == code])
+                              for code in sorted({r["competition"] for r in results})},
+           "streaks": streaks(results)}
+    if ranks:  # rang actuel de chaque adversaire dans le championnat
+        half = len(ranks) / 2
+        known = [r for r in results if r["opponent_id"] in ranks]
+        out["vs_top_half"] = record([r for r in known if ranks[r["opponent_id"]] <= half])
+        out["vs_bottom_half"] = record([r for r in known if ranks[r["opponent_id"]] > half])
+    return out
+
+
+def compose(parts, base_confidence):
+    """Moyenne pondérée des composantes disponibles. Une composante N/A est sortie du calcul, pas comptée zéro."""
+    got = [p for p in parts if p["value"] is not None]
+    total = sum(p["weight"] for p in parts)
+    covered = sum(p["weight"] for p in got)
+    for p in parts:
+        if p["value"] is not None:
+            p["value"] = round(p["value"])
+    if not got or covered / total < 0.5:
+        return {"value": None, "reason": "trop peu de données pour calculer cette note", "components": parts}
+    conf = base_confidence
+    if covered / total < 0.85 and conf == "moyen":
+        conf = "faible"
+    return {"value": round(sum(p["value"] * p["weight"] for p in got) / covered), "kind": "estimation",
+            "confidence": conf, "coverage_pct": round(100 * covered / total), "components": parts}
+
+
+def part(key, label, weight, value, raw, definition):
+    return {"key": key, "label": label, "weight": weight, "value": value, "raw": raw, "definition": definition}
+
+
+def form_score(results, avg_goals, players=None):
+    """Note de forme globale de l'équipe, 0 à 100."""
+    last, prev = results[-5:], results[-10:-5]
+    r5, rs = record(last), record(results)
+    ppg = lambda rows: sum(POINTS[r["result"]] for r in rows) / len(rows)
+    rated = [p["form_overall"] for p in (players or []) if p.get("form_overall") is not None and p.get("form_matches", 0) >= 1]
+    parts = [
+        part("recent", "Résultats récents", 30, None if not r5 else 100 * ppg(last) / 3,
+             None if not r5 else f"{sum(POINTS[r['result']] for r in last)} pts sur {3 * len(last)} possibles",
+             "points pris sur les 5 derniers matchs, rapportés au maximum"),
+        part("season", "Résultats de la saison", 15, None if not rs else 100 * rs["points_per_game"] / 3,
+             None if not rs else f"{rs['points_per_game']} pt par match sur {rs['played']} matchs",
+             "points par match depuis le début de la saison, rapportés à 3"),
+        part("attack", "Attaque récente", 15,
+             None if not r5 or not avg_goals else clamp(50 * r5["goals_for_per_game"] / avg_goals),
+             None if not r5 or not avg_goals else f"{r5['goals_for_per_game']} but par match, moyenne des compétitions {round(avg_goals, 2)}",
+             "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double"),
+        part("defense", "Défense récente", 15,
+             None if not r5 or not avg_goals else clamp(100 - 50 * r5["goals_against_per_game"] / avg_goals),
+             None if not r5 or not avg_goals else f"{r5['goals_against_per_game']} but encaissé par match, moyenne {round(avg_goals, 2)}",
+             "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé"),
+        part("trend", "Dynamique", 10, None if len(prev) < 5 else clamp(50 + 25 * (ppg(last) - ppg(prev))),
+             None if len(prev) < 5 else f"{round(ppg(last), 2)} pt par match sur les 5 derniers, {round(ppg(prev), 2)} sur les 5 d'avant",
+             "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable"),
+        part("players", "Forme des joueurs", 15, None if len(rated) < 8 else sum(rated) / len(rated),
+             None if len(rated) < 8 else f"moyenne de {len(rated)} joueurs notés",
+             "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison"),
+    ]
+    return compose(parts, "moyen")
+
+
+def tone_of_statements(events):
+    """Ton des déclarations publiques confirmées. Renvoie (valeur, texte brut) ou (None, raison)."""
+    if events is None:
+        return None, "presse de cette équipe non suivie"
+    said = [e for e in events if e["category"] == "declaration" and e["confirmed"]]
+    if len(said) < 3:
+        return None, f"{len(said)} déclaration(s) confirmée(s), il en faut 3"
+    pos = sum(e["tone"] == "positif" for e in said)
+    neg = sum(e["tone"] == "negatif" for e in said)
+    return 50 + 50 * (pos - neg) / len(said), f"{len(said)} déclarations confirmées : {pos} positives, {neg} négatives"
+
+
+def motivation(results, standing, knockout, events, rest, envie=None):
+    """Motivation probable pour un match donné, 0 à 100. Toujours une estimation indirecte."""
+    st = streaks(results) or {}
+    if knockout:
+        stake, stake_raw = 100, "match à élimination directe"
+    elif standing and any(v is not None for v in standing["points_gap"].values()):
+        label, gap = min(((k, v) for k, v in standing["points_gap"].items() if v is not None), key=lambda kv: abs(kv[1]))
+        stake, stake_raw = clamp(100 - 10 * abs(gap), 20), f"{abs(gap)} pt d'écart avec la ligne la plus proche : {label}"
+    else:
+        stake, stake_raw = None, None
+    if not results:
+        momentum, momentum_raw = None, None
+    elif st["current_wins"]:
+        momentum, momentum_raw = clamp(50 + 12.5 * st["current_wins"]), f"{st['current_wins']} victoire(s) de suite"
+    elif st["current_losses"]:
+        momentum, momentum_raw = clamp(50 - 12.5 * st["current_losses"]), f"{st['current_losses']} défaite(s) de suite"
+    else:
+        momentum, momentum_raw = 50, "dernier match nul"
+    tone, tone_raw = tone_of_statements(events)
+    if rest is None:
+        fresh, fresh_raw = None, "repos inconnu : calendrier complet de cette équipe non couvert"
+    else:
+        fresh = clamp({0: 10, 1: 15, 2: 30, 3: 50, 4: 65, 5: 80, 6: 90}.get(int(rest), 100))
+        fresh_raw = f"{rest} jours depuis le match précédent connu"
+    parts = [
+        part("stake", "Enjeu du match", 35, stake, stake_raw,
+             "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe"),
+        part("tone", "Ton des déclarations", 25, tone, tone_raw,
+             "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre"),
+        part("momentum", "Confiance", 15, momentum, momentum_raw,
+             "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre"),
+        part("freshness", "Fraîcheur", 15, fresh, fresh_raw,
+             "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés"),
+        part("desire", "Envie montrée sur le terrain", 10, envie,
+             None if envie is None else "moyenne du critère 6 des joueurs notés",
+             "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée"),
+    ]
+    return compose(parts, "faible")
+
+
+def rest_days(team_id, comps, kickoff):
+    """Jours entre le match précédent connu (joué ou programmé) et ce match.
+
+    Au-delà de 10 jours, on renvoie None : il manque très probablement des matchs
+    d'une compétition non couverte, et le chiffre serait trompeur.
+    """
+    if not team_id or not kickoff:
+        return None
+    before = [m["utc_date"] for comp in comps.values() for m in comp["matches"]
+              if team_id in (m["home_id"], m["away_id"]) and m["utc_date"] < kickoff
+              and m["status"] not in ("POSTPONED", "CANCELLED", "SUSPENDED")]
+    if not before:
+        return None
+    days = round((c.parse(kickoff) - c.parse(max(before))) / timedelta(days=1), 1)
+    return days if days <= 10 else None
+
+
+def head_to_head(team_id, opp_id, comps):
+    """Confrontations directes déjà jouées cette saison."""
+    return [r for r in team_results(team_id, comps) if r["opponent_id"] == opp_id]
+
+
+def common_opponents(team_id, opp_id, comps, limit=8):
+    """Résultats des deux équipes contre les mêmes adversaires, cette saison."""
+    mine = {}
+    for r in team_results(team_id, comps):
+        mine.setdefault(r["opponent_id"], []).append(r)
+    rows, pts_a, pts_b = [], [], []
+    for r in team_results(opp_id, comps):
+        if r["opponent_id"] in mine and r["opponent_id"] != team_id:
+            for a in mine[r["opponent_id"]]:
+                rows.append({"opponent": r["opponent"], "date": max(a["date"], r["date"]),
+                             "team": {k: a[k] for k in ("home", "goals_for", "goals_against", "result")},
+                             "opp": {k: r[k] for k in ("home", "goals_for", "goals_against", "result")}})
+                pts_a.append(POINTS[a["result"]])
+                pts_b.append(POINTS[r["result"]])
+    if not rows:
+        return None
+    rows.sort(key=lambda x: x["date"], reverse=True)
+    return {"count": len(rows), "team_points_per_game": round(sum(pts_a) / len(pts_a), 2),
+            "opp_points_per_game": round(sum(pts_b) / len(pts_b), 2), "matches": rows[:limit]}
+
+
+def desire(players):
+    vals = [p["form_criteria"].get("6") for p in (players or []) if p.get("form_criteria", {}).get("6") is not None]
+    return sum(vals) / len(vals) if len(vals) >= 8 else None
+
+
+def normalize_name(name):
+    return news.normalize(name)

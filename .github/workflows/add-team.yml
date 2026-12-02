@@ -1,0 +1,47 @@
+name: Ajouter une équipe
+
+on:
+  workflow_dispatch:
+    inputs:
+      nom:
+        description: "Nom de l'équipe (ex. Bologna, Arsenal, Marseille)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: collecte
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Chercher et ajouter l'équipe
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          NOM: ${{ inputs.nom }}
+        run: python collector/add_team.py "$NOM"
+      - name: Enregistrer
+        run: |
+          git config user.name "collecte"
+          git config user.email "collecte@users.noreply.github.com"
+          git add config/teams.json
+          git commit -m "Nouvelle équipe suivie : $NOM"
+          git pull --rebase --quiet
+          git push
+        env:
+          NOM: ${{ inputs.nom }}
+      - name: Lancer une collecte tout de suite
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml
