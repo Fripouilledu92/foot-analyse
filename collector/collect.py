@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""Collecte horaire : calendrier, résultats, classements (football-data.org)
+et stats détaillées de chaque match (API-Football, fenêtre gratuite de 3 jours).
+
+Aucune dépendance : Python standard uniquement.
+Règle d'honnêteté : rien n'est inventé. Une donnée absente reste absente,
+et un match non capturé à temps est marqué « missed ».
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = Path(os.environ.get("DATA_DIR", ROOT / "data"))
+TEAMS_FILE = Path(os.environ.get("TEAMS_FILE", ROOT / "config" / "teams.json"))
+
+FD = "https://api.football-data.org/v4"
+AF = "https://v3.football.api-sports.io"
+FD_KEY = os.environ.get("FOOTBALL_DATA_KEY", "")
+AF_KEY = os.environ.get("API_FOOTBALL_KEY", "")
+
+PAUSE = 6.5  # secondes entre deux appels : les deux services limitent à 10 par minute
+FINISHED = {"FT", "AET", "PEN"}  # match terminé
+DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien à capturer
+MATCH_LENGTH = timedelta(minutes=105)
+FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
+REFRESH_DAY = timedelta(hours=12)
+
+NOW = datetime.now(timezone.utc)
+errors = []  # problèmes rencontrés pendant ce passage
+calls = {"football_data": 0, "api_football": 0}
+_last_call = {}
+
+
+def iso(dt):
+    return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def parse(s):
+    return datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+def read(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def write(path, obj):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def fetch(service, url, headers):
+    """Un appel JSON, avec pause entre appels et une seconde tentative si le service sature."""
+    for attempt in (1, 2):
+        wait = PAUSE - (time.time() - _last_call.get(service, 0))
+        if wait > 0:
+            time.sleep(wait)
+        _last_call[service] = time.time()
+        calls[service] += 1
+        req = urllib.request.Request(url, headers={**headers, "User-Agent": "foot-analyse/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt == 1:
+                time.sleep(30)
+                continue
+            raise RuntimeError(f"HTTP {e.code} sur {url}")
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
+            if attempt == 1:
+                time.sleep(10)
+                continue
+            raise RuntimeError(f"{type(e).__name__} sur {url}")
+
+
+def fd_get(path):
+    return fetch("football_data", FD + path, {"X-Auth-Token": FD_KEY})
+
+
+def af_get(path, **params):
+    url = AF + path + "?" + urllib.parse.urlencode(params)
+    j = fetch("api_football", url, {"x-apisports-key": AF_KEY})
+    if j.get("errors"):  # ce service répond 200 même en cas de refus
+        raise RuntimeError(f"API-Football {path} {params}: {j['errors']}")
+    return j["response"]
+
+
+# ---------- football-data.org : calendrier, résultats, classements ----------
+
+def collect_football_data(teams):
+    season = NOW.year if NOW.month >= 7 else NOW.year - 1
+    competitions = {}
+    for t in teams:
+        if not t.get("fd_id"):
+            continue
+        try:
+            j = fd_get(f"/teams/{t['fd_id']}/matches?season={season}")
+        except RuntimeError as e:
+            errors.append(f"{t['slug']} calendrier : {e}")
+            continue
+        matches = []
+        for m in j.get("matches", []):
+            competitions[m["competition"]["code"]] = m["competition"]["name"]
+            matches.append({
+                "fd_id": m["id"],
+                "utc_date": m["utcDate"],
+                "status": m["status"],
+                "competition": m["competition"]["code"],
+                "competition_name": m["competition"]["name"],
+                "matchday": m.get("matchday"),
+                "stage": m.get("stage"),
+                "home": {"id": m["homeTeam"]["id"], "name": m["homeTeam"]["name"]},
+                "away": {"id": m["awayTeam"]["id"], "name": m["awayTeam"]["name"]},
+                "score": m["score"].get("fullTime"),
+                "half_time": m["score"].get("halfTime"),
+                "winner": m["score"].get("winner"),
+            })
+        matches.sort(key=lambda m: m["utc_date"])
+        write(DATA / t["slug"] / "matches.json",
+              {"source": "football-data.org", "season": season, "matches": matches})
+
+    for code, name in sorted(competitions.items()):
+        try:
+            j = fd_get(f"/competitions/{code}/standings")
+        except RuntimeError as e:
+            errors.append(f"classement {code} : {e}")
+            continue
+        tables = []
+        for s in j.get("standings", []):
+            if s.get("type") != "TOTAL":
+                continue
+            tables.append({"group": s.get("group"), "table": [{
+                "position": r["position"], "team_id": r["team"]["id"], "team": r["team"]["name"],
+                "played": r["playedGames"], "won": r["won"], "draw": r["draw"], "lost": r["lost"],
+                "points": r["points"], "goals_for": r["goalsFor"], "goals_against": r["goalsAgainst"],
+                "goal_difference": r["goalDifference"],
+            } for r in s["table"]]})
+        write(DATA / "_standings" / f"{code}.json",
+              {"source": "football-data.org", "competition": code, "name": name,
+               "matchday": (j.get("season") or {}).get("currentMatchday"), "tables": tables})
+
+
+# ---------- API-Football : stats détaillées, fenêtre de 3 jours ----------
+
+def collect_api_football(teams):
+    by_af = {t["af_id"]: t for t in teams if t.get("af_id")}
+    if not by_af:
+        return
+    today = NOW.date()
+    window = [str(today - timedelta(days=1)), str(today), str(today + timedelta(days=1))]
+
+    # 1. Liste des matchs du jour, une fois par date (deux fois pour aujourd'hui et demain).
+    days = read(DATA / "_state" / "af_days.json", {})
+    index = {t["slug"]: read(DATA / t["slug"] / "af_fixtures.json", {}) for t in by_af.values()}
+    for d in window:
+        seen = days.get(d)
+        fresh = seen and (d == window[0] or NOW - parse(seen) < REFRESH_DAY)
+        known_teams = set(days.get("_teams", []))
+        if fresh and set(by_af) <= known_teams:
+            continue
+        try:
+            fixtures = af_get("/fixtures", date=d)
+        except RuntimeError as e:
+            errors.append(f"liste du {d} : {e}")
+            continue
+        days[d] = iso(NOW)
+        for f in fixtures:
+            for side in ("home", "away"):
+                t = by_af.get(f["teams"][side]["id"])
+                if t:
+                    upsert(index[t["slug"]], f)
+    if not any(e.startswith("liste") for e in errors):
+        days["_teams"] = sorted(by_af)
+    for d in [k for k in days if k != "_teams" and k < window[0]]:
+        del days[d]
+    write(DATA / "_state" / "af_days.json", days)
+
+    # 2. Capture de chaque match terminé, tant qu'il est dans la fenêtre.
+    for t in by_af.values():
+        idx = index[t["slug"]]
+        for fid, fx in idx.items():
+            if fx.get("final") or fx.get("missed") or fx["status"] in DEAD:
+                continue
+            kickoff = parse(fx["utc_date"])
+            if fx["utc_date"][:10] not in window:
+                if kickoff < NOW:  # sorti de la fenêtre gratuite
+                    if fx.get("captured_at"):
+                        fx["final"] = True
+                    else:
+                        fx["missed"] = True
+                        errors.append(f"{t['slug']} : match {fid} non capturé à temps")
+                continue
+            if NOW < kickoff + MATCH_LENGTH:
+                continue
+            if fx.get("captured_at") and NOW < kickoff + FINAL_AFTER:
+                continue  # déjà capturé, on repassera une fois pour la version définitive
+            try:
+                resp = af_get("/fixtures", id=fid)
+            except RuntimeError as e:
+                errors.append(f"{t['slug']} match {fid} : {e}")
+                continue
+            if not resp:
+                continue
+            f = resp[0]
+            upsert(idx, f)
+            fx = idx[fid]
+            if fx["status"] not in FINISHED:
+                continue
+            if not f.get("players") and NOW < kickoff + FINAL_AFTER:
+                continue  # stats par joueur pas encore publiées : on réessaie dans une heure
+            write(DATA / t["slug"] / "match_stats" / f"{fid}.json", {
+                "source": "api-football.com", "captured_at": iso(NOW),
+                "has_player_stats": bool(f.get("players")),
+                "fixture": f["fixture"], "league": f["league"], "teams": f["teams"],
+                "goals": f["goals"], "score": f["score"],
+                "events": f.get("events", []), "lineups": f.get("lineups", []),
+                "statistics": f.get("statistics", []), "players": f.get("players", []),
+            })
+            fx["captured_at"] = iso(NOW)
+            fx["has_player_stats"] = bool(f.get("players"))
+            fx["final"] = NOW >= kickoff + FINAL_AFTER
+        write(DATA / t["slug"] / "af_fixtures.json", idx)
+
+
+def upsert(idx, f):
+    fid = str(f["fixture"]["id"])
+    fx = idx.setdefault(fid, {})
+    fx.update({
+        "utc_date": iso(parse(f["fixture"]["date"]).astimezone(timezone.utc)),
+        "status": f["fixture"]["status"]["short"],
+        "league": f["league"]["name"], "country": f["league"]["country"],
+        "round": f["league"].get("round"),
+        "home": {"id": f["teams"]["home"]["id"], "name": f["teams"]["home"]["name"]},
+        "away": {"id": f["teams"]["away"]["id"], "name": f["teams"]["away"]["name"]},
+        "goals": f["goals"],
+    })
+
+
+def main():
+    teams = read(TEAMS_FILE, None)
+    if not teams:
+        sys.exit(f"Liste d'équipes introuvable ou vide : {TEAMS_FILE}")
+    for name, key, job in (("football_data", FD_KEY, collect_football_data),
+                           ("api_football", AF_KEY, collect_api_football)):
+        if not key:
+            errors.append(f"clé manquante pour {name}")
+            continue
+        try:
+            job(teams)
+        except Exception as e:  # une source en panne ne doit pas bloquer l'autre
+            errors.append(f"{name} : {type(e).__name__} {e}")
+    write(DATA / "meta.json", {
+        "updated_at": iso(NOW), "teams": [t["slug"] for t in teams],
+        "calls": calls, "errors": errors,
+    })
+    print(f"{iso(NOW)} appels={calls} erreurs={len(errors)}")
+    for e in errors:
+        print("ERREUR", e)
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()
