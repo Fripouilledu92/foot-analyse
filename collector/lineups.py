@@ -111,7 +111,7 @@ def breaking(team_events, opp_events, team_lu, opp_lu, team_name, opp_name):
             if e["impact"] != "fort" or e["category"] not in BREAKING_CATEGORIES or e["first_date"] < limit:
                 continue
             out.append({"level": "fort", "kind": "presse", "team": name, "confirmed": e["confirmed"],
-                        "title": {"blessure": "Blessure ou forfait", "suspension": "Suspension",
+                        "title": {"blessure": "Blessure, forfait ou retour", "suspension": "Suspension",
                                   "discipline": "Problème de discipline", "vie_du_groupe": "Problème interne"}[e["category"]],
                         "detail": e["summary_fr"], "time": e["first_date"], "key": e["key"],
                         "effect": "Information prise en compte dans l'analyse." if e["confirmed"] else

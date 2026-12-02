@@ -217,7 +217,7 @@ details.more summary { list-style: none; cursor: pointer; padding: 12px 0 2px; f
 details.more summary::-webkit-details-marker { display: none; }
 details.more summary::after { content: ""; width: 7px; height: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
   transform: rotate(45deg) translateY(-2px); transition: transform 300ms var(--ease); }
-details.more[open] summary::after { transform: rotate(225deg) translateY(-2px); }
+details.more[open] > summary::after { transform: rotate(225deg) translateY(-2px); }
 details.more summary:active { opacity: 0.6; }
 .comp { padding: 12px 0; border-bottom: 0.5px solid var(--hair); } .comp:last-child { border-bottom: 0; }
 .comp .top2 { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: baseline; }
@@ -253,6 +253,12 @@ button.chip { border: 0; font: inherit; font-size: 0.84rem; font-weight: 500; co
 button.chip:active { transform: scale(0.96); } button.chip.on { background: var(--text); color: var(--card); }
 input[type=search] { font: inherit; font-size: 0.9rem; padding: 7px 12px; border-radius: 10px; border: 0; background: var(--card2); color: var(--text); min-width: 170px; }
 tr[hidden] { display: none; }
+
+details.sec { margin-top: 0; }
+details.sec > summary { font-size: 1rem; color: var(--text); padding: 15px 0; justify-content: space-between; }
+details.sec > summary::after { color: var(--blue); }
+details.sec .secbody { padding: 0 0 18px; }
+details.sec .secbody > h3:first-child { margin-top: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .card { transform: none; transition: opacity 200ms ease; transition-delay: 0s; }

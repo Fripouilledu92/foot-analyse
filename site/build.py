@@ -43,12 +43,21 @@ def main():
     for name in ("index.html", "style.css", "app.js"):
         shutil.copy(SITE / name, DIST / name)
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    meta0 = read(DATA / "meta.json", {})
+    stamp = meta0.get("updated_at") or "2026-07-01"
+    season = str(int(stamp[:4]) if int(stamp[5:7]) >= 7 else int(stamp[:4]) - 1)
     for t in teams:
         src, out = DATA / t["slug"], DIST / "data" / t["slug"]
-        for name in ("diagnosis", "ratings", "events", "verdicts", "matches"):
+        for name in ("diagnosis", "events", "verdicts", "matches", "squad"):
             obj = read(src / f"{name}.json")
             if obj is not None:
                 dump(out / f"{name}.json", obj)
+        # Notes : uniquement la saison en cours. Les saisons passées servent de référence au calcul, pas à l'affichage.
+        ratings = read(src / "ratings.json")
+        if ratings is not None:
+            ratings["matches"] = [m for m in ratings["matches"] if str(m["season"]) == season]
+            ratings["players_by_season"] = {season: ratings["players_by_season"].get(season, [])}
+            dump(out / "ratings.json", ratings)
         upcoming = [p for p in (read(f) for f in sorted((src / "upcoming").glob("*.json"))) if p]
         dump(out / "upcoming.json", sorted(upcoming, key=lambda p: p["kickoff"]))
     # Calendrier des coups d'envoi proches : il sert au déclencheur pour accélérer autour des matchs.
@@ -79,7 +88,7 @@ def main():
         return min(files, key=lambda p: p["kickoff"]) if files else None
 
     dump(DIST / "data" / "index.json", {
-        "repo": os.environ.get("GITHUB_REPOSITORY"),
+        "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})
     size = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())

@@ -19,6 +19,7 @@ from datetime import timedelta
 
 import analyze
 import collect as c
+import fallback
 import lineups
 import news
 import scores
@@ -428,6 +429,8 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
     own_events = recent_events(tdir)
 
+    # Adversaire hors des championnats couverts : on va chercher son bilan dans la source de secours.
+    fb = fallback.load(m["opponent"], opp_dir) if not opp_id else None
     knockout = is_knockout(m)
     team_stand = standing(m["code"], team["fd_id"], standings) if m["code"] else None
     opp_stand = standing(code, opp_id, standings) if (opp_id and code) else None
@@ -439,6 +442,13 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     alerts = lineups.breaking(recent_events(tdir, ("fort",)),
                               recent_events(opp_dir, ("fort",)) if (opp_dir / "events.json").exists() else None,
                               team_lu, opp_lu, team["name"], m["opponent"])
+    if fb and fb.get("available"):
+        opp_stand = fb["standing"]
+        opp_prof = {"form_score": {"value": None, "components": [],
+                                   "reason": "la source de secours ne donne pas la date des matchs : forme récente non calculable"},
+                    "motivation": scores.motivation([], None, knockout, recent_events(opp_dir, ("fort", "moyen", "faible"))
+                                                    if (opp_dir / "events.json").exists() else None, None),
+                    "win_stats": fb["win_stats"], "rest_days": None}
     facts = {
         "breaking": alerts,
         "lineup": {"team": team_lu, "opponent": opp_lu} if lu else None,
@@ -457,6 +467,9 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
                      "form_last5": form(opp_results) if opp_id else None,
                      "form_venue_last5": form([r for r in opp_results if r["home"] != m["home"]]) if opp_id else None,
                      "scorers": opp_scorers,
+                     "fallback": None if not fb else {k: fb.get(k) for k in (
+                         "available", "reason", "league", "source", "source_url", "page_updated",
+                         "matches_in_table", "reliability", "scores_list")},
                      "events": None if opp_events is None else [brief(e) for e in opp_events],
                      "events_note": None if opp_events is not None else
                      "presse de l'adversaire suivie seulement pour le prochain match"},

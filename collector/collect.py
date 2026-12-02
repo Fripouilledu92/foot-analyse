@@ -132,6 +132,18 @@ def collect_football_data(teams):
                 "half_time": m["score"].get("halfTime"),
                 "winner": m["score"].get("winner"),
             })
+        squad_path = DATA / t["slug"] / "squad.json"
+        if read(squad_path, {}).get("fetched_on") != NOW.strftime("%Y-%m-%d"):
+            try:  # l'effectif change peu : une lecture par jour suffit
+                sq = fd_get(f"/teams/{t['fd_id']}")
+                write(squad_path, {
+                    "source": "football-data.org", "fetched_on": NOW.strftime("%Y-%m-%d"),
+                    "coach": (sq.get("coach") or {}).get("name"),
+                    "squad": [{"id": p["id"], "name": p["name"], "position": p.get("position"),
+                               "born": (p.get("dateOfBirth") or "")[:10] or None, "nationality": p.get("nationality")}
+                              for p in sq.get("squad", [])]})
+            except RuntimeError as e:
+                errors.append(f"{t['slug']} effectif : {e}")
         matches.sort(key=lambda m: m["utc_date"])
         write(DATA / t["slug"] / "matches.json",
               {"source": "football-data.org", "season": season, "matches": matches})

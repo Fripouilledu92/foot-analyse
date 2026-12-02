@@ -4,7 +4,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const main = $("#main"), tip = $("#tip");
-const state = { teams: [], slug: null, tab: "equipes", data: {}, player: null, season: null, confirmedOnly: false, pos: "all", sort: "minutes" };
+const state = { teams: [], slug: null, tab: "equipes", data: {}, player: null, season: null, confirmedOnly: false, pos: "all", sort: "buts", seasonYear: null };
 let uid = 0;
 
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -288,6 +288,8 @@ function renderDiagnostic(d) {
 // ---------- Matchs à venir ----------
 const perGame = (s, key) => (s && s.played ? Math.round((100 * s[key]) / s.played) / 100 : null);
 
+const sec = (title, body, open = false) => (body ? `<details class="more sec" ${open ? "open" : ""}><summary>${title}</summary><div class="secbody">${body.replace(/^\s*<h3>[\s\S]*?<\/h3>/, "")}</div></details>` : "");
+
 function renderMatch(p, team, i) {
   const homeName = p.home ? team.name : p.opponent, awayName = p.home ? p.opponent : team.name;
   const head = `<div class="eyebrow">${esc(p.competition)} · ${dateTime(p.kickoff)} · ${p.home ? "à domicile" : "à l'extérieur"}
@@ -295,45 +297,51 @@ function renderMatch(p, team, i) {
     <div class="vs">${esc(short(homeName))} <span>–</span> ${esc(short(awayName))}</div>
     <p class="sub">${p.frozen ? `Figée depuis ${dateTime(p.frozen_at)}, 30 minutes avant le coup d'envoi. Dernière mise à jour ${dateTime(p.updated_at)}.` : `Modifiable jusqu'à ${dateTime(p.freeze_at)}. Dernière mise à jour ${dateTime(p.updated_at)}.`}</p>`;
   if (!p.facts) return `<section class="card" style="--i:${i}">${head}<p class="note" style="margin-top:14px">${esc(p.note || "Analyse indisponible.")}</p></section>`;
-  const f = p.facts, m = f.model, o = f.opponent, t = f.team;
+  const f = p.facts, m = f.model, o = f.opponent, t = f.team, fb = o.fallback;
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
-  const model = m.available ? `
-    <h3>Probabilités à 90 minutes ${pill("", "Estimation")} ${conf(m.confidence)}</h3>${probDonut(p, team)}
-    ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}
-    <h3>Indicateurs</h3><div class="rings">
+  const probsHtml = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)} <span class="sub">à 90 minutes</span></p>${probDonut(p, team)}
+    ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
+    : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>`;
+  const indic = m.available ? `<div class="rings">
       <div>${ring((xgT / Math.max(3, xgT, xgO)) * 100, { text: fr(xgT, 2), sub: "buts", tipText: `Buts attendus ${team.name}` })}<div class="lab">Buts attendus<br>${esc(short(team.name))}</div></div>
       <div>${ring((xgO / Math.max(3, xgT, xgO)) * 100, { text: fr(xgO, 2), sub: "buts", color: "var(--orange)", tipText: `Buts attendus ${p.opponent}` })}<div class="lab">Buts attendus<br>${esc(short(p.opponent))}</div></div>
       <div>${ring(m.over_2_5, { text: Math.round(m.over_2_5) + "%", color: "var(--teal)" })}<div class="lab">Plus de<br>2,5 buts</div></div>
       <div>${ring(m.both_score, { text: Math.round(m.both_score) + "%", color: "var(--teal)" })}<div class="lab">Les deux<br>marquent</div></div>
       <div>${ring(p.home ? m.home_clean_sheet : m.away_clean_sheet, { text: Math.round(p.home ? m.home_clean_sheet : m.away_clean_sheet) + "%", color: "var(--green)" })}<div class="lab">${esc(short(team.name))}<br>sans encaisser</div></div></div>
     <h3>Scores probables</h3>
-    ${m.score_grid ? heat(m.score_grid, short(homeName), short(awayName)) : `<div class="chips">${m.likely_scores.map((s) => `<span class="chip">${esc(short(homeName))} ${s.home}-${s.away} ${esc(short(awayName))} · ${fr(s.probability)} %</span>`).join("")}</div>`}
-    <p class="fine">${esc(m.adjustment ? m.method.replace(" Ne tient compte ni des absents ni de la forme récente.", " Corrigé d'après la composition officielle ; ne tient pas compte de la forme récente.") : m.method)}</p>`
-    : `<p class="note" style="margin-top:14px">Probabilités : N/A. ${esc(m.reason)}.</p>`;
+    ${m.score_grid ? heat(m.score_grid, short(homeName), short(awayName)) : `<div class="chips">${m.likely_scores.map((s) => `<span class="chip">${s.home}-${s.away} · ${fr(s.probability)} %</span>`).join("")}</div>`}
+    <p class="fine">${esc(m.adjustment ? m.method.replace(" Ne tient compte ni des absents ni de la forme récente.", " Corrigé d'après la composition officielle ; ne tient pas compte de la forme récente.") : m.method)}</p>` : "";
   const cmp = tape(t.profile ? compareRows(p) : [
     { label: "Points par match", team: perGame(t.standing, "points"), opp: perGame(o.standing, "points") },
     { label: "Buts marqués par match", team: perGame(t.standing, "goals_for"), opp: perGame(o.standing, "goals_for") },
     { label: "Buts encaissés par match", team: perGame(t.standing, "goals_against"), opp: perGame(o.standing, "goals_against") },
-    { label: "Points sur les 5 derniers matchs", team: t.form_last5?.points ?? null, opp: o.form_last5?.points ?? null },
   ], short(team.name), short(p.opponent));
   const side = (x, isTeam) => `<div class="grow"><p class="sub" style="font-weight:600;color:${isTeam ? "var(--blue)" : "var(--orange)"}">${esc(short(isTeam ? team.name : p.opponent))}</p>
-    <p class="sub">${x.standing ? `${x.standing.position}e · ${x.standing.points} pts` : "Classement N/A"}</p>
+    <p class="sub">${x.standing ? `${x.standing.position}e sur ${x.standing.teams} en ${esc(x.standing.competition)} · ${x.standing.points} pts` : "Classement N/A"}</p>
     <p style="margin:8px 0 4px">${seq(x.form_last5?.sequence)}</p>
     <p class="fine" style="margin-top:4px">${(isTeam ? p.home : !p.home) ? "À domicile" : "À l'extérieur"} ${seq(x.form_venue_last5?.sequence)}</p>
     <p class="fine">Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
-  const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée sur l'adversaire.</p>`);
+  const fbNote = !fb ? "" : fb.available
+    ? `<p class="note">Bilan de ${esc(short(p.opponent))} en ${esc(fb.league)} tiré de <a href="${safeLink(fb.source_url)}" target="_blank" rel="noopener noreferrer">${esc(fb.source)}</a>, d'après ${fb.matches_in_table} matchs saisis, page mise à jour le ${esc(fb.page_updated || "N/A")}. Fiabilité ${esc(fb.reliability)}.</p>
+       <div class="chips" style="margin:10px 0">${(fb.scores_list || []).map((r) => `<span class="chip"><span class="res ${esc(r.result)}">${r.goals_for}-${r.goals_against}</span> ${r.home ? "dom." : "ext."} ${esc(short(r.opponent))}</span>`).join("")}</div>
+       <p class="fine">Résultats de la saison, sans ordre chronologique (la source ne donne pas les dates).</p>`
+    : `<p class="note">Aucune statistique trouvée pour ${esc(short(p.opponent))}, même dans la source de secours : ${esc(fb.reason || "N/A")}.</p>`;
+  const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée dans la presse sur l'adversaire.</p>`);
   const pr = probs(p);
   const peek = pr ? `${short(team.name)} ${fr(pr.team, 0)} % · nul ${fr(pr.draw, 0)} % · ${short(p.opponent)} ${fr(pr.opp, 0)} %` : "probabilités N/A";
+  const n = p.narrative;
   return `${breakingBanner(f.breaking, i)}<section class="card" style="--i:${i}">${head}
-    <details class="more fold" ${i === 0 ? "open" : ""}><summary><span>Analyse complète</span><small>${esc(peek)}</small></summary>${model}
-    ${lineupBlock(p, team)}
-    ${t.profile ? duel(p, team) : ""}
-    <h3>Face à face ${pill("fait", "Fait")}</h3>${cmp}
-    ${t.profile ? history(p, team) : ""}
-    <div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
-    <h3>Analyse</h3>${narrative(p.narrative, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])}
-    ${p.narrative?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${p.narrative.joueurs_cles.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>` : ""}
-    <h3>Infos sur l'adversaire</h3>${oppEvents}</details></section>`;
+    <details class="more fold" ${i === 0 ? "open" : ""}><summary><span>${i === 0 ? "Analyse du match" : "Ouvrir l'analyse"}</span><small>${esc(peek)}</small></summary>
+    ${sec("Probabilités", probsHtml, true)}
+    ${sec("Conclusion et analyse", narrative(n, "conclusion_fr", [["enjeux_fr", "Enjeux"], ["rapport_de_force_fr", "Rapport de force"], ["adversaire_fr", "L'adversaire"], ["scenario_fr", "Scénario probable"], ["pourquoi_confiance_fr", "Pourquoi ce niveau de confiance"]])
+      + (n?.joueurs_cles?.length ? `<h3>Joueurs clés</h3><div class="chips">${n.joueurs_cles.map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""), true)}
+    ${sec("Composition officielle", lineupBlock(p, team), Boolean(f.lineup))}
+    ${t.profile ? sec("Forme et motivation des deux équipes", duel(p, team)) : ""}
+    ${sec("Face à face chiffré", `<div style="margin-top:8px">${cmp}</div><div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>`)}
+    ${sec("Buts attendus et scores probables", indic)}
+    ${t.profile ? sec("Confrontations et adversaires communs", history(p, team)) : ""}
+    ${sec("Infos sur l'adversaire", fbNote + oppEvents)}
+    </details></section>`;
 }
 
 function renderMatchs(d) {
@@ -347,49 +355,65 @@ const SHORT = { 1: "Agressivité déf.", 2: "Agressivité off.", 3: "Vision", 4:
 const POS = { G: "Gardien", D: "Défenseur", M: "Milieu", F: "Attaquant" };
 const tone = (v) => (v === null || v === undefined ? "var(--gray)" : v >= 60 ? "var(--green)" : v >= 40 ? "var(--blue)" : "var(--orange)");
 
+const norm = (s) => String(s || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const pkey = (name) => { const p = norm(name).split(" "); return p[p.length - 1] + "|" + (p[0] || "")[0]; };
+const POSMAP = (p) => (/keeper/i.test(p || "") ? "G" : /def|back/i.test(p || "") ? "D" : /mid/i.test(p || "") ? "M" : /off|forw|wing|strik|attack/i.test(p || "") ? "F" : null);
+
 function renderJoueurs(d) {
-  const r = d.ratings;
-  if (!r) return `<section class="card"><p class="note">Notes pas encore disponibles.</p></section>`;
-  const seasons = Object.keys(r.players_by_season || {}).sort().reverse();
-  if (!seasons.length) return `<section class="card"><p class="note">Aucun match noté pour l'instant.</p></section>`;
-  if (!seasons.includes(state.season)) state.season = seasons[0];
-  const sorters = { minutes: (p) => -p.minutes, forme: (p) => -(p.form_overall ?? -1), buts: (p) => -p.goals, passes: (p) => -p.assists, saison: (p) => -(p.season_overall ?? -1) };
-  const all = r.players_by_season[state.season];
-  const players = all.filter((p) => state.pos === "all" || p.position === state.pos).sort((a, b) => sorters[state.sort](a) - sorters[state.sort](b));
-  const sel = players.find((p) => p.id === state.player) || players[0] || all[0];  // le détail suit le filtre
-  state.player = sel.id;
-  const label = (s) => `${s}-${String(Number(s) + 1).slice(2)}`, crits = r.method.criteria;
-  const seasonMatches = r.matches.filter((m) => String(m.season) === state.season);
+  const season = state.seasonYear, label = `${season}-${String(Number(season) + 1).slice(2)}`;
+  const r = d.ratings, rated = r?.players_by_season?.[season] || [], crits = r?.method?.criteria || [];
+  const seasonMatches = (r?.matches || []).filter((m) => String(m.season) === season);
+  const byKey = {}; rated.forEach((p) => { byKey[pkey(p.name)] = p; });
+  const sc = {}; (d.diagnosis?.facts?.scorers || []).forEach((s) => { const o = (sc[pkey(s.player)] ||= { goals: 0, assists: 0 }); o.goals += s.goals || 0; o.assists += s.assists || 0; });
+  // L'effectif vient de la source officielle ; on y accroche les buts, les passes et les notes disponibles.
+  const squad = (d.squad?.squad || []).map((p) => { const k = pkey(p.name), x = byKey[k]; return { key: k, name: p.name, position: POSMAP(p.position) || x?.position || null, born: p.born,
+    goals: sc[k]?.goals ?? x?.goals ?? 0, assists: sc[k]?.assists ?? x?.assists ?? 0, rated: x || null }; });
+  rated.forEach((x) => { if (!squad.some((p) => p.key === pkey(x.name))) squad.push({ key: pkey(x.name), name: x.name, position: x.position, born: null, goals: x.goals, assists: x.assists, rated: x }); });
+  if (!squad.length) return `<section class="card in"><p class="note">Effectif pas encore disponible.</p></section>`;
+  const val = { minutes: (p) => -(p.rated?.minutes ?? -1), forme: (p) => -(p.rated?.form_overall ?? -1), buts: (p) => -p.goals, passes: (p) => -p.assists, saison: (p) => -(p.rated?.season_overall ?? -1) };
+  const players = squad.filter((p) => state.pos === "all" || p.position === state.pos).sort((a, b) => val[state.sort](a) - val[state.sort](b) || b.goals + b.assists - a.goals - a.assists);
+  const sel = players.find((p) => p.key === state.player) || players[0] || squad[0];
+  state.player = sel.key;
   const series = (id) => seasonMatches.map((m) => m.players.find((x) => x.id === id)).filter(Boolean).map((p) => p.overall.value ?? null);
-  const axes = crits.map((c) => { const v = sel.form_criteria[String(c.id)] ?? null; return { label: SHORT[c.id] || c.name, value: v, tip: `${c.id}. ${c.name} : ${v ?? "N/A"}${v === null ? "" : "/100"} · ${c.definition}` }; });
-  const rows = seasonMatches.map((m) => ({ m, p: m.players.find((x) => x.id === sel.id) })).filter((x) => x.p);
-  const evo = rows.map(({ m, p }) => ({ label: day(m.date), value: p.overall.value ?? null,
-    tip: `${day(m.date)} · ${m.home ? "dom." : "ext."} ${short(m.opponent)} ${m.goals_for}-${m.goals_against} · ${p.minutes} min · note ${p.overall.value ?? "N/A"} · fournisseur ${p.provider_rating ?? "N/A"}` }));
+  const age = (b) => (b ? Math.floor((Date.now() - new Date(b)) / 31557600e3) + " ans" : "");
+  const x = sel.rated;
+  let detail;
+  if (x) {
+    const axes = crits.map((c) => { const v = x.form_criteria[String(c.id)] ?? null; return { label: SHORT[c.id] || c.name, value: v, tip: `${c.id}. ${c.name} : ${v ?? "N/A"}${v === null ? "" : "/100"} · ${c.definition}` }; });
+    const rows = seasonMatches.map((m) => ({ m, p: m.players.find((q) => q.id === x.id) })).filter((q) => q.p);
+    const evo = rows.map(({ m, p }) => ({ label: day(m.date), value: p.overall.value ?? null,
+      tip: `${day(m.date)} · ${m.home ? "dom." : "ext."} ${short(m.opponent)} ${m.goals_for}-${m.goals_against} · ${p.minutes} min · note ${p.overall.value ?? "N/A"} · fournisseur ${p.provider_rating ?? "N/A"}` }));
+    detail = `<section class="card c6" id="player-detail" style="--i:1"><div class="eyebrow">${esc(POS[sel.position] || "")} · saison ${label}</div>
+      <div class="row" style="justify-content:space-between"><div class="grow"><h2 style="font-size:1.7rem">${esc(sel.name)}</h2>
+        <p class="sub num">${x.matches} match(s) noté(s) · ${x.minutes} min · ${sel.goals} buts · ${sel.assists} passes déc.</p></div>
+        ${ring(x.form_overall ?? null, { size: 108, stroke: 12, sub: "forme", color: tone(x.form_overall), tipText: `Moyenne des ${x.form_matches} derniers matchs notés. Note du fournisseur : ${x.form_provider_rating ?? "N/A"}` })}</div>
+      <h3>Les 16 critères, moyenne des ${x.form_matches} derniers matchs notés</h3>${radar(axes)}
+      <p class="fine">Le trait pointillé marque 50, la médiane du poste. Un critère N/A n'est pas tracé.</p></section>
+    <section class="card c6" style="--i:2"><div class="eyebrow">Évolution ${pill("", "Estimation")}</div><h2>Note globale, match après match</h2>
+      ${areaChart(evo, { max: 100, mid: 50, height: 200 })}
+      <details class="more" open><summary>Détail des critères</summary>
+      ${hbars(crits.map((c) => { const v = x.form_criteria[String(c.id)] ?? null; return { label: `${c.id}. ${SHORT[c.id] || c.name}`, sub: v === null ? "non mesuré" : `${c.kind} · confiance ${c.confidence}`,
+        value: v === null ? "N/A" : String(v), tip: `${c.name} · ${c.definition}`, parts: v === null ? [] : [{ value: v, color: tone(v) }] }; }), { max: 100, median: true })}</details>
+      <p class="fine">Critères 14 et 15 : voir l'onglet Diagnostic. Le repère vertical marque la médiane.</p></section>`;
+  } else {
+    detail = `<section class="card" id="player-detail" style="--i:1"><div class="eyebrow">${esc(POS[sel.position] || "Poste N/A")} · saison ${label}</div>
+      <h2 style="font-size:1.7rem">${esc(sel.name)}</h2><p class="sub num">${age(sel.born)}${sel.born ? " · " : ""}${sel.goals} buts · ${sel.assists} passes déc. cette saison</p>
+      <p class="note" style="margin-top:14px">Pas encore de match noté pour ce joueur cette saison. Les 16 critères se remplissent après chaque match auquel il participe, à partir de la mise en route du système.</p></section>`;
+  }
   return `
-  <section class="card" style="--i:0"><div class="eyebrow">Effectif ${pill("", "Estimation")}</div>
-    <div class="row" style="justify-content:space-between"><h2>Forme des joueurs</h2>
-      <label class="sub">Saison <select id="season">${seasons.map((s) => `<option value="${s}" ${s === state.season ? "selected" : ""}>${label(s)}</option>`).join("")}</select></label></div>
-    <p class="sub">Note de 0 à 100 : position parmi les joueurs du même poste, 50 étant la médiane. Touche un joueur pour son détail.</p>
+  <section class="card" style="--i:0"><div class="eyebrow">Effectif · saison ${label}</div>
+    <h2>Les joueurs en ce moment</h2>
+    <p class="sub">${rated.length ? `${seasonMatches.length} match(s) noté(s) cette saison.` : "Aucun match de cette saison n'est encore noté : la forme apparaîtra après le prochain match."} Buts et passes : fait publié. Forme : estimation, de 0 à 100, 50 étant la médiane du poste.</p>
     <div class="filters"><div class="chips">${[["all", "Tous"], ["G", "Gardiens"], ["D", "Défenseurs"], ["M", "Milieux"], ["F", "Attaquants"]].map(([k, l]) => `<button class="chip pick ${state.pos === k ? "on" : ""}" data-pos="${k}">${l}</button>`).join("")}</div>
-      <label>Trier par <select id="sort">${[["minutes", "temps de jeu"], ["forme", "forme"], ["buts", "buts"], ["passes", "passes décisives"], ["saison", "note de saison"]].map(([k, l]) => `<option value="${k}" ${state.sort === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
+      <label>Trier par <select id="sort">${[["buts", "buts"], ["passes", "passes décisives"], ["forme", "forme"], ["minutes", "temps de jeu"], ["saison", "note de saison"]].map(([k, l]) => `<option value="${k}" ${state.sort === k ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       <input id="search" type="search" placeholder="Chercher un joueur" aria-label="Chercher un joueur"></div>
-    <div class="scroll" style="margin-top:10px"><table><tr><th>Joueur</th><th>Forme, 5 derniers</th><th>Tendance</th><th>Poste</th><th class="r">Matchs</th><th class="r">Min.</th><th class="r">Buts</th><th class="r">Passes</th><th class="r">Saison</th></tr>
-    ${players.map((p) => `<tr class="pick ${p.id === sel.id ? "sel" : ""}" data-player="${p.id}" data-name="${esc(p.name.toLowerCase())}"><td style="white-space:nowrap">${esc(p.name)}</td>
-      <td style="white-space:nowrap"><span class="scorebar"><i style="width:${p.form_overall ?? 0}%;background:${tone(p.form_overall)}"></i></span><b class="num">${na(p.form_overall)}</b></td><td>${sparkline(series(p.id).slice(-12))}</td>
-      <td class="sub">${esc(POS[p.position] || p.position)}</td><td class="r">${p.matches}</td><td class="r">${p.minutes}</td><td class="r">${p.goals}</td><td class="r">${p.assists}</td><td class="r">${na(p.season_overall)}</td></tr>`).join("")}</table></div>
-    <p class="fine">Référence : ${Object.entries(r.method.reference_size).map(([k, v]) => `${v} ${esc(k)}s`).join(", ")}. Source : ${esc(r.source)}.</p></section>
-  <section class="card c6" id="player-detail" style="--i:1"><div class="eyebrow">${esc(POS[sel.position] || "")} · saison ${label(state.season)}</div>
-    <div class="row" style="justify-content:space-between"><div class="grow"><h2 style="font-size:1.7rem">${esc(sel.name)}</h2>
-      <p class="sub num">${sel.matches} matchs · ${sel.minutes} min · ${sel.goals} buts · ${sel.assists} passes déc.</p></div>
-      ${ring(sel.form_overall ?? null, { size: 108, stroke: 12, sub: "forme", color: tone(sel.form_overall), tipText: `Moyenne des ${sel.form_matches} derniers matchs. Note du fournisseur : ${sel.form_provider_rating ?? "N/A"}` })}</div>
-    <h3>Les 16 critères, moyenne des ${sel.form_matches} derniers matchs</h3>${radar(axes)}
-    <p class="fine">Le trait pointillé marque 50, la médiane du poste. Un critère N/A n'est pas tracé.</p></section>
-  <section class="card c6" style="--i:2"><div class="eyebrow">Évolution ${pill("", "Estimation")}</div><h2>Note globale, match après match</h2>
-    ${areaChart(evo, { max: 100, mid: 50, height: 200 })}
-    <h3>Détail des critères</h3>
-    ${hbars(crits.map((c) => { const v = sel.form_criteria[String(c.id)] ?? null; return { label: `${c.id}. ${SHORT[c.id] || c.name}`, sub: v === null ? "non mesuré" : `${c.kind} · confiance ${c.confidence}`,
-      value: v === null ? "N/A" : String(v), tip: `${c.name} · ${c.definition}`, parts: v === null ? [] : [{ value: v, color: tone(v) }] }; }), { max: 100, median: true })}
-    <p class="fine">Critères 14 et 15 : voir l'onglet Diagnostic. Le repère vertical marque la médiane.</p></section>`;
+    <div class="scroll" style="margin-top:6px"><table><tr><th>Joueur</th><th>Poste</th><th class="r">Buts</th><th class="r">Passes</th><th>Forme, 5 derniers</th><th>Tendance</th><th class="r">Min.</th></tr>
+    ${players.map((p) => `<tr class="pick ${p.key === sel.key ? "sel" : ""}" data-player="${esc(p.key)}" data-name="${esc(p.name.toLowerCase())}"><td style="white-space:nowrap">${esc(p.name)}</td><td class="sub">${esc(POS[p.position] || "N/A")}</td>
+      <td class="r">${p.goals}</td><td class="r">${p.assists}</td>
+      <td style="white-space:nowrap">${p.rated ? `<span class="scorebar"><i style="width:${p.rated.form_overall ?? 0}%;background:${tone(p.rated.form_overall)}"></i></span><b class="num">${na(p.rated.form_overall)}</b>` : `<span class="sub">N/A</span>`}</td>
+      <td>${p.rated ? sparkline(series(p.rated.id).slice(-12)) : ""}</td><td class="r">${p.rated ? p.rated.minutes : "N/A"}</td></tr>`).join("")}</table></div>
+    <p class="fine">Effectif et buteurs : football-data.org. Notes : calcul maison d'après api-football.com.</p></section>
+  ${detail}`;
 }
 
 // ---------- Presse ----------
@@ -589,7 +613,7 @@ function render() {
   }));
   bindTips(main); reveal();
   main.querySelectorAll("[data-player]").forEach((tr) => tr.addEventListener("click", () => {
-    state.player = Number(tr.dataset.player); render(); $("#player-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    state.player = tr.dataset.player; render(); $("#player-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }));
   main.querySelectorAll("[data-goto]").forEach((el) => el.addEventListener("click", () => setTab(el.dataset.goto)));
   $("#season")?.addEventListener("change", (e) => { state.season = e.target.value; state.player = null; render(); });
@@ -602,9 +626,9 @@ function render() {
 
 async function loadTeam(slug) {
   const base = `data/${slug}/`;
-  const [diagnosis, upcoming, ratings, events, verdicts, matches] = await Promise.all(
-    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches"].map((n) => getJSON(`${base}${n}.json`)));
-  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches };
+  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad] = await Promise.all(
+    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad"].map((n) => getJSON(`${base}${n}.json`)));
+  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad };
 }
 
 function stamp(meta) {
@@ -617,7 +641,7 @@ function stamp(meta) {
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
-  state.teams = index.teams; state.repo = index.repo;
+  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season;
   const meta = index.meta || {};
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
