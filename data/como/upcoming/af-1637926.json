@@ -1,6 +1,8 @@
 {
  "competition": "Coppa Italia",
  "facts": {
+  "common_opponents": null,
+  "head_to_head": null,
   "match": {
    "away_team": "Cremonese",
    "competition": "Coppa Italia",
@@ -198,6 +200,7 @@
    "form_last5": null,
    "form_venue_last5": null,
    "name": "Cremonese",
+   "profile": null,
    "scorers": [],
    "standing": null
   },
@@ -230,10 +233,24 @@
      "impact": "fort",
      "nb_sources": 6,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Pecchia"
      ],
      "resume": "Côme est de nouveau sur le terrain mercredi soir pour la Coppa Italia avec la réception de Cremonese.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "declaration-fabregas-mentality-coppa-italia",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 13,
+     "personnes": [
+      "Cesc Fàbregas"
+     ],
+     "resume": "Cesc Fabregas vise les quarts de finale en Coppa Italia.",
      "ton": "neutre"
     },
     {
@@ -296,7 +313,7 @@
      "impact": "fort",
      "nb_sources": 10,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Chalobah",
       "Nico Paz"
      ],
@@ -310,7 +327,7 @@
      "date": "2026-12-02",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 20,
+     "nb_sources": 21,
      "personnes": [
       "Cesc Fàbregas",
       "Diego Costa",
@@ -361,7 +378,7 @@
      "nb_sources": 9,
      "personnes": [
       "Addai",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao"
      ],
      "resume": "Fabregas annonce que Diao revient mais ne sera pas titulaire, et que Caqueret et Addai récupèrent.",
@@ -377,7 +394,7 @@
      "nb_sources": 35,
      "personnes": [
       "Anastasios Douvikas",
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Nico Paz"
      ],
      "resume": "Como 1907 s'impose 3-0 contre la Juventus.",
@@ -547,6 +564,251 @@
     "sequence": "VVVVV"
    },
    "name": "Como 1907",
+   "profile": {
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats récents",
+       "raw": "12 pts sur 15 possibles",
+       "value": 80,
+       "weight": 30
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats de la saison",
+       "raw": "2.28 pt par match sur 18 matchs",
+       "value": 76,
+       "weight": 15
+      },
+      {
+       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "key": "attack",
+       "label": "Attaque récente",
+       "raw": "3.0 but par match, moyenne des compétitions 1.68",
+       "value": 89,
+       "weight": 15
+      },
+      {
+       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "key": "defense",
+       "label": "Défense récente",
+       "raw": "0.6 but encaissé par match, moyenne 1.68",
+       "value": 82,
+       "weight": 15
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "key": "trend",
+       "label": "Dynamique",
+       "raw": "2.4 pt par match sur les 5 derniers, 3.0 sur les 5 d'avant",
+       "value": 35,
+       "weight": 10
+      },
+      {
+       "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
+       "key": "players",
+       "label": "Forme des joueurs",
+       "raw": null,
+       "value": null,
+       "weight": 15
+      }
+     ],
+     "confidence": "moyen",
+     "coverage_pct": 85,
+     "kind": "estimation",
+     "value": 76
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+       "key": "stake",
+       "label": "Enjeu du match",
+       "raw": "match à élimination directe",
+       "value": 100,
+       "weight": 35
+      },
+      {
+       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "6 déclarations confirmées : 2 positives, 0 négatives",
+       "value": 67,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "3 victoire(s) de suite",
+       "value": 88,
+       "weight": 15
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "3.0 jours depuis le match précédent connu",
+       "value": 50,
+       "weight": 15
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 90,
+     "kind": "estimation",
+     "value": 80
+    },
+    "rest_days": 3.0,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 22.2,
+      "goals_against_per_game": 1.44,
+      "goals_for_per_game": 2.67,
+      "lost": 3,
+      "played": 9,
+      "points_per_game": 1.78,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 66.7,
+      "win_pct": 55.6,
+      "won": 5
+     },
+     "by_competition": {
+      "CL": {
+       "clean_sheet_pct": 20.0,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.2,
+       "goals_for_per_game": 4.0,
+       "lost": 1,
+       "played": 5,
+       "points_per_game": 2.4,
+       "scored_2_plus_pct": 80.0,
+       "unbeaten_pct": 80.0,
+       "win_pct": 80.0,
+       "won": 4
+      },
+      "SA": {
+       "clean_sheet_pct": 38.5,
+       "draw": 2,
+       "failed_to_score_pct": 23.1,
+       "goals_against_per_game": 0.77,
+       "goals_for_per_game": 1.77,
+       "lost": 2,
+       "played": 13,
+       "points_per_game": 2.23,
+       "scored_2_plus_pct": 61.5,
+       "unbeaten_pct": 84.6,
+       "win_pct": 69.2,
+       "won": 9
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 66.7,
+      "draw": 1,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 0.33,
+      "goals_for_per_game": 2.11,
+      "lost": 0,
+      "played": 9,
+      "points_per_game": 2.78,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 100.0,
+      "win_pct": 88.9,
+      "won": 8
+     },
+     "last10": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 10.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 2.8,
+      "lost": 1,
+      "played": 10,
+      "points_per_game": 2.7,
+      "scored_2_plus_pct": 70.0,
+      "unbeaten_pct": 90.0,
+      "win_pct": 90.0,
+      "won": 9
+     },
+     "last5": {
+      "clean_sheet_pct": 60.0,
+      "draw": 0,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 3.0,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "overall": {
+      "clean_sheet_pct": 33.3,
+      "draw": 2,
+      "failed_to_score_pct": 16.7,
+      "goals_against_per_game": 0.89,
+      "goals_for_per_game": 2.39,
+      "lost": 3,
+      "played": 18,
+      "points_per_game": 2.28,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 83.3,
+      "win_pct": 72.2,
+      "won": 13
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 3,
+      "current_winless": 0,
+      "current_wins": 3,
+      "longest_unbeaten": 6,
+      "longest_wins": 6
+     },
+     "vs_bottom_half": {
+      "clean_sheet_pct": 37.5,
+      "draw": 1,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.62,
+      "goals_for_per_game": 2.25,
+      "lost": 0,
+      "played": 8,
+      "points_per_game": 2.75,
+      "scored_2_plus_pct": 75.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 87.5,
+      "won": 7
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 40.0,
+      "draw": 1,
+      "failed_to_score_pct": 60.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 1.0,
+      "lost": 2,
+      "played": 5,
+      "points_per_game": 1.4,
+      "scored_2_plus_pct": 40.0,
+      "unbeaten_pct": 60.0,
+      "win_pct": 40.0,
+      "won": 2
+     }
+    }
+   },
    "scorers": [
     {
      "assists": null,
@@ -624,25 +886,29 @@
  "key": "af-1637926",
  "kickoff": "2026-12-02T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Cremonese est dirigé par Pecchia et vient de s'imposer contre la Sampdoria grâce à une action de De Luca pour Bonazzoli. L'équipe a connu des hauts et des bas récemment, incluant une défaite contre Avellino. Pour ce déplacement, l'effectif doit composer avec des incertitudes autour de certains joueurs comme Bonazzoli et Licina.",
+  "adversaire_fr": "Cremonese est l'adversaire de Côme pour ce tour de coupe, encadré par l'entraîneur Pecchia. Les données fournies ne contiennent aucun profil statistique détaillé pour cette équipe.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance pour cette analyse est faible. Cette estimation prudente s'explique par l'absence de données statistiques complètes sur l'adversaire Cremonese dans le modèle.",
+  "conclusion_fr": "Como 1907 part favori sur le papier au vu de ses statistiques et de sa dynamique, mais le modèle statistique ne permet pas d'établir une estimation précise en raison de l'absence de données pour l'adversaire.",
   "confiance": "faible",
-  "enjeux_fr": "Le match entre Como 1907 et Cremonese compte pour les huitièmes de finale de la Coppa Italia. Le vainqueur de cette confrontation en match à élimination directe obtiendra sa qualification pour les quarts de finale de la compétition.",
-  "facts_hash": "7ad1094d1ed6",
-  "generated_at": "2026-12-02T15:48:53Z",
+  "enjeux_fr": "Le match entre Como 1907 et Cremonese compte pour les huitièmes de finale de la Coppa Italia. Cesc Fabregas vise ouvertement une qualification pour les quarts de finale de la compétition.",
+  "facts_hash": "dfabcc55a573",
+  "generated_at": "2026-12-02T16:01:24Z",
   "joueurs_cles": [
    "Anastasios Douvikas",
    "Nico Paz",
-   "Martin Baturina"
+   "Martin Baturina",
+   "Jacobo Ramón",
+   "Assane Diao",
+   "Lucas Da Cunha",
+   "Maximo Perrone"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "L'absence de données statistiques et de classement pour l'adversaire Cremonese dans les compétitions couvertes limite la précision des estimations du modèle.",
-  "rapport_de_force_fr": "Como 1907 aborde cette rencontre avec une bonne dynamique générale et un enchaînement de victoires récentes toutes compétitions confondues. De son côté, Cremonese cherche à confirmer sa réaction après une victoire acquise à l'extérieur sur la pelouse de la Sampdoria. Le modèle statistique indique toutefois que l'adversaire est absent des compétitions couvertes, ce qui rend l'estimation du rapport de force délicate.",
-  "scenario_fr": "Cesc Fabregas pourrait opter pour un turnover raisonné avec l'idée d'un faux neuf. Le match s'annonce disputé pour une place en quarts de finale de la Coupe d'Italie entre deux formations aux ambitions distinctes. Côme cherchera à imposer son jeu à domicile face à une équipe de Cremonese cherchant la surprise."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est faible car le profil de l'adversaire Cremonese est totalement absent, les confrontations directes et les adversaires communs valent N/A, et plusieurs sources d'événements possèdent une faible fiabilité.",
+  "rapport_de_force_fr": "Como 1907 présente de solides statistiques globales et à domicile avec de récentes victoires probantes, tandis que le profil de Cremonese est totalement absent des données fournies. Aucun historique de confrontation directe ni de données sur les adversaires communs n'est disponible.",
+  "scenario_fr": "Como 1907 pourrait opter pour un turnover raisonné avec l'utilisation potentielle d'un faux neuf selon les choix de Fabregas. L'équipe locale cherchera à imposer son jeu à domicile dans cette rencontre à élimination directe."
  },
  "opponent": "Cremonese",
  "round": "Round of 16",
- "updated_at": "2026-12-02T15:48:53Z"
+ "updated_at": "2026-12-02T16:01:24Z"
 }

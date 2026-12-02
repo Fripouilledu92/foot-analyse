@@ -1,6 +1,30 @@
 {
  "competition": "UEFA Champions League",
  "facts": {
+  "common_opponents": {
+   "count": 1,
+   "matches": [
+    {
+     "date": "2026-10-21T19:00:00Z",
+     "opp": {
+      "goals_against": 0,
+      "goals_for": 1,
+      "home": true,
+      "result": "V"
+     },
+     "opponent": "Feyenoord Rotterdam",
+     "team": {
+      "goals_against": 3,
+      "goals_for": 2,
+      "home": false,
+      "result": "D"
+     }
+    }
+   ],
+   "opp_points_per_game": 3.0,
+   "team_points_per_game": 0.0
+  },
+  "head_to_head": [],
   "match": {
    "away_team": "Como 1907",
    "competition": "UEFA Champions League",
@@ -179,6 +203,211 @@
     "sequence": "VV"
    },
    "name": "Real Betis Balompié",
+   "profile": {
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats récents",
+       "raw": "12 pts sur 15 possibles",
+       "value": 80,
+       "weight": 30
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats de la saison",
+       "raw": "2.4 pt par match sur 5 matchs",
+       "value": 80,
+       "weight": 15
+      },
+      {
+       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "key": "attack",
+       "label": "Attaque récente",
+       "raw": "2.0 but par match, moyenne des compétitions 1.68",
+       "value": 60,
+       "weight": 15
+      },
+      {
+       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "key": "defense",
+       "label": "Défense récente",
+       "raw": "1.2 but encaissé par match, moyenne 1.68",
+       "value": 64,
+       "weight": 15
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "key": "trend",
+       "label": "Dynamique",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      },
+      {
+       "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
+       "key": "players",
+       "label": "Forme des joueurs",
+       "raw": null,
+       "value": null,
+       "weight": 15
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 75,
+     "kind": "estimation",
+     "value": 73
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+       "key": "stake",
+       "label": "Enjeu du match",
+       "raw": "2 pt d'écart avec la ligne la plus proche : 8e (qualification directe)",
+       "value": 80,
+       "weight": 35
+      },
+      {
+       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "presse de cette équipe non suivie",
+       "value": null,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "1 victoire(s) de suite",
+       "value": 62,
+       "weight": 15
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+       "value": null,
+       "weight": 15
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 50,
+     "kind": "estimation",
+     "value": 75
+    },
+    "rest_days": null,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 33.3,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.33,
+      "goals_for_per_game": 2.0,
+      "lost": 1,
+      "played": 3,
+      "points_per_game": 2.0,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 66.7,
+      "win_pct": 66.7,
+      "won": 2
+     },
+     "by_competition": {
+      "CL": {
+       "clean_sheet_pct": 40.0,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.2,
+       "goals_for_per_game": 2.0,
+       "lost": 1,
+       "played": 5,
+       "points_per_game": 2.4,
+       "scored_2_plus_pct": 60.0,
+       "unbeaten_pct": 80.0,
+       "win_pct": 80.0,
+       "won": 4
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 2.0,
+      "lost": 0,
+      "played": 2,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 2
+     },
+     "last10": {
+      "clean_sheet_pct": 40.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 2.0,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "last5": {
+      "clean_sheet_pct": 40.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 2.0,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "overall": {
+      "clean_sheet_pct": 40.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 2.0,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 1,
+      "current_winless": 0,
+      "current_wins": 1,
+      "longest_unbeaten": 3,
+      "longest_wins": 3
+     },
+     "vs_bottom_half": null,
+     "vs_top_half": null
+    }
+   },
    "scorers": [
     {
      "assists": null,
@@ -254,10 +483,24 @@
      "impact": "fort",
      "nb_sources": 6,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Pecchia"
      ],
      "resume": "Côme est de nouveau sur le terrain mercredi soir pour la Coppa Italia avec la réception de Cremonese.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "declaration-fabregas-mentality-coppa-italia",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 13,
+     "personnes": [
+      "Cesc Fàbregas"
+     ],
+     "resume": "Cesc Fabregas vise les quarts de finale en Coppa Italia.",
      "ton": "neutre"
     },
     {
@@ -320,7 +563,7 @@
      "impact": "fort",
      "nb_sources": 10,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Chalobah",
       "Nico Paz"
      ],
@@ -334,7 +577,7 @@
      "date": "2026-12-02",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 20,
+     "nb_sources": 21,
      "personnes": [
       "Cesc Fàbregas",
       "Diego Costa",
@@ -385,7 +628,7 @@
      "nb_sources": 9,
      "personnes": [
       "Addai",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao"
      ],
      "resume": "Fabregas annonce que Diao revient mais ne sera pas titulaire, et que Caqueret et Addai récupèrent.",
@@ -401,7 +644,7 @@
      "nb_sources": 35,
      "personnes": [
       "Anastasios Douvikas",
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Nico Paz"
      ],
      "resume": "Como 1907 s'impose 3-0 contre la Juventus.",
@@ -571,6 +814,251 @@
     "sequence": "DVVVD"
    },
    "name": "Como 1907",
+   "profile": {
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats récents",
+       "raw": "12 pts sur 15 possibles",
+       "value": 80,
+       "weight": 30
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats de la saison",
+       "raw": "2.28 pt par match sur 18 matchs",
+       "value": 76,
+       "weight": 15
+      },
+      {
+       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "key": "attack",
+       "label": "Attaque récente",
+       "raw": "3.0 but par match, moyenne des compétitions 1.68",
+       "value": 89,
+       "weight": 15
+      },
+      {
+       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "key": "defense",
+       "label": "Défense récente",
+       "raw": "0.6 but encaissé par match, moyenne 1.68",
+       "value": 82,
+       "weight": 15
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "key": "trend",
+       "label": "Dynamique",
+       "raw": "2.4 pt par match sur les 5 derniers, 3.0 sur les 5 d'avant",
+       "value": 35,
+       "weight": 10
+      },
+      {
+       "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
+       "key": "players",
+       "label": "Forme des joueurs",
+       "raw": null,
+       "value": null,
+       "weight": 15
+      }
+     ],
+     "confidence": "moyen",
+     "coverage_pct": 85,
+     "kind": "estimation",
+     "value": 76
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+       "key": "stake",
+       "label": "Enjeu du match",
+       "raw": "2 pt d'écart avec la ligne la plus proche : 8e (qualification directe)",
+       "value": 80,
+       "weight": 35
+      },
+      {
+       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "6 déclarations confirmées : 2 positives, 0 négatives",
+       "value": 67,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "3 victoire(s) de suite",
+       "value": 88,
+       "weight": 15
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "4.2 jours depuis le match précédent connu",
+       "value": 65,
+       "weight": 15
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 90,
+     "kind": "estimation",
+     "value": 75
+    },
+    "rest_days": 4.2,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 22.2,
+      "goals_against_per_game": 1.44,
+      "goals_for_per_game": 2.67,
+      "lost": 3,
+      "played": 9,
+      "points_per_game": 1.78,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 66.7,
+      "win_pct": 55.6,
+      "won": 5
+     },
+     "by_competition": {
+      "CL": {
+       "clean_sheet_pct": 20.0,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.2,
+       "goals_for_per_game": 4.0,
+       "lost": 1,
+       "played": 5,
+       "points_per_game": 2.4,
+       "scored_2_plus_pct": 80.0,
+       "unbeaten_pct": 80.0,
+       "win_pct": 80.0,
+       "won": 4
+      },
+      "SA": {
+       "clean_sheet_pct": 38.5,
+       "draw": 2,
+       "failed_to_score_pct": 23.1,
+       "goals_against_per_game": 0.77,
+       "goals_for_per_game": 1.77,
+       "lost": 2,
+       "played": 13,
+       "points_per_game": 2.23,
+       "scored_2_plus_pct": 61.5,
+       "unbeaten_pct": 84.6,
+       "win_pct": 69.2,
+       "won": 9
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 66.7,
+      "draw": 1,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 0.33,
+      "goals_for_per_game": 2.11,
+      "lost": 0,
+      "played": 9,
+      "points_per_game": 2.78,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 100.0,
+      "win_pct": 88.9,
+      "won": 8
+     },
+     "last10": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 10.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 2.8,
+      "lost": 1,
+      "played": 10,
+      "points_per_game": 2.7,
+      "scored_2_plus_pct": 70.0,
+      "unbeaten_pct": 90.0,
+      "win_pct": 90.0,
+      "won": 9
+     },
+     "last5": {
+      "clean_sheet_pct": 60.0,
+      "draw": 0,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 3.0,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "overall": {
+      "clean_sheet_pct": 33.3,
+      "draw": 2,
+      "failed_to_score_pct": 16.7,
+      "goals_against_per_game": 0.89,
+      "goals_for_per_game": 2.39,
+      "lost": 3,
+      "played": 18,
+      "points_per_game": 2.28,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 83.3,
+      "win_pct": 72.2,
+      "won": 13
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 3,
+      "current_winless": 0,
+      "current_wins": 3,
+      "longest_unbeaten": 6,
+      "longest_wins": 6
+     },
+     "vs_bottom_half": {
+      "clean_sheet_pct": 37.5,
+      "draw": 1,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.62,
+      "goals_for_per_game": 2.25,
+      "lost": 0,
+      "played": 8,
+      "points_per_game": 2.75,
+      "scored_2_plus_pct": 75.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 87.5,
+      "won": 7
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 40.0,
+      "draw": 1,
+      "failed_to_score_pct": 60.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 1.0,
+      "lost": 2,
+      "played": 5,
+      "points_per_game": 1.4,
+      "scored_2_plus_pct": 40.0,
+      "unbeaten_pct": 60.0,
+      "win_pct": 40.0,
+      "won": 2
+     }
+    }
+   },
    "scorers": [
     {
      "assists": null,
@@ -691,5 +1179,5 @@
  },
  "opponent": "Real Betis Balompié",
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-02T15:48:53Z"
+ "updated_at": "2026-12-02T16:01:24Z"
 }
