@@ -207,16 +207,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 44,
-    "team": 55
+    "opponent": 51,
+    "team": 57
    }
   },
   "head_to_head": [],
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.0,
-   "away_win": 30.2,
+   "away_clean_sheet": 32.7,
+   "away_win": 29.8,
    "base": {
     "away_win": 28.4,
     "draw": 30.1,
@@ -243,16 +243,16 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 10,
-    "goal_shift_pct": 3.7,
-    "motivation_gap": 11
+    "goal_shift_pct": 2.9,
+    "motivation_gap": 6
    },
    "draw": 30.3,
    "expected_goals": {
-    "away": 0.93,
-    "home": 1.11
+    "away": 0.92,
+    "home": 1.12
    },
-   "home_clean_sheet": 39.5,
-   "home_win": 39.5,
+   "home_clean_sheet": 39.8,
+   "home_win": 39.9,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -273,12 +273,12 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 12.1
+     "probability": 12.0
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.0
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -286,12 +286,12 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 33.3,
+   "over_2_5": 33.4,
    "score_grid": [
     [
      13.0,
-     12.1,
-     5.6,
+     12.0,
+     5.5,
      1.7,
      0.4
     ],
@@ -303,15 +303,15 @@
      0.4
     ],
     [
-     8.0,
-     7.4,
-     3.5,
+     8.1,
+     7.5,
+     3.4,
      1.1,
      0.2
     ],
     [
      3.0,
-     2.7,
+     2.8,
      1.3,
      0.4,
      0.1
@@ -326,7 +326,60 @@
    ]
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "resultat_match",
+     "cle": "hull-nottingham-forest-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "McBurnie"
+     ],
+     "resume": "Nottingham Forest furieux veut déposer une réclamation auprès des arbitres après le match nul contre Hull.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "hull-city-nottingham-forest-avant-match",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "McBurnie"
+     ],
+     "resume": "Actualités de l'équipe et compositions probables pour Hull City contre Nottingham Forest.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "crystal-palace-hull-city-resultat",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Hull surprend Palace dans un match à rebondissements comportant cinq buts.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "crystal-palace-hull-city-avant-match",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Compositions confirmées et actualités de l'équipe pour Crystal Palace contre Hull City.",
+     "ton": "neutre"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -573,9 +626,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -603,9 +656,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 44
+     "value": 51
     },
     "rest_days": 9.2,
     "win_stats": {
@@ -789,36 +842,36 @@
   "team": {
    "events": [
     {
-     "categorie": "blessure",
-     "cle": "blessure-maddison-mudryk",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 5,
-     "personnes": [
-      "Harry Redknapp",
-      "James Maddison",
-      "Mykhailo Mudryk",
-      "Roberto De Zerbi"
-     ],
-     "resume": "De Zerbi donne des nouvelles de Mykhailo Mudryk et fait une déclaration sur l'avenir de James Maddison.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "composition-tottenham-fulham-decembre",
      "confirme": true,
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 22,
+     "nb_sources": 25,
      "personnes": [
+      "Destiny Udogie",
       "Luca Williams-Barnett",
-      "Roberto De Zerbi",
-      "Udogie"
+      "Roberto De Zerbi"
      ],
      "resume": "Fulham - Tottenham : 2-1 en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-maddison-mudryk",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 7,
+     "personnes": [
+      "Harry Redknapp",
+      "James Maddison",
+      "Mykhailo Mudryk",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Inquiétude concernant la blessure de James Maddison alors que Roberto De Zerbi explique son absence à Tottenham.",
      "ton": "negatif"
     },
     {
@@ -828,7 +881,7 @@
      "date": "2026-12-03",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "fort",
-     "nb_sources": 10,
+     "nb_sources": 11,
      "personnes": [
       "Bentancur",
       "Dejan Kulusevski",
@@ -1857,31 +1910,27 @@
  "key": "fd-560684",
  "kickoff": "2026-12-14T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Hull City AFC reste sur une série solide à domicile et concède peu de défaites dans son stade. L'équipe s'appuie notamment sur Oliver McBurnie et Mohamed Belloumi pour faire la différence offensivement.",
+  "adversaire_fr": "Hull City AFC s'appuie sur une attaque efficace emmenée par Oliver McBurnie et Mohamed Belloumi. L'équipe à domicile concède toutefois plus d'un but par match en moyenne.",
   "available": true,
-  "conclusion_fr": "Compte tenu des informations disponibles, les estimations restent ouvertes avec un léger avantage statistique pour les locaux. Le niveau de confiance est moyen.",
+  "conclusion_fr": "En tenant compte des informations disponibles, les estimations restent prudentes quant à l'issue de la rencontre. Le niveau de confiance est moyen en raison des incertitudes sur les dynamiques des deux équipes.",
   "confiance": "moyen",
-  "enjeux_fr": "Les deux formations cherchent à se rapprocher des places européennes en Premier League. L'enjeu est important pour valider la progression au classement.",
-  "facts_hash": "1b63c0e62184",
-  "generated_at": "2026-12-03T19:18:15Z",
+  "enjeux_fr": "Tottenham Hotspur FC et Hull City AFC luttent pour se rapprocher des places européennes en Premier League. Les deux équipes possèdent le même nombre de points au classement.",
+  "facts_hash": "8e6afbbb5427",
+  "generated_at": "2026-12-03T19:49:41Z",
   "joueurs_cles": [
    "James Maddison",
-   "Jan Paul van Hecke",
    "Dominic Solanke",
    "Oliver McBurnie",
-   "Mohamed Belloumi",
-   "Semi Ajayi",
-   "Nobel Mendy",
-   "Liam Millar"
+   "Mohamed Belloumi"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le modèle statistique indique des probabilités proches entre les deux équipes et les scores les plus probables possèdent des pourcentages serrés.",
-  "rapport_de_force_fr": "Tottenham Hotspur FC dispose d'une meilleure note de forme (65 contre 55) et d'une motivation supérieure (64 contre 44) par rapport à son adversaire. Le modèle statistique donne un léger avantage à Hull City AFC à domicile avec 39,5 % de chances de victoire contre 30,2 % pour Tottenham.",
-  "scenario_fr": "Un match serré et prudent est attendu entre deux équipes proches au classement général. Les probabilités indiquent un score probable de 1-0 ou 1-1."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les statistiques de forme et de motivation affichent des écarts faibles entre les deux adversaires malgré des positions proches au classement.",
+  "rapport_de_force_fr": "Tottenham Hotspur FC affiche une meilleure forme récente que Hull City AFC. Les deux formations montrent des dynamiques proches avec un léger avantage pour les visiteurs sur la motivation.",
+  "scenario_fr": "Le modèle statistique estime une rencontre serrée avec un léger avantage pour Hull City AFC à domicile. Les scores les plus probables incluent un match nul ou une courte victoires de chaque côté."
  },
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T19:33:29Z"
+ "updated_at": "2026-12-03T19:49:41Z"
 }
