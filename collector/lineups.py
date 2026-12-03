@@ -18,6 +18,71 @@ import news
 BREAKING_WINDOW = timedelta(hours=24)
 BREAKING_CATEGORIES = ("blessure", "suspension", "discipline", "vie_du_groupe")
 MIN_FACTOR = 0.6
+SHRINK_ABS = 4      # nombre de matchs « sans lui » à partir duquel le constat pèse autant que l'a priori
+HISTORY = c.DATA / "_state" / "absences_history.json"
+
+
+def effect(part, played, results, missed_dates, before, comps=None):
+    """Ce que l'absence d'UN joueur change vraiment pour son équipe. Estimation.
+
+    Trois idées :
+    1. A priori, un absent retire la moitié de la part des buts de l'équipe qu'il a marquée (son niveau offensif).
+    2. Constat : sur les matchs déjà joués sans lui, l'équipe marque-t-elle moins, encaisse-t-elle plus ?
+       Plus ces matchs sont nombreux, plus le constat remplace l'a priori. Marche dans les deux sens :
+       un gros buteur bien remplacé pèse peu, un défenseur discret dont l'absence fait encaisser pèse.
+    3. Déjà compté : les chiffres de l'équipe incluent déjà les matchs joués sans lui. On ne retire que le reste.
+    """
+    done = [r for r in results if r["date"][:10] < before]
+    n_all = len(done)
+    gf = sum(r["goals_for"] for r in done) / n_all if n_all else 0
+    ga = sum(r["goals_against"] for r in done) / n_all if n_all else 0
+    without = [r for r in done if r["date"][:10] in missed_dates]
+    n = len(without)
+    prior = 0.5 * part
+    att, dfn, seen = prior, 0.0, None
+    if n:
+        gf_w, ga_w = sum(r["goals_for"] for r in without) / n, sum(r["goals_against"] for r in without) / n
+        seen = {"matches": n, "goals_for": round(gf_w, 2), "goals_for_season": round(gf, 2),
+                "goals_against": round(ga_w, 2), "goals_against_season": round(ga, 2),
+                "points_per_game": round(sum(3 if r["result"] == "W" else 1 if r["result"] == "D" else 0 for r in without) / n, 2)}
+        if gf > 0:
+            att = (n * (1 - gf_w / gf) + SHRINK_ABS * prior) / (n + SHRINK_ABS)
+        if ga > 0:
+            dfn = n * (ga_w / ga - 1) / (n + SHRINK_ABS)
+    att, dfn = max(-0.10, min(0.40, att)), max(-0.10, min(0.30, dfn))
+    # « played » ne couvre que les compétitions où le joueur figure au classement des buteurs : on compare à ces matchs-là.
+    in_comps = sum(1 for r in done if not comps or r.get("competition") in comps)
+    missed = max(n, in_comps - played) if played is not None and in_comps else n
+    absorbed = min(1.0, missed / n_all) if n_all else 0.0
+    undo = lambda f: f / ((1 - absorbed) + f * absorbed)   # la moyenne de l'équipe contient déjà une part de matchs sans lui
+    f_att, f_def = undo(1 - att), undo(1 + dfn)
+    loss = (1 - f_att) + (f_def - 1)
+    weight = ("l'équipe fait mieux sans lui" if loss < -0.01 else "sans effet mesurable" if loss < 0.01 else
+              "faible" if loss < 0.03 else "moyen" if loss < 0.08 else "fort")
+    why = []
+    if n >= 1:
+        why.append(f"sans lui sur {n} match(s) : {seen['goals_for']} but(s) marqué(s) par match contre {seen['goals_for_season']} en moyenne, "
+                   f"{seen['goals_against']} encaissé(s) contre {seen['goals_against_season']}")
+    if missed >= 2 and n_all:
+        why.append(f"déjà absent d'environ {missed} des {n_all} matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+                   if absorbed >= 0.4 else f"a déjà manqué environ {missed} des {n_all} matchs joués")
+    if not why:
+        why.append("aucun match sans lui observé : poids estimé d'après sa seule part des buts" if part else
+                   "aucun but marqué et aucun match sans lui observé : aucun effet chiffré")
+    return {"f_att": f_att, "f_def": f_def, "loss": loss, "weight": weight, "why": " ; ".join(why), "seen": seen,
+            "missed": missed, "absorbed_pct": round(100 * absorbed)}
+
+
+def tally(scorers_):
+    agg = {}
+    for s in scorers_ or []:
+        a = agg.setdefault(pkey(s["player"]), {"goals": 0, "assists": 0, "played": None, "comps": set()})
+        a["goals"] += s.get("goals") or 0
+        a["assists"] += s.get("assists") or 0
+        if s.get("played") is not None:
+            a["played"] = (a["played"] or 0) + s["played"]
+            a["comps"].add(s.get("competition"))
+    return agg
 
 
 def surname(name):
@@ -129,8 +194,8 @@ def pkey(name):
     return (parts[-1] + "|" + parts[0][0]) if parts else ""
 
 
-def absences(tdir, m, team_af_id, scorers, opp_scorers, team_goals, opp_goals):
-    """Absents annoncés par le fournisseur pour ce match, des deux côtés, avec leur poids offensif.
+def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results):
+    """Absents annoncés par le fournisseur pour ce match, des deux côtés, chacun pesé selon ce qu'il change vraiment.
 
     Renvoie None si la liste n'est pas encore publiée (elle l'est la veille et le jour du match)."""
     fixtures = c.read(tdir / "af_fixtures.json", {})
@@ -140,35 +205,41 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, team_goals, opp_goals):
     if not fid or not data:
         return None
     items = [x for x in data["items"] if str(x["fixture"]) == str(fid)]
+    history = c.read(HISTORY, {})
 
-    def side(mine, scorers_, goals):
-        weight = {pkey(s["player"]): s for s in (scorers_ or [])}
-        agg = {}
-        for s in scorers_ or []:
-            a = agg.setdefault(pkey(s["player"]), {"goals": 0, "assists": 0})
-            a["goals"] += s.get("goals") or 0
-            a["assists"] += s.get("assists") or 0
-        rows, penalty, share = [], 0.0, 0.0
+    def side(mine, scorers_, res):
+        goals = sum(r["goals_for"] for r in res)
+        agg = tally(scorers_)
+        rows, penalty, share, f_att, f_def = [], 0.0, 0.0, 1.0, 1.0
         for x in items:
             if (x["team_id"] == team_af_id) != mine:
                 continue
-            g = agg.get(pkey(x["player"]), {"goals": 0, "assists": 0})
+            g = agg.get(pkey(x["player"]), {"goals": 0, "assists": 0, "played": None, "comps": set()})
             out = x["type"] == "Missing Fixture"
             part = (g["goals"] / goals) if goals else 0
-            # Un absent coûte 5 points, plus jusqu'à 40 selon la part des buts de l'équipe qu'il a marquée. Incertain : moitié.
-            cost = (5 + 40 * part + 2 * min(g["assists"], 5)) * (1 if out else 0.5)
-            penalty += cost
+            dates = set((history.get(str(x["team_id"]), {}).get(pkey(x["player"])) or {}).get("dates", []))
+            e = effect(part, g["played"], res, dates, m["kickoff"][:10], g["comps"])
+            k = 1 if out else 0.5   # incertain : moitié de l'effet
+            # Coût sur la note de disponibilité : une base pour l'absence, plus ce que l'absence change réellement.
+            penalty += k * ((5 + 2 * min(g["assists"], 5)) * (1 - e["absorbed_pct"] / 100) + 160 * max(0.0, e["loss"]))
+            f_att *= 1 - k * (1 - e["f_att"])
+            f_def *= 1 + k * (e["f_def"] - 1)
             if out:
                 share += part
             rows.append({"player": x["player"], "status": "absent" if out else "incertain", "reason": x["reason"],
-                         "goals": g["goals"], "assists": g["assists"], "key": g["goals"] + g["assists"] >= 3})
+                         "goals": g["goals"], "assists": g["assists"], "key": e["weight"] in ("moyen", "fort"),
+                         "weight": e["weight"], "why": e["why"], "seen": e["seen"], "missed": e["missed"]})
         rows.sort(key=lambda r: (r["status"] != "absent", -(r["goals"] + r["assists"])))
         return {"list": rows, "absent": sum(r["status"] == "absent" for r in rows),
                 "doubtful": sum(r["status"] == "incertain" for r in rows),
-                "availability": round(max(0, 100 - penalty)), "goal_share_missing_pct": round(100 * share, 1),
-                "factor": round(max(MIN_FACTOR, 1 - 0.5 * share), 3)}
+                "availability": round(max(0, min(100, 100 - penalty))), "goal_share_missing_pct": round(100 * share, 1),
+                "raw_factor": round(max(MIN_FACTOR, 1 - 0.5 * share), 3),
+                "factor": round(max(MIN_FACTOR, min(1.08, f_att)), 3),
+                "factor_defense": round(max(0.92, min(1.30, f_def)), 3)}
     return {"source": "api-football.com (liste officielle des absents)", "fetched_at": data["fetched_at"],
-            "team": side(True, scorers, team_goals), "opponent": side(False, opp_scorers, opp_goals)}
+            "method": "chaque absent est pesé selon sa part des buts, puis corrigé par ce que l'équipe fait réellement sans lui "
+                      "et par les matchs qu'il a déjà manqués",
+            "team": side(True, scorers, results), "opponent": side(False, opp_scorers, opp_results)}
 
 
 def minutes_load(tdir, days=10):

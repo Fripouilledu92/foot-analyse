@@ -468,17 +468,16 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                 analyze.analyze_team(pseudo, [], max_calls=2)
         except Exception as e:
             print(f"presse adversaire non mise à jour ({type(e).__name__} {e})")
-    scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "competition": code_}
+    scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "played": x.get("played"), "competition": code_}
                       for code_ in comps
                       for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                       if x["team_id"] == team["fd_id"]), key=lambda x: -(x["goals"] or 0))
-    opp_scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "competition": code_}
+    opp_scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "played": x.get("played"), "competition": code_}
                           for code_ in comps
                           for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                           if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
     # Absents officiels (blessés, suspendus), publiés la veille et le jour du match.
-    missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers,
-                               sum(r["goals_for"] for r in results), sum(r["goals_for"] for r in opp_results))
+    missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers, results, opp_results)
     # Composition officielle : un fait, qui peut corriger l'estimation.
     lu = lineups.load(tdir, m)
     team_lu = opp_lu = None
@@ -487,17 +486,22 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                                 lineups.usual_starters(players))
         opp_lu = lineups.check(lu, team.get("af_id"), False, opp_scorers, sum(r["goals_for"] for r in opp_results))
     f_team, f_opp = (team_lu or {}).get("factor", 1.0), (opp_lu or {}).get("factor", 1.0)
-    why = "composition officielle"
+    d_team = d_opp = 1.0
+    why = "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
     if not lu and missing:  # avant la composition, la liste officielle des absents corrige déjà l'estimation
-        f_team, f_opp, why = missing["team"]["factor"], missing["opponent"]["factor"], "liste officielle des absents"
-    if estimate["available"] and (f_team < 1 or f_opp < 1):
+        f_team, f_opp = missing["team"]["factor"], missing["opponent"]["factor"]
+        d_team, d_opp = missing["team"]["factor_defense"], missing["opponent"]["factor_defense"]
+        why = ("liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe "
+               "fait réellement sans lui et par les matchs qu'il a déjà manqués")
+    # Les buts d'une équipe dépendent de son attaque (ses absents) et de la défense d'en face (les absents adverses).
+    g_team, g_opp = round(f_team * d_opp, 3), round(f_opp * d_team, 3)
+    if estimate["available"] and (abs(g_team - 1) >= 0.005 or abs(g_opp - 1) >= 0.005):
         before = {k: estimate[k] for k in ("home_win", "draw", "away_win")}
-        fh, fa = (f_team, f_opp) if m["home"] else (f_opp, f_team)
+        fh, fa = (g_team, g_opp) if m["home"] else (g_opp, g_team)
         hid, aid = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
         estimate = {**model(code, hid, aid, comps, fh, fa), "confidence": "faible",
                     "adjustment": {"before": before, "factor_home": fh, "factor_away": fa,
-                                   "reason": why + " : buts attendus réduits de la moitié de la part "
-                                             "des buts marquée par les joueurs absents ou non titulaires"}}
+                                   "reason": why}}
     opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
     own_events = recent_events(tdir)
 

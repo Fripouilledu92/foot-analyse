@@ -210,7 +210,8 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
              None if not absent else f"{absent['absent']} absent(s) et {absent['doubtful']} incertain(s) annoncés ; "
                                      f"{absent['goal_share_missing_pct']} % des buts de l'équipe manquants",
              "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon "
-             "son poids offensif. N/A hors veille et jour de match"),
+             "ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les "
+             "matchs qu'il a déjà manqués. N/A hors veille et jour de match"),
         part("minutes", "Physique · charge réelle des titulaires", 4, None if not load else load["value"],
              None if not load else f"{load['minutes']} minutes jouées en {load['days']} jours par les 11 joueurs les plus utilisés",
              "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. "

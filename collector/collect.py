@@ -7,6 +7,8 @@ Règle d'honnêteté : rien n'est inventé. Une donnée absente reste absente,
 et un match non capturé à temps est marqué « missed ».
 """
 import json
+import unicodedata
+import re
 import os
 import sys
 import time
@@ -334,6 +336,20 @@ def collect_api_football(teams):
              "player_id": x["player"]["id"], "player": x["player"]["name"],
              "type": x["player"].get("type"), "reason": x["player"].get("reason")}
             for x in resp if str(x["fixture"]["id"]) in tracked]})
+    # Mémoire des absences : qui a manqué quel jour. Sert à mesurer ce que l'équipe fait réellement sans un joueur.
+    hist_path = DATA / "_state" / "absences_history.json"
+    hist = read(hist_path, {})
+    for f in (DATA / "_injuries").glob("*.json"):
+        for x in (read(f, {}) or {}).get("items", []):
+            if x.get("type") != "Missing Fixture":
+                continue
+            parts = re.sub(r"[^a-z ]", "", unicodedata.normalize("NFKD", x["player"]).encode("ascii", "ignore").decode().lower()).split()
+            if not parts:
+                continue
+            row = hist.setdefault(str(x["team_id"]), {}).setdefault(parts[-1] + "|" + parts[0][0], {"name": x["player"], "dates": []})
+            if f.stem not in row["dates"]:
+                row["dates"] = sorted(row["dates"] + [f.stem])
+    write(hist_path, hist)
     for f in (DATA / "_injuries").glob("*.json"):
         if f.stem < window[0]:
             f.unlink()
