@@ -39,14 +39,22 @@ async function serve(request, env, ctx) {
     // et on la rafraîchit en arrière-plan pour le prochain clic. Le visiteur n'attend jamais GitHub.
     const age = Date.now() - Number(hit.headers.get("x-fetched") || 0);
     if (age > FRESH) ctx.waitUntil(load(env, path).then((r) => (r.ok ? cache.put(key, stamp(r, path)) : null)).catch(() => null));
-    return hit;
+    return forBrowser(hit);
   }
   const r = await load(env, path);
   if (r.status === 404) return new Response("Introuvable", { status: 404 });
   if (!r.ok) return new Response("Données momentanément indisponibles", { status: 502 });
   const response = stamp(r, path);
   ctx.waitUntil(cache.put(key, response.clone()));
-  return response;
+  return forBrowser(response);
+}
+
+// La copie du serveur dure une heure, mais le navigateur, lui, redemande à chaque fois :
+// une mise à jour du site ou des données est visible dès le rechargement de la page.
+function forBrowser(r) {
+  const out = new Response(r.body, r);
+  out.headers.set("cache-control", "no-cache");
+  return out;
 }
 
 // Le dépôt est public : on lit d'abord la copie brute, plus rapide et sans limite d'appels, puis l'API en secours.
