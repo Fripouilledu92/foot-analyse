@@ -55,54 +55,69 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.3,
-   "away_win": 35.3,
+   "away_clean_sheet": 19.7,
+   "away_win": 37.2,
    "base": {
-    "away_win": 32.5,
-    "draw": 24.1,
-    "home_win": 43.3
+    "away_win": 34.2,
+    "draw": 23.3,
+    "home_win": 42.5
    },
-   "both_score": 60.0,
+   "both_score": 63.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 17,
-    "goal_shift_pct": 4.6,
+    "goal_shift_pct": 4.5,
+    "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.9) : l'écart de forme brut de +17 devient +17 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 7
    },
-   "draw": 24.3,
+   "draw": 23.4,
    "expected_goals": {
-    "away": 1.44,
-    "home": 1.55
+    "away": 1.57,
+    "home": 1.63
    },
-   "home_clean_sheet": 23.8,
-   "home_win": 40.3,
+   "home_clean_sheet": 20.7,
+   "home_win": 39.4,
    "kind": "estimation",
+   "levels": {
+    "away": {
+     "domestic_matches": 13,
+     "european_weight_pct": 45,
+     "league": "SA",
+     "level": 0.92
+    },
+    "home": {
+     "domestic_matches": 11,
+     "european_weight_pct": 45,
+     "league": "BL1",
+     "level": 0.9
+    }
+   },
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.2
+     "probability": 10.4
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.7
+     "probability": 8.5
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.1
+     "probability": 8.2
+    },
+    {
+     "away": 2,
+     "home": 2,
+     "probability": 6.7
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.8
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 7.3
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -110,42 +125,42 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.3,
+   "over_2_5": 62.0,
    "score_grid": [
     [
+     4.1,
+     6.4,
      5.1,
-     7.3,
-     5.2,
-     2.5,
-     0.9
+     2.6,
+     1.0
     ],
     [
-     7.8,
-     11.2,
-     8.1,
-     3.9,
+     6.6,
+     10.4,
+     8.2,
+     4.3,
+     1.7
+    ],
+    [
+     5.4,
+     8.5,
+     6.7,
+     3.5,
      1.4
     ],
     [
-     6.1,
-     8.7,
-     6.2,
-     3.0,
-     1.1
+     2.9,
+     4.6,
+     3.6,
+     1.9,
+     0.7
     ],
     [
-     3.1,
-     4.5,
-     3.2,
+     1.2,
+     1.9,
      1.5,
-     0.6
-    ],
-    [
-     1.2,
-     1.7,
-     1.2,
-     0.6,
-     0.2
+     0.8,
+     0.3
     ]
    ]
   },
@@ -1070,5 +1085,5 @@
  "opponent": "Borussia Dortmund",
  "opponent_fd_id": 4,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T22:48:55Z"
+ "updated_at": "2026-12-03T23:45:21Z"
 }

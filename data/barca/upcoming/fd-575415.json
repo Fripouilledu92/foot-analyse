@@ -77,54 +77,69 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.0,
-   "away_win": 17.0,
+   "away_clean_sheet": 2.6,
+   "away_win": 14.6,
    "base": {
-    "away_win": 20.3,
-    "draw": 16.1,
-    "home_win": 63.5
+    "away_win": 16.9,
+    "draw": 14.1,
+    "home_win": 69.0
    },
-   "both_score": 77.8,
+   "both_score": 80.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 19,
-    "goal_shift_pct": 5.9,
+    "form_gap": 12,
+    "goal_shift_pct": 4.4,
+    "level_note": "championnats de niveaux différents (coefficients 0.92 et 1.0) : l'écart de forme brut de +19 devient +12 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 13
    },
-   "draw": 14.9,
+   "draw": 13.1,
    "expected_goals": {
-    "away": 1.66,
-    "home": 3.23
+    "away": 1.75,
+    "home": 3.66
    },
-   "home_clean_sheet": 18.9,
-   "home_win": 68.1,
+   "home_clean_sheet": 17.4,
+   "home_win": 72.4,
    "kind": "estimation",
+   "levels": {
+    "away": {
+     "domestic_matches": 13,
+     "european_weight_pct": 45,
+     "league": "PL",
+     "level": 1.0
+    },
+    "home": {
+     "domestic_matches": 15,
+     "european_weight_pct": 45,
+     "league": "PD",
+     "level": 0.92
+    }
+   },
    "likely_scores": [
     {
      "away": 1,
      "home": 3,
-     "probability": 7.0
-    },
-    {
-     "away": 1,
-     "home": 2,
      "probability": 6.5
-    },
-    {
-     "away": 2,
-     "home": 3,
-     "probability": 5.9
     },
     {
      "away": 1,
      "home": 4,
-     "probability": 5.7
+     "probability": 5.9
     },
     {
      "away": 2,
+     "home": 3,
+     "probability": 5.7
+    },
+    {
+     "away": 1,
      "home": 2,
-     "probability": 5.4
+     "probability": 5.3
+    },
+    {
+     "away": 2,
+     "home": 4,
+     "probability": 5.2
     }
    ],
    "matches_used": {
@@ -132,42 +147,42 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 86.5,
+   "over_2_5": 90.4,
    "score_grid": [
     [
+     0.5,
      0.8,
-     1.3,
-     1.0,
-     0.6,
+     0.7,
+     0.4,
      0.2
     ],
     [
-     2.4,
-     4.1,
-     3.4,
-     1.9,
-     0.8
+     1.7,
+     2.9,
+     2.5,
+     1.5,
+     0.6
     ],
     [
-     3.9,
-     6.5,
-     5.4,
      3.0,
-     1.3
+     5.3,
+     4.7,
+     2.7,
+     1.2
     ],
     [
-     4.2,
-     7.0,
-     5.9,
+     3.7,
+     6.5,
+     5.7,
      3.3,
      1.4
     ],
     [
      3.4,
-     5.7,
-     4.7,
-     2.6,
-     1.1
+     5.9,
+     5.2,
+     3.0,
+     1.3
     ]
    ]
   },
@@ -1127,5 +1142,5 @@
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T22:48:55Z"
+ "updated_at": "2026-12-03T23:45:21Z"
 }
