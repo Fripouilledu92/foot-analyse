@@ -541,11 +541,12 @@ function absencesBlock(p, team) {
   const a = p.facts.absences;
   if (!a) return `<h3 style="margin-top:0">Blessés et suspendus</h3><p class="note">La liste officielle est publiée la veille et le jour du match. Elle sera prise en compte automatiquement.</p>`;
   const side = (x, name, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(name))} · ${x.absent} absent(s), ${x.doubtful} incertain(s)</p>
-    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}</span></td>
+    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
       <td style="text-align:right">${r.status === "absent" ? pill("no", "Absent") : pill("", "Incertain")}</td></tr>`).join("")}</table>` : `<p class="fine">Aucun absent annoncé.</p>`}
     <p class="fine">Disponibilité : ${x.availability}/100${x.goal_share_missing_pct ? ` · ${fr(x.goal_share_missing_pct)} % des buts de l'équipe manquants` : ""}.</p></div>`;
   return `<h3 style="margin-top:0">Blessés et suspendus ${pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(a.team, team.name, "var(--blue)")}${side(a.opponent, p.opponent, "var(--orange)")}</div>
-    <p class="fine">Liste relevée ${dateTime(a.fetched_at)}. Source : ${esc(a.source)}.</p>`;
+    <p class="fine">Liste relevée ${dateTime(a.fetched_at)}. Source : ${esc(a.source)}.</p>
+    ${a.method ? `<p class="fine">${pill("estimation", "Estimation")} Poids de chaque absent : ${esc(a.method)}. Un joueur déjà absent depuis longtemps, ou bien remplacé, pèse peu ; un joueur sans but dont l'absence fait encaisser davantage pèse quand même. Le constat « sans lui » s'appuie sur peu de matchs au début : il gagne en poids avec le temps.</p>` : ""}`;
 }
 
 function lineupBlock(p, team) {

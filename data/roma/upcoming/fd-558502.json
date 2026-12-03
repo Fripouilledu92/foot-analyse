@@ -3,88 +3,125 @@
  "facts": {
   "absences": {
    "fetched_at": "2026-12-03T17:10:00Z",
+   "method": "chaque absent est pesé selon sa part des buts, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 4,
     "availability": 80,
     "doubtful": 0,
     "factor": 1.0,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "L. De Silvestri",
       "reason": "Calf Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "O. El Azzouzi",
       "reason": "Thigh Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "J. Enem",
       "reason": "Achilles Tendon Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "E. Holm",
       "reason": "Thigh Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      }
-    ]
+    ],
+    "raw_factor": 1.0
    },
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 3,
-    "availability": 71,
+    "availability": 65,
     "doubtful": 1,
-    "factor": 1.0,
+    "factor": 0.917,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "L. Pellegrini",
       "reason": "Thigh Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "D. Rensch",
       "reason": "Muscle Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "D. S. Vasquez Llach",
       "reason": "Inactive",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 5,
       "goals": 18,
       "key": true,
+      "missed": 1,
       "player": "D. Malen",
       "reason": "Foot Injury",
-      "status": "incertain"
+      "seen": null,
+      "status": "incertain",
+      "weight": "fort",
+      "why": "aucun match sans lui observé : poids estimé d'après sa seule part des buts"
      }
-    ]
+    ],
+    "raw_factor": 1.0
    }
   },
   "breaking": [],
@@ -273,55 +310,65 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 60.3,
+     "draw": 21.3,
+     "home_win": 18.4
+    },
+    "factor_away": 0.917,
+    "factor_home": 1.0,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
    "away_clean_sheet": 37.8,
-   "away_win": 62.2,
+   "away_win": 58.5,
    "base": {
     "away_win": 60.3,
     "draw": 21.3,
     "home_win": 18.4
    },
-   "both_score": 54.2,
-   "confidence": "moyen",
+   "both_score": 52.7,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 5,
     "goal_shift_pct": 2.8,
     "motivation_gap": 12
    },
-   "draw": 20.7,
+   "draw": 22.3,
    "expected_goals": {
-    "away": 2.05,
+    "away": 1.88,
     "home": 0.97
    },
-   "home_clean_sheet": 12.9,
-   "home_win": 17.2,
+   "home_clean_sheet": 15.3,
+   "home_win": 19.2,
    "kind": "estimation",
    "likely_scores": [
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 10.9
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 10.6
+    },
     {
      "away": 2,
      "home": 0,
      "probability": 10.2
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 10.0
-    },
-    {
      "away": 2,
      "home": 1,
-     "probability": 10.0
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 9.7
+     "probability": 9.9
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 7.0
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -329,41 +376,41 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.1,
+   "over_2_5": 54.2,
    "score_grid": [
     [
-     4.9,
-     10.0,
+     5.8,
+     10.9,
      10.2,
-     7.0,
-     3.6
+     6.4,
+     3.0
     ],
     [
+     5.6,
+     10.6,
+     9.9,
+     6.2,
+     2.9
+    ],
+    [
+     2.7,
+     5.1,
      4.8,
-     9.7,
-     10.0,
-     6.8,
-     3.5
+     3.0,
+     1.4
     ],
     [
-     2.3,
-     4.7,
-     4.8,
-     3.3,
-     1.7
-    ],
-    [
-     0.8,
-     1.5,
+     0.9,
+     1.7,
      1.6,
-     1.1,
+     1.0,
      0.5
     ],
     [
      0.2,
      0.4,
      0.4,
-     0.3,
+     0.2,
      0.1
     ]
    ]
@@ -860,7 +907,7 @@
        "weight": 6
       },
       {
-       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
@@ -1076,24 +1123,28 @@
      "assists": null,
      "competition": "SA",
      "goals": 3,
+     "played": 13,
      "player": "Federico Bernardeschi"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 3,
+     "played": 10,
      "player": "Samuel Mbangula"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 2,
+     "played": 8,
      "player": "Riccardo Orsolini"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 2,
+     "played": 13,
      "player": "Tommaso Pobega"
     }
    ],
@@ -1722,11 +1773,11 @@
        "weight": 6
       },
       {
-       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "3 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 71,
+       "value": 65,
        "weight": 7
       },
       {
@@ -1952,72 +2003,84 @@
      "assists": 3,
      "competition": "SA",
      "goals": 13,
+     "played": 12,
      "player": "Donyell Malen"
     },
     {
      "assists": 2,
      "competition": "CL",
      "goals": 5,
+     "played": 5,
      "player": "Donyell Malen"
     },
     {
      "assists": 3,
      "competition": "SA",
      "goals": 5,
+     "played": 13,
      "player": "Matias Soule"
     },
     {
      "assists": 1,
      "competition": "SA",
      "goals": 5,
+     "played": 13,
      "player": "Rodrigo Mora"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 3,
+     "played": 13,
      "player": "Niccolo Pisilli"
     },
     {
      "assists": null,
      "competition": "CL",
      "goals": 2,
+     "played": 5,
      "player": "Mario Hermoso"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 2,
+     "played": 13,
      "player": "Mario Hermoso"
     },
     {
      "assists": 1,
      "competition": "SA",
      "goals": 2,
+     "played": 9,
      "player": "Manu Koné"
     },
     {
      "assists": 2,
      "competition": "SA",
      "goals": 2,
+     "played": 13,
      "player": "Santiago Castro"
     },
     {
      "assists": 2,
      "competition": "SA",
      "goals": 2,
+     "played": 13,
      "player": "Emanuele Lulli"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 2,
+     "played": 12,
      "player": "Leonardo Balerdi"
     },
     {
      "assists": null,
      "competition": "CL",
      "goals": 1,
+     "played": 4,
      "player": "Bryan Cristante"
     }
    ],
@@ -2071,5 +2134,5 @@
  "opponent": "Bologna FC 1909",
  "opponent_fd_id": 103,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T19:49:41Z"
+ "updated_at": "2026-12-03T22:48:55Z"
 }

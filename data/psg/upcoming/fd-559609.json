@@ -3,64 +3,89 @@
  "facts": {
   "absences": {
    "fetched_at": "2026-12-03T17:10:00Z",
+   "method": "chaque absent est pesé selon sa part des buts, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
     "availability": 90,
     "doubtful": 0,
     "factor": 1.0,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "R. Messali",
       "reason": "Thigh Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "R. Nicolaisen",
       "reason": "Knee Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      }
-    ]
+    ],
+    "raw_factor": 1.0
    },
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 3,
-    "availability": 75,
+    "availability": 73,
     "doubtful": 0,
-    "factor": 0.949,
+    "factor": 0.955,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 10.2,
     "list": [
      {
       "assists": 3,
       "goals": 5,
       "key": true,
+      "missed": 2,
       "player": "D. Doue",
       "reason": "Knee Injury - ACL",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "moyen",
+      "why": "a déjà manqué environ 2 des 17 matchs joués"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "K. Kvaratskhelia",
       "reason": "Knee Injury - ACL",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      },
      {
       "assists": 0,
       "goals": 0,
       "key": false,
+      "missed": 0,
       "player": "A. Longoni",
       "reason": "Thigh Injury",
-      "status": "absent"
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but marqué et aucun match sans lui observé : aucun effet chiffré"
      }
-    ]
+    ],
+    "raw_factor": 0.949
    }
   },
   "breaking": [
@@ -301,19 +326,19 @@
      "draw": 23.3,
      "home_win": 28.1
     },
-    "factor_away": 0.949,
+    "factor_away": 0.955,
     "factor_home": 1.0,
-    "reason": "liste officielle des absents : buts attendus réduits de la moitié de la part des buts marquée par les joueurs absents ou non titulaires"
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
    "away_clean_sheet": 29.0,
-   "away_win": 49.7,
+   "away_win": 50.0,
    "base": {
     "away_win": 48.6,
     "draw": 23.3,
     "home_win": 28.1
    },
-   "both_score": 58.8,
+   "both_score": 59.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -321,19 +346,19 @@
     "goal_shift_pct": 4.8,
     "motivation_gap": 6
    },
-   "draw": 23.4,
+   "draw": 23.3,
    "expected_goals": {
-    "away": 1.76,
+    "away": 1.77,
     "home": 1.24
    },
-   "home_clean_sheet": 17.1,
-   "home_win": 26.9,
+   "home_clean_sheet": 17.0,
+   "home_win": 26.7,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.9
+     "probability": 10.8
     },
     {
      "away": 2,
@@ -343,7 +368,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 8.8
+     "probability": 8.7
     },
     {
      "away": 2,
@@ -361,20 +386,20 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.7,
+   "over_2_5": 58.0,
    "score_grid": [
     [
-     5.0,
-     8.8,
+     4.9,
+     8.7,
      7.7,
-     4.5,
+     4.6,
      2.0
     ],
     [
-     6.2,
-     10.9,
+     6.1,
+     10.8,
      9.6,
-     5.6,
+     5.7,
      2.5
     ],
     [
@@ -382,7 +407,7 @@
      6.7,
      5.9,
      3.5,
-     1.5
+     1.6
     ],
     [
      1.6,
@@ -751,7 +776,7 @@
        "weight": 6
       },
       {
-       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
@@ -967,30 +992,35 @@
      "assists": 2,
      "competition": "FL1",
      "goals": 6,
+     "played": 10,
      "player": "Casper Tengstedt"
     },
     {
      "assists": 1,
      "competition": "FL1",
      "goals": 4,
+     "played": 12,
      "player": "Thomas Jørgensen"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 3,
+     "played": 12,
      "player": "Jacen Russell-Rowe"
     },
     {
      "assists": 1,
      "competition": "FL1",
      "goals": 2,
+     "played": 10,
      "player": "Sion Oppong"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 1,
+     "played": 12,
      "player": "Christ Tapé"
     }
    ],
@@ -1109,7 +1139,7 @@
      "nb_sources": 12,
      "personnes": [
       "Achraf Hakimi",
-      "Fabian Ruiz",
+      "Fabián Ruiz",
       "Luis Enrique"
      ],
      "resume": "Fabián est forfait face au Toulouse.",
@@ -1725,11 +1755,11 @@
        "weight": 6
       },
       {
-       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "3 absent(s) et 0 incertain(s) annoncés ; 10.2 % des buts de l'équipe manquants",
-       "value": 75,
+       "value": 73,
        "weight": 7
       },
       {
@@ -1955,84 +1985,98 @@
      "assists": 1,
      "competition": "FL1",
      "goals": 5,
+     "played": 12,
      "player": "Ferrán Torres"
     },
     {
      "assists": 3,
      "competition": "CL",
      "goals": 4,
+     "played": 4,
      "player": "Ousmane Dembélé"
     },
     {
      "assists": 1,
      "competition": "CL",
      "goals": 4,
+     "played": 5,
      "player": "Fabián Ruiz"
     },
     {
      "assists": 2,
      "competition": "FL1",
      "goals": 4,
+     "played": 8,
      "player": "Senny Mayulu"
     },
     {
      "assists": null,
      "competition": "CL",
      "goals": 3,
+     "played": 5,
      "player": "Ferrán Torres"
     },
     {
      "assists": 2,
      "competition": "CL",
      "goals": 3,
+     "played": 4,
      "player": "Desire Doue"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 3,
+     "played": 8,
      "player": "Marquinhos"
     },
     {
      "assists": 3,
      "competition": "FL1",
      "goals": 3,
+     "played": 10,
      "player": "Achraf Hakimi"
     },
     {
      "assists": 1,
      "competition": "CL",
      "goals": 2,
+     "played": 5,
      "player": "Vitinha"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 2,
+     "played": 11,
      "player": "Illia Zabarnyi"
     },
     {
      "assists": 3,
      "competition": "FL1",
      "goals": 2,
+     "played": 7,
      "player": "Ousmane Dembélé"
     },
     {
      "assists": 1,
      "competition": "FL1",
      "goals": 2,
+     "played": 11,
      "player": "Desire Doue"
     },
     {
      "assists": 2,
      "competition": "FL1",
      "goals": 2,
+     "played": 12,
      "player": "Mika Godts"
     },
     {
      "assists": 1,
      "competition": "FL1",
      "goals": 1,
+     "played": 12,
      "player": "Vitinha"
     }
    ],
@@ -2096,5 +2140,5 @@
  "opponent": "Toulouse FC",
  "opponent_fd_id": 511,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T22:31:10Z"
+ "updated_at": "2026-12-03T22:48:55Z"
 }
