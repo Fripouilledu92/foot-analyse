@@ -14,7 +14,7 @@ import sys
 
 import collect as c
 
-METHOD = 3         # version des formules de forme et de motivation : on ne compare que des notes calculées pareil
+METHOD = 4         # version des formules de forme et de motivation : on ne compare que des notes calculées pareil
 KEEP = 30          # nombre de séries de changements conservées
 MIN_PROB = 0.5     # variation de probabilité (en points) à partir de laquelle on la signale
 

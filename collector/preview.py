@@ -109,6 +109,44 @@ def poisson(lmbda, k):
     return math.exp(-lmbda) * lmbda ** k / math.factorial(k)
 
 
+# Niveau relatif des championnats, Premier League = 1. Estimation de départ, d'après les résultats européens des
+# dernières saisons (classement UEFA des pays) : ce sont des ordres de grandeur, pas des mesures. Un club moyen de
+# Primeira Liga marque moins et encaisse plus face à un club moyen de Premier League que face à ses adversaires habituels.
+LEVEL = {"PL": 1.00, "PD": 0.92, "SA": 0.92, "BL1": 0.90, "FL1": 0.86, "BSA": 0.72, "DED": 0.70, "ELC": 0.70, "PPL": 0.68}
+EURO_PRIOR = 6   # nombre de matchs européens à partir duquel ils pèsent autant que le championnat
+
+
+_EVERY = {}
+
+
+def domestic(team_id, comps=None):
+    """Championnat national d'une équipe et ses forces dans ce championnat (attaque, défense, relatives à la moyenne).
+
+    On regarde TOUS les championnats suivis, pas seulement ceux de l'équipe analysée : l'adversaire européen vient d'ailleurs."""
+    if not _EVERY:
+        _EVERY.update({f.stem: c.read(f, {"matches": []}) for f in sorted((c.DATA / "_matches").glob("*.json"))})
+    comps = _EVERY
+    best = None
+    for code in LEVEL:
+        done = [m for m in (comps.get(code) or {}).get("matches", []) if m["status"] == "FINISHED" and m["home_goals"] is not None]
+        mine = [m for m in done if team_id in (m["home_id"], m["away_id"])]
+        if len(done) >= 20 and mine and (best is None or len(mine) > best[4]):
+            avg = sum(m["home_goals"] + m["away_goals"] for m in done) / len(done) / 2
+            gf = sum(m["home_goals"] if m["home_id"] == team_id else m["away_goals"] for m in mine)
+            ga = sum(m["away_goals"] if m["home_id"] == team_id else m["home_goals"] for m in mine)
+            n = len(mine)
+            best = (code, LEVEL[code], (gf + SHRINK * avg) / (n + SHRINK) / avg, (ga + SHRINK * avg) / (n + SHRINK) / avg, n)
+    return best
+
+
+OTHER_LEVEL = 0.66   # championnat non suivi (Belgique, Pays-Bas, etc.) : pris au niveau des plus modestes de la liste
+
+
+def level_of(team_id, comps):
+    d = domestic(team_id, comps)
+    return d[1] if d else OTHER_LEVEL
+
+
 def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
     """Probabilités à 90 minutes d'après les buts marqués et encaissés dans la compétition."""
     comp = comps.get(code)
@@ -131,6 +169,24 @@ def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
     att_a, def_a, n_a = strengths(away_id)
     if not n_h or not n_a:
         return {"available": False, "reason": "une des deux équipes n'a aucun match dans cette compétition"}
+    # Compétition entre clubs de championnats différents (Ligue des champions) : quelques matchs européens ne
+    # suffisent pas à situer une équipe. On y ajoute sa force en championnat, ramenée au niveau de ce championnat.
+    levels = None
+    if code not in LEVEL:
+        ids = {t for m in done for t in (m["home_id"], m["away_id"])}
+        dom = {t: d for t in ids if (d := domestic(t, comps))}
+        if home_id in dom and away_id in dom and len(dom) >= 8:
+            norm_a = sum(d[2] * d[1] for d in dom.values()) / len(dom)   # moyenne du plateau, pour rester centré sur 1
+            norm_d = sum(d[3] / d[1] for d in dom.values()) / len(dom)
+
+            def blend(tid, att, dfn, n):
+                c_, lv, a_dom, d_dom, n_dom = dom[tid]
+                w = n / (n + EURO_PRIOR)
+                return (w * att + (1 - w) * a_dom * lv / norm_a, w * dfn + (1 - w) * d_dom / lv / norm_d,
+                        {"league": c_, "level": lv, "domestic_matches": n_dom, "european_weight_pct": round(100 * w)})
+            att_h, def_h, lh_info = blend(home_id, att_h, def_h, n_h)
+            att_a, def_a, la_info = blend(away_id, att_a, def_a, n_a)
+            levels = {"home": lh_info, "away": la_info}
     lh, la = avg_home * att_h * def_a * f_home, avg_away * att_a * def_h * f_away
     grid = {(h, a): poisson(lh, h) * poisson(la, a) for h in range(MAX_GOALS + 1) for a in range(MAX_GOALS + 1)}
     total = sum(grid.values())
@@ -141,7 +197,7 @@ def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
         "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, "
                   "avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
         "confidence": "moyen" if min(n_h, n_a) >= 10 else "faible",
-        "matches_used": {"home": n_h, "away": n_a},
+        "matches_used": {"home": n_h, "away": n_a}, "levels": levels,
         "expected_goals": {"home": round(lh, 2), "away": round(la, 2)},
         "home_win": pct(lambda h, a: h > a), "draw": pct(lambda h, a: h == a), "away_win": pct(lambda h, a: h < a),
         "over_2_5": pct(lambda h, a: h + a > 2), "both_score": pct(lambda h, a: h > 0 and a > 0),
@@ -540,6 +596,15 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
     if estimate["available"] and opp_id and code:
         gap = lambda x: None if not x else (x["team"] - x["opponent"]) / 100
         d_form, d_motiv = gap(fair["form"]), gap(fair["motivation"])
+        # Une forme se gagne contre les adversaires de son championnat : 80 en bas de Serie A ne vaut pas 75 en tête de
+        # Premier League. Entre deux championnats différents, chaque forme est ramenée au niveau de son championnat.
+        lv_t, lv_o = level_of(team["fd_id"], comps), level_of(opp_id, comps)
+        level_note = None
+        if d_form is not None and lv_t and lv_o and lv_t != lv_o:
+            raw = round(100 * d_form)
+            d_form = (fair["form"]["team"] * lv_t - fair["form"]["opponent"] * lv_o) / 100
+            level_note = (f"championnats de niveaux différents (coefficients {lv_t} et {lv_o}) : l'écart de forme brut de "
+                          f"{raw:+d} devient {round(100 * d_form):+d} une fois chaque forme ramenée au niveau de son championnat")
         if d_form is not None or d_motiv is not None:
             shift = max(-MAX_SHIFT, min(MAX_SHIFT, K_FORM * (d_form or 0) + K_MOTIV * (d_motiv or 0)))
             ct, co = math.exp(shift), math.exp(-shift)
@@ -555,7 +620,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                 "base": {k: pure[k] for k in ("home_win", "draw", "away_win")},
                 "context": {"form_gap": None if d_form is None else round(100 * d_form),
                             "motivation_gap": None if d_motiv is None else round(100 * d_motiv),
-                            "goal_shift_pct": round(100 * (ct - 1), 1),
+                            "goal_shift_pct": round(100 * (ct - 1), 1), "level_note": level_note,
                             "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation "
                                            "(poids 0,15), dans la limite de 15 %"}})
             if full["adjustment"] is None:
