@@ -541,7 +541,7 @@ function absencesBlock(p, team) {
   const a = p.facts.absences;
   if (!a) return `<h3 style="margin-top:0">Blessés et suspendus</h3><p class="note">La liste officielle est publiée la veille et le jour du match. Elle sera prise en compte automatiquement.</p>`;
   const side = (x, name, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(name))} · ${x.absent} absent(s), ${x.doubtful} incertain(s)</p>
-    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
+    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}${r.chances_created != null ? ` · ${r.chances_created} occasion${r.chances_created > 1 ? "s" : ""} créée${r.chances_created > 1 ? "s" : ""} en ${r.chance_matches} matchs observés (${fr(r.chance_share_pct)} % de l'équipe)` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
       <td style="text-align:right">${r.status === "absent" ? pill("no", "Absent") : pill("", "Incertain")}</td></tr>`).join("")}</table>` : `<p class="fine">Aucun absent annoncé.</p>`}
     <p class="fine">Disponibilité : ${x.availability}/100${x.goal_share_missing_pct ? ` · ${fr(x.goal_share_missing_pct)} % des buts de l'équipe manquants` : ""}.</p></div>`;
   return `<h3 style="margin-top:0">Blessés et suspendus ${pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(a.team, team.name, "var(--blue)")}${side(a.opponent, p.opponent, "var(--orange)")}</div>
@@ -750,7 +750,7 @@ function renderEquipes() {
   }).join("");
   const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;
   return `<section class="card" style="--i:0"><div class="row" style="justify-content:space-between"><div class="grow"><div class="eyebrow">${state.teams.length} équipes suivies</div><h2>Trouver une équipe</h2></div>
-      <input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 220px;font-size:1rem;padding:10px 14px"></div></section>
+      <input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 220px;font-size:1rem;padding:10px 14px"></div>${state.db ? `<p class="fine" style="margin-top:10px">Base de données : ${state.db.teams} équipes déjà observées (suivies, adversaires et clubs de leurs championnats), ${state.db.sheets} feuilles de match détaillées depuis le ${day(state.db.first)}. Elle grossit à chaque collecte et sert dès qu'une de ces équipes devient un adversaire.</p>` : ""}</section>
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
       <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : victoire à domicile, nul, victoire à l'extérieur.</p>
       <div class="fxs">${rows || `<p class="note">Aucun match à venir connu.</p>`}</div>
@@ -869,7 +869,7 @@ function stamp(meta) {
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
-  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season; state.next = index.next; state.past = index.past; state.record = index.record;
+  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season; state.next = index.next; state.db = index.db; state.past = index.past; state.record = index.record;
   const meta = index.meta || {};
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
