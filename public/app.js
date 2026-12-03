@@ -480,8 +480,7 @@ function pastCard(i) {
   return `<section class="card" style="--i:${i}" id="past-card"><div class="eyebrow">Matchs passés · toutes équipes</div>
     <h2>${s.judged ? `${s.favorite_correct} analyse(s) juste(s) sur ${s.judged}` : "Réussite des analyses"}</h2>
     <p class="sub">Les derniers matchs terminés, avec ce que l'analyse figée annonçait.</p>
-    ${s.judged ? recordRings(s) : ""}
-    <details class="more" open><summary>Voir les ${past.length} derniers matchs</summary><div class="fxs">${past.map((m) => verdictRow(m, m.team, m.team_fd_id)).join("")}</div></details></section>`;
+    <details class="more"><summary>Voir le bilan et les ${past.length} derniers matchs</summary>${s.judged ? recordRings(s) : ""}<div class="fxs">${past.map((m) => verdictRow(m, m.team, m.team_fd_id)).join("")}</div></details></section>`;
 }
 
 // ---------- alertes de dernière minute ----------
@@ -541,7 +540,7 @@ function components(score, prevParts) {
         + (c.value > p ? `<i style="width:${c.value - p}%;background:${col};border-radius:0 99px 99px 0"></i>` : "")
         + (p > c.value ? `<i style="width:${p - c.value}%;background:${col};opacity:0.25;border-radius:0 99px 99px 0"></i>` : "");
     return `<div class="comp">
-    <div class="top2"><span>${esc(c.label)}<small>poids ${c.weight} %</small></span><span>${has ? delta(c.value, p, "") : ""} <b>${has ? c.value : "N/A"}</b></span></div>
+    <div class="top2"><span>${esc(c.label)}<small>poids ${c.weight} %</small></span><span>${has ? (prevParts && (p === null || p === undefined) ? pill("fait", "nouveau") : delta(c.value, p, "")) : ""} <b>${has ? c.value : "N/A"}</b></span></div>
     <div class="t" style="display:flex">${bar}</div>
     <p>${esc(c.raw || "Donnée non disponible : cette composante est sortie du calcul, elle ne compte pas pour zéro.")}</p><p>${esc(c.definition)}</p></div>`; }).join("");
 }
