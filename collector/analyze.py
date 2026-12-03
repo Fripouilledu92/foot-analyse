@@ -51,9 +51,10 @@ SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
 }, "required": ["id", "relevant", "category", "persons", "event_key", "summary_fr", "tone", "impact", "why_fr"]}}
 
 PROMPT = """Tu es analyste football. Tu reçois des titres de presse sur l'équipe masculine professionnelle de {team}.
-Tu ne disposes QUE des titres : n'ajoute aucune information qui n'y figure pas. Si le titre ne permet pas de savoir, dis-le.
+Certaines lignes sont suivies, après « || », d'un extrait de l'article : sers-t'en pour être plus précis (qui, quoi, durée d'absence, propos tenus).
+Tu ne disposes QUE de ces titres et extraits : n'ajoute aucune information qui n'y figure pas. Si le texte ne permet pas de savoir, dis-le.
 
-Pour chaque ligne « id | langue | média | titre », renvoie un objet :
+Pour chaque ligne « id | langue | média | titre || extrait éventuel », renvoie un objet :
 - id : recopié tel quel.
 - relevant : true seulement si le titre concerne l'équipe première masculine de {team}, ses joueurs, son staff ou ses dirigeants. false pour : équipe féminine, jeunes, billetterie, diffusion télé, paris et cotes, la ville, un autre club sans lien, homonymes.
 - category :
@@ -131,6 +132,8 @@ def analyze_team(team, errors, max_calls=None):
             and (i["published_at"] or i["first_seen_at"]) >= limit]
     todo.sort(key=lambda i: i["published_at"] or "", reverse=True)  # les plus récents d'abord
     todo.sort(key=lambda i: ORDER[i["reliability"]])  # puis officiel, reconnu, le reste (tri stable)
+    excerpts = c.read(c.ROOT / ".cache" / "press.json", {})   # résumés et extraits lus pendant ce passage, jamais enregistrés
+    todo.sort(key=lambda i: i["id"] not in excerpts)          # d'abord ce qu'on a pu lire au-delà du titre
 
     # Pour économiser le quota : on attend d'avoir quelques titres, sauf si l'un d'eux patiente depuis 3 heures.
     waiting = c.iso(c.NOW - timedelta(hours=3))
@@ -141,7 +144,8 @@ def analyze_team(team, errors, max_calls=None):
     while todo and calls < max_calls:
         batch, todo = todo[:BATCH], todo[BATCH:]
         known = sorted({a["event_key"] for a in done.values() if a.get("event_key")})[-80:]
-        lines = "\n".join(f"{i['id']} | {i['lang']} | {i['media']} | {i['title']}" for i in batch)
+        lines = "\n".join(f"{i['id']} | {i['lang']} | {i['media']} | {i['title']}"
+                          + (f" || {excerpts[i['id']]}" if i["id"] in excerpts else "") for i in batch)
         calls += 1
         try:
             answers, model = ask(PROMPT.format(team=team["name"], known=", ".join(known) or "aucun", lines=lines))
@@ -164,6 +168,7 @@ def analyze_team(team, errors, max_calls=None):
                 rec = {k: a[k] for k in ("relevant", "category", "persons", "event_key", "summary_fr",
                                          "tone", "impact", "why_fr")}
                 rec["event_key"] = a["event_key"].strip().lower() or nid
+                rec["basis"] = "extrait" if nid in excerpts else "titre"
             rec["model"], rec["analyzed_at"] = model, c.iso(c.NOW)
             done[nid] = rec
         for i in batch:
@@ -174,7 +179,7 @@ def analyze_team(team, errors, max_calls=None):
     done = {k: v for k, v in done.items() if k in by_id}
     tries = {k: v for k, v in tries.items() if k in by_id and k not in done}
     c.write(tdir / "news_analysis.json", {
-        "note": "Interprétations produites par IA à partir des titres seuls. Ce ne sont pas des faits.",
+        "note": "Interprétations produites par IA à partir des titres, et d'un extrait de l'article quand il a pu être lu. Ce ne sont pas des faits.",
         "items": done, "tries": tries})
     events = build_events(by_id, done)
     c.write(tdir / "events.json", {

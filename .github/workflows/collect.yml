@@ -29,6 +29,20 @@ jobs:
       - name: Collecter la presse
         if: always()
         run: python collector/news.py
+      - name: Installer le navigateur Obscura
+        if: always()
+        run: |
+          set -e
+          mkdir -p "$HOME/obscura" && cd "$HOME/obscura"
+          curl -sSL -o o.tar.gz https://github.com/h4ckf0r0day/obscura/releases/download/v0.2.8/obscura-x86_64-linux-no-render.tar.gz
+          echo "e83dbb78f09245b89cca32a06a238c801d6405901539ab6b6c57a0c08e9a13bf  o.tar.gz" | sha256sum -c -
+          tar -xzf o.tar.gz
+          BIN=$(find "$HOME/obscura" -type f -name obscura | head -1)
+          chmod +x "$BIN" && echo "OBSCURA=$BIN" >> "$GITHUB_ENV" && "$BIN" --version
+      - name: Lire les flux directs des journaux
+        if: always()
+        continue-on-error: true
+        run: python collector/feeds.py
       - name: Analyser la presse
         if: always()
         env:
