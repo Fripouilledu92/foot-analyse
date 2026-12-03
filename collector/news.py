@@ -89,7 +89,7 @@ def collect_team(team, sources, force=False):
             if e.code == 429:  # trop de demandes : ce n'est pas une panne, on reprendra au prochain passage
                 print(f"{team['slug']} presse {lang} : limite de la source atteinte, reprise au prochain passage")
                 continue
-            errors.append(f"{team['slug']} presse {lang} : HTTP {e.code}")
+            print(f"{team['slug']} presse {lang} : HTTP {e.code}, reprise au prochain passage")
             continue
         except Exception as e:  # une langue en panne ne bloque pas les autres
             errors.append(f"{team['slug']} presse {lang} : {type(e).__name__} {e}")

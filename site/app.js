@@ -38,13 +38,18 @@ function bindTips(root) {
 }
 
 // ---------- graphiques ----------
-function ring(value, { size = 96, stroke = 10, color = "var(--blue)", text, sub = "", tipText = "" } = {}) {
-  const r = (size - stroke) / 2, has = value !== null && value !== undefined;
-  const fs = Math.round(size * 0.27);
+function ring(value, { size = 96, stroke = 10, color = "var(--blue)", text, sub = "", tipText = "", prev } = {}) {
+  const r = (size - stroke) / 2, has = value !== null && value !== undefined, fs = Math.round(size * 0.27), c = size / 2;
+  const v = has ? Math.max(0.5, Math.min(100, value)) : 0, hasPrev = has && prev !== null && prev !== undefined;
+  const seg = (from, len, col, extra = "") => (len <= 0 ? "" : `<circle class="arc" cx="${c}" cy="${c}" r="${r}" fill="none" stroke="${col}" stroke-width="${stroke}" pathLength="100" stroke-dashoffset="${-from}" style="--len:${len}" ${extra}/>`);
+  // Avec une valeur de la veille : la partie déjà acquise est en foncé, le gain en couleur vive, la perte en clair.
+  const dark = `color-mix(in srgb, ${color} 58%, #000)`, p = hasPrev ? Math.max(0, Math.min(100, prev)) : null;
+  const arcs = !has ? "" : !hasPrev
+    ? `<circle class="arc" cx="${c}" cy="${c}" r="${r}" fill="none" stroke="${color}" stroke-width="${stroke}" stroke-linecap="round" pathLength="100" style="--len:${v}"/>`
+    : seg(0, Math.min(v, p), dark) + seg(p, v - p, color) + seg(v, p - v, color, 'stroke-opacity="0.25"');
   return `<div class="ring" style="width:${size}px;height:${size}px" ${tipText ? `data-tip="${esc(tipText)}"` : ""}>
     <svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
-      <circle class="track" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke-width="${stroke}"/>
-      ${has ? `<circle class="arc" cx="${size / 2}" cy="${size / 2}" r="${r}" fill="none" stroke="${color}" stroke-width="${stroke}" stroke-linecap="round" pathLength="100" style="--len:${Math.max(0.5, Math.min(100, value))}"/>` : ""}
+      <circle class="track" cx="${c}" cy="${c}" r="${r}" fill="none" stroke-width="${stroke}"/>${arcs}
     </svg>
     <div class="mid"><div><b style="font-size:${fs}px">${has ? esc(text ?? Math.round(value)) : "N/A"}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</div></div></div>`;
 }
@@ -248,6 +253,8 @@ function renderDiagnostic(d) {
   const alerts = [...(nm?.facts?.breaking || []), ...(f.breaking || []).filter((b) => !(nm?.facts?.breaking || []).some((x) => x.key && x.key === b.key))];
   // Ordre : ce qui change une décision d'abord (alertes, prochain match, notes), le détail ensuite.
   const me = state.teams.find((t) => t.slug === state.slug) || {}, sm = me.summary || {};
+  // Comparaison avec la veille : dernière journée enregistrée avant aujourd'hui.
+  const days = d.history?.days || [], todayKey = new Date().toISOString().slice(0, 10), yday = [...days].reverse().find((x) => x.date < todayKey) || null;
   return `
   <section class="card teamhead" style="--i:${i++};${band(sm.colors)}">${crest(d.team.fd_id, d.team.name, 68)}<div><h2>${esc(d.team.name)}</h2>
     <p>${sm.standing ? `${esc(sm.standing.competition)} · ${sm.standing.position}e sur ${sm.standing.teams} · ${sm.standing.points} pts` : "Classement national N/A"}${st.coach ? ` · entraîneur ${esc(st.coach)}` : ""}</p></div></section>
@@ -258,8 +265,8 @@ function renderDiagnostic(d) {
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
   ${changesCard(d, i++)}
-  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note." })}</section>
-  <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même." }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
+  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note.", prev: yday?.form ?? null, prevParts: yday?.form_parts ?? null, trend: days.map((x) => ({ label: day(x.date), value: x.form ?? null, tip: `${day(x.date)} : forme ${x.form ?? "N/A"}` })) })}</section>
+  <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même.", prev: yday?.motivation ?? null }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
   <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
   <section class="card c4" style="--i:${i++}"><div class="eyebrow">5 derniers matchs ${pill("fait", "Fait")}</div>
     <div class="big">${na(f.form_last5?.points)}<small>pts sur 15</small></div>
@@ -433,20 +440,48 @@ function renderPresse(d) {
 }
 
 // ---------- Vérification ----------
+const OUT = { home_win: "victoire à domicile", draw: "match nul", away_win: "victoire à l'extérieur" };
+function verdictRow(m, teamName, teamId) {
+  const home = m.home ? { n: teamName, id: teamId } : { n: m.opponent, id: m.opponent_fd_id }, away = m.home ? { n: m.opponent, id: m.opponent_fd_id } : { n: teamName, id: teamId };
+  const p = m.predicted, res = m.score.home > m.score.away ? "home" : m.score.home < m.score.away ? "away" : "draw";
+  return `<div class="fx" ${m.slug ? `data-team="${esc(m.slug)}"` : ""}>
+    <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${esc(m.competition)}</span></div>
+    <div class="who"><span>${crest(home.id, home.n, 26)}<em>${esc(short(home.n))}</em><b class="sc ${res === "home" ? "w" : ""}">${m.score.home}</b></span><span>${crest(away.id, away.n, 26)}<em>${esc(short(away.n))}</em><b class="sc ${res === "away" ? "w" : ""}">${m.score.away}</b></span></div>
+    <div class="odds">${p ? `${m.favorite_correct ? pill("ok", "Analyse juste") : pill("no", "Analyse fausse")}<br><span>Favori annoncé : ${esc(OUT[m.favorite])} (${fr(p[m.favorite], 0)} %)</span><br><span>Score ${m.score_in_top5 ? "dans" : "hors de"} nos 5 scores probables</span>`
+      : `${pill("", "Sans pronostic chiffré")}<br><span>${m.had_analysis === false ? "aucune analyse figée avant le match" : "adversaire hors des compétitions couvertes"}</span>`}</div></div>`;
+}
+
+function recordRings(s) {
+  return `<div class="rings" style="margin:16px 0">
+    <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 112, stroke: 12, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}<div class="lab">Le favori annoncé<br>a gagné</div></div>
+    <div>${ring(s.judged ? (100 * (s.score_in_top5 ?? 0)) / s.judged : null, { size: 112, stroke: 12, text: `${s.score_in_top5 ?? 0}/${s.judged}`, sub: "scores vus", color: "var(--teal)" })}<div class="lab">Score exact parmi<br>nos 5 probables</div></div>
+    <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div></div>`;
+}
+
 function renderVerification(d) {
-  const v = d.verdicts;
-  if (!v || !v.matches.length) return `<section class="card" style="--i:0"><div class="eyebrow">Vérification des pronostics</div><h2>Rien à vérifier pour l'instant</h2>
-    <p class="sub">Aucun match figé n'est encore terminé. Après chaque match, le pronostic figé sera comparé ici au résultat.</p></section>`;
-  const s = v.summary, lab = { home_win: "domicile", draw: "nul", away_win: "extérieur" };
-  return `<section class="card" style="--i:0"><div class="eyebrow">Vérification des pronostics</div><h2>Les pronostics figés étaient-ils bons ?</h2>
-    <div class="rings" style="margin:18px 0">
-      <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 120, stroke: 13, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}</div>
-      <div>${ring(s.mean_brier === null ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 120, stroke: 13, text: fr(s.mean_brier, 3), sub: "Brier moyen", tipText: "0 = parfait · 0,667 = hasard" })}</div></div>
-    <div class="scroll"><table><tr><th>Match</th><th>Figé</th><th>Pronostic dom. / nul / ext.</th><th>Score</th><th>Favori</th><th>Score prévu</th></tr>
-    ${v.matches.map((m) => `<tr><td>${day(m.kickoff)} · ${m.home ? "dom." : "ext."} ${esc(short(m.opponent))}<br><span class="sub">${esc(m.competition)}</span></td><td class="sub">${dateTime(m.frozen_at)}</td>
-      <td class="num">${m.predicted ? `${fr(m.predicted.home_win)} / ${fr(m.predicted.draw)} / ${fr(m.predicted.away_win)} %<br><span class="sub">favori : ${esc(lab[m.favorite])}</span>` : "N/A"}</td>
-      <td><b class="num">${m.score.home}-${m.score.away}</b></td><td>${m.predicted ? (m.favorite_correct ? pill("ok", "Juste") : pill("no", "Faux")) : "N/A"}</td><td class="sub">${m.predicted ? (m.score_in_top5 ? "dans les 5 prévus" : "hors des 5 prévus") : "N/A"}</td></tr>`).join("")}</table></div>
-    <p class="fine">${esc(v.note)}</p></section>`;
+  const v = d.verdicts || { matches: [], summary: {} }, rows = [...v.matches].reverse(), judged = rows.filter((m) => m.predicted);
+  const s = { judged: judged.length, favorite_correct: judged.filter((m) => m.favorite_correct).length, score_in_top5: judged.filter((m) => m.score_in_top5).length, mean_brier: v.summary?.mean_brier ?? null };
+  const keys = new Set(rows.map((m) => m.kickoff.slice(0, 10)));
+  const others = seasonRows(d.matches, d.team.fd_id).reverse().filter((r) => !keys.has(r.date.slice(0, 10))).slice(0, 12);
+  return `<section class="card" style="--i:0"><div class="eyebrow">Réussite des analyses · ${esc(d.team.name)}</div>
+    <h2>${s.judged ? `${s.favorite_correct} analyse(s) juste(s) sur ${s.judged}` : "Aucun pronostic vérifié pour l'instant"}</h2>
+    <p class="sub">Chaque analyse est figée 30 minutes avant le match, puis comparée au résultat. Rien n'est retouché après coup.</p>
+    ${s.judged ? recordRings(s) : ""}
+    <div class="fxs">${rows.map((m) => verdictRow(m, d.team.name, d.team.fd_id)).join("") || `<p class="note">Le premier match figé apparaîtra ici dès qu'il sera terminé.</p>`}</div>
+    <p class="fine">${esc(v.note || "")}</p></section>
+  <section class="card" style="--i:1"><div class="eyebrow">Matchs passés ${pill("fait", "Fait")}</div><h2>Résultats antérieurs de la saison</h2>
+    <p class="sub">Joués avant la mise en route du suivi : pas d'analyse figée à comparer.</p>
+    <div class="chips" style="margin-top:12px">${others.map((r) => `<span class="chip" data-tip="${esc(r.comp)} · ${r.home ? "domicile" : "extérieur"}">${day(r.date)} · <span class="res ${r.res}">${r.gf}-${r.ga}</span> ${esc(short(r.opp))}</span>`).join("") || `<span class="sub">N/A</span>`}</div></section>`;
+}
+
+function pastCard(i) {
+  const past = state.past || [], s = state.record || { judged: 0 };
+  if (!past.length) return "";
+  return `<section class="card" style="--i:${i}" id="past-card"><div class="eyebrow">Matchs passés · toutes équipes</div>
+    <h2>${s.judged ? `${s.favorite_correct} analyse(s) juste(s) sur ${s.judged}` : "Réussite des analyses"}</h2>
+    <p class="sub">Les derniers matchs terminés, avec ce que l'analyse figée annonçait.</p>
+    ${s.judged ? recordRings(s) : ""}
+    <details class="more" open><summary>Voir les ${past.length} derniers matchs</summary><div class="fxs">${past.map((m) => verdictRow(m, m.team, m.team_fd_id)).join("")}</div></details></section>`;
 }
 
 // ---------- alertes de dernière minute ----------
@@ -492,20 +527,34 @@ function changesCard(d, i) {
 }
 
 // ---------- notes de synthèse : forme, motivation, victoires ----------
-function components(score) {
-  return (score?.components || []).map((c) => `<div class="comp">
-    <div class="top2"><span>${esc(c.label)}<small>poids ${c.weight} %</small></span><b>${c.value === null ? "N/A" : c.value}</b></div>
-    <div class="t">${c.value === null ? "" : `<i style="width:${c.value}%;background:${tone(c.value)}"></i>`}</div>
-    <p>${esc(c.raw || "Donnée non disponible : cette composante est sortie du calcul, elle ne compte pas pour zéro.")}</p><p>${esc(c.definition)}</p></div>`).join("");
+function delta(now, before, label = "depuis hier") {
+  if (now === null || now === undefined || before === null || before === undefined) return "";
+  const d = now - before;
+  return d === 0 ? pill("", "stable " + label) : pill(d > 0 ? "ok" : "no", `${d > 0 ? "+" : "−"}${Math.abs(d)} ${label}`);
 }
 
-function scoreBlock(score, { eyebrow, title, sub = "", size = 132 }) {
+function components(score, prevParts) {
+  return (score?.components || []).map((c) => { const p = prevParts ? prevParts[c.key] : null, has = c.value !== null, col = tone(c.value);
+    const bar = !has ? "" : (p === null || p === undefined)
+      ? `<i style="width:${c.value}%;background:${col}"></i>`
+      : `<i style="width:${Math.min(c.value, p)}%;background:color-mix(in srgb, ${col} 58%, #000);border-radius:99px 0 0 99px"></i>`
+        + (c.value > p ? `<i style="width:${c.value - p}%;background:${col};border-radius:0 99px 99px 0"></i>` : "")
+        + (p > c.value ? `<i style="width:${p - c.value}%;background:${col};opacity:0.25;border-radius:0 99px 99px 0"></i>` : "");
+    return `<div class="comp">
+    <div class="top2"><span>${esc(c.label)}<small>poids ${c.weight} %</small></span><span>${has ? delta(c.value, p, "") : ""} <b>${has ? c.value : "N/A"}</b></span></div>
+    <div class="t" style="display:flex">${bar}</div>
+    <p>${esc(c.raw || "Donnée non disponible : cette composante est sortie du calcul, elle ne compte pas pour zéro.")}</p><p>${esc(c.definition)}</p></div>`; }).join("");
+}
+
+function scoreBlock(score, { eyebrow, title, sub = "", size = 132, prev = null, prevParts = null, trend = null }) {
   const v = score?.value ?? null;
   return `<div class="eyebrow">${esc(eyebrow)} ${pill("", "Estimation")} ${conf(score?.confidence)}</div>
-    <div class="row" style="flex-wrap:nowrap">${ring(v, { size, stroke: 14, sub: "/100", color: tone(v) })}
-      <div class="grow"><h2>${esc(title)}</h2><p class="sub">${esc(sub)}</p>
+    <div class="row" style="flex-wrap:nowrap">${ring(v, { size, stroke: 14, sub: "/100", color: tone(v), prev, tipText: prev === null ? "" : `Hier : ${prev}/100. Foncé : niveau d'hier. Vif : gain. Clair : perte.` })}
+      <div class="grow"><h2>${esc(title)}</h2><p style="margin:4px 0 6px">${delta(v, prev)}</p><p class="sub">${esc(sub)}</p>
       ${v === null ? `<p class="fine">${esc(score?.reason || "N/A")}</p>` : score.coverage_pct < 100 ? `<p class="fine">Calculée sur ${score.coverage_pct} % des composantes, les autres sont N/A.</p>` : ""}</div></div>
-    <details class="more"><summary>Voir le détail du calcul</summary>${components(score)}</details>`;
+    ${prev !== null ? `<p class="fine"><span class="swatch" style="background:color-mix(in srgb, ${tone(v)} 58%, #000)"></span>niveau d'hier <span class="swatch" style="background:${tone(v)};margin-left:10px"></span>gain <span class="swatch" style="background:${tone(v)};opacity:0.25;margin-left:10px"></span>perte</p>` : `<p class="fine">La comparaison avec la veille apparaîtra demain, une fois deux jours enregistrés.</p>`}
+    ${trend && trend.filter((x) => x.value !== null).length >= 3 ? `<h3>Évolution jour après jour</h3>${areaChart(trend, { max: 100, mid: 50, height: 110 })}` : ""}
+    <details class="more"><summary>Voir le détail du calcul</summary>${components(score, prevParts)}</details>`;
 }
 
 function winCard(w, name, i) {
@@ -627,6 +676,7 @@ function renderEquipes() {
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>Les ${next.length} prochains matchs</h2>
       <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : victoire à domicile, nul, victoire à l'extérieur.</p>
       <div class="fxs">${rows || `<p class="note">Aucun match à venir connu.</p>`}</div></section>
+    ${pastCard(2)}
     ${cards}
     <section class="card c6" style="--i:${state.teams.length + 2}" data-name="ajouter"><div class="eyebrow">Ajouter une équipe</div><h2>Suivre une nouvelle équipe</h2>
     <p class="sub">Il suffit de donner son nom. Le système la retrouve, puis la collecte s'en occupe toute seule.</p>
@@ -678,7 +728,7 @@ function render(quiet = false) {
   }));
   $("#team-search")?.addEventListener("input", (e) => { const q = norm(e.target.value);
     main.querySelectorAll(".teamcard").forEach((c) => { c.hidden = q !== "" && !c.dataset.name.includes(q); });
-    const nc = $("#next-card"); if (nc) nc.hidden = q !== ""; });
+    ["#next-card", "#past-card"].forEach((id) => { const el = $(id); if (el) el.hidden = q !== ""; }); });
   main.querySelectorAll("[data-player]").forEach((tr) => tr.addEventListener("click", () => {
     state.player = tr.dataset.player; render(true); $("#player-detail")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }));
@@ -693,9 +743,9 @@ function render(quiet = false) {
 
 async function loadTeam(slug) {
   const base = `data/${slug}/`;
-  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes] = await Promise.all(
-    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad", "changes"].map((n) => getJSON(`${base}${n}.json`)));
-  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes };
+  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes, history] = await Promise.all(
+    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad", "changes", "history"].map((n) => getJSON(`${base}${n}.json`)));
+  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes, history };
 }
 
 function stamp(meta) {
@@ -708,7 +758,7 @@ function stamp(meta) {
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
-  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season; state.next = index.next;
+  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season; state.next = index.next; state.past = index.past; state.record = index.record;
   const meta = index.meta || {};
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
@@ -726,7 +776,7 @@ async function start() {
     const fresh = await getJSON("data/index.json");
     if (!fresh || !fresh.meta || fresh.meta.updated_at === seen) return;
     seen = fresh.meta.updated_at; state.teams = fresh.teams; state.data = {};
-    state.next = fresh.next; await loadTeam(state.slug); stamp(fresh.meta); render(true);
+    state.next = fresh.next; state.past = fresh.past; state.record = fresh.record; await loadTeam(state.slug); stamp(fresh.meta); render(true);
   }, 180e3);
 }
 

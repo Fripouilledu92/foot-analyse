@@ -329,10 +329,11 @@ def upcoming_matches(team, tdir):
             out.append({"key": f"fd-{m['fd_id']}", "kickoff": m["utc_date"], "code": m["competition"],
                         "competition": m["competition_name"], "round": m.get("stage"), "home": home,
                         "opponent": opp["name"], "opponent_fd_id": opp["id"]})
+    fd_days = {m["utc_date"][:10] for m in c.read(tdir / "matches.json", {"matches": []})["matches"]}
     for fid, fx in c.read(tdir / "af_fixtures.json", {}).items():
         if fx["status"] not in ("NS", "TBD"):
             continue
-        if any(o["kickoff"][:10] == fx["utc_date"][:10] for o in out):
+        if fx["utc_date"][:10] in fd_days:
             continue  # déjà connu par football-data.org
         home = fx["home"]["id"] == team.get("af_id")
         out.append({"key": f"af-{fid}", "kickoff": fx["utc_date"], "code": None, "competition": fx["league"],
@@ -505,14 +506,19 @@ def verdicts(team, tdir):
         if fx["status"] in c.FINISHED:
             scores[f"af-{fid}"] = fx["goals"]
     rows = []
+    fd_days = {m["utc_date"][:10] for m in c.read(tdir / "matches.json", {"matches": []})["matches"]}
     for f in sorted((tdir / "upcoming").glob("*.json")):
         p = c.read(f, {})
+        if not p.get("facts") and str(p.get("key", "")).startswith("af-") and p.get("kickoff", "")[:10] in fd_days:
+            f.unlink()  # doublon créé pendant le match : la vraie fiche est celle de football-data.org
+            continue
         s = scores.get(p.get("key"))
         if not p.get("frozen") or not s or s.get("home") is None:
             continue
         est = (p.get("facts") or {}).get("model") or {}
         row = {"key": p["key"], "kickoff": p["kickoff"], "competition": p["competition"], "opponent": p["opponent"],
-               "home": p["home"], "frozen_at": p["frozen_at"], "score": {"home": s["home"], "away": s["away"]}}
+               "home": p["home"], "frozen_at": p["frozen_at"], "score": {"home": s["home"], "away": s["away"]},
+               "opponent_fd_id": p.get("opponent_fd_id"), "had_analysis": bool(p.get("facts"))}
         actual = "home_win" if s["home"] > s["away"] else "away_win" if s["home"] < s["away"] else "draw"
         row["actual"] = actual
         if est.get("available"):

@@ -48,7 +48,7 @@ def main():
     season = str(int(stamp[:4]) if int(stamp[5:7]) >= 7 else int(stamp[:4]) - 1)
     for t in teams:
         src, out = DATA / t["slug"], DIST / "data" / t["slug"]
-        for name in ("diagnosis", "events", "verdicts", "matches", "squad", "changes"):
+        for name in ("diagnosis", "events", "verdicts", "matches", "squad", "changes", "history"):
             obj = read(src / f"{name}.json")
             if obj is not None:
                 dump(out / f"{name}.json", obj)
@@ -112,7 +112,21 @@ def main():
                                       "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None})
     upcoming15 = sorted(coming.values(), key=lambda e: e["kickoff"])[:15]
 
+    # Matchs passés dont l'analyse avait été figée, toutes équipes confondues.
+    judged = {}
+    for t in teams:
+        for r in (read(DATA / t["slug"] / "verdicts.json") or {}).get("matches", []):
+            k = (r["kickoff"], tuple(sorted((t["name"][:6], r["opponent"][:6]))))
+            if k not in judged or (r.get("predicted") and not judged[k].get("predicted")):
+                judged[k] = {**r, "slug": t["slug"], "team": t["name"], "team_fd_id": t.get("fd_id")}
+    past = sorted(judged.values(), key=lambda r: r["kickoff"], reverse=True)
+    scored = [r for r in past if r.get("predicted")]
+    record = {"judged": len(scored), "favorite_correct": sum(bool(r["favorite_correct"]) for r in scored),
+              "score_in_top5": sum(bool(r["score_in_top5"]) for r in scored),
+              "mean_brier": round(sum(r["brier"] for r in scored) / len(scored), 3) if scored else None}
+
     dump(DIST / "data" / "index.json", {
+        "past": past[:20], "record": record,
         "next": upcoming15,
         "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],

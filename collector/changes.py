@@ -100,6 +100,13 @@ def main():
             comparable = {k: v for k, v in old.items() if k != "at"} == {k: v for k, v in new.items() if k != "at"}
             if comparable:
                 new["at"] = old["at"]  # rien n'a bougé : on garde la date de la dernière photo différente
+        # Une ligne par jour (heure UTC) : la dernière valeur connue ce jour-là. Sert à comparer avec la veille.
+        hist = c.read(tdir / "history.json", {"days": []})
+        today = c.NOW.strftime("%Y-%m-%d")
+        row = {"date": today, "form": new["form"], "motivation": new["motivation"],
+               "form_parts": {k: v[1] for k, v in new["form_parts"].items()}}
+        hist["days"] = ([d for d in hist["days"] if d["date"] != today] + [row])[-90:]
+        c.write(tdir / "history.json", hist)
         c.write(tdir / "snapshot.json", new)
         c.write(tdir / "changes.json", {
             "note": "Favorable : une note ou une probabilité de victoire qui monte, une meilleure place, "

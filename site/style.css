@@ -292,6 +292,10 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 /* Rendu sans animation : après un filtre, un tri ou un rafraîchissement, tout s'affiche directement. */
 .still .card, .still .card * { transition: none !important; animation: none !important; }
 
+.fx .who b.sc { margin-left: auto; padding-left: 10px; font-variant-numeric: tabular-nums; color: var(--text2); font-weight: 600; } .fx .who b.sc.w { color: var(--text); font-weight: 800; }
+.fx[data-team] { cursor: pointer; }
+.comp .top2 .pill { font-size: 0.66rem; padding: 2px 7px; vertical-align: 2px; }
+
 @media (prefers-reduced-motion: reduce) {
   .card { transform: none; transition: opacity 200ms ease; transition-delay: 0s; }
   .ring .arc, .draw, .fade, .gd i, .hbar .t i, .tape .h i, .heat .cell, .radar-poly, .track-pos em, .seg .thumb { transition: none !important; }
@@ -304,3 +308,8 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 
 .card { overflow-wrap: anywhere; }
 .c4 .big { font-size: clamp(2rem, 5vw, 2.8rem); }
+
+.fx .who em { font-style: normal; flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.fx .who b.sc { flex: none; }
+
+.swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }

@@ -387,6 +387,11 @@ def main():
         "updated_at": iso(NOW), "teams": [t["slug"] for t in teams],
         "calls": calls, "errors": errors,
     })
+    # Un appel reporté faute de quota n'est pas une panne : il sera refait au passage suivant.
+    soft = [e for e in errors if "quota API-Football" in e]
+    errors[:] = [e for e in errors if e not in soft]
+    for e in soft:
+        print("REPORT", e)
     print(f"{iso(NOW)} appels={calls} erreurs={len(errors)}")
     for e in errors:
         print("ERREUR", e)
