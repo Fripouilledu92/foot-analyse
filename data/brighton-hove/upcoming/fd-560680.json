@@ -626,6 +626,34 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-marco-rose-bournemouth-brighton",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Marco Rose"
+     ],
+     "resume": "Bournemouth 0-0 Brighton : les déclarations de Marco Rose.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-bournemouth-brighton",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Fabian Hurzeler"
+     ],
+     "resume": "Bournemouth 0-0 Brighton : les déclarations de Fabian Hurzeler.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "bournemouth-brighton-dec-2026",
      "confirme": true,
@@ -680,6 +708,22 @@
      "ton": "positif"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transferts-gariba-kluivert",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Hafiz Gariba",
+      "Karim Hafez",
+      "Shane Kluivert"
+     ],
+     "resume": "Rumeurs de transferts concernant Brighton : Hafiz Gariba et Shane Kluivert.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "brighton-liverpool-resultat",
      "confirme": false,
@@ -720,22 +764,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "contrat_transfert",
-     "cle": "rumeurs-transferts-gariba-kluivert",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Hafiz Gariba",
-      "Karim Hafez",
-      "Shane Kluivert"
-     ],
-     "resume": "Rumeurs de transferts concernant Brighton : Hafiz Gariba et Shane Kluivert.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "declaration",
      "cle": "declaration-vuskovic-transfert-brighton",
      "confirme": false,
@@ -759,7 +787,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Fabian Hurzeler",
+      "Fabian Hürzeler",
       "Marco Rose",
       "Stefanos Tzimas"
      ],
@@ -864,7 +892,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Fabian Hurzeler",
+      "Fabian Hürzeler",
       "Yankuba Minteh"
      ],
      "resume": "Fabian Hurzeler affirme que Yankuba Minteh n'a pas été distrait par les rumeurs avec Liverpool cet été.",
@@ -1137,15 +1165,15 @@
        "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
        "key": "players",
        "label": "Forme des joueurs",
-       "raw": null,
-       "value": null,
+       "raw": "moyenne de 12 joueurs notés",
+       "value": 54,
        "weight": 15
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 85,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 48
+     "value": 49
     },
     "motivation": {
      "components": [
@@ -1161,7 +1189,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "2 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -1185,15 +1213,15 @@
        "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
        "key": "desire",
        "label": "Envie montrée sur le terrain",
-       "raw": null,
-       "value": null,
+       "raw": "moyenne du critère 6 des joueurs notés",
+       "value": 78,
        "weight": 10
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 65,
+     "coverage_pct": 75,
      "kind": "estimation",
-     "value": 72
+     "value": 73
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1429,5 +1457,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-02T23:02:42Z"
+ "updated_at": "2026-12-03T00:07:48Z"
 }

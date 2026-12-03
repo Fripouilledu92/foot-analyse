@@ -784,14 +784,14 @@
   ],
   "minor_announcements": 17,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Cup",
    "components": [
     {
      "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
      "key": "stake",
      "label": "Enjeu du match",
-     "raw": "1 pt d'écart avec la ligne la plus proche : 8e (qualification directe)",
-     "value": 90,
+     "raw": "match à élimination directe",
+     "value": 100,
      "weight": 35
     },
     {
@@ -814,8 +814,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
-     "value": null,
+     "raw": "9.0 jours depuis le match précédent connu",
+     "value": 100,
      "weight": 15
     },
     {
@@ -828,12 +828,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 50,
-   "home": false,
-   "kickoff": "2026-12-08T20:00:00Z",
+   "coverage_pct": 65,
+   "home": true,
+   "kickoff": "2026-12-04T19:30:00Z",
    "kind": "estimation",
-   "opponent": "SSC Napoli",
-   "value": 74
+   "opponent": "SK Beveren",
+   "value": 86
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1019,5 +1019,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Brugge KV",
- "updated_at": "2026-12-02T22:33:17Z"
+ "updated_at": "2026-12-03T00:07:48Z"
 }

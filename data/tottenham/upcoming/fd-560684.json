@@ -19,6 +19,24 @@
     "team": "Tottenham Hotspur FC",
     "time": "2026-12-02T11:54:29Z",
     "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "De Zerbi admet prendre un risque avec Maddison alors que Tottenham annonce une nouvelle mise à jour sur Mudryk.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-maddison-mudryk",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMTExbEJ1VkN2MGZpSDlYZ0xDUVVaT29OT25JdnJocTl2WEc5ZG9XbGlFWlNjcmhMV0JwNmU0WXZtMHhhRk9xYmxNVGFvNkxUUGd2NXBZQ19JcmxlVHdqT09KTEJVODM0X05HcWgydzZoX2dScV83Um5SaE5tY2otR2NVNEhOc3dQcXEyVGNtajBqQ1JtOHl2TEZWMFlCMHZUQUQ4?oc=5",
+      "media": "London Evening Standard",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Tottenham Hotspur FC",
+    "time": "2026-12-02T22:30:28Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -651,19 +669,50 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-maddison-mudryk",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "James Maddison",
+      "Mykhailo Mudryk",
+      "Roberto De Zerbi"
+     ],
+     "resume": "De Zerbi admet prendre un risque avec Maddison alors que Tottenham annonce une nouvelle mise à jour sur Mudryk.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "rumeurs-transfert-richarlison",
      "confirme": true,
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 41,
+     "nb_sources": 47,
      "personnes": [
       "Richarlison",
       "Roberto De Zerbi"
      ],
-     "resume": "Crystal Palace et Sunderland ciblent l'attaquant de Tottenham Richarlison.",
+     "resume": "Richarlison laisse entendre un départ de Tottenham avec une publication énigmatique alors que l'intérêt pour un transfert en janvier grandit.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "de-zerbi-ecarte-depart-kulusevski",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Dejan Kulusevski",
+      "Roberto De Zerbi"
+     ],
+     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
+     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -694,21 +743,6 @@
      ],
      "resume": "Pochettino envisage de relancer en janvier Richarlison, écarté de Tottenham depuis août.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "de-zerbi-ecarte-depart-kulusevski",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 13,
-     "personnes": [
-      "Dejan Kulusevski",
-      "Roberto De Zerbi"
-     ],
-     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
-     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -803,21 +837,6 @@
      ],
      "resume": "Point sur l'équipe : Bergvall et Tosin sont disponibles, dernier point sur Maddison avant Fulham.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "relance-de-zerbi-tottenham-vole",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 14,
-     "personnes": [
-      "Roberto De Zerbi",
-      "Roby De Zerbi"
-     ],
-     "resume": "Roberto De Zerbi salue un Tottenham totalement différent, désormais en quête d'une place en Ligue des champions.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -1215,7 +1234,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -1446,5 +1465,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-02T23:02:42Z"
+ "updated_at": "2026-12-03T00:07:48Z"
 }
