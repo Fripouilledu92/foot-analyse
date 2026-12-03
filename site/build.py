@@ -33,6 +33,12 @@ def _plus_days(iso, days):
         return "9999-12-31"
 
 
+def teamdb_summary():
+    idx = (read(DATA / "_teamdb" / "index.json") or {}).get("teams") or {}
+    firsts = [v["first"] for v in idx.values() if v.get("first")]
+    return {"teams": len(idx), "sheets": sum(v["matches"] for v in idx.values()), "first": min(firsts)} if firsts else None
+
+
 def main():
     teams = read(ROOT / "config" / "teams.json")
     if not teams:
@@ -151,7 +157,7 @@ def main():
 
     dump(DIST / "data" / "index.json", {
         "past": past[:20], "record": record,
-        "next": upcoming15,
+        "next": upcoming15, "db": teamdb_summary(),
         "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})

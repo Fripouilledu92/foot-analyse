@@ -37,6 +37,9 @@ jobs:
       - name: Calculer les notes
         if: always()
         run: python collector/ratings.py
+      - name: Base des équipes observées
+        if: always()
+        run: python collector/teamdb.py
       - name: Diagnostic et analyses d'avant-match
         if: always()
         env:
