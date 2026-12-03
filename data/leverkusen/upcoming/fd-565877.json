@@ -233,8 +233,8 @@
    ]
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -416,7 +416,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "0 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -644,25 +644,43 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "prolongation-ibrahim-maza-2031",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 64,
+     "personnes": [
+      "Ibrahim Maza",
+      "Simon Rolfes"
+     ],
+     "resume": "Ibrahim Maza prolonge jusqu'en 2031 avec le Bayer Leverkusen.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "leverkusen-leipzigh-dfb-pokal-2026",
      "confirme": true,
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 221,
+     "nb_sources": 229,
      "personnes": [
+      "Aleix García",
       "Blaswich",
+      "Christian Kofane",
       "Christopher Nkunku",
       "Diaby",
+      "Edmond Tapsoba",
       "Facundo Medina",
       "Fernandez",
       "Gruda",
       "Ibrahim Maza",
       "Jarell Quansah",
       "Lukeba",
-      "Martinez",
       "Martín Demichelis",
+      "Martínez",
       "Patrik Schick",
       "Reitz"
      ],
@@ -710,21 +728,6 @@
       "Patrik Schick"
      ],
      "resume": "Le Borussia Dortmund s'effondre face au Bayer Leverkusen.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "prolongation-ibrahim-maza-2031",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 63,
-     "personnes": [
-      "Ibrahim Maza",
-      "Simon Rolfes"
-     ],
-     "resume": "Ibrahim Maza prolonge jusqu'en 2031 avec le Bayer Leverkusen.",
      "ton": "positif"
     },
     {
@@ -1360,5 +1363,5 @@
  "opponent": "Borussia Mönchengladbach",
  "opponent_fd_id": 18,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T13:37:01Z"
+ "updated_at": "2026-12-03T15:03:49Z"
 }
