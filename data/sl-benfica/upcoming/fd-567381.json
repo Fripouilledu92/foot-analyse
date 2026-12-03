@@ -747,17 +747,58 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "marco-silva-serie-trois-mois",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Marco Silva"
+     ],
+     "resume": "Benfica : Marco Silva peut faire ce qu'il ne fait pas depuis trois mois.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "depart-dodi-lukebakio-sevilla",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Dodi Lukebakio"
+     ],
+     "resume": "Lukebakio malheureux : l'ailier veut quitter Benfica dès maintenant.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "retour-barrenechea-barreiro-benfica",
      "confirme": false,
      "date": "2026-12-03",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 4,
+     "nb_sources": 3,
      "personnes": [
-      "Dodi Lukébakio"
+      "Enzo Barrenechea",
+      "Leandro Barreiro"
      ],
-     "resume": "Dodi Lukébakio de Benfica à Séville ?",
+     "resume": "Barrenechea et Barreiro proches d'un retour au Benfica.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "auditorie-independante-contrats-benfica",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Il incombe à Benfica de le justifier par le biais d'un audit indépendant de ses contrats.",
      "ton": "neutre"
     },
     {
@@ -769,10 +810,24 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Dodi Lukebakio dans le viseur de Beşiktaş, Benfica veut 20 M€.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "reponse-braga-lettre-benfica",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Rui Costa"
+     ],
+     "resume": "Villas-Boas accuse Benfica d'une attitude institutionnellement irresponsable et exige un audit des pertes.",
+     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1198,9 +1253,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 75,
-       "weight": 17
+       "raw": "6 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 42,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1228,9 +1283,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 87,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 73
+     "value": 64
     },
     "rest_days": 9.2,
     "win_stats": {
@@ -1442,5 +1497,5 @@
  "opponent": "Sporting Clube de Braga",
  "opponent_fd_id": 5613,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T20:32:04Z"
+ "updated_at": "2026-12-03T21:47:23Z"
 }
