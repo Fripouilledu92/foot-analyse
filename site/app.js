@@ -21,8 +21,9 @@ const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : ""
 const short = (name) => String(name || "").replace(/\b(FC|AC|AS|SS|SSC|US|ACF|BC|CFC|Calcio|Balompié|19\d\d)\b/g, "").replace(/\s+/g, " ").trim();
 const LOCK = `<svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 1a2.5 2.5 0 0 0-2.5 2.5V5H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-.5V3.5A2.5 2.5 0 0 0 6 1Zm1.3 4H4.7V3.5a1.3 1.3 0 0 1 2.6 0V5Z"/></svg>`;
 
-async function getJSON(path) {
-  try { const r = await fetch(path, { cache: "no-store" }); return r.ok ? await r.json() : null; } catch { return null; }
+async function getJSON(path, timeout = 15000) {
+  const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), timeout);  // jamais d'attente sans fin
+  try { const r = await fetch(path, { cache: "no-store", signal: ctl.signal }); return r.ok ? await r.json() : null; } catch { return null; } finally { clearTimeout(timer); }
 }
 
 // ---------- infobulle ----------
@@ -724,6 +725,7 @@ function renderEquipes() {
         <div>${ring(s.form?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.form?.value), prev: s.prev?.form ?? undefined })}<div class="lab">Forme<br>globale ${trendMark(s.form?.value, s.prev?.form, 0)}</div></div>
         <div>${ring(s.motivation?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.motivation?.value), prev: s.prev?.motivation ?? undefined })}<div class="lab">Motivation<br>prochain match ${trendMark(s.motivation?.value, s.prev?.motivation, 0)}</div></div>
         <div>${ring(s.win_pct ?? null, { size: 96, stroke: 11, text: s.win_pct == null ? null : Math.round(s.win_pct) + "%", color: "var(--green)", prev: s.prev?.win_pct ?? undefined })}<div class="lab">Victoires<br>cette saison ${trendMark(s.win_pct, s.prev?.win_pct, 0)}</div></div></div>
+      ${s.prev?.method_changed ? `<p class="fine">Écarts de forme et de motivation : visibles à partir de demain, la méthode de calcul ayant changé aujourd'hui.</p>` : ""}
       <div class="row" style="justify-content:space-between;margin-top:10px">${seq(s.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
   }).join("");
   const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;
@@ -771,17 +773,17 @@ function render(quiet = false) {
   if (!d) { main.innerHTML = `<section class="card in"><p class="note">Données indisponibles.</p></section>`; return; }
   $("#team-name").textContent = state.tab === "equipes" ? "Mes équipes" : d.team.name;
   main.innerHTML = RENDER[state.tab](d);
-  main.querySelectorAll("[data-team]").forEach((el) => el.addEventListener("click", async () => {
-    state.slug = el.dataset.team; state.player = null; state.season = null; $("#team-select").value = state.slug;
-    if (!state.data[state.slug]) await loadTeam(state.slug);
-    setTab("diagnostic");
-  }));
+  main.querySelectorAll("[data-team]").forEach((el) => {
+    el.addEventListener("click", () => openTeam(el.dataset.team, "diagnostic"));
+    el.addEventListener("pointerenter", () => loadTeam(el.dataset.team), { once: true });   // on prend de l'avance dès le survol
+    el.addEventListener("touchstart", () => loadTeam(el.dataset.team), { once: true, passive: true });
+  });
   bindTips(main); reveal(quiet);
-  main.querySelectorAll("[data-open]").forEach((el) => el.addEventListener("click", async () => {
-    state.slug = el.dataset.open; state.player = null; $("#team-select").value = state.slug;
-    if (!state.data[state.slug]) await loadTeam(state.slug);
-    setTab("matchs");
-  }));
+  main.querySelectorAll("[data-open]").forEach((el) => {
+    el.addEventListener("click", () => openTeam(el.dataset.open, "matchs"));
+    el.addEventListener("pointerenter", () => loadTeam(el.dataset.open), { once: true });
+    el.addEventListener("touchstart", () => loadTeam(el.dataset.open), { once: true, passive: true });
+  });
   $("#team-search")?.addEventListener("input", (e) => { const q = norm(e.target.value);
     main.querySelectorAll(".teamcard").forEach((c) => { c.hidden = q !== "" && !c.dataset.name.includes(q); });
     ["#next-card", "#past-card"].forEach((id) => { const el = $(id); if (el) el.hidden = q !== ""; }); });
@@ -797,11 +799,31 @@ function render(quiet = false) {
   $("#confirmed")?.addEventListener("change", (e) => { state.confirmedOnly = e.target.checked; render(true); });
 }
 
-async function loadTeam(slug) {
-  const base = `data/${slug}/`;
-  const [diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes, history] = await Promise.all(
-    ["diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad", "changes", "history"].map((n) => getJSON(`${base}${n}.json`)));
-  state.data[slug] = { team: state.teams.find((t) => t.slug === slug), diagnosis, upcoming, ratings, events, verdicts, matches, squad, changes, history };
+const pending = {};
+// Une seule lecture par équipe, même si on clique plusieurs fois : les clics suivants attendent la même réponse.
+function loadTeam(slug) {
+  if (state.data[slug]) return Promise.resolve(true);
+  return (pending[slug] ||= getJSON(`data/${slug}/all.json`).then((j) => {
+    delete pending[slug];
+    if (j) state.data[slug] = { team: state.teams.find((t) => t.slug === slug), ...j };
+    return Boolean(j);
+  }));
+}
+
+// Ouvre une équipe : l'écran réagit tout de suite, puis se remplit dès que les données arrivent.
+async function openTeam(slug, tab) {
+  state.slug = slug; state.tab = tab; state.player = null; state.season = null; state.opening = slug;
+  $("#team-select").value = slug;
+  document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === tab)));
+  moveThumb(); window.scrollTo({ top: 0 });
+  const t = state.teams.find((x) => x.slug === slug) || {};
+  $("#team-name").textContent = t.name || "";
+  if (!state.data[slug]) main.innerHTML = `<section class="card in loading"><div class="row">${crest(t.fd_id, t.name || "", 44)}<div><h2>${esc(t.name || "")}</h2><p class="sub">Chargement de l'analyse…</p></div></div><div class="skel"></div><div class="skel short"></div></section>`;
+  const ok = await loadTeam(slug);
+  if (state.opening !== slug) return;  // entre-temps, on a demandé une autre équipe
+  if (!ok) { main.innerHTML = `<section class="card in"><h2>Analyse indisponible pour l'instant</h2><p class="sub">Les données de ${esc(t.name || "cette équipe")} n'ont pas répondu à temps.</p><p style="margin-top:12px"><button class="chip on" id="retry">Réessayer</button></p></section>`;
+    $("#retry").addEventListener("click", () => openTeam(slug, tab)); return; }
+  render();
 }
 
 function stamp(meta) {
@@ -819,7 +841,7 @@ async function start() {
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
   select.hidden = state.teams.length < 2;
-  select.addEventListener("change", async () => { state.slug = select.value; state.player = null; state.season = null; if (!state.data[state.slug]) await loadTeam(state.slug); render(); });
+  select.addEventListener("change", () => openTeam(select.value, state.tab === "equipes" ? "diagnostic" : state.tab));
   $("#tabs").addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (b) setTab(b.dataset.tab); });
   window.addEventListener("resize", moveThumb);
   state.slug = state.teams[0].slug;
@@ -831,8 +853,13 @@ async function start() {
     if (document.hidden) return;
     const fresh = await getJSON("data/index.json");
     if (!fresh || !fresh.meta || fresh.meta.updated_at === seen) return;
-    seen = fresh.meta.updated_at; state.teams = fresh.teams; state.data = {};
-    state.next = fresh.next; state.past = fresh.past; state.record = fresh.record; await loadTeam(state.slug); stamp(fresh.meta); render(true);
+    // Nouvelle collecte : on recharge en arrière-plan, et on ne redessine que si l'utilisateur n'est pas en train d'ouvrir une équipe.
+    seen = fresh.meta.updated_at; state.teams = fresh.teams;
+    state.next = fresh.next; state.past = fresh.past; state.record = fresh.record;
+    const cur = state.slug, j = await getJSON(`data/${cur}/all.json`);
+    Object.keys(state.data).forEach((k) => { if (k !== cur) delete state.data[k]; });
+    if (j) state.data[cur] = { team: state.teams.find((t) => t.slug === cur), ...j };
+    stamp(fresh.meta); if (state.slug === cur && !pending[cur]) render(true);
   }, 180e3);
 }
 

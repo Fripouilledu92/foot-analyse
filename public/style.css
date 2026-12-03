@@ -320,3 +320,10 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .tape .h.seg i { border-radius: 0; } .tape .h.left.seg { flex-direction: row-reverse; justify-content: flex-start; }
 .tape .h.left.seg i:first-child { border-radius: 0 99px 99px 0; } .tape .h.right.seg i:first-child { border-radius: 99px 0 0 99px; }
 .tape .h.left.seg i, .tape .h.right.seg i { background: var(--blue); } .tape .h.right.seg i { background: var(--orange); }
+
+/* ---------- attente : le clic répond tout de suite ---------- */
+.teamcard:active, .fx.tap:active { transform: scale(0.985); opacity: 0.85; }
+.skel { height: 120px; border-radius: 16px; margin-top: 18px; background: linear-gradient(100deg, var(--card2) 30%, color-mix(in srgb, var(--card2) 55%, var(--card)) 50%, var(--card2) 70%); background-size: 220% 100%; animation: sheen 1.2s linear infinite; }
+.skel.short { height: 54px; width: 60%; }
+@keyframes sheen { to { background-position: -220% 0; } }
+@media (prefers-reduced-motion: reduce) { .skel { animation: none; } }

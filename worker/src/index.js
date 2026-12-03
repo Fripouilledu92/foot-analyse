@@ -10,7 +10,7 @@
 
 const TYPES = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8",
   json: "application/json; charset=utf-8", txt: "text/plain; charset=utf-8", svg: "image/svg+xml" };
-const MIN = 60e3;
+const MIN = 60e3, FRESH = 45e3;
 // Autour d'un match : toutes les 15 minutes de 1 h 45 avant à 30 minutes après le coup d'envoi
 // (composition, alertes, gel), puis de nouveau de 1 h 45 à 2 h 45 après (stats du match terminé).
 const WINDOWS = [[-105 * MIN, 30 * MIN], [105 * MIN, 165 * MIN]];
@@ -34,22 +34,37 @@ async function serve(request, env, ctx) {
 
   const cache = caches.default, key = new Request(new URL(path, request.url).toString());
   const hit = await cache.match(key);
-  if (hit) return hit;
-
-  const r = await github(env, `contents/public${path}?ref=main`);
+  if (hit) {
+    // Copie récente : on la sert telle quelle. Copie plus ancienne : on la sert quand même tout de suite,
+    // et on la rafraîchit en arrière-plan pour le prochain clic. Le visiteur n'attend jamais GitHub.
+    const age = Date.now() - Number(hit.headers.get("x-fetched") || 0);
+    if (age > FRESH) ctx.waitUntil(load(env, path).then((r) => (r.ok ? cache.put(key, stamp(r, path)) : null)).catch(() => null));
+    return hit;
+  }
+  const r = await load(env, path);
   if (r.status === 404) return new Response("Introuvable", { status: 404 });
   if (!r.ok) return new Response("Données momentanément indisponibles", { status: 502 });
+  const response = stamp(r, path);
+  ctx.waitUntil(cache.put(key, response.clone()));
+  return response;
+}
+
+// Le dépôt est public : on lit d'abord la copie brute, plus rapide et sans limite d'appels, puis l'API en secours.
+async function load(env, path) {
+  try {
+    const raw = await fetch(`https://raw.githubusercontent.com/${env.GH_REPO}/main/public${path}`, { headers: { "User-Agent": "foot-analyse-worker" } });
+    if (raw.ok || raw.status === 404) return raw;
+  } catch { /* on tente l'API */ }
+  return github(env, `contents/public${path}?ref=main`);
+}
+
+function stamp(r, path) {
   const ext = path.split(".").pop();
-  const response = new Response(r.body, { headers: {
+  return new Response(r.body, { headers: {
     "content-type": TYPES[ext] || "application/octet-stream",
-    "cache-control": "private, max-age=0, must-revalidate",
+    "cache-control": "public, max-age=3600", "x-fetched": String(Date.now()),
     "x-robots-tag": "noindex, nofollow", "x-content-type-options": "nosniff", "referrer-policy": "no-referrer",
   } });
-  // Copie gardée une minute côté serveur, pour ne pas interroger GitHub à chaque clic.
-  const copy = new Response(response.clone().body, response);
-  copy.headers.set("cache-control", "public, max-age=60");
-  ctx.waitUntil(cache.put(key, copy));
-  return response;
 }
 
 async function schedule(event, env) {

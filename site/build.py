@@ -60,6 +60,15 @@ def main():
             dump(out / "ratings.json", ratings)
         upcoming = [p for p in (read(f) for f in sorted((src / "upcoming").glob("*.json"))) if p]
         dump(out / "upcoming.json", sorted(upcoming, key=lambda p: p["kickoff"]))
+        # Tout ce dont une fiche d'équipe a besoin, en un seul fichier : une seule lecture au clic.
+        bundle = {name: read(out / f"{name}.json") for name in
+                  ("diagnosis", "upcoming", "ratings", "events", "verdicts", "matches", "squad", "changes", "history")}
+        for e in (bundle["events"] or {}).get("events", []):
+            e["sources"] = e["sources"][:4]
+        dump(out / "all.json", bundle)
+        for f in out.glob("*.json"):
+            if f.name != "all.json":
+                f.unlink()
     # Calendrier des coups d'envoi proches : il sert au déclencheur pour accélérer autour des matchs.
     kickoffs = set()
     for t in teams:
@@ -93,7 +102,7 @@ def main():
             return None
         same = y.get("method") == days[-1].get("method")  # formule inchangée : les notes sont comparables
         return {"form": y.get("form") if same else None, "motivation": y.get("motivation") if same else None,
-                "win_pct": y.get("win_pct")}
+                "win_pct": y.get("win_pct"), "method_changed": not same}
 
     def nxt_file(t):
         files = [p for p in (read(f) for f in sorted((DATA / t["slug"] / "upcoming").glob("*.json"))) if p and not p.get("frozen")]
