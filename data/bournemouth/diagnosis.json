@@ -524,6 +524,15 @@
    "detail": [
     {
      "competition": "PL",
+     "date": "2026-09-12T14:00:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Brentford FC",
+     "result": "N"
+    },
+    {
+     "competition": "PL",
      "date": "2026-09-20T13:00:00Z",
      "goals_against": 1,
      "goals_for": 0,
@@ -557,25 +566,25 @@
      "home": true,
      "opponent": "Nottingham Forest FC",
      "result": "V"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-02T20:15:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": true,
-     "opponent": "Brighton & Hove Albion FC",
-     "result": "N"
     }
    ],
-   "goals_against": 1,
-   "goals_for": 6,
+   "goals_against": 3,
+   "goals_for": 8,
    "matches": 5,
    "points": 10,
-   "sequence": "DVVVN"
+   "sequence": "NDVVV"
   },
   "form_last5": {
    "detail": [
+    {
+     "competition": "PL",
+     "date": "2026-10-25T14:00:00Z",
+     "goals_against": 0,
+     "goals_for": 3,
+     "home": false,
+     "opponent": "Manchester United FC",
+     "result": "V"
+    },
     {
      "competition": "PL",
      "date": "2026-10-31T15:00:00Z",
@@ -611,22 +620,13 @@
      "home": false,
      "opponent": "Fulham FC",
      "result": "V"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-02T20:15:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": true,
-     "opponent": "Brighton & Hove Albion FC",
-     "result": "N"
     }
    ],
    "goals_against": 2,
-   "goals_for": 8,
+   "goals_for": 11,
    "matches": 5,
-   "points": 13,
-   "sequence": "VVVVN"
+   "points": 15,
+   "sequence": "VVVVV"
   },
   "form_score": {
    "components": [
@@ -634,39 +634,39 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "13 pts sur 15 possibles",
-     "value": 87,
+     "raw": "15 pts sur 15 possibles",
+     "value": 100,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.69 pt par match sur 13 matchs",
-     "value": 56,
+     "raw": "1.75 pt par match sur 12 matchs",
+     "value": 58,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "2.6 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-     "value": 80,
+     "raw": "3.0 pt par match sur les 5 derniers, 1.0 sur les 5 d'avant",
+     "value": 100,
      "weight": 8
     },
     {
      "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.6 but par match, moyenne des compétitions 1.38",
-     "value": 58,
+     "raw": "2.2 but par match, moyenne des compétitions 1.39",
+     "value": 79,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.4 but encaissé par match, moyenne 1.38",
+     "raw": "0.4 but encaissé par match, moyenne 1.39",
      "value": 86,
      "weight": 8
     },
@@ -706,8 +706,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.23 but d'écart par match en seconde période",
-     "value": 43,
+     "raw": "-0.25 but d'écart par match en seconde période",
+     "value": 42,
      "weight": 6
     },
     {
@@ -730,15 +730,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 85,
    "kind": "estimation",
-   "value": 64
+   "value": 71
   },
   "internal_issues": [],
   "minor_announcements": 18,
@@ -750,15 +750,15 @@
      "key": "stake",
      "label": "Enjeu réel du match",
      "raw": "objectif le plus en jeu : Europe (6 premiers) ; 59 % de chances en cas de victoire, 41 % en cas de défaite, soit 17 points d'écart",
-     "value": 47,
+     "value": 46,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Brighton & Hove Albion FC (Premier League)",
+     "value": 97,
      "weight": 10
     },
     {
@@ -773,8 +773,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "6 victoire(s) de suite",
+     "value": 100,
      "weight": 12
     },
     {
@@ -800,7 +800,7 @@
    "kickoff": "2026-12-05T15:00:00Z",
    "kind": "estimation",
    "opponent": "Hull City AFC",
-   "value": 61
+   "value": 66
   },
   "players_in_form": [
    {
@@ -914,17 +914,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 0.8
+      "probability": 1.0
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 18.0
+      "probability": 19.6
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 50.1
+      "probability": 50.6
      },
      {
       "key": "safe",
@@ -937,8 +937,8 @@
   "season_record": {
    "goals_against": 15,
    "goals_for": 20,
-   "played": 13,
-   "sequence": "DNNNDDVVVVVVN"
+   "played": 12,
+   "sequence": "DNNNDDVVVVVV"
   },
   "staff": {
    "coach": "M. Rose",
@@ -992,82 +992,82 @@
    },
    "by_competition": {
     "PL": {
-     "clean_sheet_pct": 38.5,
-     "draw": 4,
-     "failed_to_score_pct": 15.4,
-     "goals_against_per_game": 1.15,
-     "goals_for_per_game": 1.54,
+     "clean_sheet_pct": 33.3,
+     "draw": 3,
+     "failed_to_score_pct": 8.3,
+     "goals_against_per_game": 1.25,
+     "goals_for_per_game": 1.67,
      "lost": 3,
-     "played": 13,
-     "points_per_game": 1.69,
-     "scored_2_plus_pct": 61.5,
-     "unbeaten_pct": 76.9,
-     "win_pct": 46.2,
+     "played": 12,
+     "points_per_game": 1.75,
+     "scored_2_plus_pct": 66.7,
+     "unbeaten_pct": 75.0,
+     "win_pct": 50.0,
      "won": 6
     }
    },
    "home": {
-    "clean_sheet_pct": 57.1,
-    "draw": 3,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 0.57,
-    "goals_for_per_game": 1.29,
+    "clean_sheet_pct": 50.0,
+    "draw": 2,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 0.67,
+    "goals_for_per_game": 1.5,
     "lost": 1,
-    "played": 7,
-    "points_per_game": 1.71,
-    "scored_2_plus_pct": 57.1,
-    "unbeaten_pct": 85.7,
-    "win_pct": 42.9,
+    "played": 6,
+    "points_per_game": 1.83,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 83.3,
+    "win_pct": 50.0,
     "won": 3
    },
    "last10": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 40.0,
     "draw": 2,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 1.6,
+    "failed_to_score_pct": 10.0,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 1.8,
     "lost": 2,
     "played": 10,
     "points_per_game": 2.0,
-    "scored_2_plus_pct": 70.0,
+    "scored_2_plus_pct": 80.0,
     "unbeaten_pct": 80.0,
     "win_pct": 60.0,
     "won": 6
    },
    "last5": {
     "clean_sheet_pct": 60.0,
-    "draw": 1,
-    "failed_to_score_pct": 20.0,
+    "draw": 0,
+    "failed_to_score_pct": 0.0,
     "goals_against_per_game": 0.4,
-    "goals_for_per_game": 1.6,
+    "goals_for_per_game": 2.2,
     "lost": 0,
     "played": 5,
-    "points_per_game": 2.6,
-    "scored_2_plus_pct": 80.0,
+    "points_per_game": 3.0,
+    "scored_2_plus_pct": 100.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 80.0,
-    "won": 4
+    "win_pct": 100.0,
+    "won": 5
    },
    "overall": {
-    "clean_sheet_pct": 38.5,
-    "draw": 4,
-    "failed_to_score_pct": 15.4,
-    "goals_against_per_game": 1.15,
-    "goals_for_per_game": 1.54,
+    "clean_sheet_pct": 33.3,
+    "draw": 3,
+    "failed_to_score_pct": 8.3,
+    "goals_against_per_game": 1.25,
+    "goals_for_per_game": 1.67,
     "lost": 3,
-    "played": 13,
-    "points_per_game": 1.69,
-    "scored_2_plus_pct": 61.5,
-    "unbeaten_pct": 76.9,
-    "win_pct": 46.2,
+    "played": 12,
+    "points_per_game": 1.75,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 75.0,
+    "win_pct": 50.0,
     "won": 6
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 7,
-    "current_winless": 1,
-    "current_wins": 0,
-    "longest_unbeaten": 7,
+    "current_unbeaten": 6,
+    "current_winless": 0,
+    "current_wins": 6,
+    "longest_unbeaten": 6,
     "longest_wins": 6
    },
    "vs_bottom_half": {
@@ -1085,17 +1085,17 @@
     "won": 5
    },
    "vs_top_half": {
-    "clean_sheet_pct": 28.6,
-    "draw": 3,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 1.71,
-    "goals_for_per_game": 1.14,
+    "clean_sheet_pct": 16.7,
+    "draw": 2,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.33,
     "lost": 3,
-    "played": 7,
-    "points_per_game": 0.86,
-    "scored_2_plus_pct": 42.9,
-    "unbeaten_pct": 57.1,
-    "win_pct": 14.3,
+    "played": 6,
+    "points_per_game": 0.83,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 50.0,
+    "win_pct": 16.7,
     "won": 1
    }
   }
@@ -1115,5 +1115,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Bournemouth",
- "updated_at": "2026-12-03T19:49:41Z"
+ "updated_at": "2026-12-03T22:01:03Z"
 }
