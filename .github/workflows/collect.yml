@@ -2,7 +2,7 @@ name: Collecte
 
 on:
   schedule:
-    - cron: "23 */6 * * *" # filet de sécurité ; le vrai rythme (45 min) vient du déclencheur Cloudflare
+    - cron: "23 16 * * *" # filet de sécurité, une fois par jour ; le vrai rythme vient du déclencheur Cloudflare
   workflow_dispatch: # bouton « Run workflow » pour lancer à la main
 
 permissions:

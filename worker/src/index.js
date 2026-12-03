@@ -3,7 +3,7 @@
 // 1. Il sert le site. Les pages et les données sont lues dans le dossier public/
 //    du dépôt GitHub privé, donc le site est à jour dès que la collecte a écrit.
 // 2. Il déclenche la collecte : toutes les 45 minutes en temps normal, toutes les
-//    15 minutes autour d'un match (voir WINDOWS). Le rythme de base se règle avec BASE_MINUTES.
+//    15 minutes autour d'un match (voir WINDOWS). Plage et rythme : START_HOUR, END_HOUR, BASE_MINUTES.
 //
 // Réglages (wrangler.toml) : GH_REPO = "compte/depot", GATE = "closed" tant que
 // l'accès privé Cloudflare Access n'est pas activé. Secret : GH_TOKEN.
@@ -53,16 +53,20 @@ async function serve(request, env, ctx) {
 }
 
 async function schedule(event, env) {
-  const now = event.scheduledTime, slot = Math.floor(now / (15 * 60e3));
+  const now = event.scheduledTime;
   let near = false;
   try {
     const r = await github(env, "contents/public/data/schedule.json?ref=main");
     if (r.ok) near = ((await r.json()).kickoffs || []).some((k) => { const d = now - Date.parse(k); return WINDOWS.some(([a, b]) => d >= a && d <= b); });
   } catch { /* sans calendrier, on garde le rythme normal */ }
-  // Rythme normal : toutes les BASE_MINUTES le jour, toutes les 3 heures la nuit (23 h à 6 h UTC).
-  const hour = new Date(now).getUTCHours(), night = hour >= 23 || hour < 6;
-  const every = night ? 12 : Math.max(1, Math.round(Number(env.BASE_MINUTES || 45) / 15));
-  if (!near && slot % every !== 0) return;
+  // Rythme normal : toutes les BASE_MINUTES entre START_HOUR et END_HOUR, heure de Paris (été comme hiver).
+  // En dehors de cette plage, aucune collecte, sauf autour d'un match.
+  const parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date(now));
+  const minutes = Number(parts.find((p) => p.type === "hour").value) * 60 + Number(parts.find((p) => p.type === "minute").value);
+  const start = Number(env.START_HOUR || 14) * 60, end = Number(env.END_HOUR || 1) * 60, base = Number(env.BASE_MINUTES || 90);
+  const sinceStart = (minutes - start + 1440) % 1440, span = (end - start + 1440) % 1440;
+  const due = sinceStart <= span && sinceStart % base < 15;
+  if (!near && !due) return;
   const r = await github(env, "actions/workflows/collect.yml/dispatches", {
     method: "POST", headers: { Accept: "application/vnd.github+json", "content-type": "application/json" },
     body: JSON.stringify({ ref: "main" }),

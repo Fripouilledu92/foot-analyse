@@ -12,5 +12,7 @@ GH_REPO = "Fripouilledu92/foot-analyse"
 # "closed" : le site refuse tout le monde. À passer à "open" seulement une fois
 # l'accès privé Cloudflare Access activé sur l'adresse du site.
 GATE = "open"
-# Minutes entre deux collectes hors période de match. 45 : possible car le dépôt est public (minutes GitHub illimitées).
-BASE_MINUTES = "45"
+# Collecte toutes les 90 minutes de 14 h à 1 h du matin, heure de Paris. Rien le matin.
+BASE_MINUTES = "90"
+START_HOUR = "14"
+END_HOUR = "1"
