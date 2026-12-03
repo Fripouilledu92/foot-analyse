@@ -27,16 +27,23 @@ async function getJSON(path, timeout = 15000) {
 }
 
 // ---------- infobulle ----------
+let tipMuted = null;  // élément sur lequel on vient de cliquer : son infobulle reste cachée jusqu'à ce que la souris le quitte
+function hideTip() { tip.hidden = true; }
 function bindTips(root) {
   root.querySelectorAll("[data-tip]").forEach((el) => {
     el.addEventListener("pointermove", (e) => {
+      if (tipMuted === el || e.pointerType === "touch") return;
       tip.textContent = el.dataset.tip; tip.hidden = false;
       tip.style.left = Math.max(8, Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8)) + "px";
       tip.style.top = Math.min(e.clientY + 16, window.innerHeight - tip.offsetHeight - 8) + "px";
     });
-    el.addEventListener("pointerleave", () => { tip.hidden = true; });
+    el.addEventListener("pointerleave", () => { hideTip(); if (tipMuted === el) tipMuted = null; });
   });
 }
+// Un clic, un défilement ou un changement de page ferme toujours l'infobulle : l'élément survolé peut avoir disparu sans prévenir.
+document.addEventListener("pointerdown", (e) => { tipMuted = e.target.closest?.("[data-tip]") || null; hideTip(); }, true);
+document.addEventListener("scroll", hideTip, { capture: true, passive: true });
+window.addEventListener("blur", hideTip);
 
 // ---------- graphiques ----------
 function ring(value, { size = 96, stroke = 10, color = "var(--blue)", text, sub = "", tipText = "", prev } = {}) {
@@ -718,14 +725,15 @@ function crest(id, name, size = 28) {
 
 // ---------- Mes équipes ----------
 function renderEquipes() {
-  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 15);
-  const rows = next.map((m) => { const p = m.probs;
+  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 30);
+  const row = (m) => { const p = m.probs;
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
       <div class="who"><span>${crest(m.home.id, m.home.name, 26)}${esc(short(m.home.name))}</span><span>${crest(m.away.id, m.away.name, 26)}${esc(short(m.away.name))}</span></div>
       <div class="odds">${p ? `<div class="mini"><i style="flex:${p.home};background:var(--blue)"></i><i style="flex:${p.draw};background:var(--gray)"></i><i style="flex:${p.away};background:var(--orange)"></i></div>
         <span class="num">${fr(p.home, 0)} · ${fr(p.draw, 0)} · ${fr(p.away, 0)} %</span>` : `<span class="sub">probabilités N/A</span>`}
-        ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; }).join("");
+        ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
+  const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
   const cards = state.teams.map((t, i) => {
     const s = t.summary || {};
     return `<section class="card c6 tap teamcard" style="--i:${i + 2}" data-team="${esc(t.slug)}" data-name="${esc(norm(t.name + " " + (s.short || "")))}">
@@ -742,9 +750,11 @@ function renderEquipes() {
   const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;
   return `<section class="card" style="--i:0"><div class="row" style="justify-content:space-between"><div class="grow"><div class="eyebrow">${state.teams.length} équipes suivies</div><h2>Trouver une équipe</h2></div>
       <input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 220px;font-size:1rem;padding:10px 14px"></div></section>
-    <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>Les ${next.length} prochains matchs</h2>
+    <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
       <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : victoire à domicile, nul, victoire à l'extérieur.</p>
-      <div class="fxs">${rows || `<p class="note">Aucun match à venir connu.</p>`}</div></section>
+      <div class="fxs">${rows || `<p class="note">Aucun match à venir connu.</p>`}</div>
+      ${later.length ? `<details class="more fold"><summary><span>${later.length > 1 ? `Les ${later.length} matchs suivants` : "Le match suivant"}</span><small>jusqu'au ${fmt(later[later.length - 1].kickoff, { day: "numeric", month: "long" })}</small></summary>
+        <div class="fxs">${later.map(row).join("")}</div></details>` : ""}</section>
     ${pastCard(2)}
     ${cards}
     <section class="card c6" style="--i:${state.teams.length + 2}" data-name="ajouter"><div class="eyebrow">Ajouter une équipe</div><h2>Suivre une nouvelle équipe</h2>
