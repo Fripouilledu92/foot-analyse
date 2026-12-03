@@ -495,12 +495,28 @@ function recordRings(s) {
   return `<div class="rings" style="margin:16px 0">
     <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 112, stroke: 12, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}<div class="lab">Le favori annoncé<br>a gagné</div></div>
     <div>${ring(s.judged ? (100 * (s.score_in_top5 ?? 0)) / s.judged : null, { size: 112, stroke: 12, text: `${s.score_in_top5 ?? 0}/${s.judged}`, sub: "scores vus", color: "var(--teal)" })}<div class="lab">Score exact parmi<br>nos 5 probables</div></div>
-    <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div></div>`;
+    <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div></div>
+    ${strongBlock(s.strong)}`;
+}
+// Quatrième anneau : quand une équipe est annoncée gagnante à plus de X %, gagne-t-elle vraiment ? Le seuil se règle.
+const STRONG_STEPS = [50, 55, 60, 65, 70, 75, 80];
+function strongRing(list, th) {
+  const hit = (list || []).filter((x) => x[0] >= th), won = hit.filter((x) => x[1]).length;
+  return `<div>${ring(hit.length ? (100 * won) / hit.length : null, { size: 112, stroke: 12, text: hit.length ? `${won}/${hit.length}` : "N/A", sub: hit.length ? `${fr((100 * won) / hit.length, 0)} %` : "aucun match", color: "var(--orange)" })}</div>
+    <div class="grow"><div class="lab" style="text-align:left">Équipes annoncées à <b>${th} % ou plus</b> de chances de victoire :<br>${hit.length ? `${won} ${won > 1 ? "ont" : "a"} gagné, ${hit.length - won} ${hit.length - won > 1 ? "n'ont" : "n'a"} pas gagné.` : "aucune analyse figée n'a encore atteint ce seuil."}</div>
+    <p class="fine">${hit.length ? `Si les probabilités sont justes, environ ${th} % ou plus de ces équipes doivent gagner. ${hit.length < 20 ? "Trop peu de matchs pour conclure." : ""}` : ""}</p></div>`;
+}
+function strongBlock(list) {
+  if (!list) return "";
+  const th = state.strongTh || 55;
+  return `<div class="strong" data-strong='${esc(JSON.stringify(list))}' style="margin:6px 0 16px;padding-top:14px;border-top:0.5px solid var(--hair)">
+    <div class="chips" role="group" aria-label="Seuil de probabilité">${STRONG_STEPS.map((v) => `<button class="chip ${v === th ? "on" : ""}" data-th="${v}">${v} %</button>`).join("")}</div>
+    <div class="row strong-out" style="margin-top:14px;align-items:center;gap:18px">${strongRing(list, th)}</div></div>`;
 }
 
 function renderVerification(d) {
   const v = d.verdicts || { matches: [], summary: {} }, rows = [...v.matches].reverse(), judged = rows.filter((m) => m.predicted);
-  const s = { judged: judged.length, favorite_correct: judged.filter((m) => m.favorite_correct).length, score_in_top5: judged.filter((m) => m.score_in_top5).length, mean_brier: v.summary?.mean_brier ?? null };
+  const s = { judged: judged.length, favorite_correct: judged.filter((m) => m.favorite_correct).length, score_in_top5: judged.filter((m) => m.score_in_top5).length, mean_brier: v.summary?.mean_brier ?? null, strong: judged.map((m) => { const k = m.predicted.home_win >= m.predicted.away_win ? "home_win" : "away_win"; return [m.predicted[k], m.actual === k]; }) };
   const keys = new Set(rows.map((m) => m.kickoff.slice(0, 10)));
   const others = seasonRows(d.matches, d.team.fd_id).reverse().filter((r) => !keys.has(r.date.slice(0, 10))).slice(0, 12);
   return `<section class="card" style="--i:0"><div class="eyebrow">Réussite des analyses · ${esc(d.team.name)}</div>
@@ -805,6 +821,11 @@ function render(quiet = false) {
     el.addEventListener("pointerenter", () => loadTeam(el.dataset.team), { once: true });   // on prend de l'avance dès le survol
     el.addEventListener("touchstart", () => loadTeam(el.dataset.team), { once: true, passive: true });
   });
+  main.querySelectorAll(".strong").forEach((box) => box.querySelectorAll("[data-th]").forEach((b) => b.addEventListener("click", (e) => {
+    e.stopPropagation(); state.strongTh = Number(b.dataset.th);   // on ne recharge pas la page : seul l'anneau change
+    box.querySelectorAll("[data-th]").forEach((x) => x.classList.toggle("on", x === b));
+    const out = box.querySelector(".strong-out"); out.innerHTML = strongRing(JSON.parse(box.dataset.strong), state.strongTh); bindTips(out);
+  })));
   bindTips(main); reveal(quiet);
   main.querySelectorAll("[data-past]").forEach((el) => el.addEventListener("click", () => openTeam(el.dataset.past, "verification")));
   main.querySelectorAll("[data-open]").forEach((el) => {

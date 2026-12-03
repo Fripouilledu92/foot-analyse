@@ -39,6 +39,12 @@ def teamdb_summary():
     return {"teams": len(idx), "sheets": sum(v["matches"] for v in idx.values()), "first": min(firsts)} if firsts else None
 
 
+def strong(r):
+    """Pour un match jugé : la plus forte probabilité de victoire annoncée, et si cette équipe a gagné."""
+    side = "home_win" if r["predicted"]["home_win"] >= r["predicted"]["away_win"] else "away_win"
+    return [r["predicted"][side], r["actual"] == side]
+
+
 def main():
     teams = read(ROOT / "config" / "teams.json")
     if not teams:
@@ -153,7 +159,8 @@ def main():
     scored = [r for r in past if r.get("predicted")]
     record = {"judged": len(scored), "favorite_correct": sum(bool(r["favorite_correct"]) for r in scored),
               "score_in_top5": sum(bool(r["score_in_top5"]) for r in scored),
-              "mean_brier": round(sum(r["brier"] for r in scored) / len(scored), 3) if scored else None}
+              "mean_brier": round(sum(r["brier"] for r in scored) / len(scored), 3) if scored else None,
+              "strong": [strong(r) for r in scored]}
 
     dump(DIST / "data" / "index.json", {
         "past": past[:20], "record": record,

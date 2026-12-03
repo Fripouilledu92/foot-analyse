@@ -20,6 +20,7 @@ import urllib.request
 from datetime import timedelta
 
 import collect as c
+import news as news_mod
 import news
 
 KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -27,7 +28,7 @@ MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-lite-latest,gemini-3.5-fl
 MAX_CALLS = int(os.environ.get("MAX_AI_CALLS", "2"))  # par passage, pour rester dans le quota gratuit
 BATCH = 40
 MIN_BATCH = 5
-MAX_AGE_DAYS = 7     # un titre plus vieux non analysé est abandonné
+MAX_AGE_DAYS = 3     # un titre plus vieux non analysé est abandonné
 EVENT_DAYS = 30
 MAX_TRIES = 3
 ORDER = {"officiel": 0, "reconnu": 1, "non classé": 2}
@@ -128,11 +129,37 @@ def analyze_team(team, errors, max_calls=None):
     done, tries = store["items"], store.get("tries", {})
     by_id = {i["id"]: i for i in news}
     limit = c.iso(c.NOW - timedelta(days=MAX_AGE_DAYS))
-    todo = [i for i in news if i["id"] not in done and tries.get(i["id"], 0) < MAX_TRIES
-            and (i["published_at"] or i["first_seen_at"]) >= limit]
-    todo.sort(key=lambda i: i["published_at"] or "", reverse=True)  # les plus récents d'abord
-    todo.sort(key=lambda i: ORDER[i["reliability"]])  # puis officiel, reconnu, le reste (tri stable)
+    # Économie du quota d'IA, sans rien changer aux analyses :
+    #  - un média « non classé » ne peut jamais confirmer une information ; ses titres ne sont donc lus par l'IA
+    #    que la veille et le jour d'un match (40 plus récents), quand une rumeur mérite d'être affichée ;
+    #  - un titre identique repris par plusieurs médias n'est lu qu'une fois, le résultat est recopié.
+    near = news_mod.match_near(tdir, hours=24)
+    fresh = lambda i: (i["id"] not in done and tries.get(i["id"], 0) < MAX_TRIES
+                       and (i["published_at"] or i["first_seen_at"]) >= limit)
     excerpts = c.read(c.ROOT / ".cache" / "press.json", {})   # résumés et extraits lus pendant ce passage, jamais enregistrés
+    by_title = {}
+    for i in news:
+        if i["id"] in done:
+            by_title.setdefault(news_mod.normalize(i["title"]), done[i["id"]])
+    todo, twins, seen, loose = [], {}, {}, 0
+    for i in sorted(news, key=lambda i: i["published_at"] or "", reverse=True):  # les plus récents d'abord
+        if not fresh(i):
+            continue
+        key = news_mod.normalize(i["title"])
+        if key in by_title:                      # même titre déjà analysé : on recopie
+            done[i["id"]] = dict(by_title[key])
+            continue
+        if key in seen:                          # même titre dans ce lot : il suivra le premier
+            twins.setdefault(seen[key], []).append(i["id"])
+            continue
+        trusted = i["reliability"] != "non classé" or i.get("direct")
+        if not trusted:
+            if not near or loose >= BATCH:
+                continue
+            loose += 1
+        seen[key] = i["id"]
+        todo.append(i)
+    todo.sort(key=lambda i: ORDER[i["reliability"]])           # officiel, reconnu, le reste (tri stable)
     todo.sort(key=lambda i: i["id"] not in excerpts)          # d'abord ce qu'on a pu lire au-delà du titre
 
     # Pour économiser le quota : on attend d'avoir quelques titres, sauf si l'un d'eux patiente depuis 3 heures.
@@ -171,6 +198,8 @@ def analyze_team(team, errors, max_calls=None):
                 rec["basis"] = "extrait" if nid in excerpts else "titre"
             rec["model"], rec["analyzed_at"] = model, c.iso(c.NOW)
             done[nid] = rec
+            for twin in twins.get(nid, []):
+                done[twin] = dict(rec)
         for i in batch:
             if i["id"] not in done:
                 tries[i["id"]] = tries.get(i["id"], 0) + 1
@@ -186,8 +215,7 @@ def analyze_team(team, errors, max_calls=None):
         "note": "Confirmé = une source officielle, ou au moins deux médias reconnus différents. "
                 "Un événement non confirmé ne doit modifier aucune analyse à lui seul.",
         "events": events})
-    pending = sum(1 for i in news if i["id"] not in done and tries.get(i["id"], 0) < MAX_TRIES
-                  and (i["published_at"] or i["first_seen_at"]) >= limit)
+    pending = sum(1 for i in news if fresh(i) and (i["reliability"] != "non classé" or i.get("direct")))
     print(f"{team['slug']} : {calls} appel(s) IA, {len(done)} titres analysés, {pending} en attente, "
           f"{len(events)} événements dont {sum(e['confirmed'] for e in events)} confirmés")
 
