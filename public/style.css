@@ -105,7 +105,16 @@ h3 { font-size: 0.95rem; font-weight: 600; margin: 20px 0 8px; }
 .in .ring .arc { stroke-dasharray: var(--len) 100; }
 .ring .mid { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; line-height: 1.05; }
 .ring .mid b { display: block; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
-.ring .mid span { display: block; color: var(--text2); font-size: 0.68rem; font-weight: 600; margin-top: 2px; }
+/* Le texte au centre d'un anneau reste toujours à l'intérieur du cercle : largeur bornée, deux lignes au plus, puis « … ». */
+.ring .mid > div { width: 66%; min-width: 0; }
+.ring .mid b { white-space: nowrap; }
+.ring .mid span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; text-wrap: balance;
+  color: var(--text2); font-size: 0.68rem; font-weight: 600; line-height: 1.15; margin-top: 3px; }
+.rings .ring-pick { margin: 8px auto 0; display: inline-flex; align-items: center; gap: 6px; }
+.rings .ring-pick .chip { width: 30px; height: 30px; min-height: 0; padding: 0; font-size: 1.05rem; line-height: 1; border-radius: 50%; position: relative; }
+.rings .ring-pick .chip::after { content: ""; position: absolute; inset: -7px; }   /* zone de toucher de 44 px */
+.rings .ring-pick .chip:disabled { opacity: 0.3; cursor: default; }
+.rings .ring-pick output { min-width: 3.4em; font-size: 0.85rem; font-weight: 600; font-variant-numeric: tabular-nums; }
 .rings { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 14px; text-align: center; }
 .rings .ring { margin: 0 auto 6px; }
 .rings .lab { font-size: 0.76rem; color: var(--text2); font-weight: 500; line-height: 1.25; }

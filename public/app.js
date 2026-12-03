@@ -18,7 +18,8 @@ const pill = (kind, label, icon = "") => `<span class="pill ${kind}">${icon}${es
 const conf = (c) => (c ? pill("", "confiance " + c) : "");
 const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<i class="${esc(r)}">${esc(r)}</i>`).join("")}</span>` : `<span class="sub">N/A</span>`);
 const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : "") + n);
-const short = (name) => String(name || "").replace(/\b(FC|AC|AS|SS|SSC|US|ACF|BC|CFC|Calcio|Balompié|19\d\d)\b/g, "").replace(/\s+/g, " ").trim();
+const SHORTS = {};   // nom complet -> nom court officiel des équipes suivies
+const short = (name) => SHORTS[name] || String(name || "").replace(/\b(FC|AC|AS|SS|SSC|US|ACF|BC|CFC|Calcio|Balompié|19\d\d)\b/g, "").replace(/\s+/g, " ").trim();
 const LOCK = `<svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 1a2.5 2.5 0 0 0-2.5 2.5V5H3a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-.5V3.5A2.5 2.5 0 0 0 6 1Zm1.3 4H4.7V3.5a1.3 1.3 0 0 1 2.6 0V5Z"/></svg>`;
 
 async function getJSON(path, timeout = 15000) {
@@ -495,23 +496,26 @@ function recordRings(s) {
   return `<div class="rings" style="margin:16px 0">
     <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 112, stroke: 12, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}<div class="lab">Le favori annoncé<br>a gagné</div></div>
     <div>${ring(s.judged ? (100 * (s.score_in_top5 ?? 0)) / s.judged : null, { size: 112, stroke: 12, text: `${s.score_in_top5 ?? 0}/${s.judged}`, sub: "scores vus", color: "var(--teal)" })}<div class="lab">Score exact parmi<br>nos 5 probables</div></div>
-    <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div></div>
-    ${strongBlock(s.strong)}`;
+    <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div>
+    ${strongCell(s.strong)}</div>`;
 }
-// Quatrième anneau : quand une équipe est annoncée gagnante à plus de X %, gagne-t-elle vraiment ? Le seuil se règle.
+// Quatrième anneau, aligné avec les trois autres : quand une équipe est annoncée gagnante à X % ou plus, gagne-t-elle ?
+// Le seuil se règle sous l'anneau, de 50 à 80 %.
 const STRONG_STEPS = [50, 55, 60, 65, 70, 75, 80];
 function strongRing(list, th) {
   const hit = (list || []).filter((x) => x[0] >= th), won = hit.filter((x) => x[1]).length;
-  return `<div>${ring(hit.length ? (100 * won) / hit.length : null, { size: 112, stroke: 12, text: hit.length ? `${won}/${hit.length}` : "N/A", sub: hit.length ? `${fr((100 * won) / hit.length, 0)} %` : "aucun match", color: "var(--orange)" })}</div>
-    <div class="grow"><div class="lab" style="text-align:left">Équipes annoncées à <b>${th} % ou plus</b> de chances de victoire :<br>${hit.length ? `${won} ${won > 1 ? "ont" : "a"} gagné, ${hit.length - won} ${hit.length - won > 1 ? "n'ont" : "n'a"} pas gagné.` : "aucune analyse figée n'a encore atteint ce seuil."}</div>
-    <p class="fine">${hit.length ? `Si les probabilités sont justes, environ ${th} % ou plus de ces équipes doivent gagner. ${hit.length < 20 ? "Trop peu de matchs pour conclure." : ""}` : ""}</p></div>`;
+  return `${ring(hit.length ? (100 * won) / hit.length : null, { size: 112, stroke: 12, text: hit.length ? `${won}/${hit.length}` : "–", sub: hit.length ? "ont gagné" : "aucun match", color: "var(--orange)",
+    tipText: hit.length ? `${won} équipe(s) sur ${hit.length} annoncées à ${th} % ou plus ont gagné. Si les probabilités sont justes, au moins ${th} % d'entre elles doivent gagner.${hit.length < 20 ? " Trop peu de matchs pour conclure." : ""}` : `Aucune analyse figée n'a encore annoncé une équipe à ${th} % ou plus.` })}
+    <div class="lab">Annoncées gagnantes<br>à ${th} % ou plus</div>`;
 }
-function strongBlock(list) {
+function strongCell(list) {
   if (!list) return "";
   const th = state.strongTh || 55;
-  return `<div class="strong" data-strong='${esc(JSON.stringify(list))}' style="margin:6px 0 16px;padding-top:14px;border-top:0.5px solid var(--hair)">
-    <div class="chips" role="group" aria-label="Seuil de probabilité">${STRONG_STEPS.map((v) => `<button class="chip ${v === th ? "on" : ""}" data-th="${v}">${v} %</button>`).join("")}</div>
-    <div class="row strong-out" style="margin-top:14px;align-items:center;gap:18px">${strongRing(list, th)}</div></div>`;
+  return `<div class="strong" data-strong='${esc(JSON.stringify(list))}'><div class="strong-out">${strongRing(list, th)}</div>
+    <div class="ring-pick" role="group" aria-label="Seuil de probabilité de victoire">
+      <button class="chip" data-step="-5" aria-label="Baisser le seuil de 5 points" ${th <= 50 ? "disabled" : ""}>−</button>
+      <output aria-live="polite">${th} %</output>
+      <button class="chip" data-step="5" aria-label="Monter le seuil de 5 points" ${th >= 80 ? "disabled" : ""}>+</button></div></div>`;
 }
 
 function renderVerification(d) {
@@ -821,10 +825,12 @@ function render(quiet = false) {
     el.addEventListener("pointerenter", () => loadTeam(el.dataset.team), { once: true });   // on prend de l'avance dès le survol
     el.addEventListener("touchstart", () => loadTeam(el.dataset.team), { once: true, passive: true });
   });
-  main.querySelectorAll(".strong").forEach((box) => box.querySelectorAll("[data-th]").forEach((b) => b.addEventListener("click", (e) => {
-    e.stopPropagation(); state.strongTh = Number(b.dataset.th);   // on ne recharge pas la page : seul l'anneau change
-    box.querySelectorAll("[data-th]").forEach((x) => x.classList.toggle("on", x === b));
-    const out = box.querySelector(".strong-out"); out.innerHTML = strongRing(JSON.parse(box.dataset.strong), state.strongTh); bindTips(out);
+  main.querySelectorAll(".strong").forEach((box) => box.querySelectorAll("[data-step]").forEach((b) => b.addEventListener("click", (e) => {
+    e.stopPropagation();   // on ne recharge pas la page : seul l'anneau change
+    const th = state.strongTh = Math.max(50, Math.min(80, (state.strongTh || 55) + Number(b.dataset.step)));
+    box.querySelector("output").textContent = th + " %";
+    box.querySelector('[data-step="-5"]').disabled = th <= 50; box.querySelector('[data-step="5"]').disabled = th >= 80;
+    const out = box.querySelector(".strong-out"); out.innerHTML = strongRing(JSON.parse(box.dataset.strong), th); bindTips(out);
   })));
   bindTips(main); reveal(quiet);
   main.querySelectorAll("[data-past]").forEach((el) => el.addEventListener("click", () => openTeam(el.dataset.past, "verification")));
@@ -890,7 +896,8 @@ function stamp(meta) {
 async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
-  state.teams = index.teams; state.repo = index.repo; state.seasonYear = index.season; state.next = index.next; state.db = index.db; state.past = index.past; state.record = index.record;
+  state.teams = index.teams; state.repo = index.repo;
+  index.teams.forEach((t) => { if (t.summary?.short) SHORTS[t.name] = t.summary.short; }); state.seasonYear = index.season; state.next = index.next; state.db = index.db; state.past = index.past; state.record = index.record;
   const meta = index.meta || {};
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");
