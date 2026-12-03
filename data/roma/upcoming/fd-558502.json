@@ -2,31 +2,16 @@
  "competition": "Serie A",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-03T17:10:00Z",
+   "fetched_at": "2026-12-03T23:19:19Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 4,
-    "availability": 80,
-    "doubtful": 0,
+    "absent": 3,
+    "availability": 82,
+    "doubtful": 1,
     "factor": 1.0,
     "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
-     {
-      "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
-      "goals": 0,
-      "key": false,
-      "missed": 0,
-      "player": "L. De Silvestri",
-      "reason": "Calf Injury",
-      "seen": null,
-      "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
-     },
      {
       "assists": 0,
       "chance_matches": null,
@@ -71,6 +56,21 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "M. Vitik",
+      "reason": "Ankle Injury",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
      }
     ],
     "raw_factor": 1.0
@@ -78,9 +78,9 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 3,
-    "availability": 65,
-    "doubtful": 1,
-    "factor": 0.917,
+    "availability": 85,
+    "doubtful": 0,
+    "factor": 1.0,
     "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
@@ -128,21 +128,6 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
-     },
-     {
-      "assists": 5,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
-      "goals": 18,
-      "key": true,
-      "missed": 1,
-      "player": "D. Malen",
-      "reason": "Foot Injury",
-      "seen": null,
-      "status": "incertain",
-      "weight": "fort",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
      }
     ],
     "raw_factor": 1.0
@@ -305,7 +290,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 63,
-    "team": 68
+    "team": 70
    },
    "motivation": {
     "confidence": "faible",
@@ -334,55 +319,40 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "adjustment": {
-    "before": {
-     "away_win": 60.3,
-     "draw": 21.3,
-     "home_win": 18.4
-    },
-    "factor_away": 0.917,
-    "factor_home": 1.0,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
-   },
    "available": true,
-   "away_clean_sheet": 37.8,
-   "away_win": 58.5,
+   "away_clean_sheet": 37.9,
+   "away_win": 62.4,
    "base": {
     "away_win": 60.3,
     "draw": 21.3,
     "home_win": 18.4
    },
-   "both_score": 52.7,
-   "confidence": "faible",
+   "both_score": 54.1,
+   "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 5,
-    "goal_shift_pct": 2.8,
+    "form_gap": 7,
+    "goal_shift_pct": 3.3,
     "motivation_gap": 12
    },
-   "draw": 22.3,
+   "draw": 20.6,
    "expected_goals": {
-    "away": 1.88,
+    "away": 2.05,
     "home": 0.97
    },
-   "home_clean_sheet": 15.3,
-   "home_win": 19.2,
+   "home_clean_sheet": 12.8,
+   "home_win": 17.0,
    "kind": "estimation",
    "likely_scores": [
     {
-     "away": 1,
-     "home": 0,
-     "probability": 10.9
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 10.6
-    },
-    {
      "away": 2,
      "home": 0,
-     "probability": 10.2
+     "probability": 10.3
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 10.0
     },
     {
      "away": 2,
@@ -390,9 +360,14 @@
      "probability": 9.9
     },
     {
+     "away": 1,
+     "home": 1,
+     "probability": 9.7
+    },
+    {
      "away": 3,
      "home": 0,
-     "probability": 6.4
+     "probability": 7.0
     }
    ],
    "matches_used": {
@@ -400,41 +375,41 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.2,
+   "over_2_5": 58.2,
    "score_grid": [
     [
-     5.8,
-     10.9,
-     10.2,
-     6.4,
-     3.0
+     4.9,
+     10.0,
+     10.3,
+     7.0,
+     3.6
     ],
     [
-     5.6,
-     10.6,
+     4.7,
+     9.7,
      9.9,
-     6.2,
-     2.9
+     6.8,
+     3.5
     ],
     [
-     2.7,
-     5.1,
+     2.3,
+     4.7,
      4.8,
-     3.0,
-     1.4
+     3.3,
+     1.7
     ],
     [
-     0.9,
-     1.7,
+     0.7,
+     1.5,
      1.6,
-     1.0,
+     1.1,
      0.5
     ],
     [
      0.2,
      0.4,
      0.4,
-     0.2,
+     0.3,
      0.1
     ]
    ]
@@ -934,8 +909,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 80,
+       "raw": "3 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 82,
        "weight": 7
       },
       {
@@ -1800,8 +1775,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "3 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 65,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 85,
        "weight": 7
       },
       {
@@ -1824,7 +1799,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 68
+     "value": 70
     },
     "motivation": {
      "components": [
@@ -2158,5 +2133,5 @@
  "opponent": "Bologna FC 1909",
  "opponent_fd_id": 103,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T23:03:30Z"
+ "updated_at": "2026-12-03T23:21:14Z"
 }

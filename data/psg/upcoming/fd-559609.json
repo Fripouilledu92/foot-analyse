@@ -2,7 +2,7 @@
  "competition": "Ligue 1",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-03T17:10:00Z",
+   "fetched_at": "2026-12-03T23:19:19Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
@@ -47,12 +47,12 @@
    },
    "source": "api-football.com (liste officielle des absents)",
    "team": {
-    "absent": 3,
-    "availability": 73,
+    "absent": 4,
+    "availability": 60,
     "doubtful": 0,
-    "factor": 0.955,
+    "factor": 0.916,
     "factor_defense": 1.0,
-    "goal_share_missing_pct": 10.2,
+    "goal_share_missing_pct": 18.4,
     "list": [
      {
       "assists": 3,
@@ -68,6 +68,21 @@
       "status": "absent",
       "weight": "moyen",
       "why": "a déjà manqué environ 2 des 17 matchs joués"
+     },
+     {
+      "assists": 1,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 4,
+      "key": true,
+      "missed": 0,
+      "player": "F. Ruiz",
+      "reason": "Thigh Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "moyen",
+      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
      },
      {
       "assists": 0,
@@ -100,10 +115,27 @@
       "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
      }
     ],
-    "raw_factor": 0.949
+    "raw_factor": 0.908
    }
   },
   "breaking": [
+   {
+    "confirmed": true,
+    "detail": "F. Ruiz (4 buts, 1 passes décisives) est annoncé absent : Thigh Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Paris Saint-Germain FC",
+    "time": "2026-12-03T23:19:19Z",
+    "title": "F. Ruiz forfait"
+   },
    {
     "confirmed": true,
     "detail": "D. Doue (5 buts, 3 passes décisives) est annoncé absent : Knee Injury - ACL.",
@@ -118,7 +150,7 @@
      }
     ],
     "team": "Paris Saint-Germain FC",
-    "time": "2026-12-03T17:10:00Z",
+    "time": "2026-12-03T23:19:19Z",
     "title": "D. Doue forfait"
    },
    {
@@ -306,7 +338,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 58,
-    "team": 77
+    "team": 76
    },
    "motivation": {
     "confidence": "faible",
@@ -341,59 +373,59 @@
      "draw": 23.3,
      "home_win": 28.1
     },
-    "factor_away": 0.955,
+    "factor_away": 0.916,
     "factor_home": 1.0,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 29.0,
-   "away_win": 50.0,
+   "away_clean_sheet": 28.9,
+   "away_win": 48.2,
    "base": {
     "away_win": 48.6,
     "draw": 23.3,
     "home_win": 28.1
    },
-   "both_score": 59.0,
+   "both_score": 58.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 19,
-    "goal_shift_pct": 4.8,
+    "form_gap": 18,
+    "goal_shift_pct": 4.6,
     "motivation_gap": 6
    },
-   "draw": 23.3,
+   "draw": 23.9,
    "expected_goals": {
-    "away": 1.77,
+    "away": 1.7,
     "home": 1.24
    },
-   "home_clean_sheet": 17.0,
-   "home_win": 26.7,
+   "home_clean_sheet": 18.3,
+   "home_win": 28.0,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.8
+     "probability": 11.1
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.6
+     "probability": 9.5
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.7
+     "probability": 9.0
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.7
+     "probability": 7.6
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 6.7
+     "probability": 6.9
     }
    ],
    "matches_used": {
@@ -401,32 +433,32 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.0,
+   "over_2_5": 56.3,
    "score_grid": [
     [
-     4.9,
-     8.7,
-     7.7,
-     4.6,
-     2.0
+     5.3,
+     9.0,
+     7.6,
+     4.3,
+     1.8
     ],
     [
-     6.1,
-     10.8,
-     9.6,
-     5.7,
-     2.5
+     6.6,
+     11.1,
+     9.5,
+     5.4,
+     2.3
     ],
     [
-     3.8,
-     6.7,
+     4.1,
+     6.9,
      5.9,
-     3.5,
-     1.6
+     3.3,
+     1.4
     ],
     [
-     1.6,
-     2.8,
+     1.7,
+     2.9,
      2.4,
      1.4,
      0.6
@@ -1773,8 +1805,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 10.2 % des buts de l'équipe manquants",
-       "value": 73,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 18.4 % des buts de l'équipe manquants",
+       "value": 60,
        "weight": 7
       },
       {
@@ -1797,7 +1829,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 77
+     "value": 76
     },
     "motivation": {
      "components": [
@@ -2155,5 +2187,5 @@
  "opponent": "Toulouse FC",
  "opponent_fd_id": 511,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T23:03:30Z"
+ "updated_at": "2026-12-03T23:21:14Z"
 }
