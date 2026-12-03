@@ -327,3 +327,24 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .skel.short { height: 54px; width: 60%; }
 @keyframes sheen { to { background-position: -220% 0; } }
 @media (prefers-reduced-motion: reduce) { .skel { animation: none; } }
+
+.dot.idle { background: var(--gray); }
+.fx[data-past] { cursor: pointer; }
+
+/* ---------- alertes : bandeau « Live » replié ---------- */
+.card.live { background: var(--red); color: #fff; padding: 0; box-shadow: 0 6px 20px color-mix(in srgb, var(--red) 30%, transparent); }
+.live summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 12px; padding: 12px 18px; font-size: 0.95rem; -webkit-tap-highlight-color: transparent; }
+.live summary::-webkit-details-marker { display: none; }
+.live summary::after { content: ""; margin-left: auto; width: 8px; height: 8px; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg) translateY(-2px); transition: transform 300ms var(--ease); }
+.live details[open] > summary::after { transform: rotate(225deg) translateY(-2px); }
+.live summary:active { opacity: 0.75; }
+.live .flash { display: inline-flex; align-items: center; gap: 8px; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
+.live .flash i { width: 9px; height: 9px; border-radius: 50%; background: #fff; animation: pulse 1.4s ease-in-out infinite; }
+.live summary small { opacity: 0.85; font-weight: 500; }
+.live .alert { padding: 14px 18px; border-top: 1px solid rgba(255, 255, 255, 0.25); }
+.live h2 { font-size: 1.25rem; line-height: 1.15; margin: 8px 0 6px; color: #fff; }
+.live .d { font-size: 0.95rem; line-height: 1.35; } .live .e { font-size: 0.8rem; opacity: 0.9; margin-top: 5px; } .live a { color: #fff; text-decoration: underline; }
+.live .h { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; font-size: 0.74rem; }
+.live .pill { background: rgba(255, 255, 255, 0.22); color: #fff; } .live .pill.frozen { background: #fff; color: var(--red); }
+.live .alert.unsure h2 { opacity: 0.86; }
+@media (prefers-reduced-motion: reduce) { .live .flash i { animation: none; } }

@@ -326,13 +326,13 @@ const perGame = (s, key) => (s && s.played ? Math.round((100 * s[key]) / s.playe
 
 const sec = (title, body, open = false) => (body ? `<details class="more sec" ${open ? "open" : ""}><summary>${title}</summary><div class="secbody">${body.replace(/^\s*<h3>[\s\S]*?<\/h3>/, "")}</div></details>` : "");
 
-function renderMatch(p, team, i) {
+function renderMatch(p, team, i, open = i === 0) {
   const homeName = p.home ? team.name : p.opponent, awayName = p.home ? p.opponent : team.name;
   const head = `<div class="eyebrow">${esc(p.competition)} · ${dateTime(p.kickoff)} · ${p.home ? "à domicile" : "à l'extérieur"}
       ${p.frozen ? pill("frozen", "Analyse figée", LOCK) : pill("", "gel dans " + countdown(p.freeze_at))}</div>
     <div class="vs">${crest(p.home ? team.fd_id : p.opponent_fd_id, homeName, 34)}${esc(short(homeName))} <span>–</span> ${esc(short(awayName))}${crest(p.home ? p.opponent_fd_id : team.fd_id, awayName, 34)}</div>
     <p class="sub">${p.frozen ? `Figée depuis ${dateTime(p.frozen_at)}, 30 minutes avant le coup d'envoi. Dernière mise à jour ${dateTime(p.updated_at)}.` : `Modifiable jusqu'à ${dateTime(p.freeze_at)}. Dernière mise à jour ${dateTime(p.updated_at)}.`}</p>`;
-  if (!p.facts) return `<section class="card" style="--i:${i}">${head}<p class="note" style="margin-top:14px">${esc(p.note || "Analyse indisponible.")}</p></section>`;
+  if (!p.facts) return `<section class="card" id="m-${esc(p.key)}" style="--i:${i}">${head}<p class="note" style="margin-top:14px">${esc(p.note || "Analyse indisponible.")}</p></section>`;
   const f = p.facts, m = f.model, o = f.opponent, t = f.team, fb = o.fallback;
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const probsHtml = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)} <span class="sub">à 90 minutes</span></p>${probDonut(p, team)}
@@ -366,8 +366,8 @@ function renderMatch(p, team, i) {
   const pr = probs(p);
   const peek = pr ? `${short(team.name)} ${fr(pr.team, 0)} % · nul ${fr(pr.draw, 0)} % · ${short(p.opponent)} ${fr(pr.opp, 0)} %` : "probabilités N/A";
   const n = p.narrative;
-  return `${breakingBanner(f.breaking, i)}<section class="card" style="--i:${i}">${head}
-    <details class="more fold" ${i === 0 ? "open" : ""}><summary><span>${i === 0 ? "Analyse du match" : "Ouvrir l'analyse"}</span><small>${esc(peek)}</small></summary>
+  return `${breakingBanner(f.breaking, i)}<section class="card" id="m-${esc(p.key)}" style="--i:${i}">${head}
+    <details class="more fold" ${open ? "open" : ""}><summary><span>${open ? "Analyse du match" : "Ouvrir l'analyse"}</span><small>${esc(peek)}</small></summary>
     ${sec("Probabilités, forme et face à face", `<h3>.</h3><h3 style="margin-top:0">Probabilités</h3>${probsHtml}
         ${t.profile ? `<h3>Forme et motivation des deux équipes</h3>` + duel(p, team).replace(/^\s*<h3>[\s\S]*?<\/h3>/, "") : ""}
         <h3>Face à face chiffré ${pill("fait", "Fait")}</h3>${cmp}<div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
@@ -382,7 +382,12 @@ function renderMatch(p, team, i) {
 
 function renderMatchs(d) {
   const list = (d.upcoming || []).filter((p) => new Date(p.kickoff) > Date.now() - 3 * 3600e3);
-  return list.map((p, i) => renderMatch(p, d.team, i)).join("") || `<section class="card"><p class="note">Aucun match à venir dans les 14 jours.</p></section>`;
+  // Match demandé depuis le calendrier : c'est lui qu'on déplie, et on y amène l'écran.
+  const want = state.focus, found = want && list.some((p) => p.key === want.key);
+  const missing = want && !found ? `<section class="card in" id="m-focus"><div class="eyebrow">${esc(want.competition || "")} · ${dateTime(want.kickoff)}</div>
+      <div class="vs">${esc(short(want.home))} <span>–</span> ${esc(short(want.away))}</div>
+      <p class="note" style="margin-top:12px">L'analyse détaillée de ce match n'est pas encore produite : seuls les 3 prochains matchs de chaque équipe sont analysés. Elle apparaîtra ici dès qu'il en fera partie.</p></section>` : "";
+  return missing + list.map((p, i) => renderMatch(p, d.team, i, found ? p.key === want.key : i === 0)).join("") || `<section class="card"><p class="note">Aucun match à venir dans les 14 jours.</p></section>`;
 }
 
 // ---------- Joueurs ----------
@@ -469,7 +474,7 @@ const OUT = { home_win: "victoire à domicile", draw: "match nul", away_win: "vi
 function verdictRow(m, teamName, teamId) {
   const home = m.home ? { n: teamName, id: teamId } : { n: m.opponent, id: m.opponent_fd_id }, away = m.home ? { n: m.opponent, id: m.opponent_fd_id } : { n: teamName, id: teamId };
   const p = m.predicted, res = m.score.home > m.score.away ? "home" : m.score.home < m.score.away ? "away" : "draw";
-  return `<div class="fx" ${m.slug ? `data-team="${esc(m.slug)}"` : ""}>
+  return `<div class="fx ${m.slug ? "tap" : ""}" ${m.slug ? `data-past="${esc(m.slug)}"` : ""}>
     <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${esc(m.competition)}</span></div>
     <div class="who"><span>${crest(home.id, home.n, 26)}<em>${esc(short(home.n))}</em><b class="sc ${res === "home" ? "w" : ""}">${m.score.home}</b></span><span>${crest(away.id, away.n, 26)}<em>${esc(short(away.n))}</em><b class="sc ${res === "away" ? "w" : ""}">${m.score.away}</b></span></div>
     <div class="odds">${p ? `${m.favorite_correct ? pill("ok", "Analyse juste") : pill("no", "Analyse fausse")}<br><span>Favori annoncé : ${esc(OUT[m.favorite])} (${fr(p[m.favorite], 0)} %)</span><br><span>Score ${m.score_in_top5 ? "dans" : "hors de"} nos 5 scores probables</span>`
@@ -511,12 +516,14 @@ function pastCard(i) {
 // ---------- alertes de dernière minute ----------
 function breakingBanner(items, i = 0) {
   if (!items || !items.length) return "";
-  return `<section class="card breaking" style="--i:${i}"><div class="flash"><i></i>Dernière minute</div>
+  const sure = items.filter((b) => b.confirmed).length;
+  return `<section class="card live" style="--i:${i}"><details><summary><span class="flash"><i></i>Live</span>
+      <b>${items.length} nouvelle${items.length > 1 ? "s" : ""}</b><small>${sure} confirmée${sure > 1 ? "s" : ""}</small></summary>
     ${items.map((b) => `<div class="alert ${b.confirmed ? "" : "unsure"}">
-      <div class="h">${b.confirmed ? pill("frozen", "Confirmé") : pill("", "Non confirmé")} ${pill("", b.kind === "composition" ? "Composition officielle" : "Presse")} ${b.team ? pill("", short(b.team)) : ""} <span>${dateTime(b.time)}</span></div>
+      <div class="h">${b.confirmed ? pill("frozen", "Confirmé") : pill("", "Non confirmé")} ${pill("", b.kind === "composition" ? "Composition officielle" : b.kind === "absent" ? "Absent officiel" : "Presse")} ${b.team ? pill("", short(b.team)) : ""} <span>${dateTime(b.time)}</span></div>
       <h2>${esc(b.title)}</h2><p class="d">${esc(b.detail)}</p><p class="e">${esc(b.effect)}</p>
-      ${(b.sources || []).filter((s) => s.media).length ? `<p class="e">Sources : ${b.sources.filter((s) => s.media).map((s) => (s.link ? `<a href="${safeLink(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.media)}</a>` : esc(s.media)) + ` (${esc(s.reliability)})`).join(" · ")}</p>` : ""}
-    </div>`).join("")}</section>`;
+      ${(b.sources || []).filter((x) => x.media).length ? `<p class="e">Sources : ${b.sources.filter((x) => x.media).map((x) => (x.link ? `<a href="${safeLink(x.link)}" target="_blank" rel="noopener noreferrer">${esc(x.media)}</a>` : esc(x.media)) + ` (${esc(x.reliability)})`).join(" · ")}</p>` : ""}
+    </div>`).join("")}</details></section>`;
 }
 
 function absencesBlock(p, team) {
@@ -634,12 +641,12 @@ function duel(p, team) {
   const t = p.facts.team.profile, o = p.facts.opponent.profile, a = short(team.name), b = short(p.opponent);
   if (!t) return "";
   const ym = ydayOf(state.data[state.slug])?.matches?.[p.key] || {};
-  const pair = (label, x, y, pv = [null, null]) => `<div><div class="rings" style="grid-template-columns:1fr 1fr">
+  const pair = (label, x, y, pv0) => { const pv = pv0 || [null, null]; return `<div><div class="rings" style="grid-template-columns:1fr 1fr">
       <div>${ring(x?.value ?? null, { size: 100, stroke: 11, color: "var(--blue)", sub: "/100", prev: pv[0] })}<div class="lab">${esc(a)} ${trendMark(x?.value, pv[0], 0)}</div></div>
       <div>${ring(y?.value ?? null, { size: 100, stroke: 11, color: "var(--orange)", sub: "/100", prev: pv[1] })}<div class="lab">${esc(b)} ${trendMark(y?.value, pv[1], 0)}</div></div></div>
     <p style="text-align:center;font-weight:600;margin-top:8px">${esc(label)}</p>
     <details class="more"><summary>Détail ${esc(a)}</summary>${components(x)}</details>
-    ${y ? `<details class="more" style="margin-top:0"><summary>Détail ${esc(b)}</summary>${components(y)}</details>` : `<p class="fine" style="text-align:center">${esc(b)} : N/A, équipe hors des compétitions couvertes.</p>`}</div>`;
+    ${y ? `<details class="more" style="margin-top:0"><summary>Détail ${esc(b)}</summary>${components(y)}</details>` : `<p class="fine" style="text-align:center">${esc(b)} : N/A, équipe hors des compétitions couvertes.</p>`}</div>`; };
   return `<h3>Forme et motivation ${pill("", "Estimation")}</h3><div class="duo">${pair("Note de forme globale", t.form_score, o?.form_score, ym.form)}${pair("Motivation pour ce match", t.motivation, o?.motivation, ym.motivation)}</div>
     ${fairNote(p, a, b)}
     <p class="fine">La motivation ne se mesure pas : cette note additionne ce qui la rend probable (enjeu, déclarations, série, fraîcheur). Confiance toujours faible.</p>`;
@@ -709,7 +716,7 @@ function crest(id, name, size = 28) {
 function renderEquipes() {
   const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 15);
   const rows = next.map((m) => { const p = m.probs;
-    return `<div class="fx tap" data-open="${esc(m.slug)}" data-tip="${esc(m.competition)} · ouvre l'analyse">
+    return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
       <div class="who"><span>${crest(m.home.id, m.home.name, 26)}${esc(short(m.home.name))}</span><span>${crest(m.away.id, m.away.name, 26)}${esc(short(m.away.name))}</span></div>
       <div class="odds">${p ? `<div class="mini"><i style="flex:${p.home};background:var(--blue)"></i><i style="flex:${p.draw};background:var(--gray)"></i><i style="flex:${p.away};background:var(--orange)"></i></div>
@@ -763,7 +770,7 @@ function moveThumb() {
 }
 
 function setTab(tab) {
-  state.tab = tab;
+  state.focus = null; state.tab = tab;
   document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === tab)));
   moveThumb(); render(); window.scrollTo({ top: 0 });
 }
@@ -772,15 +779,21 @@ function render(quiet = false) {
   const d = state.data[state.slug];
   if (!d) { main.innerHTML = `<section class="card in"><p class="note">Données indisponibles.</p></section>`; return; }
   $("#team-name").textContent = state.tab === "equipes" ? "Mes équipes" : d.team.name;
-  main.innerHTML = RENDER[state.tab](d);
+  try { main.innerHTML = RENDER[state.tab](d); } catch (e) {
+    console.error(e);
+    main.innerHTML = `<section class="card in"><h2>Cet écran n'a pas pu s'afficher</h2><p class="sub">Une donnée inattendue a bloqué l'affichage. Le reste du site fonctionne.</p>
+      <p class="fine">Détail technique : ${esc(e.message)}</p><p style="margin-top:12px"><button class="chip on" onclick="location.reload()">Recharger la page</button></p></section>`;
+    return;
+  }
   main.querySelectorAll("[data-team]").forEach((el) => {
     el.addEventListener("click", () => openTeam(el.dataset.team, "diagnostic"));
     el.addEventListener("pointerenter", () => loadTeam(el.dataset.team), { once: true });   // on prend de l'avance dès le survol
     el.addEventListener("touchstart", () => loadTeam(el.dataset.team), { once: true, passive: true });
   });
   bindTips(main); reveal(quiet);
+  main.querySelectorAll("[data-past]").forEach((el) => el.addEventListener("click", () => openTeam(el.dataset.past, "verification")));
   main.querySelectorAll("[data-open]").forEach((el) => {
-    el.addEventListener("click", () => openTeam(el.dataset.open, "matchs"));
+    el.addEventListener("click", () => openTeam(el.dataset.open, "matchs", { key: el.dataset.key, kickoff: el.dataset.kickoff, home: el.dataset.home, away: el.dataset.away, competition: el.dataset.comp }));
     el.addEventListener("pointerenter", () => loadTeam(el.dataset.open), { once: true });
     el.addEventListener("touchstart", () => loadTeam(el.dataset.open), { once: true, passive: true });
   });
@@ -811,8 +824,8 @@ function loadTeam(slug) {
 }
 
 // Ouvre une équipe : l'écran réagit tout de suite, puis se remplit dès que les données arrivent.
-async function openTeam(slug, tab) {
-  state.slug = slug; state.tab = tab; state.player = null; state.season = null; state.opening = slug;
+async function openTeam(slug, tab, focus = null) {
+  state.focus = focus; state.slug = slug; state.tab = tab; state.player = null; state.season = null; state.opening = slug;
   $("#team-select").value = slug;
   document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-selected", String(x.dataset.tab === tab)));
   moveThumb(); window.scrollTo({ top: 0 });
@@ -824,12 +837,17 @@ async function openTeam(slug, tab) {
   if (!ok) { main.innerHTML = `<section class="card in"><h2>Analyse indisponible pour l'instant</h2><p class="sub">Les données de ${esc(t.name || "cette équipe")} n'ont pas répondu à temps.</p><p style="margin-top:12px"><button class="chip on" id="retry">Réessayer</button></p></section>`;
     $("#retry").addEventListener("click", () => openTeam(slug, tab)); return; }
   render();
+  if (focus) requestAnimationFrame(() => { (document.getElementById("m-" + focus.key) || document.getElementById("m-focus"))?.scrollIntoView({ block: "start" }); window.scrollBy(0, -150); });
 }
 
 function stamp(meta) {
-  const age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null, stale = age === null || age > 3;
-  $("#updated").innerHTML = `<i class="dot ${stale ? "stale" : ""}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
-    + (age !== null && age > 3 ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
+  const age = meta.updated_at ? (Date.now() - new Date(meta.updated_at)) / 3600e3 : null;
+  // La collecte tourne de 14 h à 1 h, heure de Paris. Le matin, des données de la nuit sont normales : pas d'alerte.
+  const h = Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", hour: "2-digit", hourCycle: "h23" }).format(new Date()));
+  const active = h >= 14 || h < 1, late = active && age !== null && age > 3 && !(h === 14 && age < 16);
+  $("#updated").innerHTML = `<i class="dot ${late || age === null ? "stale" : active ? "" : "idle"}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
+    + (late ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
+    + (!active ? ` <span>· prochaine collecte à 14 h</span>` : "")
     + ((meta.errors || []).length ? ` <span class="err">· ${meta.errors.length} erreur(s) au dernier passage : ${esc(meta.errors[0])}</span>` : "");
 }
 
