@@ -137,6 +137,37 @@
    "opp_points_per_game": 1.22,
    "team_points_per_game": 1.78
   },
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Forme des joueurs"
+    ],
+    "on": [
+     "Résultats récents",
+     "Résultats de la saison",
+     "Attaque récente",
+     "Défense récente",
+     "Dynamique"
+    ],
+    "opponent": 56,
+    "team": 75
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Ton des déclarations",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu du match",
+     "Confiance",
+     "Fraîcheur"
+    ],
+    "opponent": 56,
+    "team": 67
+   }
+  },
   "head_to_head": [],
   "lineup": null,
   "match": {
@@ -413,10 +444,10 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "0 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -952,11 +983,11 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclarations confirmées : 1 positives, 0 négatives",
-       "value": 67,
+       "raw": "4 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 75,
        "weight": 25
       },
       {
@@ -987,7 +1018,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 68
+     "value": 70
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1196,5 +1227,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T15:03:49Z"
+ "updated_at": "2026-12-03T16:32:39Z"
 }

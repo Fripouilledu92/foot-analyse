@@ -167,12 +167,41 @@ def tone_of_statements(events):
     """Ton des déclarations publiques confirmées. Renvoie (valeur, texte brut) ou (None, raison)."""
     if events is None:
         return None, "presse de cette équipe non suivie"
-    said = [e for e in events if e["category"] == "declaration" and e["confirmed"]]
-    if len(said) < 3:
-        return None, f"{len(said)} déclaration(s) confirmée(s), il en faut 3"
+    # On retient les déclarations confirmées, ou relayées par au moins un média reconnu.
+    said = [e for e in events if e["category"] == "declaration"
+            and (e["confirmed"] or any(s.get("reliability") in ("officiel", "reconnu") for s in e.get("sources", [])))]
+    if not said:
+        return None, "aucune déclaration relayée par une source reconnue"
     pos = sum(e["tone"] == "positif" for e in said)
     neg = sum(e["tone"] == "negatif" for e in said)
-    return 50 + 50 * (pos - neg) / len(said), f"{len(said)} déclarations confirmées : {pos} positives, {neg} négatives"
+    return 50 + 50 * (pos - neg) / len(said), f"{len(said)} déclaration(s) : {pos} positive(s), {neg} négative(s)"
+
+
+def tone_weight(events):
+    """Une seule déclaration compte déjà, mais pèse moins : le poids plein s'obtient à partir de trois."""
+    n = sum(1 for e in (events or []) if e["category"] == "declaration"
+            and (e["confirmed"] or any(s.get("reliability") in ("officiel", "reconnu") for s in e.get("sources", []))))
+    return round(25 * min(1, n / 3)) if n else 25
+
+
+def comparable(a, b, confidence="faible"):
+    """Recalcule deux notes sur les seules composantes disponibles pour les DEUX équipes,
+    avec les mêmes poids, pour que la comparaison se fasse à armes égales."""
+    if not a or not b:
+        return None
+    pa = {p["key"]: p for p in a.get("components", [])}
+    pb = {p["key"]: p for p in b.get("components", [])}
+    keys = [k for k in pa if k in pb and pa[k]["value"] is not None and pb[k]["value"] is not None]
+    if not keys:
+        return None
+    w = {k: min(pa[k]["weight"], pb[k]["weight"]) for k in keys}
+    total = sum(w.values())
+    if not total:
+        return None
+    return {"team": round(sum(pa[k]["value"] * w[k] for k in keys) / total),
+            "opponent": round(sum(pb[k]["value"] * w[k] for k in keys) / total),
+            "on": [pa[k]["label"] for k in keys],
+            "left_out": [p["label"] for k, p in pa.items() if k not in keys] , "confidence": confidence}
 
 
 def motivation(results, standing, knockout, events, rest, envie=None):
@@ -202,8 +231,8 @@ def motivation(results, standing, knockout, events, rest, envie=None):
     parts = [
         part("stake", "Enjeu du match", 35, stake, stake_raw,
              "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe"),
-        part("tone", "Ton des déclarations", 25, tone, tone_raw,
-             "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre"),
+        part("tone", "Ton des déclarations", tone_weight(events), tone, tone_raw,
+             "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations"),
         part("momentum", "Confiance", 15, momentum, momentum_raw,
              "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre"),
         part("freshness", "Fraîcheur", 15, fresh, fresh_raw,

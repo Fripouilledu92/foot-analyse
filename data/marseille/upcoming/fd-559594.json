@@ -161,6 +161,37 @@
    "opp_points_per_game": 1.56,
    "team_points_per_game": 1.67
   },
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Forme des joueurs"
+    ],
+    "on": [
+     "Résultats récents",
+     "Résultats de la saison",
+     "Attaque récente",
+     "Défense récente",
+     "Dynamique"
+    ],
+    "opponent": 42,
+    "team": 71
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Ton des déclarations",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu du match",
+     "Confiance",
+     "Fraîcheur"
+    ],
+    "opponent": 86,
+    "team": 91
+   }
+  },
   "head_to_head": [],
   "lineup": null,
   "match": {
@@ -437,7 +468,7 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
        "raw": "presse de cette équipe non suivie",
@@ -1042,10 +1073,10 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "0 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -1295,5 +1326,5 @@
  "opponent": "Olympique Lyonnais",
  "opponent_fd_id": 523,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T13:37:01Z"
+ "updated_at": "2026-12-03T16:32:39Z"
 }

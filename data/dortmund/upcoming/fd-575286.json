@@ -62,6 +62,37 @@
    "opp_points_per_game": 3.0,
    "team_points_per_game": 3.0
   },
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Dynamique",
+     "Forme des joueurs"
+    ],
+    "on": [
+     "Résultats récents",
+     "Résultats de la saison",
+     "Attaque récente",
+     "Défense récente"
+    ],
+    "opponent": 61,
+    "team": 63
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Ton des déclarations",
+     "Fraîcheur",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu du match",
+     "Confiance"
+    ],
+    "opponent": 89,
+    "team": 81
+   }
+  },
   "head_to_head": [],
   "lineup": null,
   "match": {
@@ -311,7 +342,7 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
        "raw": "presse de cette équipe non suivie",
@@ -1399,11 +1430,11 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclarations confirmées : 0 positives, 1 négatives",
-       "value": 33,
+       "raw": "9 déclaration(s) : 2 positive(s), 3 négative(s)",
+       "value": 44,
        "weight": 25
       },
       {
@@ -1434,7 +1465,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 61
+     "value": 64
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -1663,5 +1694,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T16:25:05Z"
+ "updated_at": "2026-12-03T16:32:39Z"
 }

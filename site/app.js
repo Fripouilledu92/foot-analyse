@@ -593,15 +593,24 @@ function duel(p, team) {
     <details class="more"><summary>Détail ${esc(a)}</summary>${components(x)}</details>
     ${y ? `<details class="more" style="margin-top:0"><summary>Détail ${esc(b)}</summary>${components(y)}</details>` : `<p class="fine" style="text-align:center">${esc(b)} : N/A, équipe hors des compétitions couvertes.</p>`}</div>`;
   return `<h3>Forme et motivation ${pill("", "Estimation")}</h3><div class="duo">${pair("Note de forme globale", t.form_score, o?.form_score)}${pair("Motivation pour ce match", t.motivation, o?.motivation)}</div>
+    ${fairNote(p, a, b)}
     <p class="fine">La motivation ne se mesure pas : cette note additionne ce qui la rend probable (enjeu, déclarations, série, fraîcheur). Confiance toujours faible.</p>`;
+}
+
+function fairNote(p, a, b) {
+  const c = p.facts.comparable || {}, line = (x, name) => (!x ? "" : `<div class="comp"><div class="top2"><span>${name}, à armes égales</span><span><b style="color:var(--blue)">${x.team}</b> – <b style="color:var(--orange)">${x.opponent}</b></span></div>
+    <p>Comparé sur : ${esc(x.on.join(", ").toLowerCase())}.</p>${x.left_out.length ? `<p>Laissé de côté, car connu pour une seule des deux équipes : ${esc(x.left_out.join(", ").toLowerCase())}.</p>` : ""}</div>`);
+  const body = line(c.form, "Forme") + line(c.motivation, "Motivation");
+  return body ? `<div class="note" style="margin-top:14px"><b>Comparaison équitable.</b> Les anneaux montrent la note complète de chaque équipe. Ci-dessous, les deux équipes sont notées sur les seuls critères disponibles pour les deux, ${esc(a)} en bleu et ${esc(b)} en orange.${body}</div>` : "";
 }
 
 function compareRows(p) {
   const t = p.facts.team, o = p.facts.opponent, tp = t.profile || {}, op = o.profile || {}, tw = tp.win_stats || {}, ow = op.win_stats || {};
+  const cf = p.facts.comparable?.form, cm = p.facts.comparable?.motivation;
   const venueT = p.home ? tw.home : tw.away, venueO = p.home ? ow.away : ow.home, g = (r, k) => (r ? r[k] : null);
   return [
-    { label: "Note de forme globale", team: tp.form_score?.value ?? null, opp: op.form_score?.value ?? null },
-    { label: "Motivation pour ce match", team: tp.motivation?.value ?? null, opp: op.motivation?.value ?? null },
+    { label: "Forme, sur les mêmes critères des deux côtés", team: cf?.team ?? tp.form_score?.value ?? null, opp: cf?.opponent ?? op.form_score?.value ?? null },
+    { label: "Motivation, sur les mêmes critères des deux côtés", team: cm?.team ?? tp.motivation?.value ?? null, opp: cm?.opponent ?? op.motivation?.value ?? null },
     { label: "Victoires, en % des matchs", team: g(tw.overall, "win_pct"), opp: g(ow.overall, "win_pct") },
     { label: `Victoires ${p.home ? "à domicile" : "à l'extérieur"} pour ${short(t.name)}, ${p.home ? "à l'extérieur" : "à domicile"} pour l'adversaire, en %`, team: g(venueT, "win_pct"), opp: g(venueO, "win_pct") },
     { label: "Points par match", team: g(tw.overall, "points_per_game"), opp: g(ow.overall, "points_per_game") },

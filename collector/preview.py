@@ -19,6 +19,7 @@ from datetime import timedelta
 
 import analyze
 import collect as c
+import ratings
 import fallback
 import lineups
 import news
@@ -159,11 +160,14 @@ def ranks(standings, comps):
     return None
 
 
-def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None):
+def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None, af_id=None):
     """Forme globale, motivation pour ce match et statistiques de victoire d'une équipe."""
     rest = scores.rest_days(team_id, comps, kickoff)
+    envie = scores.desire(players)
+    if envie is None:  # équipe non suivie : on utilise ses matchs de la saison présents en base, s'il y en a
+        envie = ratings.team_desire(af_id)
     return {"form_score": scores.form_score(results, scores.league_average(comps), players),
-            "motivation": scores.motivation(results, stand, knockout, events, rest, scores.desire(players)),
+            "motivation": scores.motivation(results, stand, knockout, events, rest, envie),
             "win_stats": scores.win_stats(results, ranks(standings, comps)),
             "rest_days": rest}
 
@@ -434,11 +438,14 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     knockout = is_knockout(m)
     team_stand = standing(m["code"], team["fd_id"], standings) if m["code"] else None
     opp_stand = standing(code, opp_id, standings) if (opp_id and code) else None
+    # Identifiant de l'adversaire chez le second fournisseur, connu dès que le match entre dans sa fenêtre de 3 jours.
+    opp_af = next(((fx["away"] if fx["home"]["id"] == team.get("af_id") else fx["home"])["id"]
+                   for fx in c.read(tdir / "af_fixtures.json", {}).values() if fx["utc_date"][:10] == m["kickoff"][:10]), None)
     team_prof = profile(team["fd_id"], results, comps, standings, team_stand, knockout,
                         recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players)
     opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
                        recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
-                       m["kickoff"]) if opp_id else None
+                       m["kickoff"], af_id=opp_af) if opp_id else None
     alerts = lineups.breaking(recent_events(tdir, ("fort",)),
                               recent_events(opp_dir, ("fort",)) if (opp_dir / "events.json").exists() else None,
                               team_lu, opp_lu, team["name"], m["opponent"])
@@ -449,7 +456,10 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
                     "motivation": scores.motivation([], None, knockout, recent_events(opp_dir, ("fort", "moyen", "faible"))
                                                     if (opp_dir / "events.json").exists() else None, None),
                     "win_stats": fb["win_stats"], "rest_days": None}
+    fair = {"form": scores.comparable((team_prof or {}).get("form_score"), (opp_prof or {}).get("form_score"), "moyen"),
+            "motivation": scores.comparable((team_prof or {}).get("motivation"), (opp_prof or {}).get("motivation"))}
     facts = {
+        "comparable": fair,
         "breaking": alerts,
         "lineup": {"team": team_lu, "opponent": opp_lu} if lu else None,
         "head_to_head": scores.head_to_head(team["fd_id"], opp_id, comps) if opp_id else None,
@@ -486,7 +496,8 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
                         "points clés sur l'adversaire, joueurs clés (uniquement des noms présents dans les données), "
                         "scénario probable, conclusion avec niveau de confiance et sa justification. Appuie-toi sur les profils "
                         "(note de forme, motivation et leurs composantes, statistiques de victoire), les confrontations "
-                        "directes et les adversaires communs quand ils sont fournis. S'il y a des alertes de dernière minute "
+                        "directes et les adversaires communs quand ils sont fournis. Pour comparer forme et motivation des deux "
+                        "équipes, utilise le champ comparable (mêmes composantes des deux côtés), pas les notes complètes. S'il y a des alertes de dernière minute "
                         "(champ breaking) ou une composition officielle (champ lineup), commence la conclusion par elles.\n" + RULES,
                         PREVIEW_SCHEMA, urgent=bool(alerts) or freeze_at - c.NOW <= REWRITE_AFTER,
                         cap=estimate["confidence"] if estimate["available"] else "faible",

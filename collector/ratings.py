@@ -240,6 +240,46 @@ def load_matches(team_dir):
     return sorted(matches, key=lambda m: m["fixture"]["date"])
 
 
+_pool = {}
+
+
+def team_desire(af_team_id, last=5, min_players=8):
+    """Envie montrée sur le terrain (critère 6) pour N'IMPORTE quelle équipe dont des matchs de la saison
+    sont en base : équipes suivies, adversaires déjà rencontrés, autres clubs des mêmes compétitions."""
+    if not af_team_id:
+        return None
+    if not _pool:
+        season = c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1
+        files = sorted(c.DATA.glob("*/match_stats/*.json")) + sorted((c.DATA / "_reference").glob("*.json"))
+        seen, matches = set(), []
+        for m in (c.read(f, None) for f in files):
+            if m and m.get("players") and m["league"].get("season") == season and m["fixture"]["id"] not in seen:
+                seen.add(m["fixture"]["id"])
+                matches.append(m)
+        matches.sort(key=lambda m: m["fixture"]["date"])
+        crit = next(x for x in CRITERIA if x[0] == 6)
+        ref = {}
+        for m in matches:
+            for s_ in performances(m):
+                v = indicator(crit, s_)
+                if v is not None:
+                    ref.setdefault(s_["position"], []).append(v)
+        for r in ref.values():
+            r.sort()
+        _pool.update({"matches": matches, "ref": ref, "crit": crit})
+    values = []
+    mine = [m for m in _pool["matches"] if af_team_id in (m["teams"]["home"]["id"], m["teams"]["away"]["id"])][-last:]
+    for m in mine:
+        for s_ in performances(m):
+            if s_["team_id"] != af_team_id:
+                continue
+            v, ref = indicator(_pool["crit"], s_), _pool["ref"].get(s_["position"], [])
+            if v is not None and ref:
+                lo, hi = bisect.bisect_left(ref, v), bisect.bisect_right(ref, v)
+                values.append(100.0 * (lo + hi) / 2 / len(ref))
+    return sum(values) / len(values) if len(values) >= min_players else None
+
+
 def average(values):
     values = [v for v in values if v is not None]
     return round(sum(values) / len(values)) if values else None

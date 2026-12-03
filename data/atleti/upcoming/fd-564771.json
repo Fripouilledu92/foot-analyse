@@ -156,6 +156,37 @@
    "opp_points_per_game": 1.92,
    "team_points_per_game": 2.33
   },
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Forme des joueurs"
+    ],
+    "on": [
+     "Résultats récents",
+     "Résultats de la saison",
+     "Attaque récente",
+     "Défense récente",
+     "Dynamique"
+    ],
+    "opponent": 52,
+    "team": 60
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Ton des déclarations",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu du match",
+     "Confiance",
+     "Fraîcheur"
+    ],
+    "opponent": 86,
+    "team": 40
+   }
+  },
   "head_to_head": [],
   "lineup": null,
   "match": {
@@ -432,7 +463,7 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
        "raw": "presse de cette équipe non suivie",
@@ -1493,11 +1524,11 @@
        "weight": 35
       },
       {
-       "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
-       "value": null,
+       "raw": "8 déclaration(s) : 2 positive(s), 1 négative(s)",
+       "value": 56,
        "weight": 25
       },
       {
@@ -1526,9 +1557,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 75,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 42
+     "value": 45
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1793,5 +1824,5 @@
  "opponent": "Real Betis Balompié",
  "opponent_fd_id": 90,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:25:05Z"
+ "updated_at": "2026-12-03T16:32:39Z"
 }
