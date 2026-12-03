@@ -69,16 +69,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Fraîcheur",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance"
     ],
-    "opponent": 94,
-    "team": 90
+    "opponent": 90,
+    "team": 92
    }
   },
   "head_to_head": [],
@@ -93,28 +93,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.0,
-   "away_win": 17.0,
+   "away_clean_sheet": 4.1,
+   "away_win": 17.5,
    "base": {
     "away_win": 20.3,
     "draw": 16.1,
     "home_win": 63.5
    },
-   "both_score": 77.8,
+   "both_score": 78.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -26,
-    "goal_shift_pct": -5.6,
-    "motivation_gap": -4
+    "goal_shift_pct": -4.8,
+    "motivation_gap": 2
    },
-   "draw": 14.9,
+   "draw": 15.1,
    "expected_goals": {
-    "away": 1.66,
-    "home": 3.23
+    "away": 1.68,
+    "home": 3.2
    },
-   "home_clean_sheet": 18.9,
-   "home_win": 68.1,
+   "home_clean_sheet": 18.7,
+   "home_win": 67.4,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -125,7 +125,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 6.5
+     "probability": 6.6
     },
     {
      "away": 2,
@@ -135,12 +135,12 @@
     {
      "away": 1,
      "home": 4,
-     "probability": 5.7
+     "probability": 5.6
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 5.4
+     "probability": 5.5
     }
    ],
    "matches_used": {
@@ -148,14 +148,14 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 86.5,
+   "over_2_5": 86.4,
    "score_grid": [
     [
      0.8,
      1.3,
-     1.0,
+     1.1,
      0.6,
-     0.2
+     0.3
     ],
     [
      2.4,
@@ -166,9 +166,9 @@
     ],
     [
      3.9,
-     6.5,
-     5.4,
-     3.0,
+     6.6,
+     5.5,
+     3.1,
      1.3
     ],
     [
@@ -179,8 +179,8 @@
      1.4
     ],
     [
-     3.4,
-     5.7,
+     3.3,
+     5.6,
      4.7,
      2.6,
      1.1
@@ -1286,7 +1286,113 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "declaration-maresca-banc-cherki",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Enzo Maresca",
+      "Rayan Cherki"
+     ],
+     "resume": "Rayan Cherki est encore laissé de côté et Enzo Maresca s'en explique de manière confuse.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-lamine-yamal",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "De Jong"
+     ],
+     "resume": "Blessure de Lamine Yamal (Barcelone), qui rate le match contre City : les conditions et la date de retour estimée.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-guehi-tournant-arsenal",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Marc Guéhi"
+     ],
+     "resume": "Marc Guéhi qualifie le match nul contre Arsenal de tournant pour Manchester City.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-brentford-manchester-city",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Dominic Calvert-Lewin",
+      "Noah Okafor"
+     ],
+     "resume": "Brentford-Manchester City : la relance de City dans la course au titre mise à l'épreuve.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "haaland-100-buts-etihad",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Aguero",
+      "Erling Haaland"
+     ],
+     "resume": "Haaland marque l'histoire avec Manchester City.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "analyse-tactique-maresca",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Enzo Fernandez",
+      "Enzo Maresca",
+      "Rayan Cherki"
+     ],
+     "resume": "Manchester City se relance avec Rayan Cherki placé sur le banc.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "manchester-city-leeds-united-2026",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 20,
+     "personnes": [
+      "Erling Haaland",
+      "Fernández",
+      "Maresca"
+     ],
+     "resume": "Temps forts de la victoire 2-0 de Manchester City contre Leeds.",
+     "ton": "positif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1531,9 +1637,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1561,9 +1667,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 81
+     "value": 83
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1794,5 +1900,5 @@
  "opponent": "FC Barcelona",
  "opponent_fd_id": 81,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T18:33:26Z"
+ "updated_at": "2026-12-03T19:18:15Z"
 }

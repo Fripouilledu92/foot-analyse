@@ -757,7 +757,113 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "declaration-maresca-banc-cherki",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Enzo Maresca",
+      "Rayan Cherki"
+     ],
+     "resume": "Rayan Cherki est encore laissé de côté et Enzo Maresca s'en explique de manière confuse.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-lamine-yamal",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "De Jong"
+     ],
+     "resume": "Blessure de Lamine Yamal (Barcelone), qui rate le match contre City : les conditions et la date de retour estimée.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-guehi-tournant-arsenal",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Marc Guéhi"
+     ],
+     "resume": "Marc Guéhi qualifie le match nul contre Arsenal de tournant pour Manchester City.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-brentford-manchester-city",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Dominic Calvert-Lewin",
+      "Noah Okafor"
+     ],
+     "resume": "Brentford-Manchester City : la relance de City dans la course au titre mise à l'épreuve.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "haaland-100-buts-etihad",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Aguero",
+      "Erling Haaland"
+     ],
+     "resume": "Haaland marque l'histoire avec Manchester City.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "analyse-tactique-maresca",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Enzo Fernandez",
+      "Enzo Maresca",
+      "Rayan Cherki"
+     ],
+     "resume": "Manchester City se relance avec Rayan Cherki placé sur le banc.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "manchester-city-leeds-united-2026",
+     "confirme": true,
+     "date": "2026-12-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 20,
+     "personnes": [
+      "Erling Haaland",
+      "Fernández",
+      "Maresca"
+     ],
+     "resume": "Temps forts de la victoire 2-0 de Manchester City contre Leeds.",
+     "ton": "positif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1002,9 +1108,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1032,9 +1138,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 57
+     "value": 61
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1266,5 +1372,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T18:33:26Z"
+ "updated_at": "2026-12-03T19:18:15Z"
 }
