@@ -711,6 +711,45 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "bournemouth-brighton-dec-2026",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 95,
+     "personnes": [
+      "Bart Verbruggen",
+      "Chema Andrés",
+      "Chris Sutton",
+      "Fabian Hürzeler",
+      "Georginio Rutter",
+      "Jack Hinshelwood",
+      "Justin Kluivert",
+      "Lewis Dunk",
+      "Luka Vušković",
+      "Marco Rose",
+      "Pascal Gross",
+      "Pascal Groß"
+     ],
+     "resume": "Bournemouth 0-0 Brighton, Premier League : le match est terminé.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-boscagli-equipe-de-france",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Olivier Boscagli"
+     ],
+     "resume": "Olivier Boscagli estime que la quatrième place de Brighton n'est pas une surprise et affirme que Zidane l'a pré-sélectionné pour l'équipe de France.",
+     "ton": "positif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "mercato-brighton-rumeurs-mises-a-jour",
      "confirme": false,
@@ -724,6 +763,20 @@
      ],
      "resume": "Mises à jour en direct, transferts, dernières nouvelles et rumeurs concernant Brighton.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "pascal-gross-interview-espn",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Pascal Gross"
+     ],
+     "resume": "Interview de Pascal Gross expliquant pourquoi il est le meilleur joueur de Premier League cette saison à 35 ans.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -767,39 +820,26 @@
     },
     {
      "categorie": "resultat_match",
-     "cle": "bournemouth-brighton-dec-2026",
-     "confirme": true,
+     "cle": "everton-brighton-apr-2027",
+     "confirme": false,
      "date": "2026-12-03",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 90,
-     "personnes": [
-      "Bart Verbruggen",
-      "Chema Andrés",
-      "Chris Sutton",
-      "Fabian Hurzeler",
-      "Georginio Rutter",
-      "Jack Hinshelwood",
-      "Justin Kluivert",
-      "Lewis Dunk",
-      "Luka Vušković",
-      "Marco Rose",
-      "Pascal Gross",
-      "Pascal Groß"
-     ],
-     "resume": "Bournemouth 0-0 Brighton, Premier League : le match est terminé.",
-     "ton": "neutre"
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Victoire de Brighton quatre buts à un sur la pelouse d'Everton en Premier League.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
      "cle": "declaration-hurzeler-bournemouth-brighton",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-03",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 7,
      "personnes": [
-      "Fabian Hürzeler"
+      "Fabian Hurzeler"
      ],
      "resume": "Bournemouth 0-0 Brighton : les déclarations de Fabian Hurzeler.",
      "ton": "neutre"
@@ -855,6 +895,18 @@
     },
     {
      "categorie": "resultat_match",
+     "cle": "brighton-west-ham-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Faits marquants et buts de la défaite de Brighton un but à trois face à West Ham.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
      "cle": "brighton-liverpool-resultat",
      "confirme": false,
      "date": "2026-12-02",
@@ -874,7 +926,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Alphadjo Cissé"
+      "Alphadjo Cisse"
      ],
      "resume": "Alphadjo Cissé est dans le viseur de Chelsea et Brighton.",
      "ton": "neutre"
@@ -903,7 +955,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Fabian Hurzeler",
+      "Fabian Hürzeler",
       "Marco Rose",
       "Stefanos Tzimas"
      ],
@@ -993,7 +1045,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Fabian Hürzeler",
+      "Fabian Hurzeler",
       "Yankuba Minteh"
      ],
      "resume": "Fabian Hurzeler affirme que Yankuba Minteh n'a pas été distrait par les rumeurs avec Liverpool cet été.",
@@ -1310,8 +1362,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "7 déclaration(s) : 2 positive(s), 0 négative(s)",
-       "value": 64,
+       "raw": "10 déclaration(s) : 4 positive(s), 1 négative(s)",
+       "value": 65,
        "weight": 25
       },
       {
@@ -1578,5 +1630,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:49:20Z"
+ "updated_at": "2026-12-03T16:54:33Z"
 }
