@@ -165,16 +165,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 35,
-    "team": 45
+    "opponent": 43,
+    "team": 48
    }
   },
   "head_to_head": [],
@@ -189,28 +189,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.7,
-   "away_win": 24.8,
+   "away_clean_sheet": 22.9,
+   "away_win": 25.2,
    "base": {
     "away_win": 26.8,
     "draw": 26.7,
     "home_win": 46.6
    },
-   "both_score": 48.1,
+   "both_score": 48.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 12,
-    "goal_shift_pct": 4.0,
-    "motivation_gap": 10
+    "goal_shift_pct": 3.2,
+    "motivation_gap": 5
    },
-   "draw": 26.2,
+   "draw": 26.3,
    "expected_goals": {
-    "away": 0.97,
-    "home": 1.48
+    "away": 0.98,
+    "home": 1.47
    },
-   "home_clean_sheet": 37.8,
-   "home_win": 49.0,
+   "home_clean_sheet": 37.5,
+   "home_win": 48.5,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -226,12 +226,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.2
+     "probability": 9.1
     },
     {
      "away": 0,
@@ -244,31 +244,31 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 44.5,
+   "over_2_5": 44.4,
    "score_grid": [
     [
      8.6,
-     8.3,
+     8.4,
      4.1,
-     1.3,
+     1.4,
      0.3
     ],
     [
      12.7,
      12.4,
-     6.0,
+     6.1,
      2.0,
      0.5
     ],
     [
-     9.4,
-     9.2,
+     9.3,
+     9.1,
      4.5,
      1.5,
      0.4
     ],
     [
-     4.7,
+     4.6,
      4.5,
      2.2,
      0.7,
@@ -284,7 +284,60 @@
    ]
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "resultat_match",
+     "cle": "hull-nottingham-forest-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "McBurnie"
+     ],
+     "resume": "Nottingham Forest furieux veut déposer une réclamation auprès des arbitres après le match nul contre Hull.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "hull-city-nottingham-forest-avant-match",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "McBurnie"
+     ],
+     "resume": "Actualités de l'équipe et compositions probables pour Hull City contre Nottingham Forest.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "crystal-palace-hull-city-resultat",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Hull surprend Palace dans un match à rebondissements comportant cinq buts.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "crystal-palace-hull-city-avant-match",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Compositions confirmées et actualités de l'équipe pour Crystal Palace contre Hull City.",
+     "ton": "neutre"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -531,9 +584,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -561,9 +614,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 35
+     "value": 43
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1360,32 +1413,28 @@
  "key": "fd-560678",
  "kickoff": "2026-12-05T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Hull City AFC a une moyenne de 1.42 point par match cette saison en Premier League et s'est imposé lors de son dernier match à l'extérieur contre Crystal Palace. L'équipe s'appuie notamment sur des joueurs comme Oliver McBurnie et Mohamed Belloumi.",
+  "adversaire_fr": "Hull City affiche une efficacité offensive similaire à celle de son adversaire avec 1.6 but par match sur ses cinq dernières rencontres. L'équipe montre toutefois une solidité défensive légèrement inférieure à celle de Bournemouth.",
   "available": true,
-  "conclusion_fr": "Le modèle statistique estime une probabilité de victoire de Bournemouth à 46.6 %, contre 27.7 % pour Hull City et 25.8 % pour un match nul. Le niveau de confiance est moyen en raison des estimations statistiques et des indicateurs de forme disponibles.",
+  "conclusion_fr": "L'analyse se conclut sur un niveau de confiance moyen. Ce niveau s'explique par les indicateurs favorables de forme pour Bournemouth malgré des notes globales à couverture partielle.",
   "confiance": "moyen",
-  "enjeux_fr": "AFC Bournemouth est 5e avec 21 points et vise la Ligue des champions, se trouvant à 1 point de la 4e place. Hull City AFC est 9e avec 17 points et cherche à se rapprocher des places européennes, à 3 points de la 6e place.",
-  "facts_hash": "70616d7539d8",
-  "generated_at": "2026-12-02T19:33:36Z",
+  "enjeux_fr": "AFC Bournemouth vise une place dans les six premiers pour accéder à l'Europe. Hull City lutte également pour cet objectif européen en se positionnant dans la première partie de tableau.",
+  "facts_hash": "a4ac5b0b3a25",
+  "generated_at": "2026-12-03T19:33:29Z",
   "joueurs_cles": [
    "Marcus Tavernier",
    "Evanilson",
    "Justin Kluivert",
-   "Alex Scott",
    "Oliver McBurnie",
-   "Mohamed Belloumi",
-   "Semi Ajayi",
-   "Nobel Mendy",
-   "Liam Millar"
+   "Mohamed Belloumi"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car elle repose sur des estimations statistiques et des données de forme avec une couverture partielle, malgré des signaux clairs sur la dynamique récente de Bournemouth.",
-  "rapport_de_force_fr": "Bournemouth présente une excellente forme récente avec 5 victoires de suite et un score de forme de 86, s'appuyant sur une dynamique de 6 victoires consécutives. Hull City affiche un score de forme de 56 et une série de 2 victoires de suite. Les estimations statistiques donnent l'avantage à Bournemouth à domicile.",
-  "scenario_fr": "Bournemouth tentera de imposer son rythme offensif pour prolonger sa série victorieuse à domicile. Hull City cherchera à exploiter les opportunités en contre pour ramener un résultat positif."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des estimations statistiques cohérentes mais accompagnées d'une couverture partielle sur certains profils de joueurs.",
+  "rapport_de_force_fr": "Bournemouth présente une meilleure note de forme et de motivation que Hull City. Les estimations statistiques accordent l'avantage à Bournemouth avec une probabilité de victoire estimée à 48.5 % contre 25.2 % pour Hull.",
+  "scenario_fr": "Le modèle statistique anticipe un match fermé avec des scores probables serrés comme 1-0 ou 1-1. Bournemouth cherchera à imposer son rythme à domicile tandis que Hull tentera de contrer."
  },
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T18:15:04Z"
+ "updated_at": "2026-12-03T19:33:29Z"
 }

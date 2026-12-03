@@ -77,8 +77,8 @@
      "Ton des déclarations",
      "Confiance"
     ],
-    "opponent": 90,
-    "team": 92
+    "opponent": 88,
+    "team": 80
    }
   },
   "head_to_head": [],
@@ -93,54 +93,54 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.1,
-   "away_win": 17.5,
+   "away_clean_sheet": 3.9,
+   "away_win": 16.7,
    "base": {
     "away_win": 20.3,
     "draw": 16.1,
     "home_win": 63.5
    },
-   "both_score": 78.0,
+   "both_score": 77.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -26,
-    "goal_shift_pct": -4.8,
-    "motivation_gap": 2
+    "goal_shift_pct": -6.2,
+    "motivation_gap": -8
    },
-   "draw": 15.1,
+   "draw": 14.7,
    "expected_goals": {
-    "away": 1.68,
-    "home": 3.2
+    "away": 1.65,
+    "home": 3.25
    },
-   "home_clean_sheet": 18.7,
-   "home_win": 67.4,
+   "home_clean_sheet": 19.1,
+   "home_win": 68.6,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 3,
-     "probability": 7.0
+     "probability": 7.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 6.6
+     "probability": 6.5
     },
     {
      "away": 2,
      "home": 3,
-     "probability": 5.9
+     "probability": 5.8
     },
     {
      "away": 1,
      "home": 4,
-     "probability": 5.6
+     "probability": 5.7
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 5.5
+     "probability": 5.4
     }
    ],
    "matches_used": {
@@ -148,39 +148,39 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 86.4,
+   "over_2_5": 86.6,
    "score_grid": [
     [
-     0.8,
-     1.3,
-     1.1,
+     0.7,
+     1.2,
+     1.0,
      0.6,
-     0.3
+     0.2
     ],
     [
      2.4,
-     4.1,
-     3.4,
-     1.9,
+     4.0,
+     3.3,
+     1.8,
      0.8
     ],
     [
      3.9,
-     6.6,
-     5.5,
-     3.1,
+     6.5,
+     5.4,
+     3.0,
+     1.2
+    ],
+    [
+     4.3,
+     7.1,
+     5.8,
+     3.2,
      1.3
     ],
     [
-     4.2,
-     7.0,
-     5.9,
-     3.3,
-     1.4
-    ],
-    [
-     3.3,
-     5.6,
+     3.5,
+     5.7,
      4.7,
      2.6,
      1.1
@@ -1288,18 +1288,18 @@
   "team": {
    "events": [
     {
-     "categorie": "vie_du_groupe",
+     "categorie": "discipline",
      "cle": "declaration-maresca-banc-cherki",
      "confirme": true,
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 8,
      "personnes": [
       "Enzo Maresca",
       "Rayan Cherki"
      ],
-     "resume": "Rayan Cherki est encore laissé de côté et Enzo Maresca s'en explique de manière confuse.",
+     "resume": "Rayan Cherki a-t-il été écarté par Maresca contre Arsenal après ses propos contre Naples ?",
      "ton": "negatif"
     },
     {
@@ -1383,13 +1383,38 @@
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 20,
+     "nb_sources": 21,
      "personnes": [
+      "Elliot Anderson",
+      "Enzo Fernandez",
       "Erling Haaland",
-      "Fernández",
       "Maresca"
      ],
      "resume": "Temps forts de la victoire 2-0 de Manchester City contre Leeds.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "enquete-115-charges-vestiaire",
+     "confirme": true,
+     "date": "2026-12-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "L'affaire des 115 charges contre Manchester City inquiète de plus en plus les joueurs.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "renforts-manchester-city",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Manchester City se renforce.",
      "ton": "positif"
     }
    ],
@@ -1637,9 +1662,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1669,7 +1694,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 83
+     "value": 76
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1900,5 +1925,5 @@
  "opponent": "FC Barcelona",
  "opponent_fd_id": 81,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T19:18:15Z"
+ "updated_at": "2026-12-03T19:33:29Z"
 }

@@ -759,18 +759,18 @@
   "team": {
    "events": [
     {
-     "categorie": "vie_du_groupe",
+     "categorie": "discipline",
      "cle": "declaration-maresca-banc-cherki",
      "confirme": true,
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 8,
      "personnes": [
       "Enzo Maresca",
       "Rayan Cherki"
      ],
-     "resume": "Rayan Cherki est encore laissé de côté et Enzo Maresca s'en explique de manière confuse.",
+     "resume": "Rayan Cherki a-t-il été écarté par Maresca contre Arsenal après ses propos contre Naples ?",
      "ton": "negatif"
     },
     {
@@ -854,13 +854,38 @@
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 20,
+     "nb_sources": 21,
      "personnes": [
+      "Elliot Anderson",
+      "Enzo Fernandez",
       "Erling Haaland",
-      "Fernández",
       "Maresca"
      ],
      "resume": "Temps forts de la victoire 2-0 de Manchester City contre Leeds.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "enquete-115-charges-vestiaire",
+     "confirme": true,
+     "date": "2026-12-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "L'affaire des 115 charges contre Manchester City inquiète de plus en plus les joueurs.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "renforts-manchester-city",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Manchester City se renforce.",
      "ton": "positif"
     }
    ],
@@ -1108,9 +1133,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1140,7 +1165,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 61
+     "value": 56
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1372,5 +1397,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T19:18:15Z"
+ "updated_at": "2026-12-03T19:33:29Z"
 }
