@@ -186,17 +186,17 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 27.2,
-   "away_win": 21.0,
-   "both_score": 37.9,
+   "away_clean_sheet": 27.7,
+   "away_win": 21.5,
+   "both_score": 37.8,
    "confidence": "moyen",
-   "draw": 28.8,
+   "draw": 29.1,
    "expected_goals": {
-    "away": 0.73,
-    "home": 1.3
+    "away": 0.74,
+    "home": 1.28
    },
-   "home_clean_sheet": 48.0,
-   "home_win": 50.1,
+   "home_clean_sheet": 47.7,
+   "home_win": 49.4,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -207,22 +207,22 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 13.1
+     "probability": 13.2
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 12.5
+     "probability": 12.6
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 11.1
+     "probability": 10.9
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.6
+     "probability": 9.8
     }
    ],
    "matches_used": {
@@ -230,38 +230,38 @@
     "home": 12
    },
    "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 33.3,
+   "over_2_5": 33.0,
    "score_grid": [
     [
-     13.1,
-     9.6,
-     3.5,
+     13.2,
+     9.8,
+     3.6,
      0.9,
      0.2
     ],
     [
      17.0,
-     12.5,
+     12.6,
      4.6,
      1.1,
      0.2
     ],
     [
-     11.1,
+     10.9,
      8.1,
      3.0,
      0.7,
      0.1
     ],
     [
-     4.8,
+     4.7,
      3.5,
      1.3,
      0.3,
      0.1
     ],
     [
-     1.6,
+     1.5,
      1.1,
      0.4,
      0.1,
@@ -617,7 +617,7 @@
        "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Attaque récente",
-       "raw": "1.0 but par match, moyenne des compétitions 1.38",
+       "raw": "1.0 but par match, moyenne des compétitions 1.4",
        "value": 36,
        "weight": 15
       },
@@ -625,7 +625,7 @@
        "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Défense récente",
-       "raw": "1.0 but encaissé par match, moyenne 1.38",
+       "raw": "1.0 but encaissé par match, moyenne 1.4",
        "value": 64,
        "weight": 15
       },
@@ -875,6 +875,68 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "composition-tottenham-fulham-decembre",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 13,
+     "personnes": [
+      "Roberto De Zerbi"
+     ],
+     "resume": "Fulham - Tottenham : 2-1 en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-tottenham-fulham-decembre",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Maddison"
+     ],
+     "resume": "Tottenham - Fulham, Premier League, match en direct le 03/12/2026.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "decisions-equipe-sunderland-williams-barnett-bentancur-maddison",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Bentancur",
+      "De Zerbi",
+      "Dejan Kulusevski",
+      "James Maddison",
+      "Lucas Bergvall",
+      "Williams-Barnett"
+     ],
+     "resume": "Tottenham vs Fulham team news: 2 big midfield decisions",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "de-zerbi-ecarte-depart-kulusevski",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 16,
+     "personnes": [
+      "Dejan Kulusevski",
+      "Roberto De Zerbi"
+     ],
+     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
+     "ton": "positif"
+    },
+    {
      "categorie": "blessure",
      "cle": "blessure-maddison-mudryk",
      "confirme": false,
@@ -906,21 +968,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "declaration",
-     "cle": "de-zerbi-ecarte-depart-kulusevski",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 14,
-     "personnes": [
-      "Dejan Kulusevski",
-      "Roberto De Zerbi"
-     ],
-     "resume": "De Zerbi écarte le départ de Kulusevski de Tottenham en janvier.",
-     "ton": "positif"
-    },
-    {
      "categorie": "avant_match",
      "cle": "de-zerbi-priorite-fulham-puis-arsenal",
      "confirme": true,
@@ -941,7 +988,7 @@
      "date": "2026-12-02",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 57,
+     "nb_sources": 58,
      "personnes": [
       "Mauricio Pochettino",
       "Richarlison",
@@ -997,20 +1044,6 @@
      ],
      "resume": "Tottenham s'impose à Sunderland grâce à James Maddison.",
      "ton": "positif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "composition-tottenham-fulham-decembre",
-     "confirme": true,
-     "date": "2026-12-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 12,
-     "personnes": [
-      "Roberto De Zerbi"
-     ],
-     "resume": "Fulham - Tottenham : 2-1 en Premier League.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1071,20 +1104,6 @@
      ],
      "resume": "Tottenham bat Arsenal pour un transfert passionnant avec une signature confirmée.",
      "ton": "positif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-tottenham-fulham-decembre",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [
-      "Maddison"
-     ],
-     "resume": "Tottenham Hotspur - Fulham.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1213,22 +1232,6 @@
      "nb_sources": 2,
      "personnes": [],
      "resume": "Composition officielle des équipes pour le match Sunderland contre Tottenham.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "decisions-equipe-sunderland-williams-barnett-bentancur-maddison",
-     "confirme": false,
-     "date": "2026-11-29",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Bentancur",
-      "Maddison",
-      "Williams-Barnett"
-     ],
-     "resume": "Équipe prédite de Tottenham contre Sunderland - Décisions prises pour Williams-Barnett, Bentancur et Maddison.",
      "ton": "neutre"
     },
     {
@@ -1392,15 +1395,15 @@
        "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Attaque récente",
-       "raw": "1.6 but par match, moyenne des compétitions 1.38",
-       "value": 58,
+       "raw": "1.6 but par match, moyenne des compétitions 1.4",
+       "value": 57,
        "weight": 15
       },
       {
        "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Défense récente",
-       "raw": "0.2 but encaissé par match, moyenne 1.38",
+       "raw": "0.2 but encaissé par match, moyenne 1.4",
        "value": 93,
        "weight": 15
       },
@@ -1440,7 +1443,7 @@
        "definition": "ton des déclarations publiques confirmées sur 14 jours, jugé par IA sur les titres ; 50 = neutre",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) confirmée(s), il en faut 3",
+       "raw": "2 déclaration(s) confirmée(s), il en faut 3",
        "value": null,
        "weight": 25
       },
@@ -1673,5 +1676,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T00:07:48Z"
+ "updated_at": "2026-12-03T09:07:27Z"
 }
