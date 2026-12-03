@@ -139,11 +139,11 @@ def collect_football_data(teams):
         live = bool(old) and any(iso(NOW - timedelta(hours=3, minutes=30)) <= m["utc_date"] <= iso(NOW + timedelta(minutes=20))
                                  for m in old["matches"])
         comp = old
-        if not old or old.get("fetched_at", "") < stale or live:
+        if not old or old.get("fetched_at", "") < stale or live or old.get("v") != 2:
             try:
                 j = fd_get(f"/competitions/{code}/matches?season={season}")
                 comp = {
-                    "source": "football-data.org", "competition": code, "fetched_at": iso(NOW),
+                    "source": "football-data.org", "competition": code, "fetched_at": iso(NOW), "v": 2,
                     "name": (j.get("competition") or {}).get("name") or (old or {}).get("name") or code,
                     "matches": [{
                         "id": m["id"], "utc_date": m["utcDate"], "status": m["status"], "stage": m.get("stage"),
@@ -151,6 +151,8 @@ def collect_football_data(teams):
                         "home_id": m["homeTeam"]["id"], "home": m["homeTeam"]["name"],
                         "away_id": m["awayTeam"]["id"], "away": m["awayTeam"]["name"],
                         "home_goals": m["score"]["fullTime"]["home"], "away_goals": m["score"]["fullTime"]["away"],
+                        "ht_home": (m["score"].get("halfTime") or {}).get("home"),
+                        "ht_away": (m["score"].get("halfTime") or {}).get("away"),
                     } for m in j.get("matches", []) if m["homeTeam"].get("id") and m["awayTeam"].get("id")]}
                 write(path, comp)
             except RuntimeError as e:

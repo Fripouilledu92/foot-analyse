@@ -24,6 +24,7 @@ import fallback
 import lineups
 import news
 import scores
+import season as sim_season
 
 FREEZE = timedelta(minutes=30)
 HORIZON = timedelta(days=14)
@@ -160,14 +161,67 @@ def ranks(standings, comps):
     return None
 
 
-def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None, af_id=None):
+CTX = {"sims": {}, "base": None}  # simulations de fin de saison et repères, calculés une fois par passage
+
+
+def stake_for(team_id, m):
+    """Enjeu réel du match pour une équipe : (valeur, explication), ou None si non calculable."""
+    if m.get("code"):
+        try:
+            mid = int(m["key"][3:])
+        except ValueError:
+            return None
+        v, raw, _ = sim_season.stake(CTX["sims"].get(m["code"]), team_id, mid, m["round"] if is_knockout(m) else None)
+        return (v, raw) if v is not None else None
+    r = (m.get("round") or "").lower()
+    for word, key in (("semi", "SEMI_FINALS"), ("quarter", "QUARTER_FINALS"), ("16", "LAST_16"), ("32", "LAST_32"), ("final", "FINAL")):
+        if word in r:
+            return sim_season.KNOCKOUT[key], f"match à élimination directe ({m['round']}) : une défaite met fin au parcours"
+    return None
+
+
+def priority_for(m, todo, stakes):
+    """Ce match passe-t-il après un autre, plus important, dans les 4 jours ?"""
+    mine = stakes.get(m["key"])
+    if not mine:
+        return None
+    near = [(stakes[o["key"]][0], o) for o in todo if o["key"] != m["key"] and stakes.get(o["key"])
+            and abs(c.parse(o["kickoff"]) - c.parse(m["kickoff"])) <= timedelta(days=4)]
+    bigger = [x for x in near if x[0] > mine[0]]
+    if not bigger:
+        return 100, "aucun match à plus fort enjeu dans les 4 jours"
+    top = max(bigger, key=lambda x: x[0])
+    return max(30, 100 - (top[0] - mine[0])), f"match à plus fort enjeu tout proche : {top[1]['opponent']} ({top[1]['competition']})"
+
+
+def team_play(tdir, af_id):
+    """Note collective sur les 16 critères : moyenne des joueurs, pondérée par le temps de jeu, 5 derniers matchs notés."""
+    season = c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1
+    matches = [m for m in c.read(tdir / "ratings.json", {}).get("matches", []) if m["season"] == season][-5:]
+    num = den = 0
+    for m in matches:
+        for p in m["players"]:
+            if p["overall"].get("value") is not None:
+                num += p["overall"]["value"] * p["minutes"]
+                den += p["minutes"]
+    return {"value": num / den, "matches": len(matches)} if den else None
+
+
+def recent_count(results, days=14):
+    limit = c.iso(c.NOW - timedelta(days=days))
+    return sum(1 for r in results if r["date"] >= limit)
+
+
+def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None, af_id=None,
+            stake=None, priority=None, play=None):
     """Forme globale, motivation pour ce match et statistiques de victoire d'une équipe."""
     rest = scores.rest_days(team_id, comps, kickoff)
     envie = scores.desire(players)
     if envie is None:  # équipe non suivie : on utilise ses matchs de la saison présents en base, s'il y en a
         envie = ratings.team_desire(af_id)
-    return {"form_score": scores.form_score(results, scores.league_average(comps), players),
-            "motivation": scores.motivation(results, stand, knockout, events, rest, envie),
+    return {"form_score": scores.form_score(results, scores.league_average(comps), players, play, CTX["base"],
+                                            recent_count(results)),
+            "motivation": scores.motivation(results, stand, knockout, events, rest, envie, stake, priority),
             "win_stats": scores.win_stats(results, ranks(standings, comps)),
             "rest_days": rest}
 
@@ -255,7 +309,8 @@ def coach_motivation(events_all, coach):
             "declarations": len(said), "positives": pos, "negatives": neg}
 
 
-def diagnose(team, tdir, comps, standings, results, next_match=None):
+def diagnose(team, tdir, comps, standings, results, next_match=None, extra=None):
+    extra = extra or {}
     limit = c.iso(c.NOW - EVENT_WINDOW)
     events_all = [e for e in c.read(tdir / "events.json", {"events": []})["events"] if e["last_date"] >= limit]
     strong = [e for e in events_all if e["impact"] in ("fort", "moyen")]
@@ -274,11 +329,16 @@ def diagnose(team, tdir, comps, standings, results, next_match=None):
         nxt = {"opponent": next_match["opponent"], "kickoff": next_match["kickoff"],
                "competition": next_match["competition"], "home": next_match["home"],
                **scores.motivation(results, stand, is_knockout(next_match), events_all,
-                                   scores.rest_days(team["fd_id"], comps, next_match["kickoff"]), scores.desire(players))}
+                                   scores.rest_days(team["fd_id"], comps, next_match["kickoff"]), scores.desire(players),
+                                   extra.get("stake"), extra.get("priority"))}
     facts = {
         "team": team["name"],
         "breaking": lineups.breaking([e for e in events_all if e["impact"] == "fort"], None, None, None, team["name"], ""),
-        "form_score": scores.form_score(results, scores.league_average(comps), players),
+        "form_score": scores.form_score(results, scores.league_average(comps), players, extra.get("play"),
+                                        CTX["base"], recent_count(results)),
+        "season_outlook": {code: {"competition": comps[code].get("name", code),
+                                  "goals": sim_season.outlook(CTX["sims"].get(code), team["fd_id"])}
+                           for code in comps if sim_season.outlook(CTX["sims"].get(code), team["fd_id"])},
         "motivation_next": nxt,
         "win_stats": scores.win_stats(results, ranks(standings, comps)),
         "standings": {code: standing(code, team["fd_id"], standings) for code in comps},
@@ -359,7 +419,8 @@ def find_domestic(name, standings, own_code):
     return None
 
 
-def preview(team, tdir, m, comps, standings, results, first, players=None):
+def preview(team, tdir, m, comps, standings, results, first, players=None, extra=None):
+    extra = extra or {}
     path = tdir / "upcoming" / f"{m['key']}.json"
     old = c.read(path, None)
     kickoff = c.parse(m["kickoff"])
@@ -442,10 +503,11 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
     opp_af = next(((fx["away"] if fx["home"]["id"] == team.get("af_id") else fx["home"])["id"]
                    for fx in c.read(tdir / "af_fixtures.json", {}).values() if fx["utc_date"][:10] == m["kickoff"][:10]), None)
     team_prof = profile(team["fd_id"], results, comps, standings, team_stand, knockout,
-                        recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players)
+                        recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players,
+                        stake=extra.get("stake"), priority=extra.get("priority"), play=extra.get("play"))
     opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
                        recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
-                       m["kickoff"], af_id=opp_af) if opp_id else None
+                       m["kickoff"], af_id=opp_af, stake=stake_for(opp_id, m)) if opp_id else None
     alerts = lineups.breaking(recent_events(tdir, ("fort",)),
                               recent_events(opp_dir, ("fort",)) if (opp_dir / "events.json").exists() else None,
                               team_lu, opp_lu, team["name"], m["opponent"])
@@ -454,7 +516,8 @@ def preview(team, tdir, m, comps, standings, results, first, players=None):
         opp_prof = {"form_score": {"value": None, "components": [],
                                    "reason": "la source de secours ne donne pas la date des matchs : forme récente non calculable"},
                     "motivation": scores.motivation([], None, knockout, recent_events(opp_dir, ("fort", "moyen", "faible"))
-                                                    if (opp_dir / "events.json").exists() else None, None),
+                                                    if (opp_dir / "events.json").exists() else None, None,
+                                                    stake=stake_for(None, m)),
                     "win_stats": fb["win_stats"], "rest_days": None}
     fair = {"form": scores.comparable((team_prof or {}).get("form_score"), (opp_prof or {}).get("form_score"), "moyen"),
             "motivation": scores.comparable((team_prof or {}).get("motivation"), (opp_prof or {}).get("motivation"))}
@@ -560,6 +623,12 @@ def main():
         sys.exit(f"Liste d'équipes introuvable ou vide : {c.TEAMS_FILE}")
     comps = {f.stem: c.read(f, {"matches": []}) for f in sorted((c.DATA / "_matches").glob("*.json"))}
     standings = {f.stem: c.read(f, {"tables": []}) for f in sorted((c.DATA / "_standings").glob("*.json"))}
+    CTX["base"] = scores.baselines(comps)
+    for code, comp in comps.items():  # simulation de fin de saison, recalculée seulement après un match terminé
+        try:
+            CTX["sims"][code] = sim_season.load(code, comp)
+        except Exception as e:
+            print(f"simulation {code} indisponible ({type(e).__name__} {e})")
     for team in teams:
         if not team.get("fd_id"):
             continue
@@ -569,14 +638,18 @@ def main():
         results = scores.team_results(team["fd_id"], own)
         todo = upcoming_matches(team, tdir)
         coming = [m for m in todo if c.parse(m["kickoff"]) > c.NOW]
-        diagnose(team, tdir, own, standings, results, coming[0] if coming else None)
+        stakes = {m["key"]: stake_for(team["fd_id"], m) for m in todo}
+        play = team_play(tdir, team.get("af_id"))
+        extras = {m["key"]: {"stake": stakes[m["key"]], "priority": priority_for(m, todo, stakes), "play": play} for m in todo}
+        diagnose(team, tdir, own, standings, results, coming[0] if coming else None,
+                 extras[coming[0]["key"]] if coming else {"play": play})
         season = str(c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1)
         players = c.read(tdir / "ratings.json", {}).get("players_by_season", {}).get(season, [])
         first = True
         for m in todo:
             before = c.NOW < c.parse(m["kickoff"]) - FREEZE
             soon = c.parse(m["kickoff"]) - c.NOW <= timedelta(hours=48)  # presse de l'adversaire : seulement à l'approche du match
-            preview(team, tdir, m, own, standings, results, first and before and soon, players)
+            preview(team, tdir, m, own, standings, results, first and before and soon, players, extras[m["key"]])
             first = first and not before
         verdicts(team, tdir)
         print(f"{team['slug']} : diagnostic à jour, {len(todo)} match(s) à venir")

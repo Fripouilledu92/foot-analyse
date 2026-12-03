@@ -265,8 +265,9 @@ function renderDiagnostic(d) {
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
   ${changesCard(d, i++)}
-  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Résultats, attaque, défense, dynamique et forme des joueurs, réunis en une note.", prev: yday?.form ?? null, prevParts: yday?.form_parts ?? null, trend: days.map((x) => ({ label: day(x.date), value: x.form ?? null, tip: `${day(x.date)} : forme ${x.form ?? "N/A"}` })) })}</section>
-  <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu, ton des déclarations, série en cours et fraîcheur. On mesure ce qui rend la motivation probable, pas la motivation elle-même.", prev: yday?.motivation ?? null }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
+  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Cinq volets réunis en une note : résultats, efficacité, jeu sur les 16 critères, mental et physique.", prev: yday?.form ?? null, prevParts: yday?.form_parts ?? null, trend: days.map((x) => ({ label: day(x.date), value: x.form ?? null, tip: `${day(x.date)} : forme ${x.form ?? "N/A"}` })) })}</section>
+  <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu réel du match, place dans le calendrier, déclarations, confiance, fraîcheur et envie sur le terrain. On mesure ce qui rend la motivation probable, pas la motivation elle-même.", prev: yday?.motivation ?? null }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
+  ${outlookCard(f.season_outlook, i++)}
   <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
   <section class="card c4" style="--i:${i++}"><div class="eyebrow">5 derniers matchs ${pill("fait", "Fait")}</div>
     <div class="big">${na(f.form_last5?.points)}<small>pts sur 15</small></div>
@@ -523,6 +524,17 @@ function changesCard(d, i) {
     ${group("match", "Pour les matchs à venir")}${group("forme", "Pour la forme générale")}${group("info", "Informations")}
     ${older.length ? `<details class="more"><summary>Voir les changements précédents</summary>${older.map((o) => `<h3>${dateTime(o.at)}</h3>${o.items.map(row).join("")}`).join("")}</details>` : ""}
     <p class="fine">${esc(d.changes.note || "")}</p></section>`;
+}
+
+// ---------- objectifs de fin de saison ----------
+function outlookCard(o, i) {
+  const comps = Object.values(o || {}).filter((x) => x.goals && x.goals.length);
+  if (!comps.length) return "";
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Objectifs de fin de saison ${pill("", "Estimation")}</div>
+    <h2>Ce que l'équipe joue vraiment</h2><p class="sub">Chances d'atteindre chaque objectif, d'après 2 500 simulations des matchs restants. C'est ce calcul qui fixe l'enjeu de chaque match.</p>
+    <div class="duo" style="margin-top:14px">${comps.map((x) => `<div><h3 style="margin-top:0">${esc(x.competition)}</h3>${hbars(x.goals.map((g) => ({ label: g.label, value: fr(g.probability, 0) + " %", tip: `${g.label} : ${fr(g.probability)} % des simulations`,
+      parts: [{ value: g.probability, color: g.probability >= 66 ? "var(--green)" : g.probability >= 33 ? "var(--blue)" : "var(--gray)" }] })), { max: 100 })}</div>`).join("")}</div>
+    <p class="fine">Modèle fondé sur les buts marqués et encaissés. Il ignore les blessures, le mercato et les règles de départage détaillées.</p></section>`;
 }
 
 // ---------- notes de synthèse : forme, motivation, victoires ----------

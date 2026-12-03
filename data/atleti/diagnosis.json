@@ -2085,56 +2085,96 @@
     {
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
-     "label": "Résultats récents",
+     "label": "Résultats · 5 derniers matchs",
      "raw": "9 pts sur 15 possibles",
      "value": 60,
-     "weight": 30
+     "weight": 22
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
-     "label": "Résultats de la saison",
+     "label": "Résultats · saison (historique)",
      "raw": "2.05 pt par match sur 20 matchs",
      "value": 68,
-     "weight": 15
-    },
-    {
-     "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
-     "key": "attack",
-     "label": "Attaque récente",
-     "raw": "2.0 but par match, moyenne des compétitions 1.63",
-     "value": 61,
-     "weight": 15
-    },
-    {
-     "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
-     "key": "defense",
-     "label": "Défense récente",
-     "raw": "1.2 but encaissé par match, moyenne 1.63",
-     "value": 63,
-     "weight": 15
+     "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
      "key": "trend",
-     "label": "Dynamique",
+     "label": "Résultats · dynamique",
      "raw": "1.8 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
      "value": 45,
-     "weight": 10
+     "weight": 8
     },
     {
-     "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
-     "key": "players",
-     "label": "Forme des joueurs",
-     "raw": "moyenne de 12 joueurs notés",
+     "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": "2.0 but par match, moyenne des compétitions 1.63",
+     "value": 61,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": "1.2 but encaissé par match, moyenne 1.63",
+     "value": 63,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": "moyenne des joueurs sur 1 match(s) noté(s) cette saison",
      "value": 52,
-     "weight": 15
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+     "value": 59,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": "3.0 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
+     "value": 62,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": "1.5 pt par match au match suivant une défaite (4 fois)",
+     "value": 50,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": "0.35 but d'écart par match en seconde période",
+     "value": 60,
+     "weight": 6
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
+     "weight": 5
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 100,
    "kind": "estimation",
-   "value": 59
+   "value": 58
   },
   "internal_issues": [
    {
@@ -2187,12 +2227,20 @@
    "competition": "Primera Division",
    "components": [
     {
-     "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
-     "label": "Enjeu du match",
-     "raw": "7 pt d'écart avec la ligne la plus proche : 4e (dernière place en Ligue des champions)",
-     "value": 30,
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Titre ; 1 % de chances en cas de victoire, 0 % en cas de défaite, soit 1 points d'écart",
+     "value": 12,
      "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "match à plus fort enjeu tout proche : PSV (UEFA Champions League)",
+     "value": 30,
+     "weight": 10
     },
     {
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
@@ -2203,12 +2251,12 @@
      "weight": 25
     },
     {
-     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
      "raw": "1 défaite(s) de suite",
-     "value": 38,
-     "weight": 15
+     "value": 42,
+     "weight": 12
     },
     {
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
@@ -2216,15 +2264,15 @@
      "label": "Fraîcheur",
      "raw": "4.0 jours depuis le match précédent connu",
      "value": 65,
-     "weight": 15
+     "weight": 10
     },
     {
-     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
      "key": "desire",
      "label": "Envie montrée sur le terrain",
-     "raw": "moyenne du critère 6 des joueurs notés",
+     "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
      "value": 54,
-     "weight": 10
+     "weight": 13
     }
    ],
    "confidence": "faible",
@@ -2233,7 +2281,7 @@
    "kickoff": "2026-12-06T20:00:00Z",
    "kind": "estimation",
    "opponent": "Real Betis Balompié",
-   "value": 45
+   "value": 38
   },
   "players_in_form": [
    {
@@ -2382,6 +2430,48 @@
     "player": "Ademola Lookman"
    }
   ],
+  "season_outlook": {
+   "CL": {
+    "competition": "UEFA Champions League",
+    "goals": [
+     {
+      "key": "top8",
+      "label": "Qualification directe (8 premiers)",
+      "probability": 7.5
+     },
+     {
+      "key": "top24",
+      "label": "Barrages (24 premiers)",
+      "probability": 87.7
+     }
+    ]
+   },
+   "PD": {
+    "competition": "Primera Division",
+    "goals": [
+     {
+      "key": "title",
+      "label": "Titre",
+      "probability": 0.5
+     },
+     {
+      "key": "top4",
+      "label": "Ligue des champions (4 premiers)",
+      "probability": 99.4
+     },
+     {
+      "key": "top6",
+      "label": "Europe (6 premiers)",
+      "probability": 99.9
+     },
+     {
+      "key": "safe",
+      "label": "Maintien",
+      "probability": 100.0
+     }
+    ]
+   }
+  },
   "season_record": {
    "goals_against": 19,
    "goals_for": 36,
@@ -2596,5 +2686,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Atlético de Madrid",
- "updated_at": "2026-12-03T16:43:59Z"
+ "updated_at": "2026-12-03T16:49:20Z"
 }

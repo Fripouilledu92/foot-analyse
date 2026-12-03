@@ -141,31 +141,37 @@
    "form": {
     "confidence": "moyen",
     "left_out": [
-     "Forme des joueurs"
+     "Jeu · 16 critères collectifs"
     ],
     "on": [
-     "Résultats récents",
-     "Résultats de la saison",
-     "Attaque récente",
-     "Défense récente",
-     "Dynamique"
+     "Résultats · 5 derniers matchs",
+     "Résultats · saison (historique)",
+     "Résultats · dynamique",
+     "Efficacité · attaque",
+     "Efficacité · défense",
+     "Mental · réaction quand l'équipe est menée",
+     "Mental · solidité quand l'équipe mène",
+     "Mental · rebond après une défaite",
+     "Physique · fin de match",
+     "Physique · charge de matchs"
     ],
-    "opponent": 46,
-    "team": 48
+    "opponent": 45,
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
     "left_out": [
+     "Priorité dans le calendrier",
      "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
-     "Enjeu du match",
+     "Enjeu réel du match",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 51,
-    "team": 72
+    "opponent": 34,
+    "team": 50
    }
   },
   "head_to_head": [],
@@ -382,66 +388,114 @@
       {
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
-       "label": "Résultats récents",
+       "label": "Résultats · 5 derniers matchs",
        "raw": "7 pts sur 15 possibles",
        "value": 47,
-       "weight": 30
+       "weight": 22
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
-       "label": "Résultats de la saison",
+       "label": "Résultats · saison (historique)",
        "raw": "1.0 pt par match sur 13 matchs",
        "value": 33,
-       "weight": 15
-      },
-      {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
-       "key": "attack",
-       "label": "Attaque récente",
-       "raw": "1.4 but par match, moyenne des compétitions 1.38",
-       "value": 51,
-       "weight": 15
-      },
-      {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
-       "key": "defense",
-       "label": "Défense récente",
-       "raw": "1.6 but encaissé par match, moyenne 1.38",
-       "value": 42,
-       "weight": 15
+       "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
        "key": "trend",
-       "label": "Dynamique",
+       "label": "Résultats · dynamique",
        "raw": "1.4 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
        "value": 65,
-       "weight": 10
+       "weight": 8
       },
       {
-       "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
-       "key": "players",
-       "label": "Forme des joueurs",
+       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "1.4 but par match, moyenne des compétitions 1.38",
+       "value": 51,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "1.6 but encaissé par match, moyenne 1.38",
+       "value": 42,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
        "raw": null,
        "value": null,
-       "weight": 15
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "value": 0,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "value": 48,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": "1.33 pt par match au match suivant une défaite (6 fois)",
+       "value": 44,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": "-0.38 but d'écart par match en seconde période",
+       "value": 38,
+       "weight": 6
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
+       "weight": 5
       }
      ],
-     "confidence": "moyen",
-     "coverage_pct": 85,
+     "confidence": "faible",
+     "coverage_pct": 82,
      "kind": "estimation",
-     "value": 46
+     "value": 45
     },
     "motivation": {
      "components": [
       {
-       "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
-       "label": "Enjeu du match",
-       "raw": "4 pt d'écart avec la ligne la plus proche : 18e (premier relégable)",
-       "value": 60,
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 89 % en cas de défaite, soit 7 points d'écart",
+       "value": 30,
        "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": null,
+       "value": null,
+       "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
@@ -452,12 +506,12 @@
        "weight": 25
       },
       {
-       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
        "raw": "dernier match nul",
        "value": 50,
-       "weight": 15
+       "weight": 12
       },
       {
        "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
@@ -465,21 +519,21 @@
        "label": "Fraîcheur",
        "raw": "2.9 jours depuis le match précédent connu",
        "value": 30,
-       "weight": 15
+       "weight": 10
       },
       {
-       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
        "key": "desire",
        "label": "Envie montrée sur le terrain",
        "raw": null,
        "value": null,
-       "weight": 10
+       "weight": 13
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 65,
+     "coverage_pct": 54,
      "kind": "estimation",
-     "value": 51
+     "value": 34
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1143,66 +1197,114 @@
       {
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
-       "label": "Résultats récents",
+       "label": "Résultats · 5 derniers matchs",
        "raw": "7 pts sur 15 possibles",
        "value": 47,
-       "weight": 30
+       "weight": 22
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
-       "label": "Résultats de la saison",
+       "label": "Résultats · saison (historique)",
        "raw": "1.77 pt par match sur 13 matchs",
        "value": 59,
-       "weight": 15
-      },
-      {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
-       "key": "attack",
-       "label": "Attaque récente",
-       "raw": "0.6 but par match, moyenne des compétitions 1.38",
-       "value": 22,
-       "weight": 15
-      },
-      {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
-       "key": "defense",
-       "label": "Défense récente",
-       "raw": "0.6 but encaissé par match, moyenne 1.38",
-       "value": 78,
-       "weight": 15
+       "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
        "key": "trend",
-       "label": "Dynamique",
+       "label": "Résultats · dynamique",
        "raw": "1.4 pt par match sur les 5 derniers, 2.4 sur les 5 d'avant",
        "value": 25,
-       "weight": 10
+       "weight": 8
       },
       {
-       "definition": "moyenne des notes de forme individuelles (16 critères) ; N/A tant que moins de 8 joueurs sont notés cette saison",
-       "key": "players",
-       "label": "Forme des joueurs",
-       "raw": "moyenne de 12 joueurs notés",
+       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "0.6 but par match, moyenne des compétitions 1.38",
+       "value": 22,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "0.6 but encaissé par match, moyenne 1.38",
+       "value": 78,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
+       "raw": "moyenne des joueurs sur 1 match(s) noté(s) cette saison",
        "value": 56,
-       "weight": 15
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "value": 30,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "value": 62,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": "1.25 pt par match au match suivant une défaite (4 fois)",
+       "value": 42,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": "0.69 but d'écart par match en seconde période",
+       "value": 71,
+       "weight": 6
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
+       "weight": 5
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 49
+     "value": 51
     },
     "motivation": {
      "components": [
       {
-       "definition": "proximité d'une ligne importante du classement (titre, Europe, relégation) ; 100 en élimination directe",
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
-       "label": "Enjeu du match",
-       "raw": "0 pt d'écart avec la ligne la plus proche : 4e (dernière place en Ligue des champions)",
-       "value": 100,
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Titre ; 35 % de chances en cas de victoire, 20 % en cas de défaite, soit 15 points d'écart",
+       "value": 56,
        "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
+       "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
@@ -1213,12 +1315,12 @@
        "weight": 25
       },
       {
-       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite de suite retire ; 50 = neutre",
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
        "raw": "dernier match nul",
        "value": 50,
-       "weight": 15
+       "weight": 12
       },
       {
        "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
@@ -1226,21 +1328,21 @@
        "label": "Fraîcheur",
        "raw": "2.9 jours depuis le match précédent connu",
        "value": 30,
-       "weight": 15
+       "weight": 10
       },
       {
-       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant que la saison en cours n'est pas notée",
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
        "key": "desire",
        "label": "Envie montrée sur le terrain",
-       "raw": "moyenne du critère 6 des joueurs notés",
+       "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
        "value": 79,
-       "weight": 10
+       "weight": 13
       }
      ],
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 71
+     "value": 62
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1476,5 +1578,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:43:59Z"
+ "updated_at": "2026-12-03T16:49:20Z"
 }
