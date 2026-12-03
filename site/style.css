@@ -313,3 +313,10 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .fx .who b.sc { flex: none; }
 
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+
+.dl { display: inline-block; margin-left: 5px; font-size: 0.66rem; font-weight: 700; font-variant-numeric: tabular-nums; vertical-align: 1px; white-space: nowrap; }
+.dl.up { color: var(--green); } .dl.down { color: var(--red); } .dl.flat { color: var(--text3); }
+.tape .b { grid-template-columns: minmax(3em, auto) 1fr 1fr minmax(3em, auto); }
+.tape .h.seg i { border-radius: 0; } .tape .h.left.seg { flex-direction: row-reverse; justify-content: flex-start; }
+.tape .h.left.seg i:first-child { border-radius: 0 99px 99px 0; } .tape .h.right.seg i:first-child { border-radius: 99px 0 0 99px; }
+.tape .h.left.seg i, .tape .h.right.seg i { background: var(--blue); } .tape .h.right.seg i { background: var(--orange); }

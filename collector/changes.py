@@ -14,6 +14,7 @@ import sys
 
 import collect as c
 
+METHOD = 2         # version des formules de forme et de motivation : on ne compare que des notes calculées pareil
 KEEP = 30          # nombre de séries de changements conservées
 MIN_PROB = 0.5     # variation de probabilité (en points) à partir de laquelle on la signale
 
@@ -40,6 +41,41 @@ def snapshot(tdir):
         snap["matches"][p["key"]] = [p["opponent"], win]
         snap["breaking"] += [f"{b['title']} ({b['team']})" for b in p["facts"].get("breaking", []) if b.get("confirmed")]
     return snap
+
+
+def match_numbers(p):
+    """Les chiffres d'un match à venir qu'on veut pouvoir comparer d'un jour sur l'autre."""
+    f = p.get("facts") or {}
+    m, t, o = f.get("model") or {}, (f.get("team") or {}), (f.get("opponent") or {})
+    tp, op, cmp_ = t.get("profile") or {}, o.get("profile") or {}, f.get("comparable") or {}
+    g = lambda d, *ks: (lambda x: x)(__import__("functools").reduce(lambda a, k: (a or {}).get(k) if isinstance(a, dict) else None, ks, d))
+    return {
+        "probs": [m["home_win"] if p["home"] else m["away_win"], m["draw"], m["away_win"] if p["home"] else m["home_win"]] if m.get("available") else None,
+        "form": [g(tp, "form_score", "value"), g(op, "form_score", "value")],
+        "motivation": [g(tp, "motivation", "value"), g(op, "motivation", "value")],
+        "cmp_form": [g(cmp_, "form", "team"), g(cmp_, "form", "opponent")],
+        "cmp_motivation": [g(cmp_, "motivation", "team"), g(cmp_, "motivation", "opponent")],
+        "win_pct": [g(tp, "win_stats", "overall", "win_pct"), g(op, "win_stats", "overall", "win_pct")],
+        "ppg": [g(tp, "win_stats", "overall", "points_per_game"), g(op, "win_stats", "overall", "points_per_game")],
+        "gf": [g(tp, "win_stats", "overall", "goals_for_per_game"), g(op, "win_stats", "overall", "goals_for_per_game")],
+        "ga": [g(tp, "win_stats", "overall", "goals_against_per_game"), g(op, "win_stats", "overall", "goals_against_per_game")],
+        "last5": [g(t, "form_last5", "points"), g(o, "form_last5", "points")],
+    }
+
+
+def day_row(tdir, new):
+    facts = (c.read(tdir / "diagnosis.json", {}) or {}).get("facts") or {}
+    motiv = facts.get("motivation_next") or {}
+    matches = {}
+    for f in sorted((tdir / "upcoming").glob("*.json")):
+        p = c.read(f, {})
+        if p.get("facts") and not p.get("frozen"):
+            matches[p["key"]] = match_numbers(p)
+    return {"method": METHOD, "date": c.NOW.strftime("%Y-%m-%d"), "form": new["form"], "motivation": new["motivation"],
+            "form_parts": {k: v[1] for k, v in new["form_parts"].items()},
+            "motivation_parts": {p["key"]: p["value"] for p in motiv.get("components", [])},
+            "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
+            "matches": matches}
 
 
 def item(scope, label, before, after, favorable, unit=""):
@@ -103,8 +139,7 @@ def main():
         # Une ligne par jour (heure UTC) : la dernière valeur connue ce jour-là. Sert à comparer avec la veille.
         hist = c.read(tdir / "history.json", {"days": []})
         today = c.NOW.strftime("%Y-%m-%d")
-        row = {"date": today, "form": new["form"], "motivation": new["motivation"],
-               "form_parts": {k: v[1] for k, v in new["form_parts"].items()}}
+        row = day_row(tdir, new)
         hist["days"] = ([d for d in hist["days"] if d["date"] != today] + [row])[-90:]
         c.write(tdir / "history.json", hist)
         c.write(tdir / "snapshot.json", new)

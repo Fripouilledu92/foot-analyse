@@ -1,6 +1,7 @@
 {
  "competition": "Serie A",
  "facts": {
+  "absences": null,
   "breaking": [],
   "common_opponents": {
    "count": 9,
@@ -143,7 +144,9 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
-     "Mental · rebond après une défaite"
+     "Mental · rebond après une défaite",
+     "Physique · joueurs disponibles",
+     "Physique · charge réelle des titulaires"
     ],
     "on": [
      "Résultats · 5 derniers matchs",
@@ -155,7 +158,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 78,
+    "opponent": 76,
     "team": 66
    },
    "motivation": {
@@ -391,7 +394,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "13 pts sur 15 possibles",
        "value": 87,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -466,18 +469,34 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "2 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 62,
      "kind": "estimation",
-     "value": 78
+     "value": 76
     },
     "motivation": {
      "components": [
@@ -1159,7 +1178,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "10 pts sur 15 possibles",
        "value": 67,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1234,16 +1253,32 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 77,
+     "coverage_pct": 67,
      "kind": "estimation",
      "value": 68
     },
@@ -1569,5 +1604,5 @@
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:49:20Z"
+ "updated_at": "2026-12-03T17:10:14Z"
 }

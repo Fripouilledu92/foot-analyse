@@ -119,3 +119,73 @@ def breaking(team_events, opp_events, team_lu, opp_lu, team_name, opp_name):
                         "sources": [{k: s.get(k) for k in ("media", "reliability", "link")} for s in e["sources"][:3]]})
     out.sort(key=lambda b: (not b["confirmed"], b["level"] != "fort", b["time"] or ""), reverse=False)
     return out
+
+
+# ---------- absents officiels (blessés, suspendus) et charge de minutes ----------
+
+def pkey(name):
+    """Clé de rapprochement entre les deux fournisseurs : nom de famille + initiale du prénom."""
+    parts = news.normalize(name).split()
+    return (parts[-1] + "|" + parts[0][0]) if parts else ""
+
+
+def absences(tdir, m, team_af_id, scorers, opp_scorers, team_goals, opp_goals):
+    """Absents annoncés par le fournisseur pour ce match, des deux côtés, avec leur poids offensif.
+
+    Renvoie None si la liste n'est pas encore publiée (elle l'est la veille et le jour du match)."""
+    fixtures = c.read(tdir / "af_fixtures.json", {})
+    fid = m["key"][3:] if m["key"].startswith("af-") else next(
+        (k for k, fx in fixtures.items() if fx["utc_date"][:10] == m["kickoff"][:10]), None)
+    data = c.read(c.DATA / "_injuries" / f"{m['kickoff'][:10]}.json", None)
+    if not fid or not data:
+        return None
+    items = [x for x in data["items"] if str(x["fixture"]) == str(fid)]
+
+    def side(mine, scorers_, goals):
+        weight = {pkey(s["player"]): s for s in (scorers_ or [])}
+        agg = {}
+        for s in scorers_ or []:
+            a = agg.setdefault(pkey(s["player"]), {"goals": 0, "assists": 0})
+            a["goals"] += s.get("goals") or 0
+            a["assists"] += s.get("assists") or 0
+        rows, penalty, share = [], 0.0, 0.0
+        for x in items:
+            if (x["team_id"] == team_af_id) != mine:
+                continue
+            g = agg.get(pkey(x["player"]), {"goals": 0, "assists": 0})
+            out = x["type"] == "Missing Fixture"
+            part = (g["goals"] / goals) if goals else 0
+            # Un absent coûte 5 points, plus jusqu'à 40 selon la part des buts de l'équipe qu'il a marquée. Incertain : moitié.
+            cost = (5 + 40 * part + 2 * min(g["assists"], 5)) * (1 if out else 0.5)
+            penalty += cost
+            if out:
+                share += part
+            rows.append({"player": x["player"], "status": "absent" if out else "incertain", "reason": x["reason"],
+                         "goals": g["goals"], "assists": g["assists"], "key": g["goals"] + g["assists"] >= 3})
+        rows.sort(key=lambda r: (r["status"] != "absent", -(r["goals"] + r["assists"])))
+        return {"list": rows, "absent": sum(r["status"] == "absent" for r in rows),
+                "doubtful": sum(r["status"] == "incertain" for r in rows),
+                "availability": round(max(0, 100 - penalty)), "goal_share_missing_pct": round(100 * share, 1),
+                "factor": round(max(MIN_FACTOR, 1 - 0.5 * share), 3)}
+    return {"source": "api-football.com (liste officielle des absents)", "fetched_at": data["fetched_at"],
+            "team": side(True, scorers, team_goals), "opponent": side(False, opp_scorers, opp_goals)}
+
+
+def minutes_load(tdir, days=10):
+    """Charge réelle : minutes jouées sur les derniers jours par les 11 joueurs les plus utilisés de la saison.
+
+    Calculée sur les matchs de la saison capturés ; None tant qu'il y en a moins de deux."""
+    season = c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1
+    matches = [m for m in c.read(tdir / "ratings.json", {}).get("matches", []) if m["season"] == season]
+    if len(matches) < 2:
+        return None
+    total, recent = {}, {}
+    limit = c.iso(c.NOW - timedelta(days=days))
+    for m in matches:
+        for p in m["players"]:
+            total[p["id"]] = total.get(p["id"], 0) + p["minutes"]
+            if c.iso(c.parse(m["date"])) >= limit:
+                recent[p["id"]] = recent.get(p["id"], 0) + p["minutes"]
+    core = sorted(total, key=lambda k: -total[k])[:11]
+    avg = sum(recent.get(k, 0) for k in core) / len(core)
+    return {"value": round(max(20, min(100, 100 - (avg - 90) / 3))) if avg > 90 else 100, "minutes": round(avg), "days": days}

@@ -151,7 +151,7 @@ def baselines(comps):
     return {"behind": sum(behind) / len(behind) if behind else None, "ahead": sum(ahead) / len(ahead) if ahead else None}
 
 
-def form_score(results, avg_goals, players=None, play=None, base=None, recent_matches=None):
+def form_score(results, avg_goals, players=None, play=None, base=None, recent_matches=None, absent=None, load=None):
     """Note de forme globale, 0 à 100, en cinq volets : résultats, efficacité, jeu, mental, physique.
 
     play : note collective sur les 16 critères (moyenne des joueurs, 5 derniers matchs notés), ou None.
@@ -167,7 +167,7 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
     base = base or {}
     ok = lambda rows, k: len(rows) >= k
     parts = [
-        part("recent", "Résultats · 5 derniers matchs", 22, None if not r5 else 100 * ppg(last) / 3,
+        part("recent", "Résultats · 5 derniers matchs", 18, None if not r5 else 100 * ppg(last) / 3,
              None if not r5 else f"{sum(POINTS[r['result']] for r in last)} pts sur {3 * len(last)} possibles",
              "points pris sur les 5 derniers matchs, rapportés au maximum"),
         part("season", "Résultats · saison (historique)", 10, None if not rs else 100 * rs["points_per_game"] / 3,
@@ -206,7 +206,16 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
              None if not ok(second, 5) else clamp(50 + 30 * sum(second) / len(second)),
              None if not ok(second, 5) else f"{round(sum(second) / len(second), 2)} but d'écart par match en seconde période",
              "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match"),
-        part("load", "Physique · charge de matchs", 5,
+        part("absent", "Physique · joueurs disponibles", 7, None if not absent else absent["availability"],
+             None if not absent else f"{absent['absent']} absent(s) et {absent['doubtful']} incertain(s) annoncés ; "
+                                     f"{absent['goal_share_missing_pct']} % des buts de l'équipe manquants",
+             "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon "
+             "son poids offensif. N/A hors veille et jour de match"),
+        part("minutes", "Physique · charge réelle des titulaires", 4, None if not load else load["value"],
+             None if not load else f"{load['minutes']} minutes jouées en {load['days']} jours par les 11 joueurs les plus utilisés",
+             "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. "
+             "N/A tant que moins de deux matchs de la saison sont notés"),
+        part("load", "Physique · charge de matchs", 2,
              None if recent_matches is None else {0: 100, 1: 100, 2: 100, 3: 80, 4: 60, 5: 40}.get(recent_matches, 25),
              None if recent_matches is None else f"{recent_matches} match(s) joué(s) sur les 14 derniers jours",
              "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées"),

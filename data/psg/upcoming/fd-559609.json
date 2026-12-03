@@ -1,7 +1,86 @@
 {
  "competition": "Ligue 1",
  "facts": {
+  "absences": {
+   "fetched_at": "2026-12-03T17:10:00Z",
+   "opponent": {
+    "absent": 2,
+    "availability": 90,
+    "doubtful": 0,
+    "factor": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "R. Messali",
+      "reason": "Thigh Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "R. Nicolaisen",
+      "reason": "Knee Injury",
+      "status": "absent"
+     }
+    ]
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 3,
+    "availability": 75,
+    "doubtful": 0,
+    "factor": 0.949,
+    "goal_share_missing_pct": 10.2,
+    "list": [
+     {
+      "assists": 3,
+      "goals": 5,
+      "key": true,
+      "player": "D. Doue",
+      "reason": "Knee Injury - ACL",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "K. Kvaratskhelia",
+      "reason": "Knee Injury - ACL",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "A. Longoni",
+      "reason": "Thigh Injury",
+      "status": "absent"
+     }
+    ]
+   }
+  },
   "breaking": [
+   {
+    "confirmed": true,
+    "detail": "D. Doue (5 buts, 3 passes décisives) est annoncé absent : Knee Injury - ACL.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Paris Saint-Germain FC",
+    "time": "2026-12-03T17:10:00Z",
+    "title": "D. Doue forfait"
+   },
    {
     "confirmed": false,
     "detail": "Fabian Ruiz est absent du PSG pour le match à Toulouse en raison d'une gêne à la cuisse.",
@@ -171,7 +250,8 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Mental · rebond après une défaite"
+     "Mental · rebond après une défaite",
+     "Physique · charge réelle des titulaires"
     ],
     "on": [
      "Résultats · 5 derniers matchs",
@@ -182,10 +262,11 @@
      "Mental · réaction quand l'équipe est menée",
      "Mental · solidité quand l'équipe mène",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 57,
-    "team": 78
+    "opponent": 58,
+    "team": 77
    },
    "motivation": {
     "confidence": "faible",
@@ -214,44 +295,54 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 48.6,
+     "draw": 23.3,
+     "home_win": 28.1
+    },
+    "factor_away": 0.949,
+    "factor_home": 1.0,
+    "reason": "liste officielle des absents : buts attendus réduits de la moitié de la part des buts marquée par les joueurs absents ou non titulaires"
+   },
    "available": true,
    "away_clean_sheet": 27.3,
-   "away_win": 48.6,
-   "both_score": 60.3,
-   "confidence": "moyen",
-   "draw": 23.3,
+   "away_win": 46.5,
+   "both_score": 59.2,
+   "confidence": "faible",
+   "draw": 23.9,
    "expected_goals": {
-    "away": 1.77,
+    "away": 1.68,
     "home": 1.3
    },
-   "home_clean_sheet": 17.0,
-   "home_win": 28.1,
+   "home_clean_sheet": 18.6,
+   "home_win": 29.6,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.7
+     "probability": 11.1
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.5
+     "probability": 9.3
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.2
+     "probability": 8.5
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.3
+     "probability": 7.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 6.9
+     "probability": 7.2
     }
    ],
    "matches_used": {
@@ -259,40 +350,40 @@
     "home": 12
    },
    "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 59.2,
+   "over_2_5": 57.2,
    "score_grid": [
     [
-     4.6,
-     8.2,
-     7.3,
+     5.1,
+     8.5,
+     7.2,
+     4.0,
+     1.7
+    ],
+    [
+     6.6,
+     11.1,
+     9.3,
+     5.2,
+     2.2
+    ],
+    [
      4.3,
-     1.9
-    ],
-    [
-     6.0,
-     10.7,
-     9.5,
-     5.6,
-     2.5
-    ],
-    [
-     3.9,
-     6.9,
+     7.2,
      6.1,
-     3.6,
-     1.6
+     3.4,
+     1.4
     ],
     [
-     1.7,
-     3.0,
-     2.7,
-     1.6,
-     0.7
+     1.8,
+     3.1,
+     2.6,
+     1.5,
+     0.6
     ],
     [
-     0.5,
+     0.6,
      1.0,
-     0.9,
+     0.8,
      0.5,
      0.2
     ]
@@ -569,7 +660,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "8 pts sur 15 possibles",
        "value": 53,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -644,18 +735,34 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 90,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "2 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 82,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 57
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -1517,7 +1624,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "13 pts sur 15 possibles",
        "value": 87,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1592,18 +1699,34 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 10.2 % des buts de l'équipe manquants",
+       "value": 75,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 77,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 78
+     "value": 77
     },
     "motivation": {
      "components": [
@@ -1937,5 +2060,5 @@
  "opponent": "Toulouse FC",
  "opponent_fd_id": 511,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:54:33Z"
+ "updated_at": "2026-12-03T17:10:14Z"
 }

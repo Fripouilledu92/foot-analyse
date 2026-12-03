@@ -81,9 +81,19 @@ def main():
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
                 "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
+                "prev": prev_day(t),
                 "colors": (read(DATA / t["slug"] / "squad.json") or {}).get("colors"),
                 "short": (read(DATA / t["slug"] / "squad.json") or {}).get("short"),
                 "breaking": len(facts.get("breaking") or []) + len(((nxt_file(t) or {}).get("facts") or {}).get("breaking") or [])}
+
+    def prev_day(t):
+        days = (read(DATA / t["slug"] / "history.json") or {}).get("days", [])
+        y = next((d for d in reversed(days) if d["date"] < now[:10]), None)
+        if not y:
+            return None
+        same = y.get("method") == days[-1].get("method")  # formule inchangée : les notes sont comparables
+        return {"form": y.get("form") if same else None, "motivation": y.get("motivation") if same else None,
+                "win_pct": y.get("win_pct")}
 
     def nxt_file(t):
         files = [p for p in (read(f) for f in sorted((DATA / t["slug"] / "upcoming").glob("*.json"))) if p and not p.get("frozen")]

@@ -663,7 +663,7 @@
      "label": "Résultats · 5 derniers matchs",
      "raw": "9 pts sur 15 possibles",
      "value": 60,
-     "weight": 22
+     "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -738,18 +738,34 @@
      "weight": 6
     },
     {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
      "raw": "1 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
-     "weight": 5
+     "weight": 2
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 69,
+   "coverage_pct": 60,
    "kind": "estimation",
-   "value": 57
+   "value": 55
   },
   "internal_issues": [
    {
@@ -1039,5 +1055,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Brugge KV",
- "updated_at": "2026-12-03T16:54:33Z"
+ "updated_at": "2026-12-03T17:10:14Z"
 }

@@ -317,6 +317,26 @@ def collect_api_football(teams):
             fx["has_player_stats"] = bool(f.get("players"))
             fx["final"] = NOW >= kickoff + FINAL_AFTER
         write(DATA / t["slug"] / "af_fixtures.json", idx)
+    # Absents officiels (blessés, suspendus, incertains) : un seul appel par date couvre tous les matchs.
+    tracked = {str(fid) for idx in index.values() for fid in idx}
+    for d in window[1:]:
+        path = DATA / "_injuries" / f"{d}.json"
+        old = read(path, None)
+        if old and parse(old["fetched_at"]) > NOW - timedelta(hours=6):
+            continue
+        try:
+            resp = af_get("/injuries", date=d)
+        except RuntimeError as e:
+            errors.append(f"absents du {d} : {e}")
+            continue
+        write(path, {"source": "api-football.com", "fetched_at": iso(NOW), "items": [
+            {"fixture": x["fixture"]["id"], "team_id": x["team"]["id"], "team": x["team"]["name"],
+             "player_id": x["player"]["id"], "player": x["player"]["name"],
+             "type": x["player"].get("type"), "reason": x["player"].get("reason")}
+            for x in resp if str(x["fixture"]["id"]) in tracked]})
+    for f in (DATA / "_injuries").glob("*.json"):
+        if f.stem < window[0]:
+            f.unlink()
     collect_reference(pool, window, {fid for idx in index.values() for fid in idx})
 
 

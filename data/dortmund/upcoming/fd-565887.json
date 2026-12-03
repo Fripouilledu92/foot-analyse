@@ -1,6 +1,7 @@
 {
  "competition": "Bundesliga",
  "facts": {
+  "absences": null,
   "breaking": [
    {
     "confirmed": false,
@@ -191,7 +192,9 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Mental · rebond après une défaite"
+     "Mental · rebond après une défaite",
+     "Physique · joueurs disponibles",
+     "Physique · charge réelle des titulaires"
     ],
     "on": [
      "Résultats · 5 derniers matchs",
@@ -204,8 +207,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 57,
-    "team": 66
+    "opponent": 55,
+    "team": 65
    },
    "motivation": {
     "confidence": "faible",
@@ -440,7 +443,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "7 pts sur 15 possibles",
        "value": 47,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -515,18 +518,34 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "2 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 82,
+     "coverage_pct": 72,
      "kind": "estimation",
-     "value": 56
+     "value": 54
     },
     "motivation": {
      "components": [
@@ -1634,7 +1653,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "10 pts sur 15 possibles",
        "value": 67,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1689,7 +1708,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -1709,18 +1728,34 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
-     "confidence": "moyen",
-     "coverage_pct": 95,
+     "confidence": "faible",
+     "coverage_pct": 85,
      "kind": "estimation",
-     "value": 63
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -1985,10 +2020,10 @@
  "kickoff": "2026-12-12T14:30:00Z",
  "narrative": {
   "available": false,
-  "reason": "IA indisponible à ce passage"
+  "reason": "clé IA absente"
  },
  "opponent": "FC Augsburg",
  "opponent_fd_id": 16,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:54:33Z"
+ "updated_at": "2026-12-03T17:18:28Z"
 }

@@ -213,14 +213,14 @@ def recent_count(results, days=14):
 
 
 def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None, af_id=None,
-            stake=None, priority=None, play=None):
+            stake=None, priority=None, play=None, absent=None, load=None):
     """Forme globale, motivation pour ce match et statistiques de victoire d'une équipe."""
     rest = scores.rest_days(team_id, comps, kickoff)
     envie = scores.desire(players)
     if envie is None:  # équipe non suivie : on utilise ses matchs de la saison présents en base, s'il y en a
         envie = ratings.team_desire(af_id)
     return {"form_score": scores.form_score(results, scores.league_average(comps), players, play, CTX["base"],
-                                            recent_count(results)),
+                                            recent_count(results), absent, load),
             "motivation": scores.motivation(results, stand, knockout, events, rest, envie, stake, priority),
             "win_stats": scores.win_stats(results, ranks(standings, comps)),
             "rest_days": rest}
@@ -475,6 +475,9 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                           for code_ in comps
                           for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                           if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
+    # Absents officiels (blessés, suspendus), publiés la veille et le jour du match.
+    missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers,
+                               sum(r["goals_for"] for r in results), sum(r["goals_for"] for r in opp_results))
     # Composition officielle : un fait, qui peut corriger l'estimation.
     lu = lineups.load(tdir, m)
     team_lu = opp_lu = None
@@ -483,14 +486,17 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                                 lineups.usual_starters(players))
         opp_lu = lineups.check(lu, team.get("af_id"), False, opp_scorers, sum(r["goals_for"] for r in opp_results))
     f_team, f_opp = (team_lu or {}).get("factor", 1.0), (opp_lu or {}).get("factor", 1.0)
+    why = "composition officielle"
+    if not lu and missing:  # avant la composition, la liste officielle des absents corrige déjà l'estimation
+        f_team, f_opp, why = missing["team"]["factor"], missing["opponent"]["factor"], "liste officielle des absents"
     if estimate["available"] and (f_team < 1 or f_opp < 1):
         before = {k: estimate[k] for k in ("home_win", "draw", "away_win")}
         fh, fa = (f_team, f_opp) if m["home"] else (f_opp, f_team)
         hid, aid = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
         estimate = {**model(code, hid, aid, comps, fh, fa), "confidence": "faible",
                     "adjustment": {"before": before, "factor_home": fh, "factor_away": fa,
-                                   "reason": "composition officielle : buts attendus réduits de la moitié de la part "
-                                             "des buts marquée par les joueurs décisifs non titulaires"}}
+                                   "reason": why + " : buts attendus réduits de la moitié de la part "
+                                             "des buts marquée par les joueurs absents ou non titulaires"}}
     opp_events = recent_events(opp_dir) if (opp_dir / "events.json").exists() else None
     own_events = recent_events(tdir)
 
@@ -504,10 +510,12 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                    for fx in c.read(tdir / "af_fixtures.json", {}).values() if fx["utc_date"][:10] == m["kickoff"][:10]), None)
     team_prof = profile(team["fd_id"], results, comps, standings, team_stand, knockout,
                         recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players,
-                        stake=extra.get("stake"), priority=extra.get("priority"), play=extra.get("play"))
+                        stake=extra.get("stake"), priority=extra.get("priority"), play=extra.get("play"),
+                        absent=(missing or {}).get("team"), load=extra.get("load"))
     opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
                        recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
-                       m["kickoff"], af_id=opp_af, stake=stake_for(opp_id, m)) if opp_id else None
+                       m["kickoff"], af_id=opp_af, stake=stake_for(opp_id, m),
+                       absent=(missing or {}).get("opponent")) if opp_id else None
     alerts = lineups.breaking(recent_events(tdir, ("fort",)),
                               recent_events(opp_dir, ("fort",)) if (opp_dir / "events.json").exists() else None,
                               team_lu, opp_lu, team["name"], m["opponent"])
@@ -521,7 +529,16 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                     "win_stats": fb["win_stats"], "rest_days": None}
     fair = {"form": scores.comparable((team_prof or {}).get("form_score"), (opp_prof or {}).get("form_score"), "moyen"),
             "motivation": scores.comparable((team_prof or {}).get("motivation"), (opp_prof or {}).get("motivation"))}
+    for who, name in (("team", team["name"]), ("opponent", m["opponent"])):
+        for r in ((missing or {}).get(who) or {}).get("list", []):
+            if r["key"] and r["status"] == "absent":
+                alerts.insert(0, {"level": "fort", "kind": "absent", "team": name, "confirmed": True,
+                                  "title": f"{r['player']} forfait", "time": missing["fetched_at"],
+                                  "detail": f"{r['player']} ({r['goals']} buts, {r['assists']} passes décisives) est annoncé absent : {r['reason']}.",
+                                  "effect": "L'estimation de buts de cette équipe a été corrigée.",
+                                  "sources": [{"media": "API-Football", "reliability": "officiel", "link": None}]})
     facts = {
+        "absences": missing,
         "comparable": fair,
         "breaking": alerts,
         "lineup": {"team": team_lu, "opponent": opp_lu} if lu else None,
@@ -640,7 +657,9 @@ def main():
         coming = [m for m in todo if c.parse(m["kickoff"]) > c.NOW]
         stakes = {m["key"]: stake_for(team["fd_id"], m) for m in todo}
         play = team_play(tdir, team.get("af_id"))
-        extras = {m["key"]: {"stake": stakes[m["key"]], "priority": priority_for(m, todo, stakes), "play": play} for m in todo}
+        load = lineups.minutes_load(tdir)
+        extras = {m["key"]: {"stake": stakes[m["key"]], "priority": priority_for(m, todo, stakes), "play": play, "load": load}
+                  for m in todo}
         diagnose(team, tdir, own, standings, results, coming[0] if coming else None,
                  extras[coming[0]["key"]] if coming else {"play": play})
         season = str(c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1)

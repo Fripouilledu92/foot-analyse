@@ -1,6 +1,92 @@
 {
  "competition": "Serie A",
  "facts": {
+  "absences": {
+   "fetched_at": "2026-12-03T17:10:00Z",
+   "opponent": {
+    "absent": 4,
+    "availability": 80,
+    "doubtful": 0,
+    "factor": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "L. De Silvestri",
+      "reason": "Calf Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "O. El Azzouzi",
+      "reason": "Thigh Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "J. Enem",
+      "reason": "Achilles Tendon Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "E. Holm",
+      "reason": "Thigh Injury",
+      "status": "absent"
+     }
+    ]
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 3,
+    "availability": 71,
+    "doubtful": 1,
+    "factor": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "L. Pellegrini",
+      "reason": "Thigh Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "D. Rensch",
+      "reason": "Muscle Injury",
+      "status": "absent"
+     },
+     {
+      "assists": 0,
+      "goals": 0,
+      "key": false,
+      "player": "D. S. Vasquez Llach",
+      "reason": "Inactive",
+      "status": "absent"
+     },
+     {
+      "assists": 5,
+      "goals": 18,
+      "key": true,
+      "player": "D. Malen",
+      "reason": "Foot Injury",
+      "status": "incertain"
+     }
+    ]
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 10,
@@ -142,7 +228,8 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Mental · réaction quand l'équipe est menée"
+     "Mental · réaction quand l'équipe est menée",
+     "Physique · charge réelle des titulaires"
     ],
     "on": [
      "Résultats · 5 derniers matchs",
@@ -153,6 +240,7 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
     "opponent": 63,
@@ -590,7 +678,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "11 pts sur 15 possibles",
        "value": 73,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -665,16 +753,32 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 80,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "2 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 82,
+     "coverage_pct": 79,
      "kind": "estimation",
      "value": 65
     },
@@ -1340,7 +1444,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "10 pts sur 15 possibles",
        "value": 67,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1415,16 +1519,32 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": "3 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 71,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 77,
+     "coverage_pct": 74,
      "kind": "estimation",
      "value": 68
     },
@@ -1748,5 +1868,5 @@
  "opponent": "Bologna FC 1909",
  "opponent_fd_id": 103,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:49:20Z"
+ "updated_at": "2026-12-03T17:10:14Z"
 }

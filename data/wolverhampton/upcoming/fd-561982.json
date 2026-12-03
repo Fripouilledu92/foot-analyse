@@ -1,6 +1,7 @@
 {
  "competition": "Championship",
  "facts": {
+  "absences": null,
   "breaking": [],
   "common_opponents": {
    "count": 14,
@@ -141,7 +142,9 @@
    "form": {
     "confidence": "moyen",
     "left_out": [
-     "Jeu · 16 critères collectifs"
+     "Jeu · 16 critères collectifs",
+     "Physique · joueurs disponibles",
+     "Physique · charge réelle des titulaires"
     ],
     "on": [
      "Résultats · 5 derniers matchs",
@@ -391,7 +394,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "8 pts sur 15 possibles",
        "value": 53,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -466,16 +469,32 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 82,
+     "coverage_pct": 72,
      "kind": "estimation",
      "value": 57
     },
@@ -969,7 +988,7 @@
        "label": "Résultats · 5 derniers matchs",
        "raw": "11 pts sur 15 possibles",
        "value": 73,
-       "weight": 22
+       "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1044,16 +1063,32 @@
        "weight": 6
       },
       {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon son poids offensif. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
        "raw": "3 match(s) joué(s) sur les 14 derniers jours",
        "value": 80,
-       "weight": 5
+       "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 82,
+     "coverage_pct": 72,
      "kind": "estimation",
      "value": 68
     },
@@ -1329,5 +1364,5 @@
  "opponent": "Southampton FC",
  "opponent_fd_id": 340,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T16:49:20Z"
+ "updated_at": "2026-12-03T17:10:14Z"
 }
