@@ -189,84 +189,95 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 34.5,
-   "away_win": 60.5,
-   "both_score": 57.2,
-   "confidence": "moyen",
-   "draw": 20.7,
-   "expected_goals": {
-    "away": 2.07,
-    "home": 1.06
+   "away_clean_sheet": 38.6,
+   "away_win": 67.8,
+   "base": {
+    "away_win": 60.5,
+    "draw": 20.7,
+    "home_win": 18.7
    },
-   "home_clean_sheet": 12.6,
-   "home_win": 18.7,
+   "both_score": 55.3,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 45,
+    "goal_shift_pct": 11.6,
+    "motivation_gap": 13
+   },
+   "draw": 18.2,
+   "expected_goals": {
+    "away": 2.31,
+    "home": 0.95
+   },
+   "home_clean_sheet": 9.9,
+   "home_win": 14.0,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 2,
-     "home": 1,
-     "probability": 9.9
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 9.6
+     "home": 0,
+     "probability": 10.2
     },
     {
      "away": 2,
-     "home": 0,
-     "probability": 9.3
+     "home": 1,
+     "probability": 9.7
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.0
+     "probability": 8.8
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 8.4
     },
     {
      "away": 3,
-     "home": 1,
-     "probability": 6.9
+     "home": 0,
+     "probability": 7.9
     }
    ],
    "matches_used": {
     "away": 13,
     "home": 13
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 60.6,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 63.3,
    "score_grid": [
     [
-     4.4,
-     9.0,
-     9.3,
-     6.4,
-     3.3
+     3.8,
+     8.8,
+     10.2,
+     7.9,
+     4.5
     ],
     [
-     4.6,
-     9.6,
-     9.9,
-     6.9,
-     3.5
-    ],
-    [
-     2.5,
-     5.1,
-     5.3,
      3.6,
-     1.9
+     8.4,
+     9.7,
+     7.5,
+     4.3
     ],
     [
-     0.9,
-     1.8,
-     1.9,
+     1.7,
+     4.0,
+     4.6,
+     3.6,
+     2.1
+    ],
+    [
+     0.6,
      1.3,
+     1.5,
+     1.1,
      0.7
     ],
     [
-     0.2,
-     0.5,
-     0.5,
+     0.1,
+     0.3,
+     0.4,
      0.3,
      0.2
     ]
@@ -1821,5 +1832,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

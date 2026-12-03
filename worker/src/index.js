@@ -10,7 +10,7 @@
 
 const TYPES = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8",
   json: "application/json; charset=utf-8", txt: "text/plain; charset=utf-8", svg: "image/svg+xml" };
-const MIN = 60e3, FRESH = 45e3;
+const MIN = 60e3, FRESH = 45e3, FRESH_CODE = 20e3, STALE_OK = 10 * 60e3;
 // Autour d'un match : toutes les 15 minutes de 1 h 45 avant à 30 minutes après le coup d'envoi
 // (composition, alertes, gel), puis de nouveau de 1 h 45 à 2 h 45 après (stats du match terminé).
 const WINDOWS = [[-105 * MIN, 30 * MIN], [105 * MIN, 165 * MIN]];
@@ -32,18 +32,21 @@ async function serve(request, env, ctx) {
   if (path.endsWith("/")) path += "index.html";
   if (!/^\/[A-Za-z0-9_\-./]+$/.test(path) || path.includes("..")) return new Response("Introuvable", { status: 404 });
 
-  const cache = caches.default, key = new Request(new URL(path, request.url).toString());
+  // Le code du site (pages, scripts, styles) doit toujours être à jour : on ne sert jamais une vieille version.
+  // Les données, elles, peuvent être servies depuis une copie récente pendant qu'on les rafraîchit.
+  const url = new URL(request.url), code = /\.(html|js|css)$/.test(path);
+  const cache = caches.default, key = new Request(new URL(path + url.search, request.url).toString());
   const hit = await cache.match(key);
-  if (hit) {
-    // Copie récente : on la sert telle quelle. Copie plus ancienne : on la sert quand même tout de suite,
-    // et on la rafraîchit en arrière-plan pour le prochain clic. Le visiteur n'attend jamais GitHub.
-    const age = Date.now() - Number(hit.headers.get("x-fetched") || 0);
-    if (age > FRESH) ctx.waitUntil(load(env, path).then((r) => (r.ok ? cache.put(key, stamp(r, path)) : null)).catch(() => null));
+  const age = hit ? Date.now() - Number(hit.headers.get("x-fetched") || 0) : Infinity;
+  if (hit && age <= (code ? FRESH_CODE : FRESH)) return forBrowser(hit);
+  if (hit && !code && age <= STALE_OK) {  // copie de données encore acceptable : servie tout de suite, rafraîchie derrière
+    ctx.waitUntil(load(env, path, false).then((r) => (r.ok ? cache.put(key, stamp(r, path)) : null)).catch(() => null));
     return forBrowser(hit);
   }
-  const r = await load(env, path);
+  let r;
+  try { r = await load(env, path, code); } catch { r = null; }
+  if (!r || (!r.ok && r.status !== 404)) return hit ? forBrowser(hit) : new Response("Données momentanément indisponibles", { status: 502 });
   if (r.status === 404) return new Response("Introuvable", { status: 404 });
-  if (!r.ok) return new Response("Données momentanément indisponibles", { status: 502 });
   const response = stamp(r, path);
   ctx.waitUntil(cache.put(key, response.clone()));
   return forBrowser(response);
@@ -57,12 +60,15 @@ function forBrowser(r) {
   return out;
 }
 
-// Le dépôt est public : on lit d'abord la copie brute, plus rapide et sans limite d'appels, puis l'API en secours.
-async function load(env, path) {
-  try {
-    const raw = await fetch(`https://raw.githubusercontent.com/${env.GH_REPO}/main/public${path}`, { headers: { "User-Agent": "foot-analyse-worker" } });
-    if (raw.ok || raw.status === 404) return raw;
-  } catch { /* on tente l'API */ }
+// Code du site : lu par l'API de GitHub, qui renvoie toujours la dernière version, sans délai.
+// Données : lues sur la copie brute publique, plus rapide (jusqu'à 5 minutes de retard), puis l'API en secours.
+async function load(env, path, exact) {
+  if (!exact) {
+    try {
+      const raw = await fetch(`https://raw.githubusercontent.com/${env.GH_REPO}/main/public${path}`, { headers: { "User-Agent": "foot-analyse-worker" } });
+      if (raw.ok || raw.status === 404) return raw;
+    } catch { /* on tente l'API */ }
+  }
   return github(env, `contents/public${path}?ref=main`);
 }
 

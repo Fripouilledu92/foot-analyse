@@ -32,6 +32,7 @@ MAX_UPCOMING = 3
 EVENT_WINDOW = timedelta(days=14)
 SHRINK = 5            # matchs fictifs « moyens » ajoutés à chaque équipe pour calmer les petits échantillons
 MAX_GOALS = 8
+K_FORM, K_MOTIV, MAX_SHIFT = 0.20, 0.15, 0.15   # poids de la forme et de la motivation dans les probabilités
 REWRITE_AFTER = timedelta(hours=2)   # délai minimal entre deux rédactions IA d'un même texte
 GENERIC = {"ac", "fc", "us", "ss", "as", "bc", "cf", "cfc", "ssc", "acf", "calcio", "club", "football",
            "1907", "1909", "1913", "de", "real"}
@@ -529,6 +530,33 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                     "win_stats": fb["win_stats"], "rest_days": None}
     fair = {"form": scores.comparable((team_prof or {}).get("form_score"), (opp_prof or {}).get("form_score"), "moyen"),
             "motivation": scores.comparable((team_prof or {}).get("motivation"), (opp_prof or {}).get("motivation"))}
+    # Forme et motivation entrent dans le calcul. On part du modèle de buts, puis on déplace les buts attendus
+    # selon l'écart de forme et de motivation entre les deux équipes, mesuré sur les mêmes critères des deux côtés.
+    # L'effet est volontairement borné (15 % au plus) tant que la vérification n'a pas montré ce qu'il vaut.
+    if estimate["available"] and opp_id and code:
+        gap = lambda x: None if not x else (x["team"] - x["opponent"]) / 100
+        d_form, d_motiv = gap(fair["form"]), gap(fair["motivation"])
+        if d_form is not None or d_motiv is not None:
+            shift = max(-MAX_SHIFT, min(MAX_SHIFT, K_FORM * (d_form or 0) + K_MOTIV * (d_motiv or 0)))
+            ct, co = math.exp(shift), math.exp(-shift)
+            hid, aid = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
+            pure = model(code, hid, aid, comps)
+            fh, fa = (f_team * ct, f_opp * co) if m["home"] else (f_opp * co, f_team * ct)
+            full = model(code, hid, aid, comps, fh, fa)
+            full.update({
+                "confidence": estimate["confidence"], "adjustment": estimate.get("adjustment"),
+                "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels "
+                          "ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. "
+                          "L'enjeu du match est compris dans la motivation.",
+                "base": {k: pure[k] for k in ("home_win", "draw", "away_win")},
+                "context": {"form_gap": None if d_form is None else round(100 * d_form),
+                            "motivation_gap": None if d_motiv is None else round(100 * d_motiv),
+                            "goal_shift_pct": round(100 * (ct - 1), 1),
+                            "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation "
+                                           "(poids 0,15), dans la limite de 15 %"}})
+            if full["adjustment"] is None:
+                del full["adjustment"]
+            estimate = full
     for who, name in (("team", team["name"]), ("opponent", m["opponent"])):
         for r in ((missing or {}).get(who) or {}).get("list", []):
             if r["key"] and r["status"] == "absent":
@@ -615,6 +643,11 @@ def verdicts(team, tdir):
         if est.get("available"):
             probs = {k: est[k] / 100 for k in ("home_win", "draw", "away_win")}
             favorite = max(probs, key=probs.get)
+            if est.get("base"):
+                bp = {k: est["base"][k] / 100 for k in probs}
+                row["base_predicted"] = est["base"]
+                row["base_brier"] = round(sum((bp[k] - (k == actual)) ** 2 for k in bp), 3)
+                row["base_favorite_correct"] = max(bp, key=bp.get) == actual
             row.update({"predicted": {k: est[k] for k in probs}, "favorite": favorite,
                         "favorite_correct": favorite == actual,
                         "score_in_top5": any(x["home"] == s["home"] and x["away"] == s["away"]
@@ -630,7 +663,12 @@ def verdicts(team, tdir):
                 "Brier : 0 = parfait, 0,667 = pronostic au hasard, 2 = pire possible.",
         "summary": {"judged": len(judged),
                     "favorite_correct": sum(r["favorite_correct"] for r in judged),
-                    "mean_brier": round(sum(r["brier"] for r in judged) / len(judged), 3) if judged else None},
+                    "mean_brier": round(sum(r["brier"] for r in judged) / len(judged), 3) if judged else None,
+                    "with_base": sum(1 for r in judged if "base_brier" in r),
+                    "mean_base_brier": (lambda b: round(sum(b) / len(b), 3) if b else None)(
+                        [r["base_brier"] for r in judged if "base_brier" in r]),
+                    "mean_brier_same_matches": (lambda b: round(sum(b) / len(b), 3) if b else None)(
+                        [r["brier"] for r in judged if "base_brier" in r])},
         "matches": rows})
 
 

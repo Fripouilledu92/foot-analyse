@@ -152,7 +152,7 @@ function ydayOf(d) {
   if (!y || y.method === last.method) return y;
   // La formule a changé entre-temps : comparer les notes de forme et de motivation n'aurait pas de sens.
   const m = {};
-  Object.entries(y.matches || {}).forEach(([k, v]) => { m[k] = { ...v, form: null, motivation: null, cmp_form: null, cmp_motivation: null }; });
+  Object.entries(y.matches || {}).forEach(([k, v]) => { m[k] = { ...v, probs: null, form: null, motivation: null, cmp_form: null, cmp_motivation: null }; });
   return { ...y, form: null, motivation: null, form_parts: null, motivation_parts: null, matches: m, methodChanged: true };
 }
 
@@ -336,6 +336,9 @@ function renderMatch(p, team, i, open = i === 0) {
   const f = p.facts, m = f.model, o = f.opponent, t = f.team, fb = o.fallback;
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const probsHtml = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)} <span class="sub">à 90 minutes</span></p>${probDonut(p, team)}
+    ${m.context ? `<div class="note" style="margin-top:12px"><b>Ce qui entre dans ces probabilités.</b> Modèle de buts seul : ${esc(short(homeName))} ${fr(m.base.home_win)} %, nul ${fr(m.base.draw)} %, ${esc(short(awayName))} ${fr(m.base.away_win)} %.
+      Puis écart de forme ${m.context.form_gap === null ? "N/A" : signed(p.home ? m.context.form_gap : m.context.form_gap) + " pts"} et de motivation ${m.context.motivation_gap === null ? "N/A" : signed(m.context.motivation_gap) + " pts"} en faveur de ${esc(short(team.name))} :
+      buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.</div>` : ""}
     ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
     : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>`;
   const indic = m.available ? `<div class="rings">
@@ -498,6 +501,7 @@ function renderVerification(d) {
     <p class="sub">Chaque analyse est figée 30 minutes avant le match, puis comparée au résultat. Rien n'est retouché après coup.</p>
     ${s.judged ? recordRings(s) : ""}
     <div class="fxs">${rows.map((m) => verdictRow(m, d.team.name, d.team.fd_id)).join("") || `<p class="note">Le premier match figé apparaîtra ici dès qu'il sera terminé.</p>`}</div>
+    ${v.summary?.with_base ? `<p class="note">Le contexte aide-t-il ? Sur ${v.summary.with_base} match(s), précision avec forme et motivation : ${fr(v.summary.mean_brier_same_matches, 3)} ; modèle de buts seul : ${fr(v.summary.mean_base_brier, 3)}. Plus le chiffre est bas, mieux c'est.</p>` : ""}
     <p class="fine">${esc(v.note || "")}</p></section>
   <section class="card" style="--i:1"><div class="eyebrow">Matchs passés ${pill("fait", "Fait")}</div><h2>Résultats antérieurs de la saison</h2>
     <p class="sub">Joués avant la mise en route du suivi : pas d'analyse figée à comparer.</p>

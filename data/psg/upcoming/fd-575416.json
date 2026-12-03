@@ -108,15 +108,26 @@
    "available": true,
    "away_clean_sheet": 12.0,
    "away_win": 44.8,
+   "base": {
+    "away_win": 44.8,
+    "draw": 19.4,
+    "home_win": 35.9
+   },
    "both_score": 79.7,
    "confidence": "faible",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 19,
+    "goal_shift_pct": 0.1,
+    "motivation_gap": -25
+   },
    "draw": 19.4,
    "expected_goals": {
     "away": 2.37,
     "home": 2.12
    },
    "home_clean_sheet": 9.4,
-   "home_win": 35.9,
+   "home_win": 35.8,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -149,7 +160,7 @@
     "away": 5,
     "home": 5
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
    "over_2_5": 82.5,
    "score_grid": [
     [
@@ -1652,5 +1663,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

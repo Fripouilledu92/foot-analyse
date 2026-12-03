@@ -189,17 +189,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 10.2,
-   "away_win": 21.1,
-   "both_score": 65.5,
-   "confidence": "moyen",
-   "draw": 19.6,
-   "expected_goals": {
-    "away": 1.31,
-    "home": 2.28
+   "away_clean_sheet": 10.6,
+   "away_win": 22.0,
+   "base": {
+    "away_win": 21.1,
+    "draw": 19.6,
+    "home_win": 59.3
    },
-   "home_clean_sheet": 27.0,
-   "home_win": 59.3,
+   "both_score": 65.8,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": -10,
+    "goal_shift_pct": -1.7,
+    "motivation_gap": 2
+   },
+   "draw": 19.9,
+   "expected_goals": {
+    "away": 1.33,
+    "home": 2.25
+   },
+   "home_clean_sheet": 26.4,
+   "home_win": 58.1,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -210,17 +221,17 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.4
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.1
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.2
+     "probability": 7.0
     },
     {
      "away": 0,
@@ -232,41 +243,41 @@
     "away": 14,
     "home": 14
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 69.6,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 69.3,
    "score_grid": [
     [
      2.8,
-     3.6,
-     2.4,
-     1.0,
-     0.3
+     3.7,
+     2.5,
+     1.1,
+     0.4
     ],
     [
      6.3,
-     8.2,
-     5.4,
-     2.3,
+     8.4,
+     5.6,
+     2.5,
      0.8
     ],
     [
-     7.2,
+     7.1,
      9.4,
-     6.1,
-     2.7,
+     6.2,
+     2.8,
      0.9
     ],
     [
-     5.5,
-     7.2,
+     5.3,
+     7.0,
      4.7,
-     2.0,
+     2.1,
      0.7
     ],
     [
-     3.1,
-     4.1,
-     2.7,
+     3.0,
+     3.9,
+     2.6,
      1.2,
      0.4
     ]
@@ -1249,5 +1260,5 @@
  "opponent": "Real Racing Club de Santander",
  "opponent_fd_id": 5335,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

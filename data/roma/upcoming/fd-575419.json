@@ -77,83 +77,94 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.7,
-   "away_win": 34.1,
+   "away_clean_sheet": 13.2,
+   "away_win": 32.9,
+   "base": {
+    "away_win": 34.1,
+    "draw": 21.4,
+    "home_win": 44.5
+   },
    "both_score": 71.0,
    "confidence": "faible",
-   "draw": 21.4,
-   "expected_goals": {
-    "away": 1.73,
-    "home": 1.99
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 6,
+    "goal_shift_pct": 1.7,
+    "motivation_gap": 3
    },
-   "home_clean_sheet": 17.7,
-   "home_win": 44.5,
+   "draw": 21.3,
+   "expected_goals": {
+    "away": 1.7,
+    "home": 2.02
+   },
+   "home_clean_sheet": 18.2,
+   "home_win": 45.8,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
-     "home": 1,
-     "probability": 8.3
+     "home": 2,
+     "probability": 8.4
     },
     {
      "away": 1,
-     "home": 2,
+     "home": 1,
      "probability": 8.3
     },
     {
      "away": 2,
-     "home": 1,
-     "probability": 7.2
+     "home": 2,
+     "probability": 7.1
     },
     {
      "away": 2,
-     "home": 2,
-     "probability": 7.2
+     "home": 1,
+     "probability": 7.1
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 5.5
+     "probability": 5.7
     }
    ],
    "matches_used": {
     "away": 5,
     "home": 5
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 71.8,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 71.9,
    "score_grid": [
     [
      2.4,
-     4.2,
-     3.6,
-     2.1,
-     0.9
-    ],
-    [
-     4.8,
-     8.3,
-     7.2,
-     4.2,
-     1.8
-    ],
-    [
-     4.8,
-     8.3,
-     7.2,
      4.1,
-     1.8
+     3.5,
+     2.0,
+     0.8
     ],
     [
-     3.2,
-     5.5,
+     4.9,
+     8.3,
+     7.1,
+     4.0,
+     1.7
+    ],
+    [
+     4.9,
+     8.4,
+     7.1,
+     4.1,
+     1.7
+    ],
+    [
+     3.3,
+     5.7,
      4.8,
      2.7,
      1.2
     ],
     [
-     1.6,
-     2.7,
+     1.7,
+     2.9,
      2.4,
      1.4,
      0.6
@@ -1426,5 +1437,5 @@
  "opponent": "Sporting Clube de Portugal",
  "opponent_fd_id": 498,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

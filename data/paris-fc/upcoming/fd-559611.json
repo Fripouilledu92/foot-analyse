@@ -189,85 +189,96 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 12.1,
-   "away_win": 16.0,
-   "both_score": 53.9,
-   "confidence": "moyen",
-   "draw": 20.0,
-   "expected_goals": {
-    "away": 0.95,
-    "home": 2.11
+   "away_clean_sheet": 11.0,
+   "away_win": 14.2,
+   "base": {
+    "away_win": 16.0,
+    "draw": 20.0,
+    "home_win": 64.0
    },
-   "home_clean_sheet": 38.6,
-   "home_win": 64.0,
+   "both_score": 53.2,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 14,
+    "goal_shift_pct": 4.6,
+    "motivation_gap": 11
+   },
+   "draw": 18.9,
+   "expected_goals": {
+    "away": 0.91,
+    "home": 2.21
+   },
+   "home_clean_sheet": 40.3,
+   "home_win": 66.8,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.8
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.9
+     "probability": 9.8
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 9.9
+     "probability": 9.8
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 9.4
+     "probability": 8.9
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 7.3
+     "probability": 7.9
     }
    ],
    "matches_used": {
     "away": 12,
     "home": 12
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 59.0,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 60.2,
    "score_grid": [
     [
-     4.7,
-     4.5,
-     2.1,
-     0.7,
-     0.2
+     4.4,
+     4.0,
+     1.8,
+     0.6,
+     0.1
     ],
     [
-     9.9,
-     9.4,
+     9.8,
+     8.9,
+     4.1,
+     1.2,
+     0.3
+    ],
+    [
+     10.8,
+     9.8,
      4.5,
      1.4,
      0.3
     ],
     [
-     10.4,
-     9.9,
-     4.7,
-     1.5,
-     0.4
-    ],
-    [
-     7.3,
-     7.0,
+     7.9,
+     7.2,
      3.3,
-     1.1,
-     0.3
+     1.0,
+     0.2
     ],
     [
-     3.9,
-     3.7,
-     1.7,
-     0.6,
+     4.4,
+     4.0,
+     1.8,
+     0.5,
      0.1
     ]
    ]
@@ -1438,5 +1449,5 @@
  "opponent": "Le Mans FC",
  "opponent_fd_id": 535,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

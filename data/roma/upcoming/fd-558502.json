@@ -274,23 +274,34 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 36.7,
-   "away_win": 60.3,
-   "both_score": 54.6,
-   "confidence": "moyen",
-   "draw": 21.3,
-   "expected_goals": {
-    "away": 1.99,
-    "home": 1.0
+   "away_clean_sheet": 37.8,
+   "away_win": 62.2,
+   "base": {
+    "away_win": 60.3,
+    "draw": 21.3,
+    "home_win": 18.4
    },
-   "home_clean_sheet": 13.7,
-   "home_win": 18.4,
+   "both_score": 54.2,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 5,
+    "goal_shift_pct": 2.8,
+    "motivation_gap": 12
+   },
+   "draw": 20.7,
+   "expected_goals": {
+    "away": 2.05,
+    "home": 0.97
+   },
+   "home_clean_sheet": 12.9,
+   "home_win": 17.2,
    "kind": "estimation",
    "likely_scores": [
     {
-     "away": 1,
-     "home": 1,
-     "probability": 10.0
+     "away": 2,
+     "home": 0,
+     "probability": 10.2
     },
     {
      "away": 1,
@@ -303,48 +314,48 @@
      "probability": 10.0
     },
     {
-     "away": 2,
-     "home": 0,
-     "probability": 9.9
+     "away": 1,
+     "home": 1,
+     "probability": 9.7
     },
     {
      "away": 3,
-     "home": 1,
-     "probability": 6.6
+     "home": 0,
+     "probability": 7.0
     }
    ],
    "matches_used": {
     "away": 13,
     "home": 13
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 57.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 58.1,
    "score_grid": [
     [
-     5.0,
+     4.9,
      10.0,
-     9.9,
-     6.6,
-     3.3
+     10.2,
+     7.0,
+     3.6
     ],
     [
-     5.0,
+     4.8,
+     9.7,
      10.0,
-     10.0,
-     6.6,
-     3.3
+     6.8,
+     3.5
     ],
     [
-     2.5,
-     5.0,
-     5.0,
+     2.3,
+     4.7,
+     4.8,
      3.3,
-     1.6
+     1.7
     ],
     [
      0.8,
-     1.7,
-     1.7,
+     1.5,
+     1.6,
      1.1,
      0.5
     ],
@@ -1868,5 +1879,5 @@
  "opponent": "Bologna FC 1909",
  "opponent_fd_id": 103,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

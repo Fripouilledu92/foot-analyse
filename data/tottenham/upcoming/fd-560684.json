@@ -231,82 +231,93 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 31.7,
-   "away_win": 28.4,
-   "both_score": 40.4,
-   "confidence": "moyen",
-   "draw": 30.1,
-   "expected_goals": {
-    "away": 0.89,
-    "home": 1.15
+   "away_clean_sheet": 33.0,
+   "away_win": 30.2,
+   "base": {
+    "away_win": 28.4,
+    "draw": 30.1,
+    "home_win": 41.5
    },
-   "home_clean_sheet": 40.9,
-   "home_win": 41.5,
+   "both_score": 40.5,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 10,
+    "goal_shift_pct": 3.7,
+    "motivation_gap": 11
+   },
+   "draw": 30.3,
+   "expected_goals": {
+    "away": 0.93,
+    "home": 1.11
+   },
+   "home_clean_sheet": 39.5,
+   "home_win": 39.5,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 14.9
+     "probability": 14.5
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 13.3
+     "probability": 13.4
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 12.9
+     "probability": 13.0
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.6
+     "probability": 12.1
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.6
+     "probability": 8.0
     }
    ],
    "matches_used": {
     "away": 12,
     "home": 13
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 33.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 33.3,
    "score_grid": [
     [
-     12.9,
-     11.6,
-     5.2,
-     1.5,
-     0.3
-    ],
-    [
-     14.9,
-     13.3,
-     6.0,
-     1.8,
+     13.0,
+     12.1,
+     5.6,
+     1.7,
      0.4
     ],
     [
-     8.6,
-     7.7,
-     3.4,
-     1.0,
+     14.5,
+     13.4,
+     6.2,
+     1.9,
+     0.4
+    ],
+    [
+     8.0,
+     7.4,
+     3.5,
+     1.1,
      0.2
     ],
     [
-     3.3,
-     2.9,
+     3.0,
+     2.7,
      1.3,
      0.4,
      0.1
     ],
     [
-     0.9,
+     0.8,
      0.8,
      0.4,
      0.1,
@@ -1879,5 +1890,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

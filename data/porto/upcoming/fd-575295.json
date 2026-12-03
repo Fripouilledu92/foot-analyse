@@ -55,17 +55,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.3,
-   "away_win": 20.0,
-   "both_score": 71.2,
-   "confidence": "faible",
-   "draw": 17.8,
-   "expected_goals": {
-    "away": 1.46,
-    "home": 2.62
+   "away_clean_sheet": 8.1,
+   "away_win": 22.2,
+   "base": {
+    "away_win": 20.0,
+    "draw": 17.8,
+    "home_win": 62.2
    },
-   "home_clean_sheet": 23.2,
-   "home_win": 62.2,
+   "both_score": 71.8,
+   "confidence": "faible",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 12,
+    "goal_shift_pct": 4.0,
+    "motivation_gap": 10
+   },
+   "draw": 18.5,
+   "expected_goals": {
+    "away": 1.52,
+    "home": 2.52
+   },
+   "home_clean_sheet": 21.9,
+   "home_win": 59.3,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -76,65 +87,65 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 7.4
+     "probability": 7.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.5
+     "probability": 6.8
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.2
+     "probability": 6.5
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 5.8
+     "probability": 5.6
     }
    ],
    "matches_used": {
     "away": 5,
     "home": 5
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 77.3,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 76.7,
    "score_grid": [
     [
-     1.7,
-     2.5,
      1.8,
-     0.9,
-     0.3
+     2.7,
+     2.0,
+     1.0,
+     0.4
     ],
     [
      4.4,
-     6.5,
-     4.7,
-     2.3,
-     0.8
-    ],
-    [
-     5.8,
-     8.5,
-     6.2,
-     3.0,
-     1.1
-    ],
-    [
+     6.8,
      5.1,
-     7.4,
-     5.4,
      2.6,
      1.0
     ],
     [
+     5.6,
+     8.5,
+     6.5,
      3.3,
-     4.8,
-     3.5,
+     1.2
+    ],
+    [
+     4.7,
+     7.1,
+     5.4,
+     2.7,
+     1.0
+    ],
+    [
+     3.0,
+     4.5,
+     3.4,
      1.7,
-     0.6
+     0.7
     ]
    ]
   },
@@ -1070,5 +1081,5 @@
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

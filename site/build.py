@@ -40,8 +40,13 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir()
-    for name in ("index.html", "style.css", "app.js"):
+    import hashlib
+    for name in ("style.css", "app.js"):
         shutil.copy(SITE / name, DIST / name)
+    tag = hashlib.sha1((SITE / "app.js").read_bytes() + (SITE / "style.css").read_bytes()).hexdigest()[:10]
+    html = (SITE / "index.html").read_text(encoding="utf-8")
+    html = html.replace('href="style.css"', f'href="style.css?v={tag}"').replace('src="app.js"', f'src="app.js?v={tag}"')
+    (DIST / "index.html").write_text(html, encoding="utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
     meta0 = read(DATA / "meta.json", {})
     stamp = meta0.get("updated_at") or "2026-07-01"

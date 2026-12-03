@@ -77,85 +77,96 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.4,
-   "away_win": 44.9,
-   "both_score": 73.1,
-   "confidence": "faible",
-   "draw": 20.9,
-   "expected_goals": {
-    "away": 2.08,
-    "home": 1.81
+   "away_clean_sheet": 18.5,
+   "away_win": 50.3,
+   "base": {
+    "away_win": 44.9,
+    "draw": 20.9,
+    "home_win": 34.2
    },
-   "home_clean_sheet": 12.5,
-   "home_win": 34.2,
+   "both_score": 72.7,
+   "confidence": "faible",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": -25,
+    "goal_shift_pct": -6.6,
+    "motivation_gap": -12
+   },
+   "draw": 20.3,
+   "expected_goals": {
+    "away": 2.23,
+    "home": 1.69
+   },
+   "home_clean_sheet": 10.8,
+   "home_win": 29.4,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 8.0
+     "probability": 8.4
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 7.7
+     "probability": 7.5
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.0
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.0
+     "probability": 6.3
     },
     {
      "away": 3,
      "home": 1,
-     "probability": 5.6
+     "probability": 6.2
     }
    ],
    "matches_used": {
     "away": 5,
     "home": 5
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 74.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 74.9,
    "score_grid": [
     [
-     2.1,
-     4.3,
+     2.0,
      4.4,
-     3.1,
-     1.6
+     5.0,
+     3.7,
+     2.0
     ],
     [
-     3.7,
-     7.7,
-     8.0,
-     5.6,
+     3.4,
+     7.5,
+     8.4,
+     6.2,
+     3.5
+    ],
+    [
+     2.8,
+     6.3,
+     7.0,
+     5.2,
      2.9
     ],
     [
-     3.3,
-     7.0,
-     7.2,
-     5.0,
-     2.6
-    ],
-    [
-     2.0,
-     4.2,
-     4.4,
-     3.0,
+     1.6,
+     3.6,
+     4.0,
+     2.9,
      1.6
     ],
     [
-     0.9,
-     1.9,
-     2.0,
-     1.4,
+     0.7,
+     1.5,
+     1.7,
+     1.2,
      0.7
     ]
    ]
@@ -1080,5 +1091,5 @@
  "opponent": "Como 1907",
  "opponent_fd_id": 7397,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

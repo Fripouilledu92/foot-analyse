@@ -189,23 +189,34 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.1,
-   "away_win": 25.9,
-   "both_score": 73.0,
-   "confidence": "moyen",
-   "draw": 19.4,
-   "expected_goals": {
-    "away": 1.63,
-    "home": 2.39
+   "away_clean_sheet": 9.3,
+   "away_win": 26.4,
+   "base": {
+    "away_win": 25.9,
+    "draw": 19.4,
+    "home_win": 54.7
    },
-   "home_clean_sheet": 19.6,
-   "home_win": 54.7,
+   "both_score": 73.1,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": -10,
+    "goal_shift_pct": 0.9,
+    "motivation_gap": 19
+   },
+   "draw": 19.5,
+   "expected_goals": {
+    "away": 1.64,
+    "home": 2.37
+   },
+   "home_clean_sheet": 19.4,
+   "home_win": 54.0,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
+     "probability": 8.3
     },
     {
      "away": 1,
@@ -215,29 +226,29 @@
     {
      "away": 2,
      "home": 2,
-     "probability": 6.8
+     "probability": 6.9
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 6.7
+     "probability": 6.6
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 5.7
+     "probability": 5.8
     }
    ],
    "matches_used": {
     "away": 11,
     "home": 11
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 76.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 76.4,
    "score_grid": [
     [
      1.8,
-     2.9,
+     3.0,
      2.4,
      1.3,
      0.5
@@ -245,28 +256,28 @@
     [
      4.3,
      7.0,
-     5.7,
-     3.1,
+     5.8,
+     3.2,
      1.3
     ],
     [
      5.1,
-     8.4,
-     6.8,
-     3.7,
+     8.3,
+     6.9,
+     3.8,
      1.5
     ],
     [
-     4.1,
-     6.7,
+     4.0,
+     6.6,
      5.4,
-     2.9,
+     3.0,
      1.2
     ],
     [
-     2.5,
-     4.0,
-     3.3,
+     2.4,
+     3.9,
+     3.2,
      1.8,
      0.7
     ]
@@ -1548,5 +1559,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

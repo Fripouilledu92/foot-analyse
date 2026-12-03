@@ -189,85 +189,96 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.7,
-   "away_win": 42.2,
-   "both_score": 62.7,
-   "confidence": "moyen",
-   "draw": 23.5,
-   "expected_goals": {
-    "away": 1.67,
-    "home": 1.48
+   "away_clean_sheet": 25.9,
+   "away_win": 48.8,
+   "base": {
+    "away_win": 42.2,
+    "draw": 23.5,
+    "home_win": 34.2
    },
-   "home_clean_sheet": 18.9,
-   "home_win": 34.2,
+   "both_score": 62.2,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 31,
+    "goal_shift_pct": 9.8,
+    "motivation_gap": 21
+   },
+   "draw": 22.8,
+   "expected_goals": {
+    "away": 1.83,
+    "home": 1.35
+   },
+   "home_clean_sheet": 16.0,
+   "home_win": 28.4,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.6
+     "probability": 10.3
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.8
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 7.9
+     "probability": 9.4
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 7.1
+     "probability": 7.6
     },
     {
      "away": 2,
+     "home": 0,
+     "probability": 7.0
+    },
+    {
+     "away": 1,
      "home": 2,
-     "probability": 6.5
+     "probability": 6.9
     }
    ],
    "matches_used": {
     "away": 13,
     "home": 13
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 61.0,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 61.6,
    "score_grid": [
     [
+     4.2,
+     7.6,
+     7.0,
      4.3,
-     7.1,
-     6.0,
-     3.3,
-     1.4
+     1.9
     ],
     [
+     5.6,
+     10.3,
+     9.4,
+     5.7,
+     2.6
+    ],
+    [
+     3.8,
+     6.9,
      6.3,
-     10.6,
-     8.8,
-     4.9,
-     2.0
-    ],
-    [
-     4.7,
-     7.9,
-     6.5,
-     3.6,
-     1.5
-    ],
-    [
-     2.3,
      3.9,
-     3.2,
-     1.8,
+     1.8
+    ],
+    [
+     1.7,
+     3.1,
+     2.9,
+     1.7,
      0.8
     ],
     [
-     0.9,
-     1.4,
-     1.2,
-     0.7,
+     0.6,
+     1.1,
+     1.0,
+     0.6,
      0.3
     ]
    ]
@@ -1267,5 +1278,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

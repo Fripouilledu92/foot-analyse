@@ -189,17 +189,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 26.5,
-   "away_win": 34.8,
+   "away_clean_sheet": 26.3,
+   "away_win": 34.3,
+   "base": {
+    "away_win": 34.8,
+    "draw": 26.5,
+    "home_win": 38.7
+   },
    "both_score": 52.3,
    "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 11,
+    "goal_shift_pct": 0.7,
+    "motivation_gap": -10
+   },
    "draw": 26.5,
    "expected_goals": {
-    "away": 1.24,
-    "home": 1.33
+    "away": 1.23,
+    "home": 1.34
    },
-   "home_clean_sheet": 28.9,
-   "home_win": 38.7,
+   "home_clean_sheet": 29.1,
+   "home_win": 39.1,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -215,7 +226,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.5
+     "probability": 9.4
     },
     {
      "away": 1,
@@ -232,40 +243,40 @@
     "away": 18,
     "home": 18
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
    "over_2_5": 47.4,
    "score_grid": [
     [
      7.7,
-     9.5,
-     5.9,
-     2.5,
-     0.8
+     9.4,
+     5.8,
+     2.4,
+     0.7
     ],
     [
      10.2,
      12.6,
      7.8,
-     3.3,
+     3.2,
      1.0
     ],
     [
-     6.7,
+     6.8,
      8.4,
      5.2,
-     2.2,
+     2.1,
      0.7
     ],
     [
      3.0,
-     3.7,
+     3.8,
      2.3,
      1.0,
      0.3
     ],
     [
      1.0,
-     1.2,
+     1.3,
      0.8,
      0.3,
      0.1
@@ -1364,5 +1375,5 @@
  "opponent": "Southampton FC",
  "opponent_fd_id": 340,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

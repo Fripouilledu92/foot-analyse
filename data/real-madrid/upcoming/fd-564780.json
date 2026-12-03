@@ -189,17 +189,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 6.8,
-   "away_win": 7.6,
-   "both_score": 48.3,
-   "confidence": "moyen",
-   "draw": 13.6,
-   "expected_goals": {
-    "away": 0.73,
-    "home": 2.7
+   "away_clean_sheet": 6.1,
+   "away_win": 6.7,
+   "base": {
+    "away_win": 7.6,
+    "draw": 13.6,
+    "home_win": 78.8
    },
-   "home_clean_sheet": 48.2,
-   "home_win": 78.8,
+   "both_score": 47.4,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 35,
+    "goal_shift_pct": 4.1,
+    "motivation_gap": -20
+   },
+   "draw": 12.5,
+   "expected_goals": {
+    "away": 0.7,
+    "home": 2.81
+   },
+   "home_clean_sheet": 49.6,
+   "home_win": 80.8,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -210,17 +221,17 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 10.6
+     "probability": 11.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.8
+     "probability": 8.4
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.6
+     "probability": 8.3
     },
     {
      "away": 1,
@@ -232,42 +243,42 @@
     "away": 14,
     "home": 15
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 66.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 68.0,
    "score_grid": [
     [
-     3.3,
-     2.4,
-     0.9,
+     3.0,
+     2.1,
+     0.7,
      0.2,
      0.0
     ],
     [
-     8.8,
-     6.4,
-     2.3,
-     0.6,
+     8.4,
+     5.9,
+     2.1,
+     0.5,
      0.1
     ],
     [
      11.8,
-     8.6,
-     3.2,
-     0.8,
-     0.1
-    ],
-    [
-     10.6,
-     7.8,
-     2.8,
+     8.3,
+     2.9,
      0.7,
      0.1
     ],
     [
-     7.2,
-     5.2,
+     11.1,
+     7.8,
+     2.7,
+     0.6,
+     0.1
+    ],
+    [
+     7.8,
+     5.4,
      1.9,
-     0.5,
+     0.4,
      0.1
     ]
    ]
@@ -1231,5 +1242,5 @@
  "opponent": "CA Osasuna",
  "opponent_fd_id": 79,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

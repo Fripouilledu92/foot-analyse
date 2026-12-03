@@ -189,85 +189,96 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 6.6,
-   "away_win": 7.9,
-   "both_score": 49.8,
-   "confidence": "moyen",
-   "draw": 13.6,
-   "expected_goals": {
-    "away": 0.76,
-    "home": 2.72
+   "away_clean_sheet": 4.3,
+   "away_win": 4.7,
+   "base": {
+    "away_win": 7.9,
+    "draw": 13.6,
+    "home_win": 78.5
    },
-   "home_clean_sheet": 46.7,
-   "home_win": 78.5,
+   "both_score": 46.1,
+   "confidence": "moyen",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 61,
+    "goal_shift_pct": 16.2,
+    "motivation_gap": 22
+   },
+   "draw": 9.8,
+   "expected_goals": {
+    "away": 0.66,
+    "home": 3.16
+   },
+   "home_clean_sheet": 51.9,
+   "home_win": 85.5,
    "kind": "estimation",
    "likely_scores": [
     {
      "away": 0,
-     "home": 2,
-     "probability": 11.4
-    },
-    {
-     "away": 0,
      "home": 3,
-     "probability": 10.3
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 8.7
+     "probability": 11.6
     },
     {
      "away": 0,
-     "home": 1,
-     "probability": 8.4
+     "home": 2,
+     "probability": 11.0
+    },
+    {
+     "away": 0,
+     "home": 4,
+     "probability": 9.2
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.9
+     "probability": 7.6
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 7.2
     }
    ],
    "matches_used": {
     "away": 12,
     "home": 12
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 67.5,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 73.3,
    "score_grid": [
     [
-     3.1,
-     2.3,
-     0.9,
-     0.2,
+     2.2,
+     1.4,
+     0.5,
+     0.1,
      0.0
     ],
     [
-     8.4,
-     6.4,
-     2.4,
-     0.6,
-     0.1
-    ],
-    [
-     11.4,
-     8.7,
-     3.3,
-     0.8,
-     0.2
-    ],
-    [
-     10.3,
-     7.9,
-     3.0,
-     0.8,
-     0.1
-    ],
-    [
      7.0,
-     5.4,
-     2.0,
+     4.6,
+     1.5,
+     0.3,
+     0.1
+    ],
+    [
+     11.0,
+     7.2,
+     2.4,
      0.5,
+     0.1
+    ],
+    [
+     11.6,
+     7.6,
+     2.5,
+     0.5,
+     0.1
+    ],
+    [
+     9.2,
+     6.0,
+     2.0,
+     0.4,
      0.1
     ]
    ]
@@ -1261,5 +1272,5 @@
  "opponent": "CF Estrela da Amadora",
  "opponent_fd_id": 9136,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:18:28Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }

@@ -189,17 +189,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.4,
-   "away_win": 22.2,
+   "away_clean_sheet": 22.6,
+   "away_win": 22.3,
+   "base": {
+    "away_win": 22.2,
+    "draw": 26.2,
+    "home_win": 51.6
+   },
    "both_score": 45.4,
    "confidence": "moyen",
-   "draw": 26.2,
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 11,
+    "goal_shift_pct": 0.4,
+    "motivation_gap": -12
+   },
+   "draw": 26.3,
    "expected_goals": {
     "away": 0.88,
-    "home": 1.5
+    "home": 1.49
    },
-   "home_clean_sheet": 41.5,
-   "home_win": 51.6,
+   "home_clean_sheet": 41.3,
+   "home_win": 51.4,
    "kind": "estimation",
    "likely_scores": [
     {
@@ -210,12 +221,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 12.2
+     "probability": 12.3
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.3
     },
     {
      "away": 0,
@@ -232,8 +243,8 @@
     "away": 13,
     "home": 13
    },
-   "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
-   "over_2_5": 42.4,
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 42.3,
    "score_grid": [
     [
      9.3,
@@ -244,21 +255,21 @@
     ],
     [
      13.9,
-     12.2,
+     12.3,
      5.4,
      1.6,
-     0.3
+     0.4
     ],
     [
-     10.4,
+     10.3,
      9.1,
      4.0,
      1.2,
      0.3
     ],
     [
-     5.2,
-     4.6,
+     5.1,
+     4.5,
      2.0,
      0.6,
      0.1
@@ -1382,5 +1393,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T17:10:14Z"
+ "updated_at": "2026-12-03T18:15:04Z"
 }
