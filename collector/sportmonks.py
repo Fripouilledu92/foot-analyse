@@ -36,7 +36,7 @@ OFFSET = 900000
 STATUS = {"FT": "FINISHED", "AET": "FINISHED", "FT_PEN": "FINISHED", "NS": "TIMED", "TBA": "SCHEDULED", "POSTP": "POSTPONED",
           "CANCL": "CANCELLED", "SUSP": "SUSPENDED", "ABAN": "CANCELLED", "AWARDED": "FINISHED", "WO": "FINISHED"}
 DB = c.DATA / "_smdb"
-PER_RUN = int(os.environ.get("SM_PER_RUN", "30"))      # feuilles de match lues par passage : la limite est de 180 appels par heure,
+PER_RUN = int(os.environ.get("SM_PER_RUN", "25"))      # feuilles de match lues par passage : la limite est de 180 appels par heure,
                                                        # et le calendrier doit toujours pouvoir passer avant
 TIME_BUDGET = int(os.environ.get("SM_TIME_BUDGET", "150"))
 DETAIL = "participants;scores;state;lineups.details.type;sidelined.sideline.player;sidelined.sideline.type"
@@ -142,6 +142,63 @@ def calendar():
         print(f"Sportmonks : calendrier {code} à jour, {len(matches)} matchs dont {finished} terminés, {len(ranked)} équipes")
 
 
+def upcoming(state, index):
+    """Indisponibles et composition des matchs des deux prochains jours, dans les championnats couverts.
+
+    Relu toutes les 3 heures, et à chaque passage dans les 100 minutes qui précèdent le coup d'envoi (la composition
+    officielle paraît environ une heure avant). Rangé par match dans data/_smdb/next.json."""
+    path = DB / "next.json"
+    store = c.read(path, {"fixtures": {}, "fetched": {}})
+    back = {v: int(k) for k, v in index.get("teams", {}).items()}       # équipe Sportmonks -> notre identifiant
+    today, limit = c.NOW.strftime("%Y-%m-%d"), (c.NOW + timedelta(days=2)).strftime("%Y-%m-%d")
+    read = 0
+    for code in LEAGUES:
+        for f in (state["listed"].get(code) or {}).get("fixtures", []):
+            if f["done"] or not (today <= f["date"] <= limit):
+                continue
+            last, kick = store["fetched"].get(str(f["id"])), store["fixtures"].get(str(f["id"]), {}).get("kickoff")
+            soon = bool(kick) and c.parse(kick) - timedelta(minutes=100) <= c.NOW <= c.parse(kick) + timedelta(minutes=10)
+            if last and not soon and c.parse(last) > c.NOW - timedelta(hours=3):
+                continue
+            fx = get(f"/fixtures/{f['id']}", include="participants;state;lineups;sidelined.sideline.player;sidelined.sideline.type").get("data") or {}
+            read += 1
+            sides = {}
+            for part in fx.get("participants") or []:
+                tid = part["id"]
+                fd = OFFSET + tid if code in NATIVE else back.get(tid)
+                rows = [r for r in fx.get("lineups") or [] if r.get("team_id") == tid and r.get("player_name")]
+                out = []
+                for x in fx.get("sidelined") or []:
+                    sl = x.get("sideline") or {}
+                    if (sl.get("team_id") or x.get("participant_id")) != tid:
+                        continue
+                    nm = (sl.get("player") or {}).get("display_name") or (sl.get("player") or {}).get("name")
+                    if nm:
+                        out.append({"player": nm, "reason": (sl.get("type") or {}).get("name") or sl.get("category") or "motif non précisé",
+                                    "since": sl.get("start_date"), "until": sl.get("end_date")})
+                sides[(part.get("meta") or {}).get("location") or str(tid)] = {
+                    "fd_id": fd, "name": part.get("name"), "sidelined": out,
+                    "xi": [r["player_name"] for r in rows if r.get("type_id") == 11], "bench": [r["player_name"] for r in rows if r.get("type_id") == 12]}
+            store["fixtures"][str(f["id"])] = {"league": code, "date": f["date"], "kickoff": (fx.get("starting_at") or "").replace(" ", "T") + "Z",
+                                               "fetched_at": c.iso(c.NOW), **sides}
+            store["fetched"][str(f["id"])] = c.iso(c.NOW)
+    keep = {k for k, v in store["fixtures"].items() if v.get("date", "") >= (c.NOW - timedelta(days=1)).strftime("%Y-%m-%d")}
+    store = {"fixtures": {k: v for k, v in store["fixtures"].items() if k in keep}, "fetched": {k: v for k, v in store["fetched"].items() if k in keep}}
+    c.write(path, store)
+    return read
+
+
+def next_for(team_fd, opp_fd, home, kickoff):
+    """Ce que Sportmonks sait du prochain match entre ces deux équipes : (notre côté, côté adverse, date de relevé)."""
+    if not team_fd or not opp_fd or not kickoff:
+        return None
+    for fx in (c.read(DB / "next.json", {}) or {}).get("fixtures", {}).values():
+        h, a = fx.get("home") or {}, fx.get("away") or {}
+        if fx.get("date") == kickoff[:10] and {h.get("fd_id"), a.get("fd_id")} == {team_fd, opp_fd}:
+            return (h, a, fx["fetched_at"]) if h.get("fd_id") == team_fd else (a, h, fx["fetched_at"])
+    return None
+
+
 def scorers():
     """Buteurs des championnats propres à Sportmonks, comptés dans les feuilles de match déjà lues."""
     for code in NATIVE:
@@ -226,10 +283,16 @@ def main():
     index = c.read(DB / "index.json", {"teams": {}})
     read = 0
     try:
+        # D'abord la liste des matchs de chaque championnat, puis les matchs à venir (indisponibles, composition) :
+        # ils passent avant le rattrapage de l'historique, qui peut attendre.
         for code, league in LEAGUES.items():
             listed = state["listed"].get(code)
             if not listed or c.parse(listed["at"]) < c.NOW - timedelta(hours=6):
-                listed = state["listed"][code] = {"at": c.iso(c.NOW), "fixtures": list_fixtures(league)}
+                state["listed"][code] = {"at": c.iso(c.NOW), "fixtures": list_fixtures(league)}
+        seen = upcoming(state, index)
+        print(f"Sportmonks : {seen} match(s) à venir relu(s) (indisponibles, composition)")
+        for code, league in LEAGUES.items():
+            listed = state["listed"][code]
             todo = [f for f in listed["fixtures"] if f["done"] and str(f["id"]) not in state["done"]]
             todo.sort(key=lambda f: f["date"], reverse=True)          # les plus récents d'abord, puis on remonte la saison
             dbs = {}
@@ -248,6 +311,7 @@ def main():
             every = {int(p.stem): c.read(p, {}) for p in DB.glob("*.json") if p.stem.isdigit()}
             mine = {k: v for k, v in every.items() if v.get("league") == code}
             index["teams"].update({str(OFFSET + k): k for k in mine} if code in NATIVE else link_teams(code, mine))
+
     except Stop as e:
         print(f"Sportmonks : arrêt pour ce passage ({e}), reprise au suivant")
     c.write(DB / "state.json", state)

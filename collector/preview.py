@@ -652,12 +652,13 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
     missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers, results, opp_results,
                                fd_ids=(team["fd_id"], opp_id))
     # Composition officielle : un fait, qui peut corriger l'estimation.
-    lu = lineups.load(tdir, m)
+    lu = lineups.load(tdir, m) or lineups.from_sportmonks(m, team.get("af_id"), (team["fd_id"], opp_id))
+    af_team = team.get("af_id") or -2
     team_lu = opp_lu = None
     if lu:
-        team_lu = lineups.check(lu, team.get("af_id"), True, scorers, sum(r["goals_for"] for r in results),
-                                lineups.usual_starters(players))
-        opp_lu = lineups.check(lu, team.get("af_id"), False, opp_scorers, sum(r["goals_for"] for r in opp_results))
+        usual = None if str(lu.get("source", "")).startswith("sportmonks") else lineups.usual_starters(players)   # identifiants différents
+        team_lu = lineups.check(lu, af_team, True, scorers, sum(r["goals_for"] for r in results), usual)
+        opp_lu = lineups.check(lu, af_team, False, opp_scorers, sum(r["goals_for"] for r in opp_results))
     f_team, f_opp = (team_lu or {}).get("factor", 1.0), (opp_lu or {}).get("factor", 1.0)
     d_team = d_opp = 1.0
     why = "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"

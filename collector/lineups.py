@@ -113,6 +113,17 @@ def key_players(scorers, limit=5):
     return [p for p in ranked if p["goals"] + p["assists"] >= 2][:limit]
 
 
+def from_sportmonks(m, team_af_id, fd_ids):
+    """Composition officielle relevée par Sportmonks, remise au format habituel. None si elle n'est pas encore parue."""
+    nxt = sportmonks.next_for(fd_ids[0], fd_ids[1], m["home"], m["kickoff"])
+    if not nxt or len(nxt[0].get("xi") or []) < 11 or len(nxt[1].get("xi") or []) < 11:
+        return None
+    side = lambda s, tid: {"team": {"id": tid, "name": s.get("name")}, "formation": None, "coach": None,
+                           "startXI": [{"player": {"id": None, "name": n}} for n in s["xi"]],
+                           "substitutes": [{"player": {"id": None, "name": n}} for n in s.get("bench") or []]}
+    return {"source": "sportmonks.com", "captured_at": nxt[2], "lineups": [side(nxt[0], team_af_id or -2), side(nxt[1], -1)]}
+
+
 def load(tdir, m):
     """Composition officielle capturée pour ce match, si elle existe."""
     fixtures = c.read(tdir / "af_fixtures.json", {})
@@ -159,7 +170,7 @@ def check(lineup, af_team_id, is_team, scorers, team_goals, usual=None):
         "goal_share_missing_pct": round(100 * share, 1),
         "factor": round(max(MIN_FACTOR, 1 - 0.5 * share), 3),
         "summary_fr": (f"{name} : " + " ; ".join(bits)) if bits else f"{name} : tous les joueurs décisifs sont titulaires",
-        "source": "api-football.com (composition officielle)",
+        "source": (lineup.get("source") or "api-football.com") + " (composition officielle)",
     }
 
 
@@ -214,12 +225,21 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
     fid = m["key"][3:] if m["key"].startswith("af-") else next(
         (k for k, fx in fixtures.items() if fx["utc_date"][:10] == m["kickoff"][:10]), None)
     data = c.read(c.DATA / "_injuries" / f"{m['kickoff'][:10]}.json", None)
-    if not fid or not data:
-        return None
-    items = [x for x in data["items"] if str(x["fixture"]) == str(fid)]
+    items = [x for x in (data or {}).get("items", []) if fid and str(x["fixture"]) == str(fid)]
+    source, fetched = "api-football.com (liste officielle des absents)", (data or {}).get("fetched_at")
     if not items:
-        # Aucune ligne pour ce match : le fournisseur ne couvre pas ce championnat, ou la liste n'est pas encore relevée.
-        # On ne peut pas en conclure qu'il n'y a aucun absent : l'information manque.
+        # Pas de liste chez le premier fournisseur (championnat non couvert, liste pas relevée, ou compte indisponible) :
+        # on prend les joueurs indisponibles relevés par Sportmonks, quand le championnat est couvert.
+        nxt = sportmonks.next_for(fd_ids[0], fd_ids[1], m["home"], m["kickoff"])
+        if nxt and (nxt[0].get("sidelined") or nxt[1].get("sidelined")):
+            mine_id = team_af_id or -2
+            items = [{"team_id": mine_id if k == 0 else -1, "player": x["player"], "type": "Missing Fixture",
+                      "reason": x["reason"] + (f", retour prévu le {x['until']}" if x.get("until") else "")}
+                     for k in (0, 1) for x in nxt[k]["sidelined"]]
+            team_af_id = mine_id
+            source, fetched = "sportmonks.com (joueurs indisponibles)", nxt[2]
+    if not items:
+        # Aucune ligne pour ce match : on ne peut pas en conclure qu'il n'y a aucun absent, l'information manque.
         return None
     history = c.read(HISTORY, {})
     dbs = {}
@@ -269,7 +289,7 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
                 # que plusieurs absents partagent souvent les mêmes matchs « sans eux » et se compteraient en double.
                 "factor": round(max(MIN_FACTOR, min(1.02, f_att)), 3),
                 "factor_defense": round(max(0.98, min(1.30, f_def)), 3)}
-    return {"source": "api-football.com (liste officielle des absents)", "fetched_at": data["fetched_at"],
+    return {"source": source, "fetched_at": fetched,
             "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, "
                       "sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui "
                       "et par les matchs qu'il a déjà manqués",

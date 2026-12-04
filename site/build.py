@@ -131,11 +131,15 @@ def main():
         played = ((facts.get("win_stats") or {}).get("overall") or {}).get("played") or 0
         analysed = len((read(DATA / t["slug"] / "news_analysis.json") or {}).get("items") or {})
         rated = len((read(DATA / t["slug"] / "ratings.json") or {}).get("matches") or [])
+        sm = ((read(DATA / "_smdb" / "index.json") or {}).get("teams") or {}).get(str(t.get("fd_id")))
+        sheets = len((read(DATA / "_smdb" / f"{sm}.json") or {}).get("matches") or {}) if sm else 0
+        with_xg = (facts.get("quality") or {}).get("matches") or 0
         checks = [("résultats de la saison", played >= 8, f"{played} match(s) joué(s)"),
-                  ("presse", analysed >= 50, f"{analysed} article(s) analysé(s)"),
-                  ("joueurs", rated >= 3, f"{rated} match(s) avec statistiques par joueur")]
+                  ("qualité des occasions (buts attendus)", with_xg >= 8, f"{with_xg} match(s) avec buts attendus et tirs"),
+                  ("joueurs", max(rated, sheets) >= 3, f"{max(rated, sheets)} feuille(s) de match avec statistiques par joueur"),
+                  ("presse", analysed >= 50, f"{analysed} article(s) analysé(s)")]
         ok = sum(c[1] for c in checks)
-        return {"level": "complète" if ok == 3 else "partielle" if ok == 2 else "en construction",
+        return {"level": "complète" if ok == 4 else "partielle" if ok >= 2 else "en construction",
                 "checks": [{"label": c[0], "ok": c[1], "detail": c[2]} for c in checks]}
 
     def prev_day(t):
