@@ -13,6 +13,7 @@ Après le match, le pronostic figé est comparé au résultat dans verdicts.json
 import hashlib
 import json
 import math
+import time
 import os
 import sys
 from datetime import timedelta
@@ -304,6 +305,8 @@ def ranks(standings, comps):
     return None
 
 
+STARTED = time.monotonic()
+OPP_PRESS_BUDGET = int(os.environ.get("OPP_PRESS_BUDGET", "150"))   # secondes par passage pour la presse des adversaires
 CTX = {"sims": {}, "base": None}  # simulations de fin de saison et repères, calculés une fois par passage
 
 
@@ -626,7 +629,9 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                     "reason": "adversaire absent des compétitions couvertes par les données gratuites"}
 
     opp_dir = c.DATA / "_opponents" / news.normalize(m["opponent"]).replace(" ", "-")
-    if first:  # la presse de l'adversaire n'est suivie que pour le prochain match
+    # La presse de l'adversaire n'est suivie que pour le prochain match, et seulement tant que le temps alloué
+    # à ce passage n'est pas écoulé : avec beaucoup d'équipes, cette étape devenait la plus longue de la collecte.
+    if first and time.monotonic() - STARTED < OPP_PRESS_BUDGET:
         pseudo = {"slug": str(opp_dir.relative_to(c.DATA)), "name": m["opponent"],
                   "news_query": f'"{m["opponent"]}"'}
         try:
