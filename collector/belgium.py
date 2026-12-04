@@ -94,6 +94,12 @@ def main():
             return FRENCH[k]
         best = max(names, key=lambda n: odds.likeness([n], label), default=None)
         return best if best and odds.likeness([best], label) >= 0.75 else None
+    if not offers:
+        # Winamax illisible à ce passage : on garde les matchs à venir déjà connus plutôt que de les effacer.
+        for m in (old or {}).get("matches", []):
+            if m["status"] != "FINISHED" and m["utc_date"] > c.iso(c.NOW) and (m["home"], m["away"], m["utc_date"][:10]) not in known:
+                matches.append(m)
+                coming += 1
     for o in offers or []:
         if o.get("tournament") != TOURNAMENT:
             continue
@@ -109,7 +115,7 @@ def main():
     matches.sort(key=lambda m: m["utc_date"])
     c.write(path, {"source": "football-data.co.uk (résultats) et winamax.fr (matchs à venir proposés)", "competition": CODE,
                    # Si Winamax n'a rien renvoyé cette fois, on réessaie dès le passage suivant au lieu d'attendre trois heures.
-                   "fetched_at": c.iso(c.NOW if coming else c.NOW - timedelta(hours=3)), "v": 2, "name": NAME, "matches": matches})
+                   "fetched_at": c.iso(c.NOW if offers else c.NOW - timedelta(hours=3)), "v": 2, "name": NAME, "matches": matches})
     c.write(c.DATA / "_stats" / f"{CODE}.json", {"source": "football-data.co.uk (fichier public de la saison)", "fetched_at": c.iso(c.NOW),
                                                 "rows": len(stats), "matched": len(stats), "matches": stats})
     table = {}

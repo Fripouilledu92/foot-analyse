@@ -77,6 +77,10 @@ def fetch():
         out.append({"home": m.get("competitor1Name") or "", "away": m.get("competitor2Name") or "",
                     "start": datetime.fromtimestamp(m["matchStart"], timezone.utc), "odds": odds,
                     "tournament": (state.get("tournaments", {}).get(str(m.get("tournamentId"))) or {}).get("tournamentName")})
+    if not out:
+        # Page lue mais sans aucun match : Winamax ne sert pas son offre à tous les serveurs (accès limité selon le pays).
+        # On le traite comme une lecture manquée : les dernières cotes connues sont conservées.
+        return None, "page sans aucun match, accès probablement restreint depuis ce serveur"
     return out, None
 
 
