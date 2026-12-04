@@ -6,17 +6,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 4,
-    "availability": 48,
+    "availability": 58,
     "doubtful": 1,
-    "factor": 0.862,
-    "factor_defense": 1.045,
+    "factor": 0.87,
+    "factor_defense": 0.983,
     "goal_share_missing_pct": 23.1,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 8.6,
+      "chances_created": 3,
       "goals": 3,
       "key": true,
       "missed": 1,
@@ -25,13 +25,13 @@
       "seen": null,
       "status": "absent",
       "weight": "fort",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "why": "titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -39,29 +39,36 @@
       "reason": "Muscle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 5.7,
+      "chances_created": 2,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 1,
       "player": "J. McAtee",
       "reason": "Muscle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.38,
+       "goals_for": 1.0,
+       "goals_for_season": 1.0,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 1 match(s) : 1.0 but(s) marqué(s) par match contre 1.0 en moyenne, 1.0 encaissé(s) contre 1.38 ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -69,23 +76,30 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 2.9,
+      "chances_created": 1,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 1,
       "player": "N. Milenkovic",
       "reason": "Illness",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.38,
+       "goals_for": 1.0,
+       "goals_for_season": 1.0,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 1 match(s) : 1.0 but(s) marqué(s) par match contre 1.0 en moyenne, 1.0 encaissé(s) contre 1.38 ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.885
@@ -93,32 +107,39 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 5,
-    "availability": 46,
+    "availability": 0,
     "doubtful": 3,
-    "factor": 0.925,
-    "factor_defense": 1.064,
+    "factor": 0.6,
+    "factor_defense": 0.923,
     "goal_share_missing_pct": 7.7,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 1.6,
+      "chances_created": 1,
       "goals": 2,
       "key": true,
       "missed": 3,
       "player": "M. Yalcouye",
       "reason": "Knee Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.77,
+       "goals_for": 0.0,
+       "goals_for_season": 2.0,
+       "matches": 3,
+       "points_per_game": 0.33
+      },
       "status": "absent",
-      "weight": "moyen",
-      "why": "a déjà manqué environ 3 des 13 matchs joués"
+      "weight": "fort",
+      "why": "sans lui sur 3 match(s) : 0.0 but(s) marqué(s) par match contre 2.0 en moyenne, 1.0 encaissé(s) contre 0.77 ; a déjà manqué environ 3 des 13 matchs joués ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -126,14 +147,14 @@
       "reason": "Ankle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -141,29 +162,36 @@
       "reason": "Hamstring Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 3,
       "player": "M. O'Riley",
       "reason": "Ankle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.33,
+       "goals_against_season": 0.77,
+       "goals_for": 0.67,
+       "goals_for_season": 2.0,
+       "matches": 3,
+       "points_per_game": 1.33
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 3 match(s) : 0.67 but(s) marqué(s) par match contre 2.0 en moyenne, 0.33 encaissé(s) contre 0.77 ; a déjà manqué environ 3 des 13 matchs joués ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -171,29 +199,36 @@
       "reason": "Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 1.6,
+      "chances_created": 1,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 2,
       "player": "L. Dunk",
       "reason": "Hip Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.5,
+       "goals_against_season": 0.77,
+       "goals_for": 0.0,
+       "goals_for_season": 2.0,
+       "matches": 2,
+       "points_per_game": 0.5
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 2 match(s) : 0.0 but(s) marqué(s) par match contre 2.0 en moyenne, 0.5 encaissé(s) contre 0.77 ; a déjà manqué environ 2 des 13 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -201,23 +236,30 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 1.6,
+      "chances_created": 1,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 1,
       "player": "M. Wieffer",
       "reason": "Ankle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 0.77,
+       "goals_for": 0.0,
+       "goals_for_season": 2.0,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 1 match(s) : 0.0 but(s) marqué(s) par match contre 2.0 en moyenne, 0.0 encaissé(s) contre 0.77"
      }
     ],
     "raw_factor": 0.962
@@ -240,6 +282,23 @@
     "team": "Nottingham Forest FC",
     "time": "2026-12-04T14:19:22Z",
     "title": "L. Delap forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "M. O'Riley (0 buts, 0 passes décisives) est annoncé absent : Ankle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Brighton & Hove Albion FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "M. O'Riley forfait"
    },
    {
     "confirmed": true,
@@ -414,8 +473,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 44,
-    "team": 55
+    "opponent": 45,
+    "team": 51
    },
    "motivation": {
     "confidence": "faible",
@@ -438,9 +497,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.6,
-    "draw": -1.4,
-    "home": -8.2
+    "away": -6.9,
+    "draw": 3.8,
+    "home": 3.1
    },
    "implied": {
     "away": 39.0,
@@ -449,9 +508,9 @@
    },
    "margin_pct": 11.5,
    "model": {
-    "away": 48.6,
-    "draw": 25.8,
-    "home": 25.6
+    "away": 32.1,
+    "draw": 31.0,
+    "home": 36.9
    },
    "odds": {
     "away": 2.3,
@@ -485,61 +544,61 @@
      "draw": 24.7,
      "home_win": 30.1
     },
-    "factor_away": 0.967,
-    "factor_home": 0.917,
+    "factor_away": 0.59,
+    "factor_home": 0.803,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 37.3,
-   "away_win": 48.6,
+   "away_clean_sheet": 36.6,
+   "away_win": 32.1,
    "base": {
     "away_win": 45.2,
     "draw": 24.7,
     "home_win": 30.1
    },
-   "both_score": 47.8,
+   "both_score": 38.2,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 11,
-    "goal_shift_pct": 3.8,
+    "form_gap": 6,
+    "goal_shift_pct": 2.7,
     "level_note": null,
     "motivation_gap": 10
    },
-   "draw": 25.8,
+   "draw": 31.0,
    "expected_goals": {
-    "away": 1.43,
-    "home": 0.99
+    "away": 0.92,
+    "home": 1.01
    },
-   "home_clean_sheet": 23.8,
-   "home_win": 25.6,
+   "home_clean_sheet": 39.8,
+   "home_win": 36.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 1,
-     "home": 0,
-     "probability": 12.7
-    },
-    {
-     "away": 1,
+     "away": 0,
      "home": 1,
-     "probability": 12.6
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 9.1
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 9.0
+     "probability": 14.6
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 8.9
+     "probability": 14.6
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 13.5
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 13.4
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 7.4
     }
    ],
    "matches_used": {
@@ -547,42 +606,42 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.6,
+   "over_2_5": 30.4,
    "score_grid": [
     [
-     8.9,
-     12.7,
-     9.1,
-     4.4,
-     1.6
-    ],
-    [
-     8.8,
-     12.6,
-     9.0,
-     4.3,
-     1.5
-    ],
-    [
-     4.3,
+     14.6,
+     13.4,
      6.2,
-     4.5,
-     2.1,
-     0.8
+     1.9,
+     0.4
     ],
     [
-     1.4,
-     2.0,
-     1.5,
-     0.7,
-     0.3
+     14.6,
+     13.5,
+     6.2,
+     1.9,
+     0.4
     ],
     [
-     0.4,
-     0.5,
-     0.4,
-     0.2,
+     7.4,
+     6.8,
+     3.1,
+     1.0,
+     0.2
+    ],
+    [
+     2.5,
+     2.3,
+     1.0,
+     0.3,
      0.1
+    ],
+    [
+     0.6,
+     0.6,
+     0.3,
+     0.1,
+     0.0
     ]
    ],
    "style": {
@@ -594,9 +653,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 47.4,
-     "draw": 26.7,
-     "home_win": 26.0
+     "away_win": 32.0,
+     "draw": 31.5,
+     "home_win": 36.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -1081,7 +1140,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "4 absent(s) et 1 incertain(s) annoncés ; 23.1 % des buts de l'équipe manquants",
-       "value": 48,
+       "value": 58,
        "weight": 7
       },
       {
@@ -1104,7 +1163,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 44
+     "value": 45
     },
     "motivation": {
      "components": [
@@ -1399,7 +1458,7 @@
       "Jack Hinshelwood",
       "Justin Kluivert",
       "Lewis Dunk",
-      "Luka Vušković",
+      "Luka Vuskovic",
       "Marco Rose",
       "Pascal Gross",
       "Pascal Groß"
@@ -1626,7 +1685,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Alphadjo Cissé"
+      "Alphadjo Cisse"
      ],
      "resume": "Alphadjo Cissé est dans le viseur de Chelsea et Brighton.",
      "ton": "neutre"
@@ -1640,7 +1699,7 @@
      "impact": "moyen",
      "nb_sources": 4,
      "personnes": [
-      "Luka Vuskovic",
+      "Luka Vušković",
       "Mauro Vuskovic"
      ],
      "resume": "Luka Vuskovic déclare que le refus de quatre entraîneurs de Tottenham a facilité son transfert à Brighton.",
@@ -2013,7 +2072,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 3 incertain(s) annoncés ; 7.7 % des buts de l'équipe manquants",
-       "value": 46,
+       "value": 0,
        "weight": 7
       },
       {
@@ -2036,7 +2095,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 55
+     "value": 52
     },
     "motivation": {
      "components": [
@@ -2328,13 +2387,13 @@
  "key": "fd-560680",
  "kickoff": "2026-12-05T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Nottingham Forest présente une défense encaissant 1.38 but par match sur la saison. L'équipe a remporté deux de ses cinq derniers matchs mais reste sur un match nul face à Hull City FC.",
+  "adversaire_fr": "Nottingham Forest affiche une moyenne de 1.0 but marqué et 1.38 but encaissé par match cette saison en Premier League. L'équipe a battu Chelsea trois buts à deux lors de ses cinq derniers matchs à domicile.",
   "available": true,
-  "conclusion_fr": "Le forfait de L. Delap et celui de M. Yalcouye ont été confirmés. Brighton part avec un avantage selon les estimations du modèle. Le niveau de confiance est faible en raison des incertitudes sur les compositions et les absences.",
+  "conclusion_fr": "En raison de l'absence confirmée de L. Delap pour Nottingham Forest et des forfaits confirmés de M. O'Riley et M. Yalcouyé pour Brighton, le modèle ajuste les forces en présence. Le niveau de confiance est faible car les estimations reposent sur un modèle statistique simple et des notes de forme et de motivation incertaines.",
   "confiance": "faible",
-  "enjeux_fr": "Brighton & Hove Albion FC vise le titre en Premier League et souhaite conforter sa quatrième place. Nottingham Forest FC lutte pour son maintien et cherche à s'éloigner de la zone rouge.",
-  "facts_hash": "afd464dc72c4",
-  "generated_at": "2026-12-04T14:35:30Z",
+  "enjeux_fr": "Nottingham Forest lutte pour le maintien en Premier League avec la quinzième place. Brighton & Hove Albion vise le titre et occupe la quatrième place au classement.",
+  "facts_hash": "b6f67c0b7fdc",
+  "generated_at": "2026-12-04T15:18:11Z",
   "joueurs_cles": [
    "Pascal Groß",
    "Jack Hinshelwood",
@@ -2350,13 +2409,13 @@
    "Igor Jesus"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car les notes de motivation reposent sur des estimations fragiles et plusieurs joueurs importants sont absents ou incertains des deux côtés.",
-  "rapport_de_force_fr": "Brighton dispose d'une meilleure forme avec une note de 55 contre 44 pour Nottingham Forest. Les visiteurs possèdent également un avantage sur le plan de la motivation avec 58 contre 42.",
-  "scenario_fr": "Le modèle statistique estime une victoire de Brighton à 48.6 pour cent contre 25.6 pour cent pour Nottingham Forest et 25.8 pour cent de match nul. Les scores les plus probables incluent le zéro à un et un partout."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les indicateurs de forme et de motivation proviennent d'estimations et le modèle statistique simple indique des probabilités très serrées entre les deux équipes.",
+  "rapport_de_force_fr": "Brighton présente une meilleure note de forme comparable que Nottingham Forest, ainsi qu'une motivation estimée supérieure. Le modèle statistique simple accorde une chance de victoire estimée à 36.9 pour cent pour Nottingham Forest et 32.1 pour cent pour Brighton, avec 31.0 pour cent de match nul.",
+  "scenario_fr": "Les estimations de buts attendus par le modèle sont proches avec environ 1.01 pour Nottingham Forest et 0.92 pour Brighton. Les scores les plus probables incluent le match nul zéro à zéro et la victoire un à zéro pour l'une ou l'autre équipe."
  },
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T14:35:30Z"
+ "updated_at": "2026-12-04T15:18:11Z"
 }

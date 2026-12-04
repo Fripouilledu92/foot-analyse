@@ -6,17 +6,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
-    "availability": 81,
+    "availability": 46,
     "doubtful": 1,
-    "factor": 0.981,
-    "factor_defense": 1.025,
+    "factor": 0.887,
+    "factor_defense": 1.145,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -29,9 +29,9 @@
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -39,23 +39,30 @@
       "reason": "Knee Injury - ACL",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 7.3,
+      "chances_created": 3,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 1,
       "player": "G. Gudmundsson",
       "reason": "Back Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 2.0,
+       "goals_against_season": 0.85,
+       "goals_for": 0.0,
+       "goals_for_season": 1.31,
+       "matches": 1,
+       "points_per_game": 0.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 1 match(s) : 0.0 but(s) marqué(s) par match contre 1.31 en moyenne, 2.0 encaissé(s) contre 0.85 ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -228,7 +235,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 63,
+    "opponent": 60,
     "team": 34
    },
    "motivation": {
@@ -265,61 +272,61 @@
      "draw": 20.4,
      "home_win": 64.7
     },
-    "factor_away": 1.025,
-    "factor_home": 0.981,
+    "factor_away": 1.145,
+    "factor_home": 0.887,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 12.1,
-   "away_win": 13.4,
+   "away_clean_sheet": 15.0,
+   "away_win": 15.7,
    "base": {
     "away_win": 14.9,
     "draw": 20.4,
     "home_win": 64.7
    },
-   "both_score": 49.0,
+   "both_score": 47.6,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -29,
-    "goal_shift_pct": -4.9,
+    "form_gap": -26,
+    "goal_shift_pct": -4.4,
     "level_note": null,
     "motivation_gap": 5
    },
-   "draw": 19.6,
+   "draw": 21.8,
    "expected_goals": {
     "away": 0.82,
-    "home": 2.11
+    "home": 1.9
    },
-   "home_clean_sheet": 44.3,
-   "home_win": 67.0,
+   "home_clean_sheet": 44.0,
+   "home_win": 62.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 12.5
+    },
     {
      "away": 0,
      "home": 2,
      "probability": 11.9
     },
     {
-     "away": 0,
+     "away": 1,
      "home": 1,
-     "probability": 11.3
+     "probability": 10.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.7
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 9.2
+     "probability": 9.8
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.4
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -327,41 +334,41 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.0,
+   "over_2_5": 51.1,
    "score_grid": [
     [
+     6.6,
      5.4,
-     4.4,
-     1.8,
-     0.5,
+     2.2,
+     0.6,
      0.1
     ],
     [
-     11.3,
-     9.2,
-     3.8,
-     1.0,
+     12.5,
+     10.3,
+     4.2,
+     1.2,
      0.2
     ],
     [
      11.9,
-     9.7,
+     9.8,
      4.0,
      1.1,
      0.2
     ],
     [
-     8.4,
-     6.9,
-     2.8,
-     0.8,
-     0.2
+     7.5,
+     6.2,
+     2.5,
+     0.7,
+     0.1
     ],
     [
-     4.4,
      3.6,
-     1.5,
-     0.4,
+     2.9,
+     1.2,
+     0.3,
      0.1
     ]
    ],
@@ -374,9 +381,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 13.3,
-     "draw": 19.4,
-     "home_win": 67.3
+     "away_win": 15.6,
+     "draw": 21.6,
+     "home_win": 62.8
     },
     "effect": "presque neutre",
     "home": {
@@ -594,7 +601,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 81,
+       "value": 46,
        "weight": 7
       },
       {
@@ -617,7 +624,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 63
+     "value": 60
     },
     "motivation": {
      "components": [
@@ -1388,5 +1395,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T14:35:30Z"
+ "updated_at": "2026-12-04T15:18:11Z"
 }

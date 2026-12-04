@@ -6,17 +6,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 5,
-    "availability": 54,
+    "availability": 70,
     "doubtful": 0,
-    "factor": 0.917,
-    "factor_defense": 1.045,
+    "factor": 0.968,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 20.8,
     "list": [
      {
       "assists": 3,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 5,
       "key": true,
       "missed": 7,
@@ -25,13 +25,13 @@
       "seen": null,
       "status": "absent",
       "weight": "moyen",
-      "why": "déjà absent d'environ 7 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+      "why": "déjà absent d'environ 7 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -39,14 +39,14 @@
       "reason": "Ankle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -54,14 +54,14 @@
       "reason": "Back Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -69,14 +69,14 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -84,8 +84,8 @@
       "reason": "Muscle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.896
@@ -93,32 +93,39 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 5,
-    "availability": 56,
+    "availability": 73,
     "doubtful": 0,
-    "factor": 0.955,
-    "factor_defense": 1.049,
+    "factor": 1.08,
+    "factor_defense": 0.92,
     "goal_share_missing_pct": 2.6,
     "list": [
      {
       "assists": 3,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 2.2,
+      "chances_created": 2,
       "goals": 1,
       "key": false,
       "missed": 4,
       "player": "C. Gakpo",
       "reason": "Calf Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.67,
+       "goals_against_season": 1.22,
+       "goals_for": 2.33,
+       "goals_for_season": 2.11,
+       "matches": 3,
+       "points_per_game": 2.33
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "a déjà manqué environ 4 des 18 matchs joués"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 3 match(s) : 2.33 but(s) marqué(s) par match contre 2.11 en moyenne, 0.67 encaissé(s) contre 1.22 ; a déjà manqué environ 4 des 18 matchs joués"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -126,14 +133,14 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -141,29 +148,36 @@
       "reason": "Achilles Tendon Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 4,
       "player": "R. Gravenberch",
       "reason": "Heel Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.75,
+       "goals_against_season": 1.22,
+       "goals_for": 2.5,
+       "goals_for_season": 2.11,
+       "matches": 4,
+       "points_per_game": 2.5
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 4 match(s) : 2.5 but(s) marqué(s) par match contre 2.11 en moyenne, 0.75 encaissé(s) contre 1.22 ; a déjà manqué environ 4 des 18 matchs joués ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -171,8 +185,8 @@
       "reason": "Leg Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.987
@@ -352,8 +366,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 49,
-    "team": 80
+    "opponent": 51,
+    "team": 82
    },
    "motivation": {
     "confidence": "faible",
@@ -376,9 +390,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 7.3,
-    "draw": -2.5,
-    "home": -4.8
+    "away": 11.4,
+    "draw": -4.4,
+    "home": -7.0
    },
    "implied": {
     "away": 45.9,
@@ -387,9 +401,9 @@
    },
    "margin_pct": 12.3,
    "model": {
-    "away": 53.2,
-    "draw": 21.9,
-    "home": 24.9
+    "away": 57.3,
+    "draw": 20.0,
+    "home": 22.7
    },
    "odds": {
     "away": 1.94,
@@ -423,19 +437,19 @@
      "draw": 22.2,
      "home_win": 31.9
     },
-    "factor_away": 0.998,
-    "factor_home": 0.962,
+    "factor_away": 1.08,
+    "factor_home": 0.891,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 31.1,
-   "away_win": 53.2,
+   "away_clean_sheet": 29.1,
+   "away_win": 57.3,
    "base": {
     "away_win": 45.9,
     "draw": 22.2,
     "home_win": 31.9
    },
-   "both_score": 56.8,
+   "both_score": 60.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -444,40 +458,40 @@
     "level_note": null,
     "motivation_gap": 15
    },
-   "draw": 21.9,
+   "draw": 20.0,
    "expected_goals": {
-    "away": 1.74,
-    "home": 1.17
+    "away": 1.97,
+    "home": 1.23
    },
-   "home_clean_sheet": 17.6,
-   "home_win": 24.9,
+   "home_clean_sheet": 14.0,
+   "home_win": 22.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 9.9
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.6
+     "probability": 9.7
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.5
+     "probability": 8.0
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 8.3
+     "probability": 7.9
     },
     {
-     "away": 1,
-     "home": 2,
-     "probability": 6.5
+     "away": 3,
+     "home": 1,
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -485,41 +499,41 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 55.6,
+   "over_2_5": 62.0,
    "score_grid": [
     [
-     5.5,
-     9.5,
-     8.3,
-     4.8,
-     2.1
+     4.1,
+     8.0,
+     7.9,
+     5.2,
+     2.5
     ],
     [
+     5.0,
+     9.9,
+     9.7,
      6.4,
-     11.1,
-     9.6,
-     5.6,
-     2.4
+     3.1
     ],
     [
-     3.7,
-     6.5,
-     5.6,
-     3.3,
-     1.4
+     3.1,
+     6.1,
+     6.0,
+     3.9,
+     1.9
     ],
     [
-     1.5,
-     2.5,
-     2.2,
      1.3,
-     0.6
+     2.5,
+     2.5,
+     1.6,
+     0.8
     ],
     [
      0.4,
-     0.7,
-     0.6,
-     0.4,
+     0.8,
+     0.8,
+     0.5,
      0.2
     ]
    ],
@@ -532,9 +546,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 50.7,
-     "draw": 23.6,
-     "home_win": 25.6
+     "away_win": 54.4,
+     "draw": 21.9,
+     "home_win": 23.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -752,7 +766,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 20.8 % des buts de l'équipe manquants",
-       "value": 54,
+       "value": 70,
        "weight": 7
       },
       {
@@ -775,7 +789,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 49
+     "value": 51
     },
     "motivation": {
      "components": [
@@ -1581,7 +1595,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 2.6 % des buts de l'équipe manquants",
-       "value": 56,
+       "value": 73,
        "weight": 7
       },
       {
@@ -1604,7 +1618,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 75
+     "value": 77
     },
     "motivation": {
      "components": [
@@ -1937,5 +1951,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T14:35:30Z"
+ "updated_at": "2026-12-04T15:18:11Z"
 }

@@ -2,7 +2,59 @@
  "competition": "UEFA Champions League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Hansi Flick explique son erreur concernant la blessure aux ischio-jambiers de Lamine Yamal qui va rater la fin d'année 2026.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-lamine-yamal-cuisse",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://rmcsport.bfmtv.com/football/liga/il-se-sent-bien-mais-il-doit-se-reposer-hansi-flick-en-dit-plus-sur-l-absence-de-lamine-yamal-jusqu-en-2027_AV-202612040505.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.footmercato.net/a3360096841156304218-barca-hansi-flick-explique-pourquoi-il-sest-trompe-sur-la-blessure-de-lamine-yamal",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://rmcsport.bfmtv.com/football/liga/video-fc-barcelone-la-blessure-de-yamal-j-ai-confiance-en-mon-equipe-rassure-flick_VN-202612040586.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Barcelona",
+    "time": "2026-12-04T13:08:09Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Christensen et Bernal sont absents de l'entraînement du Barça, confirmant les difficultés de l'infirmerie aux côtés de Lamine Yamal.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "infirmerie-multiples-blessures-decembre-2026",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259106/flick-mima-goren.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259164/flick-aclara-lesiones-lamine-bernal-christensen.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Barcelona",
+    "time": "2026-12-04T11:56:37Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 1,
    "matches": [
@@ -667,7 +719,82 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "blessure",
+     "cle": "blessure-lamine-yamal-cuisse",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Fermín",
+      "Hansi Flick",
+      "Lamine Yamal",
+      "Olmo"
+     ],
+     "resume": "Hansi Flick explique son erreur concernant la blessure aux ischio-jambiers de Lamine Yamal qui va rater la fin d'année 2026.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "infirmerie-multiples-blessures-decembre-2026",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Christensen",
+      "De Jong",
+      "Lamine Yamal",
+      "Marc Bernal",
+      "Roony",
+      "Xavi Espart"
+     ],
+     "resume": "Christensen et Bernal sont absents de l'entraînement du Barça, confirmant les difficultés de l'infirmerie aux côtés de Lamine Yamal.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "tirage-copa-del-rey-zaragoza",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le FC Barcelone affrontera le Real Zaragoza lors des seizièmes de finale de la Copa del Rey 2026-27.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "options-remplacement-lamine-yamal",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Lamine Yamal"
+     ],
+     "resume": "Le FC Barcelone étudie plusieurs options pour remplacer Lamine Yamal suite à sa blessure.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "analyse-defensive-barca",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "La solidité défensive montrée par le Barça contre l'Atlético envoie un message fort contre le scepticisme.",
+     "ton": "positif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -913,9 +1040,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -943,9 +1070,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 85
+     "value": 79
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1249,5 +1376,5 @@
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:56:34Z"
+ "updated_at": "2026-12-04T15:18:11Z"
 }

@@ -6,41 +6,48 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 88,
+    "availability": 73,
     "doubtful": 1,
-    "factor": 0.989,
-    "factor_defense": 1.015,
+    "factor": 0.902,
+    "factor_defense": 1.024,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 11.7,
+      "chances_created": 7,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 0,
       "player": "E. Anderson",
       "reason": "Hip Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "moyen",
+      "why": "titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 5,
+      "chance_share_pct": 8.3,
+      "chances_created": 5,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 1,
       "player": "M. Nunes",
       "reason": "Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.23,
+       "goals_for": 1.0,
+       "goals_for_season": 2.0,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 1 match(s) : 1.0 but(s) marqué(s) par match contre 2.0 en moyenne, 1.0 encaissé(s) contre 1.23 ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -48,47 +55,61 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 6,
-    "availability": 48,
+    "availability": 45,
     "doubtful": 0,
-    "factor": 0.921,
-    "factor_defense": 1.061,
+    "factor": 1.002,
+    "factor_defense": 0.92,
     "goal_share_missing_pct": 8.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 7.3,
+      "chances_created": 3,
       "goals": 2,
       "key": true,
       "missed": 1,
       "player": "C. Wilson",
       "reason": "Foot Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.92,
+       "goals_for": 1.0,
+       "goals_for_season": 1.92,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "absent",
-      "weight": "moyen",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "weight": "fort",
+      "why": "sans lui sur 1 match(s) : 1.0 but(s) marqué(s) par match contre 1.92 en moyenne, 1.0 encaissé(s) contre 0.92 ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 3,
       "player": "N. Collins",
       "reason": "Knee Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.33,
+       "goals_against_season": 0.92,
+       "goals_for": 3.0,
+       "goals_for_season": 1.92,
+       "matches": 3,
+       "points_per_game": 2.33
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 3 match(s) : 3.0 but(s) marqué(s) par match contre 1.92 en moyenne, 0.33 encaissé(s) contre 0.92 ; a déjà manqué environ 3 des 13 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -96,14 +117,14 @@
       "reason": "Surgery",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -111,29 +132,36 @@
       "reason": "Hip Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 3,
       "player": "A. Hickey",
       "reason": "Hamstring Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.33,
+       "goals_against_season": 0.92,
+       "goals_for": 3.0,
+       "goals_for_season": 1.92,
+       "matches": 3,
+       "points_per_game": 2.33
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 3 match(s) : 3.0 but(s) marqué(s) par match contre 1.92 en moyenne, 0.33 encaissé(s) contre 0.92 ; a déjà manqué environ 3 des 13 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 4,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -141,14 +169,31 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.96
    }
   },
   "breaking": [
+   {
+    "confirmed": true,
+    "detail": "E. Anderson (0 buts, 0 passes décisives) est annoncé absent : Hip Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Manchester City FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "E. Anderson forfait"
+   },
    {
     "confirmed": true,
     "detail": "C. Wilson (2 buts, 0 passes décisives) est annoncé absent : Foot Injury.",
@@ -322,7 +367,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 54,
+    "opponent": 53,
     "team": 68
    },
    "motivation": {
@@ -346,9 +391,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -16.3,
-    "draw": 0.1,
-    "home": 16.2
+    "away": -21.9,
+    "draw": -0.8,
+    "home": 22.7
    },
    "implied": {
     "away": 48.1,
@@ -357,9 +402,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 31.8,
-    "draw": 23.6,
-    "home": 44.6
+    "away": 26.2,
+    "draw": 22.7,
+    "home": 51.1
    },
    "odds": {
     "away": 1.86,
@@ -393,61 +438,61 @@
      "draw": 22.8,
      "home_win": 46.6
     },
-    "factor_away": 1.049,
-    "factor_home": 0.935,
+    "factor_away": 0.83,
+    "factor_home": 1.026,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 19.5,
-   "away_win": 31.8,
+   "away_clean_sheet": 16.8,
+   "away_win": 26.2,
    "base": {
     "away_win": 30.6,
     "draw": 22.8,
     "home_win": 46.6
    },
-   "both_score": 59.8,
+   "both_score": 59.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 14,
-    "goal_shift_pct": 1.6,
+    "form_gap": 15,
+    "goal_shift_pct": 1.8,
     "level_note": null,
     "motivation_gap": -8
    },
-   "draw": 23.6,
+   "draw": 22.7,
    "expected_goals": {
-    "away": 1.35,
-    "home": 1.64
+    "away": 1.23,
+    "home": 1.78
    },
-   "home_clean_sheet": 25.8,
-   "home_win": 44.6,
+   "home_clean_sheet": 29.1,
+   "home_win": 51.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 10.8
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.1
+     "probability": 9.6
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.7
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 7.8
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 7.5
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 6.8
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -455,40 +500,40 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.5,
+   "over_2_5": 58.1,
    "score_grid": [
     [
-     5.0,
-     6.8,
-     4.6,
-     2.1,
-     0.7
-    ],
-    [
-     8.2,
-     11.1,
-     7.5,
-     3.4,
-     1.2
-    ],
-    [
-     6.7,
-     9.1,
-     6.2,
-     2.8,
-     0.9
-    ],
-    [
+     4.9,
+     6.0,
      3.7,
-     5.0,
-     3.4,
      1.5,
      0.5
     ],
     [
-     1.5,
-     2.0,
+     8.7,
+     10.8,
+     6.6,
+     2.7,
+     0.8
+    ],
+    [
+     7.8,
+     9.6,
+     5.9,
+     2.4,
+     0.8
+    ],
+    [
+     4.6,
+     5.7,
+     3.5,
      1.4,
+     0.4
+    ],
+    [
+     2.1,
+     2.5,
+     1.6,
      0.6,
      0.2
     ]
@@ -502,9 +547,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 31.8,
-     "draw": 24.1,
-     "home_win": 44.2
+     "away_win": 26.4,
+     "draw": 23.2,
+     "home_win": 50.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -722,7 +767,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 88,
+       "value": 73,
        "weight": 7
       },
       {
@@ -745,7 +790,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 54
+     "value": 53
     },
     "motivation": {
      "components": [
@@ -1243,7 +1288,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "6 absent(s) et 0 incertain(s) annoncés ; 8.0 % des buts de l'équipe manquants",
-       "value": 48,
+       "value": 45,
        "weight": 7
       },
       {
@@ -1266,7 +1311,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 64
+     "value": 63
     },
     "motivation": {
      "components": [
@@ -1571,5 +1616,5 @@
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T14:35:30Z"
+ "updated_at": "2026-12-04T15:18:11Z"
 }
