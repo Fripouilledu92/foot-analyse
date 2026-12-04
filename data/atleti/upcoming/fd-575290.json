@@ -124,56 +124,69 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.0,
-   "away_win": 42.7,
+   "away_clean_sheet": 24.1,
+   "away_win": 43.1,
    "base": {
-    "away_win": 39.7,
-    "draw": 27.1,
-    "home_win": 33.2
+    "away_win": 39.9,
+    "draw": 24.0,
+    "home_win": 36.2
    },
-   "both_score": 50.0,
+   "both_score": 61.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 32,
-    "goal_shift_pct": 5.1,
-    "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.66) : l'écart de forme brut de +25 devient +32 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 31,
+    "goal_shift_pct": 4.8,
+    "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.7) : l'écart de forme brut de +25 devient +31 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -10
    },
-   "draw": 26.9,
+   "draw": 23.8,
    "expected_goals": {
-    "away": 1.37,
-    "home": 1.11
+    "away": 1.65,
+    "home": 1.42
    },
-   "home_clean_sheet": 25.5,
-   "home_win": 30.4,
+   "home_clean_sheet": 19.1,
+   "home_win": 33.1,
    "kind": "estimation",
-   "levels": null,
+   "levels": {
+    "away": {
+     "domestic_matches": 15,
+     "european_weight_pct": 45,
+     "league": "PD",
+     "level": 0.92
+    },
+    "home": {
+     "domestic_matches": 14,
+     "european_weight_pct": 45,
+     "league": "DED",
+     "level": 0.7
+    }
+   },
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.7
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 11.5
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 9.3
+     "probability": 10.8
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.7
+     "probability": 9.0
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 7.7
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 7.6
     },
     {
      "away": 0,
-     "home": 0,
-     "probability": 8.4
+     "home": 1,
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -181,42 +194,42 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.0,
+   "over_2_5": 59.4,
    "score_grid": [
     [
-     8.4,
-     11.5,
-     7.9,
-     3.6,
-     1.2
-    ],
-    [
-     9.3,
-     12.7,
-     8.7,
-     4.0,
+     4.6,
+     7.6,
+     6.3,
+     3.5,
      1.4
     ],
     [
-     5.2,
-     7.1,
-     4.8,
+     6.6,
+     10.8,
+     9.0,
+     4.9,
+     2.0
+    ],
+    [
+     4.7,
+     7.7,
+     6.4,
+     3.5,
+     1.5
+    ],
+    [
      2.2,
-     0.8
+     3.7,
+     3.0,
+     1.7,
+     0.7
     ],
     [
-     1.9,
-     2.6,
-     1.8,
      0.8,
-     0.3
-    ],
-    [
-     0.5,
-     0.7,
-     0.5,
-     0.2,
-     0.1
+     1.3,
+     1.1,
+     0.6,
+     0.2
     ]
    ]
   },
@@ -763,7 +776,7 @@
      "impact": "moyen",
      "nb_sources": 20,
      "personnes": [
-      "Dodo",
+      "Dodò",
       "Giay",
       "Moretto"
      ],
@@ -802,7 +815,7 @@
       "Jan Oblak",
       "Jonathan David",
       "José Mourinho",
-      "Julián Álvarez",
+      "Julian Alvarez",
       "Kang-in Lee",
       "Lamine Yamal",
       "Lee Kang-in",
@@ -1041,7 +1054,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Cristián Romero",
+      "Cristian Romero",
       "Cuti Romero",
       "Diego Simeone"
      ],
@@ -1832,5 +1845,5 @@
  "opponent": "PSV",
  "opponent_fd_id": 674,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-03T23:45:21Z"
+ "updated_at": "2026-12-04T00:03:55Z"
 }
