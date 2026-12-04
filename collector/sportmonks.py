@@ -36,7 +36,8 @@ OFFSET = 900000
 STATUS = {"FT": "FINISHED", "AET": "FINISHED", "FT_PEN": "FINISHED", "NS": "TIMED", "TBA": "SCHEDULED", "POSTP": "POSTPONED",
           "CANCL": "CANCELLED", "SUSP": "SUSPENDED", "ABAN": "CANCELLED", "AWARDED": "FINISHED", "WO": "FINISHED"}
 DB = c.DATA / "_smdb"
-PER_RUN = int(os.environ.get("SM_PER_RUN", "45"))      # feuilles de match lues par passage
+PER_RUN = int(os.environ.get("SM_PER_RUN", "30"))      # feuilles de match lues par passage : la limite est de 180 appels par heure,
+                                                       # et le calendrier doit toujours pouvoir passer avant
 TIME_BUDGET = int(os.environ.get("SM_TIME_BUDGET", "150"))
 DETAIL = "participants;scores;state;lineups.details.type;sidelined.sideline.player;sidelined.sideline.type"
 KEEP = {"Minutes Played": "min", "Rating": "rating", "Goals": "goals", "Assists": "assists", "Key Passes": "key",

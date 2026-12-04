@@ -482,7 +482,8 @@ def main():
     print(f"{iso(NOW)} appels={calls} erreurs={len(errors)}")
     for e in errors:
         print("ERREUR", e)
-    sys.exit(1 if errors else 0)
+    # Une panne connue du fournisseur (compte suspendu) est signalée sur le site, mais ne met pas la collecte en échec.
+    sys.exit(1 if [e for e in errors if not (AF_DOWN[0] and "suspend" in e.lower())] else 0)
 
 
 if __name__ == "__main__":
