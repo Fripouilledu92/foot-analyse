@@ -68,6 +68,14 @@ jobs:
         continue-on-error: true
         if: always()
         run: python collector/ratings.py
+      - name: Avant-matchs Sports Mole (onze probable, absents annoncés)
+        if: always()
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_AI_PER_RUN: "5"
+          AI_TIME_BUDGET: "100"
+        run: python collector/sportsmole.py
       - name: Statistiques de match (buts attendus, tirs)
         if: always()
         continue-on-error: true

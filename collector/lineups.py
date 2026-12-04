@@ -16,6 +16,7 @@ import collect as c
 import news
 import teamdb
 import sportmonks
+import sportsmole
 
 BREAKING_WINDOW = timedelta(hours=24)
 BREAKING_CATEGORIES = ("blessure", "suspension", "discipline", "vie_du_groupe")
@@ -238,6 +239,19 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
                      for k in (0, 1) for x in nxt[k]["sidelined"]]
             team_af_id = mine_id
             source, fetched = "sportmonks.com (joueurs indisponibles)", nxt[2]
+    press, link = False, None
+    if not items:
+        # Toujours rien : l'avant-match de Sports Mole, lu automatiquement. Une seule source de presse, donc ces
+        # absents ne comptent que pour moitié dans le calcul.
+        sm = sportsmole.next_for(tdir.name, m["kickoff"][:10])
+        if sm and sm.get("ai"):
+            mine_id = team_af_id or -2
+            items = [{"team_id": mine_id if k == "team" else -1, "player": x["player"],
+                      "type": "Missing Fixture" if x["status"] == "absent" else "Questionable", "reason": x["reason"]}
+                     for k in ("team", "opp") for x in sm[k]["out"] or []]
+            team_af_id = mine_id
+            press, link = True, sm["link"]
+            source, fetched = "Sports Mole (avant-match de presse, une seule source : compté pour moitié)", sm["fetched_at"]
     if not items:
         # Aucune ligne pour ce match : on ne peut pas en conclure qu'il n'y a aucun absent, l'information manque.
         return None
@@ -268,6 +282,8 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
             e = effect(part, g["played"], res, dates, m["kickoff"][:10], g["comps"],
                        teamdb.regular(db, pkey(x["player"]), m["kickoff"][:10]))
             k = 1 if out else 0.5   # incertain : moitié de l'effet
+            if press:
+                k *= 0.5            # source de presse unique : moitié de l'effet
             # Coût sur la note de disponibilité : une base pour l'absence, plus ce que l'absence change réellement.
             penalty += k * ((5 + 2 * min(g["assists"], 5)) * (1 - e["absorbed_pct"] / 100) + 160 * max(0.0, e["loss"]))
             f_att *= 1 - k * (1 - e["f_att"])
@@ -289,7 +305,7 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
                 # que plusieurs absents partagent souvent les mêmes matchs « sans eux » et se compteraient en double.
                 "factor": round(max(MIN_FACTOR, min(1.02, f_att)), 3),
                 "factor_defense": round(max(0.98, min(1.30, f_def)), 3)}
-    return {"source": source, "fetched_at": fetched,
+    return {"source": source, "fetched_at": fetched, "press": press, "link": link,
             "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, "
                       "sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui "
                       "et par les matchs qu'il a déjà manqués",

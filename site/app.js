@@ -660,14 +660,21 @@ function absencesBlock(p, team) {
     ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}${r.chances_created != null ? ` · ${r.chances_created} occasion${r.chances_created > 1 ? "s" : ""} créée${r.chances_created > 1 ? "s" : ""} en ${r.chance_matches} matchs observés (${fr(r.chance_share_pct)} % de l'équipe)` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
       <td style="text-align:right">${r.status === "absent" ? pill("no", "Absent") : pill("", "Incertain")}</td></tr>`).join("")}</table>` : `<p class="fine">Aucun absent annoncé.</p>`}
     <p class="fine">Disponibilité : ${x.availability}/100${x.goal_share_missing_pct ? ` · ${fr(x.goal_share_missing_pct)} % des buts de l'équipe manquants` : ""}.</p></div>`;
-  return `<h3 style="margin-top:0">Blessés et suspendus ${pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(a.team, team.name, "var(--blue)")}${side(a.opponent, p.opponent, "var(--orange)")}</div>
-    <p class="fine">Liste relevée ${dateTime(a.fetched_at)}. Source : ${esc(a.source)}.</p>
+  return `<h3 style="margin-top:0">Blessés et suspendus ${a.press ? pill("estimation", "Presse, une source") : pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(a.team, team.name, "var(--blue)")}${side(a.opponent, p.opponent, "var(--orange)")}</div>
+    <p class="fine">Liste relevée ${dateTime(a.fetched_at)}. Source : ${esc(a.source)}.${a.link ? ` <a href="${esc(a.link)}" target="_blank" rel="noopener">Lire l'article</a>` : ""}</p>
     ${a.method ? `<p class="fine">${pill("estimation", "Estimation")} Poids de chaque absent : ${esc(a.method)}. Un joueur déjà absent depuis longtemps, ou bien remplacé, pèse peu ; un joueur sans but dont l'absence fait encaisser davantage pèse quand même. Le constat « sans lui » s'appuie sur peu de matchs au début : il gagne en poids avec le temps.</p>` : ""}`;
 }
 
 function lineupBlock(p, team) {
   const lu = p.facts.lineup;
-  if (!lu) return `<h3>Composition officielle</h3><p class="note">Pas encore publiée. Elle paraît environ une heure avant le coup d'envoi et sera analysée automatiquement.</p>`;
+  if (!lu) {
+    const pr = p.facts.probable;
+    const xi = (x, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(x.name))}</p>
+      <div class="chips" style="margin:8px 0">${x.xi.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div></div>`;
+    return (pr ? `<h3>Onze probable ${pill("estimation", "Estimation")}</h3><div class="row" style="align-items:flex-start">${xi(pr.team, "var(--blue)")}${xi(pr.opponent, "var(--orange)")}</div>
+      <p class="fine">Onze imaginé par la rédaction de Sports Mole, pas la composition officielle. Il ne change aucune probabilité. Relevé ${dateTime(pr.fetched_at)}. <a href="${esc(pr.link)}" target="_blank" rel="noopener">Lire l'article</a></p>` : "")
+      + `<h3>Composition officielle</h3><p class="note">Pas encore publiée. Elle paraît environ une heure avant le coup d'envoi et sera analysée automatiquement.</p>`;
+  }
   const side = (x, color) => (!x ? `<div class="grow"><p class="note">N/A</p></div>` : `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(x.team))} · ${na(x.formation)}</p>
     <div class="chips" style="margin:8px 0">${x.starters.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>
     ${x.key_players.length ? `<table>${x.key_players.map((k) => `<tr><td>${esc(k.name)}<br><span class="sub">${k.goals} buts · ${k.assists} passes déc.</span></td><td style="text-align:right">${k.status === "titulaire" ? pill("ok", "Titulaire") : pill("no", k.status === "remplaçant" ? "Remplaçant" : "Absent")}</td></tr>`).join("")}</table>` : `<p class="fine">Joueurs décisifs : N/A.</p>`}

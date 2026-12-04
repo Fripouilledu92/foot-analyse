@@ -25,6 +25,7 @@ import matchstats
 import ratings
 import fallback
 import lineups
+import sportsmole
 import news
 import scores
 import season as sim_season
@@ -776,6 +777,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
         "comparable": fair,
         "breaking": alerts,
         "lineup": {"team": team_lu, "opponent": opp_lu} if lu else None,
+        "probable": None if lu else sportsmole.probable(tdir.name, m["kickoff"][:10]),
         "head_to_head": scores.head_to_head(team["fd_id"], opp_id, comps) if opp_id else None,
         "common_opponents": scores.common_opponents(team["fd_id"], opp_id, comps) if opp_id else None,
         "match": {"competition": m["competition"], "round": m["round"], "kickoff": m["kickoff"],
