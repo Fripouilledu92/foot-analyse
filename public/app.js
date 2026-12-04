@@ -668,13 +668,13 @@ function changesCard(d, i) {
     const val = x.before === null || x.before === undefined ? esc(x.after ?? "") + (typeof x.after === "number" ? esc(x.unit) : "")
       : `<span class="sub">${esc(x.before)}${esc(x.unit)}</span> → <b>${esc(x.after)}${esc(x.unit)}</b>`;
     return `<div class="chg ${cls}"><i></i><div><div class="l">${esc(x.label)}</div><div class="v">${val}</div></div>
-      <span class="pill ${x.favorable === true ? "ok" : x.favorable === false ? "no" : ""}">${x.favorable === true ? "Favorable" : x.favorable === false ? "Défavorable" : "Neutre"}</span></div>`; };
+      <span class="pill ${x.cause ? "estimation" : x.favorable === true ? "ok" : x.favorable === false ? "no" : ""}">${x.cause ? "Réglage du calcul" : x.favorable === true ? "Favorable" : x.favorable === false ? "Défavorable" : "Neutre"}</span></div>`; };
   const group = (scope, title) => { const it = e.items.filter((x) => x.scope === scope); return it.length ? `<h3>${title}</h3>${it.map(row).join("")}` : ""; };
   const older = (d.changes.entries || []).slice(1, 6);
   return `<section class="card" style="--i:${i}"><div class="eyebrow">Depuis la dernière collecte ${pill("fait", "Fait")}</div>
-    <h2>${fav > unf ? "Évolution plutôt favorable" : unf > fav ? "Évolution plutôt défavorable" : "Évolution équilibrée"}</h2>
+    <h2>${e.items.some((x) => x.cause) ? "Calcul réglé : écarts non comparables" : fav > unf ? "Évolution plutôt favorable" : unf > fav ? "Évolution plutôt défavorable" : "Évolution équilibrée"}</h2>
     <p class="sub">${fav} changement(s) favorable(s), ${unf} défavorable(s), ${e.items.length - fav - unf} neutre(s). Entre ${dateTime(e.since)} et ${dateTime(e.at)}.</p>
-    ${group("match", "Pour les matchs à venir")}${group("forme", "Pour la forme générale")}${group("info", "Informations")}
+    ${group("réglage", "Réglage du calcul")}${group("match", "Pour les matchs à venir")}${group("forme", "Pour la forme générale")}${group("info", "Informations")}
     ${older.length ? `<details class="more"><summary>Voir les changements précédents</summary>${older.map((o) => `<h3>${dateTime(o.at)}</h3>${o.items.map(row).join("")}`).join("")}</details>` : ""}
     <p class="fine">${esc(d.changes.note || "")}</p></section>`;
 }

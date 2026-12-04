@@ -17,35 +17,20 @@
    "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
     "absent": 2,
-    "availability": 60,
+    "availability": 84,
     "doubtful": 0,
-    "factor": 1.02,
-    "factor_defense": 1.243,
-    "goal_share_missing_pct": 0.0,
+    "factor": 1.016,
+    "factor_defense": 1.078,
+    "goal_share_missing_pct": 2.8,
     "list": [
      {
       "assists": 0,
-      "chance_matches": 5,
-      "chance_share_pct": 0.0,
-      "chances_created": 0,
-      "goals": 0,
-      "key": false,
-      "missed": 0,
-      "player": "Alistair Johnston",
-      "reason": "Leg Injury",
-      "seen": null,
-      "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
-     },
-     {
-      "assists": 0,
-      "chance_matches": 5,
-      "chance_share_pct": 6.1,
-      "chances_created": 4,
-      "goals": 0,
+      "chance_matches": 8,
+      "chance_share_pct": 9.4,
+      "chances_created": 11,
+      "goals": 1,
       "key": true,
-      "missed": 3,
+      "missed": 11,
       "player": "Mika Baur",
       "reason": "Ankle Injury",
       "seen": {
@@ -57,17 +42,32 @@
        "points_per_game": 2.0
       },
       "status": "absent",
-      "weight": "fort",
-      "why": "sans lui sur 3 match(s) : 2.67 but(s) marqué(s) par match contre 2.25 en moyenne, 1.67 encaissé(s) contre 0.94 ; a déjà manqué environ 3 des 16 matchs joués"
+      "weight": "moyen",
+      "why": "sans lui sur 3 match(s) : 2.67 but(s) marqué(s) par match contre 2.25 en moyenne, 1.67 encaissé(s) contre 0.94 ; déjà absent d'environ 11 des 16 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 8,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Alistair Johnston",
+      "reason": "Leg Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 1.0
+    "raw_factor": 0.986
    }
   },
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Mika Baur (0 buts, 0 passes décisives) est annoncé absent : Ankle Injury.",
+    "detail": "Mika Baur (1 buts, 0 passes décisives) est annoncé absent : Ankle Injury.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -81,6 +81,40 @@
     "team": "Celtic",
     "time": "2026-12-04T15:56:19Z",
     "title": "Mika Baur forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Celtic : pas titulaire : Benjamin Nygren (1 buts, 2 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Celtic",
+    "time": "2026-12-04T15:56:19Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "St. Johnstone : pas titulaire : Josh Fowler (3 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "St. Johnstone",
+    "time": "2026-12-04T15:56:19Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -239,7 +273,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 53,
-    "team": 71
+    "team": 73
    },
    "motivation": {
     "confidence": "faible",
@@ -275,9 +309,9 @@
    "opponent": {
     "captured_at": "2026-12-04T15:56:19Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.942,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 11.5,
     "key_players": [
      {
       "assists": 0,
@@ -293,25 +327,27 @@
      },
      {
       "assists": 3,
-      "goals": 1,
+      "goals": 2,
       "name": "Enes Alic",
       "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Josh Fowler",
+      "status": "absent du groupe"
      },
      {
       "assists": 3,
       "goals": 0,
       "name": "Logan Chalmers",
       "status": "titulaire"
-     },
-     {
-      "assists": 0,
-      "goals": 2,
-      "name": "Joel Cotterill",
-      "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Josh Fowler"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Toby Steward",
@@ -326,21 +362,39 @@
      "Josh Campbell",
      "Liam Smith"
     ],
-    "summary_fr": "St. Johnstone : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "St. Johnstone : pas titulaire : Josh Fowler (3 buts, 0 passes, absent du groupe)",
     "team": "St. Johnstone",
     "usual_starters_in_xi": null
    },
    "team": {
     "captured_at": "2026-12-04T15:56:19Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.986,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 2.8,
     "key_players": [
      {
-      "assists": 1,
-      "goals": 4,
+      "assists": 3,
+      "goals": 5,
       "name": "Camilo Durán",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Hyun-jun Yang",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 1,
+      "name": "Benjamin Nygren",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Liam Scales",
       "status": "titulaire"
      },
      {
@@ -350,8 +404,10 @@
       "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Benjamin Nygren"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Liam Scales",
@@ -366,35 +422,43 @@
      "Anthony Ralston",
      "Kieran Tierney"
     ],
-    "summary_fr": "Celtic : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "Celtic : pas titulaire : Benjamin Nygren (1 buts, 2 passes, absent du groupe)",
     "team": "Celtic",
     "usual_starters_in_xi": null
    }
   },
   "market": {
-   "bookmaker": "Winamax",
+   "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 4.7,
-    "draw": 4.6,
-    "home": -9.3
+    "away": 5.8,
+    "draw": 4.9,
+    "home": -10.7
    },
    "implied": {
-    "away": 10.2,
-    "draw": 13.4,
-    "home": 76.4
+    "away": 8.2,
+    "draw": 13.0,
+    "home": 78.8
    },
-   "margin_pct": 14.9,
+   "margin_pct": 7.5,
    "model": {
-    "away": 14.9,
-    "draw": 18.0,
-    "home": 67.1
+    "away": 14.0,
+    "draw": 17.9,
+    "home": 68.1
    },
    "odds": {
-    "away": 8.5,
-    "draw": 6.5,
-    "home": 1.14
+    "away": 11.34,
+    "draw": 7.18,
+    "home": 1.18
    },
    "open": {
+    "at": "2026-12-04T17:01:18Z",
+    "odds": {
+     "away": 11.34,
+     "draw": 7.18,
+     "home": 1.18
+    }
+   },
+   "previous": {
     "at": "2026-12-04T16:23:54Z",
     "odds": {
      "away": 8.5,
@@ -402,9 +466,8 @@
      "home": 1.14
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-04T16:23:54Z",
-   "stale": true
+   "seen_at": "2026-12-04T17:01:18Z",
+   "stale": null
   },
   "match": {
    "away_team": "St. Johnstone",
@@ -415,33 +478,48 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 17.5,
+     "draw": 19.4,
+     "home_win": 63.1
+    },
+    "factor_away": 0.942,
+    "factor_home": 0.986,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
+   },
    "available": true,
-   "away_clean_sheet": 9.0,
-   "away_win": 14.9,
+   "away_clean_sheet": 9.3,
+   "away_win": 14.0,
    "base": {
     "away_win": 17.5,
     "draw": 19.4,
     "home_win": 63.1
    },
-   "both_score": 58.9,
-   "confidence": "moyen",
+   "both_score": 56.6,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 18,
-    "goal_shift_pct": 6.2,
+    "form_gap": 20,
+    "goal_shift_pct": 6.6,
     "level_note": null,
     "motivation_gap": 16
    },
-   "draw": 18.0,
+   "draw": 17.9,
    "expected_goals": {
-    "away": 1.04,
-    "home": 2.4
+    "away": 0.98,
+    "home": 2.38
    },
-   "home_clean_sheet": 35.2,
-   "home_win": 67.1,
+   "home_clean_sheet": 37.6,
+   "home_win": 68.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 9.9
+    },
     {
      "away": 1,
      "home": 2,
@@ -449,23 +527,18 @@
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 9.2
+     "home": 1,
+     "probability": 8.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.0
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.7
+     "probability": 8.1
     },
     {
      "away": 0,
-     "home": 1,
-     "probability": 7.7
+     "home": 3,
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -473,41 +546,41 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.9,
+   "over_2_5": 65.2,
    "score_grid": [
     [
-     3.2,
-     3.3,
+     3.5,
+     3.4,
      1.7,
-     0.6,
-     0.2
+     0.5,
+     0.1
     ],
     [
-     7.7,
-     8.0,
-     4.2,
-     1.4,
-     0.4
-    ],
-    [
-     9.2,
-     9.6,
-     5.0,
-     1.7,
-     0.5
-    ],
-    [
-     7.4,
-     7.7,
+     8.3,
+     8.1,
      4.0,
-     1.4,
+     1.3,
+     0.3
+    ],
+    [
+     9.9,
+     9.6,
+     4.7,
+     1.5,
      0.4
     ],
     [
-     4.4,
+     7.8,
+     7.7,
+     3.7,
+     1.2,
+     0.3
+    ],
+    [
+     4.7,
      4.6,
-     2.4,
-     0.8,
+     2.2,
+     0.7,
      0.2
     ]
    ],
@@ -520,9 +593,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 14.8,
-     "draw": 17.8,
-     "home_win": 67.4
+     "away_win": 13.9,
+     "draw": 17.7,
+     "home_win": 68.4
     },
     "effect": "presque neutre",
     "home": {
@@ -951,9 +1024,9 @@
     "competition": "SPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 7,
-     "top1_pct": 40,
-     "top3_pct": 73,
+     "scorers": 8,
+     "top1_pct": 32,
+     "top3_pct": 63,
      "top_scorer": "Josh Campbell"
     },
     "matches": 0
@@ -963,57 +1036,71 @@
      "assists": 0,
      "competition": "SPL",
      "goals": 6,
-     "played": 6,
+     "played": 8,
      "player": "Josh Campbell"
     },
     {
      "assists": 2,
      "competition": "SPL",
      "goals": 3,
-     "played": 4,
+     "played": 7,
      "player": "Kai Fotheringham"
     },
     {
      "assists": 0,
      "competition": "SPL",
-     "goals": 2,
-     "played": 6,
-     "player": "Joel Cotterill"
+     "goals": 3,
+     "played": 9,
+     "player": "Josh Fowler"
     },
     {
      "assists": 3,
      "competition": "SPL",
-     "goals": 1,
-     "played": 6,
+     "goals": 2,
+     "played": 10,
      "player": "Enes Alic"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 2,
+     "played": 9,
+     "player": "Joel Cotterill"
     },
     {
      "assists": 1,
      "competition": "SPL",
      "goals": 1,
-     "played": 3,
+     "played": 7,
      "player": "Sam Stanton"
     },
     {
      "assists": 1,
      "competition": "SPL",
      "goals": 1,
-     "played": 5,
+     "played": 7,
      "player": "Taylor Steven"
     },
     {
      "assists": 0,
      "competition": "SPL",
      "goals": 1,
-     "played": 6,
+     "played": 9,
      "player": "Danny Schmidt"
     },
     {
      "assists": 3,
      "competition": "SPL",
      "goals": 0,
-     "played": 5,
+     "played": 6,
      "player": "Logan Chalmers"
+    },
+    {
+     "assists": 1,
+     "competition": "SPL",
+     "goals": 0,
+     "played": 4,
+     "player": "Macaulay Tait"
     }
    ],
    "standing": {
@@ -1342,8 +1429,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 60,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 2.8 % des buts de l'équipe manquants",
+       "value": 84,
        "weight": 7
       },
       {
@@ -1366,7 +1453,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 71
+     "value": 73
     },
     "motivation": {
      "components": [
@@ -1554,26 +1641,47 @@
     "competition": "SPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 5,
-     "top1_pct": 50,
-     "top3_pct": 75,
+     "scorers": 8,
+     "top1_pct": 36,
+     "top3_pct": 64,
      "top_scorer": "Camilo Durán"
     },
     "matches": 0
    },
    "scorers": [
     {
+     "assists": 3,
+     "competition": "SPL",
+     "goals": 5,
+     "played": 8,
+     "player": "Camilo Durán"
+    },
+    {
      "assists": 1,
      "competition": "SPL",
-     "goals": 4,
+     "goals": 2,
+     "played": 6,
+     "player": "Hyun-jun Yang"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 2,
+     "played": 8,
+     "player": "Liam Scales"
+    },
+    {
+     "assists": 2,
+     "competition": "SPL",
+     "goals": 1,
      "played": 5,
-     "player": "Camilo Durán"
+     "player": "Benjamin Nygren"
     },
     {
      "assists": 0,
      "competition": "SPL",
      "goals": 1,
-     "played": 5,
+     "played": 6,
      "player": "Alex Oxlade-Chamberlain"
     },
     {
@@ -1587,7 +1695,7 @@
      "assists": 0,
      "competition": "SPL",
      "goals": 1,
-     "played": 5,
+     "played": 8,
      "player": "Callum McGregor"
     },
     {
@@ -1595,21 +1703,14 @@
      "competition": "SPL",
      "goals": 1,
      "played": 5,
-     "player": "Liam Scales"
+     "player": "Mika Baur"
     },
     {
      "assists": 2,
      "competition": "SPL",
      "goals": 0,
-     "played": 5,
+     "played": 6,
      "player": "Kieran Tierney"
-    },
-    {
-     "assists": 1,
-     "competition": "SPL",
-     "goals": 0,
-     "played": 4,
-     "player": "Hyun-jun Yang"
     }
    ],
    "standing": {
@@ -1646,5 +1747,5 @@
  "opponent": "St. Johnstone",
  "opponent_fd_id": 900734,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T16:48:36Z"
+ "updated_at": "2026-12-04T17:01:46Z"
 }
