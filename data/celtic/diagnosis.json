@@ -1,0 +1,158 @@
+{
+ "facts": {
+  "absences": [],
+  "announcements": [],
+  "breaking": [],
+  "contracts": [],
+  "form_away_last5": null,
+  "form_home_last5": null,
+  "form_last5": null,
+  "form_score": {
+   "components": [
+    {
+     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "key": "recent",
+     "label": "Résultats · 5 derniers matchs",
+     "raw": null,
+     "value": null,
+     "weight": 18
+    },
+    {
+     "definition": "points par match depuis le début de la saison, rapportés à 3",
+     "key": "season",
+     "label": "Résultats · saison (historique)",
+     "raw": null,
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Résultats · dynamique",
+     "raw": null,
+     "value": null,
+     "weight": 8
+    },
+    {
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": null,
+     "value": null,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": null,
+     "value": null,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": null,
+     "value": null,
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": null,
+     "value": null,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": null,
+     "value": null,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": null,
+     "value": null,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": null,
+     "value": null,
+     "weight": 6
+    },
+    {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "0 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
+     "weight": 2
+    }
+   ],
+   "reason": "trop peu de données pour calculer cette note",
+   "value": null
+  },
+  "internal_issues": [],
+  "minor_announcements": 0,
+  "motivation_next": null,
+  "players_in_form": null,
+  "players_note": "aucun match de la saison en cours n'a encore été noté",
+  "quality": null,
+  "scorers": [],
+  "season_outlook": {},
+  "season_record": {
+   "goals_against": 0,
+   "goals_for": 0,
+   "played": 0,
+   "sequence": ""
+  },
+  "staff": {
+   "coach": null,
+   "coach_source": null,
+   "criterion_14_coach_motivation": {
+    "reason": "entraîneur non identifié dans les données",
+    "value": null
+   },
+   "criterion_15_assistant_motivation": {
+    "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
+    "value": null
+   }
+  },
+  "standings": {},
+  "style": null,
+  "team": "Celtic",
+  "win_stats": null
+ },
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+ "team": "Celtic",
+ "updated_at": "2026-12-04T15:42:13Z"
+}
