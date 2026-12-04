@@ -108,7 +108,8 @@ def main():
         coming += 1
     matches.sort(key=lambda m: m["utc_date"])
     c.write(path, {"source": "football-data.co.uk (résultats) et winamax.fr (matchs à venir proposés)", "competition": CODE,
-                   "fetched_at": c.iso(c.NOW), "v": 2, "name": NAME, "matches": matches})
+                   # Si Winamax n'a rien renvoyé cette fois, on réessaie dès le passage suivant au lieu d'attendre trois heures.
+                   "fetched_at": c.iso(c.NOW if coming else c.NOW - timedelta(hours=3)), "v": 2, "name": NAME, "matches": matches})
     c.write(c.DATA / "_stats" / f"{CODE}.json", {"source": "football-data.co.uk (fichier public de la saison)", "fetched_at": c.iso(c.NOW),
                                                 "rows": len(stats), "matched": len(stats), "matches": stats})
     table = {}
