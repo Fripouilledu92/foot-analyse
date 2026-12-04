@@ -246,6 +246,10 @@ def collect_api_football(teams):
         try:
             fixtures = af_get("/fixtures", date=d)
         except RuntimeError as e:
+            if "do not have access to this date" in str(e):
+                # Passage à cheval sur minuit : pour le fournisseur, « hier » est déjà sorti de la fenêtre gratuite. Sans gravité.
+                print(f"REPORT liste du {d} : date sortie de la fenêtre gratuite du fournisseur")
+                continue
             errors.append(f"liste du {d} : {e}")
             continue
         days[d] = iso(NOW)
