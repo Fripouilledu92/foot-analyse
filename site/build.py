@@ -64,8 +64,11 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     import hashlib
-    for name in ("style.css", "app.js", "icon.svg"):
+    for name in ("style.css", "app.js", "icon.svg", "site.webmanifest"):
         shutil.copy(SITE / name, DIST / name)
+    shutil.copytree(SITE / "icons", DIST / "icons")
+    for name in ("favicon.ico", "apple-touch-icon.png"):   # les navigateurs les cherchent aussi à la racine
+        shutil.copy(SITE / "icons" / name, DIST / name)
     tag = hashlib.sha1((SITE / "app.js").read_bytes() + (SITE / "style.css").read_bytes()).hexdigest()[:10]
     html = (SITE / "index.html").read_text(encoding="utf-8")
     html = html.replace('href="style.css"', f'href="style.css?v={tag}"').replace('src="app.js"', f'src="app.js?v={tag}"')

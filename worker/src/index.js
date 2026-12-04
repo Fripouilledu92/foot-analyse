@@ -9,7 +9,8 @@
 // l'accès privé Cloudflare Access n'est pas activé. Secret : GH_TOKEN.
 
 const TYPES = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", css: "text/css; charset=utf-8",
-  json: "application/json; charset=utf-8", txt: "text/plain; charset=utf-8", svg: "image/svg+xml" };
+  json: "application/json; charset=utf-8", txt: "text/plain; charset=utf-8", svg: "image/svg+xml",
+  png: "image/png", ico: "image/x-icon", webmanifest: "application/manifest+json; charset=utf-8" };
 const MIN = 60e3, FRESH = 45e3, FRESH_CODE = 20e3, STALE_OK = 10 * 60e3;
 // Autour d'un match : toutes les 15 minutes de 1 h 45 avant à 30 minutes après le coup d'envoi
 // (composition, alertes, gel), puis de nouveau de 1 h 45 à 2 h 45 après (stats du match terminé).
