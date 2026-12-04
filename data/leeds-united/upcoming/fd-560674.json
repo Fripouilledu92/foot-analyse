@@ -17,30 +17,37 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 2,
-    "availability": 46,
+    "availability": 13,
     "doubtful": 1,
-    "factor": 0.887,
-    "factor_defense": 1.145,
+    "factor": 0.738,
+    "factor_defense": 1.205,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": 4,
+      "chance_matches": 9,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 3,
       "player": "D. James",
       "reason": "Muscle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.85,
+       "goals_for": 0.67,
+       "goals_for_season": 1.31,
+       "matches": 3,
+       "points_per_game": 0.67
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 3 match(s) : 0.67 but(s) marqué(s) par match contre 1.31 en moyenne, 1.0 encaissé(s) contre 0.85 ; a déjà manqué environ 3 des 13 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
-      "chance_matches": 4,
+      "chance_matches": 9,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -55,9 +62,9 @@
      },
      {
       "assists": 0,
-      "chance_matches": 4,
-      "chance_share_pct": 7.3,
-      "chances_created": 3,
+      "chance_matches": 9,
+      "chance_share_pct": 7.8,
+      "chances_created": 6,
       "goals": 0,
       "key": true,
       "missed": 1,
@@ -79,7 +86,25 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "D. James (0 buts, 0 passes décisives) est annoncé absent : Muscle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Leeds United FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "D. James forfait"
+   }
+  ],
   "common_opponents": {
    "count": 8,
    "matches": [
@@ -236,7 +261,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 34,
-    "team": 60
+    "team": 57
    },
    "motivation": {
     "confidence": "faible",
@@ -259,25 +284,25 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.6,
-    "draw": 1.5,
-    "home": -0.9
+    "away": 4.9,
+    "draw": 5.1,
+    "home": -10.0
    },
    "implied": {
-    "away": 16.3,
+    "away": 14.9,
     "draw": 20.3,
-    "home": 63.4
+    "home": 64.8
    },
-   "margin_pct": 11.8,
+   "margin_pct": 11.9,
    "model": {
-    "away": 15.7,
-    "draw": 21.8,
-    "home": 62.5
+    "away": 19.8,
+    "draw": 25.4,
+    "home": 54.8
    },
    "odds": {
-    "away": 5.5,
+    "away": 6,
     "draw": 4.4,
-    "home": 1.41
+    "home": 1.38
    },
    "open": {
     "at": "2026-12-04T00:40:22Z",
@@ -287,9 +312,16 @@
      "home": 1.41
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-04T01:08:24Z",
-   "stale": true
+   "previous": {
+    "at": "2026-12-04T01:08:24Z",
+    "odds": {
+     "away": 5.5,
+     "draw": 4.4,
+     "home": 1.41
+    }
+   },
+   "seen_at": "2026-12-04T15:28:09Z",
+   "stale": null
   },
   "match": {
    "away_team": "Ipswich Town FC",
@@ -306,61 +338,61 @@
      "draw": 20.4,
      "home_win": 64.7
     },
-    "factor_away": 1.145,
-    "factor_home": 0.887,
+    "factor_away": 1.205,
+    "factor_home": 0.738,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 15.0,
-   "away_win": 15.7,
+   "away_clean_sheet": 20.8,
+   "away_win": 19.8,
    "base": {
     "away_win": 14.9,
     "draw": 20.4,
     "home_win": 64.7
    },
-   "both_score": 47.6,
+   "both_score": 44.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 26,
-    "goal_shift_pct": 4.6,
+    "form_gap": 23,
+    "goal_shift_pct": 3.9,
     "level_note": null,
     "motivation_gap": -5
    },
-   "draw": 21.8,
+   "draw": 25.4,
    "expected_goals": {
-    "away": 0.82,
-    "home": 1.9
+    "away": 0.83,
+    "home": 1.57
    },
-   "home_clean_sheet": 44.0,
-   "home_win": 62.5,
+   "home_clean_sheet": 43.8,
+   "home_win": 54.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 12.5
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 11.9
+     "probability": 14.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 10.3
+     "probability": 11.8
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 11.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.8
+     "probability": 9.3
     },
     {
      "away": 0,
-     "home": 3,
-     "probability": 7.5
+     "home": 0,
+     "probability": 9.1
     }
    ],
    "matches_used": {
@@ -368,42 +400,42 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 51.1,
+   "over_2_5": 42.9,
    "score_grid": [
     [
-     6.6,
-     5.4,
-     2.2,
-     0.6,
-     0.1
-    ],
-    [
-     12.5,
-     10.3,
-     4.2,
-     1.2,
+     9.1,
+     7.5,
+     3.1,
+     0.9,
      0.2
     ],
     [
-     11.9,
-     9.8,
-     4.0,
+     14.3,
+     11.8,
+     4.9,
+     1.3,
+     0.3
+    ],
+    [
+     11.2,
+     9.3,
+     3.8,
      1.1,
      0.2
     ],
     [
-     7.5,
-     6.2,
-     2.5,
-     0.7,
+     5.9,
+     4.9,
+     2.0,
+     0.6,
      0.1
     ],
     [
-     3.6,
-     2.9,
-     1.2,
-     0.3,
-     0.1
+     2.3,
+     1.9,
+     0.8,
+     0.2,
+     0.0
     ]
    ],
    "style": {
@@ -415,9 +447,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 15.6,
-     "draw": 21.6,
-     "home_win": 62.8
+     "away_win": 19.7,
+     "draw": 25.3,
+     "home_win": 55.0
     },
     "effect": "presque neutre",
     "home": {
@@ -930,7 +962,65 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "blessure",
+     "cle": "gudmundsson-doute-bogle-retour-ipswich",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Gudmundsson",
+      "Jayden Bogle"
+     ],
+     "resume": "Gudmundsson est incertain mais Bogle fait son retour pour la visite d'Ipswich.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "lockout-toxique-bamford",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Patrick Bamford"
+     ],
+     "resume": "Patrick Bamford révèle une mise à l'écart toxique à Leeds.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "conférence-presse-farke-ipswich",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Daniel Farke"
+     ],
+     "resume": "Conférence de presse de Daniel Farke avant Leeds United contre Ipswich Town.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "manchester-city-leeds-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Erling Haaland"
+     ],
+     "resume": "Fernández et Haaland battent Leeds et permettent à Manchester City de mettre fin à sa série sans victoire.",
+     "ton": "negatif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1129,7 +1219,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 46,
+       "value": 13,
        "weight": 7
       },
       {
@@ -1152,7 +1242,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 58
+     "value": 56
     },
     "motivation": {
      "components": [
@@ -1176,8 +1266,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "3 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 83,
        "weight": 25
       },
       {
@@ -1206,9 +1296,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 54
+     "value": 61
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1429,5 +1519,5 @@
  "opponent": "Ipswich Town FC",
  "opponent_fd_id": 349,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T15:18:11Z"
+ "updated_at": "2026-12-04T15:28:54Z"
 }

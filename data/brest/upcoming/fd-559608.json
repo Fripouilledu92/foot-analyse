@@ -2,7 +2,26 @@
  "competition": "Ligue 1",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Mahdi Camara est absent pour le match de Rennes contre Brest.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "absences-rennes-brest",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/Thomasson-et-cresswell-de-retour-avec-rennes-contre-brest-samba-camara-et-merlin-absents/1748450",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Stade Brestois 29",
+    "time": "2026-12-04T15:39:40Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -182,23 +201,23 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 20.0,
-    "draw": -3.0,
-    "home": -17.0
+    "away": 19.7,
+    "draw": -2.9,
+    "home": -16.8
    },
    "implied": {
-    "away": 28.5,
-    "draw": 25.3,
-    "home": 46.2
+    "away": 28.8,
+    "draw": 25.2,
+    "home": 46.0
    },
-   "margin_pct": 11.5,
+   "margin_pct": 12.0,
    "model": {
     "away": 48.5,
     "draw": 22.3,
     "home": 29.2
    },
    "odds": {
-    "away": 3.15,
+    "away": 3.1,
     "draw": 3.55,
     "home": 1.94
    },
@@ -210,9 +229,16 @@
      "home": 1.94
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-04T01:08:24Z",
-   "stale": true
+   "previous": {
+    "at": "2026-12-04T01:08:24Z",
+    "odds": {
+     "away": 3.15,
+     "draw": 3.55,
+     "home": 1.94
+    }
+   },
+   "seen_at": "2026-12-04T15:28:09Z",
+   "stale": null
   },
   "match": {
    "away_team": "Stade Brestois 29",
@@ -843,7 +869,22 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "blessure",
+     "cle": "absences-rennes-brest",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Mahdi Camara"
+     ],
+     "resume": "Mahdi Camara est absent pour le match de Rennes contre Brest.",
+     "ton": "neutre"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1349,5 +1390,5 @@
  "opponent": "Stade Rennais FC 1901",
  "opponent_fd_id": 529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:56:34Z"
+ "updated_at": "2026-12-04T15:28:54Z"
 }
