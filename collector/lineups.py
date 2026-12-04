@@ -265,8 +265,10 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
                 "doubtful": sum(r["status"] == "incertain" for r in rows),
                 "availability": round(max(0, min(100, 100 - penalty))), "goal_share_missing_pct": round(100 * share, 1),
                 "raw_factor": round(max(MIN_FACTOR, 1 - 0.5 * share), 3),
-                "factor": round(max(MIN_FACTOR, min(1.08, f_att)), 3),
-                "factor_defense": round(max(0.92, min(1.30, f_def)), 3)}
+                # Des absents ne renforcent presque jamais une équipe : le gain possible est plafonné très bas, d'autant
+                # que plusieurs absents partagent souvent les mêmes matchs « sans eux » et se compteraient en double.
+                "factor": round(max(MIN_FACTOR, min(1.02, f_att)), 3),
+                "factor_defense": round(max(0.98, min(1.30, f_def)), 3)}
     return {"source": "api-football.com (liste officielle des absents)", "fetched_at": data["fetched_at"],
             "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, "
                       "sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui "

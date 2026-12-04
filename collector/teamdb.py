@@ -107,16 +107,18 @@ def chances(db, key, before):
 
 def regular(db, key, before):
     """Titulaire habituel ? True s'il a joué au moins 45 minutes dans la moitié des matchs observés (2 au minimum),
-    False s'il n'a presque jamais joué sur 3 matchs observés ou plus, None si on ne peut pas savoir."""
+    False s'il n'a presque jamais joué sur 8 matchs observés ou plus, None si on ne peut pas savoir."""
     if not db:
         return None
     ms = [m for m in db["matches"].values() if m["date"] < before]
-    if len(ms) < 2:
+    if len(ms) < 3:
         return None
     share = sum(1 for m in ms if m["players"].get(key, {}).get("min", 0) >= 45) / len(ms)
     if share >= 0.5:
         return True
-    return False if len(ms) >= 3 and share < 0.15 else None
+    # « Joue très peu » ne se conclut que sur une large part de la saison : sur quelques matchs récents, un titulaire
+    # blessé depuis trois semaines aurait l'air de ne jamais jouer.
+    return False if len(ms) >= 8 and share < 0.15 else None
 
 
 if __name__ == "__main__":
