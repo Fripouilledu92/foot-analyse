@@ -1078,7 +1078,10 @@ function stamp(meta) {
   $("#updated").innerHTML = `<i class="dot ${late || age === null ? "stale" : active ? "" : "idle"}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
     + (late ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
     + (!active ? ` <span>· prochaine collecte à 14 h</span>` : "")
-    + ((meta.errors || []).length ? ` <span class="err" title="${esc(meta.errors.slice(0, 3).join(" · ").slice(0, 300))}">· ${meta.errors.length} incident${meta.errors.length > 1 ? "s" : ""} au dernier passage (détail au survol)</span>` : "");
+    + ((meta.errors || []).length ? ` <button type="button" class="err errbtn" aria-expanded="false">· ${meta.errors.length} incident${meta.errors.length > 1 ? "s" : ""} au dernier passage · voir le détail</button>
+      <ul class="errlist" hidden>${meta.errors.slice(0, 8).map((e) => `<li>${esc(String(e).slice(0, 300))}</li>`).join("")}</ul>` : "");
+  const eb = $("#updated .errbtn");
+  if (eb) eb.onclick = () => { const l = $("#updated .errlist"); l.hidden = !l.hidden; eb.setAttribute("aria-expanded", String(!l.hidden)); };
 }
 
 async function start() {
