@@ -33,7 +33,7 @@ DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien
 MATCH_LENGTH = timedelta(minutes=105)
 FD_TTL = timedelta(hours=3)
 AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour. Les matchs de référence passent après la réserve (af_reserve)
-OTHER_SOURCE = {"SPL"}   # calendrier fourni par Sportmonks
+OTHER_SOURCE = {"SPL", "BEL"}   # calendriers fournis par Sportmonks (Écosse) et par belgium.py (Belgique)
 REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
 LINEUP_BEFORE = timedelta(minutes=50)  # avant, la composition n'est presque jamais publiée : chaque essai coûte une requête
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
@@ -236,9 +236,9 @@ def collect_football_data(teams):
         write(DATA / t["slug"] / "matches.json", {"source": "football-data.org", "season": season, "matches": matches})
         squad_path = DATA / t["slug"] / "squad.json"
         known = read(squad_path, {})
-        if t.get("source") == "sportmonks":
-            if not known:   # pas d'effectif chez cette source en offre gratuite : on garde le strict nécessaire à l'affichage
-                write(squad_path, {"source": "sportmonks.com", "fetched_on": NOW.strftime("%Y-%m-%d"), "coach": None,
+        if t.get("source") in ("sportmonks", "fdcouk"):
+            if not known:   # pas d'effectif chez ces sources : on garde le strict nécessaire à l'affichage
+                write(squad_path, {"source": t["source"], "fetched_on": NOW.strftime("%Y-%m-%d"), "coach": None,
                                    "colors": t.get("colors"), "short": t.get("short") or t["name"], "crest": None, "squad": []})
             continue
         if known.get("fetched_on") != NOW.strftime("%Y-%m-%d") or "colors" not in known:

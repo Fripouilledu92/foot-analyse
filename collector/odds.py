@@ -30,7 +30,9 @@ DROP = {"fc", "cf", "ac", "as", "ss", "ssc", "us", "sc", "afc", "club", "de", "c
 FRENCH = {"internazionale milano": "inter milan", "sporting clube de portugal": "sporting cp", "bayern munchen": "bayern munich",
           "sl benfica": "benfica", "olympique lyonnais": "lyon", "wolverhampton wanderers": "wolverhampton",
           "club atletico de madrid": "atletico madrid", "paris saint germain": "paris sg", "stade brestois 29": "brest",
-          "brighton hove albion": "brighton", "real betis balompie": "betis seville", "stade rennais fc 1901": "rennes",
+          "brighton hove albion": "brighton", "mechelen": "malines", "kortrijk": "courtrai", "gent": "gand", "antwerp": "anvers",
+          "st gilloise": "union saint gilloise", "st truiden": "saint trond", "oud heverlee leuven": "louvain", "standard": "standard de liege",
+          "cercle brugge": "cercle bruges", "club brugge": "club bruges", "club brugge kv": "club bruges", "real betis balompie": "betis seville", "stade rennais fc 1901": "rennes",
           "sport lisboa e benfica": "benfica", "sporting clube de braga": "braga", "1 fsv mainz 05": "mayence", "olympique de marseille": "marseille", "bayer 04 leverkusen": "leverkusen", "borussia monchengladbach": "monchengladbach"}
 
 
