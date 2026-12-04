@@ -115,7 +115,7 @@ def poisson(lmbda, k):
 # Niveau relatif des championnats, Premier League = 1. Estimation de départ, d'après les résultats européens des
 # dernières saisons (classement UEFA des pays) : ce sont des ordres de grandeur, pas des mesures. Un club moyen de
 # Primeira Liga marque moins et encaisse plus face à un club moyen de Premier League que face à ses adversaires habituels.
-LEVEL = {"PL": 1.00, "PD": 0.92, "SA": 0.92, "BL1": 0.90, "FL1": 0.86, "BSA": 0.72, "DED": 0.70, "ELC": 0.70, "PPL": 0.68}
+LEVEL = {"PL": 1.00, "PD": 0.92, "SA": 0.92, "BL1": 0.90, "FL1": 0.86, "BSA": 0.72, "DED": 0.70, "ELC": 0.70, "PPL": 0.68, "SPL": 0.60}
 EURO_PRIOR = 6   # nombre de matchs européens à partir duquel ils pèsent autant que le championnat
 
 

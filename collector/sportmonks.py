@@ -27,7 +27,14 @@ import teamdb
 
 TOKEN = os.environ.get("SPORTMONKS_TOKEN", "")
 BASE = "https://api.sportmonks.com/v3/football"
-LEAGUES = {"PL": 8, "BL1": 82}          # nos codes -> identifiants Sportmonks (championnats de l'offre gratuite)
+LEAGUES = {"PL": 8, "BL1": 82, "SPL": 501}   # nos codes -> identifiants Sportmonks (championnats de l'offre gratuite)
+# Championnats que notre source habituelle de calendrier ne couvre pas : le calendrier, les scores et le classement
+# viennent alors de Sportmonks. Leurs équipes portent l'identifiant Sportmonks décalé de OFFSET, pour ne jamais se
+# confondre avec un identifiant de l'autre source.
+NATIVE = {"SPL": ("Premiership (Écosse)", 501)}
+OFFSET = 900000
+STATUS = {"FT": "FINISHED", "AET": "FINISHED", "FT_PEN": "FINISHED", "NS": "TIMED", "TBA": "SCHEDULED", "POSTP": "POSTPONED",
+          "CANCL": "CANCELLED", "SUSP": "SUSPENDED", "ABAN": "CANCELLED", "AWARDED": "FINISHED", "WO": "FINISHED"}
 DB = c.DATA / "_smdb"
 PER_RUN = int(os.environ.get("SM_PER_RUN", "45"))      # feuilles de match lues par passage
 TIME_BUDGET = int(os.environ.get("SM_TIME_BUDGET", "150"))
@@ -75,6 +82,84 @@ def list_fixtures(league):
             page += 1
         start = end + timedelta(days=1)
     return out
+
+
+def calendar():
+    """Calendrier, scores et classement des championnats que seule Sportmonks couvre, écrits à notre format."""
+    for code, (name, league) in NATIVE.items():
+        path = c.DATA / "_matches" / f"{code}.json"
+        old = c.read(path, None)
+        live = bool(old) and any(c.iso(c.NOW - timedelta(hours=3, minutes=30)) <= m["utc_date"] <= c.iso(c.NOW + timedelta(minutes=20))
+                                 for m in old["matches"])
+        if old and not live and old.get("fetched_at", "") >= c.iso(c.NOW - timedelta(hours=3)):
+            continue
+        rows, start = [], c.parse(season_start() + "T00:00:00Z")
+        season_end = start + timedelta(days=330)
+        while start < season_end:
+            end = min(start + timedelta(days=90), season_end)
+            page = 1
+            while True:
+                j = get(f"/fixtures/between/{start:%Y-%m-%d}/{end:%Y-%m-%d}", filters=f"fixtureLeagues:{league}",
+                        include="participants;scores;state", per_page=50, page=page)
+                rows += j.get("data") or []
+                if not (j.get("pagination") or {}).get("has_more"):
+                    break
+                page += 1
+            start = end + timedelta(days=1)
+        matches = []
+        for f in rows:
+            side = {(p.get("meta") or {}).get("location"): p for p in f.get("participants") or []}
+            if "home" not in side or "away" not in side:
+                continue
+            sc = {(x.get("description"), (x.get("score") or {}).get("participant")): (x.get("score") or {}).get("goals") for x in f.get("scores") or []}
+            short = (f.get("state") or {}).get("short_name") or ""
+            status = STATUS.get(short, "IN_PLAY" if short in ("1st", "2nd", "HT", "LIVE", "INPLAY_1ST_HALF", "INPLAY_2ND_HALF", "BREAK", "ET") else "TIMED")
+            done = status == "FINISHED"
+            matches.append({"id": f["id"], "utc_date": f["starting_at"].replace(" ", "T") + "Z", "status": status, "stage": "REGULAR_SEASON",
+                            "matchday": None, "home_id": OFFSET + side["home"]["id"], "home": side["home"]["name"],
+                            "away_id": OFFSET + side["away"]["id"], "away": side["away"]["name"],
+                            "home_goals": sc.get(("CURRENT", "home")) if done else None, "away_goals": sc.get(("CURRENT", "away")) if done else None,
+                            "ht_home": sc.get(("1ST_HALF", "home")) if done else None, "ht_away": sc.get(("1ST_HALF", "away")) if done else None})
+        matches.sort(key=lambda m: m["utc_date"])
+        c.write(path, {"source": "sportmonks.com", "competition": code, "fetched_at": c.iso(c.NOW), "v": 2, "name": name, "matches": matches})
+        table = {}
+        for m in matches:
+            if m["status"] != "FINISHED" or m["home_goals"] is None:
+                continue
+            for tid, tname, gf, ga in ((m["home_id"], m["home"], m["home_goals"], m["away_goals"]), (m["away_id"], m["away"], m["away_goals"], m["home_goals"])):
+                r = table.setdefault(tid, {"team_id": tid, "team": tname, "played": 0, "won": 0, "draw": 0, "lost": 0, "points": 0, "goals_for": 0, "goals_against": 0})
+                r["played"] += 1; r["goals_for"] += gf; r["goals_against"] += ga
+                r["won" if gf > ga else "draw" if gf == ga else "lost"] += 1
+                r["points"] += 3 if gf > ga else 1 if gf == ga else 0
+        ranked = sorted(table.values(), key=lambda r: (-r["points"], -(r["goals_for"] - r["goals_against"]), -r["goals_for"], r["team"]))
+        for i, r in enumerate(ranked, 1):
+            r["position"], r["goal_difference"] = i, r["goals_for"] - r["goals_against"]
+        finished = sum(m["status"] == "FINISHED" for m in matches)
+        c.write(c.DATA / "_standings" / f"{code}.json", {"source": "sportmonks.com (classement calculé d'après les résultats)", "competition": code, "name": name,
+                                                        "fetched_at": c.iso(c.NOW), "finished": finished, "matchday": None,
+                                                        "tables": [{"group": None, "table": ranked}]})
+        print(f"Sportmonks : calendrier {code} à jour, {len(matches)} matchs dont {finished} terminés, {len(ranked)} équipes")
+
+
+def scorers():
+    """Buteurs des championnats propres à Sportmonks, comptés dans les feuilles de match déjà lues."""
+    for code in NATIVE:
+        agg = {}
+        for path in DB.glob("*.json"):
+            if not path.stem.isdigit():
+                continue
+            db = c.read(path, {})
+            if db.get("league") != code:
+                continue
+            for m in db["matches"].values():
+                for pl in m["players"].values():
+                    if not pl.get("min"):
+                        continue
+                    r = agg.setdefault((db["team_id"], pl["name"]), {"player": pl["name"], "team_id": OFFSET + db["team_id"], "team": db.get("name"),
+                                                                     "goals": 0, "assists": 0, "played": 0})
+                    r["goals"] += pl.get("goals") or 0; r["assists"] += pl.get("assists") or 0; r["played"] += 1
+        rows = sorted((r for r in agg.values() if r["goals"] or r["assists"]), key=lambda r: -(r["goals"] * 2 + r["assists"]))[:120]
+        c.write(c.DATA / "_scorers" / f"{code}.json", {"source": "sportmonks.com (comptés dans les feuilles de match lues)", "competition": code, "scorers": rows})
 
 
 def sheet(fx):
@@ -160,13 +245,15 @@ def main():
             for tid, db in dbs.items():
                 c.write(DB / f"{tid}.json", db)
             every = {int(p.stem): c.read(p, {}) for p in DB.glob("*.json") if p.stem.isdigit()}
-            index["teams"].update(link_teams(code, {k: v for k, v in every.items() if v.get("league") == code}))
+            mine = {k: v for k, v in every.items() if v.get("league") == code}
+            index["teams"].update({str(OFFSET + k): k for k in mine} if code in NATIVE else link_teams(code, mine))
     except Stop as e:
         print(f"Sportmonks : arrêt pour ce passage ({e}), reprise au suivant")
     c.write(DB / "state.json", state)
     left = sum(1 for code in LEAGUES for f in (state["listed"].get(code) or {}).get("fixtures", []) if f["done"] and str(f["id"]) not in state["done"])
     index.update({"updated_at": c.iso(c.NOW), "sheets": len(state["done"]), "remaining": left})
     c.write(DB / "index.json", index)
+    scorers()
     print(f"Sportmonks : {read} feuille(s) de match lue(s), {len(state['done'])} en base, {left} restante(s) à rattraper")
 
 
@@ -177,4 +264,13 @@ def load(fd_team_id):
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["calendar"]:
+        if not TOKEN:
+            print("Sportmonks : jeton absent, calendrier ignoré")
+        else:
+            try:
+                calendar()
+            except Stop as e:
+                print(f"Sportmonks : calendrier non mis à jour ({e}), le dernier connu est conservé")
+    else:
+        main()

@@ -33,6 +33,7 @@ DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien
 MATCH_LENGTH = timedelta(minutes=105)
 FD_TTL = timedelta(hours=3)
 AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour. Les matchs de référence passent après la réserve (af_reserve)
+OTHER_SOURCE = {"SPL"}   # calendrier fourni par Sportmonks
 REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
 LINEUP_BEFORE = timedelta(minutes=50)  # avant, la composition n'est presque jamais publiée : chaque essai coûte une requête
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
@@ -137,13 +138,21 @@ def af_reserve(index):
     return 3 * len(pending) + len(late) + 8
 
 
+AF_DOWN = [None]   # motif si le fournisseur refuse le compte : on cesse alors de l'appeler pour ce passage
+
+
 def _af_get(path, **params):
+    if AF_DOWN[0]:
+        raise RuntimeError(AF_DOWN[0])
     if af_used() >= AF_HARD:
         raise RuntimeError("quota API-Football du jour presque épuisé, appel reporté")
     af_used(1)
     url = AF + path + "?" + urllib.parse.urlencode(params)
     j = fetch("api_football", url, {"x-apisports-key": AF_KEY})
     if j.get("errors"):  # ce service répond 200 même en cas de refus
+        if "suspended" in str(j["errors"]).lower():
+            AF_DOWN[0] = "compte API-Football suspendu par le fournisseur : compositions, absents officiels et stats de joueurs indisponibles"
+            raise RuntimeError(AF_DOWN[0])
         raise RuntimeError(f"API-Football {path} {params}: {j['errors']}")
     return j["response"]
 
@@ -158,7 +167,8 @@ def collect_football_data(teams):
     de se terminer.
     """
     season = NOW.year if NOW.month >= 7 else NOW.year - 1
-    codes = sorted({code for t in teams for code in t.get("competitions", [])} | {"CL"})
+    # Les championnats dont le calendrier vient d'une autre source (voir sportmonks.py) ne sont pas demandés ici.
+    codes = sorted(({code for t in teams for code in t.get("competitions", [])} | {"CL"}) - OTHER_SOURCE)
     stale = iso(NOW - FD_TTL)
     for code in codes:
         path = DATA / "_matches" / f"{code}.json"
@@ -226,6 +236,11 @@ def collect_football_data(teams):
         write(DATA / t["slug"] / "matches.json", {"source": "football-data.org", "season": season, "matches": matches})
         squad_path = DATA / t["slug"] / "squad.json"
         known = read(squad_path, {})
+        if t.get("source") == "sportmonks":
+            if not known:   # pas d'effectif chez cette source en offre gratuite : on garde le strict nécessaire à l'affichage
+                write(squad_path, {"source": "sportmonks.com", "fetched_on": NOW.strftime("%Y-%m-%d"), "coach": None,
+                                   "colors": t.get("colors"), "short": t.get("short") or t["name"], "crest": None, "squad": []})
+            continue
         if known.get("fetched_on") != NOW.strftime("%Y-%m-%d") or "colors" not in known:
             try:  # l'effectif change peu : une lecture par jour suffit
                 sq = fd_get(f"/teams/{t['fd_id']}")
@@ -457,7 +472,7 @@ def main():
             errors.append(f"{name} : {type(e).__name__} {e}")
     write(DATA / "meta.json", {
         "updated_at": iso(NOW), "teams": [t["slug"] for t in teams],
-        "calls": calls, "errors": errors,
+        "calls": calls, "errors": ([AF_DOWN[0]] if AF_DOWN[0] else []) + [e for e in dict.fromkeys(errors) if not (AF_DOWN[0] and AF_DOWN[0] in e)],
     })
     # Un appel reporté faute de quota n'est pas une panne : il sera refait au passage suivant.
     soft = [e for e in errors if "quota API-Football" in e]

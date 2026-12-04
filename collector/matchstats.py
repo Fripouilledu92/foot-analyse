@@ -19,7 +19,7 @@ import collect as c
 import feeds
 import odds as names
 
-LEAGUES = {"PL": "E0", "ELC": "E1", "PD": "SP1", "BL1": "D1", "SA": "I1", "FL1": "F1", "DED": "N1", "PPL": "P1"}
+LEAGUES = {"PL": "E0", "ELC": "E1", "PD": "SP1", "BL1": "D1", "SA": "I1", "FL1": "F1", "DED": "N1", "PPL": "P1", "SPL": "SC0"}
 REFRESH = timedelta(hours=12)
 OUT = c.DATA / "_stats"
 

@@ -820,7 +820,7 @@ function band(text) {
 function crest(id, name, size = 28) {
   // L'écusson s'affiche seul. Les initiales ne servent que de secours, si l'image est absente ou introuvable.
   const ini = short(name).split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-  return `<span class="crest ${id ? "" : "none"}" style="--s:${size}px" aria-hidden="true">${id ? `<img src="https://crests.football-data.org/${Number(id)}.png" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('none');this.remove()">` : ""}<b>${esc(ini)}</b></span>`;
+  return `<span class="crest ${id ? "" : "none"}" style="--s:${size}px" aria-hidden="true">${id ? `<img src="${Number(id) >= 900000 ? `https://cdn.sportmonks.com/images/soccer/teams/${(Number(id) - 900000) % 32}/${Number(id) - 900000}.png` : `https://crests.football-data.org/${Number(id)}.png`}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('none');this.remove()">` : ""}<b>${esc(ini)}</b></span>`;
 }
 
 // ---------- Mes équipes ----------
