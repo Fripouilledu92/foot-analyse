@@ -951,6 +951,15 @@
    "detail": [
     {
      "competition": "SA",
+     "date": "2026-10-24T16:00:00Z",
+     "goals_against": 3,
+     "goals_for": 3,
+     "home": false,
+     "opponent": "SSC Napoli",
+     "result": "N"
+    },
+    {
+     "competition": "SA",
      "date": "2026-10-31T17:00:00Z",
      "goals_against": 2,
      "goals_for": 5,
@@ -984,22 +993,13 @@
      "home": false,
      "opponent": "Paris Saint-Germain FC",
      "result": "N"
-    },
-    {
-     "competition": "SA",
-     "date": "2026-12-04T19:45:00Z",
-     "goals_against": 1,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Bologna FC 1909",
-     "result": "D"
     }
    ],
-   "goals_against": 9,
-   "goals_for": 14,
+   "goals_against": 11,
+   "goals_for": 17,
    "matches": 5,
-   "points": 7,
-   "sequence": "VDVND"
+   "points": 8,
+   "sequence": "NVDVN"
   },
   "form_home_last5": {
    "detail": [
@@ -1058,6 +1058,15 @@
   "form_last5": {
    "detail": [
     {
+     "competition": "CL",
+     "date": "2026-11-03T20:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Manchester United FC",
+     "result": "D"
+    },
+    {
      "competition": "SA",
      "date": "2026-11-07T19:45:00Z",
      "goals_against": 0,
@@ -1092,22 +1101,13 @@
      "home": true,
      "opponent": "AC Monza",
      "result": "V"
-    },
-    {
-     "competition": "SA",
-     "date": "2026-12-04T19:45:00Z",
-     "goals_against": 1,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Bologna FC 1909",
-     "result": "D"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 14,
+   "goals_against": 6,
+   "goals_for": 16,
    "matches": 5,
    "points": 10,
-   "sequence": "VVNVD"
+   "sequence": "DVVNV"
   },
   "form_score": {
    "components": [
@@ -1123,32 +1123,32 @@
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.0 pt par match sur 19 matchs",
-     "value": 67,
+     "raw": "2.11 pt par match sur 18 matchs",
+     "value": 70,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "2.0 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-     "value": 60,
+     "raw": "2.0 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
+     "value": 45,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.8 but par match sur les 5 derniers, 2.74 sur la saison, moyenne des compétitions 1.67",
-     "value": 94,
+     "raw": "3.2 but par match sur les 5 derniers, 2.89 sur la saison, moyenne des compétitions 1.68",
+     "value": 100,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 1.16 sur la saison, moyenne 1.67",
-     "value": 85,
+     "raw": "1.2 but encaissé par match sur les 5 derniers, 1.17 sur la saison, moyenne 1.68",
+     "value": 75,
      "weight": 8
     },
     {
@@ -1163,8 +1163,8 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
-     "value": 60,
+     "raw": null,
+     "value": null,
      "weight": 5
     },
     {
@@ -1187,8 +1187,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.47 but d'écart par match en seconde période",
-     "value": 64,
+     "raw": "0.5 but d'écart par match en seconde période",
+     "value": 65,
      "weight": 6
     },
     {
@@ -1211,13 +1211,13 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-     "value": 60,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 72,
+   "coverage_pct": 67,
    "kind": "estimation",
    "value": 71
   },
@@ -1302,8 +1302,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 défaite(s) de suite",
-     "value": 42,
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
      "weight": 12
     },
     {
@@ -1329,7 +1329,7 @@
    "kickoff": "2026-12-08T20:00:00Z",
    "kind": "estimation",
    "opponent": "Sporting Clube de Portugal",
-   "value": 80
+   "value": 82
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1463,12 +1463,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 38.0
+      "probability": 56.4
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 96.5
+      "probability": 98.7
      },
      {
       "key": "top6",
@@ -1484,10 +1484,10 @@
    }
   },
   "season_record": {
-   "goals_against": 22,
+   "goals_against": 21,
    "goals_for": 52,
-   "played": 19,
-   "sequence": "VVVNVNNDVVNVVDVVNVD"
+   "played": 18,
+   "sequence": "VVVNVNNDVVNVVDVVNV"
   },
   "staff": {
    "coach": "Gian Piero Gasperini",
@@ -1544,7 +1544,7 @@
   },
   "style": {
    "close_pct": 42,
-   "goals_per_match": 4.58,
+   "goals_per_match": 4.5,
    "label": "Spectacle",
    "matches": 12,
    "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -1552,17 +1552,17 @@
   "team": "AS Roma",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 33.3,
     "draw": 4,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.3,
-    "goals_for_per_game": 2.4,
-    "lost": 2,
-    "played": 10,
-    "points_per_game": 1.6,
-    "scored_2_plus_pct": 70.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 40.0,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 1.33,
+    "goals_for_per_game": 2.67,
+    "lost": 1,
+    "played": 9,
+    "points_per_game": 1.78,
+    "scored_2_plus_pct": 77.8,
+    "unbeaten_pct": 88.9,
+    "win_pct": 44.4,
     "won": 4
    },
    "by_competition": {
@@ -1581,17 +1581,17 @@
      "won": 1
     },
     "SA": {
-     "clean_sheet_pct": 50.0,
+     "clean_sheet_pct": 53.8,
      "draw": 3,
-     "failed_to_score_pct": 14.3,
-     "goals_against_per_game": 0.86,
-     "goals_for_per_game": 2.86,
-     "lost": 1,
-     "played": 14,
-     "points_per_game": 2.36,
-     "scored_2_plus_pct": 85.7,
-     "unbeaten_pct": 92.9,
-     "win_pct": 71.4,
+     "failed_to_score_pct": 7.7,
+     "goals_against_per_game": 0.85,
+     "goals_for_per_game": 3.08,
+     "lost": 0,
+     "played": 13,
+     "points_per_game": 2.54,
+     "scored_2_plus_pct": 92.3,
+     "unbeaten_pct": 100.0,
+     "win_pct": 76.9,
      "won": 10
     }
    },
@@ -1610,52 +1610,52 @@
     "won": 7
    },
    "last10": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 40.0,
     "draw": 2,
-    "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 3.2,
-    "lost": 2,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 1.3,
+    "goals_for_per_game": 3.4,
+    "lost": 1,
     "played": 10,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 90.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 60.0,
-    "won": 6
+    "points_per_game": 2.3,
+    "scored_2_plus_pct": 100.0,
+    "unbeaten_pct": 90.0,
+    "win_pct": 70.0,
+    "won": 7
    },
    "last5": {
     "clean_sheet_pct": 40.0,
     "draw": 1,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 0.8,
-    "goals_for_per_game": 2.8,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 3.2,
     "lost": 1,
     "played": 5,
     "points_per_game": 2.0,
-    "scored_2_plus_pct": 80.0,
+    "scored_2_plus_pct": 100.0,
     "unbeaten_pct": 80.0,
     "win_pct": 60.0,
     "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 42.1,
+    "clean_sheet_pct": 44.4,
     "draw": 5,
-    "failed_to_score_pct": 10.5,
-    "goals_against_per_game": 1.16,
-    "goals_for_per_game": 2.74,
-    "lost": 3,
-    "played": 19,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 84.2,
-    "unbeaten_pct": 84.2,
-    "win_pct": 57.9,
+    "failed_to_score_pct": 5.6,
+    "goals_against_per_game": 1.17,
+    "goals_for_per_game": 2.89,
+    "lost": 2,
+    "played": 18,
+    "points_per_game": 2.11,
+    "scored_2_plus_pct": 88.9,
+    "unbeaten_pct": 88.9,
+    "win_pct": 61.1,
     "won": 11
    },
    "streaks": {
-    "current_losses": 1,
-    "current_unbeaten": 0,
-    "current_winless": 1,
-    "current_wins": 0,
+    "current_losses": 0,
+    "current_unbeaten": 4,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 7,
     "longest_wins": 3
    },
@@ -1674,17 +1674,17 @@
     "won": 9
    },
    "vs_top_half": {
-    "clean_sheet_pct": 20.0,
+    "clean_sheet_pct": 25.0,
     "draw": 3,
-    "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 1.4,
-    "lost": 1,
-    "played": 5,
-    "points_per_game": 1.2,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 20.0,
+    "failed_to_score_pct": 25.0,
+    "goals_against_per_game": 1.5,
+    "goals_for_per_game": 1.75,
+    "lost": 0,
+    "played": 4,
+    "points_per_game": 1.5,
+    "scored_2_plus_pct": 75.0,
+    "unbeaten_pct": 100.0,
+    "win_pct": 25.0,
     "won": 1
    }
   }
@@ -1704,5 +1704,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AS Roma",
- "updated_at": "2026-12-04T21:49:22Z"
+ "updated_at": "2026-12-04T22:03:50Z"
 }
