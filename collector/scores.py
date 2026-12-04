@@ -151,6 +151,21 @@ def baselines(comps):
     return {"behind": sum(behind) / len(behind) if behind else None, "ahead": sum(ahead) / len(ahead) if ahead else None}
 
 
+def above(ratio, top):
+    """Échelle pour « plus c'est haut, mieux c'est » : 50 à la moyenne (ratio 1), 100 au niveau des meilleurs (ratio top)."""
+    return clamp(50 * ratio if ratio <= 1 else 50 + 50 * (ratio - 1) / (top - 1))
+
+
+def below(ratio, top):
+    """Échelle pour « plus c'est bas, mieux c'est » : 50 à la moyenne (ratio 1), 100 au niveau des meilleurs (ratio top)."""
+    return clamp(50 + 50 * (1 - ratio) / (1 - top) if ratio <= 1 else 100 - 50 * ratio)
+
+
+def toward(value, average, best):
+    """50 à la moyenne, 100 au maximum possible, 0 à zéro."""
+    return clamp(50 * value / average if value <= average else 50 + 50 * (value - average) / (best - average))
+
+
 def form_score(results, avg_goals, players=None, play=None, base=None, recent_matches=None, absent=None, load=None):
     """Note de forme globale, 0 à 100, en cinq volets : résultats, efficacité, jeu, mental, physique.
 
@@ -173,19 +188,20 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
         part("season", "Résultats · saison (historique)", 10, None if not rs else 100 * rs["points_per_game"] / 3,
              None if not rs else f"{rs['points_per_game']} pt par match sur {rs['played']} matchs",
              "points par match depuis le début de la saison, rapportés à 3"),
-        part("trend", "Résultats · dynamique", 8, None if len(prev) < 5 else clamp(50 + 25 * (ppg(last) - ppg(prev))),
+        part("trend", "Résultats · dynamique", 8, None if len(prev) < 5 else clamp(50 + 25 * (ppg(last) - ppg(prev)) + 20 * (ppg(last) - 1.5)),
              None if len(prev) < 5 else f"{round(ppg(last), 2)} pt par match sur les 5 derniers, {round(ppg(prev), 2)} sur les 5 d'avant",
-             "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable"),
+             "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : "
+             "rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen"),
         part("attack", "Efficacité · attaque", 8,
-             None if not r5 or not avg_goals else clamp(50 * (0.5 * r5["goals_for_per_game"] + 0.5 * rs["goals_for_per_game"]) / avg_goals),
+             None if not r5 or not avg_goals else above(( 0.5 * r5["goals_for_per_game"] + 0.5 * rs["goals_for_per_game"]) / avg_goals, 1.75),
              None if not r5 or not avg_goals else f"{r5['goals_for_per_game']} but par match sur les 5 derniers, {rs['goals_for_per_game']} sur la saison, "
                                                     f"moyenne des compétitions {round(avg_goals, 2)}",
-             "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double"),
+             "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)"),
         part("defense", "Efficacité · défense", 8,
-             None if not r5 or not avg_goals else clamp(100 - 50 * (0.5 * r5["goals_against_per_game"] + 0.5 * rs["goals_against_per_game"]) / avg_goals),
+             None if not r5 or not avg_goals else below((0.5 * r5["goals_against_per_game"] + 0.5 * rs["goals_against_per_game"]) / avg_goals, 0.4),
              None if not r5 or not avg_goals else f"{r5['goals_against_per_game']} but encaissé par match sur les 5 derniers, {rs['goals_against_per_game']} sur la saison, "
                                                     f"moyenne {round(avg_goals, 2)}",
-             "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé"),
+             "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)"),
         part("play", "Jeu · 16 critères collectifs", 18, None if not play else play["value"],
              None if not play else f"moyenne des joueurs sur {play['matches']} match(s) noté(s) cette saison",
              "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. "
@@ -196,10 +212,10 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
                                                f"moyenne des compétitions {round(base.get('behind') or 0, 2)}",
              "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double"),
         part("hold", "Mental · solidité quand l'équipe mène", 5,
-             None if not ok(ahead, 2) or not base.get("ahead") else clamp(50 * (sum(ahead) / len(ahead)) / base["ahead"]),
+             None if not ok(ahead, 2) or not base.get("ahead") else toward(sum(ahead) / len(ahead), base["ahead"], 3),
              None if not ok(ahead, 2) else f"{round(sum(ahead) / len(ahead), 2)} pt par match en menant à la mi-temps ({len(ahead)} matchs), "
                                               f"moyenne {round(base.get('ahead') or 0, 2)}",
-             "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne"),
+             "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous"),
         part("bounce", "Mental · rebond après une défaite", 5,
              None if not ok(after_loss, 2) else 100 * (sum(after_loss) / len(after_loss)) / 3,
              None if not ok(after_loss, 2) else f"{round(sum(after_loss) / len(after_loss), 2)} pt par match au match suivant une défaite ({len(after_loss)} fois)",
