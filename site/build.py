@@ -56,6 +56,13 @@ def market_record(scored):
             "market_favorite": sum(bool(r["market_favorite_correct"]) for r in both)}
 
 
+def same_match(kickoff, home, away):
+    """Clé d'un match pour ne pas l'afficher deux fois : les identifiants des deux équipes quand on les a (les noms
+    diffèrent d'une source à l'autre, « Marseille » et « Olympique de Marseille »), sinon le début des noms."""
+    ids = [x.get("id") for x in (home, away)]
+    return (kickoff[:10], tuple(sorted(ids))) if all(ids) else (kickoff, tuple(sorted(x["name"][:6] for x in (home, away))))
+
+
 def main():
     teams = read(ROOT / "config" / "teams.json")
     if not teams:
@@ -169,12 +176,12 @@ def main():
                      "frozen": bool(p.get("frozen")),
                      "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None,
                      "odds": ((p.get("facts") or {}).get("market") or {}).get("odds")}
-            k = (p["kickoff"], tuple(sorted(x["name"][:6] for x in (home, away))))
+            k = same_match(p["kickoff"], home, away)
             if k not in coming or (entry["probs"] and not coming[k]["probs"]):
                 coming[k] = entry
         for m in (read(tdir / "matches.json") or {}).get("matches", []):
             if m["status"] in ("SCHEDULED", "TIMED") and m["utc_date"] >= now:
-                k = (m["utc_date"], tuple(sorted(x["name"][:6] for x in (m["home"], m["away"]))))
+                k = same_match(m["utc_date"], m["home"], m["away"])
                 coming.setdefault(k, {"key": f"fd-{m['fd_id']}", "kickoff": m["utc_date"], "competition": m["competition_name"], "home": m["home"],
                                       "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None})
     horizon = _plus_days(now, 14)   # deux semaines de matchs : le calendrier et le filtre travaillent sur toute cette période

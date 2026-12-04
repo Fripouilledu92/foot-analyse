@@ -35,6 +35,9 @@ jobs:
       - name: Championnat de Belgique (résultats et matchs à venir)
         continue-on-error: true
         run: python collector/belgium.py
+      - name: Ligue Europa et Ligue Conférence (Wikipédia)
+        continue-on-error: true
+        run: python collector/wikicups.py
       - name: Calendrier des championnats fournis par Sportmonks
         continue-on-error: true
         env:

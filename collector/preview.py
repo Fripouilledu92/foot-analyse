@@ -741,6 +741,24 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                             "goal_shift_pct": round(100 * (ct - 1), 1), "level_note": level_note,
                             "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation "
                                            "(poids 0,15), dans la limite de 15 %"}})
+            # Le chemin du calcul, étape par étape, pour l'afficher simplement.
+            bare = lambda x: (x.get("style") or {}).get("before") or {k: x[k] for k in ("home_win", "draw", "away_win")}
+            steps = [{"label": "Résultats et occasions de la saison",
+                      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain", **bare(pure)}]
+            if estimate.get("adjustment"):
+                n_abs = ((missing or {}).get("team") or {}).get("absent", 0) + ((missing or {}).get("opponent") or {}).get("absent", 0)
+                steps.append({"label": "Absents et composition",
+                              "detail": "composition officielle" if lu else f"{n_abs} joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment", **bare(estimate)})
+            fg, mg = (None if d_form is None else round(100 * d_form)), (None if d_motiv is None else round(100 * d_motiv))
+            who = lambda g: "égalité" if not g else f"avantage {team['name'] if g > 0 else m['opponent']} ({abs(g)} pts)"
+            steps.append({"label": "Forme et motivation",
+                          "detail": f"forme : {'N/A' if fg is None else who(fg)} ; motivation et enjeu : {'N/A' if mg is None else who(mg)}", **bare(full)})
+            if full.get("style"):
+                st = full["style"]
+                steps.append({"label": "Style de jeu des deux équipes",
+                              "detail": f"{st['home']['label']} contre {st['away']['label']} : {st['effect']}",
+                              **{k: full[k] for k in ("home_win", "draw", "away_win")}})
+            full["steps"] = steps
             if full["adjustment"] is None:
                 del full["adjustment"]
             estimate = full

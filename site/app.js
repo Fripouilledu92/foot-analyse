@@ -345,13 +345,7 @@ function renderMatch(p, team, i, open = i === 0) {
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const probsHtml = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)} <span class="sub">à 90 minutes</span></p>${probDonut(p, team)}
     ${marketBlock(p.facts.market, homeName, awayName)}
-    ${m.context ? `<div class="note" style="margin-top:12px"><b>Ce qui entre dans ces probabilités.</b> Modèle de buts seul : ${esc(short(homeName))} ${fr(m.base.home_win)} %, nul ${fr(m.base.draw)} %, ${esc(short(awayName))} ${fr(m.base.away_win)} %.
-      Puis écart de forme ${m.context.form_gap === null ? "N/A" : signed(p.home ? m.context.form_gap : m.context.form_gap) + " pts"} et de motivation ${m.context.motivation_gap === null ? "N/A" : signed(m.context.motivation_gap) + " pts"} en faveur de ${esc(short(team.name))} :
-      buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.
-      ${m.style ? `<br><b>Style de jeu.</b> ${esc(short(homeName))} : ${esc(m.style.home.label)} (${esc(m.style.home.text)}, ${m.style.home.close_pct} % de matchs serrés). ${esc(short(awayName))} : ${esc(m.style.away.label)} (${esc(m.style.away.text)}, ${m.style.away.close_pct} %). Effet : ${esc(m.style.effect)}. Avant cet effet : ${fr(m.style.before.home_win)} %, ${fr(m.style.before.draw)} %, ${fr(m.style.before.away_win)} %.` : ""}
-      ${m.levels ? `<br><b>Niveau des championnats.</b> Peu de matchs européens ont été joués : la force de chaque équipe dans son championnat est ajoutée, ramenée au niveau de ce championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)} ; Premier League = 1). Les matchs européens comptent pour ${m.levels.home.european_weight_pct} %. Ces coefficients sont une estimation de départ.` : ""}
-      ${m.context.level_note ? `<br><b>Forme.</b> ${esc(m.context.level_note.charAt(0).toUpperCase() + m.context.level_note.slice(1))}.` : ""}</div>` : ""}
-    ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
+    ${m.steps ? stepsBlock(m, homeName, awayName) : legacyNotes(m, homeName, awayName, p, team)}`
     : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>` + marketBlock(p.facts.market, homeName, awayName);
   const indic = m.available ? `<div class="rings">
       <div>${ring((xgT / Math.max(3, xgT, xgO)) * 100, { text: fr(xgT, 2), sub: "buts", tipText: `Buts attendus ${team.name}` })}<div class="lab">Buts attendus<br>${esc(short(team.name))}</div></div>
@@ -556,6 +550,29 @@ function marketDuel(k, waiting) {
     <p class="sub" style="margin:6px 0 10px">Erreur moyenne des probabilités sur ${k.matches} match${k.matches > 1 ? "s" : ""} où une cote Winamax était connue au gel. Plus la barre est courte, plus c'est précis.</p>
     <div class="dbs">${bar("Notre analyse", k.ours, "var(--blue)", k.ours_favorite)}${bar("Marché (Winamax)", k.market, "var(--orange)", k.market_favorite)}</div>
     <p class="fine">${k.matches < 30 ? "Trop peu de matchs pour conclure : il en faut une trentaine. " : ""}Battre le marché sur la durée est très difficile : faire jeu égal serait déjà un bon résultat.</p></div>`;
+}
+
+// ---------- comment la probabilité est obtenue ----------
+function stepsBlock(m, homeName, awayName) {
+  const last = m.steps.length - 1;
+  const moved = (i, k) => { if (!i) return ""; const d = m.steps[i][k] - m.steps[i - 1][k];
+    return Math.abs(d) < 0.5 ? "" : ` <span class="dl ${d > 0 ? "up" : "down"}">${d > 0 ? "+" : "−"}${fr(Math.abs(d), 0)}</span>`; };
+  return `<details class="more fold"><summary><span>Comment ce chiffre est obtenu</span><small>${m.steps.length} étapes</small></summary>
+    <table class="steps"><tr><th>Étape</th><th class="r">${esc(short(homeName))}</th><th class="r">Nul</th><th class="r">${esc(short(awayName))}</th></tr>
+      ${m.steps.map((st, i) => `<tr class="${i === last ? "final" : ""}"><td><b>${i + 1}. ${esc(st.label)}</b><br><span class="fine">${esc(st.detail)}</span></td>
+        <td class="r num">${fr(st.home_win, 0)} %${moved(i, "home_win")}</td><td class="r num">${fr(st.draw, 0)} %${moved(i, "draw")}</td><td class="r num">${fr(st.away_win, 0)} %${moved(i, "away_win")}</td></tr>`).join("")}</table>
+    <p class="fine">Chaque ligne part de la précédente : on voit ce que chaque élément ajoute ou retire. La dernière ligne est le chiffre affiché plus haut.
+      ${m.levels ? ` Match entre championnats différents : la force de chaque équipe est ramenée au niveau de son championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)}).` : ""}
+      ${m.xg_coverage && !m.xg_coverage.with_xg ? " Qualité des occasions non disponible pour cette compétition : seuls les buts comptent." : ""}</p></details>`;
+}
+function legacyNotes(m, homeName, awayName, p, team) {
+  return `${m.context ? `<div class="note" style="margin-top:12px"><b>Ce qui entre dans ces probabilités.</b> Modèle de buts seul : ${esc(short(homeName))} ${fr(m.base.home_win)} %, nul ${fr(m.base.draw)} %, ${esc(short(awayName))} ${fr(m.base.away_win)} %.
+      Puis écart de forme ${m.context.form_gap === null ? "N/A" : signed(p.home ? m.context.form_gap : m.context.form_gap) + " pts"} et de motivation ${m.context.motivation_gap === null ? "N/A" : signed(m.context.motivation_gap) + " pts"} en faveur de ${esc(short(team.name))} :
+      buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.
+      ${m.style ? `<br><b>Style de jeu.</b> ${esc(short(homeName))} : ${esc(m.style.home.label)} (${esc(m.style.home.text)}, ${m.style.home.close_pct} % de matchs serrés). ${esc(short(awayName))} : ${esc(m.style.away.label)} (${esc(m.style.away.text)}, ${m.style.away.close_pct} %). Effet : ${esc(m.style.effect)}. Avant cet effet : ${fr(m.style.before.home_win)} %, ${fr(m.style.before.draw)} %, ${fr(m.style.before.away_win)} %.` : ""}
+      ${m.levels ? `<br><b>Niveau des championnats.</b> Peu de matchs européens ont été joués : la force de chaque équipe dans son championnat est ajoutée, ramenée au niveau de ce championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)} ; Premier League = 1). Les matchs européens comptent pour ${m.levels.home.european_weight_pct} %. Ces coefficients sont une estimation de départ.` : ""}
+      ${m.context.level_note ? `<br><b>Forme.</b> ${esc(m.context.level_note.charAt(0).toUpperCase() + m.context.level_note.slice(1))}.` : ""}</div>` : ""}
+    ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`;
 }
 
 // ---------- cotes du bookmaker ----------

@@ -33,7 +33,7 @@ DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien
 MATCH_LENGTH = timedelta(minutes=105)
 FD_TTL = timedelta(hours=3)
 AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour. Les matchs de référence passent après la réserve (af_reserve)
-OTHER_SOURCE = {"SPL", "BEL"}   # calendriers fournis par Sportmonks (Écosse) et par belgium.py (Belgique)
+OTHER_SOURCE = {"SPL", "BEL", "EL", "ECL"}   # calendriers fournis par Sportmonks (Écosse) et par belgium.py (Belgique)
 REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
 LINEUP_BEFORE = timedelta(minutes=50)  # avant, la composition n'est presque jamais publiée : chaque essai coûte une requête
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
