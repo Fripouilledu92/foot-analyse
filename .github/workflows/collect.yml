@@ -24,6 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Installer le navigateur Obscura
+        continue-on-error: true
         run: |
           set -e
           mkdir -p "$HOME/obscura" && cd "$HOME/obscura"
@@ -44,11 +45,13 @@ jobs:
           SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
         run: python collector/sportmonks.py calendar
       - name: Collecter
+        continue-on-error: true
         env:
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: python collector/collect.py
       - name: Collecter la presse
+        continue-on-error: true
         if: always()
         run: python collector/news.py
       - name: Lire les flux directs des journaux
@@ -56,11 +59,13 @@ jobs:
         continue-on-error: true
         run: python collector/feeds.py
       - name: Analyser la presse
+        continue-on-error: true
         if: always()
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python collector/analyze.py
       - name: Calculer les notes
+        continue-on-error: true
         if: always()
         run: python collector/ratings.py
       - name: Statistiques de match (buts attendus, tirs)
@@ -82,9 +87,11 @@ jobs:
           SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
         run: python collector/sportmonks.py
       - name: Base des équipes observées
+        continue-on-error: true
         if: always()
         run: python collector/teamdb.py
       - name: Diagnostic et analyses d'avant-match
+        continue-on-error: true
         if: always()
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -92,13 +99,23 @@ jobs:
           OPP_PRESS_BUDGET: "90"
         run: python collector/preview.py
       - name: Changements depuis la dernière collecte
+        continue-on-error: true
         if: always()
         run: python collector/changes.py
       - name: Assembler le site
+        continue-on-error: true
         if: always()
         run: python site/build.py
+      - name: Alerte par mail si une source tombe ou revient
+        if: always()
+        continue-on-error: true
+        env:
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python collector/alert.py
       - name: Enregistrer les données
         if: always()
+        continue-on-error: true
         run: |
           git config user.name "collecte"
           git config user.email "collecte@users.noreply.github.com"

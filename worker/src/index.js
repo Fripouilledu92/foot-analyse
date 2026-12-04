@@ -1,3 +1,4 @@
+import { connect } from "cloudflare:sockets";
 // Petit serveur Cloudflare (gratuit) qui fait deux choses :
 //
 // 1. Il sert le site. Les pages et les données sont lues dans le dossier public/
@@ -96,12 +97,49 @@ async function schedule(event, env) {
   const start = Number(env.START_HOUR || 14) * 60, end = Number(env.END_HOUR || 1) * 60, base = Number(env.BASE_MINUTES || 90);
   const sinceStart = (minutes - start + 1440) % 1440, span = (end - start + 1440) % 1440;
   const due = sinceStart <= span && sinceStart % base < 15;
+  // Chien de garde : si plus aucune collecte n'aboutit, le serveur prévient lui-même par mail (il ne dépend pas de GitHub pour ça).
+  // Un seul mail à la première constatation, puis un rappel par jour tant que ça dure.
+  try {
+    if (sinceStart >= 150 && sinceStart <= span) {
+      const raw = await fetch(`https://raw.githubusercontent.com/${env.GH_REPO}/main/data/meta.json`, { headers: { "User-Agent": "foot-analyse-worker" }, cf: { cacheTtl: 0 } });
+      const age = raw.ok ? (now - Date.parse((await raw.json()).updated_at)) / 60000 : null;
+      if (age !== null && age >= 150 && ((age < 165) || (sinceStart < 165))) {
+        await sendMail(env, "La Main Verte : la collecte est arrêtée",
+          `Aucune collecte n'a abouti depuis ${Math.round(age / 60)} heure(s).\r\n\r\nLe site affiche donc des données qui vieillissent.\r\n` +
+          "Causes les plus fréquentes : le jeton GitHub a expiré, ou GitHub est en panne.\r\n\r\nUn rappel partira une fois par jour tant que la collecte n'a pas repris.");
+      }
+    }
+  } catch (e) { console.log("chien de garde", String(e)); }
   if (!near && !due) return;
   const r = await github(env, "actions/workflows/collect.yml/dispatches", {
     method: "POST", headers: { Accept: "application/vnd.github+json", "content-type": "application/json" },
     body: JSON.stringify({ ref: "main" }),
   });
   if (!r.ok) console.log("déclenchement refusé", r.status, await r.text());
+}
+
+// Envoi d'un mail par la boîte Gmail de l'utilisateur vers elle-même (secrets ALERT_EMAIL et GMAIL_APP_PASSWORD).
+// Sans ces secrets, rien n'est envoyé.
+async function sendMail(env, subject, text) {
+  if (!env.ALERT_EMAIL || !env.GMAIL_APP_PASSWORD) { console.log("alerte non envoyée, secrets absents :", subject); return false; }
+  const b64 = (str) => { let bin = ""; new TextEncoder().encode(str).forEach((b) => { bin += String.fromCharCode(b); }); return btoa(bin); };
+  const sock = connect({ hostname: "smtp.gmail.com", port: 465 }, { secureTransport: "on" });
+  const writer = sock.writable.getWriter(), reader = sock.readable.getReader(), enc = new TextEncoder(), dec = new TextDecoder();
+  const reply = async () => { let buf = "";
+    for (;;) { const { value, done } = await reader.read(); if (done) break; buf += dec.decode(value, { stream: true });
+      const last = buf.trimEnd().split("\r\n").pop(); if (buf.endsWith("\r\n") && /^\d{3} /.test(last)) break; }
+    return buf; };
+  const say = async (line, code) => { if (line !== null) await writer.write(enc.encode(line + "\r\n"));
+    const r = await reply(); if (!r.trimEnd().split("\r\n").pop().startsWith(code)) throw new Error("réponse inattendue du serveur de mail : " + r.slice(0, 80)); };
+  try {
+    await say(null, "220"); await say("EHLO la-main-verte", "250"); await say("AUTH LOGIN", "334");
+    await say(b64(env.ALERT_EMAIL), "334"); await say(b64(env.GMAIL_APP_PASSWORD.replace(/\s+/g, "")), "235");
+    await say(`MAIL FROM:<${env.ALERT_EMAIL}>`, "250"); await say(`RCPT TO:<${env.ALERT_EMAIL}>`, "250"); await say("DATA", "354");
+    await say([`From: La Main Verte <${env.ALERT_EMAIL}>`, `To: ${env.ALERT_EMAIL}`, `Subject: =?UTF-8?B?${b64(subject)}?=`, "MIME-Version: 1.0",
+      "Content-Type: text/plain; charset=utf-8", "Content-Transfer-Encoding: base64", "", b64(text).replace(/(.{76})/g, "$1\r\n"), "."].join("\r\n"), "250");
+    await say("QUIT", "221");
+    return true;
+  } finally { try { await sock.close(); } catch { /* déjà fermé */ } }
 }
 
 export default {
