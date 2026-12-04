@@ -500,8 +500,7 @@ function recordRings(s) {
     <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 112, stroke: 12, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}<div class="lab">Le favori annoncé<br>a gagné</div></div>
     <div>${ring(s.judged ? (100 * (s.score_in_top5 ?? 0)) / s.judged : null, { size: 112, stroke: 12, text: `${s.score_in_top5 ?? 0}/${s.judged}`, sub: "scores vus", color: "var(--teal)" })}<div class="lab">Score exact parmi<br>nos 5 probables</div></div>
     <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div>
-    ${strongCell(s.strong)}</div>
-    ${s.market ? `<p class="note">Faisons-nous mieux que le marché ? Sur ${s.market.matches} match(s) où une cote Winamax était connue au moment du gel : notre précision ${fr(s.market.ours, 3)}, celle du marché ${fr(s.market.market, 3)} (plus bas = plus précis). Favori juste : nous ${s.market.ours_favorite}, le marché ${s.market.market_favorite}.${s.market.matches < 30 ? " Trop peu de matchs pour conclure." : ""}</p>` : ""}`;
+    ${strongCell(s.strong)}</div>`;
 }
 // ---------- profondeur de l'analyse ----------
 function depthLine(d) {
@@ -514,6 +513,19 @@ function depthCard(d, i = 0) {
   return `<section class="card" style="--i:${i}"><div class="eyebrow">Sur quoi repose cette analyse ${pill(d.level === "complète" ? "fait" : d.level === "partielle" ? "" : "no", "Analyse " + d.level)}</div>
     <table>${d.checks.map((c) => `<tr><td>${esc(c.label.charAt(0).toUpperCase() + c.label.slice(1))}</td><td class="r">${esc(c.detail)}</td><td class="r">${c.ok ? pill("fait", "Suffisant") : pill("no", "Insuffisant")}</td></tr>`).join("")}</table>
     <p class="fine">Seuils : 8 matchs joués, 50 articles analysés, 3 matchs avec statistiques par joueur. Les statistiques par joueur ne peuvent pas être récupérées pour les matchs passés : elles s'accumulent match après match.</p></section>`;
+}
+
+// ---------- nous contre le marché ----------
+function marketDuel(k, waiting) {
+  if (!k) return `<div class="duel"><div class="row" style="justify-content:space-between;align-items:baseline"><h3 style="margin:0">Faisons-nous mieux que le marché ?</h3>${pill("", "En attente")}</div>
+    <p class="sub" style="margin-top:6px">Pas encore de match terminé avec une cote Winamax connue au moment du gel.${waiting ? ` ${waiting} match${waiting > 1 ? "s" : ""} à venir ${waiting > 1 ? "ont déjà leur cote" : "a déjà sa cote"} : le premier résultat arrivera après le prochain coup de sifflet final.` : ""}</p></div>`;
+  const better = k.ours < k.market, tie = Math.abs(k.ours - k.market) < 0.005, max = Math.max(k.ours, k.market, 0.667);
+  const bar = (label, v, color, fav) => `<div class="db"><div class="dh"><span>${label}</span><b class="num">${fr(v, 3)}</b></div><div class="dt"><i style="width:${Math.max(3, (100 * v) / max)}%;background:${color}"></i></div><div class="fine">Favori juste : ${fav} sur ${k.matches}</div></div>`;
+  return `<div class="duel"><div class="row" style="justify-content:space-between;align-items:baseline"><h3 style="margin:0">Faisons-nous mieux que le marché ?</h3>
+      ${pill(tie ? "" : better ? "fait" : "no", tie ? "Égalité" : better ? "Oui, pour l'instant" : "Non, pour l'instant")}</div>
+    <p class="sub" style="margin:6px 0 10px">Erreur moyenne des probabilités sur ${k.matches} match${k.matches > 1 ? "s" : ""} où une cote Winamax était connue au gel. Plus la barre est courte, plus c'est précis.</p>
+    <div class="dbs">${bar("Notre analyse", k.ours, "var(--blue)", k.ours_favorite)}${bar("Marché (Winamax)", k.market, "var(--orange)", k.market_favorite)}</div>
+    <p class="fine">${k.matches < 30 ? "Trop peu de matchs pour conclure : il en faut une trentaine. " : ""}Battre le marché sur la durée est très difficile : faire jeu égal serait déjà un bon résultat.</p></div>`;
 }
 
 // ---------- cotes du bookmaker ----------
@@ -576,6 +588,7 @@ function pastCard(i) {
   return `<section class="card" style="--i:${i}" id="past-card"><div class="eyebrow">Matchs passés · toutes équipes</div>
     <h2>${s.judged ? `${s.favorite_correct} analyse(s) juste(s) sur ${s.judged}` : "Réussite des analyses"}</h2>
     <p class="sub">Les derniers matchs terminés, avec ce que l'analyse figée annonçait.</p>
+    ${marketDuel(s.market, (state.next || []).filter((m) => m.odds).length)}
     <details class="more"><summary>Voir le bilan et les ${past.length} derniers matchs</summary>${s.judged ? recordRings(s) : ""}<div class="fxs">${past.map((m) => verdictRow(m, m.team, m.team_fd_id)).join("")}</div></details></section>`;
 }
 

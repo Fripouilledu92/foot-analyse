@@ -158,8 +158,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 27,
-    "team": 84
+    "opponent": 25,
+    "team": 90
    },
    "motivation": {
     "confidence": "faible",
@@ -201,18 +201,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 57,
-    "goal_shift_pct": 15.8,
+    "form_gap": 65,
+    "goal_shift_pct": 16.2,
     "level_note": null,
     "motivation_gap": 22
    },
-   "draw": 9.9,
+   "draw": 9.8,
    "expected_goals": {
     "away": 0.66,
-    "home": 3.15
+    "home": 3.16
    },
-   "home_clean_sheet": 51.8,
-   "home_win": 85.4,
+   "home_clean_sheet": 51.9,
+   "home_win": 85.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -224,7 +224,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 11.1
+     "probability": 11.0
     },
     {
      "away": 0,
@@ -239,7 +239,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.3
+     "probability": 7.2
     }
    ],
    "matches_used": {
@@ -247,11 +247,11 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 73.1,
+   "over_2_5": 73.3,
    "score_grid": [
     [
      2.2,
-     1.5,
+     1.4,
      0.5,
      0.1,
      0.0
@@ -264,8 +264,8 @@
      0.1
     ],
     [
-     11.1,
-     7.3,
+     11.0,
+     7.2,
      2.4,
      0.5,
      0.1
@@ -274,7 +274,7 @@
      11.6,
      7.6,
      2.5,
-     0.6,
+     0.5,
      0.1
     ],
     [
@@ -419,15 +419,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "0.2 pt par match sur les 5 derniers, 1.6 sur les 5 d'avant",
-       "value": 15,
+       "value": 0,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "0.8 but par match sur les 5 derniers, 1.5 sur la saison, moyenne des compétitions 1.57",
@@ -435,7 +435,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.8 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.57",
@@ -459,7 +459,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": null,
@@ -510,7 +510,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 26
+     "value": 25
     },
     "motivation": {
      "components": [
@@ -985,27 +985,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "3.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-       "value": 80,
+       "value": 100,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.6 but par match sur les 5 derniers, 2.12 sur la saison, moyenne des compétitions 1.57",
-       "value": 75,
+       "value": 83,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.4 but encaissé par match sur les 5 derniers, 0.71 sur la saison, moyenne 1.57",
-       "value": 82,
+       "value": 100,
        "weight": 8
       },
       {
@@ -1025,11 +1025,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 100,
        "weight": 5
       },
       {
@@ -1076,7 +1076,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 83
+     "value": 91
     },
     "motivation": {
      "components": [
@@ -1387,5 +1387,5 @@
  "opponent": "CF Estrela da Amadora",
  "opponent_fd_id": 9136,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

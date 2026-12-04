@@ -78,7 +78,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Club Brugge KV",
@@ -292,7 +292,7 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": null,
@@ -300,7 +300,7 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.6 but par match sur les 5 derniers, 1.6 sur la saison, moyenne des compétitions 1.88",
@@ -308,7 +308,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.6 but encaissé par match sur les 5 derniers, 2.6 sur la saison, moyenne 1.88",
@@ -332,7 +332,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": null,
@@ -577,7 +577,7 @@
      "impact": "moyen",
      "nb_sources": 27,
      "personnes": [
-      "Nicolò Tresoldi",
+      "Nicolo Tresoldi",
       "Vanhaezebrouck"
      ],
      "resume": "Le nom de Nicolo Tresoldi revient partout au Bayern Munich, mais pourquoi partirait-il cet hiver ?",
@@ -865,7 +865,7 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": null,
@@ -873,15 +873,15 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.2 but par match sur les 5 derniers, 2.2 sur la saison, moyenne des compétitions 1.88",
-       "value": 59,
+       "value": 61,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.88",
@@ -905,11 +905,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 100,
        "weight": 5
       },
       {
@@ -956,7 +956,7 @@
      "confidence": "faible",
      "coverage_pct": 60,
      "kind": "estimation",
-     "value": 55
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -1192,5 +1192,5 @@
  "opponent": "SSC Napoli",
  "opponent_fd_id": 113,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

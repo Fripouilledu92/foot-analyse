@@ -46,8 +46,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 43,
-    "team": 63
+    "opponent": 44,
+    "team": 65
    },
    "motivation": {
     "confidence": "faible",
@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -6.3,
+    "away": -6.2,
     "draw": -6.0,
-    "home": 12.3
+    "home": 12.2
    },
    "implied": {
     "away": 19.9,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 11.6,
    "model": {
-    "away": 13.6,
+    "away": 13.7,
     "draw": 14.4,
-    "home": 72.0
+    "home": 71.9
    },
    "odds": {
     "away": 4.5,
@@ -100,7 +100,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Sporting Clube de Portugal",
@@ -113,7 +113,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 4.6,
-   "away_win": 13.6,
+   "away_win": 13.7,
    "base": {
     "away_win": 13.5,
     "draw": 14.3,
@@ -123,18 +123,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 3,
+    "form_gap": 4,
     "goal_shift_pct": 0.4,
-    "level_note": "championnats de niveaux différents (coefficients 0.68 et 0.92) : l'écart de forme brut de +20 devient +3 une fois chaque forme ramenée au niveau de son championnat",
+    "level_note": "championnats de niveaux différents (coefficients 0.68 et 0.92) : l'écart de forme brut de +21 devient +4 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -2
    },
    "draw": 14.4,
    "expected_goals": {
     "away": 1.35,
-    "home": 3.09
+    "home": 3.08
    },
    "home_clean_sheet": 25.9,
-   "home_win": 72.0,
+   "home_win": 71.9,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -159,7 +159,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.6
+     "probability": 7.7
     },
     {
      "away": 1,
@@ -200,7 +200,7 @@
     ],
     [
      5.7,
-     7.6,
+     7.7,
      5.2,
      2.3,
      0.8
@@ -327,7 +327,7 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": null,
@@ -335,15 +335,15 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.4 but par match sur les 5 derniers, 2.4 sur la saison, moyenne des compétitions 1.57",
-       "value": 76,
+       "value": 85,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.57",
@@ -367,7 +367,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "1.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
@@ -418,7 +418,7 @@
      "confidence": "faible",
      "coverage_pct": 60,
      "kind": "estimation",
-     "value": 43
+     "value": 44
     },
     "motivation": {
      "components": [
@@ -748,15 +748,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.0 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-       "value": 65,
+       "value": 75,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.2 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.57",
@@ -764,11 +764,11 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 1.12 sur la saison, moyenne 1.57",
-       "value": 69,
+       "value": 82,
        "weight": 8
       },
       {
@@ -788,11 +788,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 52,
+       "value": 58,
        "weight": 5
       },
       {
@@ -839,7 +839,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 66
+     "value": 68
     },
     "motivation": {
      "components": [
@@ -1149,5 +1149,5 @@
  "opponent": "AS Roma",
  "opponent_fd_id": 100,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

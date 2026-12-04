@@ -499,27 +499,27 @@
      "weight": 10
     },
     {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
      "raw": "2.0 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-     "value": 50,
+     "value": 60,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
      "raw": "1.6 but par match sur les 5 derniers, 2.09 sur la saison, moyenne des compétitions 1.73",
-     "value": 53,
+     "value": 54,
      "weight": 8
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
      "raw": "1.2 but encaissé par match sur les 5 derniers, 1.09 sur la saison, moyenne 1.73",
-     "value": 67,
+     "value": 78,
      "weight": 8
     },
     {
@@ -539,11 +539,11 @@
      "weight": 5
     },
     {
-     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
      "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-     "value": 52,
+     "value": 58,
      "weight": 5
     },
     {
@@ -590,7 +590,7 @@
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 63
+   "value": 65
   },
   "internal_issues": [],
   "minor_announcements": 2,
@@ -965,5 +965,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SC Freiburg",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

@@ -187,8 +187,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 60,
-    "team": 75
+    "opponent": 64,
+    "team": 82
    },
    "motivation": {
     "confidence": "faible",
@@ -211,9 +211,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.7,
+    "away": 8.4,
     "draw": 4.9,
-    "home": -13.6
+    "home": -13.2
    },
    "implied": {
     "away": 17.5,
@@ -222,9 +222,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 26.2,
+    "away": 25.9,
     "draw": 24.4,
-    "home": 49.4
+    "home": 49.8
    },
    "odds": {
     "away": 4.9,
@@ -241,7 +241,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Paris FC",
@@ -253,36 +253,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.2,
-   "away_win": 26.2,
+   "away_clean_sheet": 19.1,
+   "away_win": 25.9,
    "base": {
     "away_win": 27.8,
     "draw": 24.8,
     "home_win": 47.5
    },
-   "both_score": 54.8,
+   "both_score": 54.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 15,
-    "goal_shift_pct": 2.9,
+    "form_gap": 18,
+    "goal_shift_pct": 3.5,
     "level_note": null,
     "motivation_gap": -1
    },
    "draw": 24.4,
    "expected_goals": {
     "away": 1.13,
-    "home": 1.65
+    "home": 1.66
    },
-   "home_clean_sheet": 32.2,
-   "home_win": 49.4,
+   "home_clean_sheet": 32.4,
+   "home_win": 49.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.6
+     "probability": 11.5
     },
     {
      "away": 0,
@@ -292,12 +292,12 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
+     "probability": 9.6
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.4
+     "probability": 8.5
     },
     {
      "away": 1,
@@ -310,32 +310,32 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 52.6,
+   "over_2_5": 52.7,
    "score_grid": [
     [
      6.2,
      7.0,
-     4.0,
+     3.9,
      1.5,
      0.4
     ],
     [
      10.2,
-     11.6,
-     6.6,
-     2.5,
+     11.5,
+     6.5,
+     2.4,
      0.7
     ],
     [
-     8.4,
-     9.5,
+     8.5,
+     9.6,
      5.4,
      2.0,
      0.6
     ],
     [
-     4.6,
-     5.2,
+     4.7,
+     5.3,
      3.0,
      1.1,
      0.3
@@ -482,27 +482,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "1.8 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-       "value": 45,
+       "value": 51,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.67",
-       "value": 53,
+       "value": 54,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.67",
-       "value": 74,
+       "value": 91,
        "weight": 8
       },
       {
@@ -522,11 +522,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
-       "value": 52,
+       "value": 58,
        "weight": 5
       },
       {
@@ -573,7 +573,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 63
+     "value": 66
     },
     "motivation": {
      "components": [
@@ -916,7 +916,7 @@
      "nb_sources": 12,
      "personnes": [
       "Achraf Hakimi",
-      "Fabian Ruiz",
+      "Fabián Ruiz",
       "Luis Enrique"
      ],
      "resume": "Fabián est forfait face au Toulouse.",
@@ -1468,27 +1468,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.6 pt par match sur les 5 derniers, 3.0 sur les 5 d'avant",
-       "value": 40,
+       "value": 62,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.8 but par match sur les 5 derniers, 2.88 sur la saison, moyenne des compétitions 1.67",
-       "value": 85,
+       "value": 96,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 1.12 sur la saison, moyenne 1.67",
-       "value": 71,
+       "value": 86,
        "weight": 8
       },
       {
@@ -1508,11 +1508,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.73 pt par match en menant à la mi-temps (11 matchs), moyenne 2.41",
-       "value": 57,
+       "value": 77,
        "weight": 5
       },
       {
@@ -1559,7 +1559,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 77
+     "value": 84
     },
     "motivation": {
      "components": [
@@ -1919,5 +1919,5 @@
  "opponent": "Paris FC",
  "opponent_fd_id": 1045,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

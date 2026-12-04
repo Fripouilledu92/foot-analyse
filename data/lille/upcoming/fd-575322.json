@@ -46,8 +46,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 50,
-    "team": 48
+    "opponent": 52,
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
@@ -100,7 +100,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Lille OSC",
@@ -124,7 +124,7 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -4,
-    "goal_shift_pct": 0.8,
+    "goal_shift_pct": 0.7,
     "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.9) : l'écart de forme brut de -2 devient -4 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 10
    },
@@ -327,7 +327,7 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": null,
@@ -335,7 +335,7 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.4 but par match sur les 5 derniers, 1.4 sur la saison, moyenne des compétitions 1.67",
@@ -343,11 +343,11 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.67",
-       "value": 64,
+       "value": 74,
        "weight": 8
       },
       {
@@ -367,7 +367,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
@@ -418,7 +418,7 @@
      "confidence": "faible",
      "coverage_pct": 55,
      "kind": "estimation",
-     "value": 50
+     "value": 52
     },
     "motivation": {
      "components": [
@@ -734,15 +734,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "1.4 pt par match sur les 5 derniers, 1.0 sur les 5 d'avant",
-       "value": 60,
+       "value": 58,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.0 but par match sur les 5 derniers, 1.24 sur la saison, moyenne des compétitions 1.67",
@@ -750,11 +750,11 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.0 but encaissé par match sur les 5 derniers, 1.24 sur la saison, moyenne 1.67",
-       "value": 67,
+       "value": 78,
        "weight": 8
       },
       {
@@ -774,7 +774,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "1.83 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
@@ -825,7 +825,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 54
+     "value": 55
     },
     "motivation": {
      "components": [
@@ -1121,5 +1121,5 @@
  "opponent": "VfB Stuttgart",
  "opponent_fd_id": 10,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

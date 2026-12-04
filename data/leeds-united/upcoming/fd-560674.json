@@ -213,8 +213,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 36,
-    "team": 62
+    "opponent": 34,
+    "team": 64
    },
    "motivation": {
     "confidence": "faible",
@@ -237,9 +237,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -3.0,
-    "draw": -0.5,
-    "home": 3.5
+    "away": -3.3,
+    "draw": -0.7,
+    "home": 4.0
    },
    "implied": {
     "away": 16.3,
@@ -248,9 +248,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 13.3,
-    "draw": 19.8,
-    "home": 66.9
+    "away": 13.0,
+    "draw": 19.6,
+    "home": 67.4
    },
    "odds": {
     "away": 5.5,
@@ -267,7 +267,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Ipswich Town FC",
@@ -289,41 +289,41 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 12.7,
-   "away_win": 13.3,
+   "away_clean_sheet": 12.5,
+   "away_win": 13.0,
    "base": {
     "away_win": 14.7,
     "draw": 20.6,
     "home_win": 64.6
    },
-   "both_score": 47.8,
+   "both_score": 47.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 26,
-    "goal_shift_pct": 4.6,
+    "form_gap": 30,
+    "goal_shift_pct": 5.4,
     "level_note": null,
     "motivation_gap": -5
    },
-   "draw": 19.8,
+   "draw": 19.6,
    "expected_goals": {
     "away": 0.79,
-    "home": 2.06
+    "home": 2.08
    },
-   "home_clean_sheet": 45.2,
-   "home_win": 66.9,
+   "home_clean_sheet": 45.5,
+   "home_win": 67.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 12.2
+     "probability": 12.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 11.9
+     "probability": 11.8
     },
     {
      "away": 1,
@@ -333,12 +333,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.4
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -346,39 +346,39 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.4,
+   "over_2_5": 54.6,
    "score_grid": [
     [
      5.7,
-     4.6,
+     4.5,
      1.8,
      0.5,
      0.1
     ],
     [
-     11.9,
-     9.4,
+     11.8,
+     9.3,
      3.7,
      1.0,
      0.2
     ],
     [
-     12.2,
+     12.3,
      9.7,
      3.8,
      1.0,
      0.2
     ],
     [
-     8.4,
+     8.5,
      6.7,
      2.6,
      0.7,
      0.1
     ],
     [
-     4.3,
-     3.4,
+     4.4,
+     3.5,
      1.4,
      0.4,
      0.1
@@ -518,15 +518,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "0.4 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-       "value": 25,
+       "value": 3,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.0 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.38",
@@ -534,7 +534,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.38",
@@ -558,7 +558,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
@@ -609,7 +609,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 36
+     "value": 34
     },
     "motivation": {
      "components": [
@@ -989,27 +989,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "1.8 pt par match sur les 5 derniers, 1.2 sur les 5 d'avant",
-       "value": 65,
+       "value": 71,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.6 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.38",
-       "value": 53,
+       "value": 54,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.0 but encaissé par match sur les 5 derniers, 0.85 sur la saison, moyenne 1.38",
-       "value": 66,
+       "value": 77,
        "weight": 8
       },
       {
@@ -1029,7 +1029,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
@@ -1080,7 +1080,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 59
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -1335,5 +1335,5 @@
  "opponent": "Ipswich Town FC",
  "opponent_fd_id": 349,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

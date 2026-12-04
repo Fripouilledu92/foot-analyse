@@ -158,8 +158,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 58,
-    "team": 67
+    "opponent": 60,
+    "team": 71
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.4,
-    "draw": 3.6,
-    "home": -13.0
+    "away": 9.2,
+    "draw": 3.5,
+    "home": -12.7
    },
    "implied": {
     "away": 11.4,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.0,
    "model": {
-    "away": 20.8,
-    "draw": 17.9,
-    "home": 61.3
+    "away": 20.6,
+    "draw": 17.8,
+    "home": 61.6
    },
    "odds": {
     "away": 7.5,
@@ -212,7 +212,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "SC Cambuur-Leeuwarden",
@@ -224,8 +224,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.4,
-   "away_win": 20.8,
+   "away_clean_sheet": 7.3,
+   "away_win": 20.6,
    "base": {
     "away_win": 22.7,
     "draw": 18.5,
@@ -235,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 9,
-    "goal_shift_pct": 3.4,
+    "form_gap": 11,
+    "goal_shift_pct": 3.8,
     "level_note": null,
     "motivation_gap": 10
    },
-   "draw": 17.9,
+   "draw": 17.8,
    "expected_goals": {
-    "away": 1.5,
-    "home": 2.61
+    "away": 1.49,
+    "home": 2.62
    },
-   "home_clean_sheet": 22.3,
-   "home_win": 61.3,
+   "home_clean_sheet": 22.5,
+   "home_win": 61.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -263,7 +263,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 6.5
+     "probability": 6.4
     },
     {
      "away": 2,
@@ -284,15 +284,15 @@
    "over_2_5": 77.7,
    "score_grid": [
     [
-     1.7,
+     1.6,
      2.5,
-     1.9,
+     1.8,
      0.9,
      0.3
     ],
     [
      4.3,
-     6.5,
+     6.4,
      4.8,
      2.4,
      0.9
@@ -453,23 +453,23 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-       "value": 55,
+       "value": 65,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "3.4 but par match sur les 5 derniers, 2.14 sur la saison, moyenne des compétitions 1.91",
-       "value": 72,
+       "value": 80,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.0 but encaissé par match sur les 5 derniers, 2.21 sur la saison, moyenne 1.91",
@@ -493,7 +493,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
@@ -544,7 +544,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 52
+     "value": 54
     },
     "motivation": {
      "components": [
@@ -910,27 +910,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.2 pt par match sur les 5 derniers, 2.2 sur les 5 d'avant",
-       "value": 50,
+       "value": 64,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.8 but par match sur les 5 derniers, 2.57 sur la saison, moyenne des compétitions 1.91",
-       "value": 57,
+       "value": 59,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 1.14 sur la saison, moyenne 1.91",
-       "value": 75,
+       "value": 91,
        "weight": 8
       },
       {
@@ -950,11 +950,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
-       "value": 53,
+       "value": 62,
        "weight": 5
       },
       {
@@ -1001,7 +1001,7 @@
      "confidence": "faible",
      "coverage_pct": 80,
      "kind": "estimation",
-     "value": 64
+     "value": 68
     },
     "motivation": {
      "components": [
@@ -1263,5 +1263,5 @@
  "opponent": "SC Cambuur-Leeuwarden",
  "opponent_fd_id": 1909,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

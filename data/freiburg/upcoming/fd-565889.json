@@ -159,7 +159,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 40,
-    "team": 65
+    "team": 68
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.3,
+    "away": 9.8,
     "draw": -3.8,
-    "home": -5.6
+    "home": -6.0
    },
    "implied": {
     "away": 37.1,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.3,
    "model": {
-    "away": 46.4,
+    "away": 46.9,
     "draw": 22.0,
-    "home": 31.5
+    "home": 31.1
    },
    "odds": {
     "away": 2.3,
@@ -212,7 +212,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "SC Freiburg",
@@ -224,8 +224,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.2,
-   "away_win": 46.4,
+   "away_clean_sheet": 21.4,
+   "away_win": 46.9,
    "base": {
     "away_win": 40.5,
     "draw": 22.4,
@@ -235,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 25,
-    "goal_shift_pct": 8.5,
+    "form_gap": 28,
+    "goal_shift_pct": 9.1,
     "level_note": null,
     "motivation_gap": 21
    },
    "draw": 22.0,
    "expected_goals": {
-    "away": 1.92,
-    "home": 1.55
+    "away": 1.93,
+    "home": 1.54
    },
-   "home_clean_sheet": 14.7,
-   "home_win": 31.5,
+   "home_clean_sheet": 14.6,
+   "home_win": 31.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -263,7 +263,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.1
     },
     {
      "away": 2,
@@ -281,12 +281,12 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 67.3,
+   "over_2_5": 67.4,
    "score_grid": [
     [
      3.1,
      6.0,
-     5.7,
+     5.8,
      3.7,
      1.8
     ],
@@ -295,11 +295,11 @@
      9.3,
      8.9,
      5.7,
-     2.7
+     2.8
     ],
     [
-     3.8,
-     7.2,
+     3.7,
+     7.1,
      6.9,
      4.4,
      2.1
@@ -307,12 +307,12 @@
     [
      1.9,
      3.7,
-     3.6,
+     3.5,
      2.3,
      1.1
     ],
     [
-     0.8,
+     0.7,
      1.4,
      1.4,
      0.9,
@@ -453,15 +453,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "0.6 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-       "value": 20,
+       "value": 2,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.4 but par match sur les 5 derniers, 1.91 sur la saison, moyenne des compétitions 1.73",
@@ -469,7 +469,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.6 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.73",
@@ -493,11 +493,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 100,
        "weight": 5
       },
       {
@@ -1050,27 +1050,27 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.0 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-       "value": 50,
+       "value": 60,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.6 but par match sur les 5 derniers, 2.09 sur la saison, moyenne des compétitions 1.73",
-       "value": 53,
+       "value": 54,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.2 but encaissé par match sur les 5 derniers, 1.09 sur la saison, moyenne 1.73",
-       "value": 67,
+       "value": 78,
        "weight": 8
       },
       {
@@ -1090,11 +1090,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 52,
+       "value": 58,
        "weight": 5
       },
       {
@@ -1141,7 +1141,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 63
+     "value": 65
     },
     "motivation": {
      "components": [
@@ -1396,5 +1396,5 @@
  "opponent": "1. FSV Mainz 05",
  "opponent_fd_id": 15,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

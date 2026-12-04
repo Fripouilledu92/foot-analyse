@@ -158,8 +158,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 24,
-    "team": 67
+    "opponent": 21,
+    "team": 69
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.1,
-    "draw": 2.1,
-    "home": -4.2
+    "away": 1.8,
+    "draw": 1.8,
+    "home": -3.6
    },
    "implied": {
     "away": 7.9,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 14.8,
    "model": {
-    "away": 10.0,
-    "draw": 15.0,
-    "home": 75.0
+    "away": 9.7,
+    "draw": 14.7,
+    "home": 75.6
    },
    "odds": {
     "away": 11,
@@ -212,7 +212,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "CS Marítimo",
@@ -224,46 +224,46 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.1,
-   "away_win": 10.0,
+   "away_clean_sheet": 7.0,
+   "away_win": 9.7,
    "base": {
     "away_win": 12.0,
     "draw": 16.6,
     "home_win": 71.4
    },
-   "both_score": 53.9,
+   "both_score": 53.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 43,
-    "goal_shift_pct": 6.2,
+    "form_gap": 48,
+    "goal_shift_pct": 7.3,
     "level_note": null,
     "motivation_gap": -17
    },
-   "draw": 15.0,
+   "draw": 14.7,
    "expected_goals": {
-    "away": 0.87,
-    "home": 2.64
+    "away": 0.86,
+    "home": 2.67
    },
-   "home_clean_sheet": 41.9,
-   "home_win": 75.0,
+   "home_clean_sheet": 42.3,
+   "home_win": 75.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 9.2
+     "probability": 9.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.1
+     "probability": 9.0
     },
     {
      "away": 1,
@@ -273,7 +273,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 7.9
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -281,38 +281,38 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 68.0,
+   "over_2_5": 68.4,
    "score_grid": [
     [
-     3.0,
-     2.6,
+     2.9,
+     2.5,
      1.1,
      0.3,
      0.1
     ],
     [
-     7.9,
-     6.9,
-     3.0,
-     0.9,
+     7.8,
+     6.8,
+     2.9,
+     0.8,
      0.2
     ],
     [
-     10.4,
-     9.1,
+     10.5,
+     9.0,
      3.9,
      1.1,
      0.2
     ],
     [
-     9.2,
+     9.3,
      8.0,
-     3.5,
+     3.4,
      1.0,
      0.2
     ],
     [
-     6.1,
+     6.2,
      5.3,
      2.3,
      0.7,
@@ -453,15 +453,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "0.2 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
-       "value": 35,
+       "value": 9,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "0.6 but par match sur les 5 derniers, 0.91 sur la saison, moyenne des compétitions 1.57",
@@ -469,7 +469,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.4 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.57",
@@ -493,7 +493,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": null,
@@ -544,7 +544,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 24
+     "value": 21
     },
     "motivation": {
      "components": [
@@ -931,15 +931,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "2.0 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-       "value": 65,
+       "value": 75,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.2 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.57",
@@ -947,11 +947,11 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 1.12 sur la saison, moyenne 1.57",
-       "value": 69,
+       "value": 82,
        "weight": 8
       },
       {
@@ -971,11 +971,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 52,
+       "value": 58,
        "weight": 5
       },
       {
@@ -1022,7 +1022,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 66
+     "value": 68
     },
     "motivation": {
      "components": [
@@ -1333,5 +1333,5 @@
  "opponent": "CS Marítimo",
  "opponent_fd_id": 5575,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

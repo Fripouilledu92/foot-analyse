@@ -274,7 +274,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 27,
+    "opponent": 24,
     "team": 51
    },
    "motivation": {
@@ -298,9 +298,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -7.4,
-    "draw": -5.1,
-    "home": 12.5
+    "away": -7.7,
+    "draw": -5.3,
+    "home": 12.9
    },
    "implied": {
     "away": 21.8,
@@ -309,9 +309,9 @@
    },
    "margin_pct": 11.9,
    "model": {
-    "away": 14.4,
-    "draw": 17.2,
-    "home": 68.4
+    "away": 14.1,
+    "draw": 17.0,
+    "home": 68.8
    },
    "odds": {
     "away": 4.1,
@@ -328,7 +328,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T01:08:24Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Crystal Palace FC",
@@ -350,29 +350,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.2,
-   "away_win": 14.4,
+   "away_clean_sheet": 8.1,
+   "away_win": 14.1,
    "base": {
     "away_win": 16.0,
     "draw": 17.8,
     "home_win": 66.2
    },
-   "both_score": 60.5,
+   "both_score": 60.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 24,
-    "goal_shift_pct": 3.8,
+    "form_gap": 27,
+    "goal_shift_pct": 4.4,
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 17.2,
+   "draw": 17.0,
    "expected_goals": {
-    "away": 1.08,
-    "home": 2.51
+    "away": 1.07,
+    "home": 2.52
    },
-   "home_clean_sheet": 34.1,
-   "home_win": 68.4,
+   "home_clean_sheet": 34.3,
+   "home_win": 68.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -384,7 +384,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.7
+     "probability": 8.8
     },
     {
      "away": 1,
@@ -394,12 +394,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 7.5
+     "probability": 7.4
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 7.3
+     "probability": 7.4
     }
    ],
    "matches_used": {
@@ -407,7 +407,7 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.4,
+   "over_2_5": 69.5,
    "score_grid": [
     [
      2.8,
@@ -418,20 +418,20 @@
     ],
     [
      7.0,
-     7.5,
+     7.4,
      4.0,
      1.4,
      0.4
     ],
     [
-     8.7,
+     8.8,
      9.4,
-     5.1,
+     5.0,
      1.8,
      0.5
     ],
     [
-     7.3,
+     7.4,
      7.9,
      4.2,
      1.5,
@@ -439,8 +439,8 @@
     ],
     [
      4.6,
-     4.9,
-     2.6,
+     5.0,
+     2.7,
      0.9,
      0.3
     ]
@@ -579,15 +579,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "0.0 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
-       "value": 30,
+       "value": 0,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.2 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.58",
@@ -595,7 +595,7 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.6 but encaissé par match sur les 5 derniers, 2.46 sur la saison, moyenne 1.58",
@@ -619,7 +619,7 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": null,
@@ -670,7 +670,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 27
+     "value": 24
     },
     "motivation": {
      "components": [
@@ -1036,15 +1036,15 @@
        "weight": 10
       },
       {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
        "raw": "1.2 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-       "value": 30,
+       "value": 24,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.6 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.58",
@@ -1052,11 +1052,11 @@
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.6 but encaissé par match sur les 5 derniers, 1.5 sur la saison, moyenne 1.58",
-       "value": 51,
+       "value": 52,
        "weight": 8
       },
       {
@@ -1076,11 +1076,11 @@
        "weight": 5
       },
       {
-       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 52,
+       "value": 58,
        "weight": 5
       },
       {
@@ -1424,5 +1424,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:08:25Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }

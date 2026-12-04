@@ -185,15 +185,15 @@
      "weight": 10
     },
     {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable",
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
      "raw": "2.4 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-     "value": 75,
+     "value": 93,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
      "raw": "1.4 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.5",
@@ -201,11 +201,11 @@
      "weight": 8
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
      "raw": "0.4 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.5",
-     "value": 77,
+     "value": 95,
      "weight": 8
     },
     {
@@ -225,7 +225,7 @@
      "weight": 5
     },
     {
-     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne",
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
      "raw": "2.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
@@ -276,7 +276,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 67
+   "value": 71
   },
   "internal_issues": [],
   "minor_announcements": 0,
@@ -585,5 +585,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Stade Brestois 29",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:19:05Z"
 }
