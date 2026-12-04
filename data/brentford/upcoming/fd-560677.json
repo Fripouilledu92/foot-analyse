@@ -6,10 +6,10 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 92,
+    "availability": 88,
     "doubtful": 1,
-    "factor": 1.0,
-    "factor_defense": 1.0,
+    "factor": 0.989,
+    "factor_defense": 1.015,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -24,8 +24,8 @@
       "reason": "Hip Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -39,8 +39,8 @@
       "reason": "Injury",
       "seen": null,
       "status": "incertain",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 1.0
@@ -48,10 +48,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 6,
-    "availability": 64,
+    "availability": 48,
     "doubtful": 0,
-    "factor": 0.963,
-    "factor_defense": 1.0,
+    "factor": 0.921,
+    "factor_defense": 1.061,
     "goal_share_missing_pct": 8.0,
     "list": [
      {
@@ -81,8 +81,8 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -96,8 +96,8 @@
       "reason": "Surgery",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -111,8 +111,8 @@
       "reason": "Hip Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -126,8 +126,8 @@
       "reason": "Hamstring Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -141,8 +141,8 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 0.96
@@ -323,7 +323,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 53,
-    "team": 66
+    "team": 65
    },
    "motivation": {
     "confidence": "faible",
@@ -346,9 +346,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -23.1,
-    "draw": -0.4,
-    "home": 23.6
+    "away": -22.1,
+    "draw": 0.2,
+    "home": 21.9
    },
    "implied": {
     "away": 48.1,
@@ -357,9 +357,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 25.0,
-    "draw": 23.1,
-    "home": 52.0
+    "away": 26.0,
+    "draw": 23.7,
+    "home": 50.3
    },
    "odds": {
     "away": 1.86,
@@ -375,7 +375,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:55:10Z",
+   "seen_at": "2026-12-04T01:08:24Z",
    "stale": null
   },
   "match": {
@@ -393,51 +393,51 @@
      "draw": 22.7,
      "home_win": 52.6
     },
-    "factor_away": 1.0,
-    "factor_home": 0.963,
+    "factor_away": 1.049,
+    "factor_home": 0.935,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 16.3,
-   "away_win": 25.0,
+   "away_clean_sheet": 17.7,
+   "away_win": 26.0,
    "base": {
     "away_win": 24.7,
     "draw": 22.7,
     "home_win": 52.6
    },
-   "both_score": 58.2,
+   "both_score": 56.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 13,
-    "goal_shift_pct": 1.4,
+    "form_gap": 12,
+    "goal_shift_pct": 1.2,
     "level_note": null,
     "motivation_gap": -8
    },
-   "draw": 23.1,
+   "draw": 23.7,
    "expected_goals": {
-    "away": 1.19,
-    "home": 1.81
+    "away": 1.18,
+    "home": 1.73
    },
-   "home_clean_sheet": 30.5,
-   "home_win": 52.0,
+   "home_clean_sheet": 30.8,
+   "home_win": 50.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.7
+     "probability": 11.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.7
+     "probability": 9.6
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 9.0
+     "probability": 9.4
     },
     {
      "away": 0,
@@ -447,7 +447,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 6.4
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -455,40 +455,40 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.7,
+   "over_2_5": 55.6,
    "score_grid": [
     [
-     5.0,
-     5.9,
-     3.5,
-     1.4,
+     5.5,
+     6.4,
+     3.8,
+     1.5,
      0.4
     ],
     [
-     9.0,
-     10.7,
-     6.4,
-     2.5,
+     9.4,
+     11.1,
+     6.6,
+     2.6,
      0.8
     ],
     [
      8.2,
-     9.7,
-     5.8,
-     2.3,
+     9.6,
+     5.7,
+     2.2,
      0.7
     ],
     [
-     4.9,
-     5.9,
-     3.5,
-     1.4,
+     4.7,
+     5.5,
+     3.3,
+     1.3,
      0.4
     ],
     [
-     2.2,
-     2.7,
-     1.6,
+     2.0,
+     2.4,
+     1.4,
      0.6,
      0.2
     ]
@@ -695,7 +695,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "value": 88,
        "weight": 7
       },
       {
@@ -1166,7 +1166,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "6 absent(s) et 0 incertain(s) annoncés ; 8.0 % des buts de l'équipe manquants",
-       "value": 64,
+       "value": 48,
        "weight": 7
       },
       {
@@ -1189,7 +1189,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 62
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -1472,5 +1472,5 @@
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:08:25Z"
 }

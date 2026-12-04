@@ -6,10 +6,10 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
-    "availability": 85,
+    "availability": 81,
     "doubtful": 0,
-    "factor": 0.961,
-    "factor_defense": 1.0,
+    "factor": 0.951,
+    "factor_defense": 1.014,
     "goal_share_missing_pct": 17.6,
     "list": [
      {
@@ -39,8 +39,8 @@
       "reason": "Foot Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 0.912
@@ -255,9 +255,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.6,
+    "away": -1.8,
     "draw": -0.6,
-    "home": 2.2
+    "home": 2.4
    },
    "implied": {
     "away": 15.1,
@@ -266,9 +266,9 @@
    },
    "margin_pct": 10.4,
    "model": {
-    "away": 13.5,
+    "away": 13.3,
     "draw": 18.7,
-    "home": 67.8
+    "home": 68.0
    },
    "odds": {
     "away": 6,
@@ -284,7 +284,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:55:10Z",
+   "seen_at": "2026-12-04T01:08:24Z",
    "stale": null
   },
   "match": {
@@ -302,19 +302,19 @@
      "draw": 20.0,
      "home_win": 64.0
     },
-    "factor_away": 0.961,
-    "factor_home": 1.0,
+    "factor_away": 0.951,
+    "factor_home": 1.014,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
    "away_clean_sheet": 11.0,
-   "away_win": 13.5,
+   "away_win": 13.3,
    "base": {
     "away_win": 16.0,
     "draw": 20.0,
     "home_win": 64.0
    },
-   "both_score": 51.8,
+   "both_score": 51.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -325,23 +325,23 @@
    },
    "draw": 18.7,
    "expected_goals": {
-    "away": 0.87,
+    "away": 0.86,
     "home": 2.21
    },
-   "home_clean_sheet": 41.8,
-   "home_win": 67.8,
+   "home_clean_sheet": 42.2,
+   "home_win": 68.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.2
+     "probability": 11.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.1
+     "probability": 10.2
     },
     {
      "away": 1,
@@ -356,7 +356,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 8.2
+     "probability": 8.3
     }
    ],
    "matches_used": {
@@ -364,7 +364,7 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 59.5,
+   "over_2_5": 59.3,
    "score_grid": [
     [
      4.6,
@@ -374,21 +374,21 @@
      0.1
     ],
     [
-     10.1,
+     10.2,
      8.8,
-     3.9,
+     3.8,
      1.1,
      0.2
     ],
     [
-     11.2,
+     11.3,
      9.8,
-     4.3,
+     4.2,
      1.2,
      0.3
     ],
     [
-     8.2,
+     8.3,
      7.2,
      3.1,
      0.9,
@@ -699,7 +699,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 0 incertain(s) annoncés ; 17.6 % des buts de l'équipe manquants",
-       "value": 85,
+       "value": 81,
        "weight": 7
       },
       {
@@ -1675,5 +1675,5 @@
  "opponent": "Le Mans FC",
  "opponent_fd_id": 535,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:08:25Z"
 }

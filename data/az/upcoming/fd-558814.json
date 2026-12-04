@@ -6,10 +6,10 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 5,
-    "availability": 69,
+    "availability": 55,
     "doubtful": 0,
-    "factor": 0.981,
-    "factor_defense": 1.0,
+    "factor": 0.945,
+    "factor_defense": 1.05,
     "goal_share_missing_pct": 4.2,
     "list": [
      {
@@ -18,13 +18,13 @@
       "chance_share_pct": null,
       "chances_created": null,
       "goals": 2,
-      "key": false,
+      "key": true,
       "missed": 1,
       "player": "Mauro Junior",
       "reason": "Groin Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
+      "weight": "moyen",
       "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
      },
      {
@@ -39,8 +39,8 @@
       "reason": "Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -54,8 +54,8 @@
       "reason": "Muscle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -69,8 +69,8 @@
       "reason": "Surgery",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -84,8 +84,8 @@
       "reason": "Knee Injury - ACL",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 0.979
@@ -93,10 +93,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 5,
-    "availability": 76,
+    "availability": 64,
     "doubtful": 0,
-    "factor": 0.988,
-    "factor_defense": 1.0,
+    "factor": 0.956,
+    "factor_defense": 1.044,
     "goal_share_missing_pct": 6.7,
     "list": [
      {
@@ -126,8 +126,8 @@
       "reason": "Knee Injury - ACL",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -141,8 +141,8 @@
       "reason": "Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -156,8 +156,8 @@
       "reason": "Groin Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -171,14 +171,32 @@
       "reason": "Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 0.967
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Mauro Junior (2 buts, 2 passes décisives) est annoncé absent : Groin Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "PSV",
+    "time": "2026-12-04T00:54:16Z",
+    "title": "Mauro Junior forfait"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -334,8 +352,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 78,
-    "team": 58
+    "opponent": 77,
+    "team": 57
    },
    "motivation": {
     "confidence": "faible",
@@ -358,9 +376,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 22.0,
-    "draw": -5.9,
-    "home": -16.2
+    "away": 21.2,
+    "draw": -5.3,
+    "home": -15.9
    },
    "implied": {
     "away": 42.3,
@@ -369,9 +387,9 @@
    },
    "margin_pct": 15.4,
    "model": {
-    "away": 64.3,
-    "draw": 17.8,
-    "home": 17.8
+    "away": 63.5,
+    "draw": 18.4,
+    "home": 18.1
    },
    "odds": {
     "away": 2.05,
@@ -387,7 +405,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:55:10Z",
+   "seen_at": "2026-12-04T01:08:24Z",
    "stale": null
   },
   "match": {
@@ -405,19 +423,19 @@
      "draw": 18.8,
      "home_win": 20.6
     },
-    "factor_away": 0.981,
-    "factor_home": 0.988,
+    "factor_away": 0.987,
+    "factor_home": 1.004,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 27.6,
-   "away_win": 64.3,
+   "away_clean_sheet": 28.8,
+   "away_win": 63.5,
    "base": {
     "away_win": 60.6,
     "draw": 18.8,
     "home_win": 20.6
    },
-   "both_score": 66.6,
+   "both_score": 65.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -426,20 +444,25 @@
     "level_note": null,
     "motivation_gap": -12
    },
-   "draw": 17.8,
+   "draw": 18.4,
    "expected_goals": {
-    "away": 2.53,
-    "home": 1.29
+    "away": 2.43,
+    "home": 1.24
    },
-   "home_clean_sheet": 8.0,
-   "home_win": 17.8,
+   "home_clean_sheet": 8.8,
+   "home_win": 18.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 9.1
+     "probability": 9.3
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 7.7
     },
     {
      "away": 3,
@@ -447,19 +470,14 @@
      "probability": 7.6
     },
     {
-     "away": 1,
-     "home": 1,
-     "probability": 7.2
-    },
-    {
      "away": 2,
      "home": 0,
-     "probability": 7.1
+     "probability": 7.5
     },
     {
-     "away": 3,
+     "away": 1,
      "home": 0,
-     "probability": 5.9
+     "probability": 6.2
     }
    ],
    "matches_used": {
@@ -467,41 +485,41 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 73.3,
+   "over_2_5": 71.1,
    "score_grid": [
     [
-     2.2,
-     5.6,
-     7.1,
-     5.9,
-     3.8
+     2.5,
+     6.2,
+     7.5,
+     6.1,
+     3.7
     ],
     [
-     2.8,
-     7.2,
-     9.1,
+     3.1,
+     7.7,
+     9.3,
      7.6,
-     4.8
+     4.6
     ],
     [
-     1.8,
-     4.6,
+     2.0,
+     4.8,
      5.8,
-     4.9,
-     3.1
+     4.7,
+     2.9
     ],
     [
      0.8,
      2.0,
-     2.5,
-     2.1,
-     1.3
+     2.4,
+     2.0,
+     1.2
     ],
     [
      0.3,
      0.6,
-     0.8,
      0.7,
+     0.6,
      0.4
     ]
    ]
@@ -707,7 +725,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 4.2 % des buts de l'équipe manquants",
-       "value": 69,
+       "value": 55,
        "weight": 7
       },
       {
@@ -730,7 +748,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 78
+     "value": 77
     },
     "motivation": {
      "components": [
@@ -1192,7 +1210,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 6.7 % des buts de l'équipe manquants",
-       "value": 76,
+       "value": 64,
        "weight": 7
       },
       {
@@ -1215,7 +1233,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 60
+     "value": 59
     },
     "motivation": {
      "components": [
@@ -1491,5 +1509,5 @@
  "opponent": "PSV",
  "opponent_fd_id": 674,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:08:25Z"
 }

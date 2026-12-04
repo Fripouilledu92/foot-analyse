@@ -6,10 +6,10 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 95,
+    "availability": 92,
     "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
+    "factor": 0.993,
+    "factor_defense": 1.01,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -24,8 +24,8 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 1.0
@@ -33,10 +33,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 9,
-    "availability": 19,
+    "availability": 0,
     "doubtful": 1,
-    "factor": 0.858,
-    "factor_defense": 1.0,
+    "factor": 0.803,
+    "factor_defense": 1.088,
     "goal_share_missing_pct": 32.6,
     "list": [
      {
@@ -60,13 +60,13 @@
       "chance_share_pct": null,
       "chances_created": null,
       "goals": 2,
-      "key": false,
+      "key": true,
       "missed": 3,
       "player": "I. Saibari",
       "reason": "Ankle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
+      "weight": "moyen",
       "why": "a déjà manqué environ 3 des 16 matchs joués"
      },
      {
@@ -81,7 +81,7 @@
       "reason": "Muscle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
+      "weight": "faible",
       "why": "déjà absent d'environ 10 des 16 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
      },
      {
@@ -90,13 +90,13 @@
       "chance_share_pct": null,
       "chances_created": null,
       "goals": 2,
-      "key": false,
+      "key": true,
       "missed": 1,
       "player": "A. Davies",
       "reason": "Hamstring Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
+      "weight": "moyen",
       "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
      },
      {
@@ -111,8 +111,8 @@
       "reason": "Muscle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -126,8 +126,8 @@
       "reason": "Red Card",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -141,8 +141,8 @@
       "reason": "Ankle Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -156,8 +156,8 @@
       "reason": "Foot Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -171,8 +171,8 @@
       "reason": "Head Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -194,6 +194,40 @@
    }
   },
   "breaking": [
+   {
+    "confirmed": true,
+    "detail": "A. Davies (2 buts, 0 passes décisives) est annoncé absent : Hamstring Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-04T00:54:16Z",
+    "title": "A. Davies forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "I. Saibari (2 buts, 3 passes décisives) est annoncé absent : Ankle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-04T00:54:16Z",
+    "title": "I. Saibari forfait"
+   },
    {
     "confirmed": true,
     "detail": "H. Kane (8 buts, 10 passes décisives) est annoncé absent : Ankle Injury.",
@@ -336,7 +370,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 54,
-    "team": 59
+    "team": 57
    },
    "motivation": {
     "confidence": "faible",
@@ -359,9 +393,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.5,
-    "draw": 6.8,
-    "home": -8.4
+    "away": 2.8,
+    "draw": 8.3,
+    "home": -11.2
    },
    "implied": {
     "away": 9.1,
@@ -370,9 +404,9 @@
    },
    "margin_pct": 10.4,
    "model": {
-    "away": 10.6,
-    "draw": 16.9,
-    "home": 72.5
+    "away": 11.9,
+    "draw": 18.4,
+    "home": 69.7
    },
    "odds": {
     "away": 10,
@@ -388,7 +422,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:55:10Z",
+   "seen_at": "2026-12-04T01:08:24Z",
    "stale": null
   },
   "match": {
@@ -406,61 +440,61 @@
      "draw": 14.8,
      "home_win": 76.0
     },
-    "factor_away": 1.0,
-    "factor_home": 0.858,
+    "factor_away": 1.08,
+    "factor_home": 0.811,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 9.6,
-   "away_win": 10.6,
+   "away_clean_sheet": 11.2,
+   "away_win": 11.9,
    "base": {
     "away_win": 9.2,
     "draw": 14.8,
     "home_win": 76.0
    },
-   "both_score": 48.8,
+   "both_score": 47.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 5,
-    "goal_shift_pct": 4.4,
+    "form_gap": 3,
+    "goal_shift_pct": 4.0,
     "level_note": null,
     "motivation_gap": 22
    },
-   "draw": 16.9,
+   "draw": 18.4,
    "expected_goals": {
-    "away": 0.78,
-    "home": 2.35
+    "away": 0.77,
+    "home": 2.19
    },
-   "home_clean_sheet": 46.0,
-   "home_win": 72.5,
+   "home_clean_sheet": 46.1,
+   "home_win": 69.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 12.1
+     "probability": 12.4
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.3
-    },
-    {
-     "away": 0,
-     "home": 3,
-     "probability": 9.5
+     "probability": 11.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.4
+     "probability": 9.6
+    },
+    {
+     "away": 0,
+     "home": 3,
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.0
+     "probability": 8.8
     }
    ],
    "matches_used": {
@@ -468,40 +502,40 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.4,
+   "over_2_5": 56.8,
    "score_grid": [
     [
-     4.4,
-     3.4,
-     1.3,
-     0.3,
+     5.2,
+     4.0,
+     1.6,
+     0.4,
      0.1
     ],
     [
-     10.3,
-     8.0,
-     3.1,
-     0.8,
-     0.2
-    ],
-    [
-     12.1,
-     9.4,
-     3.7,
+     11.3,
+     8.8,
+     3.4,
      0.9,
      0.2
     ],
     [
-     9.5,
-     7.4,
-     2.9,
+     12.4,
+     9.6,
+     3.7,
+     1.0,
+     0.2
+    ],
+    [
+     9.0,
+     7.0,
+     2.7,
      0.7,
      0.1
     ],
     [
-     5.6,
-     4.3,
-     1.7,
+     4.9,
+     3.8,
+     1.5,
      0.4,
      0.1
     ]
@@ -708,7 +742,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 95,
+       "value": 92,
        "weight": 7
       },
       {
@@ -1151,7 +1185,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "9 absent(s) et 1 incertain(s) annoncés ; 32.6 % des buts de l'équipe manquants",
-       "value": 19,
+       "value": 0,
        "weight": 7
       },
       {
@@ -1174,7 +1208,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 59
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -1499,5 +1533,5 @@
  "opponent": "SC Paderborn 07",
  "opponent_fd_id": 29,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:08:25Z"
 }

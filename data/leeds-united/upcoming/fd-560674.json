@@ -17,10 +17,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 1,
-    "availability": 92,
+    "availability": 88,
     "doubtful": 1,
-    "factor": 1.0,
-    "factor_defense": 1.0,
+    "factor": 0.989,
+    "factor_defense": 1.015,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -35,8 +35,8 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -50,8 +50,8 @@
       "reason": "Back Injury",
       "seen": null,
       "status": "incertain",
-      "weight": "sans effet mesurable",
-      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 1.0
@@ -237,9 +237,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -3.2,
-    "draw": -0.8,
-    "home": 4.0
+    "away": -3.0,
+    "draw": -0.5,
+    "home": 3.5
    },
    "implied": {
     "away": 16.3,
@@ -248,9 +248,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 13.1,
-    "draw": 19.5,
-    "home": 67.4
+    "away": 13.3,
+    "draw": 19.8,
+    "home": 66.9
    },
    "odds": {
     "away": 5.5,
@@ -266,7 +266,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:55:10Z",
+   "seen_at": "2026-12-04T01:08:24Z",
    "stale": null
   },
   "match": {
@@ -278,16 +278,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 14.7,
+     "draw": 20.6,
+     "home_win": 64.6
+    },
+    "factor_away": 1.015,
+    "factor_home": 0.989,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 12.4,
-   "away_win": 13.1,
+   "away_clean_sheet": 12.7,
+   "away_win": 13.3,
    "base": {
     "away_win": 14.7,
     "draw": 20.6,
     "home_win": 64.6
    },
-   "both_score": 48.0,
-   "confidence": "moyen",
+   "both_score": 47.8,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 26,
@@ -295,13 +305,13 @@
     "level_note": null,
     "motivation_gap": -5
    },
-   "draw": 19.5,
+   "draw": 19.8,
    "expected_goals": {
     "away": 0.79,
-    "home": 2.09
+    "home": 2.06
    },
    "home_clean_sheet": 45.2,
-   "home_win": 67.4,
+   "home_win": 66.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -313,7 +323,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 11.7
+     "probability": 11.9
     },
     {
      "away": 1,
@@ -323,12 +333,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.3
+     "probability": 9.4
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.5
+     "probability": 8.4
     }
    ],
    "matches_used": {
@@ -336,18 +346,18 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.9,
+   "over_2_5": 54.4,
    "score_grid": [
     [
-     5.6,
-     4.5,
+     5.7,
+     4.6,
      1.8,
      0.5,
      0.1
     ],
     [
-     11.7,
-     9.3,
+     11.9,
+     9.4,
      3.7,
      1.0,
      0.2
@@ -360,15 +370,15 @@
      0.2
     ],
     [
-     8.5,
+     8.4,
      6.7,
-     2.7,
+     2.6,
      0.7,
      0.1
     ],
     [
-     4.4,
-     3.5,
+     4.3,
+     3.4,
      1.4,
      0.4,
      0.1
@@ -1047,7 +1057,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "value": 88,
        "weight": 7
       },
       {
@@ -1070,7 +1080,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 60
+     "value": 59
     },
     "motivation": {
      "components": [
@@ -1325,5 +1335,5 @@
  "opponent": "Ipswich Town FC",
  "opponent_fd_id": 349,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:55:11Z"
+ "updated_at": "2026-12-04T01:08:25Z"
 }
