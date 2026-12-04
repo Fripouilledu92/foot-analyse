@@ -6,17 +6,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 67,
+    "availability": 69,
     "doubtful": 0,
-    "factor": 0.918,
+    "factor": 0.927,
     "factor_defense": 1.03,
     "goal_share_missing_pct": 8.7,
     "list": [
      {
       "assists": 5,
-      "chance_matches": 3,
-      "chance_share_pct": 19.4,
-      "chances_created": 6,
+      "chance_matches": 6,
+      "chance_share_pct": 14.0,
+      "chances_created": 8,
       "goals": 2,
       "key": true,
       "missed": 0,
@@ -41,9 +41,9 @@
     "list": [
      {
       "assists": 0,
-      "chance_matches": 3,
-      "chance_share_pct": 6.5,
-      "chances_created": 2,
+      "chance_matches": 6,
+      "chance_share_pct": 4.8,
+      "chances_created": 3,
       "goals": 1,
       "key": true,
       "missed": 1,
@@ -63,9 +63,9 @@
      },
      {
       "assists": 0,
-      "chance_matches": 3,
+      "chance_matches": 6,
       "chance_share_pct": 12.9,
-      "chances_created": 4,
+      "chances_created": 8,
       "goals": 0,
       "key": true,
       "missed": 1,
@@ -85,7 +85,7 @@
      },
      {
       "assists": 0,
-      "chance_matches": 3,
+      "chance_matches": 6,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -100,22 +100,29 @@
      },
      {
       "assists": 0,
-      "chance_matches": 3,
+      "chance_matches": 6,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 4,
       "player": "V. Gendrey",
       "reason": "Ankle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 2.0,
+       "goals_against_season": 2.0,
+       "goals_for": 0.5,
+       "goals_for_season": 1.45,
+       "matches": 4,
+       "points_per_game": 0.75
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 0.5 but(s) marqué(s) par match contre 1.45 en moyenne, 2.0 encaissé(s) contre 2.0 ; a déjà manqué environ 4 des 11 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
-      "chance_matches": 3,
+      "chance_matches": 6,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -130,33 +137,40 @@
      },
      {
       "assists": 0,
-      "chance_matches": 3,
+      "chance_matches": 6,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 4,
       "player": "R. Hranac",
       "reason": "Knee Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 2.0,
+       "goals_against_season": 2.0,
+       "goals_for": 0.5,
+       "goals_for_season": 1.45,
+       "matches": 4,
+       "points_per_game": 0.75
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 0.5 but(s) marqué(s) par match contre 1.45 en moyenne, 2.0 encaissé(s) contre 2.0 ; a déjà manqué environ 4 des 11 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
-      "chance_matches": 3,
-      "chance_share_pct": 6.5,
-      "chances_created": 2,
+      "chance_matches": 6,
+      "chance_share_pct": 8.1,
+      "chances_created": 5,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 0,
       "player": "M. Rots",
       "reason": "Red Card",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "weight": "moyen",
+      "why": "titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.969
@@ -179,6 +193,57 @@
     "team": "SC Freiburg",
     "time": "2026-12-04T14:19:22Z",
     "title": "D. Scherhant forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "M. Rots (0 buts, 0 passes décisives) est annoncé absent : Red Card.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "M. Rots forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "R. Hranac (0 buts, 0 passes décisives) est annoncé absent : Knee Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "R. Hranac forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "V. Gendrey (0 buts, 0 passes décisives) est annoncé absent : Ankle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "V. Gendrey forfait"
    },
    {
     "confirmed": true,
@@ -884,7 +949,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 58,
+       "value": 57,
        "weight": 5
       },
       {
@@ -908,7 +973,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 0 incertain(s) annoncés ; 8.7 % des buts de l'équipe manquants",
-       "value": 67,
+       "value": 69,
        "weight": 7
       },
       {
@@ -1801,5 +1866,5 @@
  "opponent": "SC Freiburg",
  "opponent_fd_id": 17,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T15:56:59Z"
+ "updated_at": "2026-12-04T16:05:20Z"
 }

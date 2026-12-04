@@ -42,6 +42,30 @@
     "ton": "positif"
    },
    {
+    "categorie": "contrat_transfert",
+    "cle": "transfert-wiktor-nowak-brentford",
+    "confirme": false,
+    "date": "2026-12-04",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Wiktor Nowak"
+    ],
+    "pourquoi": "Un départ potentiel d'un joueur convoité pour un montant important peut influencer la composition et la stratégie du club.",
+    "resume": "Brentford mène la course pour le Polonais Wiktor Nowak tandis que le Slavia Prague réclame 20 millions d'euros.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41WlFFaVM2X0JQNXl0LWEtSVZiVkNjVWgydnU4S1V3cVZodVVXQ3dPNHdHajZnWmlGRS1zamtnT05nTU80ZlNaWTMtZkM3VEU?oc=5",
+      "media": "懂球帝",
+      "published_at": "2026-12-04T12:53:00Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
     "categorie": "blessure",
     "cle": "blessure-kane-bayern",
     "confirme": false,
@@ -108,7 +132,22 @@
     "title": "Blessure, forfait ou retour"
    }
   ],
-  "contracts": [],
+  "contracts": [
+   {
+    "categorie": "contrat_transfert",
+    "cle": "transfert-wiktor-nowak-brentford",
+    "confirme": false,
+    "date": "2026-12-04",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Wiktor Nowak"
+    ],
+    "resume": "Brentford mène la course pour le Polonais Wiktor Nowak tandis que le Slavia Prague réclame 20 millions d'euros.",
+    "ton": "neutre"
+   }
+  ],
   "form_away_last5": {
    "detail": [
     {
@@ -281,7 +320,7 @@
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
      "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
-     "value": 59,
+     "value": 60,
      "weight": 5
     },
     {
@@ -341,22 +380,22 @@
   "internal_issues": [],
   "minor_announcements": 0,
   "motivation_next": {
-   "competition": "Czech Liga",
+   "competition": "UEFA Champions League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "match à élimination directe, tour non précisé",
-     "value": 70,
+     "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 7 % de chances en cas de victoire, 0 % en cas de défaite, soit 7 points d'écart",
+     "value": 30,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": null,
-     "value": null,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -379,8 +418,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "8.9 jours depuis le match précédent connu",
-     "value": 100,
+     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+     "value": null,
      "weight": 10
     },
     {
@@ -395,10 +434,10 @@
    "confidence": "faible",
    "coverage_pct": 54,
    "home": false,
-   "kickoff": "2026-12-04T16:00:00Z",
+   "kickoff": "2026-12-08T20:00:00Z",
    "kind": "estimation",
-   "opponent": "Pardubice",
-   "value": 68
+   "opponent": "FC Bayern München",
+   "value": 43
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -579,5 +618,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SK Slavia Praha",
- "updated_at": "2026-12-04T15:56:59Z"
+ "updated_at": "2026-12-04T16:05:20Z"
 }
