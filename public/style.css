@@ -38,6 +38,9 @@ h1 { font-size: clamp(1.6rem, 4vw, 2.1rem); font-weight: 700; letter-spacing: -0
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex: none; }
 .dot.stale { background: var(--red); }
 .updated .err { color: var(--red); font-weight: 600; }
+.updated .errbtn { font: inherit; font-weight: 600; background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.updated .errlist { flex-basis: 100%; margin: 2px 0 0; padding: 10px 14px 10px 30px; background: var(--card); border-radius: 12px; color: var(--text); line-height: 1.45; overflow-wrap: anywhere; }
+.updated .errlist[hidden] { display: none; }
 select { font: inherit; font-size: 0.9rem; padding: 6px 10px; border-radius: 10px; border: 0; background: var(--card2); color: var(--text); }
 .seg { position: relative; display: flex; background: var(--card2); border-radius: 11px; padding: 2px; overflow-x: auto; scrollbar-width: none; }
 .seg::-webkit-scrollbar { display: none; }
