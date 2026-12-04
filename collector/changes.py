@@ -14,7 +14,18 @@ import sys
 
 import collect as c
 
-METHOD = 7         # version des formules de forme et de motivation : on ne compare que des notes calculées pareil
+def fingerprint():
+    """Empreinte des fichiers qui contiennent les formules. Dès que l'un d'eux change, la méthode a changé :
+    on ne compare alors plus les chiffres d'avant et d'après comme s'ils mesuraient la même chose."""
+    import hashlib
+    h = hashlib.sha1()
+    for name in ("scores.py", "lineups.py", "preview.py", "goalmodel.py", "teamdb.py", "season.py", "sportmonks.py", "ratings.py"):
+        f = c.ROOT / "collector" / name
+        h.update(f.read_bytes() if f.exists() else b"")
+    return h.hexdigest()[:10]
+
+
+METHOD = fingerprint()   # version des formules, calculée toute seule
 KEEP = 30          # nombre de séries de changements conservées
 MIN_PROB = 0.5     # variation de probabilité (en points) à partir de laquelle on la signale
 
@@ -23,7 +34,7 @@ def snapshot(tdir):
     facts = (c.read(tdir / "diagnosis.json", {}) or {}).get("facts") or {}
     form, motiv = facts.get("form_score") or {}, facts.get("motivation_next") or {}
     snap = {
-        "at": c.iso(c.NOW),
+        "at": c.iso(c.NOW), "method": METHOD,
         "form": form.get("value"),
         "form_parts": {p["key"]: [p["label"], p["value"]] for p in form.get("components", [])},
         "motivation": motiv.get("value"), "motivation_opponent": motiv.get("opponent"),
@@ -130,10 +141,19 @@ def main():
         log = c.read(tdir / "changes.json", {"entries": []})
         if old:
             items = diff(old, new)
+            if old.get("method") != new["method"]:
+                # Le calcul a été réglé entre les deux passages : les écarts de notes et de probabilités viennent (au moins
+                # en partie) du réglage, pas d'une nouvelle. On le dit, et on ne les classe ni favorables ni défavorables.
+                for it in items:
+                    if it["scope"] in ("forme", "match") and it["before"] is not None and isinstance(it["after"], (int, float)) and "Place" not in it["label"] and "Points" not in it["label"]:
+                        it["favorable"], it["cause"] = None, "réglage"
+                if any(it.get("cause") for it in items):
+                    items.insert(0, item("réglage", "Le calcul a été réglé depuis le passage précédent", None,
+                                         "les écarts de notes et de probabilités ci-dessous viennent du réglage, pas d'une nouvelle sur l'équipe", None))
             if items:
                 log["entries"] = ([{"at": new["at"], "since": old["at"], "items": items}] + log["entries"])[:KEEP]
                 print(f"{team['slug']} : {len(items)} changement(s) depuis {old['at']}")
-            comparable = {k: v for k, v in old.items() if k != "at"} == {k: v for k, v in new.items() if k != "at"}
+            comparable = {k: v for k, v in old.items() if k not in ("at", "method")} == {k: v for k, v in new.items() if k not in ("at", "method")}
             if comparable:
                 new["at"] = old["at"]  # rien n'a bougé : on garde la date de la dernière photo différente
         # Une ligne par jour (heure UTC) : la dernière valeur connue ce jour-là. Sert à comparer avec la veille.
