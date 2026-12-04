@@ -168,7 +168,7 @@ def by_rule(body, home, away, xis):
                 low = " " + seg.lower() + " "
                 found = []      # (nom, statut, raison)
                 # « Nom (genou) » : la forme la plus sûre, le joueur est à l'infirmerie.
-                for name, part in re.findall(NAME.pattern + r" \(([a-z ]{3,20})\)", seg):
+                for name, part in re.findall(NAME.pattern + r" \(([A-Za-z ]{3,20})\)", seg):
                     found.append((name, "absent", next((fr for en, fr in REASONS if en in part.lower()), part.lower())))
                 if not any(w in low for w in BACK_WORDS):
                     status = "absent" if any(w in low for w in OUT_WORDS) else "incertain" if any(w in low for w in DOUBT_WORDS) else None
