@@ -23,7 +23,7 @@ SHRINK_ABS = 4      # nombre de matchs « sans lui » à partir duquel le consta
 HISTORY = c.DATA / "_state" / "absences_history.json"
 
 
-def effect(part, played, results, missed_dates, before, comps=None):
+def effect(part, played, results, missed_dates, before, comps=None, regular=None):
     """Ce que l'absence d'UN joueur change vraiment pour son équipe. Estimation.
 
     Trois idées :
@@ -39,8 +39,12 @@ def effect(part, played, results, missed_dates, before, comps=None):
     ga = sum(r["goals_against"] for r in done) / n_all if n_all else 0
     without = [r for r in done if r["date"][:10] in missed_dates]
     n = len(without)
-    prior = 0.5 * part
-    att, dfn, seen = prior, 0.0, None
+    # Un absent qui ne marque pas compte aussi (gardien, défenseur, milieu) : petit effet forfaitaire, plus fort s'il
+    # est titulaire habituel d'après les feuilles de match observées, nul s'il ne joue presque jamais.
+    # regular : True (titulaire habituel), False (ne joue presque pas), None (inconnu, faute de matchs observés).
+    base_att, base_def = {True: (0.02, 0.03), False: (0.0, 0.0), None: (0.0075, 0.01)}[regular]
+    prior = 0.5 * part + base_att
+    att, dfn, seen = prior, base_def, None
     if n:
         gf_w, ga_w = sum(r["goals_for"] for r in without) / n, sum(r["goals_against"] for r in without) / n
         seen = {"matches": n, "goals_for": round(gf_w, 2), "goals_for_season": round(gf, 2),
@@ -49,7 +53,7 @@ def effect(part, played, results, missed_dates, before, comps=None):
         if gf > 0:
             att = (n * (1 - gf_w / gf) + SHRINK_ABS * prior) / (n + SHRINK_ABS)
         if ga > 0:
-            dfn = n * (ga_w / ga - 1) / (n + SHRINK_ABS)
+            dfn = (n * (ga_w / ga - 1) + SHRINK_ABS * base_def) / (n + SHRINK_ABS)
     att, dfn = max(-0.10, min(0.40, att)), max(-0.10, min(0.30, dfn))
     # « played » ne couvre que les compétitions où le joueur figure au classement des buteurs : on compare à ces matchs-là.
     in_comps = sum(1 for r in done if not comps or r.get("competition") in comps)
@@ -67,6 +71,12 @@ def effect(part, played, results, missed_dates, before, comps=None):
     if missed >= 2 and n_all:
         why.append(f"déjà absent d'environ {missed} des {n_all} matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
                    if absorbed >= 0.4 else f"a déjà manqué environ {missed} des {n_all} matchs joués")
+    if regular is True:
+        why.append("titulaire habituel d'après les feuilles de match observées")
+    elif regular is False:
+        why.append("joue très peu d'après les feuilles de match observées")
+    elif not part:
+        why.append("importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté")
     if not why:
         why.append("aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées" if part else
                    "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré")
@@ -230,7 +240,8 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results):
             ch = teamdb.chances(db, pkey(x["player"]), m["kickoff"][:10])
             # Niveau offensif : les buts, et les occasions créées dès qu'on en a observé assez (un créateur compte aussi).
             part = goal_part if not ch else 0.65 * goal_part + 0.35 * ch["share"]
-            e = effect(part, g["played"], res, dates, m["kickoff"][:10], g["comps"])
+            e = effect(part, g["played"], res, dates, m["kickoff"][:10], g["comps"],
+                       teamdb.regular(db, pkey(x["player"]), m["kickoff"][:10]))
             k = 1 if out else 0.5   # incertain : moitié de l'effet
             # Coût sur la note de disponibilité : une base pour l'absence, plus ce que l'absence change réellement.
             penalty += k * ((5 + 2 * min(g["assists"], 5)) * (1 - e["absorbed_pct"] / 100) + 160 * max(0.0, e["loss"]))
