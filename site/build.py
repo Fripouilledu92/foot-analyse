@@ -64,7 +64,7 @@ def main():
         shutil.rmtree(DIST)
     DIST.mkdir()
     import hashlib
-    for name in ("style.css", "app.js"):
+    for name in ("style.css", "app.js", "icon.svg"):
         shutil.copy(SITE / name, DIST / name)
     tag = hashlib.sha1((SITE / "app.js").read_bytes() + (SITE / "style.css").read_bytes()).hexdigest()[:10]
     html = (SITE / "index.html").read_text(encoding="utf-8")
