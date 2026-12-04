@@ -15,6 +15,7 @@ personne (hors annonce faite par elle-même ou par le club) est écarté.
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import timedelta
@@ -26,7 +27,7 @@ import news
 KEY = os.environ.get("GEMINI_API_KEY", "")
 MODELS = os.environ.get("GEMINI_MODELS", "gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-flash-latest").split(",")
 MAX_CALLS = int(os.environ.get("MAX_AI_CALLS", "2"))  # par passage, pour rester dans le quota gratuit
-BATCH = 40
+BATCH = 25          # lots plus petits : réponses plus rapides, moins de risque d'attente longue
 MIN_BATCH = 5
 MAX_AGE_DAYS = 3     # un titre plus vieux non analysé est abandonné
 EVENT_DAYS = 30
@@ -85,9 +86,20 @@ AI_PER_RUN = int(os.environ.get("MAX_AI_PER_RUN", "12"))  # plafond d'appels IA 
 _asked = [0]
 
 
+STARTED = time.monotonic()
+TIME_BUDGET = int(os.environ.get("AI_TIME_BUDGET", "330"))   # secondes : au-delà, on s'arrête et on reprend au passage suivant
+CALL_TIMEOUT = 70                                            # une réponse plus lente que cela est abandonnée
+
+
+def out_of_time():
+    return time.monotonic() - STARTED > TIME_BUDGET
+
+
 def ask(prompt, schema=SCHEMA):
     if _asked[0] >= AI_PER_RUN:
         raise QuotaError("plafond d'appels IA du passage atteint")
+    if out_of_time():
+        raise QuotaError("temps alloué à l'IA écoulé pour ce passage")
     _asked[0] += 1
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
@@ -100,7 +112,7 @@ def ask(prompt, schema=SCHEMA):
         req = urllib.request.Request(url, data=body, headers={
             "x-goog-api-key": KEY, "Content-Type": "application/json"})
         try:
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=CALL_TIMEOUT) as r:
                 j = json.loads(r.read().decode())
             text = j["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text), model
@@ -307,7 +319,10 @@ def main():
     # ajoutée récemment rattrape ainsi son retard au lieu d'attendre derrière celles qui sont déjà à jour.
     depth = lambda t: len(c.read(c.DATA / t["slug"] / "news_analysis.json", {"items": {}})["items"])
     for team in sorted((t for t in teams if t.get("news_query")), key=depth):
-        analyze_team(team, errors, max_calls=4 if depth(team) < 100 else None)
+        if out_of_time():
+            print("analyse de la presse : temps alloué écoulé, la suite au prochain passage")
+            break
+        analyze_team(team, errors, max_calls=3 if depth(team) < 100 else None)
     for e in errors:
         print("ERREUR", e)
     sys.exit(1 if errors else 0)

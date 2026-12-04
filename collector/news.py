@@ -13,6 +13,7 @@ import hashlib
 import time
 import urllib.error
 import re
+import os
 import sys
 import unicodedata
 import urllib.parse
@@ -130,11 +131,20 @@ def main():
     if not teams:
         sys.exit(f"Liste d'équipes introuvable ou vide : {c.TEAMS_FILE}")
     sources = c.read(c.TEAMS_FILE.parent / "sources.json", {})
-    for team in teams:
-        if not team.get("news_query"):
+    # Les équipes dont la presse est la plus ancienne passent d'abord ; au-delà du temps alloué, la suite attend
+    # le passage suivant. Une équipe qui joue dans les 6 heures passe toujours.
+    started, budget = time.monotonic(), int(os.environ.get("NEWS_TIME_BUDGET", "240"))
+    last = lambda t: (c.read(c.DATA / t["slug"] / "news.json", {}) or {}).get("fetched_at") or ""
+    todo = sorted((t for t in teams if t.get("news_query")), key=lambda t: (not match_near(c.DATA / t["slug"]), last(t)))
+    skipped = 0
+    for team in todo:
+        if time.monotonic() - started > budget and not match_near(c.DATA / team["slug"]):
+            skipped += 1
             continue
         added, total = collect_team(team, sources)
         print(f"{team['slug']} : {added} nouveaux titres, {total} conservés")
+    if skipped:
+        print(f"presse : temps alloué écoulé, {skipped} équipe(s) reportée(s) au prochain passage")
     for e in errors:
         print("ERREUR", e)
     sys.exit(1 if errors else 0)
