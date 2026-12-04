@@ -173,7 +173,7 @@ def main():
                 k = (m["utc_date"], tuple(sorted(x["name"][:6] for x in (m["home"], m["away"]))))
                 coming.setdefault(k, {"key": f"fd-{m['fd_id']}", "kickoff": m["utc_date"], "competition": m["competition_name"], "home": m["home"],
                                       "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None})
-    upcoming15 = sorted(coming.values(), key=lambda e: e["kickoff"])[:34]  # 30 affichés, quelques-uns d'avance pour ceux qui commencent
+    upcoming15 = sorted(coming.values(), key=lambda e: e["kickoff"])[:66]  # 60 affichés (15, puis 45 dans le déroulé), quelques-uns d'avance pour ceux qui commencent
 
     # Matchs passés dont l'analyse avait été figée, toutes équipes confondues.
     judged = {}
