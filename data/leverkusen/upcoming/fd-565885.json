@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -20.7,
-    "draw": -4.0,
-    "home": 24.7
+    "away": -11.5,
+    "draw": -2.4,
+    "home": 13.9
    },
    "implied": {
     "away": 47.0,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.8,
    "model": {
-    "away": 26.3,
-    "draw": 19.5,
-    "home": 54.2
+    "away": 35.5,
+    "draw": 21.1,
+    "home": 43.4
    },
    "odds": {
     "away": 1.82,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.3,
-   "away_win": 26.3,
+   "away_clean_sheet": 13.9,
+   "away_win": 35.5,
    "base": {
-    "away_win": 25.9,
-    "draw": 19.4,
-    "home_win": 54.7
+    "away_win": 35.0,
+    "draw": 21.0,
+    "home_win": 44.0
    },
-   "both_score": 73.1,
+   "both_score": 71.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": 19
    },
-   "draw": 19.5,
+   "draw": 21.1,
    "expected_goals": {
-    "away": 1.64,
-    "home": 2.38
+    "away": 1.78,
+    "home": 1.97
    },
-   "home_clean_sheet": 19.4,
-   "home_win": 54.2,
+   "home_clean_sheet": 16.9,
+   "home_win": 43.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
-     "home": 2,
-     "probability": 8.4
+     "home": 1,
+     "probability": 8.3
     },
     {
      "away": 1,
+     "home": 2,
+     "probability": 8.1
+    },
+    {
+     "away": 2,
      "home": 1,
-     "probability": 7.0
+     "probability": 7.3
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.8
+     "probability": 7.2
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 6.6
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 5.8
+     "probability": 5.4
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 76.4,
+   "over_2_5": 72.3,
    "score_grid": [
     [
-     1.8,
-     3.0,
      2.4,
-     1.3,
-     0.5
-    ],
-    [
-     4.3,
-     7.0,
-     5.8,
-     3.1,
-     1.3
-    ],
-    [
-     5.1,
-     8.4,
-     6.8,
+     4.2,
      3.7,
-     1.5
+     2.2,
+     1.0
     ],
     [
-     4.0,
-     6.6,
-     5.4,
+     4.6,
+     8.3,
+     7.3,
+     4.3,
+     1.9
+    ],
+    [
+     4.6,
+     8.1,
+     7.2,
+     4.3,
+     1.9
+    ],
+    [
      3.0,
+     5.4,
+     4.8,
+     2.8,
      1.2
     ],
     [
-     2.4,
-     3.9,
-     3.2,
-     1.8,
-     0.7
+     1.5,
+     2.6,
+     2.3,
+     1.4,
+     0.6
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 55,
+     "goals_per_match": 4.0,
+     "label": "Équilibré",
+     "matches": 11,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 35.4,
+     "draw": 21.4,
+     "home_win": 43.2
+    },
+    "effect": "presque neutre",
+    "home": {
+     "close_pct": 64,
+     "goals_per_match": 3.82,
+     "label": "Équilibré",
+     "matches": 11,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 99,
+    "with_xg": 99
+   }
   },
   "opponent": {
    "events": null,
@@ -434,6 +460,7 @@
    },
    "name": "SV Werder Bremen",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -728,6 +755,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 50,
+     "top3_pct": 77,
+     "top_scorer": "Niclas Füllkrug"
+    },
+    "finishing": 6.0,
+    "goals_against": 1.64,
+    "goals_for": 2.18,
+    "goals_prevented": -0.5,
+    "matches": 11,
+    "on_target_against": 5.1,
+    "on_target_for": 6.6,
+    "save_pct": 67.9,
+    "shots_against": 16.0,
+    "shots_for": 16.4,
+    "xg_against": 1.59,
+    "xg_for": 1.64
+   },
    "scorers": [
     {
      "assists": 1,
@@ -802,7 +851,7 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 271,
+     "nb_sources": 272,
      "personnes": [
       "Aleix García",
       "Blaswich",
@@ -816,8 +865,8 @@
       "Ibrahim Maza",
       "Jarell Quansah",
       "Lukeba",
-      "Martin Demichelis",
-      "Martínez",
+      "Martinez",
+      "Martín Demichelis",
       "Patrik Schick",
       "Reitz"
      ],
@@ -1269,6 +1318,7 @@
    },
    "name": "Bayer 04 Leverkusen",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1563,6 +1613,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 48,
+     "top3_pct": 76,
+     "top_scorer": "Patrik Schick"
+    },
+    "finishing": 1.3,
+    "goals_against": 1.64,
+    "goals_for": 2.36,
+    "goals_prevented": -1.0,
+    "matches": 11,
+    "on_target_against": 4.1,
+    "on_target_for": 6.5,
+    "save_pct": 60.0,
+    "shots_against": 12.5,
+    "shots_for": 19.1,
+    "xg_against": 1.55,
+    "xg_for": 2.25
+   },
    "scorers": [
     {
      "assists": 2,
@@ -1657,5 +1729,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

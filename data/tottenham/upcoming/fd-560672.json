@@ -224,9 +224,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -11.5,
-    "draw": 5.2,
-    "home": 6.2
+    "away": -7.0,
+    "draw": 3.6,
+    "home": 3.4
    },
    "implied": {
     "away": 48.1,
@@ -235,9 +235,9 @@
    },
    "margin_pct": 11.7,
    "model": {
-    "away": 36.6,
-    "draw": 31.5,
-    "home": 31.8
+    "away": 41.1,
+    "draw": 29.9,
+    "home": 29.0
    },
    "odds": {
     "away": 1.86,
@@ -266,14 +266,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 39.9,
-   "away_win": 36.6,
+   "away_clean_sheet": 39.3,
+   "away_win": 41.1,
    "base": {
-    "away_win": 35.4,
-    "draw": 31.6,
-    "home_win": 33.0
+    "away_win": 39.8,
+    "draw": 30.1,
+    "home_win": 30.1
    },
-   "both_score": 38.2,
+   "both_score": 42.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -282,40 +282,40 @@
     "level_note": null,
     "motivation_gap": -22
    },
-   "draw": 31.5,
+   "draw": 29.9,
    "expected_goals": {
-    "away": 1.01,
-    "home": 0.92
+    "away": 1.18,
+    "home": 0.93
    },
-   "home_clean_sheet": 36.5,
-   "home_win": 31.8,
+   "home_clean_sheet": 30.7,
+   "home_win": 29.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 14.7
-    },
-    {
-     "away": 0,
-     "home": 0,
-     "probability": 14.6
+     "probability": 14.2
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 13.5
+     "probability": 13.3
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 12.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 13.4
+     "probability": 11.3
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.4
+     "probability": 8.4
     }
    ],
    "matches_used": {
@@ -323,44 +323,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 30.3,
+   "over_2_5": 35.5,
    "score_grid": [
     [
-     14.6,
-     14.7,
-     7.4,
-     2.5,
-     0.6
+     12.1,
+     14.2,
+     8.4,
+     3.3,
+     1.0
     ],
     [
-     13.4,
-     13.5,
-     6.8,
-     2.3,
-     0.6
-    ],
-    [
-     6.1,
-     6.2,
+     11.3,
+     13.3,
+     7.9,
      3.1,
-     1.0,
-     0.3
+     0.9
     ],
     [
+     5.3,
+     6.2,
+     3.7,
+     1.4,
+     0.4
+    ],
+    [
+     1.6,
      1.9,
-     1.9,
-     1.0,
-     0.3,
+     1.1,
+     0.5,
      0.1
     ],
     [
      0.4,
-     0.4,
-     0.2,
+     0.5,
+     0.3,
      0.1,
      0.0
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 83,
+     "goals_per_match": 2.5,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 41.6,
+     "draw": 29.5,
+     "home_win": 28.9
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 50,
+     "goals_per_match": 2.0,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": null,
@@ -476,6 +502,7 @@
    },
    "name": "Arsenal FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -769,6 +796,28 @@
       "won": 3
      }
     }
+   },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 25,
+     "top3_pct": 62,
+     "top_scorer": "Kai Havertz"
+    },
+    "finishing": -2.4,
+    "goals_against": 0.77,
+    "goals_for": 1.54,
+    "goals_prevented": 1.8,
+    "matches": 13,
+    "on_target_against": 2.9,
+    "on_target_for": 4.8,
+    "save_pct": 73.7,
+    "shots_against": 11.5,
+    "shots_for": 13.9,
+    "xg_against": 0.91,
+    "xg_for": 1.73
    },
    "scorers": [
     {
@@ -1650,6 +1699,7 @@
    },
    "name": "Tottenham Hotspur FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1944,6 +1994,21 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "finishing": -2.4,
+    "goals_against": 0.92,
+    "goals_for": 1.17,
+    "goals_prevented": 2.2,
+    "matches": 12,
+    "on_target_against": 3.2,
+    "on_target_for": 4.8,
+    "save_pct": 71.8,
+    "shots_against": 11.9,
+    "shots_for": 15.2,
+    "xg_against": 1.1,
+    "xg_for": 1.37
+   },
    "scorers": [
     {
      "assists": null,
@@ -2022,5 +2087,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

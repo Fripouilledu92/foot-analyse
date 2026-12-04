@@ -287,7 +287,7 @@ function renderDiagnostic(d) {
   const me = state.teams.find((t) => t.slug === state.slug) || {}, sm = me.summary || {};
   // Comparaison avec la veille : dernière journée enregistrée avant aujourd'hui.
   const days = (d.history?.days || []).filter((x, _, all) => x.method === all[all.length - 1].method), yday = ydayOf(d);
-  return `${state.teams.find((t) => t.slug === state.slug)?.summary?.depth?.level !== "complète" ? depthCard(state.teams.find((t) => t.slug === state.slug)?.summary?.depth) : ""}
+  return `${state.teams.find((t) => t.slug === state.slug)?.summary?.depth?.level !== "complète" ? depthCard(state.teams.find((t) => t.slug === state.slug)?.summary?.depth) : ""}${qualityCard(f.quality, f.style, d.team.name, 1)}
   <section class="card teamhead" style="--i:${i++};${band(sm.colors)}">${crest(d.team.fd_id, d.team.name, 68)}<div><h2>${esc(d.team.name)}</h2>
     <p>${sm.standing ? `${esc(sm.standing.competition)} · ${sm.standing.position}e sur ${sm.standing.teams} · ${sm.standing.points} pts` : "Classement national N/A"}${st.coach ? ` · entraîneur ${esc(st.coach)}` : ""}</p></div></section>
   ${breakingBanner(alerts, i++)}
@@ -348,6 +348,7 @@ function renderMatch(p, team, i, open = i === 0) {
     ${m.context ? `<div class="note" style="margin-top:12px"><b>Ce qui entre dans ces probabilités.</b> Modèle de buts seul : ${esc(short(homeName))} ${fr(m.base.home_win)} %, nul ${fr(m.base.draw)} %, ${esc(short(awayName))} ${fr(m.base.away_win)} %.
       Puis écart de forme ${m.context.form_gap === null ? "N/A" : signed(p.home ? m.context.form_gap : m.context.form_gap) + " pts"} et de motivation ${m.context.motivation_gap === null ? "N/A" : signed(m.context.motivation_gap) + " pts"} en faveur de ${esc(short(team.name))} :
       buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.
+      ${m.style ? `<br><b>Style de jeu.</b> ${esc(short(homeName))} : ${esc(m.style.home.label)} (${esc(m.style.home.text)}, ${m.style.home.close_pct} % de matchs serrés). ${esc(short(awayName))} : ${esc(m.style.away.label)} (${esc(m.style.away.text)}, ${m.style.away.close_pct} %). Effet : ${esc(m.style.effect)}. Avant cet effet : ${fr(m.style.before.home_win)} %, ${fr(m.style.before.draw)} %, ${fr(m.style.before.away_win)} %.` : ""}
       ${m.levels ? `<br><b>Niveau des championnats.</b> Peu de matchs européens ont été joués : la force de chaque équipe dans son championnat est ajoutée, ramenée au niveau de ce championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)} ; Premier League = 1). Les matchs européens comptent pour ${m.levels.home.european_weight_pct} %. Ces coefficients sont une estimation de départ.` : ""}
       ${m.context.level_note ? `<br><b>Forme.</b> ${esc(m.context.level_note.charAt(0).toUpperCase() + m.context.level_note.slice(1))}.` : ""}</div>` : ""}
     ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
@@ -515,7 +516,36 @@ function depthCard(d, i = 0) {
     <p class="fine">Seuils : 8 matchs joués, 50 articles analysés, 3 matchs avec statistiques par joueur. Les statistiques par joueur ne peuvent pas être récupérées pour les matchs passés : elles s'accumulent match après match.</p></section>`;
 }
 
+// ---------- qualité des occasions, gardien, profondeur, style ----------
+function qualityCard(q, style, name, i = 0) {
+  if (!q && !style) return "";
+  const sign = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + fr(Math.abs(v), 1);
+  const has = q && q.xg_for != null;
+  const verdictF = !has ? "" : q.finishing >= 3 ? "marque nettement plus que ses occasions ne le laissent attendre : en partie de la réussite, qui peut ne pas durer" : q.finishing <= -3 ? "marque moins que ses occasions ne le laissent attendre : manque de réussite, qui peut tourner" : "marque à peu près ce que ses occasions valent";
+  const verdictG = !has ? "" : q.goals_prevented >= 3 ? "le gardien et la défense sauvent des buts" : q.goals_prevented <= -3 ? "encaisse plus que les occasions subies ne le laissent attendre" : "encaisse à peu près ce que les occasions subies valent";
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Jeu réel · ${esc(short(name))} ${pill("fait", "Fait")}</div><h2>Occasions, gardien et style</h2>
+    ${style ? `<p class="sub" style="margin-top:6px"><b>Style : ${esc(style.label)}.</b> ${esc(style.text.charAt(0).toUpperCase() + style.text.slice(1))}. ${style.close_pct} % de ses ${style.matches} derniers matchs se sont joués à un but ou moins, ${fr(style.goals_per_match)} buts par match au total. ${pill("estimation", "Estimation")}</p>` : ""}
+    ${has ? `<table style="margin-top:12px">
+      <tr><td>Buts attendus créés par match (qualité des occasions)</td><td class="r"><b>${fr(q.xg_for, 2)}</b></td><td class="r sub">buts réels ${fr(q.goals_for, 2)}</td></tr>
+      <tr><td>Buts attendus subis par match</td><td class="r"><b>${fr(q.xg_against, 2)}</b></td><td class="r sub">buts réels ${fr(q.goals_against, 2)}</td></tr>
+      <tr><td>Tirs par match (dont cadrés)</td><td class="r"><b>${fr(q.shots_for, 1)}</b> (${fr(q.on_target_for, 1)})</td><td class="r sub">subis ${fr(q.shots_against, 1)} (${fr(q.on_target_against, 1)})</td></tr>
+      <tr><td>Efficacité devant le but, sur la saison</td><td class="r"><b>${sign(q.finishing)} but(s)</b></td><td class="r sub">par rapport aux occasions</td></tr>
+      <tr><td>Gardien et défense : buts évités</td><td class="r"><b>${sign(q.goals_prevented)} but(s)</b></td><td class="r sub">${q.save_pct != null ? `${fr(q.save_pct)} % de tirs cadrés arrêtés` : ""}</td></tr></table>
+      <p class="fine">Sur ${q.matches} matchs de championnat. Lecture : ${esc(verdictF)} ; ${esc(verdictG)}. Les buts attendus entrent pour moitié dans le calcul des probabilités. Source : football-data.co.uk.</p>` : `<p class="note" style="margin-top:12px">Buts attendus et tirs : N/A (${q ? q.matches : 0} match(s) connus, il en faut 4 ; les coupes d'Europe et la Belgique ne sont pas couvertes).</p>`}
+    ${q && q.depth ? `<p class="sub" style="margin-top:12px"><b>Profondeur de l'attaque.</b> ${esc(q.depth.top_scorer)} a marqué ${q.depth.top1_pct} % des buts connus, les trois meilleurs buteurs ${q.depth.top3_pct} %, ${q.depth.scorers} buteurs différents. ${q.depth.top1_pct >= 35 ? "Équipe très dépendante de son meilleur buteur." : q.depth.top3_pct <= 55 ? "Buts bien répartis." : "Dépendance moyenne."}</p><p class="fine">Valeur marchande de l'effectif : N/A, aucune source autorisée.</p>` : ""}</section>`;
+}
+
 // ---------- nous contre le marché ----------
+function seasonReplay() {
+  const b = state.backtest, v = b?.versus_market;
+  if (!v) return "";
+  const max = Math.max(v.ours, v.market, 0.667);
+  const bar = (label, val, color, fav) => `<div class="db"><div class="dh"><span>${label}</span><b class="num">${fr(val, 3)}</b></div><div class="dt"><i style="width:${(100 * val) / max}%;background:${color}"></i></div><div class="fine">Favori juste : ${fr(fav, 0)} % des matchs</div></div>`;
+  return `<div class="duel"><div class="row" style="justify-content:space-between;align-items:baseline"><h3 style="margin:0">Sur toute la saison rejouée</h3>${pill(v.ours < v.market ? "fait" : "no", v.ours < v.market ? "Nous faisons mieux" : "Le marché fait mieux")}</div>
+    <p class="sub" style="margin:6px 0 10px">Pour chacun des ${v.matches} matchs déjà joués, ce que le cœur de notre calcul aurait annoncé avec les seules données d'avant le match, face aux cotes de fermeture. Plus la barre est courte, plus c'est précis.</p>
+    <div class="dbs">${bar("Notre modèle", v.ours, "var(--blue)", v.ours_favorite_pct)}${bar("Marché", v.market, "var(--orange)", v.market_favorite_pct)}<div class="db"><div class="dh"><span>Pur hasard</span><b class="num">0,667</b></div><div class="dt"><i style="width:${(100 * 0.667) / max}%;background:var(--gray)"></i></div></div></div>
+    <p class="fine">Le marché est plus précis, et c'est normal : il connaît les compositions, l'état des joueurs et l'argent misé. Notre but réaliste est de nous en rapprocher. Ce rejeu juge le cœur du calcul, sans absents, forme, motivation ni style. Nuls annoncés ${fr(b.draw_predicted_pct)} %, réels ${fr(b.draw_actual_pct)} %.</p></div>`;
+}
 function marketDuel(k, waiting) {
   if (!k) return `<div class="duel"><div class="row" style="justify-content:space-between;align-items:baseline"><h3 style="margin:0">Faisons-nous mieux que le marché ?</h3>${pill("", "En attente")}</div>
     <p class="sub" style="margin-top:6px">Pas encore de match terminé avec une cote Winamax connue au moment du gel.${waiting ? ` ${waiting} match${waiting > 1 ? "s" : ""} à venir ${waiting > 1 ? "ont déjà leur cote" : "a déjà sa cote"} : le premier résultat arrivera après le prochain coup de sifflet final.` : ""}</p></div>`;
@@ -589,6 +619,7 @@ function pastCard(i) {
     <h2>${s.judged ? `${s.favorite_correct} analyse(s) juste(s) sur ${s.judged}` : "Réussite des analyses"}</h2>
     <p class="sub">Les derniers matchs terminés, avec ce que l'analyse figée annonçait.</p>
     ${marketDuel(s.market, (state.next || []).filter((m) => m.odds).length)}
+    ${seasonReplay()}
     <details class="more"><summary>Voir le bilan et les ${past.length} derniers matchs</summary>${s.judged ? recordRings(s) : ""}<div class="fxs">${past.map((m) => verdictRow(m, m.team, m.team_fd_id)).join("")}</div></details></section>`;
 }
 
@@ -808,7 +839,7 @@ function renderEquipes() {
     const s = t.summary || {};
     return `<section class="card c6 tap teamcard" style="--i:${i + 2}" data-team="${esc(t.slug)}" data-name="${esc(norm(t.name + " " + (s.short || "")))}">
       <div class="band" style="${band(s.colors)}">${crest(t.fd_id, t.name, 52)}<div><h2>${esc(s.short || t.name)} ${s.breaking ? `<span class="pill" style="background:#fff;color:#d70015;vertical-align:3px">${s.breaking} alerte${s.breaking > 1 ? "s" : ""}</span>` : ""}</h2>
-        <p>${s.standing ? `${esc(s.standing.competition)} · ${s.standing.position}e sur ${s.standing.teams} · ${s.standing.points} pts` : "Classement national N/A"}</p></div></div>
+        <p>${s.standing ? `${esc(s.standing.competition)} · ${s.standing.position}e sur ${s.standing.teams} · ${s.standing.points} pts` : "Classement national N/A"}${s.style ? ` · style ${esc(s.style)}` : ""}</p></div></div>
       <p class="sub" style="margin-top:14px">${s.next ? `Prochain match : ${esc(short(s.next.opponent))}, ${dateTime(s.next.kickoff)} (${s.next.home ? "domicile" : "extérieur"})` : "Aucun match à venir connu"}</p>
       <div class="rings" style="margin:16px 0 6px;grid-template-columns:repeat(3,1fr)">
         <div>${ring(s.form?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.form?.value), prev: s.prev?.form ?? undefined })}<div class="lab">Forme<br>globale ${trendMark(s.form?.value, s.prev?.form, 0)}</div></div>
@@ -947,7 +978,7 @@ async function start() {
   const index = await getJSON("data/index.json");
   if (!index || !index.teams?.length) { $("#updated").textContent = "Aucune donnée publiée pour l'instant."; return; }
   state.teams = index.teams; state.repo = index.repo;
-  index.teams.forEach((t) => { if (t.summary?.short) SHORTS[t.name] = t.summary.short; }); state.seasonYear = index.season; state.next = index.next; state.db = index.db; state.past = index.past; state.record = index.record;
+  index.teams.forEach((t) => { if (t.summary?.short) SHORTS[t.name] = t.summary.short; }); state.seasonYear = index.season; state.next = index.next; state.db = index.db; state.backtest = index.backtest; state.past = index.past; state.record = index.record;
   const meta = index.meta || {};
   stamp(meta);
   const select = $("#team-select");   select.innerHTML = state.teams.map((t) => `<option value="${esc(t.slug)}">${esc(t.name)}</option>`).join("");

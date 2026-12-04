@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 16.1,
-    "draw": -0.4,
-    "home": -15.5
+    "away": 8.7,
+    "draw": 1.2,
+    "home": -9.8
    },
    "implied": {
     "away": 36.9,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.7,
    "model": {
-    "away": 53.0,
-    "draw": 25.7,
-    "home": 21.4
+    "away": 45.6,
+    "draw": 27.3,
+    "home": 27.1
    },
    "odds": {
     "away": 2.3,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 41.6,
-   "away_win": 53.0,
+   "away_clean_sheet": 33.4,
+   "away_win": 45.6,
    "base": {
-    "away_win": 47.7,
-    "draw": 26.9,
-    "home_win": 25.4
+    "away_win": 41.0,
+    "draw": 27.9,
+    "home_win": 31.1
    },
-   "both_score": 45.9,
+   "both_score": 52.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": 12
    },
-   "draw": 25.7,
+   "draw": 27.3,
    "expected_goals": {
-    "away": 1.54,
-    "home": 0.88
+    "away": 1.58,
+    "home": 1.1
    },
-   "home_clean_sheet": 21.4,
-   "home_win": 21.4,
+   "home_clean_sheet": 20.5,
+   "home_win": 27.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
-     "home": 0,
-     "probability": 13.7
+     "home": 1,
+     "probability": 11.9
     },
     {
      "away": 1,
+     "home": 0,
+     "probability": 10.9
+    },
+    {
+     "away": 2,
      "home": 1,
-     "probability": 12.0
+     "probability": 9.4
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 10.6
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 9.3
+     "probability": 8.6
     },
     {
      "away": 0,
-     "home": 0,
-     "probability": 8.9
+     "home": 1,
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.5,
+   "over_2_5": 50.1,
    "score_grid": [
     [
-     8.9,
-     13.7,
-     10.6,
-     5.5,
-     2.1
-    ],
-    [
-     7.8,
-     12.0,
-     9.3,
-     4.8,
+     6.9,
+     10.9,
+     8.6,
+     4.5,
      1.8
     ],
     [
-     3.4,
-     5.3,
+     7.5,
+     11.9,
+     9.4,
+     5.0,
+     2.0
+    ],
+    [
      4.1,
-     2.1,
-     0.8
+     6.5,
+     5.2,
+     2.7,
+     1.1
     ],
     [
-     1.0,
      1.5,
-     1.2,
-     0.6,
-     0.2
+     2.4,
+     1.9,
+     1.0,
+     0.4
     ],
     [
-     0.2,
+     0.4,
+     0.7,
+     0.5,
      0.3,
-     0.3,
-     0.1,
      0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 58,
+     "goals_per_match": 2.83,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 48.6,
+     "draw": 25.0,
+     "home_win": 26.3
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 100,
+     "goals_per_match": 2.0,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": [
@@ -658,6 +684,7 @@
    },
    "name": "Fulham FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -952,6 +979,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 4,
+     "top1_pct": 50,
+     "top3_pct": 88,
+     "top_scorer": "Rodrigo Muniz"
+    },
+    "finishing": -4.8,
+    "goals_against": 1.25,
+    "goals_for": 1.0,
+    "goals_prevented": 2.1,
+    "matches": 12,
+    "on_target_against": 4.0,
+    "on_target_for": 4.4,
+    "save_pct": 68.8,
+    "shots_against": 13.6,
+    "shots_for": 12.8,
+    "xg_against": 1.42,
+    "xg_for": 1.4
+   },
    "scorers": [
     {
      "assists": null,
@@ -1115,6 +1164,7 @@
    },
    "name": "Brentford FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1409,6 +1459,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 9,
+     "top1_pct": 18,
+     "top3_pct": 50,
+     "top_scorer": "Keane Lewis-Potter"
+    },
+    "finishing": 3.9,
+    "goals_against": 0.92,
+    "goals_for": 1.92,
+    "goals_prevented": 8.3,
+    "matches": 13,
+    "on_target_against": 4.6,
+    "on_target_for": 3.9,
+    "save_pct": 80.0,
+    "shots_against": 15.5,
+    "shots_for": 13.6,
+    "xg_against": 1.56,
+    "xg_for": 1.63
+   },
    "scorers": [
     {
      "assists": 1,
@@ -1508,5 +1580,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

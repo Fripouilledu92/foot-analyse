@@ -283,9 +283,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.3,
+    "away": 4.7,
     "draw": 2.1,
-    "home": -11.4
+    "home": -6.8
    },
    "implied": {
     "away": 25.0,
@@ -294,9 +294,9 @@
    },
    "margin_pct": 14.2,
    "model": {
-    "away": 34.3,
+    "away": 29.7,
     "draw": 26.8,
-    "home": 38.9
+    "home": 43.5
    },
    "odds": {
     "away": 3.5,
@@ -325,14 +325,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 26.9,
-   "away_win": 34.3,
+   "away_clean_sheet": 22.5,
+   "away_win": 29.7,
    "base": {
-    "away_win": 34.8,
-    "draw": 26.5,
-    "home_win": 38.7
+    "away_win": 29.9,
+    "draw": 26.7,
+    "home_win": 43.4
    },
-   "both_score": 51.5,
+   "both_score": 53.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -343,37 +343,37 @@
    },
    "draw": 26.8,
    "expected_goals": {
-    "away": 1.22,
-    "home": 1.31
+    "away": 1.16,
+    "home": 1.49
    },
-   "home_clean_sheet": 29.6,
-   "home_win": 38.9,
+   "home_clean_sheet": 31.4,
+   "home_win": 43.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.7
+     "probability": 12.2
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.4
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 9.7
+     "probability": 10.5
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
+     "probability": 9.1
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 8.2
     },
     {
      "away": 0,
-     "home": 0,
+     "home": 2,
      "probability": 7.9
     }
    ],
@@ -382,44 +382,70 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 46.5,
+   "over_2_5": 49.5,
    "score_grid": [
     [
+     7.0,
+     8.2,
+     4.7,
+     1.8,
+     0.5
+    ],
+    [
+     10.5,
+     12.2,
+     7.1,
+     2.7,
+     0.8
+    ],
+    [
      7.9,
-     9.7,
-     5.9,
-     2.4,
-     0.7
-    ],
-    [
-     10.4,
-     12.7,
-     7.7,
-     3.1,
-     1.0
-    ],
-    [
-     6.9,
-     8.4,
-     5.1,
-     2.1,
+     9.1,
+     5.3,
+     2.0,
      0.6
     ],
     [
-     3.0,
-     3.7,
-     2.2,
-     0.9,
+     3.9,
+     4.5,
+     2.6,
+     1.0,
      0.3
     ],
     [
+     1.5,
+     1.7,
      1.0,
-     1.2,
-     0.7,
-     0.3,
+     0.4,
      0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 67,
+     "goals_per_match": 2.42,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 29.5,
+     "draw": 25.7,
+     "home_win": 44.9
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 75,
+     "goals_per_match": 2.17,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    }
+   },
+   "xg_coverage": {
+    "matches": 216,
+    "with_xg": 215
+   }
   },
   "opponent": {
    "events": [
@@ -669,6 +695,7 @@
    },
    "name": "Southampton FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -962,6 +989,28 @@
       "won": 6
      }
     }
+   },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 5,
+     "top1_pct": 40,
+     "top3_pct": 80,
+     "top_scorer": "Cyle Larin"
+    },
+    "finishing": 2.1,
+    "goals_against": 0.89,
+    "goals_for": 1.89,
+    "goals_prevented": 7.8,
+    "matches": 18,
+    "on_target_against": 4.1,
+    "on_target_for": 4.9,
+    "save_pct": 78.4,
+    "shots_against": 15.6,
+    "shots_for": 15.4,
+    "xg_against": 1.32,
+    "xg_for": 1.77
    },
    "scorers": [
     {
@@ -1268,6 +1317,7 @@
    },
    "name": "Wolverhampton Wanderers FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1562,6 +1612,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 32,
+     "top3_pct": 73,
+     "top_scorer": "Adam Armstrong"
+    },
+    "finishing": -1.9,
+    "goals_against": 1.06,
+    "goals_for": 1.72,
+    "goals_prevented": -3.2,
+    "matches": 18,
+    "on_target_against": 3.4,
+    "on_target_for": 4.6,
+    "save_pct": 69.4,
+    "shots_against": 9.2,
+    "shots_for": 18.4,
+    "xg_against": 0.88,
+    "xg_for": 1.83
+   },
    "scorers": [
     {
      "assists": null,
@@ -1663,5 +1735,5 @@
  "opponent": "Southampton FC",
  "opponent_fd_id": 340,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

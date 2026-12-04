@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.0,
-    "draw": 5.2,
-    "home": 2.8
+    "away": -8.8,
+    "draw": 4.3,
+    "home": 4.5
    },
    "implied": {
     "away": 64.3,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 15.1,
    "model": {
-    "away": 56.3,
-    "draw": 26.4,
-    "home": 17.3
+    "away": 55.5,
+    "draw": 25.5,
+    "home": 19.0
    },
    "odds": {
     "away": 1.35,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 50.2,
-   "away_win": 56.3,
+   "away_clean_sheet": 45.2,
+   "away_win": 55.5,
    "base": {
-    "away_win": 52.5,
-    "draw": 27.6,
-    "home_win": 19.8
+    "away_win": 51.6,
+    "draw": 26.6,
+    "home_win": 21.8
    },
-   "both_score": 38.5,
+   "both_score": 43.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": 7
    },
-   "draw": 26.4,
+   "draw": 25.5,
    "expected_goals": {
-    "away": 1.48,
-    "home": 0.69
+    "away": 1.57,
+    "home": 0.79
    },
-   "home_clean_sheet": 22.7,
-   "home_win": 17.3,
+   "home_clean_sheet": 20.9,
+   "home_win": 19.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 16.9
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 12.5
+     "probability": 14.8
     },
     {
      "away": 1,
      "home": 1,
+     "probability": 11.7
+    },
+    {
+     "away": 2,
+     "home": 0,
      "probability": 11.6
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 11.4
+     "probability": 9.4
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.6
+     "probability": 9.2
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 37.0,
+   "over_2_5": 42.0,
    "score_grid": [
     [
-     11.4,
-     16.9,
-     12.5,
-     6.2,
-     2.3
-    ],
-    [
-     7.9,
+     9.4,
+     14.8,
      11.6,
-     8.6,
-     4.3,
-     1.6
+     6.1,
+     2.4
     ],
     [
-     2.7,
-     4.0,
+     7.5,
+     11.7,
+     9.2,
+     4.8,
+     1.9
+    ],
+    [
      3.0,
-     1.5,
-     0.5
+     4.7,
+     3.6,
+     1.9,
+     0.7
     ],
     [
-     0.6,
-     0.9,
-     0.7,
-     0.3,
-     0.1
+     0.8,
+     1.2,
+     1.0,
+     0.5,
+     0.2
     ],
     [
-     0.1,
      0.2,
-     0.1,
+     0.2,
+     0.2,
      0.1,
      0.0
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 3.0,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    },
+    "before": {
+     "away_win": 55.7,
+     "draw": 25.4,
+     "home_win": 18.9
+    },
+    "effect": "presque neutre",
+    "home": {
+     "close_pct": 75,
+     "goals_per_match": 2.17,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    }
+   },
+   "xg_coverage": {
+    "matches": 107,
+    "with_xg": 107
+   }
   },
   "opponent": {
    "events": [],
@@ -434,6 +460,7 @@
    },
    "name": "CD Santa Clara",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -728,6 +755,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PPL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 33,
+     "top3_pct": 67,
+     "top_scorer": "Gonçalo Paciência"
+    },
+    "finishing": 4.3,
+    "goals_against": 0.67,
+    "goals_for": 1.5,
+    "goals_prevented": 3.3,
+    "matches": 12,
+    "on_target_against": 2.9,
+    "on_target_for": 3.5,
+    "save_pct": 77.1,
+    "shots_against": 10.9,
+    "shots_for": 12.4,
+    "xg_against": 0.94,
+    "xg_for": 1.14
+   },
    "scorers": [
     {
      "assists": 1,
@@ -1000,6 +1049,7 @@
    },
    "name": "FC Porto",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1308,6 +1358,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PPL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 10,
+     "top1_pct": 28,
+     "top3_pct": 62,
+     "top_scorer": "Gabriel Veiga"
+    },
+    "finishing": 3.4,
+    "goals_against": 0.42,
+    "goals_for": 2.42,
+    "goals_prevented": 4.3,
+    "matches": 12,
+    "on_target_against": 2.8,
+    "on_target_for": 6.6,
+    "save_pct": 84.8,
+    "shots_against": 10.2,
+    "shots_for": 16.2,
+    "xg_against": 0.78,
+    "xg_for": 2.14
+   },
    "scorers": [
     {
      "assists": 4,
@@ -1421,5 +1493,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

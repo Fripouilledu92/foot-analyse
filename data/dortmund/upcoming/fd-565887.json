@@ -203,9 +203,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.1,
-    "draw": 1.2,
-    "home": -1.2
+    "away": 10.0,
+    "draw": 5.4,
+    "home": -15.5
    },
    "implied": {
     "away": 18.3,
@@ -214,9 +214,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 18.2,
-    "draw": 19.9,
-    "home": 61.9
+    "away": 28.3,
+    "draw": 24.1,
+    "home": 47.6
    },
    "odds": {
     "away": 4.7,
@@ -245,14 +245,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 11.3,
-   "away_win": 18.2,
+   "away_clean_sheet": 13.7,
+   "away_win": 28.3,
    "base": {
-    "away_win": 18.5,
-    "draw": 20.0,
-    "home_win": 61.6
+    "away_win": 28.6,
+    "draw": 24.2,
+    "home_win": 47.2
    },
-   "both_score": 59.3,
+   "both_score": 65.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -261,40 +261,40 @@
     "level_note": null,
     "motivation_gap": -14
    },
-   "draw": 19.9,
+   "draw": 24.1,
    "expected_goals": {
-    "away": 1.1,
-    "home": 2.18
+    "away": 1.43,
+    "home": 1.99
    },
-   "home_clean_sheet": 33.1,
-   "home_win": 61.9,
+   "home_clean_sheet": 23.9,
+   "home_win": 47.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
-     "home": 2,
-     "probability": 9.8
+     "home": 1,
+     "probability": 9.3
     },
     {
      "away": 1,
-     "home": 1,
-     "probability": 9.0
-    },
-    {
-     "away": 0,
      "home": 2,
-     "probability": 8.9
+     "probability": 9.3
+    },
+    {
+     "away": 2,
+     "home": 1,
+     "probability": 6.7
+    },
+    {
+     "away": 2,
+     "home": 2,
+     "probability": 6.6
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.2
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.2
+     "probability": 6.5
     }
    ],
    "matches_used": {
@@ -302,44 +302,70 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.8,
+   "over_2_5": 66.5,
    "score_grid": [
     [
-     3.7,
-     4.1,
-     2.3,
-     0.8,
-     0.2
-    ],
-    [
-     8.2,
-     9.0,
-     5.0,
-     1.8,
-     0.5
-    ],
-    [
-     8.9,
-     9.8,
-     5.4,
-     2.0,
+     3.3,
+     4.7,
+     3.3,
+     1.6,
      0.6
     ],
     [
      6.5,
-     7.2,
-     4.0,
-     1.5,
-     0.4
+     9.3,
+     6.7,
+     3.2,
+     1.1
     ],
     [
-     3.5,
-     3.9,
+     6.5,
+     9.3,
+     6.6,
+     3.2,
+     1.1
+    ],
+    [
+     4.3,
+     6.1,
+     4.4,
+     2.1,
+     0.8
+    ],
+    [
+     2.1,
+     3.1,
      2.2,
-     0.8,
-     0.2
+     1.0,
+     0.4
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 55,
+     "goals_per_match": 4.36,
+     "label": "Équilibré",
+     "matches": 11,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 27.7,
+     "draw": 21.7,
+     "home_win": 50.6
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 100,
+     "goals_per_match": 2.17,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    }
+   },
+   "xg_coverage": {
+    "matches": 99,
+    "with_xg": 99
+   }
   },
   "opponent": {
    "events": null,
@@ -455,6 +481,7 @@
    },
    "name": "FC Augsburg",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -749,6 +776,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 8,
+     "top1_pct": 33,
+     "top3_pct": 62,
+     "top_scorer": "Michael Gregoritsch"
+    },
+    "finishing": 2.6,
+    "goals_against": 1.91,
+    "goals_for": 2.45,
+    "goals_prevented": 3.9,
+    "matches": 11,
+    "on_target_against": 5.9,
+    "on_target_for": 7.0,
+    "save_pct": 67.7,
+    "shots_against": 16.8,
+    "shots_for": 17.5,
+    "xg_against": 2.27,
+    "xg_for": 2.22
+   },
    "scorers": [
     {
      "assists": null,
@@ -855,7 +904,7 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 17,
      "personnes": [
       "Schlotterbeck"
      ],
@@ -869,7 +918,7 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 181,
+     "nb_sources": 182,
      "personnes": [
       "Felix Nmecha",
       "Fábio Silva",
@@ -1689,6 +1738,7 @@
    },
    "name": "Borussia Dortmund",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1997,6 +2047,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 5,
+     "top1_pct": 37,
+     "top3_pct": 84,
+     "top_scorer": "Sehrou Guirassy"
+    },
+    "finishing": 1.5,
+    "goals_against": 0.82,
+    "goals_for": 1.64,
+    "goals_prevented": 6.8,
+    "matches": 11,
+    "on_target_against": 3.8,
+    "on_target_for": 5.2,
+    "save_pct": 78.6,
+    "shots_against": 13.7,
+    "shots_for": 15.1,
+    "xg_against": 1.43,
+    "xg_for": 1.5
+   },
    "scorers": [
     {
      "assists": null,
@@ -2092,5 +2164,5 @@
  "opponent": "FC Augsburg",
  "opponent_fd_id": 16,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

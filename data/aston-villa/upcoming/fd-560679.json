@@ -298,9 +298,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -7.7,
-    "draw": -5.3,
-    "home": 12.9
+    "away": -2.7,
+    "draw": -3.1,
+    "home": 5.8
    },
    "implied": {
     "away": 21.8,
@@ -309,9 +309,9 @@
    },
    "margin_pct": 11.9,
    "model": {
-    "away": 14.1,
-    "draw": 17.0,
-    "home": 68.8
+    "away": 19.1,
+    "draw": 19.2,
+    "home": 61.7
    },
    "odds": {
     "away": 4.1,
@@ -341,23 +341,23 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 16.0,
-     "draw": 17.8,
-     "home_win": 66.2
+     "away_win": 21.4,
+     "draw": 19.8,
+     "home_win": 58.8
     },
     "factor_away": 1.002,
     "factor_home": 1.01,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.1,
-   "away_win": 14.1,
+   "away_clean_sheet": 9.5,
+   "away_win": 19.1,
    "base": {
-    "away_win": 16.0,
-    "draw": 17.8,
-    "home_win": 66.2
+    "away_win": 21.4,
+    "draw": 19.8,
+    "home_win": 58.8
    },
-   "both_score": 60.4,
+   "both_score": 64.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -366,40 +366,40 @@
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 17.0,
+   "draw": 19.2,
    "expected_goals": {
-    "away": 1.07,
-    "home": 2.52
+    "away": 1.24,
+    "home": 2.35
    },
-   "home_clean_sheet": 34.3,
-   "home_win": 68.8,
+   "home_clean_sheet": 28.9,
+   "home_win": 61.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 9.4
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 8.8
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.9
+     "probability": 9.5
     },
     {
      "away": 1,
      "home": 1,
+     "probability": 8.0
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 7.6
+    },
+    {
+     "away": 1,
+     "home": 3,
      "probability": 7.4
     },
     {
      "away": 0,
-     "home": 3,
-     "probability": 7.4
+     "home": 1,
+     "probability": 6.5
     }
    ],
    "matches_used": {
@@ -407,44 +407,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.5,
+   "over_2_5": 69.6,
    "score_grid": [
     [
      2.8,
-     3.0,
-     1.6,
-     0.6,
-     0.2
-    ],
-    [
-     7.0,
-     7.4,
-     4.0,
-     1.4,
-     0.4
-    ],
-    [
-     8.8,
-     9.4,
-     5.0,
-     1.8,
-     0.5
-    ],
-    [
-     7.4,
-     7.9,
-     4.2,
-     1.5,
-     0.4
-    ],
-    [
-     4.6,
-     5.0,
-     2.7,
+     3.4,
+     2.1,
      0.9,
      0.3
+    ],
+    [
+     6.5,
+     8.0,
+     5.0,
+     2.1,
+     0.6
+    ],
+    [
+     7.6,
+     9.5,
+     5.9,
+     2.4,
+     0.8
+    ],
+    [
+     6.0,
+     7.4,
+     4.6,
+     1.9,
+     0.6
+    ],
+    [
+     3.5,
+     4.3,
+     2.7,
+     1.1,
+     0.3
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 3.75,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    },
+    "before": {
+     "away_win": 19.0,
+     "draw": 19.0,
+     "home_win": 62.0
+    },
+    "effect": "presque neutre",
+    "home": {
+     "close_pct": 75,
+     "goals_per_match": 3.25,
+     "label": "Chaos",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": [],
@@ -560,6 +586,7 @@
    },
    "name": "Crystal Palace FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -854,6 +881,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 4,
+     "top1_pct": 38,
+     "top3_pct": 88,
+     "top_scorer": "Jørgen Strand Larsen"
+    },
+    "finishing": -2.8,
+    "goals_against": 2.46,
+    "goals_for": 1.15,
+    "goals_prevented": -5.0,
+    "matches": 13,
+    "on_target_against": 6.5,
+    "on_target_for": 3.8,
+    "save_pct": 61.9,
+    "shots_against": 18.1,
+    "shots_for": 10.8,
+    "xg_against": 2.08,
+    "xg_for": 1.37
+   },
    "scorers": [
     {
      "assists": 1,
@@ -1017,6 +1066,7 @@
    },
    "name": "Aston Villa FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1325,6 +1375,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 7,
+     "top1_pct": 38,
+     "top3_pct": 62,
+     "top_scorer": "Nicolas Jackson"
+    },
+    "finishing": -0.7,
+    "goals_against": 1.54,
+    "goals_for": 1.38,
+    "goals_prevented": 1.9,
+    "matches": 13,
+    "on_target_against": 4.7,
+    "on_target_for": 4.0,
+    "save_pct": 67.2,
+    "shots_against": 15.5,
+    "shots_for": 13.3,
+    "xg_against": 1.68,
+    "xg_for": 1.44
+   },
    "scorers": [
     {
      "assists": 1,
@@ -1424,5 +1496,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

@@ -203,7 +203,7 @@
      "Fraîcheur"
     ],
     "opponent": 57,
-    "team": 56
+    "team": 53
    }
   },
   "head_to_head": [],
@@ -211,9 +211,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.4,
-    "draw": 4.9,
-    "home": -13.2
+    "away": 6.5,
+    "draw": 1.9,
+    "home": -8.4
    },
    "implied": {
     "away": 17.5,
@@ -222,9 +222,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 25.9,
-    "draw": 24.4,
-    "home": 49.8
+    "away": 24.0,
+    "draw": 21.4,
+    "home": 54.6
    },
    "odds": {
     "away": 4.9,
@@ -253,56 +253,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.1,
-   "away_win": 25.9,
+   "away_clean_sheet": 15.5,
+   "away_win": 24.0,
    "base": {
-    "away_win": 27.8,
-    "draw": 24.8,
-    "home_win": 47.5
+    "away_win": 25.7,
+    "draw": 22.0,
+    "home_win": 52.3
    },
-   "both_score": 54.7,
+   "both_score": 59.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 18,
-    "goal_shift_pct": 3.5,
+    "goal_shift_pct": 3.0,
     "level_note": null,
-    "motivation_gap": -1
+    "motivation_gap": -4
    },
-   "draw": 24.4,
+   "draw": 21.4,
    "expected_goals": {
-    "away": 1.13,
-    "home": 1.66
+    "away": 1.2,
+    "home": 1.86
    },
-   "home_clean_sheet": 32.4,
-   "home_win": 49.8,
+   "home_clean_sheet": 30.0,
+   "home_win": 54.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.5
+     "probability": 10.4
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.2
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.6
+     "probability": 8.7
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.5
+     "probability": 8.1
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 7.0
+     "away": 2,
+     "home": 1,
+     "probability": 6.3
     }
    ],
    "matches_used": {
@@ -310,44 +310,70 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 52.7,
+   "over_2_5": 59.1,
    "score_grid": [
     [
-     6.2,
-     7.0,
-     3.9,
+     4.7,
+     5.6,
+     3.4,
+     1.4,
+     0.4
+    ],
+    [
+     8.7,
+     10.4,
+     6.3,
+     2.5,
+     0.8
+    ],
+    [
+     8.1,
+     9.7,
+     5.9,
+     2.3,
+     0.7
+    ],
+    [
+     5.0,
+     6.0,
+     3.6,
      1.5,
      0.4
     ],
     [
-     10.2,
-     11.5,
-     6.5,
-     2.4,
-     0.7
-    ],
-    [
-     8.5,
-     9.6,
-     5.4,
-     2.0,
-     0.6
-    ],
-    [
-     4.7,
-     5.3,
-     3.0,
-     1.1,
-     0.3
-    ],
-    [
-     1.9,
-     2.2,
-     1.2,
-     0.5,
-     0.1
+     2.3,
+     2.8,
+     1.7,
+     0.7,
+     0.2
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 75,
+     "goals_per_match": 2.67,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 24.5,
+     "draw": 22.6,
+     "home_win": 52.8
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 33,
+     "goals_per_match": 4.08,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    }
+   },
+   "xg_coverage": {
+    "matches": 108,
+    "with_xg": 108
+   }
   },
   "opponent": {
    "events": null,
@@ -463,6 +489,7 @@
    },
    "name": "Paris FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -757,6 +784,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "FL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 50,
+     "top3_pct": 78,
+     "top_scorer": "Lassine Sinayoko"
+    },
+    "finishing": -1.7,
+    "goals_against": 0.92,
+    "goals_for": 1.75,
+    "goals_prevented": 1.4,
+    "matches": 12,
+    "on_target_against": 3.0,
+    "on_target_for": 5.5,
+    "save_pct": 69.4,
+    "shots_against": 9.9,
+    "shots_for": 14.2,
+    "xg_against": 1.04,
+    "xg_for": 1.89
+   },
    "scorers": [
     {
      "assists": 5,
@@ -916,7 +965,7 @@
      "nb_sources": 12,
      "personnes": [
       "Achraf Hakimi",
-      "Fabián Ruiz",
+      "Fabian Ruiz",
       "Luis Enrique"
      ],
      "resume": "Fabián est forfait face au Toulouse.",
@@ -1449,6 +1498,7 @@
    },
    "name": "Paris Saint-Germain FC",
    "profile": {
+    "european_trip": true,
     "form_score": {
      "components": [
       {
@@ -1599,8 +1649,8 @@
        "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
        "key": "freshness",
        "label": "Fraîcheur",
-       "raw": "3.8 jours depuis le match précédent connu",
-       "value": 50,
+       "raw": "3.8 jours de repos réels, comptés comme 2.3 : déplacement européen à l'extérieur juste avant",
+       "value": 30,
        "weight": 10
       },
       {
@@ -1615,7 +1665,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 58
+     "value": 55
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1756,6 +1806,28 @@
       "won": 4
      }
     }
+   },
+   "quality": {
+    "competition": "FL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 10,
+     "top1_pct": 20,
+     "top3_pct": 48,
+     "top_scorer": "Ferrán Torres"
+    },
+    "finishing": -3.8,
+    "goals_against": 1.0,
+    "goals_for": 2.25,
+    "goals_prevented": 2.1,
+    "matches": 12,
+    "on_target_against": 3.8,
+    "on_target_for": 7.9,
+    "save_pct": 73.3,
+    "shots_against": 9.8,
+    "shots_for": 19.4,
+    "xg_against": 1.17,
+    "xg_for": 2.57
    },
    "scorers": [
     {
@@ -1919,5 +1991,5 @@
  "opponent": "Paris FC",
  "opponent_fd_id": 1045,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

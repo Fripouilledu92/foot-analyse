@@ -190,14 +190,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 8.3,
-   "away_win": 10.3,
+   "away_clean_sheet": 10.5,
+   "away_win": 14.8,
    "base": {
-    "away_win": 15.0,
-    "draw": 19.2,
-    "home_win": 65.8
+    "away_win": 19.8,
+    "draw": 23.7,
+    "home_win": 56.5
    },
-   "both_score": 51.5,
+   "both_score": 52.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -206,40 +206,40 @@
     "level_note": null,
     "motivation_gap": 21
    },
-   "draw": 15.9,
+   "draw": 21.0,
    "expected_goals": {
-    "away": 0.82,
-    "home": 2.5
+    "away": 0.87,
+    "home": 2.25
    },
-   "home_clean_sheet": 43.8,
-   "home_win": 73.8,
+   "home_clean_sheet": 41.9,
+   "home_win": 64.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.3
-    },
-    {
-     "away": 0,
-     "home": 3,
-     "probability": 9.4
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.3
+     "probability": 11.2
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 9.0
+     "probability": 9.9
     },
     {
      "away": 1,
+     "home": 2,
+     "probability": 9.7
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 8.6
+    },
+    {
+     "away": 0,
      "home": 3,
-     "probability": 7.7
+     "probability": 8.4
     }
    ],
    "matches_used": {
@@ -247,44 +247,70 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.4,
+   "over_2_5": 60.4,
    "score_grid": [
     [
-     3.6,
-     3.0,
-     1.2,
-     0.3,
+     4.4,
+     3.8,
+     1.7,
+     0.5,
      0.1
     ],
     [
-     9.0,
-     7.4,
-     3.1,
-     0.8,
-     0.2
-    ],
-    [
-     11.3,
-     9.3,
+     9.9,
+     8.6,
      3.8,
      1.1,
      0.2
     ],
     [
-     9.4,
-     7.7,
+     11.2,
+     9.7,
+     4.2,
+     1.2,
+     0.3
+    ],
+    [
+     8.4,
+     7.3,
      3.2,
      0.9,
      0.2
     ],
     [
-     5.8,
-     4.8,
-     2.0,
+     4.7,
+     4.1,
+     1.8,
      0.5,
      0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 75,
+     "goals_per_match": 2.75,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 13.1,
+     "draw": 18.3,
+     "home_win": 68.6
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 75,
+     "goals_per_match": 2.17,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    }
+   },
+   "xg_coverage": {
+    "matches": 216,
+    "with_xg": 215
+   }
   },
   "opponent": {
    "events": null,
@@ -400,6 +426,7 @@
    },
    "name": "Millwall FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -693,6 +720,28 @@
       "won": 1
      }
     }
+   },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 24,
+     "top3_pct": 59,
+     "top_scorer": "Lyndon Dykes"
+    },
+    "finishing": -5.8,
+    "goals_against": 1.72,
+    "goals_for": 1.33,
+    "goals_prevented": -4.3,
+    "matches": 18,
+    "on_target_against": 4.4,
+    "on_target_for": 3.8,
+    "save_pct": 60.8,
+    "shots_against": 14.8,
+    "shots_for": 13.7,
+    "xg_against": 1.48,
+    "xg_for": 1.66
    },
    "scorers": [
     {
@@ -1006,6 +1055,7 @@
    },
    "name": "Wolverhampton Wanderers FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1300,6 +1350,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 32,
+     "top3_pct": 73,
+     "top_scorer": "Adam Armstrong"
+    },
+    "finishing": -1.9,
+    "goals_against": 1.06,
+    "goals_for": 1.72,
+    "goals_prevented": -3.2,
+    "matches": 18,
+    "on_target_against": 3.4,
+    "on_target_for": 4.6,
+    "save_pct": 69.4,
+    "shots_against": 9.2,
+    "shots_for": 18.4,
+    "xg_against": 0.88,
+    "xg_for": 1.83
+   },
    "scorers": [
     {
      "assists": null,
@@ -1395,5 +1467,5 @@
  "opponent": "Millwall FC",
  "opponent_fd_id": 384,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

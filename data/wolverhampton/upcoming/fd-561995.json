@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.5,
-    "draw": 0.7,
-    "home": 7.7
+    "away": -9.8,
+    "draw": 2.6,
+    "home": 7.1
    },
    "implied": {
     "away": 44.2,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.9,
    "model": {
-    "away": 35.7,
-    "draw": 26.8,
-    "home": 37.5
+    "away": 34.4,
+    "draw": 28.7,
+    "home": 36.9
    },
    "odds": {
     "away": 1.92,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 27.6,
-   "away_win": 35.7,
+   "away_clean_sheet": 29.4,
+   "away_win": 34.4,
    "base": {
-    "away_win": 33.2,
-    "draw": 26.7,
-    "home_win": 40.1
+    "away_win": 32.3,
+    "draw": 28.6,
+    "home_win": 39.1
    },
-   "both_score": 51.6,
+   "both_score": 48.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": 9
    },
-   "draw": 26.8,
+   "draw": 28.7,
    "expected_goals": {
-    "away": 1.25,
-    "home": 1.29
+    "away": 1.17,
+    "home": 1.22
    },
-   "home_clean_sheet": 28.7,
-   "home_win": 37.5,
+   "home_clean_sheet": 31.1,
+   "home_win": 36.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.7
+     "probability": 13.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.2
+     "probability": 11.2
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.9
+     "probability": 10.7
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 9.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.2
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 7.9
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 46.5,
+   "over_2_5": 42.8,
    "score_grid": [
     [
-     7.9,
-     9.9,
+     9.2,
+     10.7,
      6.2,
-     2.6,
-     0.8
-    ],
-    [
-     10.2,
-     12.7,
-     7.9,
-     3.3,
-     1.0
-    ],
-    [
-     6.6,
-     8.2,
-     5.1,
-     2.1,
+     2.4,
      0.7
     ],
     [
+     11.2,
+     13.1,
+     7.6,
+     3.0,
+     0.9
+    ],
+    [
+     6.9,
+     8.0,
+     4.7,
+     1.8,
+     0.5
+    ],
+    [
      2.8,
-     3.5,
-     2.2,
-     0.9,
-     0.3
+     3.3,
+     1.9,
+     0.7,
+     0.2
     ],
     [
      0.9,
-     1.1,
-     0.7,
-     0.3,
+     1.0,
+     0.6,
+     0.2,
      0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 75,
+     "goals_per_match": 2.17,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    },
+    "before": {
+     "away_win": 34.8,
+     "draw": 27.7,
+     "home_win": 37.5
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 67,
+     "goals_per_match": 3.0,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 216,
+    "with_xg": 215
+   }
   },
   "opponent": {
    "events": null,
@@ -434,6 +460,7 @@
    },
    "name": "Queens Park Rangers FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -727,6 +754,28 @@
       "won": 2
      }
     }
+   },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 26,
+     "top3_pct": 58,
+     "top_scorer": "Richard Kone"
+    },
+    "finishing": -2.5,
+    "goals_against": 1.12,
+    "goals_for": 1.53,
+    "goals_prevented": -2.2,
+    "matches": 17,
+    "on_target_against": 3.4,
+    "on_target_for": 4.8,
+    "save_pct": 67.2,
+    "shots_against": 10.8,
+    "shots_for": 16.0,
+    "xg_against": 0.99,
+    "xg_for": 1.68
    },
    "scorers": [
     {
@@ -1040,6 +1089,7 @@
    },
    "name": "Wolverhampton Wanderers FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1334,6 +1384,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "ELC",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 32,
+     "top3_pct": 73,
+     "top_scorer": "Adam Armstrong"
+    },
+    "finishing": -1.9,
+    "goals_against": 1.06,
+    "goals_for": 1.72,
+    "goals_prevented": -3.2,
+    "matches": 18,
+    "on_target_against": 3.4,
+    "on_target_for": 4.6,
+    "save_pct": 69.4,
+    "shots_against": 9.2,
+    "shots_for": 18.4,
+    "xg_against": 0.88,
+    "xg_for": 1.83
+   },
    "scorers": [
     {
      "assists": null,
@@ -1433,5 +1505,5 @@
  "opponent": "Queens Park Rangers FC",
  "opponent_fd_id": 69,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

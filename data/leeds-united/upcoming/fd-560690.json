@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.3,
-    "draw": 4.8,
-    "home": -7.1
+    "away": 3.8,
+    "draw": 2.5,
+    "home": -6.3
    },
    "implied": {
     "away": 21.5,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 23.8,
-    "draw": 28.3,
-    "home": 47.9
+    "away": 25.3,
+    "draw": 26.0,
+    "home": 48.7
    },
    "odds": {
     "away": 4,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 26.7,
-   "away_win": 23.8,
+   "away_clean_sheet": 24.3,
+   "away_win": 25.3,
    "base": {
-    "away_win": 25.7,
-    "draw": 28.8,
-    "home_win": 45.5
+    "away_win": 27.6,
+    "draw": 26.5,
+    "home_win": 45.9
    },
-   "both_score": 41.7,
+   "both_score": 46.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": -10
    },
-   "draw": 28.3,
+   "draw": 26.0,
    "expected_goals": {
-    "away": 0.84,
-    "home": 1.32
+    "away": 0.97,
+    "home": 1.42
    },
-   "home_clean_sheet": 43.2,
-   "home_win": 47.9,
+   "home_clean_sheet": 38.0,
+   "home_win": 48.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 15.2
+     "probability": 13.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 12.8
-    },
-    {
-     "away": 0,
-     "home": 0,
-     "probability": 11.5
+     "probability": 12.6
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 10.0
+     "probability": 9.2
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 9.2
     },
     {
      "away": 1,
-     "home": 0,
-     "probability": 9.7
+     "home": 2,
+     "probability": 8.9
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 36.7,
+   "over_2_5": 42.6,
    "score_grid": [
     [
-     11.5,
-     9.7,
-     4.1,
-     1.1,
-     0.2
-    ],
-    [
-     15.2,
-     12.8,
-     5.4,
-     1.5,
+     9.2,
+     8.9,
+     4.3,
+     1.4,
      0.3
     ],
     [
-     10.0,
-     8.4,
-     3.5,
-     1.0,
-     0.2
+     13.1,
+     12.6,
+     6.1,
+     2.0,
+     0.5
+    ],
+    [
+     9.2,
+     8.9,
+     4.3,
+     1.4,
+     0.3
     ],
     [
      4.4,
-     3.7,
-     1.6,
-     0.4,
-     0.1
+     4.2,
+     2.0,
+     0.7,
+     0.2
     ],
     [
      1.5,
-     1.2,
-     0.5,
-     0.1,
-     0.0
+     1.5,
+     0.7,
+     0.2,
+     0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 58,
+     "goals_per_match": 2.25,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 25.7,
+     "draw": 26.9,
+     "home_win": 47.3
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 50,
+     "goals_per_match": 3.83,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": null,
@@ -434,6 +460,7 @@
    },
    "name": "Liverpool FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -728,6 +755,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 5,
+     "top1_pct": 41,
+     "top3_pct": 76,
+     "top_scorer": "Alexander Isak"
+    },
+    "finishing": -3.4,
+    "goals_against": 0.92,
+    "goals_for": 1.62,
+    "goals_prevented": 3.2,
+    "matches": 13,
+    "on_target_against": 3.4,
+    "on_target_for": 5.2,
+    "save_pct": 72.7,
+    "shots_against": 12.5,
+    "shots_for": 18.2,
+    "xg_against": 1.17,
+    "xg_for": 1.88
+   },
    "scorers": [
     {
      "assists": null,
@@ -898,6 +947,7 @@
    },
    "name": "Leeds United FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1192,6 +1242,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 5,
+     "top1_pct": 36,
+     "top3_pct": 79,
+     "top_scorer": "Dominic Calvert-Lewin"
+    },
+    "finishing": -2.2,
+    "goals_against": 0.85,
+    "goals_for": 1.31,
+    "goals_prevented": 3.7,
+    "matches": 13,
+    "on_target_against": 4.0,
+    "on_target_for": 4.0,
+    "save_pct": 78.8,
+    "shots_against": 12.7,
+    "shots_for": 13.3,
+    "xg_against": 1.13,
+    "xg_for": 1.47
+   },
    "scorers": [
     {
      "assists": 2,
@@ -1263,5 +1335,5 @@
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

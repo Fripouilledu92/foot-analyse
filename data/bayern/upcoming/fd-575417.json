@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.1,
-    "draw": 0.5,
-    "home": 0.7
+    "away": -1.4,
+    "draw": 1.2,
+    "home": 0.3
    },
    "implied": {
     "away": 9.4,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 11.6,
    "model": {
-    "away": 8.3,
-    "draw": 12.4,
-    "home": 79.3
+    "away": 8.0,
+    "draw": 13.1,
+    "home": 78.9
    },
    "odds": {
     "away": 9.5,
@@ -112,14 +112,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.7,
-   "away_win": 8.3,
+   "away_clean_sheet": 3.5,
+   "away_win": 8.0,
    "base": {
-    "away_win": 13.5,
-    "draw": 16.3,
-    "home_win": 70.3
+    "away_win": 12.6,
+    "draw": 16.9,
+    "home_win": 70.5
    },
-   "both_score": 57.8,
+   "both_score": 57.6,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -128,40 +128,40 @@
     "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +42 devient +44 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 55
    },
-   "draw": 12.4,
+   "draw": 13.1,
    "expected_goals": {
-    "away": 0.93,
-    "home": 3.05
+    "away": 0.91,
+    "home": 3.35
    },
-   "home_clean_sheet": 39.3,
-   "home_win": 79.3,
+   "home_clean_sheet": 40.3,
+   "home_win": 78.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 3,
-     "probability": 8.8
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 8.7
+     "probability": 8.9
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 8.3
-    },
-    {
-     "away": 1,
-     "home": 2,
      "probability": 8.1
     },
     {
      "away": 0,
+     "home": 2,
+     "probability": 8.0
+    },
+    {
+     "away": 0,
      "home": 4,
-     "probability": 6.7
+     "probability": 7.5
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 7.3
     }
    ],
    "matches_used": {
@@ -169,44 +169,70 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 75.9,
+   "over_2_5": 79.6,
    "score_grid": [
     [
-     1.9,
-     1.7,
-     0.8,
-     0.3,
+     1.4,
+     1.3,
+     0.6,
+     0.2,
+     0.0
+    ],
+    [
+     4.8,
+     4.3,
+     2.0,
+     0.6,
      0.1
     ],
     [
-     5.7,
-     5.3,
-     2.5,
-     0.8,
+     8.0,
+     7.3,
+     3.3,
+     1.0,
      0.2
     ],
     [
-     8.7,
+     8.9,
      8.1,
-     3.8,
-     1.2,
+     3.7,
+     1.1,
      0.3
     ],
     [
-     8.8,
-     8.3,
-     3.9,
-     1.2,
-     0.3
-    ],
-    [
-     6.7,
-     6.3,
-     2.9,
+     7.5,
+     6.8,
+     3.1,
      0.9,
      0.2
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 80,
+     "goals_per_match": 3.0,
+     "label": "Équilibré",
+     "matches": 5,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 6.5,
+     "draw": 10.4,
+     "home_win": 83.2
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 67,
+     "goals_per_match": 3.83,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 90,
+    "with_xg": 0
+   }
   },
   "opponent": {
    "events": null,
@@ -295,6 +321,7 @@
    },
    "name": "SK Slavia Praha",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -561,6 +588,7 @@
      "vs_top_half": null
     }
    },
+   "quality": null,
    "scorers": [
     {
      "assists": null,
@@ -702,6 +730,7 @@
    },
    "name": "FC Bayern München",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1010,6 +1039,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 10,
+     "top1_pct": 23,
+     "top3_pct": 57,
+     "top_scorer": "Michael Olise"
+    },
+    "finishing": -2.7,
+    "goals_against": 0.91,
+    "goals_for": 2.73,
+    "goals_prevented": 0.3,
+    "matches": 11,
+    "on_target_against": 3.2,
+    "on_target_for": 7.8,
+    "save_pct": 71.4,
+    "shots_against": 9.2,
+    "shots_for": 21.8,
+    "xg_against": 0.94,
+    "xg_for": 2.97
+   },
    "scorers": [
     {
      "assists": 3,
@@ -1136,5 +1187,5 @@
  "opponent": "SK Slavia Praha",
  "opponent_fd_id": 930,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

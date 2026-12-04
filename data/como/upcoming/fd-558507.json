@@ -328,9 +328,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.8,
-    "draw": -0.9,
-    "home": 0.1
+    "away": -4.4,
+    "draw": -0.4,
+    "home": 4.8
    },
    "implied": {
     "away": 65.8,
@@ -339,9 +339,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 66.6,
-    "draw": 19.0,
-    "home": 14.4
+    "away": 61.4,
+    "draw": 19.5,
+    "home": 19.1
    },
    "odds": {
     "away": 1.36,
@@ -371,23 +371,23 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 60.5,
-     "draw": 20.7,
-     "home_win": 18.7
+     "away_win": 53.9,
+     "draw": 20.8,
+     "home_win": 25.3
     },
     "factor_away": 0.988,
     "factor_home": 0.999,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 39.9,
-   "away_win": 66.6,
+   "away_clean_sheet": 34.9,
+   "away_win": 61.4,
    "base": {
-    "away_win": 60.5,
-    "draw": 20.7,
-    "home_win": 18.7
+    "away_win": 53.9,
+    "draw": 20.8,
+    "home_win": 25.3
    },
-   "both_score": 53.5,
+   "both_score": 55.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -396,40 +396,40 @@
     "level_note": null,
     "motivation_gap": 13
    },
-   "draw": 19.0,
+   "draw": 19.5,
    "expected_goals": {
-    "away": 2.21,
-    "home": 0.92
+    "away": 1.89,
+    "home": 1.05
    },
-   "home_clean_sheet": 11.0,
-   "home_win": 14.4,
+   "home_clean_sheet": 15.1,
+   "home_win": 19.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 2,
-     "home": 0,
-     "probability": 10.7
-    },
-    {
-     "away": 2,
+     "away": 1,
      "home": 1,
-     "probability": 9.8
+     "probability": 10.5
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.7
+     "probability": 10.0
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 1,
-     "probability": 8.9
+     "probability": 9.9
+    },
+    {
+     "away": 2,
+     "home": 0,
+     "probability": 9.4
     },
     {
      "away": 3,
-     "home": 0,
-     "probability": 7.9
+     "home": 1,
+     "probability": 6.2
     }
    ],
    "matches_used": {
@@ -437,44 +437,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.4,
+   "over_2_5": 56.4,
    "score_grid": [
     [
-     4.4,
-     9.7,
-     10.7,
-     7.9,
-     4.3
+     5.3,
+     10.0,
+     9.4,
+     5.9,
+     2.8
     ],
     [
-     4.0,
-     8.9,
-     9.8,
-     7.2,
-     4.0
+     5.6,
+     10.5,
+     9.9,
+     6.2,
+     2.9
     ],
     [
-     1.9,
-     4.1,
-     4.5,
+     2.9,
+     5.5,
+     5.2,
      3.3,
-     1.8
+     1.6
     ],
     [
-     0.6,
-     1.3,
-     1.4,
      1.0,
-     0.6
+     1.9,
+     1.8,
+     1.2,
+     0.5
     ],
     [
-     0.1,
      0.3,
+     0.5,
+     0.5,
      0.3,
-     0.2,
      0.1
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 33,
+     "goals_per_match": 3.25,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    },
+    "before": {
+     "away_win": 56.9,
+     "draw": 22.3,
+     "home_win": 20.8
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 58,
+     "goals_per_match": 3.67,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 130
+   }
   },
   "opponent": {
    "events": [
@@ -550,7 +576,7 @@
       "Colombo",
       "Gasperini",
       "Gustavo Varela",
-      "Jurić",
+      "Juric",
       "Malen"
      ],
      "resume": "Résumé du match Roma-Monza se soldant par une défaite 4-0.",
@@ -832,6 +858,7 @@
    },
    "name": "AC Monza",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1126,6 +1153,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "SA",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 3,
+     "top1_pct": 73,
+     "top3_pct": 100,
+     "top_scorer": "Gustavo Varela"
+    },
+    "finishing": 0.3,
+    "goals_against": 2.23,
+    "goals_for": 1.54,
+    "goals_prevented": -8.0,
+    "matches": 13,
+    "on_target_against": 6.0,
+    "on_target_for": 5.3,
+    "save_pct": 62.8,
+    "shots_against": 14.2,
+    "shots_for": 13.5,
+    "xg_against": 1.61,
+    "xg_for": 1.52
+   },
    "scorers": [
     {
      "assists": 1,
@@ -1210,7 +1259,7 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 42,
+     "nb_sources": 43,
      "personnes": [
       "Cesc Fabregas",
       "Fabio Pecchia",
@@ -1226,7 +1275,7 @@
      "date": "2026-12-03",
      "fiabilite": "élevée (source officielle)",
      "impact": "fort",
-     "nb_sources": 57,
+     "nb_sources": 58,
      "personnes": [
       "Berti",
       "Cesc Fabregas",
@@ -1249,7 +1298,7 @@
       "Addai",
       "Ali Jassim",
       "Assane Diao",
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Liberali",
       "Moise Kean"
      ],
@@ -1278,13 +1327,13 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 32,
+     "nb_sources": 33,
      "personnes": [
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Diao",
       "Mattia Liberali"
      ],
-     "resume": "Fabregas : Je ne changerais rien, nous devions risquer.",
+     "resume": "Fabregas déclare qu'ils continuent à suivre leur parcours.",
      "ton": "neutre"
     },
     {
@@ -1334,7 +1383,7 @@
       "Baturina",
       "Broggian",
       "Cerri",
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Diao",
       "Fellipe Jack",
       "Liberali",
@@ -1355,7 +1404,7 @@
      "nb_sources": 3,
      "personnes": [
       "Carlalberto Ludi",
-      "Cesc Fàbregas"
+      "Cesc Fabregas"
      ],
      "resume": "Le directeur sportif Ludi déclare que Fàbregas veut rester, que le club est prêt pour le mercato sans limites et trouve Esposito et Camello très bons.",
      "ton": "positif"
@@ -1403,7 +1452,7 @@
      "impact": "fort",
      "nb_sources": 10,
      "personnes": [
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Chalobah",
       "Nico Paz"
      ],
@@ -1419,7 +1468,7 @@
      "impact": "moyen",
      "nb_sources": 27,
      "personnes": [
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Douvikas",
       "Nico Paz"
      ],
@@ -1607,6 +1656,7 @@
    },
    "name": "Como 1907",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1915,6 +1965,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "SA",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 7,
+     "top1_pct": 37,
+     "top3_pct": 71,
+     "top_scorer": "Anastasios Douvikas"
+    },
+    "finishing": 2.1,
+    "goals_against": 0.77,
+    "goals_for": 1.77,
+    "goals_prevented": 5.8,
+    "matches": 13,
+    "on_target_against": 2.9,
+    "on_target_for": 6.0,
+    "save_pct": 73.7,
+    "shots_against": 11.8,
+    "shots_for": 18.2,
+    "xg_against": 1.21,
+    "xg_for": 1.61
+   },
    "scorers": [
     {
      "assists": null,
@@ -2044,5 +2116,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

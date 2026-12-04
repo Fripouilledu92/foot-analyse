@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.7,
-    "draw": -2.9,
-    "home": 4.6
+    "away": 1.5,
+    "draw": -0.7,
+    "home": -0.8
    },
    "implied": {
     "away": 14.4,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 15.9,
    "model": {
-    "away": 12.7,
-    "draw": 13.7,
-    "home": 73.6
+    "away": 15.9,
+    "draw": 15.9,
+    "home": 68.2
    },
    "odds": {
     "away": 6,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.0,
-   "away_win": 12.7,
+   "away_clean_sheet": 6.4,
+   "away_win": 15.9,
    "base": {
-    "away_win": 14.9,
-    "draw": 14.8,
-    "home_win": 70.3
+    "away_win": 18.3,
+    "draw": 17.0,
+    "home_win": 64.7
    },
-   "both_score": 71.5,
+   "both_score": 68.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": -11
    },
-   "draw": 13.7,
+   "draw": 15.9,
    "expected_goals": {
-    "away": 1.37,
-    "home": 3.23
+    "away": 1.33,
+    "home": 2.74
    },
-   "home_clean_sheet": 25.5,
-   "home_win": 73.6,
+   "home_clean_sheet": 26.5,
+   "home_win": 68.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 8.5
+    },
     {
      "away": 1,
      "home": 3,
      "probability": 7.8
     },
     {
-     "away": 1,
+     "away": 0,
      "home": 2,
-     "probability": 7.2
+     "probability": 6.4
     },
     {
      "away": 1,
-     "home": 4,
-     "probability": 6.3
+     "home": 1,
+     "probability": 6.2
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 5.7
-    },
-    {
-     "away": 2,
-     "home": 3,
-     "probability": 5.3
+     "probability": 5.9
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 83.6,
+   "over_2_5": 77.1,
    "score_grid": [
     [
-     1.0,
-     1.4,
-     0.9,
-     0.4,
-     0.1
+     1.7,
+     2.3,
+     1.5,
+     0.7,
+     0.2
     ],
     [
-     3.3,
-     4.5,
-     3.1,
-     1.4,
-     0.5
+     4.7,
+     6.2,
+     4.1,
+     1.8,
+     0.6
     ],
     [
-     5.3,
-     7.2,
-     4.9,
-     2.2,
-     0.8
-    ],
-    [
+     6.4,
+     8.5,
      5.7,
-     7.8,
-     5.3,
-     2.4,
+     2.5,
      0.8
     ],
     [
-     4.6,
-     6.3,
-     4.3,
-     2.0,
-     0.7
+     5.9,
+     7.8,
+     5.2,
+     2.3,
+     0.8
+    ],
+    [
+     4.0,
+     5.4,
+     3.6,
+     1.6,
+     0.5
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 67,
+     "goals_per_match": 4.92,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 16.3,
+     "draw": 16.5,
+     "home_win": 67.2
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 50,
+     "goals_per_match": 3.83,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    }
+   },
+   "xg_coverage": {
+    "matches": 126,
+    "with_xg": 126
+   }
   },
   "opponent": {
    "events": null,
@@ -434,6 +460,7 @@
    },
    "name": "FC Utrecht",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -728,6 +755,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "DED",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 33,
+     "top3_pct": 71,
+     "top_scorer": "Artem Stepanov"
+    },
+    "finishing": 6.0,
+    "goals_against": 2.86,
+    "goals_for": 1.93,
+    "goals_prevented": -13.6,
+    "matches": 14,
+    "on_target_against": 7.1,
+    "on_target_for": 4.9,
+    "save_pct": 60.0,
+    "shots_against": 17.3,
+    "shots_for": 13.9,
+    "xg_against": 1.88,
+    "xg_for": 1.5
+   },
    "scorers": [
     {
      "assists": null,
@@ -905,6 +954,7 @@
    },
    "name": "AFC Ajax",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1199,6 +1249,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "DED",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 26,
+     "top3_pct": 70,
+     "top_scorer": "Julian Brandt"
+    },
+    "finishing": 8.6,
+    "goals_against": 1.14,
+    "goals_for": 2.57,
+    "goals_prevented": 3.2,
+    "matches": 14,
+    "on_target_against": 4.0,
+    "on_target_for": 6.8,
+    "save_pct": 71.4,
+    "shots_against": 11.6,
+    "shots_for": 19.1,
+    "xg_against": 1.37,
+    "xg_for": 1.96
+   },
    "scorers": [
     {
      "assists": 2,
@@ -1277,5 +1349,5 @@
  "opponent": "FC Utrecht",
  "opponent_fd_id": 676,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

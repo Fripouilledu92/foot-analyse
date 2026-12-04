@@ -224,9 +224,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -26.2,
-    "draw": 6.8,
-    "home": 19.4
+    "away": -21.6,
+    "draw": 7.2,
+    "home": 14.4
    },
    "implied": {
     "away": 55.0,
@@ -235,9 +235,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 28.8,
-    "draw": 30.3,
-    "home": 40.9
+    "away": 33.4,
+    "draw": 30.7,
+    "home": 35.9
    },
    "odds": {
     "away": 1.56,
@@ -266,14 +266,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 32.3,
-   "away_win": 28.8,
+   "away_clean_sheet": 34.0,
+   "away_win": 33.4,
    "base": {
-    "away_win": 28.2,
-    "draw": 30.2,
-    "home_win": 41.6
+    "away_win": 32.7,
+    "draw": 30.7,
+    "home_win": 36.6
    },
-   "both_score": 40.2,
+   "both_score": 42.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -282,40 +282,40 @@
     "level_note": null,
     "motivation_gap": -3
    },
-   "draw": 30.3,
+   "draw": 30.7,
    "expected_goals": {
-    "away": 0.9,
-    "home": 1.13
+    "away": 1.02,
+    "home": 1.08
    },
-   "home_clean_sheet": 40.7,
-   "home_win": 40.9,
+   "home_clean_sheet": 35.9,
+   "home_win": 35.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 0,
-     "home": 1,
-     "probability": 14.9
-    },
-    {
      "away": 1,
      "home": 1,
-     "probability": 13.4
+     "probability": 13.5
     },
     {
      "away": 0,
-     "home": 0,
-     "probability": 13.1
+     "home": 1,
+     "probability": 13.2
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.8
+     "probability": 12.5
     },
     {
      "away": 0,
+     "home": 0,
+     "probability": 12.2
+    },
+    {
+     "away": 1,
      "home": 2,
-     "probability": 8.4
+     "probability": 7.3
     }
    ],
    "matches_used": {
@@ -323,44 +323,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 33.2,
+   "over_2_5": 35.1,
    "score_grid": [
     [
-     13.1,
-     11.8,
-     5.3,
-     1.6,
-     0.4
+     12.2,
+     12.5,
+     6.4,
+     2.2,
+     0.6
     ],
     [
-     14.9,
-     13.4,
-     6.0,
-     1.8,
-     0.4
+     13.2,
+     13.5,
+     6.9,
+     2.4,
+     0.6
     ],
     [
-     8.4,
-     7.6,
-     3.4,
-     1.0,
-     0.2
-    ],
-    [
-     3.2,
-     2.8,
+     7.1,
+     7.3,
+     3.7,
      1.3,
-     0.4,
+     0.3
+    ],
+    [
+     2.6,
+     2.6,
+     1.3,
+     0.5,
      0.1
     ],
     [
-     0.9,
-     0.8,
+     0.7,
+     0.7,
      0.4,
      0.1,
      0.0
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 2.0,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    },
+    "before": {
+     "away_win": 33.6,
+     "draw": 29.9,
+     "home_win": 36.4
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 92,
+     "goals_per_match": 2.42,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": [
@@ -529,6 +555,7 @@
    },
    "name": "Hull City AFC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -822,6 +849,28 @@
       "won": 1
      }
     }
+   },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 5,
+     "top1_pct": 50,
+     "top3_pct": 83,
+     "top_scorer": "Oliver McBurnie"
+    },
+    "finishing": 2.4,
+    "goals_against": 1.08,
+    "goals_for": 1.31,
+    "goals_prevented": 5.0,
+    "matches": 13,
+    "on_target_against": 5.3,
+    "on_target_for": 3.6,
+    "save_pct": 79.7,
+    "shots_against": 14.5,
+    "shots_for": 10.9,
+    "xg_against": 1.46,
+    "xg_for": 1.12
    },
    "scorers": [
     {
@@ -1696,6 +1745,7 @@
    },
    "name": "Tottenham Hotspur FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1990,6 +2040,21 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "finishing": -2.4,
+    "goals_against": 0.92,
+    "goals_for": 1.17,
+    "goals_prevented": 2.2,
+    "matches": 12,
+    "on_target_against": 3.2,
+    "on_target_for": 4.8,
+    "save_pct": 71.8,
+    "shots_against": 11.9,
+    "shots_for": 15.2,
+    "xg_against": 1.1,
+    "xg_for": 1.37
+   },
    "scorers": [
     {
      "assists": null,
@@ -2067,5 +2132,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

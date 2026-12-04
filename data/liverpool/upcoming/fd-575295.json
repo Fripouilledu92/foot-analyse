@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 3.2,
-    "draw": -0.4,
-    "home": -2.7
+    "away": 2.0,
+    "draw": -2.6,
+    "home": 0.7
    },
    "implied": {
     "away": 16.3,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 11.3,
    "model": {
-    "away": 19.5,
-    "draw": 19.1,
-    "home": 61.4
+    "away": 18.3,
+    "draw": 16.9,
+    "home": 64.8
    },
    "odds": {
     "away": 5.5,
@@ -112,14 +112,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.7,
-   "away_win": 19.5,
+   "away_clean_sheet": 9.6,
+   "away_win": 18.3,
    "base": {
-    "away_win": 24.3,
-    "draw": 20.8,
-    "home_win": 54.9
+    "away_win": 23.7,
+    "draw": 18.7,
+    "home_win": 57.6
    },
-   "both_score": 64.6,
+   "both_score": 65.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -128,13 +128,13 @@
     "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.68) : l'écart de forme brut de +33 devient +47 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -4
    },
-   "draw": 19.1,
+   "draw": 16.9,
    "expected_goals": {
-    "away": 1.26,
-    "home": 2.33
+    "away": 1.27,
+    "home": 2.34
    },
-   "home_clean_sheet": 28.5,
-   "home_win": 61.4,
+   "home_clean_sheet": 28.0,
+   "home_win": 64.8,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -154,17 +154,17 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
+     "probability": 9.4
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 7.5
+     "probability": 7.4
     },
     {
      "away": 1,
@@ -174,7 +174,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 6.5
+     "probability": 6.3
     }
    ],
    "matches_used": {
@@ -182,44 +182,70 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.5,
+   "over_2_5": 69.9,
    "score_grid": [
     [
-     2.8,
-     3.5,
+     2.7,
+     3.4,
      2.2,
      0.9,
      0.3
     ],
     [
-     6.5,
-     8.1,
+     6.3,
+     8.0,
      5.1,
-     2.1,
+     2.2,
      0.7
     ],
     [
-     7.5,
-     9.5,
-     5.9,
+     7.4,
+     9.4,
+     6.0,
      2.5,
      0.8
     ],
     [
-     5.9,
+     5.8,
      7.3,
-     4.6,
-     1.9,
+     4.7,
+     2.0,
      0.6
     ],
     [
      3.4,
      4.3,
      2.7,
-     1.1,
+     1.2,
      0.4
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 3.0,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    },
+    "before": {
+     "away_win": 19.7,
+     "draw": 19.1,
+     "home_win": 61.2
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 50,
+     "goals_per_match": 3.83,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    }
+   },
+   "xg_coverage": {
+    "matches": 90,
+    "with_xg": 0
+   }
   },
   "opponent": {
    "events": null,
@@ -308,6 +334,7 @@
    },
    "name": "FC Porto",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -586,6 +613,21 @@
       "won": 0
      }
     }
+   },
+   "quality": {
+    "competition": "PPL",
+    "finishing": 3.4,
+    "goals_against": 0.42,
+    "goals_for": 2.42,
+    "goals_prevented": 4.3,
+    "matches": 12,
+    "on_target_against": 2.8,
+    "on_target_for": 6.6,
+    "save_pct": 84.8,
+    "shots_against": 10.2,
+    "shots_for": 16.2,
+    "xg_against": 0.78,
+    "xg_for": 2.14
    },
    "scorers": [
     {
@@ -1063,6 +1105,7 @@
    },
    "name": "Liverpool FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1371,6 +1414,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 8,
+     "top1_pct": 32,
+     "top3_pct": 61,
+     "top_scorer": "Alexander Isak"
+    },
+    "finishing": -3.4,
+    "goals_against": 0.92,
+    "goals_for": 1.62,
+    "goals_prevented": 3.2,
+    "matches": 13,
+    "on_target_against": 3.4,
+    "on_target_for": 5.2,
+    "save_pct": 72.7,
+    "shots_against": 12.5,
+    "shots_for": 18.2,
+    "xg_against": 1.17,
+    "xg_for": 1.88
+   },
    "scorers": [
     {
      "assists": null,
@@ -1483,5 +1548,5 @@
  "opponent": "FC Porto",
  "opponent_fd_id": 503,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

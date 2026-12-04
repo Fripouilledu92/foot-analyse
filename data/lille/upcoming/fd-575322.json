@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 4.5,
-    "draw": 2.7,
-    "home": -7.3
+    "away": 5.7,
+    "draw": 3.8,
+    "home": -9.6
    },
    "implied": {
     "away": 23.2,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 12.1,
    "model": {
-    "away": 27.7,
-    "draw": 24.5,
-    "home": 47.8
+    "away": 28.9,
+    "draw": 25.6,
+    "home": 45.5
    },
    "odds": {
     "away": 3.85,
@@ -112,14 +112,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.6,
-   "away_win": 27.7,
+   "away_clean_sheet": 19.4,
+   "away_win": 28.9,
    "base": {
-    "away_win": 27.3,
-    "draw": 24.4,
-    "home_win": 48.3
+    "away_win": 28.5,
+    "draw": 25.5,
+    "home_win": 46.0
    },
-   "both_score": 55.8,
+   "both_score": 57.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -128,13 +128,13 @@
     "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.9) : l'écart de forme brut de -2 devient -4 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 10
    },
-   "draw": 24.5,
+   "draw": 25.6,
    "expected_goals": {
-    "away": 1.18,
-    "home": 1.63
+    "away": 1.23,
+    "home": 1.64
    },
-   "home_clean_sheet": 30.7,
-   "home_win": 47.8,
+   "home_clean_sheet": 29.3,
+   "home_win": 45.5,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -154,12 +154,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 11.6
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 9.8
+     "probability": 11.5
     },
     {
      "away": 1,
@@ -168,13 +163,18 @@
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 8.0
+     "home": 1,
+     "probability": 9.3
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 7.1
+     "away": 0,
+     "home": 2,
+     "probability": 7.6
+    },
+    {
+     "away": 2,
+     "home": 1,
+     "probability": 7.0
     }
    ],
    "matches_used": {
@@ -182,44 +182,70 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 53.4,
+   "over_2_5": 54.6,
    "score_grid": [
     [
-     6.0,
-     7.1,
-     4.2,
-     1.7,
+     5.7,
+     7.0,
+     4.3,
+     1.8,
      0.5
     ],
     [
-     9.8,
-     11.6,
-     6.8,
-     2.7,
-     0.8
+     9.3,
+     11.5,
+     7.0,
+     2.9,
+     0.9
     ],
     [
-     8.0,
+     7.6,
      9.4,
-     5.6,
-     2.2,
-     0.6
+     5.8,
+     2.4,
+     0.7
     ],
     [
-     4.3,
+     4.2,
      5.1,
-     3.0,
-     1.2,
+     3.1,
+     1.3,
      0.4
     ],
     [
-     1.8,
+     1.7,
      2.1,
-     1.2,
+     1.3,
      0.5,
-     0.1
+     0.2
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 83,
+     "goals_per_match": 2.33,
+     "label": "Verrou",
+     "matches": 12,
+     "text": "peu de buts, des matchs qui se jouent à un détail"
+    },
+    "before": {
+     "away_win": 28.7,
+     "draw": 24.4,
+     "home_win": 47.0
+    },
+    "effect": "résultat plus incertain",
+    "home": {
+     "close_pct": 58,
+     "goals_per_match": 2.42,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 90,
+    "with_xg": 0
+   }
   },
   "opponent": {
    "events": null,
@@ -308,6 +334,7 @@
    },
    "name": "VfB Stuttgart",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -574,6 +601,21 @@
      "vs_top_half": null
     }
    },
+   "quality": {
+    "competition": "BL1",
+    "finishing": -4.6,
+    "goals_against": 1.55,
+    "goals_for": 1.55,
+    "goals_prevented": 6.2,
+    "matches": 11,
+    "on_target_against": 6.0,
+    "on_target_for": 5.5,
+    "save_pct": 74.2,
+    "shots_against": 19.5,
+    "shots_for": 16.4,
+    "xg_against": 2.11,
+    "xg_for": 1.96
+   },
    "scorers": [
     {
      "assists": null,
@@ -715,6 +757,7 @@
    },
    "name": "Lille OSC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1023,6 +1066,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "FL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 8,
+     "top1_pct": 28,
+     "top3_pct": 56,
+     "top_scorer": "Ayase Ueda"
+    },
+    "finishing": -0.3,
+    "goals_against": 0.83,
+    "goals_for": 1.25,
+    "goals_prevented": 6.7,
+    "matches": 12,
+    "on_target_against": 3.9,
+    "on_target_for": 4.8,
+    "save_pct": 78.7,
+    "shots_against": 14.2,
+    "shots_for": 11.5,
+    "xg_against": 1.4,
+    "xg_for": 1.27
+   },
    "scorers": [
     {
      "assists": 2,
@@ -1121,5 +1186,5 @@
  "opponent": "VfB Stuttgart",
  "opponent_fd_id": 10,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

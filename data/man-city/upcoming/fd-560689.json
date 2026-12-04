@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 47,
-    "team": 49
+    "team": 46
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.3,
-    "draw": -3.1,
-    "home": 4.4
+    "away": -0.4,
+    "draw": -2.3,
+    "home": 2.7
    },
    "implied": {
     "away": 19.0,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.0,
    "model": {
-    "away": 17.7,
-    "draw": 17.3,
-    "home": 65.0
+    "away": 18.6,
+    "draw": 18.1,
+    "home": 63.3
    },
    "odds": {
     "away": 4.5,
@@ -224,56 +224,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.2,
-   "away_win": 17.7,
+   "away_clean_sheet": 10.3,
+   "away_win": 18.6,
    "base": {
-    "away_win": 18.8,
-    "draw": 17.7,
-    "home_win": 63.5
+    "away_win": 19.5,
+    "draw": 18.4,
+    "home_win": 62.1
    },
-   "both_score": 68.6,
+   "both_score": 63.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 9,
-    "goal_shift_pct": 2.1,
+    "goal_shift_pct": 1.7,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": -1
    },
-   "draw": 17.3,
+   "draw": 18.1,
    "expected_goals": {
-    "away": 1.34,
-    "home": 2.64
+    "away": 1.22,
+    "home": 2.28
    },
-   "home_clean_sheet": 26.1,
-   "home_win": 65.0,
+   "home_clean_sheet": 29.5,
+   "home_win": 63.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.7
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.7
+     "probability": 9.6
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.6
+     "probability": 8.4
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 6.5
+     "probability": 7.8
     },
     {
-     "away": 2,
-     "home": 2,
-     "probability": 5.9
+     "away": 1,
+     "home": 3,
+     "probability": 7.3
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 6.9
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 75.9,
+   "over_2_5": 67.9,
    "score_grid": [
     [
-     1.9,
-     2.5,
-     1.7,
-     0.8,
+     3.0,
+     3.7,
+     2.3,
+     0.9,
      0.3
     ],
     [
-     4.9,
-     6.6,
-     4.5,
-     2.0,
+     6.9,
+     8.4,
+     5.1,
+     2.1,
+     0.6
+    ],
+    [
+     7.8,
+     9.6,
+     5.9,
+     2.4,
      0.7
     ],
     [
-     6.5,
-     8.7,
-     5.9,
-     2.6,
-     0.9
+     6.0,
+     7.3,
+     4.4,
+     1.8,
+     0.6
     ],
     [
-     5.7,
-     7.7,
-     5.2,
-     2.3,
-     0.8
-    ],
-    [
-     3.8,
-     5.1,
      3.4,
-     1.5,
-     0.5
+     4.1,
+     2.5,
+     1.0,
+     0.3
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 3.58,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    },
+    "before": {
+     "away_win": 19.5,
+     "draw": 19.5,
+     "home_win": 61.1
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 58,
+     "goals_per_match": 3.75,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 130,
+    "with_xg": 129
+   }
   },
   "opponent": {
    "events": [],
@@ -434,6 +460,7 @@
    },
    "name": "Chelsea FC",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -727,6 +754,28 @@
       "won": 2
      }
     }
+   },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 7,
+     "top1_pct": 23,
+     "top3_pct": 59,
+     "top_scorer": "João Pedro"
+    },
+    "finishing": 6.9,
+    "goals_against": 1.85,
+    "goals_for": 1.85,
+    "goals_prevented": -3.7,
+    "matches": 13,
+    "on_target_against": 5.3,
+    "on_target_for": 5.6,
+    "save_pct": 65.2,
+    "shots_against": 12.5,
+    "shots_for": 14.1,
+    "xg_against": 1.56,
+    "xg_for": 1.32
    },
    "scorers": [
     {
@@ -1089,6 +1138,7 @@
    },
    "name": "Manchester City FC",
    "profile": {
+    "european_trip": true,
     "form_score": {
      "components": [
       {
@@ -1239,8 +1289,8 @@
        "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
        "key": "freshness",
        "label": "Fraîcheur",
-       "raw": "3.9 jours depuis le match précédent connu",
-       "value": 50,
+       "raw": "3.9 jours de repos réels, comptés comme 2.4 : déplacement européen à l'extérieur juste avant",
+       "value": 30,
        "weight": 10
       },
       {
@@ -1255,7 +1305,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 50
+     "value": 48
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1397,6 +1447,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 7,
+     "top1_pct": 48,
+     "top3_pct": 79,
+     "top_scorer": "Erling Haaland"
+    },
+    "finishing": 1.6,
+    "goals_against": 1.23,
+    "goals_for": 2.0,
+    "goals_prevented": -0.3,
+    "matches": 13,
+    "on_target_against": 3.8,
+    "on_target_for": 5.0,
+    "save_pct": 67.3,
+    "shots_against": 10.2,
+    "shots_for": 14.7,
+    "xg_against": 1.2,
+    "xg_for": 1.88
+   },
    "scorers": [
     {
      "assists": null,
@@ -1496,5 +1568,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }

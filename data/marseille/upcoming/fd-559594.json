@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.2,
-    "draw": -0.4,
-    "home": -7.8
+    "away": 0.9,
+    "draw": -3.9,
+    "home": 3.0
    },
    "implied": {
     "away": 28.9,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 11.4,
    "model": {
-    "away": 37.1,
-    "draw": 24.9,
-    "home": 38.0
+    "away": 29.8,
+    "draw": 21.4,
+    "home": 48.8
    },
    "odds": {
     "away": 3.1,
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.5,
-   "away_win": 37.1,
+   "away_clean_sheet": 18.3,
+   "away_win": 29.8,
    "base": {
-    "away_win": 34.6,
-    "draw": 24.8,
-    "home_win": 40.6
+    "away_win": 27.0,
+    "draw": 20.9,
+    "home_win": 52.1
    },
-   "both_score": 58.1,
+   "both_score": 60.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,30 +240,25 @@
     "level_note": null,
     "motivation_gap": 8
    },
-   "draw": 24.9,
+   "draw": 21.4,
    "expected_goals": {
-    "away": 1.43,
-    "home": 1.45
+    "away": 1.33,
+    "home": 1.7
    },
-   "home_clean_sheet": 24.0,
-   "home_win": 38.0,
+   "home_clean_sheet": 26.5,
+   "home_win": 48.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.7
+     "probability": 10.9
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 8.3
+     "probability": 9.3
     },
     {
      "away": 0,
@@ -271,9 +266,14 @@
      "probability": 8.2
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 8.1
+     "away": 2,
+     "home": 1,
+     "probability": 7.3
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 7.0
     }
    ],
    "matches_used": {
@@ -281,44 +281,70 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.8,
+   "over_2_5": 58.3,
    "score_grid": [
     [
-     5.6,
-     8.1,
-     5.7,
-     2.7,
-     1.0
+     4.8,
+     6.4,
+     4.3,
+     1.9,
+     0.6
     ],
     [
      8.2,
-     11.7,
-     8.3,
+     10.9,
+     7.3,
+     3.2,
+     1.1
+    ],
+    [
+     7.0,
+     9.3,
+     6.2,
+     2.7,
+     0.9
+    ],
+    [
      4.0,
-     1.4
-    ],
-    [
-     5.9,
-     8.4,
-     6.0,
-     2.9,
-     1.0
-    ],
-    [
-     2.9,
-     4.1,
-     2.9,
-     1.4,
+     5.3,
+     3.5,
+     1.5,
      0.5
     ],
     [
-     1.0,
+     1.7,
+     2.2,
      1.5,
-     1.1,
-     0.5,
+     0.7,
      0.2
     ]
-   ]
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 3.58,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
+    },
+    "before": {
+     "away_win": 30.1,
+     "draw": 23.7,
+     "home_win": 46.2
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 42,
+     "goals_per_match": 2.42,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    }
+   },
+   "xg_coverage": {
+    "matches": 108,
+    "with_xg": 108
+   }
   },
   "opponent": {
    "events": null,
@@ -434,6 +460,7 @@
    },
    "name": "Olympique Lyonnais",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -727,6 +754,28 @@
       "won": 2
      }
     }
+   },
+   "quality": {
+    "competition": "FL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 7,
+     "top1_pct": 33,
+     "top3_pct": 67,
+     "top_scorer": "Ernest Nuamah"
+    },
+    "finishing": 0.0,
+    "goals_against": 1.0,
+    "goals_for": 1.42,
+    "goals_prevented": 3.3,
+    "matches": 12,
+    "on_target_against": 4.8,
+    "on_target_for": 4.5,
+    "save_pct": 79.3,
+    "shots_against": 12.5,
+    "shots_for": 12.6,
+    "xg_against": 1.28,
+    "xg_for": 1.41
    },
    "scorers": [
     {
@@ -1138,6 +1187,7 @@
    },
    "name": "Olympique de Marseille",
    "profile": {
+    "european_trip": false,
     "form_score": {
      "components": [
       {
@@ -1432,6 +1482,28 @@
      }
     }
    },
+   "quality": {
+    "competition": "FL1",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 41,
+     "top3_pct": 73,
+     "top_scorer": "Amine Gouiri"
+    },
+    "finishing": 5.1,
+    "goals_against": 1.42,
+    "goals_for": 2.17,
+    "goals_prevented": 10.2,
+    "matches": 12,
+    "on_target_against": 5.8,
+    "on_target_for": 4.8,
+    "save_pct": 75.7,
+    "shots_against": 16.3,
+    "shots_for": 13.0,
+    "xg_against": 2.27,
+    "xg_for": 1.74
+   },
    "scorers": [
     {
      "assists": 4,
@@ -1527,5 +1599,5 @@
  "opponent": "Olympique Lyonnais",
  "opponent_fd_id": 523,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:19:05Z"
+ "updated_at": "2026-12-04T01:56:34Z"
 }
