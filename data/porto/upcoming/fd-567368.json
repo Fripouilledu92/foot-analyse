@@ -1,7 +1,31 @@
 {
  "competition": "Primeira Liga",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 9,
@@ -144,7 +168,6 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -156,10 +179,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 61,
-    "team": 84
+    "opponent": 65,
+    "team": 86
    },
    "motivation": {
     "confidence": "faible",
@@ -179,6 +203,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": -8.7,
+    "draw": 5.4,
+    "home": 3.3
+   },
+   "implied": {
+    "away": 64.3,
+    "draw": 21.2,
+    "home": 14.5
+   },
+   "margin_pct": 15.1,
+   "model": {
+    "away": 55.6,
+    "draw": 26.6,
+    "home": 17.8
+   },
+   "odds": {
+    "away": 1.35,
+    "draw": 4.1,
+    "home": 6
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 1.35,
+     "draw": 4.1,
+     "home": 6
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "FC Porto",
    "competition": "Primeira Liga",
@@ -189,8 +248,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 49.9,
-   "away_win": 55.8,
+   "away_clean_sheet": 49.8,
+   "away_win": 55.6,
    "base": {
     "away_win": 52.5,
     "draw": 27.6,
@@ -200,18 +259,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 23,
-    "goal_shift_pct": 5.8,
+    "form_gap": 21,
+    "goal_shift_pct": 5.4,
     "level_note": null,
     "motivation_gap": 7
    },
    "draw": 26.6,
    "expected_goals": {
-    "away": 1.47,
-    "home": 0.69
+    "away": 1.46,
+    "home": 0.7
    },
-   "home_clean_sheet": 23.0,
-   "home_win": 17.6,
+   "home_clean_sheet": 23.1,
+   "home_win": 17.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -223,12 +282,12 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 12.4
+     "probability": 12.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.7
+     "probability": 11.8
     },
     {
      "away": 0,
@@ -246,21 +305,21 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 36.8,
+   "over_2_5": 36.7,
    "score_grid": [
     [
      11.5,
      16.9,
-     12.4,
-     6.1,
+     12.3,
+     6.0,
      2.2
     ],
     [
      8.0,
-     11.7,
+     11.8,
      8.6,
      4.2,
-     1.6
+     1.5
     ],
     [
      2.8,
@@ -270,8 +329,8 @@
      0.5
     ],
     [
-     0.6,
-     0.9,
+     0.7,
+     1.0,
      0.7,
      0.3,
      0.1
@@ -485,8 +544,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -507,9 +566,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 61
+     "value": 65
     },
     "motivation": {
      "components": [
@@ -1051,8 +1110,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -1073,9 +1132,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 84
+     "value": 86
     },
     "motivation": {
      "components": [
@@ -1386,5 +1445,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T23:45:21Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }

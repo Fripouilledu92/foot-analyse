@@ -1,7 +1,31 @@
 {
  "competition": "Primeira Liga",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 8,
@@ -144,7 +168,6 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · rebond après une défaite",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -156,10 +179,11 @@
      "Mental · réaction quand l'équipe est menée",
      "Mental · solidité quand l'équipe mène",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 55,
-    "team": 87
+    "opponent": 59,
+    "team": 88
    },
    "motivation": {
     "confidence": "faible",
@@ -179,6 +203,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": 4.3,
+    "draw": -2.0,
+    "home": -2.3
+   },
+   "implied": {
+    "away": 78.0,
+    "draw": 13.3,
+    "home": 8.7
+   },
+   "margin_pct": 15.5,
+   "model": {
+    "away": 82.3,
+    "draw": 11.3,
+    "home": 6.4
+   },
+   "odds": {
+    "away": 1.11,
+    "draw": 6.5,
+    "home": 10
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 1.11,
+     "draw": 6.5,
+     "home": 10
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "Sport Lisboa e Benfica",
    "competition": "Primeira Liga",
@@ -189,36 +248,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 45.7,
-   "away_win": 82.6,
+   "away_clean_sheet": 45.5,
+   "away_win": 82.3,
    "base": {
     "away_win": 79.1,
     "draw": 12.9,
     "home_win": 8.0
    },
-   "both_score": 51.8,
+   "both_score": 52.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 32,
-    "goal_shift_pct": 7.1,
+    "form_gap": 29,
+    "goal_shift_pct": 6.4,
     "level_note": null,
     "motivation_gap": 3
    },
-   "draw": 11.1,
+   "draw": 11.3,
    "expected_goals": {
-    "away": 3.1,
-    "home": 0.78
+    "away": 3.08,
+    "home": 0.79
    },
-   "home_clean_sheet": 4.5,
-   "home_win": 6.3,
+   "home_clean_sheet": 4.6,
+   "home_win": 6.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 3,
      "home": 0,
-     "probability": 10.3
+     "probability": 10.2
     },
     {
      "away": 2,
@@ -228,7 +287,7 @@
     {
      "away": 3,
      "home": 1,
-     "probability": 8.0
+     "probability": 8.1
     },
     {
      "away": 4,
@@ -238,7 +297,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 7.8
+     "probability": 7.9
     }
    ],
    "matches_used": {
@@ -246,24 +305,24 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.2,
+   "over_2_5": 74.0,
    "score_grid": [
     [
      2.1,
-     6.4,
+     6.5,
      10.0,
-     10.3,
+     10.2,
      7.9
     ],
     [
-     1.6,
-     5.0,
-     7.8,
-     8.0,
+     1.7,
+     5.1,
+     7.9,
+     8.1,
      6.2
     ],
     [
-     0.6,
+     0.7,
      2.0,
      3.1,
      3.2,
@@ -485,8 +544,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -507,9 +566,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 53
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -1233,8 +1292,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -1255,9 +1314,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 87
+     "value": 88
     },
     "motivation": {
      "components": [
@@ -1533,5 +1592,5 @@
  "opponent": "CD Nacional",
  "opponent_fd_id": 5529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:03:55Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }

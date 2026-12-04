@@ -1,7 +1,153 @@
 {
  "competition": "Serie A",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 4,
+    "availability": 80,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "P. Ciurria",
+      "reason": "Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "M. Folorunsho",
+      "reason": "Calf Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Y. Maye",
+      "reason": "Muscle Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "C. Ngonge",
+      "reason": "Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 2,
+    "availability": 77,
+    "doubtful": 2,
+    "factor": 0.971,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "M. Kean",
+      "reason": "Leg Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "J. Rodriguez",
+      "reason": "Muscle Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 3,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 5,
+      "key": true,
+      "missed": 0,
+      "player": "M. Baturina",
+      "reason": "Injury",
+      "seen": null,
+      "status": "incertain",
+      "weight": "moyen",
+      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "L. Milla",
+      "reason": "Injury",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 1.0
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 9,
@@ -143,7 +289,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -156,9 +301,10 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 31,
+    "opponent": 35,
     "team": 76
    },
    "motivation": {
@@ -179,6 +325,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": 0.2,
+    "draw": -0.9,
+    "home": 0.7
+   },
+   "implied": {
+    "away": 65.8,
+    "draw": 19.9,
+    "home": 14.3
+   },
+   "margin_pct": 11.8,
+   "model": {
+    "away": 66.0,
+    "draw": 19.0,
+    "home": 15.0
+   },
+   "odds": {
+    "away": 1.36,
+    "draw": 4.5,
+    "home": 6.25
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 1.36,
+     "draw": 4.5,
+     "home": 6.25
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "Como 1907",
    "competition": "Serie A",
@@ -188,30 +369,40 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 60.5,
+     "draw": 20.7,
+     "home_win": 18.7
+    },
+    "factor_away": 0.971,
+    "factor_home": 1.0,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 38.6,
-   "away_win": 67.8,
+   "away_clean_sheet": 38.3,
+   "away_win": 66.0,
    "base": {
     "away_win": 60.5,
     "draw": 20.7,
     "home_win": 18.7
    },
-   "both_score": 55.3,
-   "confidence": "moyen",
+   "both_score": 55.1,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 45,
-    "goal_shift_pct": 11.6,
+    "form_gap": 41,
+    "goal_shift_pct": 10.7,
     "level_note": null,
     "motivation_gap": 13
    },
-   "draw": 18.2,
+   "draw": 19.0,
    "expected_goals": {
-    "away": 2.31,
-    "home": 0.95
+    "away": 2.23,
+    "home": 0.96
    },
-   "home_clean_sheet": 9.9,
-   "home_win": 14.0,
+   "home_clean_sheet": 10.8,
+   "home_win": 15.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -223,22 +414,22 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 9.7
+     "probability": 9.8
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.8
+     "probability": 9.2
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.4
+     "probability": 8.8
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 7.9
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -246,42 +437,42 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.3,
+   "over_2_5": 61.7,
    "score_grid": [
     [
-     3.8,
-     8.8,
+     4.1,
+     9.2,
      10.2,
-     7.9,
-     4.5
+     7.6,
+     4.2
     ],
     [
-     3.6,
-     8.4,
-     9.7,
-     7.5,
-     4.3
-    ],
-    [
-     1.7,
      4.0,
-     4.6,
-     3.6,
-     2.1
+     8.8,
+     9.8,
+     7.3,
+     4.1
+    ],
+    [
+     1.9,
+     4.2,
+     4.7,
+     3.5,
+     1.9
     ],
     [
      0.6,
-     1.3,
+     1.4,
      1.5,
      1.1,
-     0.7
+     0.6
     ],
     [
      0.1,
      0.3,
      0.4,
      0.3,
-     0.2
+     0.1
     ]
    ]
   },
@@ -727,8 +918,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 80,
        "weight": 7
       },
       {
@@ -749,9 +940,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 31
+     "value": 35
     },
     "motivation": {
      "components": [
@@ -1004,7 +1195,7 @@
      "impact": "moyen",
      "nb_sources": 25,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Joshua Zirkzee",
       "Moise Kean",
       "Nico Paz"
@@ -1021,7 +1212,7 @@
      "impact": "moyen",
      "nb_sources": 42,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Fabio Pecchia",
       "Nico Paz"
      ],
@@ -1038,7 +1229,7 @@
      "nb_sources": 57,
      "personnes": [
       "Berti",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Fellipe Jack",
       "Pecchia",
       "Sanchez"
@@ -1058,7 +1249,7 @@
       "Addai",
       "Ali Jassim",
       "Assane Diao",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Liberali",
       "Moise Kean"
      ],
@@ -1089,7 +1280,7 @@
      "impact": "moyen",
      "nb_sources": 32,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Mattia Liberali"
      ],
@@ -1121,7 +1312,7 @@
      "personnes": [
       "Baturina",
       "Broggian",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Milla",
       "Pecchia",
@@ -1143,7 +1334,7 @@
       "Baturina",
       "Broggian",
       "Cerri",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Fellipe Jack",
       "Liberali",
@@ -1164,7 +1355,7 @@
      "nb_sources": 3,
      "personnes": [
       "Carlalberto Ludi",
-      "Cesc Fabregas"
+      "Cesc Fàbregas"
      ],
      "resume": "Le directeur sportif Ludi déclare que Fàbregas veut rester, que le club est prêt pour le mercato sans limites et trouve Esposito et Camello très bons.",
      "ton": "positif"
@@ -1196,7 +1387,7 @@
      "personnes": [
       "Camello",
       "Carlalberto Ludi",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Esposito",
       "Nico Paz"
      ],
@@ -1228,7 +1419,7 @@
      "impact": "moyen",
      "nb_sources": 27,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Douvikas",
       "Nico Paz"
      ],
@@ -1502,8 +1693,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 2 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 77,
        "weight": 7
       },
       {
@@ -1524,7 +1715,7 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
      "value": 71
     },
@@ -1853,5 +2044,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T23:45:21Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }

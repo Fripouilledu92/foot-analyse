@@ -1,7 +1,108 @@
 {
  "competition": "Championship",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 1,
+    "availability": 92,
+    "doubtful": 1,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "F. Downes",
+      "reason": "Yellow Cards",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "J. Kayi Sanda",
+      "reason": "Injury",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 2,
+    "availability": 91,
+    "doubtful": 1,
+    "factor": 0.994,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 9.7,
+    "list": [
+     {
+      "assists": 1,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 3,
+      "key": false,
+      "missed": 16,
+      "player": "R. Jimenez",
+      "reason": "Knee Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "déjà absent d'environ 16 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "G. Konan",
+      "reason": "Knee Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "J. Bellegarde",
+      "reason": "Injury",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 0.952
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 14,
@@ -143,7 +244,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -156,10 +256,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 57,
-    "team": 68
+    "opponent": 60,
+    "team": 70
    },
    "motivation": {
     "confidence": "faible",
@@ -179,6 +280,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": 9.6,
+    "draw": 1.9,
+    "home": -11.5
+   },
+   "implied": {
+    "away": 25.0,
+    "draw": 24.7,
+    "home": 50.3
+   },
+   "margin_pct": 14.2,
+   "model": {
+    "away": 34.6,
+    "draw": 26.6,
+    "home": 38.8
+   },
+   "odds": {
+    "away": 3.5,
+    "draw": 3.55,
+    "home": 1.74
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 3.5,
+     "draw": 3.55,
+     "home": 1.74
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "Southampton FC",
    "competition": "Championship",
@@ -188,30 +324,40 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 34.8,
+     "draw": 26.5,
+     "home_win": 38.7
+    },
+    "factor_away": 1.0,
+    "factor_home": 0.994,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 26.3,
-   "away_win": 34.3,
+   "away_clean_sheet": 26.6,
+   "away_win": 34.6,
    "base": {
     "away_win": 34.8,
     "draw": 26.5,
     "home_win": 38.7
    },
-   "both_score": 52.3,
-   "confidence": "moyen",
+   "both_score": 52.1,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 11,
-    "goal_shift_pct": 0.7,
+    "form_gap": 10,
+    "goal_shift_pct": 0.5,
     "level_note": null,
     "motivation_gap": -10
    },
-   "draw": 26.5,
+   "draw": 26.6,
    "expected_goals": {
-    "away": 1.23,
-    "home": 1.34
+    "away": 1.24,
+    "home": 1.33
    },
-   "home_clean_sheet": 29.1,
-   "home_win": 39.1,
+   "home_clean_sheet": 29.0,
+   "home_win": 38.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -228,7 +374,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.4
+     "probability": 9.5
     },
     {
      "away": 1,
@@ -246,14 +392,14 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.4,
+   "over_2_5": 47.2,
    "score_grid": [
     [
      7.7,
-     9.4,
-     5.8,
+     9.5,
+     5.9,
      2.4,
-     0.7
+     0.8
     ],
     [
      10.2,
@@ -271,14 +417,14 @@
     ],
     [
      3.0,
-     3.8,
+     3.7,
      2.3,
-     1.0,
+     0.9,
      0.3
     ],
     [
      1.0,
-     1.3,
+     1.2,
      0.8,
      0.3,
      0.1
@@ -619,8 +765,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 92,
        "weight": 7
       },
       {
@@ -641,9 +787,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 57
+     "value": 60
     },
     "motivation": {
      "components": [
@@ -1218,8 +1364,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 1 incertain(s) annoncés ; 9.7 % des buts de l'équipe manquants",
+       "value": 91,
        "weight": 7
       },
       {
@@ -1240,9 +1386,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 68
+     "value": 70
     },
     "motivation": {
      "components": [
@@ -1527,5 +1673,5 @@
  "opponent": "Southampton FC",
  "opponent_fd_id": 340,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:03:55Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }

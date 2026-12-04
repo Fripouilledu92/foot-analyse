@@ -1,8 +1,81 @@
 {
  "competition": "Ligue 1",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 2,
+    "availability": 85,
+    "doubtful": 0,
+    "factor": 0.961,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 17.6,
+    "list": [
+     {
+      "assists": 2,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 3,
+      "key": true,
+      "missed": 7,
+      "player": "A. Bourabaa",
+      "reason": "Ankle Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "moyen",
+      "why": "déjà absent d'environ 7 des 12 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "D. Sidibe",
+      "reason": "Foot Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 0.912
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "A. Bourabaa (3 buts, 2 passes décisives) est annoncé absent : Ankle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Le Mans FC",
+    "time": "2026-12-04T00:35:22Z",
+    "title": "A. Bourabaa forfait"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -144,7 +217,6 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -156,10 +228,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 50,
-    "team": 64
+    "opponent": 53,
+    "team": 67
    },
    "motivation": {
     "confidence": "faible",
@@ -179,6 +252,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": -1.5,
+    "draw": -0.5,
+    "home": 2.0
+   },
+   "implied": {
+    "away": 15.1,
+    "draw": 19.3,
+    "home": 65.6
+   },
+   "margin_pct": 10.4,
+   "model": {
+    "away": 13.6,
+    "draw": 18.8,
+    "home": 67.6
+   },
+   "odds": {
+    "away": 6,
+    "draw": 4.7,
+    "home": 1.38
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 6,
+     "draw": 4.7,
+     "home": 1.38
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "Le Mans FC",
    "competition": "Ligue 1",
@@ -188,16 +296,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 16.0,
+     "draw": 20.0,
+     "home_win": 64.0
+    },
+    "factor_away": 0.961,
+    "factor_home": 1.0,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
    "away_clean_sheet": 11.0,
-   "away_win": 14.2,
+   "away_win": 13.6,
    "base": {
     "away_win": 16.0,
     "draw": 20.0,
     "home_win": 64.0
    },
-   "both_score": 53.2,
-   "confidence": "moyen",
+   "both_score": 51.9,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 14,
@@ -205,29 +323,29 @@
     "level_note": null,
     "motivation_gap": 11
    },
-   "draw": 18.9,
+   "draw": 18.8,
    "expected_goals": {
-    "away": 0.91,
+    "away": 0.87,
     "home": 2.21
    },
-   "home_clean_sheet": 40.3,
-   "home_win": 66.8,
+   "home_clean_sheet": 41.7,
+   "home_win": 67.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.8
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.8
+     "probability": 11.2
     },
     {
      "away": 0,
      "home": 1,
+     "probability": 10.1
+    },
+    {
+     "away": 1,
+     "home": 2,
      "probability": 9.8
     },
     {
@@ -238,7 +356,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 7.9
+     "probability": 8.2
     }
    ],
    "matches_used": {
@@ -246,40 +364,40 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.2,
+   "over_2_5": 59.4,
    "score_grid": [
     [
-     4.4,
+     4.6,
      4.0,
      1.8,
-     0.6,
+     0.5,
      0.1
     ],
     [
-     9.8,
+     10.1,
      8.9,
-     4.1,
+     3.9,
+     1.1,
+     0.2
+    ],
+    [
+     11.2,
+     9.8,
+     4.3,
      1.2,
      0.3
     ],
     [
-     10.8,
-     9.8,
-     4.5,
-     1.4,
-     0.3
-    ],
-    [
-     7.9,
+     8.2,
      7.2,
-     3.3,
-     1.0,
+     3.1,
+     0.9,
      0.2
     ],
     [
-     4.4,
+     4.5,
      4.0,
-     1.8,
+     1.7,
      0.5,
      0.1
     ]
@@ -580,8 +698,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 17.6 % des buts de l'équipe manquants",
+       "value": 85,
        "weight": 7
       },
       {
@@ -602,9 +720,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 53
+     "value": 56
     },
     "motivation": {
      "components": [
@@ -1255,8 +1373,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -1277,9 +1395,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 64
+     "value": 67
     },
     "motivation": {
      "components": [
@@ -1557,5 +1675,5 @@
  "opponent": "Le Mans FC",
  "opponent_fd_id": 535,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:03:55Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }

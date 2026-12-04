@@ -357,3 +357,16 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .live .pill { background: rgba(255, 255, 255, 0.22); color: #fff; } .live .pill.frozen { background: #fff; color: var(--red); }
 .live .alert.unsure h2 { opacity: 0.86; }
 @media (prefers-reduced-motion: reduce) { .live .flash i { animation: none; } }
+
+/* Cotes du bookmaker : trois colonnes alignées sur domicile, nul, extérieur. */
+.market { margin-top: 16px; padding-top: 14px; border-top: 0.5px solid var(--hair); }
+.mk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 12px 0 10px; }
+.mk > div { background: var(--card2); border-radius: 14px; padding: 12px 10px; text-align: center; min-width: 0; }
+.mk .n { display: block; font-size: 0.74rem; font-weight: 600; color: var(--text2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk b { display: block; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin: 2px 0; }
+.mk .s { display: block; font-size: 0.72rem; color: var(--text2); font-variant-numeric: tabular-nums; }
+.mk .dl { display: block; font-size: 0.7rem; }
+.mk .g { display: inline-block; margin-top: 6px; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--hair); color: var(--text2); font-variant-numeric: tabular-nums; }
+.mk .g.plus { background: color-mix(in srgb, var(--green) 16%, transparent); color: color-mix(in srgb, var(--green) 70%, var(--text)); }
+.mk .g.moins { background: color-mix(in srgb, var(--orange) 18%, transparent); color: color-mix(in srgb, var(--orange) 70%, var(--text)); }
+.fx .cote { display: block; color: var(--text2); font-size: 0.72rem; }

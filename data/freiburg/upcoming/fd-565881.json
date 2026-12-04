@@ -1,8 +1,172 @@
 {
  "competition": "Bundesliga",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-04T00:35:22Z",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 7,
+    "availability": 61,
+    "doubtful": 0,
+    "factor": 0.972,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 6.2,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 1,
+      "key": false,
+      "missed": 1,
+      "player": "O. Kabak",
+      "reason": "Red Card",
+      "seen": null,
+      "status": "absent",
+      "weight": "faible",
+      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "W. Burger",
+      "reason": "Rib Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "N. De Cat",
+      "reason": "Knee Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "V. Gendrey",
+      "reason": "Ankle Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "A. Hajdari",
+      "reason": "Foot Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "R. Hranac",
+      "reason": "Knee Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "M. Rots",
+      "reason": "Red Card",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "aucun but, aucune occasion créée connue et aucun match sans lui observé : aucun effet chiffré"
+     }
+    ],
+    "raw_factor": 0.969
+   },
+   "source": "api-football.com (liste officielle des absents)",
+   "team": {
+    "absent": 1,
+    "availability": 78,
+    "doubtful": 0,
+    "factor": 0.957,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 8.7,
+    "list": [
+     {
+      "assists": 5,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 2,
+      "key": true,
+      "missed": 0,
+      "player": "D. Scherhant",
+      "reason": "Toe Injury",
+      "seen": null,
+      "status": "absent",
+      "weight": "moyen",
+      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+     }
+    ],
+    "raw_factor": 0.957
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "D. Scherhant (2 buts, 5 passes décisives) est annoncé absent : Toe Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "SC Freiburg",
+    "time": "2026-12-04T00:35:22Z",
+    "title": "D. Scherhant forfait"
+   }
+  ],
   "common_opponents": {
    "count": 7,
    "matches": [
@@ -127,7 +291,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -140,10 +303,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 40,
-    "team": 64
+    "opponent": 42,
+    "team": 66
    },
    "motivation": {
     "confidence": "faible",
@@ -163,6 +327,41 @@
   },
   "head_to_head": [],
   "lineup": null,
+  "market": {
+   "bookmaker": "Winamax",
+   "gap": {
+    "away": -17.6,
+    "draw": -9.9,
+    "home": 27.5
+   },
+   "implied": {
+    "away": 26.0,
+    "draw": 23.6,
+    "home": 50.4
+   },
+   "margin_pct": 11.5,
+   "model": {
+    "away": 8.4,
+    "draw": 13.7,
+    "home": 77.9
+   },
+   "odds": {
+    "away": 3.45,
+    "draw": 3.8,
+    "home": 1.78
+   },
+   "open": {
+    "at": "2026-12-04T00:40:22Z",
+    "odds": {
+     "away": 3.45,
+     "draw": 3.8,
+     "home": 1.78
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-04T00:40:22Z",
+   "stale": null
+  },
   "match": {
    "away_team": "TSG 1899 Hoffenheim",
    "competition": "Bundesliga",
@@ -172,16 +371,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 10.2,
+     "draw": 14.9,
+     "home_win": 74.9
+    },
+    "factor_away": 0.972,
+    "factor_home": 0.957,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 5.7,
-   "away_win": 8.0,
+   "away_clean_sheet": 6.4,
+   "away_win": 8.4,
    "base": {
     "away_win": 10.2,
     "draw": 14.9,
     "home_win": 74.9
    },
-   "both_score": 53.3,
-   "confidence": "moyen",
+   "both_score": 51.9,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 24,
@@ -189,40 +398,40 @@
     "level_note": null,
     "motivation_gap": 18
    },
-   "draw": 13.0,
+   "draw": 13.7,
    "expected_goals": {
-    "away": 0.83,
-    "home": 2.88
+    "away": 0.81,
+    "home": 2.75
    },
-   "home_clean_sheet": 43.5,
-   "home_win": 79.1,
+   "home_clean_sheet": 44.5,
+   "home_win": 77.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.2
+     "probability": 10.8
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 9.7
+     "probability": 9.9
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.5
+     "probability": 8.7
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.1
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -230,41 +439,41 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 71.5,
+   "over_2_5": 69.0,
    "score_grid": [
     [
-     2.5,
-     2.0,
+     2.8,
+     2.3,
      0.9,
-     0.2,
-     0.0
+     0.3,
+     0.1
     ],
     [
-     7.1,
-     5.9,
-     2.5,
+     7.8,
+     6.3,
+     2.6,
      0.7,
      0.1
     ],
     [
-     10.2,
-     8.5,
+     10.8,
+     8.7,
      3.5,
      1.0,
      0.2
     ],
     [
-     9.7,
-     8.1,
-     3.4,
+     9.9,
+     8.0,
+     3.2,
      0.9,
      0.2
     ],
     [
-     7.0,
-     5.8,
-     2.4,
-     0.7,
+     6.8,
+     5.5,
+     2.2,
+     0.6,
      0.1
     ]
    ]
@@ -469,8 +678,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "7 absent(s) et 0 incertain(s) annoncés ; 6.2 % des buts de l'équipe manquants",
+       "value": 61,
        "weight": 7
       },
       {
@@ -491,9 +700,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 40
+     "value": 42
     },
     "motivation": {
      "components": [
@@ -1066,8 +1275,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 8.7 % des buts de l'équipe manquants",
+       "value": 78,
        "weight": 7
       },
       {
@@ -1088,9 +1297,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 62
+     "value": 63
     },
     "motivation": {
      "components": [
@@ -1345,5 +1554,5 @@
  "opponent": "TSG 1899 Hoffenheim",
  "opponent_fd_id": 2,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-03T23:45:21Z"
+ "updated_at": "2026-12-04T00:40:23Z"
 }
