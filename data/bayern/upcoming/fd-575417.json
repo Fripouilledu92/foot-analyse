@@ -20,6 +20,24 @@
     "team": "FC Bayern München",
     "time": "2026-12-04T05:55:00Z",
     "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Manuel Neuer souffre d'une déchirure partielle du tendon au pied et sera absent pour le moment avec le Bayern.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-neuer-pied",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnBtMnZzMFQ2ZUFxS09iOUVubHByTU1mX2IxU2pKamFiUzhTejZUQ3NHNk93VFZCVkVGWENUaHVQZ0dDQmxMY0Y0VkR1S1AxcHhoUDRnM1ZaR1hqdXRGdkFOamhNX3NPaGdlenpFb0ZOM3FaYktkOVp0NEZTZjF6Ul9UU053X1B5TnJxQ1NBQW1uRVhycEtzWXQ5MUtGQWZvMHFHdUpXbk51WTN3dW5r?oc=5",
+      "media": "sportschau.de",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-04T14:31:04Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -125,8 +143,8 @@
      "home": 1.14
     }
    },
-   "seen_at": "2026-12-04T15:28:09Z",
-   "stale": true
+   "seen_at": "2026-12-04T16:23:54Z",
+   "stale": null
   },
   "match": {
    "away_team": "SK Slavia Praha",
@@ -647,15 +665,29 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-neuer-pied",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Neuer"
+     ],
+     "resume": "Manuel Neuer souffre d'une déchirure partielle du tendon au pied et sera absent pour le moment avec le Bayern.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "choix-luis-diaz-bayern",
      "confirme": true,
      "date": "2026-12-04",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 9,
      "personnes": [
-      "Luis Díaz"
+      "Luis Diaz"
      ],
      "resume": "Luis Diaz explique pourquoi il a rejoint le Bayern Munich.",
      "ton": "positif"
@@ -683,7 +715,7 @@
      "date": "2026-12-04",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 5,
+     "nb_sources": 6,
      "personnes": [
       "Harry Kane"
      ],
@@ -691,31 +723,16 @@
      "ton": "neutre"
     },
     {
-     "categorie": "contrat_transfert",
-     "cle": "mouvements-mercato-bayern",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 7,
-     "personnes": [
-      "Dayot Upamecano",
-      "Nicolò Tresoldi",
-      "Robert Lewandowski"
-     ],
-     "resume": "Liverpool, le Real Madrid et Barcelone convoitent Dayot Upamecano, joueur star du Bayern Munich.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "vie_du_groupe",
      "cle": "colere-bayern-kimmich",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 8,
      "personnes": [
-      "Joshua Kimmich"
+      "Joshua Kimmich",
+      "Vincent Kompany"
      ],
      "resume": "Les dirigeants du Bayern Munich seraient agacés par Joshua Kimmich.",
      "ton": "negatif"
@@ -733,6 +750,20 @@
      ],
      "resume": "Jamal Musiala est atteint d'un trouble neurologique et des interrogations existent sur sa capacité à retrouver son meilleur niveau.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "point-medical-avant-match-paderborn",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Vincent Kompany"
+     ],
+     "resume": "Vincent Kompany livre un point médical important et met en garde son équipe avant d'affronter Paderborn en affirmant que chaque match est désormais une finale.",
+     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -980,9 +1011,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 0 positive(s), 0 négative(s)",
+       "value": 50,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1010,9 +1041,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 85,
      "kind": "estimation",
-     "value": 85
+     "value": 81
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1302,5 +1333,5 @@
  "opponent": "SK Slavia Praha",
  "opponent_fd_id": 930,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T16:15:00Z"
+ "updated_at": "2026-12-04T16:24:19Z"
 }
