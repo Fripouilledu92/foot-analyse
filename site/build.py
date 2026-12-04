@@ -118,7 +118,7 @@ def main():
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
                 "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
-                "prev": prev_day(t), "depth": depth(t, facts),
+                "prev": prev_day(t), "depth": depth(t, facts), "style": (facts.get("style") or {}).get("label"),
                 "colors": (read(DATA / t["slug"] / "squad.json") or {}).get("colors"),
                 "short": (read(DATA / t["slug"] / "squad.json") or {}).get("short"),
                 "breaking": len(facts.get("breaking") or []) + len(((nxt_file(t) or {}).get("facts") or {}).get("breaking") or [])}
@@ -189,7 +189,7 @@ def main():
 
     dump(DIST / "data" / "index.json", {
         "past": past[:20], "record": record,
-        "next": upcoming15, "db": teamdb_summary(),
+        "next": upcoming15, "db": teamdb_summary(), "backtest": read(DATA / "_state" / "backtest.json"),
         "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
         "meta": read(DATA / "meta.json", {})})

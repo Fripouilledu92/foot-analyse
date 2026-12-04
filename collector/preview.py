@@ -19,6 +19,8 @@ from datetime import timedelta
 
 import analyze
 import collect as c
+import goalmodel
+import matchstats
 import ratings
 import fallback
 import lineups
@@ -161,28 +163,87 @@ def level_of(team_id, comps):
     return d[1] if d else OTHER_LEVEL
 
 
-def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
-    """Probabilités à 90 minutes d'après les buts marqués et encaissés dans la compétition."""
-    comp = comps.get(code)
-    done = [m for m in (comp["matches"] if comp else []) if m["status"] == "FINISHED" and m["home_goals"] is not None]
-    if len(done) < 20:
-        return {"available": False, "reason": "trop peu de matchs joués dans cette compétition pour estimer"}
-    avg_home = sum(m["home_goals"] for m in done) / len(done)
-    avg_away = sum(m["away_goals"] for m in done) / len(done)
-    avg = (avg_home + avg_away) / 2
+def quality(team_id, scorers=None):
+    """Qualité des occasions, efficacité devant le but, gardien et défense, dépendance aux buteurs.
 
-    def strengths(tid):
-        gf = ga = n = 0
-        for m in done:
-            if m["home_id"] == tid:
-                gf, ga, n = gf + m["home_goals"], ga + m["away_goals"], n + 1
-            elif m["away_id"] == tid:
-                gf, ga, n = gf + m["away_goals"], ga + m["home_goals"], n + 1
-        return (gf + SHRINK * avg) / (n + SHRINK) / avg, (ga + SHRINK * avg) / (n + SHRINK) / avg, n
-    att_h, def_h, n_h = strengths(home_id)
-    att_a, def_a, n_a = strengths(away_id)
-    if not n_h or not n_a:
+    Buts attendus (xG) : somme de la qualité des occasions. Marquer plus que ses xG = réussite (ou chance) devant le but ;
+    encaisser moins que les xG subis = gardien et défense qui sauvent des buts. Calculé sur le championnat national."""
+    d = domestic(team_id)
+    if not d:
+        return None
+    code = d[0]
+    stats = matchstats.load(code)
+    rows = []
+    for m in _EVERY[code]["matches"]:
+        x = stats.get(str(m.get("id")))
+        if not x or x["xg"][0] is None or team_id not in (m["home_id"], m["away_id"]) or m["home_goals"] is None:
+            continue
+        h = m["home_id"] == team_id
+        g = lambda pair: (pair[0], pair[1]) if h else (pair[1], pair[0])
+        rows.append({"gf": g((m["home_goals"], m["away_goals"]))[0], "ga": g((m["home_goals"], m["away_goals"]))[1],
+                     "xgf": g(x["xg"])[0], "xga": g(x["xg"])[1], "sf": g(x["shots"])[0] or 0, "sa": g(x["shots"])[1] or 0,
+                     "tf": g(x["on_target"])[0] or 0, "ta": g(x["on_target"])[1] or 0})
+    out = {"competition": code, "matches": len(rows)}
+    if len(rows) >= 4:
+        n = len(rows)
+        tot = lambda k: sum(r[k] for r in rows)
+        out.update({"xg_for": round(tot("xgf") / n, 2), "xg_against": round(tot("xga") / n, 2),
+                    "goals_for": round(tot("gf") / n, 2), "goals_against": round(tot("ga") / n, 2),
+                    "shots_for": round(tot("sf") / n, 1), "shots_against": round(tot("sa") / n, 1),
+                    "on_target_for": round(tot("tf") / n, 1), "on_target_against": round(tot("ta") / n, 1),
+                    "finishing": round(tot("gf") - tot("xgf"), 1),        # positif : marque plus que ses occasions ne le laissent attendre
+                    "goals_prevented": round(tot("xga") - tot("ga"), 1),  # positif : gardien et défense sauvent des buts
+                    "save_pct": round(100 * (1 - tot("ga") / tot("ta")), 1) if tot("ta") else None})
+    agg = {}
+    for sc in scorers or []:
+        agg[sc["player"]] = agg.get(sc["player"], 0) + (sc.get("goals") or 0)
+    goals = sorted(agg.items(), key=lambda kv: -kv[1])
+    total = sum(v for _, v in goals)
+    if total >= 8:
+        out["depth"] = {"top_scorer": goals[0][0], "top1_pct": round(100 * goals[0][1] / total), "top3_pct": round(100 * sum(v for _, v in goals[:3]) / total),
+                        "scorers": sum(1 for _, v in goals if v), "note": "sur les buteurs connus du classement des buteurs"}
+    return out
+
+
+_FITS = {}
+
+
+def fitted(code, comp):
+    """Forces des équipes d'une compétition, calculées une fois par passage (buts et buts attendus mélangés)."""
+    if code not in _FITS:
+        done = [m for m in comp["matches"] if m["status"] == "FINISHED" and m["home_goals"] is not None]
+        stats = matchstats.load(code)
+        coach = CTX.get("coach_changes") or {}
+        old = (lambda t, d: 0.5 if t in coach and d[:10] < coach[t] else 1.0) if coach else None   # avant un changement d'entraîneur : demi-poids
+        _FITS[code] = (goalmodel.fit(goalmodel.with_xg(done, stats, goalmodel.XG_WEIGHT), c.iso(c.NOW), old_weight=old),
+                       sum(1 for m in done if (stats.get(str(m["id"])) or {}).get("xg")), len(done))
+    return _FITS[code]
+
+
+def team_scores(team_id):
+    """Scores d'une équipe, toutes compétitions suivies, du plus ancien au plus récent : sert à décrire son style."""
+    domestic(team_id)   # charge toutes les compétitions
+    rows = []
+    for comp in _EVERY.values():
+        for m in comp["matches"]:
+            if m["status"] == "FINISHED" and m["home_goals"] is not None and team_id in (m["home_id"], m["away_id"]):
+                rows.append((m["utc_date"], (m["home_goals"], m["away_goals"]) if m["home_id"] == team_id else (m["away_goals"], m["home_goals"])))
+    return [r[1] for r in sorted(rows)]
+
+
+def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
+    """Probabilités à 90 minutes : forces des deux équipes (adversaires pris en compte, buts attendus, domicile propre),
+    niveau des championnats en Europe, puis style de jeu des deux équipes."""
+    comp = comps.get(code)
+    fit, with_xg, n_done = fitted(code, comp) if comp else (None, 0, 0)
+    if not fit:
+        return {"available": False, "reason": "trop peu de matchs joués dans cette compétition pour estimer"}
+    if home_id not in fit["att"] or away_id not in fit["att"]:
         return {"available": False, "reason": "une des deux équipes n'a aucun match dans cette compétition"}
+    done = [m for m in comp["matches"] if m["status"] == "FINISHED" and m["home_goals"] is not None]
+    avg_home, avg_away = fit["mu_h"], fit["mu_a"]
+    att_h, def_h, n_h = fit["att"][home_id], fit["dfn"][home_id], fit["played"][home_id]
+    att_a, def_a, n_a = fit["att"][away_id], fit["dfn"][away_id], fit["played"][away_id]
     # Compétition entre clubs de championnats différents (Ligue des champions) : quelques matchs européens ne
     # suffisent pas à situer une équipe. On y ajoute sa force en championnat, ramenée au niveau de ce championnat.
     levels = None
@@ -201,19 +262,30 @@ def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
             att_h, def_h, lh_info = blend(home_id, att_h, def_h, n_h)
             att_a, def_a, la_info = blend(away_id, att_a, def_a, n_a)
             levels = {"home": lh_info, "away": la_info}
-    lh, la = avg_home * att_h * def_a * f_home, avg_away * att_a * def_h * f_away
-    grid = {(h, a): poisson(lh, h) * poisson(la, a) for h in range(MAX_GOALS + 1) for a in range(MAX_GOALS + 1)}
-    total = sum(grid.values())
-    grid = {k: v / total for k, v in grid.items()}
+    shift = fit["home"].get(home_id, 0.0) / 2    # avantage du terrain propre à l'équipe qui reçoit
+    lh = max(0.15, avg_home * att_h * def_a + shift) * f_home
+    la = max(0.15, avg_away * att_a * def_h - shift) * f_away
+    grid = goalmodel.grid(lh, la)
     pct = lambda cond: round(100 * sum(v for (h, a), v in grid.items() if cond(h, a)), 1)
+    probs = [pct(lambda h, a: h > a) / 100, pct(lambda h, a: h == a) / 100, pct(lambda h, a: h < a) / 100]
+    # Touche de style : deux équipes habituées aux matchs serrés rendent le résultat plus incertain ;
+    # deux équipes aux matchs tranchés rendent le favori plus sûr.
+    sh, sa = goalmodel.style_of(team_scores(home_id)), goalmodel.style_of(team_scores(away_id))
+    style = None
+    if sh and sa:
+        new, gamma = goalmodel.apply_style(probs, sh["close_pct"] / 100, sa["close_pct"] / 100)
+        style = {"home": sh, "away": sa, "before": {"home_win": round(100 * probs[0], 1), "draw": round(100 * probs[1], 1), "away_win": round(100 * probs[2], 1)},
+                 "effect": "résultat plus incertain" if gamma < 0.97 else "favori renforcé" if gamma > 1.03 else "presque neutre"}
+        probs = new
     return {
         "available": True, "kind": "estimation",
-        "method": "modèle de Poisson sur les buts marqués et encaissés dans la compétition, "
-                  "avec avantage du terrain moyen. Ne tient compte ni des absents ni de la forme récente.",
+        "method": "modèle de buts tenant compte de la force des adversaires, des buts attendus (qualité des occasions), "
+                  "de l'avantage du terrain et du style de jeu des deux équipes.",
         "confidence": "moyen" if min(n_h, n_a) >= 10 else "faible",
-        "matches_used": {"home": n_h, "away": n_a}, "levels": levels,
+        "matches_used": {"home": n_h, "away": n_a}, "levels": levels, "style": style,
+        "xg_coverage": {"matches": n_done, "with_xg": with_xg},
         "expected_goals": {"home": round(lh, 2), "away": round(la, 2)},
-        "home_win": pct(lambda h, a: h > a), "draw": pct(lambda h, a: h == a), "away_win": pct(lambda h, a: h < a),
+        "home_win": round(100 * probs[0], 1), "draw": round(100 * probs[1], 1), "away_win": round(100 - round(100 * probs[0], 1) - round(100 * probs[1], 1), 1),
         "over_2_5": pct(lambda h, a: h + a > 2), "both_score": pct(lambda h, a: h > 0 and a > 0),
         "home_clean_sheet": pct(lambda h, a: a == 0), "away_clean_sheet": pct(lambda h, a: h == 0),
         "likely_scores": [{"home": h, "away": a, "probability": round(100 * v, 1)}
@@ -283,18 +355,41 @@ def recent_count(results, days=14):
     return sum(1 for r in results if r["date"] >= limit)
 
 
+def rest_and_trip(team_id, comps, kickoff):
+    """Jours de repos avant ce match, diminués de 1,5 si le match précédent était un déplacement européen
+    à moins de 4,5 jours (voyage, retour tardif). Renvoie (repos compté, repos réel, déplacement ?)."""
+    rest = scores.rest_days(team_id, comps, kickoff)
+    if rest is None or not kickoff:
+        return rest, rest, False
+    domestic(team_id)
+    prev = max((m for comp_code, comp in _EVERY.items() for m in [dict(x, _code=comp_code) for x in comp["matches"]]
+                if team_id in (m["home_id"], m["away_id"]) and m["utc_date"] < kickoff
+                and m["status"] not in ("POSTPONED", "CANCELLED", "SUSPENDED")), key=lambda m: m["utc_date"], default=None)
+    trip = bool(prev and prev["_code"] not in LEVEL and prev["away_id"] == team_id and rest <= 4.5)
+    return (max(0.5, rest - 1.5) if trip else rest), rest, trip
+
+
+def note_trip(motiv, real, trip):
+    """Précise dans le détail de la fraîcheur qu'un déplacement européen a été compté."""
+    if trip:
+        for comp_ in motiv.get("components", []):
+            if comp_["key"] == "freshness":
+                comp_["raw"] = f"{real} jours de repos réels, comptés comme {max(0.5, real - 1.5)} : déplacement européen à l'extérieur juste avant"
+    return motiv
+
+
 def profile(team_id, results, comps, standings, stand, knockout, events, kickoff, players=None, af_id=None,
             stake=None, priority=None, play=None, absent=None, load=None):
     """Forme globale, motivation pour ce match et statistiques de victoire d'une équipe."""
-    rest = scores.rest_days(team_id, comps, kickoff)
+    rest, real_rest, trip = rest_and_trip(team_id, comps, kickoff)
     envie = scores.desire(players)
     if envie is None:  # équipe non suivie : on utilise ses matchs de la saison présents en base, s'il y en a
         envie = ratings.team_desire(af_id)
     return {"form_score": scores.form_score(results, scores.league_average(comps), players, play, CTX["base"],
                                             recent_count(results), absent, load),
-            "motivation": scores.motivation(results, stand, knockout, events, rest, envie, stake, priority),
+            "motivation": note_trip(scores.motivation(results, stand, knockout, events, rest, envie, stake, priority), real_rest, trip),
             "win_stats": scores.win_stats(results, ranks(standings, comps)),
-            "rest_days": rest}
+            "rest_days": real_rest, "european_trip": trip}
 
 
 def is_knockout(m):
@@ -400,7 +495,7 @@ def diagnose(team, tdir, comps, standings, results, next_match=None, extra=None)
         nxt = {"opponent": next_match["opponent"], "kickoff": next_match["kickoff"],
                "competition": next_match["competition"], "home": next_match["home"],
                **scores.motivation(results, stand, is_knockout(next_match), events_all,
-                                   scores.rest_days(team["fd_id"], comps, next_match["kickoff"]), scores.desire(players),
+                                   rest_and_trip(team["fd_id"], comps, next_match["kickoff"])[0], scores.desire(players),
                                    extra.get("stake"), extra.get("priority"))}
     facts = {
         "team": team["name"],
@@ -420,6 +515,8 @@ def diagnose(team, tdir, comps, standings, results, next_match=None, extra=None)
                           "goals_for": sum(r["goals_for"] for r in results),
                           "goals_against": sum(r["goals_against"] for r in results)},
         "scorers": sorted(scorers, key=lambda s: -s["goals"]),
+        "quality": quality(team["fd_id"], scorers),
+        "style": goalmodel.style_of(team_scores(team["fd_id"])),
         "players_in_form": ([{k: p[k] for k in ("name", "position", "form_matches", "form_overall",
                                                 "form_provider_rating", "goals", "assists")}
                              for p in sorted(players, key=lambda p: -(p["form_overall"] or 0))[:8]]
@@ -663,12 +760,12 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
         "team": {"name": team["name"], "standing": team_stand, "profile": team_prof,
                  "form_last5": form(results),
                  "form_venue_last5": form([r for r in results if r["home"] == m["home"]]),
-                 "scorers": scorers, "events": [brief(e) for e in own_events]},
+                 "scorers": scorers, "quality": quality(team["fd_id"], scorers), "events": [brief(e) for e in own_events]},
         "opponent": {"name": m["opponent"],
                      "standing": opp_stand, "profile": opp_prof,
                      "form_last5": form(opp_results) if opp_id else None,
                      "form_venue_last5": form([r for r in opp_results if r["home"] != m["home"]]) if opp_id else None,
-                     "scorers": opp_scorers,
+                     "scorers": opp_scorers, "quality": quality(opp_id, opp_scorers) if opp_id else None,
                      "fallback": None if not fb else {k: fb.get(k) for k in (
                          "available", "reason", "league", "source", "source_url", "page_updated",
                          "matches_in_table", "reliability", "scores_list")},
@@ -774,6 +871,19 @@ def main():
             CTX["sims"][code] = sim_season.load(code, comp)
         except Exception as e:
             print(f"simulation {code} indisponible ({type(e).__name__} {e})")
+    # Changement d'entraîneur : on garde la trace du nom relevé. Les matchs joués avant un changement comptent moitié moins.
+    CTX["coach_changes"] = {}
+    for team in teams:
+        tdir_ = c.DATA / team["slug"]
+        name = (c.read(tdir_ / "squad.json", {}) or {}).get("coach")
+        hist = c.read(tdir_ / "coach.json", {"history": []})
+        if name and (not hist["history"] or hist["history"][-1]["name"] != name):
+            hist["history"].append({"name": name, "seen": c.NOW.strftime("%Y-%m-%d"), "first": not hist["history"]})
+            c.write(tdir_ / "coach.json", hist)
+        last = hist["history"][-1] if hist["history"] else None
+        if last and not last.get("first") and last["seen"] >= c.iso(c.NOW - timedelta(days=120))[:10]:
+            CTX["coach_changes"][team["fd_id"]] = last["seen"]
+            print(f"{team['slug']} : nouvel entraîneur ({last['name']}) relevé le {last['seen']}, matchs d'avant comptés moitié moins")
     for team in teams:
         if not team.get("fd_id"):
             continue

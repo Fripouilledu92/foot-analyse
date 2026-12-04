@@ -51,6 +51,14 @@ jobs:
       - name: Calculer les notes
         if: always()
         run: python collector/ratings.py
+      - name: Statistiques de match (buts attendus, tirs)
+        if: always()
+        continue-on-error: true
+        run: python collector/matchstats.py
+      - name: Rejouer la saison face au marché
+        if: always()
+        continue-on-error: true
+        run: python collector/backtest.py
       - name: Lire les cotes Winamax
         if: always()
         continue-on-error: true
