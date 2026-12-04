@@ -2,7 +2,7 @@
  "competition": "Primera Division",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T00:35:22Z",
+   "fetched_at": "2026-12-04T00:54:16Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
@@ -163,7 +163,7 @@
      }
     ],
     "team": "FC Barcelona",
-    "time": "2026-12-04T00:35:22Z",
+    "time": "2026-12-04T00:54:16Z",
     "title": "Lamine Yamal forfait"
    }
   ],
@@ -322,8 +322,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 33,
-    "team": 82
+    "opponent": 34,
+    "team": 83
    },
    "motivation": {
     "confidence": "faible",
@@ -375,7 +375,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -635,19 +635,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.4 but par match, moyenne des compétitions 1.63",
-       "value": 12,
+       "raw": "0.4 but par match sur les 5 derniers, 0.86 sur la saison, moyenne des compétitions 1.63",
+       "value": 19,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.4 but encaissé par match, moyenne 1.63",
-       "value": 57,
+       "raw": "1.4 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.63",
+       "value": 63,
        "weight": 8
       },
       {
@@ -718,7 +718,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 33
+     "value": 34
     },
     "motivation": {
      "components": [
@@ -1085,18 +1085,18 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.2 but par match, moyenne des compétitions 1.63",
-       "value": 98,
+       "raw": "3.2 but par match sur les 5 derniers, 3.8 sur la saison, moyenne des compétitions 1.63",
+       "value": 100,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match, moyenne 1.63",
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.63",
        "value": 63,
        "weight": 8
       },
@@ -1507,5 +1507,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

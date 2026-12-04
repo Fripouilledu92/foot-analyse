@@ -287,7 +287,7 @@ function renderDiagnostic(d) {
   const me = state.teams.find((t) => t.slug === state.slug) || {}, sm = me.summary || {};
   // Comparaison avec la veille : dernière journée enregistrée avant aujourd'hui.
   const days = (d.history?.days || []).filter((x, _, all) => x.method === all[all.length - 1].method), yday = ydayOf(d);
-  return `
+  return `${state.teams.find((t) => t.slug === state.slug)?.summary?.depth?.level !== "complète" ? depthCard(state.teams.find((t) => t.slug === state.slug)?.summary?.depth) : ""}
   <section class="card teamhead" style="--i:${i++};${band(sm.colors)}">${crest(d.team.fd_id, d.team.name, 68)}<div><h2>${esc(d.team.name)}</h2>
     <p>${sm.standing ? `${esc(sm.standing.competition)} · ${sm.standing.position}e sur ${sm.standing.teams} · ${sm.standing.points} pts` : "Classement national N/A"}${st.coach ? ` · entraîneur ${esc(st.coach)}` : ""}</p></div></section>
   ${breakingBanner(alerts, i++)}
@@ -503,6 +503,19 @@ function recordRings(s) {
     ${strongCell(s.strong)}</div>
     ${s.market ? `<p class="note">Faisons-nous mieux que le marché ? Sur ${s.market.matches} match(s) où une cote Winamax était connue au moment du gel : notre précision ${fr(s.market.ours, 3)}, celle du marché ${fr(s.market.market, 3)} (plus bas = plus précis). Favori juste : nous ${s.market.ours_favorite}, le marché ${s.market.market_favorite}.${s.market.matches < 30 ? " Trop peu de matchs pour conclure." : ""}</p>` : ""}`;
 }
+// ---------- profondeur de l'analyse ----------
+function depthLine(d) {
+  if (!d || d.level === "complète") return "";
+  const miss = d.checks.filter((c) => !c.ok).map((c) => `${c.label} (${c.detail})`).join(", ");
+  return `<p class="fine" style="margin-top:8px">${pill(d.level === "partielle" ? "" : "no", "Analyse " + d.level)} Encore mince : ${esc(miss)}. Les notes s'appuient sur moins d'informations que pour une équipe suivie depuis longtemps.</p>`;
+}
+function depthCard(d, i = 0) {
+  if (!d) return "";
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Sur quoi repose cette analyse ${pill(d.level === "complète" ? "fait" : d.level === "partielle" ? "" : "no", "Analyse " + d.level)}</div>
+    <table>${d.checks.map((c) => `<tr><td>${esc(c.label.charAt(0).toUpperCase() + c.label.slice(1))}</td><td class="r">${esc(c.detail)}</td><td class="r">${c.ok ? pill("fait", "Suffisant") : pill("no", "Insuffisant")}</td></tr>`).join("")}</table>
+    <p class="fine">Seuils : 8 matchs joués, 50 articles analysés, 3 matchs avec statistiques par joueur. Les statistiques par joueur ne peuvent pas être récupérées pour les matchs passés : elles s'accumulent match après match.</p></section>`;
+}
+
 // ---------- cotes du bookmaker ----------
 const odd = (x) => (x == null ? "N/A" : Number(x).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
 function marketBlock(k, homeName, awayName) {
@@ -581,7 +594,7 @@ function breakingBanner(items, i = 0) {
 
 function absencesBlock(p, team) {
   const a = p.facts.absences;
-  if (!a) return `<h3 style="margin-top:0">Blessés et suspendus</h3><p class="note">La liste officielle est publiée la veille et le jour du match. Elle sera prise en compte automatiquement.</p>`;
+  if (!a) return `<h3 style="margin-top:0">Blessés et suspendus</h3><p class="note">Aucune liste officielle n'est disponible pour ce match pour l'instant. Elle paraît la veille ou le jour du match, et certains championnats ne sont pas couverts par la source. Cela ne veut pas dire qu'il n'y a aucun absent : les blessures connues par la presse figurent dans les informations de l'équipe.</p>`;
   const side = (x, name, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(name))} · ${x.absent} absent(s), ${x.doubtful} incertain(s)</p>
     ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}${r.chances_created != null ? ` · ${r.chances_created} occasion${r.chances_created > 1 ? "s" : ""} créée${r.chances_created > 1 ? "s" : ""} en ${r.chance_matches} matchs observés (${fr(r.chance_share_pct)} % de l'équipe)` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
       <td style="text-align:right">${r.status === "absent" ? pill("no", "Absent") : pill("", "Incertain")}</td></tr>`).join("")}</table>` : `<p class="fine">Aucun absent annoncé.</p>`}
@@ -789,6 +802,7 @@ function renderEquipes() {
         <div>${ring(s.motivation?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.motivation?.value), prev: s.prev?.motivation ?? undefined })}<div class="lab">Motivation<br>prochain match ${trendMark(s.motivation?.value, s.prev?.motivation, 0)}</div></div>
         <div>${ring(s.win_pct ?? null, { size: 96, stroke: 11, text: s.win_pct == null ? null : Math.round(s.win_pct) + "%", color: "var(--green)", prev: s.prev?.win_pct ?? undefined })}<div class="lab">Victoires<br>cette saison ${trendMark(s.win_pct, s.prev?.win_pct, 0)}</div></div></div>
       ${s.prev?.method_changed ? `<p class="fine">Écarts de forme et de motivation : visibles à partir de demain, la méthode de calcul ayant changé aujourd'hui.</p>` : ""}
+      ${depthLine(s.depth)}
       <div class="row" style="justify-content:space-between;margin-top:10px">${seq(s.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
   }).join("");
   const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;

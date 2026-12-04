@@ -1,31 +1,7 @@
 {
  "competition": "Primeira Liga",
  "facts": {
-  "absences": {
-   "fetched_at": "2026-12-04T00:35:22Z",
-   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
-   "opponent": {
-    "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
-    "goal_share_missing_pct": 0.0,
-    "list": [],
-    "raw_factor": 1.0
-   },
-   "source": "api-football.com (liste officielle des absents)",
-   "team": {
-    "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
-    "goal_share_missing_pct": 0.0,
-    "list": [],
-    "raw_factor": 1.0
-   }
-  },
+  "absences": null,
   "breaking": [],
   "common_opponents": {
    "count": 9,
@@ -168,6 +144,7 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
+     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -179,11 +156,10 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
-     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 65,
-    "team": 86
+    "opponent": 61,
+    "team": 83
    },
    "motivation": {
     "confidence": "faible",
@@ -206,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.7,
+    "away": -8.6,
     "draw": 5.4,
-    "home": 3.3
+    "home": 3.2
    },
    "implied": {
     "away": 64.3,
@@ -217,9 +193,9 @@
    },
    "margin_pct": 15.1,
    "model": {
-    "away": 55.6,
+    "away": 55.7,
     "draw": 26.6,
-    "home": 17.8
+    "home": 17.7
    },
    "odds": {
     "away": 1.35,
@@ -235,7 +211,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -249,7 +225,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 49.8,
-   "away_win": 55.6,
+   "away_win": 55.7,
    "base": {
     "away_win": 52.5,
     "draw": 27.6,
@@ -259,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 21,
-    "goal_shift_pct": 5.4,
+    "form_gap": 22,
+    "goal_shift_pct": 5.6,
     "level_note": null,
     "motivation_gap": 7
    },
    "draw": 26.6,
    "expected_goals": {
-    "away": 1.46,
+    "away": 1.47,
     "home": 0.7
    },
    "home_clean_sheet": 23.1,
-   "home_win": 17.8,
+   "home_win": 17.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -282,12 +258,12 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 12.3
+     "probability": 12.4
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.8
+     "probability": 11.7
     },
     {
      "away": 0,
@@ -310,13 +286,13 @@
     [
      11.5,
      16.9,
-     12.3,
+     12.4,
      6.0,
      2.2
     ],
     [
      8.0,
-     11.8,
+     11.7,
      8.6,
      4.2,
      1.5
@@ -329,8 +305,8 @@
      0.5
     ],
     [
-     0.7,
-     1.0,
+     0.6,
+     0.9,
      0.7,
      0.3,
      0.1
@@ -485,19 +461,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match, moyenne des compétitions 1.57",
-       "value": 45,
+       "raw": "1.4 but par match sur les 5 derniers, 1.5 sur la saison, moyenne des compétitions 1.57",
+       "value": 46,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match, moyenne 1.57",
-       "value": 75,
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 0.67 sur la saison, moyenne 1.57",
+       "value": 77,
        "weight": 8
       },
       {
@@ -544,8 +520,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 100,
+       "raw": null,
+       "value": null,
        "weight": 7
       },
       {
@@ -566,9 +542,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 74,
+     "coverage_pct": 67,
      "kind": "estimation",
-     "value": 65
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -1051,19 +1027,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.6 but par match, moyenne des compétitions 1.57",
-       "value": 83,
+       "raw": "2.6 but par match sur les 5 derniers, 2.12 sur la saison, moyenne des compétitions 1.57",
+       "value": 75,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.4 but encaissé par match, moyenne 1.57",
-       "value": 87,
+       "raw": "0.4 but encaissé par match sur les 5 derniers, 0.71 sur la saison, moyenne 1.57",
+       "value": 82,
        "weight": 8
       },
       {
@@ -1110,8 +1086,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 100,
+       "raw": null,
+       "value": null,
        "weight": 7
       },
       {
@@ -1132,9 +1108,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 74,
+     "coverage_pct": 67,
      "kind": "estimation",
-     "value": 86
+     "value": 83
     },
     "motivation": {
      "components": [
@@ -1445,5 +1421,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

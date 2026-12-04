@@ -193,19 +193,19 @@
      "weight": 8
     },
     {
-     "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.2 but par match, moyenne des compétitions 1.57",
-     "value": 38,
+     "raw": "1.2 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.57",
+     "value": 51,
      "weight": 8
     },
     {
-     "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match, moyenne 1.57",
-     "value": 75,
+     "raw": "0.8 but encaissé par match sur les 5 derniers, 1.12 sur la saison, moyenne 1.57",
+     "value": 69,
      "weight": 8
     },
     {
@@ -276,7 +276,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 65
+   "value": 66
   },
   "internal_issues": [],
   "minor_announcements": 0,
@@ -668,5 +668,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sporting Clube de Portugal",
- "updated_at": "2026-12-03T22:48:55Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

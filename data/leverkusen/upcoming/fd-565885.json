@@ -158,7 +158,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 71,
+    "opponent": 70,
     "team": 61
    },
    "motivation": {
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -20.6,
+    "away": -20.4,
     "draw": -4.0,
-    "home": 24.5
+    "home": 24.4
    },
    "implied": {
     "away": 47.0,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.8,
    "model": {
-    "away": 26.4,
+    "away": 26.6,
     "draw": 19.5,
-    "home": 54.0
+    "home": 53.9
    },
    "odds": {
     "away": 1.82,
@@ -211,7 +211,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -224,8 +224,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.3,
-   "away_win": 26.4,
+   "away_clean_sheet": 9.4,
+   "away_win": 26.6,
    "base": {
     "away_win": 25.9,
     "draw": 19.4,
@@ -235,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -10,
-    "goal_shift_pct": 0.9,
+    "form_gap": -9,
+    "goal_shift_pct": 1.1,
     "level_note": null,
     "motivation_gap": 19
    },
    "draw": 19.5,
    "expected_goals": {
-    "away": 1.64,
+    "away": 1.65,
     "home": 2.37
    },
-   "home_clean_sheet": 19.4,
-   "home_win": 54.0,
+   "home_clean_sheet": 19.3,
+   "home_win": 53.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -288,7 +288,7 @@
      3.0,
      2.4,
      1.3,
-     0.5
+     0.6
     ],
     [
      4.3,
@@ -461,19 +461,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.4 but par match, moyenne des compétitions 1.73",
-       "value": 69,
+       "raw": "2.4 but par match sur les 5 derniers, 2.18 sur la saison, moyenne des compétitions 1.73",
+       "value": 66,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match, moyenne 1.73",
-       "value": 65,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.64 sur la saison, moyenne 1.73",
+       "value": 59,
        "weight": 8
       },
       {
@@ -544,7 +544,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 71
+     "value": 70
     },
     "motivation": {
      "components": [
@@ -816,8 +816,8 @@
       "Ibrahim Maza",
       "Jarell Quansah",
       "Lukeba",
+      "Martin Demichelis",
       "Martinez",
-      "Martín Demichelis",
       "Patrik Schick",
       "Reitz"
      ],
@@ -1296,19 +1296,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match, moyenne des compétitions 1.73",
-       "value": 58,
+       "raw": "2.0 but par match sur les 5 derniers, 2.36 sur la saison, moyenne des compétitions 1.73",
+       "value": 63,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.8 but encaissé par match, moyenne 1.73",
-       "value": 48,
+       "raw": "1.8 but encaissé par match sur les 5 derniers, 1.64 sur la saison, moyenne 1.73",
+       "value": 50,
        "weight": 8
       },
       {
@@ -1379,7 +1379,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "motivation": {
      "components": [
@@ -1657,5 +1657,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

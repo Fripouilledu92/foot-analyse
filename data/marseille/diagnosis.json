@@ -851,18 +851,18 @@
      "weight": 8
     },
     {
-     "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.4 but par match, moyenne des compétitions 1.5",
-     "value": 80,
+     "raw": "2.4 but par match sur les 5 derniers, 2.17 sur la saison, moyenne des compétitions 1.5",
+     "value": 76,
      "weight": 8
     },
     {
-     "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.4 but encaissé par match, moyenne 1.5",
+     "raw": "1.4 but encaissé par match sur les 5 derniers, 1.42 sur la saison, moyenne 1.5",
      "value": 53,
      "weight": 8
     },
@@ -934,7 +934,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 63
+   "value": 62
   },
   "internal_issues": [
    {
@@ -1317,5 +1317,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Olympique de Marseille",
- "updated_at": "2026-12-03T22:48:55Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

@@ -2,7 +2,7 @@
  "competition": "Bundesliga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T00:35:22Z",
+   "fetched_at": "2026-12-04T00:54:16Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 7,
@@ -163,7 +163,7 @@
      }
     ],
     "team": "SC Freiburg",
-    "time": "2026-12-04T00:35:22Z",
+    "time": "2026-12-04T00:54:16Z",
     "title": "D. Scherhant forfait"
    }
   ],
@@ -307,7 +307,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 42,
-    "team": 66
+    "team": 67
    },
    "motivation": {
     "confidence": "faible",
@@ -330,9 +330,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -17.6,
+    "away": -17.7,
     "draw": -9.9,
-    "home": 27.5
+    "home": 27.6
    },
    "implied": {
     "away": 26.0,
@@ -341,9 +341,9 @@
    },
    "margin_pct": 11.5,
    "model": {
-    "away": 8.4,
+    "away": 8.3,
     "draw": 13.7,
-    "home": 77.9
+    "home": 78.0
    },
    "odds": {
     "away": 3.45,
@@ -359,7 +359,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -383,7 +383,7 @@
    },
    "available": true,
    "away_clean_sheet": 6.4,
-   "away_win": 8.4,
+   "away_win": 8.3,
    "base": {
     "away_win": 10.2,
     "draw": 14.9,
@@ -393,18 +393,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 24,
-    "goal_shift_pct": 7.8,
+    "form_gap": 25,
+    "goal_shift_pct": 8.0,
     "level_note": null,
     "motivation_gap": 18
    },
    "draw": 13.7,
    "expected_goals": {
     "away": 0.81,
-    "home": 2.75
+    "home": 2.76
    },
-   "home_clean_sheet": 44.5,
-   "home_win": 77.9,
+   "home_clean_sheet": 44.6,
+   "home_win": 78.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -445,7 +445,7 @@
      2.8,
      2.3,
      0.9,
-     0.3,
+     0.2,
      0.1
     ],
     [
@@ -459,7 +459,7 @@
      10.8,
      8.7,
      3.5,
-     1.0,
+     0.9,
      0.2
     ],
     [
@@ -619,19 +619,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match, moyenne des compétitions 1.73",
-       "value": 29,
+       "raw": "1.0 but par match sur les 5 derniers, 1.45 sur la saison, moyenne des compétitions 1.73",
+       "value": 35,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match, moyenne 1.73",
-       "value": 54,
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.73",
+       "value": 48,
        "weight": 8
       },
       {
@@ -1216,19 +1216,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match, moyenne des compétitions 1.73",
-       "value": 46,
+       "raw": "1.6 but par match sur les 5 derniers, 2.09 sur la saison, moyenne des compétitions 1.73",
+       "value": 53,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match, moyenne 1.73",
-       "value": 65,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.09 sur la saison, moyenne 1.73",
+       "value": 67,
        "weight": 8
       },
       {
@@ -1299,7 +1299,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 63
+     "value": 64
     },
     "motivation": {
      "components": [
@@ -1554,5 +1554,5 @@
  "opponent": "TSG 1899 Hoffenheim",
  "opponent_fd_id": 2,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

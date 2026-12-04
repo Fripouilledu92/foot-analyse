@@ -47,7 +47,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 26,
-    "team": 64
+    "team": 66
    },
    "motivation": {
     "confidence": "faible",
@@ -99,7 +99,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -123,9 +123,9 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 40,
+    "form_gap": 42,
     "goal_shift_pct": 16.2,
-    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +38 devient +40 une fois chaque forme ramenée au niveau de son championnat",
+    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +40 devient +42 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 55
    },
    "draw": 12.4,
@@ -322,18 +322,18 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match, moyenne des compétitions 1.8",
+       "raw": "1.0 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.8",
        "value": 28,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but encaissé par match, moyenne 1.8",
+       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.8",
        "value": 44,
        "weight": 8
       },
@@ -729,19 +729,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match, moyenne des compétitions 1.8",
-       "value": 33,
+       "raw": "1.2 but par match sur les 5 derniers, 2.69 sur la saison, moyenne des compétitions 1.8",
+       "value": 54,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match, moyenne 1.8",
-       "value": 78,
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.06 sur la saison, moyenne 1.8",
+       "value": 74,
        "weight": 8
       },
       {
@@ -812,7 +812,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 61
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -1136,5 +1136,5 @@
  "opponent": "SK Slavia Praha",
  "opponent_fd_id": 930,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

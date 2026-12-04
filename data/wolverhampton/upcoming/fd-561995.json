@@ -159,7 +159,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 57,
-    "team": 68
+    "team": 67
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.9,
+    "away": -9.0,
     "draw": 0.7,
-    "home": 8.1
+    "home": 8.2
    },
    "implied": {
     "away": 44.2,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.9,
    "model": {
-    "away": 35.3,
+    "away": 35.2,
     "draw": 26.8,
-    "home": 37.9
+    "home": 38.0
    },
    "odds": {
     "away": 1.92,
@@ -211,7 +211,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -224,8 +224,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 27.4,
-   "away_win": 35.3,
+   "away_clean_sheet": 27.3,
+   "away_win": 35.2,
    "base": {
     "away_win": 33.2,
     "draw": 26.7,
@@ -235,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 11,
-    "goal_shift_pct": 3.6,
+    "form_gap": 10,
+    "goal_shift_pct": 3.4,
     "level_note": null,
     "motivation_gap": 9
    },
    "draw": 26.8,
    "expected_goals": {
     "away": 1.24,
-    "home": 1.29
+    "home": 1.3
    },
-   "home_clean_sheet": 28.9,
-   "home_win": 37.9,
+   "home_clean_sheet": 29.0,
+   "home_win": 38.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -268,7 +268,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 8.2
+     "probability": 8.3
     },
     {
      "away": 0,
@@ -294,12 +294,12 @@
      10.3,
      12.7,
      7.9,
-     3.3,
+     3.2,
      1.0
     ],
     [
-     6.6,
-     8.2,
+     6.7,
+     8.3,
      5.1,
      2.1,
      0.7
@@ -461,19 +461,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match, moyenne des compétitions 1.42",
-       "value": 42,
+       "raw": "1.2 but par match sur les 5 derniers, 1.5 sur la saison, moyenne des compétitions 1.42",
+       "value": 48,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match, moyenne 1.42",
-       "value": 72,
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.11 sur la saison, moyenne 1.42",
+       "value": 66,
        "weight": 8
       },
       {
@@ -1067,19 +1067,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match, moyenne des compétitions 1.42",
-       "value": 56,
+       "raw": "1.6 but par match sur les 5 derniers, 1.72 sur la saison, moyenne des compétitions 1.42",
+       "value": 59,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match, moyenne 1.42",
-       "value": 79,
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.06 sur la saison, moyenne 1.42",
+       "value": 71,
        "weight": 8
       },
       {
@@ -1150,7 +1150,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 68
+     "value": 67
     },
     "motivation": {
      "components": [
@@ -1433,5 +1433,5 @@
  "opponent": "Queens Park Rangers FC",
  "opponent_fd_id": 69,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

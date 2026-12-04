@@ -1,31 +1,7 @@
 {
  "competition": "Cup",
  "facts": {
-  "absences": {
-   "fetched_at": "2026-12-03T23:19:19Z",
-   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
-   "opponent": {
-    "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
-    "goal_share_missing_pct": 0.0,
-    "list": [],
-    "raw_factor": 1.0
-   },
-   "source": "api-football.com (liste officielle des absents)",
-   "team": {
-    "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
-    "goal_share_missing_pct": 0.0,
-    "list": [],
-    "raw_factor": 1.0
-   }
-  },
+  "absences": null,
   "breaking": [],
   "common_opponents": null,
   "comparable": {
@@ -512,18 +488,18 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.2 but par match, moyenne des compétitions 1.88",
+       "raw": "2.2 but par match sur les 5 derniers, 2.2 sur la saison, moyenne des compétitions 1.88",
        "value": 59,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but encaissé par match, moyenne 1.88",
+       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.88",
        "value": 47,
        "weight": 8
       },
@@ -571,8 +547,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 100,
+       "raw": null,
+       "value": null,
        "weight": 7
       },
       {
@@ -593,9 +569,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 66,
+     "coverage_pct": 60,
      "kind": "estimation",
-     "value": 60
+     "value": 55
     },
     "motivation": {
      "components": [
@@ -796,5 +772,5 @@
  "opponent": "SK Beveren",
  "opponent_fd_id": null,
  "round": "Round of 16",
- "updated_at": "2026-12-04T00:40:23Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

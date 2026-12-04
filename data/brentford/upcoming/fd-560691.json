@@ -159,7 +159,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 37,
-    "team": 68
+    "team": 67
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 15.7,
+    "away": 15.6,
     "draw": -0.3,
-    "home": -15.3
+    "home": -15.2
    },
    "implied": {
     "away": 36.9,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.7,
    "model": {
-    "away": 52.6,
+    "away": 52.5,
     "draw": 25.8,
-    "home": 21.6
+    "home": 21.7
    },
    "odds": {
     "away": 2.3,
@@ -211,7 +211,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -225,18 +225,18 @@
   "model": {
    "available": true,
    "away_clean_sheet": 41.4,
-   "away_win": 52.6,
+   "away_win": 52.5,
    "base": {
     "away_win": 47.7,
     "draw": 26.9,
     "home_win": 25.4
    },
-   "both_score": 45.9,
+   "both_score": 46.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 31,
-    "goal_shift_pct": 8.3,
+    "form_gap": 30,
+    "goal_shift_pct": 8.1,
     "level_note": null,
     "motivation_gap": 12
    },
@@ -246,7 +246,7 @@
     "home": 0.88
    },
    "home_clean_sheet": 21.6,
-   "home_win": 21.6,
+   "home_win": 21.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -288,7 +288,7 @@
      13.7,
      10.5,
      5.4,
-     2.1
+     2.0
     ],
     [
      7.9,
@@ -685,18 +685,18 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match, moyenne des compétitions 1.38",
+       "raw": "1.0 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.38",
        "value": 36,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match, moyenne 1.38",
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.23 sur la saison, moyenne 1.38",
        "value": 56,
        "weight": 8
       },
@@ -1142,19 +1142,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.2 but par match, moyenne des compétitions 1.38",
-       "value": 80,
+       "raw": "2.2 but par match sur les 5 derniers, 1.92 sur la saison, moyenne des compétitions 1.38",
+       "value": 75,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match, moyenne 1.38",
-       "value": 78,
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.38",
+       "value": 72,
        "weight": 8
       },
       {
@@ -1225,7 +1225,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 63
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -1508,5 +1508,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

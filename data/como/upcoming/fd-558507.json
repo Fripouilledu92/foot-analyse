@@ -2,7 +2,7 @@
  "competition": "Serie A",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T00:35:22Z",
+   "fetched_at": "2026-12-04T00:54:16Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 4,
@@ -304,8 +304,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 35,
-    "team": 76
+    "opponent": 36,
+    "team": 75
    },
    "motivation": {
     "confidence": "faible",
@@ -328,9 +328,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.2,
-    "draw": -0.9,
-    "home": 0.7
+    "away": 0.0,
+    "draw": -0.8,
+    "home": 0.9
    },
    "implied": {
     "away": 65.8,
@@ -339,9 +339,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 66.0,
-    "draw": 19.0,
-    "home": 15.0
+    "away": 65.8,
+    "draw": 19.1,
+    "home": 15.2
    },
    "odds": {
     "away": 1.36,
@@ -357,7 +357,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -380,8 +380,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 38.3,
-   "away_win": 66.0,
+   "away_clean_sheet": 38.1,
+   "away_win": 65.8,
    "base": {
     "away_win": 60.5,
     "draw": 20.7,
@@ -391,18 +391,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 41,
-    "goal_shift_pct": 10.7,
+    "form_gap": 39,
+    "goal_shift_pct": 10.2,
     "level_note": null,
     "motivation_gap": 13
    },
-   "draw": 19.0,
+   "draw": 19.1,
    "expected_goals": {
-    "away": 2.23,
+    "away": 2.22,
     "home": 0.96
    },
-   "home_clean_sheet": 10.8,
-   "home_win": 15.0,
+   "home_clean_sheet": 10.9,
+   "home_win": 15.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -424,12 +424,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 8.8
+     "probability": 8.9
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 7.6
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -437,25 +437,25 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.7,
+   "over_2_5": 61.6,
    "score_grid": [
     [
-     4.1,
+     4.2,
      9.2,
      10.2,
-     7.6,
+     7.5,
      4.2
     ],
     [
      4.0,
-     8.8,
+     8.9,
      9.8,
      7.3,
-     4.1
+     4.0
     ],
     [
      1.9,
-     4.2,
+     4.3,
      4.7,
      3.5,
      1.9
@@ -472,7 +472,7 @@
      0.3,
      0.4,
      0.3,
-     0.1
+     0.2
     ]
    ]
   },
@@ -859,19 +859,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match, moyenne des compétitions 1.68",
-       "value": 30,
+       "raw": "1.0 but par match sur les 5 derniers, 1.54 sur la saison, moyenne des compétitions 1.68",
+       "value": 38,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.2 but encaissé par match, moyenne 1.68",
-       "value": 35,
+       "raw": "2.2 but encaissé par match sur les 5 derniers, 2.23 sur la saison, moyenne 1.68",
+       "value": 34,
        "weight": 8
       },
       {
@@ -942,7 +942,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 35
+     "value": 36
     },
     "motivation": {
      "components": [
@@ -1181,7 +1181,7 @@
      "impact": "moyen",
      "nb_sources": 15,
      "personnes": [
-      "Cesc Fàbregas"
+      "Cesc Fabregas"
      ],
      "resume": "Cesc Fabregas vise les quarts de finale en Coppa Italia.",
      "ton": "neutre"
@@ -1195,7 +1195,7 @@
      "impact": "moyen",
      "nb_sources": 25,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Joshua Zirkzee",
       "Moise Kean",
       "Nico Paz"
@@ -1212,7 +1212,7 @@
      "impact": "moyen",
      "nb_sources": 42,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Fabio Pecchia",
       "Nico Paz"
      ],
@@ -1229,7 +1229,7 @@
      "nb_sources": 57,
      "personnes": [
       "Berti",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Fellipe Jack",
       "Pecchia",
       "Sanchez"
@@ -1249,7 +1249,7 @@
       "Addai",
       "Ali Jassim",
       "Assane Diao",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Liberali",
       "Moise Kean"
      ],
@@ -1280,7 +1280,7 @@
      "impact": "moyen",
      "nb_sources": 32,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Mattia Liberali"
      ],
@@ -1312,7 +1312,7 @@
      "personnes": [
       "Baturina",
       "Broggian",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Milla",
       "Pecchia",
@@ -1334,7 +1334,7 @@
       "Baturina",
       "Broggian",
       "Cerri",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Diao",
       "Fellipe Jack",
       "Liberali",
@@ -1355,7 +1355,7 @@
      "nb_sources": 3,
      "personnes": [
       "Carlalberto Ludi",
-      "Cesc Fabregas"
+      "Cesc Fàbregas"
      ],
      "resume": "Le directeur sportif Ludi déclare que Fàbregas veut rester, que le club est prêt pour le mercato sans limites et trouve Esposito et Camello très bons.",
      "ton": "positif"
@@ -1387,7 +1387,7 @@
      "personnes": [
       "Camello",
       "Carlalberto Ludi",
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Esposito",
       "Nico Paz"
      ],
@@ -1403,7 +1403,7 @@
      "impact": "fort",
      "nb_sources": 10,
      "personnes": [
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Chalobah",
       "Nico Paz"
      ],
@@ -1419,7 +1419,7 @@
      "impact": "moyen",
      "nb_sources": 27,
      "personnes": [
-      "Cesc Fabregas",
+      "Cesc Fàbregas",
       "Douvikas",
       "Nico Paz"
      ],
@@ -1436,7 +1436,7 @@
      "nb_sources": 36,
      "personnes": [
       "Anastasios Douvikas",
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Nico Paz"
      ],
      "resume": "Como 1907 s'impose 3-0 contre la Juventus.",
@@ -1634,19 +1634,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.0 but par match, moyenne des compétitions 1.68",
-       "value": 89,
+       "raw": "3.0 but par match sur les 5 derniers, 2.39 sur la saison, moyenne des compétitions 1.68",
+       "value": 80,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match, moyenne 1.68",
-       "value": 82,
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.89 sur la saison, moyenne 1.68",
+       "value": 78,
        "weight": 8
       },
       {
@@ -1717,7 +1717,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 71
+     "value": 70
     },
     "motivation": {
      "components": [
@@ -2044,5 +2044,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }

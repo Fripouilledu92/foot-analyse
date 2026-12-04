@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T00:35:22Z",
+   "fetched_at": "2026-12-04T00:54:16Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 6,
@@ -163,7 +163,7 @@
      }
     ],
     "team": "Brentford FC",
-    "time": "2026-12-04T00:35:22Z",
+    "time": "2026-12-04T00:54:16Z",
     "title": "C. Wilson forfait"
    }
   ],
@@ -322,8 +322,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 67,
-    "team": 57
+    "opponent": 66,
+    "team": 58
    },
    "motivation": {
     "confidence": "faible",
@@ -346,9 +346,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -22.7,
+    "away": -22.5,
     "draw": -0.3,
-    "home": 23.0
+    "home": 22.8
    },
    "implied": {
     "away": 48.1,
@@ -357,9 +357,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 25.4,
+    "away": 25.6,
     "draw": 23.2,
-    "home": 51.4
+    "home": 51.2
    },
    "odds": {
     "away": 1.86,
@@ -375,7 +375,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-04T00:48:31Z",
+   "seen_at": "2026-12-04T00:55:10Z",
    "stale": null
   },
   "match": {
@@ -398,29 +398,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 16.6,
-   "away_win": 25.4,
+   "away_clean_sheet": 16.7,
+   "away_win": 25.6,
    "base": {
     "away_win": 24.7,
     "draw": 22.7,
     "home_win": 52.6
    },
-   "both_score": 58.2,
+   "both_score": 58.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -10,
-    "goal_shift_pct": -0.6,
+    "form_gap": -8,
+    "goal_shift_pct": -0.2,
     "level_note": null,
     "motivation_gap": 9
    },
    "draw": 23.2,
    "expected_goals": {
     "away": 1.2,
-    "home": 1.8
+    "home": 1.79
    },
-   "home_clean_sheet": 30.2,
-   "home_win": 51.4,
+   "home_clean_sheet": 30.0,
+   "home_win": 51.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -442,12 +442,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 6.4
+     "probability": 6.5
     }
    ],
    "matches_used": {
@@ -455,24 +455,24 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.6,
+   "over_2_5": 57.5,
    "score_grid": [
     [
      5.0,
      6.0,
      3.6,
-     1.4,
+     1.5,
      0.4
     ],
     [
      9.0,
      10.8,
-     6.4,
+     6.5,
      2.6,
      0.8
     ],
     [
-     8.1,
+     8.0,
      9.7,
      5.8,
      2.3,
@@ -486,7 +486,7 @@
      0.4
     ],
     [
-     2.2,
+     2.1,
      2.6,
      1.6,
      0.6,
@@ -635,19 +635,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.2 but par match, moyenne des compétitions 1.58",
-       "value": 70,
+       "raw": "2.2 but par match sur les 5 derniers, 1.92 sur la saison, moyenne des compétitions 1.58",
+       "value": 65,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match, moyenne 1.58",
-       "value": 81,
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.58",
+       "value": 76,
        "weight": 8
       },
       {
@@ -718,7 +718,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 67
+     "value": 66
     },
     "motivation": {
      "components": [
@@ -1059,7 +1059,7 @@
      "nb_sources": 79,
      "personnes": [
       "Elliot Anderson",
-      "Enzo Fernandez",
+      "Enzo Fernández",
       "Erling Haaland",
       "Jeremy Doku",
       "Maresca",
@@ -1304,19 +1304,19 @@
        "weight": 8
       },
       {
-       "definition": "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double",
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match, moyenne des compétitions 1.58",
-       "value": 51,
+       "raw": "1.6 but par match sur les 5 derniers, 2.22 sur la saison, moyenne des compétitions 1.58",
+       "value": 60,
        "weight": 8
       },
       {
-       "definition": "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé",
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match, moyenne 1.58",
-       "value": 49,
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.39 sur la saison, moyenne 1.58",
+       "value": 53,
        "weight": 8
       },
       {
@@ -1387,7 +1387,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 57
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -1684,5 +1684,5 @@
  "opponent": "Brentford FC",
  "opponent_fd_id": 402,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T00:48:32Z"
+ "updated_at": "2026-12-04T00:55:11Z"
 }
