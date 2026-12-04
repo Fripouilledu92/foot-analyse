@@ -1093,6 +1093,61 @@
      "ton": "positif"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transferts-brentford",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Provstgaard",
+      "Wiktor Nowak"
+     ],
+     "resume": "Actualités, transferts, rumeurs et mises à jour en direct concernant Brentford.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-brentford-manchester-city",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Enzo Maresca"
+     ],
+     "resume": "Compo probable et actualités confirmées de l'équipe pour Man City contre Brentford.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-brentford-arsenal",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Arsenal rend visite à Brentford avec l'objectif de protéger sa avance de six points au sommet de la Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-yarmolyuk-trabzonspor",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Yarmolyuk"
+     ],
+     "resume": "Yarmolyuk est ouvert à un prêt à Trabzonspor en provenance de Brentford.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-brentford-arsenal-1-1",
      "confirme": true,
@@ -1105,18 +1160,6 @@
      ],
      "resume": "Mikel Arteta exprime sa frustration après le match nul d'Arsenal à Brentford.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "rumeurs-transferts-brentford",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Actualités, transferts, rumeurs et mises à jour en direct concernant Brentford.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -1364,9 +1407,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1394,9 +1437,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 61
+     "value": 64
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -1645,5 +1688,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T19:16:45Z"
+ "updated_at": "2026-12-04T20:17:43Z"
 }
