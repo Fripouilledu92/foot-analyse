@@ -165,16 +165,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
     "opponent": 51,
-    "team": 68
+    "team": 64
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -3.0,
+    "away": -2.7,
     "draw": -1.6,
-    "home": 4.6
+    "home": 4.3
    },
    "implied": {
     "away": 39.6,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.6,
    "model": {
-    "away": 36.6,
+    "away": 36.9,
     "draw": 26.7,
-    "home": 36.7
+    "home": 36.4
    },
    "odds": {
     "away": 2.15,
@@ -212,7 +212,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-04T15:28:09Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Nottingham Forest FC",
@@ -224,8 +224,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.6,
-   "away_win": 36.6,
+   "away_clean_sheet": 28.8,
+   "away_win": 36.9,
    "base": {
     "away_win": 36.7,
     "draw": 26.7,
@@ -236,17 +236,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -12,
-    "goal_shift_pct": 0.2,
+    "goal_shift_pct": -0.4,
     "level_note": null,
-    "motivation_gap": 17
+    "motivation_gap": 13
    },
    "draw": 26.7,
    "expected_goals": {
-    "away": 1.25,
-    "home": 1.25
+    "away": 1.26,
+    "home": 1.24
    },
-   "home_clean_sheet": 28.7,
-   "home_win": 36.7,
+   "home_clean_sheet": 28.5,
+   "home_win": 36.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -256,14 +256,14 @@
      "probability": 12.8
     },
     {
-     "away": 0,
-     "home": 1,
-     "probability": 10.3
-    },
-    {
      "away": 1,
      "home": 0,
      "probability": 10.3
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 10.2
     },
     {
      "away": 0,
@@ -271,9 +271,9 @@
      "probability": 8.2
     },
     {
-     "away": 1,
-     "home": 2,
-     "probability": 8.0
+     "away": 2,
+     "home": 1,
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -286,26 +286,26 @@
     [
      8.2,
      10.3,
-     6.4,
+     6.5,
      2.7,
-     0.8
+     0.9
     ],
     [
-     10.3,
+     10.2,
      12.8,
-     8.0,
-     3.3,
-     1.0
+     8.1,
+     3.4,
+     1.1
     ],
     [
-     6.4,
+     6.3,
      8.0,
      5.0,
      2.1,
      0.7
     ],
     [
-     2.7,
+     2.6,
      3.3,
      2.1,
      0.9,
@@ -314,7 +314,7 @@
     [
      0.8,
      1.0,
-     0.7,
+     0.6,
      0.3,
      0.1
     ]
@@ -328,9 +328,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 36.5,
+     "away_win": 36.8,
      "draw": 27.0,
-     "home_win": 36.5
+     "home_win": 36.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -1096,7 +1096,62 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-newcastle-sunderland",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [],
+     "resume": "Aperçu du match de Premier League entre Newcastle United et Sunderland, où Newcastle cherche sa revanche dans le derby de Tyne-Wear.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-sunderland-tottenham-0-2",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Sunderland s'incline 0-2 face à Tottenham en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "defaite-liverpool-sunderland-2-1",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 19,
+     "personnes": [
+      "Alisson",
+      "Dayann Méthalie",
+      "Isidor"
+     ],
+     "resume": "Faits marquants de la Premier League : Liverpool bat Sunderland 2-1.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-trai-hume-avant-liverpool-newcastle",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Trai Hume"
+     ],
+     "resume": "Trai Hume appelle Sunderland à faire bloc avant un redoutable enchaînement face à Liverpool et Newcastle.",
+     "ton": "neutre"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1342,8 +1397,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "4 déclaration(s) : 0 positive(s), 0 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1372,9 +1427,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 70
+     "value": 65
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1588,5 +1643,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T15:28:54Z"
+ "updated_at": "2026-12-04T15:35:33Z"
 }
