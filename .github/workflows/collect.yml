@@ -63,6 +63,12 @@ jobs:
         if: always()
         continue-on-error: true
         run: python collector/odds.py
+      - name: Feuilles de match de la saison (Sportmonks)
+        if: always()
+        continue-on-error: true
+        env:
+          SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
+        run: python collector/sportmonks.py
       - name: Base des équipes observées
         if: always()
         run: python collector/teamdb.py

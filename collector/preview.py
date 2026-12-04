@@ -649,7 +649,8 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                           for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                           if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
     # Absents officiels (blessés, suspendus), publiés la veille et le jour du match.
-    missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers, results, opp_results)
+    missing = lineups.absences(tdir, m, team.get("af_id"), scorers, opp_scorers, results, opp_results,
+                               fd_ids=(team["fd_id"], opp_id))
     # Composition officielle : un fait, qui peut corriger l'estimation.
     lu = lineups.load(tdir, m)
     team_lu = opp_lu = None

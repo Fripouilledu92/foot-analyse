@@ -15,6 +15,7 @@ from datetime import timedelta
 import collect as c
 import news
 import teamdb
+import sportmonks
 
 BREAKING_WINDOW = timedelta(hours=24)
 BREAKING_CATEGORIES = ("blessure", "suspension", "discipline", "vie_du_groupe")
@@ -205,7 +206,7 @@ def pkey(name):
     return (parts[-1] + "|" + parts[0][0]) if parts else ""
 
 
-def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results):
+def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd_ids=(None, None)):
     """Absents annoncés par le fournisseur pour ce match, des deux côtés, chacun pesé selon ce qu'il change vraiment.
 
     Renvoie None si la liste n'est pas encore publiée (elle l'est la veille et le jour du match)."""
@@ -235,7 +236,11 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results):
             goal_part = (g["goals"] / goals) if goals else 0
             dates = set((history.get(str(x["team_id"]), {}).get(pkey(x["player"])) or {}).get("dates", []))
             # Base des équipes observées : matchs où il n'était pas sur la feuille, et sa part des occasions créées.
-            db = dbs.setdefault(x["team_id"], teamdb.load(x["team_id"]))
+            # Feuilles de match de toute la saison (Sportmonks) quand le championnat est couvert ; sinon, la base
+            # construite match après match depuis le lancement.
+            if x["team_id"] not in dbs:
+                dbs[x["team_id"]] = sportmonks.load(fd_ids[0] if mine else fd_ids[1]) or teamdb.load(x["team_id"])
+            db = dbs[x["team_id"]]
             dates |= teamdb.missed_dates(db, pkey(x["player"]), m["kickoff"][:10])
             ch = teamdb.chances(db, pkey(x["player"]), m["kickoff"][:10])
             # Niveau offensif : les buts, et les occasions créées dès qu'on en a observé assez (un créateur compte aussi).
