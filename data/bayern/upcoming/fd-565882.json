@@ -6,15 +6,15 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 92,
+    "availability": 95,
     "doubtful": 0,
-    "factor": 0.993,
-    "factor_defense": 1.01,
+    "factor": 1.0,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": 6,
+      "chance_matches": 9,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -24,8 +24,8 @@
       "reason": "Knee Injury",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -41,9 +41,9 @@
     "list": [
      {
       "assists": 10,
-      "chance_matches": 6,
-      "chance_share_pct": 12.0,
-      "chances_created": 12,
+      "chance_matches": 9,
+      "chance_share_pct": 11.3,
+      "chances_created": 19,
       "goals": 8,
       "key": true,
       "missed": 2,
@@ -63,9 +63,9 @@
      },
      {
       "assists": 3,
-      "chance_matches": 6,
-      "chance_share_pct": 1.0,
-      "chances_created": 1,
+      "chance_matches": 9,
+      "chance_share_pct": 2.4,
+      "chances_created": 4,
       "goals": 2,
       "key": true,
       "missed": 3,
@@ -85,31 +85,31 @@
      },
      {
       "assists": 1,
-      "chance_matches": 6,
-      "chance_share_pct": 0.0,
-      "chances_created": 0,
+      "chance_matches": 9,
+      "chance_share_pct": 2.4,
+      "chances_created": 4,
       "goals": 2,
-      "key": false,
+      "key": true,
       "missed": 10,
       "player": "J. Musiala",
       "reason": "Muscle Injury",
       "seen": {
-       "goals_against": 1.0,
+       "goals_against": 1.17,
        "goals_against_season": 1.06,
-       "goals_for": 2.6,
+       "goals_for": 2.5,
        "goals_for_season": 2.69,
-       "matches": 5,
-       "points_per_game": 2.2
+       "matches": 6,
+       "points_per_game": 2.0
       },
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 5 match(s) : 2.6 but(s) marqué(s) par match contre 2.69 en moyenne, 1.0 encaissé(s) contre 1.06 ; déjà absent d'environ 10 des 16 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+      "weight": "moyen",
+      "why": "sans lui sur 6 match(s) : 2.5 but(s) marqué(s) par match contre 2.69 en moyenne, 1.17 encaissé(s) contre 1.06 ; déjà absent d'environ 10 des 16 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": 6,
-      "chance_share_pct": 4.0,
-      "chances_created": 4,
+      "chance_matches": 9,
+      "chance_share_pct": 7.1,
+      "chances_created": 12,
       "goals": 2,
       "key": true,
       "missed": 2,
@@ -129,9 +129,9 @@
      },
      {
       "assists": 0,
-      "chance_matches": 6,
-      "chance_share_pct": 0.0,
-      "chances_created": 0,
+      "chance_matches": 9,
+      "chance_share_pct": 1.2,
+      "chances_created": 2,
       "goals": 0,
       "key": true,
       "missed": 3,
@@ -147,13 +147,13 @@
       },
       "status": "absent",
       "weight": "fort",
-      "why": "sans lui sur 3 match(s) : 1.0 but(s) marqué(s) par match contre 2.69 en moyenne, 0.67 encaissé(s) contre 1.06 ; a déjà manqué environ 3 des 16 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "why": "sans lui sur 3 match(s) : 1.0 but(s) marqué(s) par match contre 2.69 en moyenne, 0.67 encaissé(s) contre 1.06 ; a déjà manqué environ 3 des 16 matchs joués ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": 6,
-      "chance_share_pct": 8.0,
-      "chances_created": 8,
+      "chance_matches": 9,
+      "chance_share_pct": 6.5,
+      "chances_created": 11,
       "goals": 0,
       "key": false,
       "missed": 1,
@@ -173,22 +173,29 @@
      },
      {
       "assists": 0,
-      "chance_matches": 6,
-      "chance_share_pct": 11.0,
+      "chance_matches": 9,
+      "chance_share_pct": 6.5,
       "chances_created": 11,
       "goals": 0,
-      "key": true,
-      "missed": 0,
+      "key": false,
+      "missed": 2,
       "player": "K. Laimer",
       "reason": "Ankle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.06,
+       "goals_for": 4.5,
+       "goals_for_season": 2.69,
+       "matches": 2,
+       "points_per_game": 2.0
+      },
       "status": "absent",
-      "weight": "moyen",
-      "why": "titulaire habituel d'après les feuilles de match observées"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 2 match(s) : 4.5 but(s) marqué(s) par match contre 2.69 en moyenne, 1.0 encaissé(s) contre 1.06 ; a déjà manqué environ 2 des 16 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": 6,
+      "chance_matches": 9,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -210,7 +217,7 @@
      },
      {
       "assists": 0,
-      "chance_matches": 6,
+      "chance_matches": 9,
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
@@ -247,23 +254,6 @@
    },
    {
     "confirmed": true,
-    "detail": "K. Laimer (0 buts, 0 passes décisives) est annoncé absent : Ankle Injury.",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "absent",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "FC Bayern München",
-    "time": "2026-12-04T14:19:22Z",
-    "title": "K. Laimer forfait"
-   },
-   {
-    "confirmed": true,
     "detail": "S. Gnabry (0 buts, 0 passes décisives) est annoncé absent : Muscle Injury.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
@@ -295,6 +285,23 @@
     "team": "FC Bayern München",
     "time": "2026-12-04T14:19:22Z",
     "title": "A. Davies forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "J. Musiala (2 buts, 1 passes décisives) est annoncé absent : Muscle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "J. Musiala forfait"
    },
    {
     "confirmed": true,
@@ -496,9 +503,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 10.6,
-    "draw": 12.0,
-    "home": -22.5
+    "away": 10.7,
+    "draw": 12.1,
+    "home": -22.7
    },
    "implied": {
     "away": 7.2,
@@ -507,9 +514,9 @@
    },
    "margin_pct": 10.7,
    "model": {
-    "away": 17.8,
-    "draw": 22.6,
-    "home": 59.6
+    "away": 17.9,
+    "draw": 22.7,
+    "home": 59.4
    },
    "odds": {
     "away": 12.5,
@@ -550,19 +557,19 @@
      "draw": 13.3,
      "home_win": 77.8
     },
-    "factor_away": 0.973,
-    "factor_home": 0.606,
+    "factor_away": 0.98,
+    "factor_home": 0.6,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
    "away_clean_sheet": 16.4,
-   "away_win": 17.8,
+   "away_win": 17.9,
    "base": {
     "away_win": 8.9,
     "draw": 13.3,
     "home_win": 77.8
    },
-   "both_score": 48.8,
+   "both_score": 49.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -571,13 +578,13 @@
     "level_note": null,
     "motivation_gap": 22
    },
-   "draw": 22.6,
+   "draw": 22.7,
    "expected_goals": {
     "away": 0.88,
     "home": 1.81
    },
-   "home_clean_sheet": 41.7,
-   "home_win": 59.6,
+   "home_clean_sheet": 41.4,
+   "home_win": 59.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -589,7 +596,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 11.2
+     "probability": 11.1
     },
     {
      "away": 1,
@@ -612,7 +619,7 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 50.3,
+   "over_2_5": 50.4,
    "score_grid": [
     [
      6.8,
@@ -624,15 +631,15 @@
     [
      12.3,
      10.8,
-     4.7,
+     4.8,
      1.4,
      0.3
     ],
     [
-     11.2,
+     11.1,
      9.8,
      4.3,
-     1.2,
+     1.3,
      0.3
     ],
     [
@@ -659,9 +666,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 17.8,
-     "draw": 22.7,
-     "home_win": 59.4
+     "away_win": 18.0,
+     "draw": 22.8,
+     "home_win": 59.3
     },
     "effect": "presque neutre",
     "home": {
@@ -879,7 +886,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "value": 95,
        "weight": 7
       },
       {
@@ -1198,7 +1205,7 @@
      "date": "2026-12-04",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "fort",
-     "nb_sources": 6,
+     "nb_sources": 7,
      "personnes": [
       "Dayot Upamecano",
       "Nicolò Tresoldi",
@@ -1804,5 +1811,5 @@
  "opponent": "SC Paderborn 07",
  "opponent_fd_id": 29,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T16:05:20Z"
+ "updated_at": "2026-12-04T16:15:00Z"
 }
