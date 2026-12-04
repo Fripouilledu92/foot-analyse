@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # toujours la dernière version : une collecte mise en file ne doit pas partir de données périmées
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -76,6 +78,8 @@ jobs:
         if: always()
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_TIME_BUDGET: "150"
+          OPP_PRESS_BUDGET: "90"
         run: python collector/preview.py
       - name: Changements depuis la dernière collecte
         if: always()
@@ -90,5 +94,7 @@ jobs:
           git config user.email "collecte@users.noreply.github.com"
           git add data public
           git diff --cached --quiet || git commit -m "Données $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --quiet
+          # Si le dépôt a bougé entre-temps : on se replace dessus, et pour les fichiers de données en conflit
+          # c'est la version que cette collecte vient de produire (la plus récente) qui l'emporte.
+          git pull --rebase --quiet -X theirs || { git rebase --abort; git pull --quiet -X ours --no-edit; }
           git push
