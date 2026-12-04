@@ -84,6 +84,38 @@ def fetch():
     return out, None
 
 
+MARKET = "Moyenne du marché"
+
+
+def fetch_market():
+    """Cotes moyennes du marché pour les matchs à venir (fichier public de football-data.co.uk, mis à jour deux fois par
+    semaine). Sert de secours quand Winamax ne répond pas à notre serveur. Relu au plus toutes les 6 heures."""
+    import csv
+    import io
+    from zoneinfo import ZoneInfo
+    cache = c.DATA / "_state" / "market_odds.json"
+    old = c.read(cache, None)
+    if old and c.parse(old["fetched_at"]) > c.NOW - timedelta(hours=6):
+        rows = old["rows"]
+    else:
+        text, err = feeds.run(["https://www.football-data.co.uk/fixtures.csv", "--dump", "original", "--timeout", "25"], 50)
+        if text is None:
+            rows = (old or {}).get("rows", [])
+        else:
+            rows = []
+            for r in csv.DictReader(io.StringIO(text.lstrip("\ufeff"))):
+                try:
+                    o = [float(r.get("AvgH") or 0), float(r.get("AvgD") or 0), float(r.get("AvgA") or 0)]
+                    when = datetime.strptime(f"{r['Date']} {r.get('Time') or '15:00'}", "%d/%m/%Y %H:%M").replace(tzinfo=ZoneInfo("Europe/London"))
+                except (KeyError, ValueError, TypeError):
+                    continue
+                if all(x > 1 for x in o):
+                    rows.append({"home": r["HomeTeam"].strip(), "away": r["AwayTeam"].strip(), "start": c.iso(when.astimezone(timezone.utc)),
+                                 "odds": o, "tournament": r.get("Div")})
+            c.write(cache, {"fetched_at": c.iso(c.NOW), "rows": rows})
+    return [{**r, "start": c.parse(r["start"])} for r in rows]
+
+
 def implied(odds):
     """Probabilités implicites, marge du bookmaker retirée, et cette marge en pourcentage."""
     raw = [1 / o for o in odds]
@@ -96,9 +128,10 @@ def main():
         print("cotes : navigateur Obscura absent, étape ignorée")
         return
     offers, err = fetch()
+    market = fetch_market()
     if offers is None:
-        print(f"cotes Winamax non lues ({err}) : les dernières connues sont conservées")
-        return
+        print(f"cotes Winamax non lues ({err}) : secours sur la moyenne du marché ({len(market)} matchs), sinon dernières cotes connues")
+        offers = []
     teams = c.read(c.TEAMS_FILE, [])
     found = wanted = 0
     for t in teams:
@@ -113,14 +146,19 @@ def main():
             kickoff = c.parse(m["utc_date"])
             home = m["home"]["id"] == t["fd_id"]
             opp = [(m["away"] if home else m["home"])["name"]]
-            best = None
-            for o in offers:
-                if abs((o["start"] - kickoff).total_seconds()) > 3 * 3600:   # une rencontre peut être décalée de quelques heures
-                    continue
-                a, b = likeness(mine if home else opp, o["home"]), likeness(opp if home else mine, o["away"])
-                score = min(a, b) + 0.2 * max(a, b)
-                if min(a, b) >= 0.55 and max(a, b) >= 0.75 and (best is None or score > best[0]):
-                    best = (score, o)
+            def pick(pool, low, high):
+                found = None
+                for o in pool:
+                    if abs((o["start"] - kickoff).total_seconds()) > 3 * 3600:   # une rencontre peut être décalée de quelques heures
+                        continue
+                    a, b = likeness(mine if home else opp, o["home"]), likeness(opp if home else mine, o["away"])
+                    score = min(a, b) + 0.2 * max(a, b)
+                    if (min(a, b) >= low and max(a, b) >= high) and (found is None or score > found[0]):
+                        found = (score, o)
+                return found
+            best, book = pick(offers, 0.55, 0.75), "Winamax"
+            if not best:   # secours : moyenne du marché. Les noms y sont abrégés, mais la date et l'heure cadrent déjà le match.
+                best, book = pick(market, 0.3, 0.6), MARKET
             prev = old.get(m["utc_date"])
             if not best:
                 if prev:   # plus proposé (ou pas reconnu) : on garde la dernière cote connue, avec sa date
@@ -128,7 +166,9 @@ def main():
                 continue
             o = best[1]
             probs, margin = implied(o["odds"])
-            row = {"bookmaker": "Winamax", "label": f"{o['home']} – {o['away']}", "tournament": o["tournament"],
+            if prev and prev.get("bookmaker") not in (None, book):
+                prev = {k: v for k, v in prev.items() if k not in ("open", "previous")}   # autre source : l'historique des cotes ne se compare pas
+            row = {"bookmaker": book, "label": f"{o['home']} – {o['away']}", "tournament": o["tournament"],
                    "odds": {"home": o["odds"][0], "draw": o["odds"][1], "away": o["odds"][2]},
                    "implied": {"home": probs[0], "draw": probs[1], "away": probs[2]}, "margin_pct": margin,
                    "seen_at": c.iso(c.NOW),
@@ -139,10 +179,10 @@ def main():
                 row["previous"] = prev["previous"]
             keep[m["utc_date"]] = row
             found += 1
-        c.write(tdir / "odds.json", {"source": "winamax.fr (page publique des paris sur le football)", "fetched_at": c.iso(c.NOW),
+        c.write(tdir / "odds.json", {"source": "winamax.fr (page publique), ou moyenne du marché de football-data.co.uk en secours", "fetched_at": c.iso(c.NOW),
                                      "note": "Probabilité implicite = inverse de la cote, marge du bookmaker retirée. Information, pas un conseil de pari.",
                                      "matches": keep})
-    print(f"cotes Winamax : {len(offers)} matchs lus sur le site, {found} rattachés sur {wanted} matchs à venir des équipes suivies")
+    print(f"cotes : {len(offers)} matchs lus chez Winamax, {len(market)} dans la moyenne du marché, {found} rattachés sur {wanted} matchs à venir des équipes suivies")
 
 
 if __name__ == "__main__":
