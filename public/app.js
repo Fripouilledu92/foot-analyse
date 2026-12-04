@@ -513,7 +513,7 @@ function depthCard(d, i = 0) {
   if (!d) return "";
   return `<section class="card" style="--i:${i}"><div class="eyebrow">Sur quoi repose cette analyse ${pill(d.level === "complète" ? "fait" : d.level === "partielle" ? "" : "no", "Analyse " + d.level)}</div>
     <table>${d.checks.map((c) => `<tr><td>${esc(c.label.charAt(0).toUpperCase() + c.label.slice(1))}</td><td class="r">${esc(c.detail)}</td><td class="r">${c.ok ? pill("fait", "Suffisant") : pill("no", "Insuffisant")}</td></tr>`).join("")}</table>
-    <p class="fine">Seuils : 8 matchs joués, 50 articles analysés, 3 matchs avec statistiques par joueur. Les statistiques par joueur ne peuvent pas être récupérées pour les matchs passés : elles s'accumulent match après match.</p></section>`;
+    <p class="fine">Seuils : 8 matchs joués, 8 matchs avec buts attendus, 3 feuilles de match par joueur, 50 articles analysés. « Complète » : les quatre. « Partielle » : au moins deux. Les feuilles de match par joueur ne couvrent pour l'instant que la Premier League, la Bundesliga et l'Écosse.</p></section>`;
 }
 
 // ---------- qualité des occasions, gardien, profondeur, style ----------

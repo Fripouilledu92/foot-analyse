@@ -217,6 +217,23 @@
     "team": "Manchester City FC",
     "time": "2026-12-04T14:19:22Z",
     "title": "E. Anderson forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Manchester City : pas titulaires : Rayan Cherki (7 buts, 2 passes, absent du groupe), Antoine Semenyo (2 buts, 3 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Manchester City",
+    "time": "2026-12-04T15:56:19Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -394,13 +411,133 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-04T15:56:19Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 4,
+      "name": "Keane Lewis-Potter",
+      "status": "titulaire"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Dango Ouattara",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 4,
+      "name": "Kevin Schade",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Thiago",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Vitaly Janelt",
+      "status": "titulaire"
+     }
+    ],
+    "level": null,
+    "missing_key": [],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Caoimhín Kelleher",
+     "Sepp van den Berg",
+     "Yegor Yarmolyuk",
+     "Kevin Schade",
+     "Mathias Jensen",
+     "Igor Thiago",
+     "Dango Ouattara",
+     "Kristoffer Ajer",
+     "Keane Lewis-Potter",
+     "Vitaly Janelt",
+     "Michael Kayode"
+    ],
+    "summary_fr": "Brentford : tous les joueurs décisifs sont titulaires",
+    "team": "Brentford",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-04T15:56:19Z",
+    "coach": null,
+    "factor": 0.887,
+    "formation": null,
+    "goal_share_missing_pct": 22.5,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 16,
+      "name": "Erling Haaland",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 7,
+      "name": "Rayan Cherki",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Antoine Semenyo",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 4,
+      "goals": 1,
+      "name": "Joško Gvardiol",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Phil Foden",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Rayan Cherki",
+     "Antoine Semenyo"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Gianluigi Donnarumma",
+     "Marc Guéhi",
+     "Iliman Ndiaye",
+     "Erling Haaland",
+     "Jérémy Doku",
+     "Enzo Fernández",
+     "Josko Gvardiol",
+     "Ayyoub Bouaddi",
+     "Nico O'Reilly",
+     "Abdukodir Khusanov",
+     "Phil Foden"
+    ],
+    "summary_fr": "Manchester City : pas titulaires : Rayan Cherki (7 buts, 2 passes, absent du groupe), Antoine Semenyo (2 buts, 3 passes, absent du groupe)",
+    "team": "Manchester City",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -19.4,
+    "away": -21.5,
     "draw": -0.5,
-    "home": 19.9
+    "home": 22.0
    },
    "implied": {
     "away": 48.1,
@@ -409,9 +546,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 28.7,
+    "away": 26.6,
     "draw": 23.0,
-    "home": 48.3
+    "home": 50.4
    },
    "odds": {
     "away": 1.86,
@@ -445,19 +582,19 @@
      "draw": 22.8,
      "home_win": 46.6
     },
-    "factor_away": 0.921,
-    "factor_home": 1.02,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.887,
+    "factor_home": 1.0,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 17.6,
-   "away_win": 28.7,
+   "away_clean_sheet": 17.3,
+   "away_win": 26.6,
    "base": {
     "away_win": 30.6,
     "draw": 22.8,
     "home_win": 46.6
    },
-   "both_score": 60.0,
+   "both_score": 58.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -468,38 +605,38 @@
    },
    "draw": 23.0,
    "expected_goals": {
-    "away": 1.3,
-    "home": 1.74
+    "away": 1.23,
+    "home": 1.76
    },
-   "home_clean_sheet": 27.2,
-   "home_win": 48.3,
+   "home_clean_sheet": 29.3,
+   "home_win": 50.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.8
+     "probability": 10.9
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.4
+     "probability": 9.6
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.3
+     "probability": 8.9
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.8
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 7.0
+     "probability": 6.7
     }
    ],
    "matches_used": {
@@ -507,41 +644,41 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.6,
+   "over_2_5": 57.4,
    "score_grid": [
     [
-     4.8,
+     5.0,
      6.2,
-     4.0,
-     1.8,
-     0.6
-    ],
-    [
-     8.3,
-     10.8,
-     7.0,
-     3.1,
-     1.0
-    ],
-    [
-     7.2,
-     9.4,
-     6.1,
-     2.7,
-     0.9
-    ],
-    [
-     4.2,
-     5.5,
-     3.6,
-     1.5,
+     3.8,
+     1.6,
      0.5
     ],
     [
-     1.8,
+     8.9,
+     10.9,
+     6.7,
+     2.7,
+     0.8
+    ],
+    [
+     7.8,
+     9.6,
+     5.9,
      2.4,
+     0.7
+    ],
+    [
+     4.6,
+     5.6,
+     3.4,
+     1.4,
+     0.4
+    ],
+    [
+     2.0,
+     2.5,
      1.5,
-     0.7,
+     0.6,
      0.2
     ]
    ],
@@ -554,9 +691,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 28.8,
+     "away_win": 26.8,
      "draw": 23.5,
-     "home_win": 47.7
+     "home_win": 49.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -1808,5 +1945,5 @@
  "opponent": "Brentford FC",
  "opponent_fd_id": 402,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T15:49:26Z"
+ "updated_at": "2026-12-04T15:56:59Z"
 }

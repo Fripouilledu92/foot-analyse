@@ -103,6 +103,40 @@
     "team": "Leeds United FC",
     "time": "2026-12-04T14:19:22Z",
     "title": "D. James forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Ipswich Town : pas titulaires : Emersonn (3 buts, 1 passes, absent du groupe), Jack Clarke (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Ipswich Town",
+    "time": "2026-12-04T15:56:19Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Leeds United : pas titulaires : Noah Okafor (4 buts, 0 passes, absent du groupe), Sean Longstaff (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Leeds United",
+    "time": "2026-12-04T15:56:19Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -280,13 +314,130 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-04T15:56:19Z",
+    "coach": null,
+    "factor": 0.824,
+    "formation": null,
+    "goal_share_missing_pct": 35.3,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 5,
+      "name": "Dominic Calvert-Lewin",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 4,
+      "name": "Noah Okafor",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Sean Longstaff",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Jayden Bogle",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Noah Okafor",
+     "Sean Longstaff"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "James Trafford",
+     "Jayden Bogle",
+     "Gabriel Gudmundsson",
+     "Ethan Ampadu",
+     "Tarik Muharemović",
+     "Dominic Calvert-Lewin",
+     "Harry Wilson",
+     "Lukas Nmecha",
+     "Anton Stach",
+     "James Justin",
+     "Nico Elvedi"
+    ],
+    "summary_fr": "Leeds United : pas titulaires : Noah Okafor (4 buts, 0 passes, absent du groupe), Sean Longstaff (2 buts, 1 passes, absent du groupe)",
+    "team": "Leeds United",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-04T15:56:19Z",
+    "coach": null,
+    "factor": 0.853,
+    "formation": null,
+    "goal_share_missing_pct": 29.4,
+    "key_players": [
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Julio Enciso",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Emersonn",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Leif Davis",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Jack Clarke",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Zian Flemming",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Emersonn",
+     "Jack Clarke"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Darnell Furlong",
+     "Leif Davis",
+     "Issa Diop",
+     "Zian Flemming",
+     "Julio Enciso",
+     "Saša Lukić",
+     "Exequiel Palacios",
+     "Dara O'Shea",
+     "Christian Walton",
+     "Daizen Maeda",
+     "Abdoul Ouattara"
+    ],
+    "summary_fr": "Ipswich Town : pas titulaires : Emersonn (3 buts, 1 passes, absent du groupe), Jack Clarke (2 buts, 1 passes, absent du groupe)",
+    "team": "Ipswich Town",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 4.5,
-    "draw": 4.9,
-    "home": -9.4
+    "away": -0.4,
+    "draw": 2.7,
+    "home": -2.3
    },
    "implied": {
     "away": 14.9,
@@ -295,9 +446,9 @@
    },
    "margin_pct": 11.9,
    "model": {
-    "away": 19.4,
-    "draw": 25.2,
-    "home": 55.4
+    "away": 14.5,
+    "draw": 23.0,
+    "home": 62.5
    },
    "odds": {
     "away": 6,
@@ -331,19 +482,19 @@
      "draw": 20.4,
      "home_win": 64.7
     },
-    "factor_away": 1.099,
-    "factor_home": 0.745,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.853,
+    "factor_home": 0.824,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 20.4,
-   "away_win": 19.4,
+   "away_clean_sheet": 17.2,
+   "away_win": 14.5,
    "base": {
     "away_win": 14.9,
     "draw": 20.4,
     "home_win": 64.7
    },
-   "both_score": 44.6,
+   "both_score": 41.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -352,30 +503,30 @@
     "level_note": null,
     "motivation_gap": 5
    },
-   "draw": 25.2,
+   "draw": 23.0,
    "expected_goals": {
-    "away": 0.82,
-    "home": 1.59
+    "away": 0.7,
+    "home": 1.76
    },
-   "home_clean_sheet": 44.0,
-   "home_win": 55.4,
+   "home_clean_sheet": 49.6,
+   "home_win": 62.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 14.2
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 11.7
+     "probability": 15.0
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 11.3
+     "probability": 13.2
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 10.5
     },
     {
      "away": 1,
@@ -385,7 +536,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 9.0
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -393,39 +544,39 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.4,
+   "over_2_5": 44.6,
    "score_grid": [
     [
-     9.0,
-     7.4,
-     3.0,
-     0.8,
-     0.2
-    ],
-    [
-     14.2,
-     11.7,
-     4.8,
-     1.3,
-     0.3
-    ],
-    [
-     11.3,
-     9.3,
-     3.8,
-     1.0,
-     0.2
-    ],
-    [
+     8.5,
      6.0,
-     4.9,
-     2.0,
-     0.6,
+     2.1,
+     0.5,
      0.1
     ],
     [
+     15.0,
+     10.5,
+     3.7,
+     0.9,
+     0.2
+    ],
+    [
+     13.2,
+     9.3,
+     3.2,
+     0.8,
+     0.1
+    ],
+    [
+     7.8,
+     5.4,
+     1.9,
+     0.4,
+     0.1
+    ],
+    [
+     3.4,
      2.4,
-     2.0,
      0.8,
      0.2,
      0.0
@@ -440,9 +591,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 19.3,
-     "draw": 25.1,
-     "home_win": 55.6
+     "away_win": 14.4,
+     "draw": 22.8,
+     "home_win": 62.8
     },
     "effect": "presque neutre",
     "home": {
@@ -1454,5 +1605,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T15:35:33Z"
+ "updated_at": "2026-12-04T15:56:59Z"
 }
