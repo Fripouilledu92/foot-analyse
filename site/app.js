@@ -823,9 +823,80 @@ function crest(id, name, size = 28) {
   return `<span class="crest ${id ? "" : "none"}" style="--s:${size}px" aria-hidden="true">${id ? `<img src="${Number(id) >= 900000 ? `https://cdn.sportmonks.com/images/soccer/teams/${(Number(id) - 900000) % 32}/${Number(id) - 900000}.png` : `https://crests.football-data.org/${Number(id)}.png`}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('none');this.remove()">` : ""}<b>${esc(ini)}</b></span>`;
 }
 
+// ---------- filtre des matchs à venir ----------
+// Trois réglages. À leur valeur de départ, ils ne filtrent rien.
+const FILTER0 = { win: 40, draw: 40, odd: 1 };
+function favOf(m) {
+  if (!m.probs) return null;
+  const side = m.probs.home >= m.probs.away ? "home" : "away";
+  return { side, name: short(m[side].name), prob: m.probs[side], odd: m.odds ? m.odds[side] : null };
+}
+function filterActive() { const f = state.filter || FILTER0; return f.win > FILTER0.win || f.draw < FILTER0.draw || f.odd > FILTER0.odd; }
+function passes(m) {
+  const f = state.filter || FILTER0, v = favOf(m);
+  if (f.win > FILTER0.win && (!v || v.prob < f.win)) return false;
+  if (f.draw < FILTER0.draw && (!m.probs || m.probs.draw > f.draw)) return false;
+  if (f.odd > FILTER0.odd && (!v || v.odd == null || v.odd < f.odd)) return false;
+  return true;
+}
+function filterLabels() {
+  const f = state.filter || FILTER0;
+  return { win: f.win > FILTER0.win ? `${f.win} % ou plus` : "sans limite", draw: f.draw < FILTER0.draw ? `${f.draw} % ou moins` : "sans limite",
+    odd: f.odd > FILTER0.odd ? `${odd(f.odd)} ou plus` : "sans limite" };
+}
+function filterPanel() {
+  const f = state.filter || FILTER0, l = filterLabels();
+  const line = (key, title, min, max, step, value, label, hint) => `<label class="flt"><span class="t">${title}<b data-out="${key}">${label}</b></span>
+    <input type="range" data-flt="${key}" min="${min}" max="${max}" step="${step}" value="${value}" aria-label="${title}"><span class="fine">${hint}</span></label>`;
+  return `<details class="more fold" id="fx-filter" ${state.filterOpen ? "open" : ""}><summary><span>Filtrer les matchs</span><small id="fx-count">${filterActive() ? "filtre actif" : "choisir des critères"}</small></summary>
+    <div class="flts">
+      ${line("win", "Chances de victoire du favori", 40, 90, 5, f.win, l.win, "Le favori est l'équipe à qui notre analyse donne le plus de chances de gagner.")}
+      ${line("draw", "Chances de match nul", 10, 40, 1, f.draw, l.draw, "Pour écarter les matchs que l'analyse juge serrés.")}
+      ${line("odd", "Cote du favori", 1, 3, 0.05, f.odd, l.odd, "Cote relevée chez le bookmaker pour la victoire du favori. Un match sans cote connue est écarté dès que ce critère est réglé.")}
+    </div>
+    <p style="margin-top:10px"><button class="chip" id="fx-reset">Tout remettre à zéro</button></p>
+    <p class="fine">Outil de tri, pas un conseil de pari. Les probabilités sont des estimations, et le marché est en moyenne plus précis que nous.</p></details>`;
+}
+function fxList() {
+  const all = state.fxAll || [], row = state.fxRow;
+  if (!all.length) return `<p class="note">Aucun match à venir connu.</p>`;
+  if (!filterActive()) {
+    const first = all.slice(0, 15), later = all.slice(15);
+    return `<div class="fxs">${first.map(row).join("")}</div>
+      ${later.length ? `<details class="more fold"><summary><span>${later.length > 1 ? `Les ${later.length} matchs suivants` : "Le match suivant"}</span><small>jusqu'au ${fmt(later[later.length - 1].kickoff, { day: "numeric", month: "long" })}</small></summary>
+        <div class="fxs">${later.map(row).join("")}</div></details>` : ""}`;
+  }
+  const hit = all.filter(passes);
+  const note = (m) => { const v = favOf(m); return v ? `<div class="fav">Favori : <b>${esc(v.name)}</b> · ${fr(v.prob, 0)} %${v.odd != null ? ` · cote ${odd(v.odd)}` : " · cote inconnue"} · nul ${fr(m.probs.draw, 0)} %</div>` : ""; };
+  return `<p class="sub" style="margin:12px 0 4px"><b>${hit.length}</b> match${hit.length > 1 ? "s correspondent" : " correspond"} sur ${all.length}, d'ici le ${fmt(all[all.length - 1].kickoff, { day: "numeric", month: "long" })}.</p>
+    ${hit.length ? `<div class="fxs">${hit.map((m) => row(m).replace(/<\/div>\s*$/, note(m) + "</div>")).join("")}</div>` : `<p class="note">Aucun match ne remplit ces critères. Desserre un réglage.</p>`}`;
+}
+function bindMatchRows(root) {
+  root.querySelectorAll("[data-open]").forEach((el) => {
+    el.addEventListener("click", () => openTeam(el.dataset.open, "matchs", { key: el.dataset.key, kickoff: el.dataset.kickoff, home: el.dataset.home, away: el.dataset.away, competition: el.dataset.comp }));
+    el.addEventListener("pointerenter", () => loadTeam(el.dataset.open), { once: true });
+    el.addEventListener("touchstart", () => loadTeam(el.dataset.open), { once: true, passive: true });
+  });
+  bindTips(root);
+}
+function bindFilter() {
+  const box = $("#fx-filter"), list = $("#fx-list");
+  if (!box || !list) return;
+  box.addEventListener("toggle", () => { state.filterOpen = box.open; });
+  const refresh = () => { const l = filterLabels();
+    Object.keys(l).forEach((k) => { const o = box.querySelector(`[data-out="${k}"]`); if (o) o.textContent = l[k]; });
+    $("#fx-count").textContent = filterActive() ? `${(state.fxAll || []).filter(passes).length} match(s)` : "choisir des critères";
+    list.innerHTML = fxList(); bindMatchRows(list); };
+  box.querySelectorAll("[data-flt]").forEach((inp) => inp.addEventListener("input", () => {
+    state.filter = { ...(state.filter || FILTER0), [inp.dataset.flt]: Number(inp.value) }; refresh(); }));
+  $("#fx-reset").addEventListener("click", () => { state.filter = { ...FILTER0 };
+    box.querySelectorAll("[data-flt]").forEach((inp) => { inp.value = FILTER0[inp.dataset.flt]; }); refresh(); });
+}
+
 // ---------- Mes équipes ----------
 function renderEquipes() {
-  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 60);
+  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3);
+  state.fxAll = next;
   const row = (m) => { const p = m.probs;
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
@@ -834,6 +905,7 @@ function renderEquipes() {
         <span class="num">${fr(p.home, 0)} · ${fr(p.draw, 0)} · ${fr(p.away, 0)} %</span>` : `<span class="sub">probabilités N/A</span>`}
         ${m.odds ? `<span class="num cote" data-tip="Cotes Winamax : victoire à domicile, nul, victoire à l'extérieur">cotes ${odd(m.odds.home)} · ${odd(m.odds.draw)} · ${odd(m.odds.away)}</span>` : ""}
         ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
+  state.fxRow = row;
   const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
   const cards = state.teams.map((t, i) => {
     const s = t.summary || {};
@@ -854,9 +926,8 @@ function renderEquipes() {
       <input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 220px;font-size:1rem;padding:10px 14px"></div>${state.db ? `<p class="fine" style="margin-top:10px">Base de données : ${state.db.teams} équipes déjà observées (suivies, adversaires et clubs de leurs championnats), ${state.db.sheets} feuilles de match détaillées depuis le ${day(state.db.first)}. Elle grossit à chaque collecte et sert dès qu'une de ces équipes devient un adversaire.</p>` : ""}</section>
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
       <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : victoire à domicile, nul, victoire à l'extérieur.</p>
-      <div class="fxs">${rows || `<p class="note">Aucun match à venir connu.</p>`}</div>
-      ${later.length ? `<details class="more fold"><summary><span>${later.length > 1 ? `Les ${later.length} matchs suivants` : "Le match suivant"}</span><small>jusqu'au ${fmt(later[later.length - 1].kickoff, { day: "numeric", month: "long" })}</small></summary>
-        <div class="fxs">${later.map(row).join("")}</div></details>` : ""}</section>
+      ${filterPanel()}
+      <div id="fx-list">${fxList()}</div></section>
     ${pastCard(2)}
     ${cards}
     <section class="card c6" style="--i:${state.teams.length + 2}" data-name="ajouter"><div class="eyebrow">Ajouter une équipe</div><h2>Suivre une nouvelle équipe</h2>
@@ -914,6 +985,7 @@ function render(quiet = false) {
     const out = box.querySelector(".strong-out"); out.innerHTML = strongRing(JSON.parse(box.dataset.strong), th); bindTips(out);
   })));
   bindTips(main); reveal(quiet);
+  bindFilter();
   main.querySelectorAll("[data-past]").forEach((el) => el.addEventListener("click", () => openTeam(el.dataset.past, "verification")));
   main.querySelectorAll("[data-open]").forEach((el) => {
     el.addEventListener("click", () => openTeam(el.dataset.open, "matchs", { key: el.dataset.key, kickoff: el.dataset.kickoff, home: el.dataset.home, away: el.dataset.away, competition: el.dataset.comp }));
