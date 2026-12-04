@@ -45,6 +45,17 @@ def strong(r):
     return [r["predicted"][side], r["actual"] == side]
 
 
+def market_record(scored):
+    """Sur les matchs jugés où une cote était connue au gel : notre précision et celle du marché, sur les mêmes matchs."""
+    both = [r for r in scored if r.get("market_brier") is not None]
+    if not both:
+        return None
+    return {"matches": len(both), "ours": round(sum(r["brier"] for r in both) / len(both), 3),
+            "market": round(sum(r["market_brier"] for r in both) / len(both), 3),
+            "ours_favorite": sum(bool(r["favorite_correct"]) for r in both),
+            "market_favorite": sum(bool(r["market_favorite_correct"]) for r in both)}
+
+
 def main():
     teams = read(ROOT / "config" / "teams.json")
     if not teams:
@@ -137,7 +148,8 @@ def main():
             away = {"id": p.get("opponent_fd_id"), "name": p["opponent"]} if p["home"] else {"id": t.get("fd_id"), "name": t["name"]}
             entry = {"key": p["key"], "kickoff": p["kickoff"], "competition": p["competition"], "home": home, "away": away, "slug": t["slug"],
                      "frozen": bool(p.get("frozen")),
-                     "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None}
+                     "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None,
+                     "odds": ((p.get("facts") or {}).get("market") or {}).get("odds")}
             k = (p["kickoff"], tuple(sorted(x["name"][:6] for x in (home, away))))
             if k not in coming or (entry["probs"] and not coming[k]["probs"]):
                 coming[k] = entry
@@ -160,7 +172,8 @@ def main():
     record = {"judged": len(scored), "favorite_correct": sum(bool(r["favorite_correct"]) for r in scored),
               "score_in_top5": sum(bool(r["score_in_top5"]) for r in scored),
               "mean_brier": round(sum(r["brier"] for r in scored) / len(scored), 3) if scored else None,
-              "strong": [strong(r) for r in scored]}
+              "strong": [strong(r) for r in scored],
+              "market": market_record(scored)}
 
     dump(DIST / "data" / "index.json", {
         "past": past[:20], "record": record,

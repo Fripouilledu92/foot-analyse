@@ -32,9 +32,9 @@ FINISHED = {"FT", "AET", "PEN"}  # match terminé
 DEAD = {"PST", "CANC", "ABD", "AWD", "WO"}  # reporté, annulé, arrêté : rien à capturer
 MATCH_LENGTH = timedelta(minutes=105)
 FD_TTL = timedelta(hours=3)
-AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour : au-delà du premier seuil, plus de matchs de référence
+AF_SOFT, AF_HARD = 60, 96  # requêtes API-Football par jour. Les matchs de référence passent après la réserve (af_reserve)
 REF_PER_RUN = 6  # matchs de référence capturés par passage, au plus
-LINEUP_BEFORE = timedelta(minutes=80)
+LINEUP_BEFORE = timedelta(minutes=50)  # avant, la composition n'est presque jamais publiée : chaque essai coûte une requête
 FINAL_AFTER = timedelta(hours=12)  # les stats sont parfois corrigées dans les heures qui suivent
 REFRESH_DAY = timedelta(hours=12)
 
@@ -112,7 +112,32 @@ def af_used(add=0):
     return b["calls"]
 
 
+_AF_MEMO = {}
+
+
 def af_get(path, **params):
+    # Un match entre deux équipes suivies n'est demandé qu'une fois par passage, pas une fois par équipe.
+    memo = (path, tuple(sorted(params.items()))) if path == "/fixtures" and "id" in params else None
+    if memo in _AF_MEMO:
+        return _AF_MEMO[memo]
+    resp = _af_get(path, **params)
+    if memo:
+        _AF_MEMO[memo] = resp
+    return resp
+
+
+def af_reserve(index):
+    """Requêtes à garder pour l'essentiel d'ici minuit : compositions et feuilles de match des équipes suivies,
+    listes du jour et absents. Les matchs « de référence » (autres clubs) ne passent qu'avec ce qui reste."""
+    today = NOW.strftime("%Y-%m-%d")
+    pending = {fid for idx in index.values() for fid, fx in idx.items()
+               if fx["utc_date"][:10] == today and not fx.get("final") and not (fx.get("captured_at") and fx.get("has_player_stats"))}
+    late = {fid for idx in index.values() for fid, fx in idx.items()
+            if fx["utc_date"][:10] < today and not fx.get("final") and not fx.get("missed")}
+    return 3 * len(pending) + len(late) + 8
+
+
+def _af_get(path, **params):
     if af_used() >= AF_HARD:
         raise RuntimeError("quota API-Football du jour presque épuisé, appel reporté")
     af_used(1)
@@ -357,10 +382,12 @@ def collect_api_football(teams):
     for f in (DATA / "_injuries").glob("*.json"):
         if f.stem < window[0]:
             f.unlink()
-    collect_reference(pool, window, {fid for idx in index.values() for fid in idx})
+    reserve = af_reserve(index)
+    print(f"API-Football : {af_used()} requêtes utilisées aujourd'hui, {reserve} réservées aux équipes suivies d'ici minuit")
+    collect_reference(pool, window, {fid for idx in index.values() for fid in idx}, reserve)
 
 
-def collect_reference(pool, window, tracked):
+def collect_reference(pool, window, tracked, reserve=0):
     """Capture les autres matchs terminés des mêmes compétitions, pour comparer les joueurs
     à ceux de la saison en cours. Limité à quelques matchs par passage pour ménager le quota."""
     done = 0
@@ -370,7 +397,7 @@ def collect_reference(pool, window, tracked):
         if px["utc_date"][:10] not in window or px["status"] in DEAD or px["tries"] >= 4:
             px["dropped"] = px["utc_date"][:10] < window[0] or px["status"] in DEAD or px["tries"] >= 4
             continue
-        if NOW < parse(px["utc_date"]) + timedelta(minutes=150) or done >= REF_PER_RUN or af_used() >= AF_SOFT:
+        if NOW < parse(px["utc_date"]) + timedelta(minutes=150) or done >= REF_PER_RUN or af_used() + reserve >= AF_HARD - 2:
             continue
         done += 1
         px["tries"] += 1

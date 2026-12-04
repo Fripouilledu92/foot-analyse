@@ -51,6 +51,10 @@ jobs:
       - name: Calculer les notes
         if: always()
         run: python collector/ratings.py
+      - name: Lire les cotes Winamax
+        if: always()
+        continue-on-error: true
+        run: python collector/odds.py
       - name: Base des équipes observées
         if: always()
         run: python collector/teamdb.py

@@ -349,6 +349,7 @@ function renderMatch(p, team, i, open = i === 0) {
       buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.
       ${m.levels ? `<br><b>Niveau des championnats.</b> Peu de matchs européens ont été joués : la force de chaque équipe dans son championnat est ajoutée, ramenée au niveau de ce championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)} ; Premier League = 1). Les matchs européens comptent pour ${m.levels.home.european_weight_pct} %. Ces coefficients sont une estimation de départ.` : ""}
       ${m.context.level_note ? `<br><b>Forme.</b> ${esc(m.context.level_note.charAt(0).toUpperCase() + m.context.level_note.slice(1))}.` : ""}</div>` : ""}
+    ${marketBlock(p.facts.market, homeName, awayName)}
     ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
     : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>`;
   const indic = m.available ? `<div class="rings">
@@ -499,8 +500,27 @@ function recordRings(s) {
     <div>${ring(s.judged ? (100 * s.favorite_correct) / s.judged : null, { size: 112, stroke: 12, text: `${s.favorite_correct}/${s.judged}`, sub: "favoris justes", color: "var(--green)" })}<div class="lab">Le favori annoncé<br>a gagné</div></div>
     <div>${ring(s.judged ? (100 * (s.score_in_top5 ?? 0)) / s.judged : null, { size: 112, stroke: 12, text: `${s.score_in_top5 ?? 0}/${s.judged}`, sub: "scores vus", color: "var(--teal)" })}<div class="lab">Score exact parmi<br>nos 5 probables</div></div>
     <div>${ring(s.mean_brier === null || s.mean_brier === undefined ? null : Math.max(0, 100 * (1 - s.mean_brier / 0.667)), { size: 112, stroke: 12, text: fr(s.mean_brier, 2), sub: "Brier", tipText: "0 = parfait · 0,667 = hasard" })}<div class="lab">Précision des<br>probabilités</div></div>
-    ${strongCell(s.strong)}</div>`;
+    ${strongCell(s.strong)}</div>
+    ${s.market ? `<p class="note">Faisons-nous mieux que le marché ? Sur ${s.market.matches} match(s) où une cote Winamax était connue au moment du gel : notre précision ${fr(s.market.ours, 3)}, celle du marché ${fr(s.market.market, 3)} (plus bas = plus précis). Favori juste : nous ${s.market.ours_favorite}, le marché ${s.market.market_favorite}.${s.market.matches < 30 ? " Trop peu de matchs pour conclure." : ""}</p>` : ""}`;
 }
+// ---------- cotes du bookmaker ----------
+const odd = (x) => (x == null ? "N/A" : Number(x).toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+function marketBlock(k, homeName, awayName) {
+  if (!k || !k.odds) return "";
+  const cols = [["home", short(homeName)], ["draw", "Match nul"], ["away", short(awayName)]];
+  const move = (key) => { const o = k.open?.odds?.[key], n = k.odds[key];   // une cote qui baisse = le marché y croit davantage
+    return o == null || o === n ? "" : `<span class="dl ${n < o ? "up" : "down"}" data-tip="Première cote vue : ${odd(o)}, le ${dateTime(k.open.at)}. Une cote qui baisse signifie que le marché y croit davantage.">${n < o ? "▼" : "▲"} ${odd(o)}</span>`; };
+  const big = k.gap ? cols.map(([key, name]) => [Math.abs(k.gap[key]), key, name]).sort((a, b) => b[0] - a[0])[0] : null;
+  return `<div class="market"><div class="row" style="justify-content:space-between;align-items:baseline"><h3 style="margin:0">Cotes ${esc(k.bookmaker || "Winamax")} ${pill("fait", "Fait")}</h3>
+      <span class="fine">${k.stale ? "dernière cote connue, " : "relevées "}${dateTime(k.seen_at)}</span></div>
+    <div class="mk">${cols.map(([key, name]) => `<div><span class="n">${esc(name)}</span><b>${odd(k.odds[key])}</b>${move(key)}
+      <span class="s">marché ${fr(k.implied[key], 0)} %${k.model ? ` · nous ${fr(k.model[key], 0)} %` : ""}</span>
+      ${k.gap ? `<span class="g ${Math.abs(k.gap[key]) < 3 ? "" : k.gap[key] > 0 ? "plus" : "moins"}">${k.gap[key] > 0 ? "+" : "−"}${fr(Math.abs(k.gap[key]), 0)} pts</span>` : ""}</div>`).join("")}</div>
+    <p class="fine">${pill("estimation", "Estimation")} « Marché » : la probabilité que la cote sous-entend, une fois retirée la marge du bookmaker (${fr(k.margin_pct)} % ici). « Nous » : notre estimation.
+      ${big ? (big[0] < 5 ? "Les deux sont proches : notre analyse et le marché disent la même chose." : `Plus gros écart : ${esc(big[2])}, ${fr(big[0], 0)} points. Un grand écart veut souvent dire que le marché sait quelque chose que nos données n'ont pas (ou l'inverse) : c'est un signal à vérifier, pas un conseil.`) : ""}</p>
+    <p class="fine">Information seulement, pas un conseil de pari. Les jeux d'argent comportent des risques : joueurs-info-service.fr, 09 74 75 13 13.</p></div>`;
+}
+
 // Quatrième anneau, aligné avec les trois autres : quand une équipe est annoncée gagnante à X % ou plus, gagne-t-elle ?
 // Le seuil se règle sous l'anneau, de 50 à 80 %.
 const STRONG_STEPS = [50, 55, 60, 65, 70, 75, 80];
@@ -755,6 +775,7 @@ function renderEquipes() {
       <div class="who"><span>${crest(m.home.id, m.home.name, 26)}${esc(short(m.home.name))}</span><span>${crest(m.away.id, m.away.name, 26)}${esc(short(m.away.name))}</span></div>
       <div class="odds">${p ? `<div class="mini"><i style="flex:${p.home};background:var(--blue)"></i><i style="flex:${p.draw};background:var(--gray)"></i><i style="flex:${p.away};background:var(--orange)"></i></div>
         <span class="num">${fr(p.home, 0)} · ${fr(p.draw, 0)} · ${fr(p.away, 0)} %</span>` : `<span class="sub">probabilités N/A</span>`}
+        ${m.odds ? `<span class="num cote" data-tip="Cotes Winamax : victoire à domicile, nul, victoire à l'extérieur">cotes ${odd(m.odds.home)} · ${odd(m.odds.draw)} · ${odd(m.odds.away)}</span>` : ""}
         ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
   const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
   const cards = state.teams.map((t, i) => {
@@ -892,7 +913,7 @@ function stamp(meta) {
   $("#updated").innerHTML = `<i class="dot ${late || age === null ? "stale" : active ? "" : "idle"}"></i>Dernière collecte ${dateTime(meta.updated_at)}`
     + (late ? ` <span class="err">· données vieilles de ${Math.round(age)} h, la collecte semble arrêtée</span>` : "")
     + (!active ? ` <span>· prochaine collecte à 14 h</span>` : "")
-    + ((meta.errors || []).length ? ` <span class="err">· ${meta.errors.length} erreur(s) au dernier passage : ${esc(meta.errors[0])}</span>` : "");
+    + ((meta.errors || []).length ? ` <span class="err" title="${esc(meta.errors.slice(0, 3).join(" · ").slice(0, 300))}">· ${meta.errors.length} incident${meta.errors.length > 1 ? "s" : ""} au dernier passage (détail au survol)</span>` : "");
 }
 
 async function start() {

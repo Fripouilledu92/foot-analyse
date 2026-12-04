@@ -116,6 +116,20 @@ LEVEL = {"PL": 1.00, "PD": 0.92, "SA": 0.92, "BL1": 0.90, "FL1": 0.86, "BSA": 0.
 EURO_PRIOR = 6   # nombre de matchs européens à partir duquel ils pèsent autant que le championnat
 
 
+def market_for(tdir, m, estimate):
+    """Cotes Winamax de ce match, probabilités implicites (marge retirée) et écart avec notre estimation."""
+    rows = c.read(tdir / "odds.json", {}).get("matches", {})
+    row = rows.get(m["kickoff"]) or next((v for k, v in rows.items() if k[:10] == m["kickoff"][:10]), None)
+    if not row:
+        return None
+    out = {k: row.get(k) for k in ("bookmaker", "odds", "implied", "margin_pct", "seen_at", "open", "previous", "stale")}
+    if estimate.get("available"):
+        ours = {"home": estimate["home_win"], "draw": estimate["draw"], "away": estimate["away_win"]}
+        out["model"] = ours
+        out["gap"] = {k: round(ours[k] - row["implied"][k], 1) for k in ours}   # positif : nous y croyons plus que le marché
+    return out
+
+
 _EVERY = {}
 
 
@@ -635,6 +649,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                                   "effect": "L'estimation de buts de cette équipe a été corrigée.",
                                   "sources": [{"media": "API-Football", "reliability": "officiel", "link": None}]})
     facts = {
+        "market": market_for(tdir, m, estimate),
         "absences": missing,
         "comparable": fair,
         "breaking": alerts,
@@ -717,6 +732,12 @@ def verdicts(team, tdir):
                 row["base_predicted"] = est["base"]
                 row["base_brier"] = round(sum((bp[k] - (k == actual)) ** 2 for k in bp), 3)
                 row["base_favorite_correct"] = max(bp, key=bp.get) == actual
+            mk = ((p.get("facts") or {}).get("market") or {}).get("implied")
+            if mk:   # ce que le marché annonçait au moment du gel : pour voir si nous faisons mieux ou moins bien que lui
+                mp = {"home_win": mk["home"] / 100, "draw": mk["draw"] / 100, "away_win": mk["away"] / 100}
+                row["market_predicted"] = {k: round(100 * v, 1) for k, v in mp.items()}
+                row["market_brier"] = round(sum((mp[k] - (k == actual)) ** 2 for k in mp), 3)
+                row["market_favorite_correct"] = max(mp, key=mp.get) == actual
             row.update({"predicted": {k: est[k] for k in probs}, "favorite": favorite,
                         "favorite_correct": favorite == actual,
                         "score_in_top5": any(x["home"] == s["home"] and x["away"] == s["away"]
