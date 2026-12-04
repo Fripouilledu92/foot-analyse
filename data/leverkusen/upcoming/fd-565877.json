@@ -150,10 +150,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 3,
-    "availability": 88,
+    "availability": 70,
     "doubtful": 0,
-    "factor": 0.962,
-    "factor_defense": 0.98,
+    "factor": 0.978,
+    "factor_defense": 1.076,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -168,15 +168,15 @@
       "reason": "Calf Injury",
       "seen": {
        "goals_against": 1.0,
-       "goals_against_season": 1.64,
+       "goals_against_season": 1.19,
        "goals_for": 2.0,
-       "goals_for_season": 2.36,
+       "goals_for_season": 2.25,
        "matches": 1,
        "points_per_game": 3.0
       },
       "status": "absent",
-      "weight": "l'équipe fait mieux sans lui",
-      "why": "sans lui sur 1 match(s) : 2.0 but(s) marqué(s) par match contre 2.36 en moyenne, 1.0 encaissé(s) contre 1.64 ; joue très peu d'après les feuilles de match observées"
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 1 match(s) : 2.0 but(s) marqué(s) par match contre 2.25 en moyenne, 1.0 encaissé(s) contre 1.19 ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -199,21 +199,21 @@
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 8,
       "player": "M. Terrier",
       "reason": "Muscle Injury",
       "seen": {
        "goals_against": 1.62,
-       "goals_against_season": 1.64,
+       "goals_against_season": 1.19,
        "goals_for": 2.25,
-       "goals_for_season": 2.36,
+       "goals_for_season": 2.25,
        "matches": 8,
        "points_per_game": 1.88
       },
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 8 match(s) : 2.25 but(s) marqué(s) par match contre 2.36 en moyenne, 1.62 encaissé(s) contre 1.64 ; déjà absent d'environ 8 des 11 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+      "weight": "fort",
+      "why": "sans lui sur 8 match(s) : 2.25 but(s) marqué(s) par match contre 2.25 en moyenne, 1.62 encaissé(s) contre 1.19 ; déjà absent d'environ 8 des 16 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -236,6 +236,23 @@
     "team": "Borussia Mönchengladbach",
     "time": "2026-12-04T14:19:22Z",
     "title": "D. Hashioka forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "M. Terrier (0 buts, 0 passes décisives) est annoncé absent : Muscle Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Bayer 04 Leverkusen",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "M. Terrier forfait"
    }
   ],
   "common_opponents": {
@@ -394,7 +411,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 36,
-    "team": 65
+    "team": 76
    },
    "motivation": {
     "confidence": "faible",
@@ -409,7 +426,7 @@
      "Fraîcheur"
     ],
     "opponent": 56,
-    "team": 49
+    "team": 52
    }
   },
   "head_to_head": [],
@@ -417,9 +434,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 1.0,
-    "draw": -0.5,
-    "home": -0.4
+    "away": -1.2,
+    "draw": -3.0,
+    "home": 4.3
    },
    "implied": {
     "away": 11.8,
@@ -428,9 +445,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 12.8,
-    "draw": 14.8,
-    "home": 72.4
+    "away": 10.6,
+    "draw": 12.3,
+    "home": 77.1
    },
    "odds": {
     "away": 7.95,
@@ -453,7 +470,7 @@
      "home": 1.2
     }
    },
-   "seen_at": "2026-12-04T17:12:49Z",
+   "seen_at": "2026-12-04T17:19:09Z",
    "stale": null
   },
   "match": {
@@ -467,38 +484,38 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 13.6,
-     "draw": 15.1,
-     "home_win": 71.3
+     "away_win": 12.7,
+     "draw": 13.7,
+     "home_win": 73.6
     },
-    "factor_away": 1.0,
-    "factor_home": 0.983,
+    "factor_away": 1.098,
+    "factor_home": 1.0,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 4.8,
-   "away_win": 12.8,
+   "away_clean_sheet": 4.2,
+   "away_win": 10.6,
    "base": {
-    "away_win": 13.6,
-    "draw": 15.1,
-    "home_win": 71.3
+    "away_win": 12.7,
+    "draw": 13.7,
+    "home_win": 73.6
    },
-   "both_score": 67.9,
+   "both_score": 67.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 29,
-    "goal_shift_pct": 4.9,
+    "form_gap": 40,
+    "goal_shift_pct": 7.7,
     "level_note": null,
-    "motivation_gap": -7
+    "motivation_gap": -4
    },
-   "draw": 14.8,
+   "draw": 12.3,
    "expected_goals": {
-    "away": 1.25,
-    "home": 3.04
+    "away": 1.22,
+    "home": 3.18
    },
-   "home_clean_sheet": 28.7,
-   "home_win": 72.4,
+   "home_clean_sheet": 29.6,
+   "home_win": 77.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -510,22 +527,22 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.9
+     "probability": 7.6
     },
     {
      "away": 0,
      "home": 3,
+     "probability": 6.6
+    },
+    {
+     "away": 1,
+     "home": 4,
      "probability": 6.4
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 6.4
-    },
-    {
-     "away": 1,
-     "home": 4,
-     "probability": 6.1
+     "probability": 6.3
     }
    ],
    "matches_used": {
@@ -533,43 +550,73 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 80.1,
+   "over_2_5": 81.3,
    "score_grid": [
     [
-     1.4,
-     1.7,
-     1.1,
+     1.2,
+     1.5,
+     0.9,
      0.4,
      0.1
     ],
     [
-     4.2,
-     5.2,
-     3.3,
-     1.4,
+     3.9,
+     4.8,
+     2.9,
+     1.2,
      0.4
     ],
     [
-     6.4,
-     7.9,
-     5.0,
-     2.1,
+     6.3,
+     7.6,
+     4.6,
+     1.9,
      0.6
     ],
     [
-     6.4,
+     6.6,
      8.1,
-     5.0,
-     2.1,
-     0.7
+     4.9,
+     2.0,
+     0.6
     ],
     [
-     4.9,
-     6.1,
-     3.8,
+     5.3,
+     6.4,
+     3.9,
      1.6,
      0.5
     ]
+   ],
+   "steps": [
+    {
+     "away_win": 13.2,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 14.6,
+     "home_win": 72.2,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 15.1,
+     "detail": "9 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 15.1,
+     "home_win": 69.8,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 11.1,
+     "detail": "forme : avantage Bayer 04 Leverkusen (40 pts) ; motivation et enjeu : avantage Borussia Mönchengladbach (4 pts)",
+     "draw": 13.2,
+     "home_win": 75.7,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 10.6,
+     "detail": "Spectacle contre Chaos : favori renforcé",
+     "draw": 12.3,
+     "home_win": 77.1,
+     "label": "Style de jeu des deux équipes"
+    }
    ],
    "style": {
     "away": {
@@ -580,17 +627,17 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 12.5,
-     "draw": 14.2,
-     "home_win": 73.2
+     "away_win": 11.1,
+     "draw": 13.2,
+     "home_win": 75.7
     },
-    "effect": "presque neutre",
+    "effect": "favori renforcé",
     "home": {
-     "close_pct": 55,
-     "goals_per_match": 4.0,
-     "label": "Équilibré",
-     "matches": 11,
-     "text": "ni fermé ni débridé"
+     "close_pct": 42,
+     "goals_per_match": 3.33,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
     }
    },
    "xg_coverage": {
@@ -770,16 +817,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.73",
-       "value": 40,
+       "raw": "1.4 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.62",
+       "value": 43,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.8 but encaissé par match sur les 5 derniers, 2.64 sur la saison, moyenne 1.73",
-       "value": 36,
+       "raw": "1.8 but encaissé par match sur les 5 derniers, 2.64 sur la saison, moyenne 1.62",
+       "value": 32,
        "weight": 8
       },
       {
@@ -1151,8 +1198,8 @@
       "Ibrahim Maza",
       "Jarell Quansah",
       "Lukeba",
+      "Martinez",
       "Martín Demichelis",
-      "Martínez",
       "Patrik Schick",
       "Reitz"
      ],
@@ -1497,21 +1544,12 @@
    "form_last5": {
     "detail": [
      {
-      "competition": "BL1",
-      "date": "2026-10-25T14:30:00Z",
-      "goals_against": 3,
+      "competition": "EL",
+      "date": "2026-11-05T20:00:00Z",
+      "goals_against": 1,
       "goals_for": 0,
-      "home": false,
-      "opponent": "TSG 1899 Hoffenheim",
-      "result": "D"
-     },
-     {
-      "competition": "BL1",
-      "date": "2026-10-31T14:30:00Z",
-      "goals_against": 4,
-      "goals_for": 2,
       "home": true,
-      "opponent": "VfB Stuttgart",
+      "opponent": "Marseille",
       "result": "D"
      },
      {
@@ -1533,6 +1571,15 @@
       "result": "V"
      },
      {
+      "competition": "EL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": false,
+      "opponent": "Dinamo Zagreb",
+      "result": "V"
+     },
+     {
       "competition": "BL1",
       "date": "2026-11-29T18:30:00Z",
       "goals_against": 1,
@@ -1542,23 +1589,14 @@
       "result": "V"
      }
     ],
-    "goals_against": 9,
+    "goals_against": 3,
     "goals_for": 10,
     "matches": 5,
-    "points": 9,
-    "sequence": "DDVVV"
+    "points": 12,
+    "sequence": "DVVVV"
    },
    "form_venue_last5": {
     "detail": [
-     {
-      "competition": "BL1",
-      "date": "2026-09-05T13:30:00Z",
-      "goals_against": 0,
-      "goals_for": 4,
-      "home": true,
-      "opponent": "1. FC Union Berlin",
-      "result": "V"
-     },
      {
       "competition": "BL1",
       "date": "2026-09-20T13:30:00Z",
@@ -1587,6 +1625,15 @@
       "result": "D"
      },
      {
+      "competition": "EL",
+      "date": "2026-11-05T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": true,
+      "opponent": "Marseille",
+      "result": "D"
+     },
+     {
       "competition": "BL1",
       "date": "2026-11-21T14:30:00Z",
       "goals_against": 0,
@@ -1596,11 +1643,11 @@
       "result": "V"
      }
     ],
-    "goals_against": 5,
-    "goals_for": 14,
+    "goals_against": 6,
+    "goals_for": 10,
     "matches": 5,
-    "points": 12,
-    "sequence": "VVVDV"
+    "points": 9,
+    "sequence": "VVDDV"
    },
    "name": "Bayer 04 Leverkusen",
    "profile": {
@@ -1611,40 +1658,40 @@
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
        "label": "Résultats · 5 derniers matchs",
-       "raw": "9 pts sur 15 possibles",
-       "value": 60,
+       "raw": "12 pts sur 15 possibles",
+       "value": 80,
        "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "2.0 pt par match sur 11 matchs",
-       "value": 67,
+       "raw": "2.12 pt par match sur 16 matchs",
+       "value": 71,
        "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
-       "raw": "1.8 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
-       "value": 36,
+       "raw": "2.4 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
+       "value": 83,
        "weight": 8
       },
       {
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 2.36 sur la saison, moyenne des compétitions 1.73",
-       "value": 67,
+       "raw": "2.0 but par match sur les 5 derniers, 2.25 sur la saison, moyenne des compétitions 1.62",
+       "value": 71,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.8 but encaissé par match sur les 5 derniers, 1.64 sur la saison, moyenne 1.73",
-       "value": 51,
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.19 sur la saison, moyenne 1.62",
+       "value": 87,
        "weight": 8
       },
       {
@@ -1675,8 +1722,8 @@
        "definition": "points pris au match qui suit une défaite, rapportés à 3",
        "key": "bounce",
        "label": "Mental · rebond après une défaite",
-       "raw": "2.0 pt par match au match suivant une défaite (3 fois)",
-       "value": 67,
+       "raw": "1.5 pt par match au match suivant une défaite (4 fois)",
+       "value": 50,
        "weight": 5
       },
       {
@@ -1692,7 +1739,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 88,
+       "value": 70,
        "weight": 7
       },
       {
@@ -1707,15 +1754,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-       "value": 100,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 62
+     "value": 71
     },
     "motivation": {
      "components": [
@@ -1747,8 +1794,8 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "3 victoire(s) de suite",
-       "value": 88,
+       "raw": "4 victoire(s) de suite",
+       "value": 100,
        "weight": 12
       },
       {
@@ -1771,23 +1818,23 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "rest_days": 5.8,
     "win_stats": {
      "away": {
-      "clean_sheet_pct": 0.0,
+      "clean_sheet_pct": 33.3,
       "draw": 1,
-      "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 2.17,
-      "goals_for_per_game": 2.0,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 1.44,
+      "goals_for_per_game": 2.22,
       "lost": 2,
-      "played": 6,
-      "points_per_game": 1.67,
-      "scored_2_plus_pct": 83.3,
-      "unbeaten_pct": 66.7,
-      "win_pct": 50.0,
-      "won": 3
+      "played": 9,
+      "points_per_game": 2.11,
+      "scored_2_plus_pct": 88.9,
+      "unbeaten_pct": 77.8,
+      "win_pct": 66.7,
+      "won": 6
      },
      "by_competition": {
       "BL1": {
@@ -1803,71 +1850,85 @@
        "unbeaten_pct": 72.7,
        "win_pct": 63.6,
        "won": 7
+      },
+      "EL": {
+       "clean_sheet_pct": 80.0,
+       "draw": 0,
+       "failed_to_score_pct": 20.0,
+       "goals_against_per_game": 0.2,
+       "goals_for_per_game": 2.0,
+       "lost": 1,
+       "played": 5,
+       "points_per_game": 2.4,
+       "scored_2_plus_pct": 80.0,
+       "unbeaten_pct": 80.0,
+       "win_pct": 80.0,
+       "won": 4
       }
      },
      "home": {
-      "clean_sheet_pct": 60.0,
+      "clean_sheet_pct": 57.1,
       "draw": 0,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.0,
-      "goals_for_per_game": 2.8,
-      "lost": 1,
-      "played": 5,
-      "points_per_game": 2.4,
-      "scored_2_plus_pct": 100.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 80.0,
-      "won": 4
+      "failed_to_score_pct": 14.3,
+      "goals_against_per_game": 0.86,
+      "goals_for_per_game": 2.29,
+      "lost": 2,
+      "played": 7,
+      "points_per_game": 2.14,
+      "scored_2_plus_pct": 85.7,
+      "unbeaten_pct": 71.4,
+      "win_pct": 71.4,
+      "won": 5
      },
      "last10": {
-      "clean_sheet_pct": 30.0,
-      "draw": 1,
-      "failed_to_score_pct": 10.0,
-      "goals_against_per_game": 1.5,
-      "goals_for_per_game": 2.4,
-      "lost": 2,
+      "clean_sheet_pct": 40.0,
+      "draw": 0,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 1.1,
+      "goals_for_per_game": 2.0,
+      "lost": 3,
       "played": 10,
-      "points_per_game": 2.2,
-      "scored_2_plus_pct": 90.0,
-      "unbeaten_pct": 80.0,
+      "points_per_game": 2.1,
+      "scored_2_plus_pct": 80.0,
+      "unbeaten_pct": 70.0,
       "win_pct": 70.0,
       "won": 7
      },
      "last5": {
-      "clean_sheet_pct": 20.0,
+      "clean_sheet_pct": 40.0,
       "draw": 0,
       "failed_to_score_pct": 20.0,
-      "goals_against_per_game": 1.8,
+      "goals_against_per_game": 0.6,
       "goals_for_per_game": 2.0,
-      "lost": 2,
+      "lost": 1,
       "played": 5,
-      "points_per_game": 1.8,
+      "points_per_game": 2.4,
       "scored_2_plus_pct": 80.0,
-      "unbeaten_pct": 60.0,
-      "win_pct": 60.0,
-      "won": 3
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
      },
      "overall": {
-      "clean_sheet_pct": 27.3,
+      "clean_sheet_pct": 43.8,
       "draw": 1,
-      "failed_to_score_pct": 9.1,
-      "goals_against_per_game": 1.64,
-      "goals_for_per_game": 2.36,
-      "lost": 3,
-      "played": 11,
-      "points_per_game": 2.0,
-      "scored_2_plus_pct": 90.9,
-      "unbeaten_pct": 72.7,
-      "win_pct": 63.6,
-      "won": 7
+      "failed_to_score_pct": 12.5,
+      "goals_against_per_game": 1.19,
+      "goals_for_per_game": 2.25,
+      "lost": 4,
+      "played": 16,
+      "points_per_game": 2.12,
+      "scored_2_plus_pct": 87.5,
+      "unbeaten_pct": 75.0,
+      "win_pct": 68.8,
+      "won": 11
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 3,
+      "current_unbeaten": 4,
       "current_winless": 0,
-      "current_wins": 3,
-      "longest_unbeaten": 5,
-      "longest_wins": 3
+      "current_wins": 4,
+      "longest_unbeaten": 8,
+      "longest_wins": 6
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 33.3,
@@ -2024,5 +2085,5 @@
  "opponent": "Borussia Mönchengladbach",
  "opponent_fd_id": 18,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T17:12:50Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

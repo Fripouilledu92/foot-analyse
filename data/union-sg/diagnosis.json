@@ -7,21 +7,12 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "BEL",
-     "date": "2026-09-02T18:30:00Z",
+     "competition": "EL",
+     "date": "2026-09-17T19:00:00Z",
      "goals_against": 0,
      "goals_for": 3,
      "home": false,
-     "opponent": "St Truiden",
-     "result": "V"
-    },
-    {
-     "competition": "BEL",
-     "date": "2026-09-05T14:00:00Z",
-     "goals_against": 2,
-     "goals_for": 3,
-     "home": false,
-     "opponent": "Charleroi",
+     "opponent": "Viktoria Plzeň",
      "result": "V"
     },
     {
@@ -43,6 +34,15 @@
      "result": "V"
     },
     {
+     "competition": "EL",
+     "date": "2026-11-05T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Celta Vigo",
+     "result": "V"
+    },
+    {
      "competition": "BEL",
      "date": "2026-11-22T15:00:00Z",
      "goals_against": 0,
@@ -52,8 +52,8 @@
      "result": "V"
     }
    ],
-   "goals_against": 3,
-   "goals_for": 11,
+   "goals_against": 2,
+   "goals_for": 10,
    "matches": 5,
    "points": 15,
    "sequence": "VVVVV"
@@ -61,22 +61,13 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "BEL",
-     "date": "2026-09-12T18:45:00Z",
+     "competition": "EL",
+     "date": "2026-10-22T16:45:00Z",
      "goals_against": 0,
-     "goals_for": 5,
+     "goals_for": 4,
      "home": true,
-     "opponent": "Lommel SK",
+     "opponent": "Hapoel Be'er Sheva",
      "result": "V"
-    },
-    {
-     "competition": "BEL",
-     "date": "2026-10-11T14:00:00Z",
-     "goals_against": 1,
-     "goals_for": 1,
-     "home": true,
-     "opponent": "Oud-Heverlee Leuven",
-     "result": "N"
     },
     {
      "competition": "BEL",
@@ -97,6 +88,15 @@
      "result": "V"
     },
     {
+     "competition": "EL",
+     "date": "2026-11-26T17:45:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Lech Poznań",
+     "result": "N"
+    },
+    {
      "competition": "BEL",
      "date": "2026-11-29T18:15:00Z",
      "goals_against": 1,
@@ -106,30 +106,21 @@
      "result": "V"
     }
    ],
-   "goals_against": 4,
+   "goals_against": 5,
    "goals_for": 15,
    "matches": 5,
    "points": 13,
-   "sequence": "VNVVV"
+   "sequence": "VVVNV"
   },
   "form_last5": {
    "detail": [
     {
-     "competition": "BEL",
-     "date": "2026-10-25T18:15:00Z",
-     "goals_against": 2,
-     "goals_for": 5,
-     "home": true,
-     "opponent": "Cercle Brugge",
-     "result": "V"
-    },
-    {
-     "competition": "BEL",
-     "date": "2026-10-31T19:45:00Z",
+     "competition": "EL",
+     "date": "2026-11-05T20:00:00Z",
      "goals_against": 1,
      "goals_for": 2,
      "home": false,
-     "opponent": "Beveren",
+     "opponent": "Celta Vigo",
      "result": "V"
     },
     {
@@ -151,6 +142,15 @@
      "result": "V"
     },
     {
+     "competition": "EL",
+     "date": "2026-11-26T17:45:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Lech Poznań",
+     "result": "N"
+    },
+    {
      "competition": "BEL",
      "date": "2026-11-29T18:15:00Z",
      "goals_against": 1,
@@ -161,10 +161,10 @@
     }
    ],
    "goals_against": 4,
-   "goals_for": 12,
+   "goals_for": 9,
    "matches": 5,
-   "points": 15,
-   "sequence": "VVVVV"
+   "points": 13,
+   "sequence": "VVVNV"
   },
   "form_score": {
    "components": [
@@ -172,40 +172,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "15 pts sur 15 possibles",
-     "value": 100,
+     "raw": "13 pts sur 15 possibles",
+     "value": 87,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.69 pt par match sur 13 matchs",
-     "value": 90,
+     "raw": "2.56 pt par match sur 18 matchs",
+     "value": 85,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "3.0 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
-     "value": 90,
+     "raw": "2.6 pt par match sur les 5 derniers, 2.2 sur les 5 d'avant",
+     "value": 82,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.4 but par match sur les 5 derniers, 2.62 sur la saison, moyenne des compétitions 1.56",
-     "value": 90,
+     "raw": "1.8 but par match sur les 5 derniers, 2.56 sur la saison, moyenne des compétitions 1.54",
+     "value": 78,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.62 sur la saison, moyenne 1.56",
-     "value": 96,
+     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.67 sur la saison, moyenne 1.54",
+     "value": 93,
      "weight": 8
     },
     {
@@ -268,19 +268,78 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 96
+   "value": 88
   },
   "internal_issues": [],
   "minor_announcements": 0,
-  "motivation_next": null,
+  "motivation_next": {
+   "competition": "Ligue Europa",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 94 % de chances en cas de victoire, 53 % en cas de défaite, soit 41 points d'écart",
+     "value": 100,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "aucune déclaration relayée par une source reconnue",
+     "value": null,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": null,
+     "value": null,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 54,
+   "home": false,
+   "kickoff": "2026-12-10T20:00:00Z",
+   "kind": "estimation",
+   "opponent": "Lyon",
+   "value": 92
+  },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
   "quality": {
@@ -299,12 +358,28 @@
    "xg_for": 1.81
   },
   "scorers": [],
-  "season_outlook": {},
+  "season_outlook": {
+   "EL": {
+    "competition": "Ligue Europa",
+    "goals": [
+     {
+      "key": "top8",
+      "label": "Qualification directe (8 premiers)",
+      "probability": 80.4
+     },
+     {
+      "key": "top24",
+      "label": "Barrages (24 premiers)",
+      "probability": 100.0
+     }
+    ]
+   }
+  },
   "season_record": {
-   "goals_against": 8,
-   "goals_for": 34,
-   "played": 13,
-   "sequence": "VNVVVVVNVVVVV"
+   "goals_against": 12,
+   "goals_for": 46,
+   "played": 18,
+   "sequence": "VNVVVVVVNNVVVVVVNV"
   },
   "staff": {
    "coach": null,
@@ -338,14 +413,33 @@
     "position": 1,
     "teams": 18,
     "won": 11
+   },
+   "EL": {
+    "competition": "Ligue Europa",
+    "draw": 2,
+    "goal_difference": 8,
+    "goals_against": 4,
+    "goals_for": 12,
+    "lost": 0,
+    "matchday": null,
+    "played": 5,
+    "points": 11,
+    "points_gap": {
+     "24e (dernier barragiste)": 5,
+     "25e (premier éliminé)": 5,
+     "8e (qualification directe)": 1
+    },
+    "position": 6,
+    "teams": 36,
+    "won": 3
    }
   },
   "style": {
-   "close_pct": 50,
+   "close_pct": 58,
    "goals_per_match": 3.0,
-   "label": "Contrôle",
+   "label": "Équilibré",
    "matches": 12,
-   "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+   "text": "ni fermé ni débridé"
   },
   "team": "Union Saint-Gilloise",
   "win_stats": {
@@ -353,15 +447,15 @@
     "clean_sheet_pct": 50.0,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.67,
-    "goals_for_per_game": 2.67,
+    "goals_against_per_game": 0.62,
+    "goals_for_per_game": 2.62,
     "lost": 0,
-    "played": 6,
+    "played": 8,
     "points_per_game": 3.0,
-    "scored_2_plus_pct": 83.3,
+    "scored_2_plus_pct": 87.5,
     "unbeaten_pct": 100.0,
     "win_pct": 100.0,
-    "won": 6
+    "won": 8
    },
    "by_competition": {
     "BEL": {
@@ -377,71 +471,85 @@
      "unbeaten_pct": 100.0,
      "win_pct": 84.6,
      "won": 11
+    },
+    "EL": {
+     "clean_sheet_pct": 40.0,
+     "draw": 2,
+     "failed_to_score_pct": 0.0,
+     "goals_against_per_game": 0.8,
+     "goals_for_per_game": 2.4,
+     "lost": 0,
+     "played": 5,
+     "points_per_game": 2.2,
+     "scored_2_plus_pct": 80.0,
+     "unbeaten_pct": 100.0,
+     "win_pct": 60.0,
+     "won": 3
     }
    },
    "home": {
-    "clean_sheet_pct": 57.1,
-    "draw": 2,
-    "failed_to_score_pct": 14.3,
-    "goals_against_per_game": 0.57,
-    "goals_for_per_game": 2.57,
-    "lost": 0,
-    "played": 7,
-    "points_per_game": 2.43,
-    "scored_2_plus_pct": 57.1,
-    "unbeaten_pct": 100.0,
-    "win_pct": 71.4,
-    "won": 5
-   },
-   "last10": {
     "clean_sheet_pct": 50.0,
-    "draw": 1,
-    "failed_to_score_pct": 0.0,
+    "draw": 4,
+    "failed_to_score_pct": 10.0,
     "goals_against_per_game": 0.7,
-    "goals_for_per_game": 2.6,
+    "goals_for_per_game": 2.5,
     "lost": 0,
     "played": 10,
-    "points_per_game": 2.8,
-    "scored_2_plus_pct": 70.0,
+    "points_per_game": 2.2,
+    "scored_2_plus_pct": 60.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 90.0,
-    "won": 9
+    "win_pct": 60.0,
+    "won": 6
+   },
+   "last10": {
+    "clean_sheet_pct": 30.0,
+    "draw": 3,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 0.9,
+    "goals_for_per_game": 2.2,
+    "lost": 0,
+    "played": 10,
+    "points_per_game": 2.4,
+    "scored_2_plus_pct": 60.0,
+    "unbeaten_pct": 100.0,
+    "win_pct": 70.0,
+    "won": 7
    },
    "last5": {
     "clean_sheet_pct": 40.0,
-    "draw": 0,
+    "draw": 1,
     "failed_to_score_pct": 0.0,
     "goals_against_per_game": 0.8,
-    "goals_for_per_game": 2.4,
+    "goals_for_per_game": 1.8,
     "lost": 0,
     "played": 5,
-    "points_per_game": 3.0,
+    "points_per_game": 2.6,
     "scored_2_plus_pct": 60.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 100.0,
-    "won": 5
+    "win_pct": 80.0,
+    "won": 4
    },
    "overall": {
-    "clean_sheet_pct": 53.8,
-    "draw": 2,
-    "failed_to_score_pct": 7.7,
-    "goals_against_per_game": 0.62,
-    "goals_for_per_game": 2.62,
+    "clean_sheet_pct": 50.0,
+    "draw": 4,
+    "failed_to_score_pct": 5.6,
+    "goals_against_per_game": 0.67,
+    "goals_for_per_game": 2.56,
     "lost": 0,
-    "played": 13,
-    "points_per_game": 2.69,
-    "scored_2_plus_pct": 69.2,
+    "played": 18,
+    "points_per_game": 2.56,
+    "scored_2_plus_pct": 72.2,
     "unbeaten_pct": 100.0,
-    "win_pct": 84.6,
-    "won": 11
+    "win_pct": 77.8,
+    "won": 14
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 13,
+    "current_unbeaten": 18,
     "current_winless": 0,
-    "current_wins": 5,
-    "longest_unbeaten": 13,
-    "longest_wins": 5
+    "current_wins": 1,
+    "longest_unbeaten": 18,
+    "longest_wins": 6
    },
    "vs_bottom_half": {
     "clean_sheet_pct": 57.1,
@@ -479,5 +587,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Union Saint-Gilloise",
- "updated_at": "2026-12-04T16:32:20Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

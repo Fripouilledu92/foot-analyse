@@ -435,9 +435,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 1.0,
-    "draw": -0.5,
-    "home": -0.4
+    "away": 0.2,
+    "draw": -2.0,
+    "home": 1.9
    },
    "implied": {
     "away": 11.8,
@@ -446,9 +446,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 12.8,
-    "draw": 14.8,
-    "home": 72.4
+    "away": 12.0,
+    "draw": 13.3,
+    "home": 74.7
    },
    "odds": {
     "away": 7.95,
@@ -471,7 +471,7 @@
      "home": 1.2
     }
    },
-   "seen_at": "2026-12-04T17:12:49Z",
+   "seen_at": "2026-12-04T17:19:09Z",
    "stale": null
   },
   "match": {
@@ -485,9 +485,9 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 13.6,
-     "draw": 15.1,
-     "home_win": 71.3
+     "away_win": 12.7,
+     "draw": 13.7,
+     "home_win": 73.6
     },
     "factor_away": 1.0,
     "factor_home": 0.983,
@@ -495,11 +495,11 @@
    },
    "available": true,
    "away_clean_sheet": 4.8,
-   "away_win": 12.8,
+   "away_win": 12.0,
    "base": {
-    "away_win": 13.6,
-    "draw": 15.1,
-    "home_win": 71.3
+    "away_win": 12.7,
+    "draw": 13.7,
+    "home_win": 73.6
    },
    "both_score": 67.9,
    "confidence": "faible",
@@ -510,13 +510,13 @@
     "level_note": null,
     "motivation_gap": 7
    },
-   "draw": 14.8,
+   "draw": 13.3,
    "expected_goals": {
     "away": 1.25,
     "home": 3.04
    },
    "home_clean_sheet": 28.7,
-   "home_win": 72.4,
+   "home_win": 74.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -589,6 +589,36 @@
      0.5
     ]
    ],
+   "steps": [
+    {
+     "away_win": 13.2,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 14.6,
+     "home_win": 72.2,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 13.7,
+     "detail": "9 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 14.9,
+     "home_win": 71.5,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 12.5,
+     "detail": "forme : avantage Bayer 04 Leverkusen (29 pts) ; motivation et enjeu : avantage Borussia Mönchengladbach (7 pts)",
+     "draw": 14.2,
+     "home_win": 73.2,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 12.0,
+     "detail": "Spectacle contre Chaos : favori renforcé",
+     "draw": 13.3,
+     "home_win": 74.7,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
    "style": {
     "away": {
      "close_pct": 73,
@@ -602,13 +632,13 @@
      "draw": 14.2,
      "home_win": 73.2
     },
-    "effect": "presque neutre",
+    "effect": "favori renforcé",
     "home": {
-     "close_pct": 55,
-     "goals_per_match": 4.0,
-     "label": "Équilibré",
-     "matches": 11,
-     "text": "ni fermé ni débridé"
+     "close_pct": 42,
+     "goals_per_match": 3.33,
+     "label": "Spectacle",
+     "matches": 12,
+     "text": "beaucoup de buts et des matchs qui basculent nettement"
     }
    },
    "xg_coverage": {
@@ -1135,7 +1165,7 @@
      "date": "2026-12-04",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 17,
      "personnes": [
       "Kilian Müller-Wohlfahrt"
      ],
@@ -1149,7 +1179,7 @@
      "date": "2026-12-04",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 7,
      "personnes": [],
      "resume": "Bayer 04 Leverkusen reçoit le Borussia Gladbach.",
      "ton": "neutre"
@@ -1199,7 +1229,7 @@
      "date": "2026-12-03",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 17,
+     "nb_sources": 18,
      "personnes": [],
      "resume": "Gladbach est éliminé de la Coupe d'Allemagne par Darmstadt.",
      "ton": "negatif"
@@ -1228,6 +1258,54 @@
      "nb_sources": 3,
      "personnes": [],
      "resume": "Un trio de joueurs de Gladbach n'a plus d'avenir au club après l'échec en Coupe.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-gladbach-mainz-3-1",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Victoire de Gladbach 3-1 contre Mayence avec les buts et moments clés.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-bochum-gladbach-0-2",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Victoire de Gladbach 2-0 sur la pelouse de Bochum avec les buts et moments forts.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-leverkusen-gladbach-1-2",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Victoire de Gladbach 2-1 sur le terrain de Leverkusen avec les buts et actions clés.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "perte-atout-majeur-gladbach",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "La raison de la chute ? Gladbach a perdu son atout majeur.",
      "ton": "negatif"
     },
     {
@@ -1755,5 +1833,5 @@
  "opponent": "Bayer 04 Leverkusen",
  "opponent_fd_id": 3,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T17:12:50Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

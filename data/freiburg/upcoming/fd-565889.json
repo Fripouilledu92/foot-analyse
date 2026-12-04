@@ -159,7 +159,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 40,
-    "team": 68
+    "team": 76
    },
    "motivation": {
     "confidence": "faible",
@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 40,
-    "team": 61
+    "team": 48
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 12.1,
-    "draw": -3.0,
-    "home": -9.1
+    "away": 11.5,
+    "draw": -2.7,
+    "home": -8.8
    },
    "implied": {
     "away": 37.1,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.3,
    "model": {
-    "away": 49.2,
-    "draw": 22.8,
-    "home": 28.0
+    "away": 48.6,
+    "draw": 23.1,
+    "home": 28.3
    },
    "odds": {
     "away": 2.3,
@@ -224,29 +224,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 25.6,
-   "away_win": 49.2,
+   "away_clean_sheet": 25.4,
+   "away_win": 48.6,
    "base": {
-    "away_win": 43.1,
-    "draw": 23.6,
-    "home_win": 33.3
+    "away_win": 43.0,
+    "draw": 23.8,
+    "home_win": 33.2
    },
    "both_score": 63.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 28,
-    "goal_shift_pct": 9.1,
+    "form_gap": 36,
+    "goal_shift_pct": 8.8,
     "level_note": null,
-    "motivation_gap": 21
+    "motivation_gap": 8
    },
-   "draw": 22.8,
+   "draw": 23.1,
    "expected_goals": {
     "away": 1.88,
-    "home": 1.36
+    "home": 1.37
    },
-   "home_clean_sheet": 15.2,
-   "home_win": 28.0,
+   "home_clean_sheet": 15.3,
+   "home_win": 28.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -305,7 +305,7 @@
      1.9
     ],
     [
-     1.6,
+     1.7,
      3.1,
      2.9,
      1.8,
@@ -319,20 +319,43 @@
      0.3
     ]
    ],
+   "steps": [
+    {
+     "away_win": 43.5,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 23.2,
+     "home_win": 33.3,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 49.4,
+     "detail": "forme : avantage SC Freiburg (36 pts) ; motivation et enjeu : avantage SC Freiburg (8 pts)",
+     "draw": 22.5,
+     "home_win": 28.1,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 48.6,
+     "detail": "Équilibré contre Équilibré : résultat plus incertain",
+     "draw": 23.1,
+     "home_win": 28.3,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
    "style": {
     "away": {
-     "close_pct": 64,
-     "goals_per_match": 3.18,
+     "close_pct": 67,
+     "goals_per_match": 3.0,
      "label": "Équilibré",
-     "matches": 11,
+     "matches": 12,
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 49.7,
-     "draw": 22.4,
-     "home_win": 27.9
+     "away_win": 49.4,
+     "draw": 22.5,
+     "home_win": 28.1
     },
-    "effect": "presque neutre",
+    "effect": "résultat plus incertain",
     "home": {
      "close_pct": 64,
      "goals_per_match": 4.0,
@@ -491,16 +514,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.91 sur la saison, moyenne des compétitions 1.73",
-       "value": 48,
+       "raw": "1.4 but par match sur les 5 derniers, 1.91 sur la saison, moyenne des compétitions 1.63",
+       "value": 51,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.73",
-       "value": 32,
+       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.63",
+       "value": 28,
        "weight": 8
       },
       {
@@ -974,15 +997,6 @@
     "detail": [
      {
       "competition": "BL1",
-      "date": "2026-10-25T16:30:00Z",
-      "goals_against": 3,
-      "goals_for": 1,
-      "home": true,
-      "opponent": "FC Bayern München",
-      "result": "D"
-     },
-     {
-      "competition": "BL1",
       "date": "2026-10-31T14:30:00Z",
       "goals_against": 1,
       "goals_for": 2,
@@ -1009,6 +1023,15 @@
       "result": "V"
      },
      {
+      "competition": "ECL",
+      "date": "2026-11-26T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Twente",
+      "result": "V"
+     },
+     {
       "competition": "BL1",
       "date": "2026-11-29T14:30:00Z",
       "goals_against": 2,
@@ -1018,23 +1041,14 @@
       "result": "N"
      }
     ],
-    "goals_against": 6,
-    "goals_for": 8,
+    "goals_against": 4,
+    "goals_for": 9,
     "matches": 5,
-    "points": 10,
-    "sequence": "DVVVN"
+    "points": 13,
+    "sequence": "VVVVN"
    },
    "form_venue_last5": {
     "detail": [
-     {
-      "competition": "BL1",
-      "date": "2026-09-05T13:30:00Z",
-      "goals_against": 0,
-      "goals_for": 1,
-      "home": false,
-      "opponent": "SC Paderborn 07",
-      "result": "V"
-     },
      {
       "competition": "BL1",
       "date": "2026-09-19T13:30:00Z",
@@ -1051,6 +1065,15 @@
       "goals_for": 1,
       "home": false,
       "opponent": "Bayer 04 Leverkusen",
+      "result": "D"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-10-22T19:00:00Z",
+      "goals_against": 3,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "Monaco",
       "result": "D"
      },
      {
@@ -1072,11 +1095,11 @@
       "result": "V"
      }
     ],
-    "goals_against": 5,
-    "goals_for": 7,
+    "goals_against": 8,
+    "goals_for": 6,
     "matches": 5,
-    "points": 10,
-    "sequence": "VNDVV"
+    "points": 7,
+    "sequence": "NDDVV"
    },
    "name": "SC Freiburg",
    "profile": {
@@ -1087,40 +1110,40 @@
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
        "label": "Résultats · 5 derniers matchs",
-       "raw": "10 pts sur 15 possibles",
-       "value": 67,
+       "raw": "13 pts sur 15 possibles",
+       "value": 87,
        "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "2.09 pt par match sur 11 matchs",
-       "value": 70,
+       "raw": "2.0 pt par match sur 13 matchs",
+       "value": 67,
        "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
-       "raw": "2.0 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-       "value": 60,
+       "raw": "2.6 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
+       "value": 100,
        "weight": 8
       },
       {
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 2.09 sur la saison, moyenne des compétitions 1.73",
-       "value": 54,
+       "raw": "1.8 but par match sur les 5 derniers, 1.92 sur la saison, moyenne des compétitions 1.63",
+       "value": 59,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.09 sur la saison, moyenne 1.73",
-       "value": 78,
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.23 sur la saison, moyenne 1.63",
+       "value": 82,
        "weight": 8
       },
       {
@@ -1151,8 +1174,8 @@
        "definition": "points pris au match qui suit une défaite, rapportés à 3",
        "key": "bounce",
        "label": "Mental · rebond après une défaite",
-       "raw": "1.5 pt par match au match suivant une défaite (2 fois)",
-       "value": 50,
+       "raw": "1.0 pt par match au match suivant une défaite (3 fois)",
+       "value": 33,
        "weight": 5
       },
       {
@@ -1183,15 +1206,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-       "value": 100,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 65
+     "value": 71
     },
     "motivation": {
      "components": [
@@ -1207,8 +1230,8 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Panathinaikos (Ligue Conférence)",
+       "value": 53,
        "weight": 10
       },
       {
@@ -1231,8 +1254,8 @@
        "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
        "key": "freshness",
        "label": "Fraîcheur",
-       "raw": "8.0 jours depuis le match précédent connu",
-       "value": 100,
+       "raw": "2.9 jours depuis le match précédent connu",
+       "value": 30,
        "weight": 10
       },
       {
@@ -1247,22 +1270,22 @@
      "confidence": "faible",
      "coverage_pct": 76,
      "kind": "estimation",
-     "value": 65
+     "value": 51
     },
-    "rest_days": 8.0,
+    "rest_days": 2.9,
     "win_stats": {
      "away": {
-      "clean_sheet_pct": 40.0,
+      "clean_sheet_pct": 33.3,
       "draw": 1,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.0,
-      "goals_for_per_game": 1.4,
-      "lost": 1,
-      "played": 5,
-      "points_per_game": 2.0,
-      "scored_2_plus_pct": 40.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 60.0,
+      "failed_to_score_pct": 16.7,
+      "goals_against_per_game": 1.33,
+      "goals_for_per_game": 1.17,
+      "lost": 2,
+      "played": 6,
+      "points_per_game": 1.67,
+      "scored_2_plus_pct": 33.3,
+      "unbeaten_pct": 66.7,
+      "win_pct": 50.0,
       "won": 3
      },
      "by_competition": {
@@ -1279,71 +1302,85 @@
        "unbeaten_pct": 81.8,
        "win_pct": 63.6,
        "won": 7
+      },
+      "ECL": {
+       "clean_sheet_pct": 0.0,
+       "draw": 0,
+       "failed_to_score_pct": 50.0,
+       "goals_against_per_game": 2.0,
+       "goals_for_per_game": 1.0,
+       "lost": 1,
+       "played": 2,
+       "points_per_game": 1.5,
+       "scored_2_plus_pct": 50.0,
+       "unbeaten_pct": 50.0,
+       "win_pct": 50.0,
+       "won": 1
       }
      },
      "home": {
-      "clean_sheet_pct": 33.3,
+      "clean_sheet_pct": 28.6,
       "draw": 1,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.17,
-      "goals_for_per_game": 2.67,
+      "goals_against_per_game": 1.14,
+      "goals_for_per_game": 2.57,
       "lost": 1,
-      "played": 6,
-      "points_per_game": 2.17,
-      "scored_2_plus_pct": 83.3,
-      "unbeaten_pct": 83.3,
-      "win_pct": 66.7,
-      "won": 4
+      "played": 7,
+      "points_per_game": 2.29,
+      "scored_2_plus_pct": 85.7,
+      "unbeaten_pct": 85.7,
+      "win_pct": 71.4,
+      "won": 5
      },
      "last10": {
-      "clean_sheet_pct": 40.0,
+      "clean_sheet_pct": 20.0,
       "draw": 2,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.1,
-      "goals_for_per_game": 1.9,
-      "lost": 2,
+      "failed_to_score_pct": 10.0,
+      "goals_against_per_game": 1.5,
+      "goals_for_per_game": 1.5,
+      "lost": 3,
       "played": 10,
-      "points_per_game": 2.0,
+      "points_per_game": 1.7,
       "scored_2_plus_pct": 60.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 60.0,
-      "won": 6
+      "unbeaten_pct": 70.0,
+      "win_pct": 50.0,
+      "won": 5
      },
      "last5": {
       "clean_sheet_pct": 40.0,
       "draw": 1,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.2,
-      "goals_for_per_game": 1.6,
-      "lost": 1,
+      "goals_against_per_game": 0.8,
+      "goals_for_per_game": 1.8,
+      "lost": 0,
       "played": 5,
-      "points_per_game": 2.0,
-      "scored_2_plus_pct": 60.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 60.0,
-      "won": 3
+      "points_per_game": 2.6,
+      "scored_2_plus_pct": 80.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 80.0,
+      "won": 4
      },
      "overall": {
-      "clean_sheet_pct": 36.4,
+      "clean_sheet_pct": 30.8,
       "draw": 2,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.09,
-      "goals_for_per_game": 2.09,
-      "lost": 2,
-      "played": 11,
-      "points_per_game": 2.09,
-      "scored_2_plus_pct": 63.6,
-      "unbeaten_pct": 81.8,
-      "win_pct": 63.6,
-      "won": 7
+      "failed_to_score_pct": 7.7,
+      "goals_against_per_game": 1.23,
+      "goals_for_per_game": 1.92,
+      "lost": 3,
+      "played": 13,
+      "points_per_game": 2.0,
+      "scored_2_plus_pct": 61.5,
+      "unbeaten_pct": 76.9,
+      "win_pct": 61.5,
+      "won": 8
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 4,
+      "current_unbeaten": 5,
       "current_winless": 1,
       "current_wins": 0,
       "longest_unbeaten": 5,
-      "longest_wins": 3
+      "longest_wins": 4
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 80.0,
@@ -1485,5 +1522,5 @@
  "opponent": "1. FSV Mainz 05",
  "opponent_fd_id": 15,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T16:32:20Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

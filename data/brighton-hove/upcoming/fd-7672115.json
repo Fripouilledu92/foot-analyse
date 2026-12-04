@@ -1,0 +1,1583 @@
+{
+ "competition": "Ligue Conférence",
+ "facts": {
+  "absences": null,
+  "breaking": [],
+  "common_opponents": null,
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Résultats · dynamique",
+     "Jeu · 16 critères collectifs",
+     "Mental · réaction quand l'équipe est menée",
+     "Mental · solidité quand l'équipe mène",
+     "Mental · rebond après une défaite",
+     "Physique · fin de match",
+     "Physique · joueurs disponibles",
+     "Physique · charge réelle des titulaires"
+    ],
+    "on": [
+     "Résultats · 5 derniers matchs",
+     "Résultats · saison (historique)",
+     "Efficacité · attaque",
+     "Efficacité · défense",
+     "Physique · charge de matchs"
+    ],
+    "opponent": 98,
+    "team": 62
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Priorité dans le calendrier",
+     "Ton des déclarations",
+     "Fraîcheur",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu réel du match",
+     "Confiance"
+    ],
+    "opponent": 33,
+    "team": 87
+   }
+  },
+  "head_to_head": [],
+  "lineup": null,
+  "market": null,
+  "match": {
+   "away_team": "Monaco",
+   "competition": "Ligue Conférence",
+   "home_team": "Brighton & Hove Albion FC",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "knockout": false,
+   "round": "LEAGUE_STAGE"
+  },
+  "model": {
+   "available": true,
+   "away_clean_sheet": 11.9,
+   "away_win": 13.5,
+   "base": {
+    "away_win": 15.1,
+    "draw": 19.0,
+    "home_win": 65.9
+   },
+   "both_score": 51.7,
+   "confidence": "faible",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": -22,
+    "goal_shift_pct": 3.7,
+    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.86) : l'écart de forme brut de -36 devient -22 une fois chaque forme ramenée au niveau de son championnat",
+    "motivation_gap": 54
+   },
+   "draw": 18.1,
+   "expected_goals": {
+    "away": 0.88,
+    "home": 2.13
+   },
+   "home_clean_sheet": 41.4,
+   "home_win": 68.4,
+   "kind": "estimation",
+   "levels": {
+    "away": {
+     "domestic_matches": 12,
+     "european_weight_pct": 40,
+     "league": "FL1",
+     "level": 0.86
+    },
+    "home": {
+     "domestic_matches": 13,
+     "european_weight_pct": 33,
+     "league": "PL",
+     "level": 1.0
+    }
+   },
+   "likely_scores": [
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 11.2
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 10.5
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 9.8
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 9.2
+    },
+    {
+     "away": 0,
+     "home": 3,
+     "probability": 7.9
+    }
+   ],
+   "matches_used": {
+    "away": 4,
+    "home": 3
+   },
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 58.0,
+   "score_grid": [
+    [
+     4.9,
+     4.3,
+     1.9,
+     0.6,
+     0.1
+    ],
+    [
+     10.5,
+     9.2,
+     4.1,
+     1.2,
+     0.3
+    ],
+    [
+     11.2,
+     9.8,
+     4.3,
+     1.3,
+     0.3
+    ],
+    [
+     7.9,
+     7.0,
+     3.1,
+     0.9,
+     0.2
+    ],
+    [
+     4.2,
+     3.7,
+     1.6,
+     0.5,
+     0.1
+    ]
+   ],
+   "steps": [
+    {
+     "away_win": 15.9,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 20.4,
+     "home_win": 63.7,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 14.4,
+     "detail": "forme : avantage Monaco (22 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (54 pts)",
+     "draw": 19.5,
+     "home_win": 66.0,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 13.5,
+     "detail": "Contrôle contre Équilibré : favori renforcé",
+     "draw": 18.1,
+     "home_win": 68.4,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
+   "style": {
+    "away": {
+     "close_pct": 67,
+     "goals_per_match": 2.92,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    },
+    "before": {
+     "away_win": 14.4,
+     "draw": 19.5,
+     "home_win": 66.0
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 42,
+     "goals_per_match": 1.92,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    }
+   },
+   "xg_coverage": {
+    "matches": 55,
+    "with_xg": 0
+   }
+  },
+  "opponent": {
+   "events": null,
+   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "fallback": null,
+   "form_last5": {
+    "detail": [
+     {
+      "competition": "ECL",
+      "date": "2026-10-15T16:45:00Z",
+      "goals_against": 1,
+      "goals_for": 2,
+      "home": false,
+      "opponent": "CSKA Sofia",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-10-22T19:00:00Z",
+      "goals_against": 0,
+      "goals_for": 3,
+      "home": true,
+      "opponent": "SC Freiburg",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-05T20:00:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Nordsjælland",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 2,
+      "goals_for": 3,
+      "home": false,
+      "opponent": "Heart of Midlothian",
+      "result": "V"
+     }
+    ],
+    "goals_against": 3,
+    "goals_for": 10,
+    "matches": 4,
+    "points": 12,
+    "sequence": "VVVV"
+   },
+   "form_venue_last5": {
+    "detail": [
+     {
+      "competition": "ECL",
+      "date": "2026-10-15T16:45:00Z",
+      "goals_against": 1,
+      "goals_for": 2,
+      "home": false,
+      "opponent": "CSKA Sofia",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 2,
+      "goals_for": 3,
+      "home": false,
+      "opponent": "Heart of Midlothian",
+      "result": "V"
+     }
+    ],
+    "goals_against": 3,
+    "goals_for": 5,
+    "matches": 2,
+    "points": 6,
+    "sequence": "VV"
+   },
+   "name": "Monaco",
+   "profile": {
+    "european_trip": false,
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats · 5 derniers matchs",
+       "raw": "12 pts sur 12 possibles",
+       "value": 100,
+       "weight": 18
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats · saison (historique)",
+       "raw": "3.0 pt par match sur 4 matchs",
+       "value": 100,
+       "weight": 10
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Résultats · dynamique",
+       "raw": null,
+       "value": null,
+       "weight": 8
+      },
+      {
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "2.5 but par match sur les 5 derniers, 2.5 sur la saison, moyenne des compétitions 1.4",
+       "value": 100,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "0.75 but encaissé par match sur les 5 derniers, 0.75 sur la saison, moyenne 1.4",
+       "value": 89,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
+       "raw": null,
+       "value": null,
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": null,
+       "value": null,
+       "weight": 6
+      },
+      {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
+       "weight": 2
+      }
+     ],
+     "reason": "trop peu de données pour calculer cette note",
+     "value": null
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+       "key": "stake",
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 100 % de chances en cas de victoire, 100 % en cas de défaite, soit 0 points d'écart",
+       "value": 10,
+       "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      },
+      {
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "presse de cette équipe non suivie",
+       "value": null,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "4 victoire(s) de suite",
+       "value": 100,
+       "weight": 12
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+       "value": null,
+       "weight": 10
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": null,
+       "value": null,
+       "weight": 13
+      }
+     ],
+     "reason": "trop peu de données pour calculer cette note",
+     "value": null
+    },
+    "rest_days": null,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 0.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.5,
+      "goals_for_per_game": 2.5,
+      "lost": 0,
+      "played": 2,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 2
+     },
+     "by_competition": {
+      "ECL": {
+       "clean_sheet_pct": 50.0,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 0.75,
+       "goals_for_per_game": 2.5,
+       "lost": 0,
+       "played": 4,
+       "points_per_game": 3.0,
+       "scored_2_plus_pct": 100.0,
+       "unbeaten_pct": 100.0,
+       "win_pct": 100.0,
+       "won": 4
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 100.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.0,
+      "goals_for_per_game": 2.5,
+      "lost": 0,
+      "played": 2,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 2
+     },
+     "last10": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.75,
+      "goals_for_per_game": 2.5,
+      "lost": 0,
+      "played": 4,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 4
+     },
+     "last5": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.75,
+      "goals_for_per_game": 2.5,
+      "lost": 0,
+      "played": 4,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 4
+     },
+     "overall": {
+      "clean_sheet_pct": 50.0,
+      "draw": 0,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.75,
+      "goals_for_per_game": 2.5,
+      "lost": 0,
+      "played": 4,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 100.0,
+      "won": 4
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 4,
+      "current_winless": 0,
+      "current_wins": 4,
+      "longest_unbeaten": 4,
+      "longest_wins": 4
+     },
+     "vs_bottom_half": null,
+     "vs_top_half": null
+    }
+   },
+   "quality": {
+    "competition": "FL1",
+    "finishing": 0.9,
+    "goals_against": 1.08,
+    "goals_for": 1.42,
+    "goals_prevented": 2.2,
+    "matches": 12,
+    "on_target_against": 4.2,
+    "on_target_for": 4.3,
+    "save_pct": 74.0,
+    "shots_against": 12.8,
+    "shots_for": 12.3,
+    "xg_against": 1.26,
+    "xg_for": 1.34
+   },
+   "scorers": [],
+   "standing": {
+    "competition": "Ligue Conférence",
+    "draw": 0,
+    "goal_difference": 7,
+    "goals_against": 3,
+    "goals_for": 10,
+    "lost": 0,
+    "matchday": null,
+    "played": 4,
+    "points": 12,
+    "points_gap": {
+     "24e (dernier barragiste)": 9,
+     "25e (premier éliminé)": 9,
+     "8e (qualification directe)": 6
+    },
+    "position": 1,
+    "teams": 36,
+    "won": 4
+   }
+  },
+  "team": {
+   "events": [
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-newcastle-resultat-match",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 75,
+     "personnes": [
+      "Elanga",
+      "Harvey Barnes",
+      "Jan Paul van Hecke",
+      "Lukas Hornicek",
+      "Matthias Jaissle",
+      "Pascal Struijk"
+     ],
+     "resume": "Le Newcastle dégonfle le soufflet de Brighton.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "bournemouth-brighton-dec-2026",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 96,
+     "personnes": [
+      "Bart Verbruggen",
+      "Chema Andrés",
+      "Chris Sutton",
+      "Fabian Hurzeler",
+      "Georginio Rutter",
+      "Jack Hinshelwood",
+      "Justin Kluivert",
+      "Lewis Dunk",
+      "Luka Vuskovic",
+      "Marco Rose",
+      "Pascal Gross",
+      "Pascal Groß"
+     ],
+     "resume": "Bournemouth 0-0 Brighton, Premier League : le match est terminé.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "gruda-clause-achat-brighton",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Brajan Gruda"
+     ],
+     "resume": "Trois matchs supplémentaires de Leipzig déclenchent la clause d'achat de 25 millions d'euros de Brighton pour Brajan Gruda.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "westerveld-declaration-verbruggen",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bart Verbruggen"
+     ],
+     "resume": "Westerveld estime que Verbruggen est prêt pour un club plus grand et le record néerlandais de sélections.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-boscagli-equipe-de-france",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Olivier Boscagli"
+     ],
+     "resume": "Olivier Boscagli estime que la quatrième place de Brighton n'est pas une surprise et affirme que Zidane l'a pré-sélectionné pour l'équipe de France.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-brighton-rumeurs-mises-a-jour",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 16,
+     "personnes": [
+      "Fabian Hurzeler",
+      "Tony Bloom"
+     ],
+     "resume": "Mises à jour en direct, transferts, dernières nouvelles et rumeurs concernant Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "pascal-gross-interview-espn",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Pascal Gross"
+     ],
+     "resume": "Interview de Pascal Gross expliquant pourquoi il est le meilleur joueur de Premier League cette saison à 35 ans.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "pascal-gross-retour-brighton",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Pascal Gross"
+     ],
+     "resume": "Le retour de Pascal Gross à Brighton en provenance du Borussia Dortmund.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-victoire-conference-league",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Maxim De Cuyper"
+     ],
+     "resume": "De Cuyper a marqué lors de la victoire de Brighton en Conference League.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "nottingham-forest-brighton-dec-2026",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Suivez le match en direct entre Nottingham Forest et Brighton le 5 décembre 2026.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "everton-brighton-apr-2027",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Victoire de Brighton quatre buts à un sur la pelouse d'Everton en Premier League.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-bournemouth-brighton",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Fabian Hürzeler"
+     ],
+     "resume": "Bournemouth 0-0 Brighton : les déclarations de Fabian Hurzeler.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-marco-rose-bournemouth-brighton",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Marco Rose"
+     ],
+     "resume": "Bournemouth 0-0 Brighton : les déclarations de Marco Rose.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "bournemouth-brighton-point-medical",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 17,
+     "personnes": [
+      "Evan Ferguson",
+      "Fabian Hürzeler",
+      "Kaoru Mitoma",
+      "Lewis Dunk",
+      "Luka Vuskovic",
+      "Mats Wieffer"
+     ],
+     "resume": "Aperçu du match de Premier League entre Bournemouth et Brighton avec les dernières nouvelles sur les équipes et les blessures.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transferts-gariba-kluivert",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Hafiz Gariba",
+      "Karim Hafez",
+      "Shane Kluivert"
+     ],
+     "resume": "Rumeurs de transferts concernant Brighton : Hafiz Gariba et Shane Kluivert.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-west-ham-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Faits marquants et buts de la défaite de Brighton un but à trois face à West Ham.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-liverpool-resultat",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Résumés du match Brighton contre Liverpool avec une défaite 1-3, les buts et les moments clés.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-alphadjo-cisse",
+     "confirme": false,
+     "date": "2026-12-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Alphadjo Cissé"
+     ],
+     "resume": "Alphadjo Cissé est dans le viseur de Chelsea et Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-vuskovic-transfert-brighton",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Luka Vuskovic",
+      "Mauro Vuskovic"
+     ],
+     "resume": "Luka Vuskovic déclare que le refus de quatre entraîneurs de Tottenham a facilité son transfert à Brighton.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "conference-presse-hurzeler-bournemouth-brighton",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Fabian Hurzeler",
+      "Marco Rose",
+      "Stefanos Tzimas"
+     ],
+     "resume": "Conférence de presse de Fabian Hurzeler avant Bournemouth vs Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "brentford-brighton",
+     "confirme": false,
+     "date": "2026-12-01",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Annonce de la rencontre entre Brentford et Brighton & Hove Albion.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-apres-brighton-newcastle",
+     "confirme": true,
+     "date": "2026-11-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "De Cuyper",
+      "Fabian Hurzeler"
+     ],
+     "resume": "Ce qu'ont déclaré Hurzeler et De Cuyper après la défaite de Brighton face à Newcastle.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-man-utd",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Fabian Hürzeler"
+     ],
+     "resume": "Fabian Hürzeler : C'est un honneur d'être remarqué par Manchester United, le succès de l'équipe attire naturellement les grands clubs.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "conference-presse-avant-brighton-newcastle",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Matthias Jaissle"
+     ],
+     "resume": "Conférence de presse de Matthias Jaissle avant le match Brighton contre Newcastle.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-minteh-rumeurs-liverpool",
+     "confirme": false,
+     "date": "2026-11-29",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Fabian Hürzeler",
+      "Yankuba Minteh"
+     ],
+     "resume": "Fabian Hurzeler affirme que Yankuba Minteh n'a pas été distrait par les rumeurs avec Liverpool cet été.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "livramento-retour-blessure",
+     "confirme": false,
+     "date": "2026-11-27",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Tino Livramento"
+     ],
+     "resume": "Point médical de Matthias Jaissle : Livramento est en chemin pour revenir avant la bataille contre Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "impact-joueurs-debut-saison-hurzeler",
+     "confirme": false,
+     "date": "2026-11-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Fabian Hurzeler",
+      "Luka Vuskovic",
+      "Pascal Gross"
+     ],
+     "resume": "Pascal Gross et Luka Vuskovic contribuent à porter le début de saison remarquable de l'équipe de Fabian Hurzeler.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-classement-buts-saison",
+     "confirme": false,
+     "date": "2026-11-27",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Brighton est deuxième de Premier League avec 26 buts en 11 journées.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "real-madrid-interet-brighton",
+     "confirme": false,
+     "date": "2026-11-27",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Real Madrid va faire ses emplettes à Brighton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-universitatea-craiova-resultat",
+     "confirme": true,
+     "date": "2026-11-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Ibrahim Osman"
+     ],
+     "resume": "Fin du match et victoire de Brighton 4-0 contre le CS Universitatea Craiova en Ligue Conférence.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "yalcouye-retour-blessure",
+     "confirme": false,
+     "date": "2026-11-26",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Malick Yalcouyé"
+     ],
+     "resume": "Quand Yalcouyé pourrait revenir alors que Brighton confirme un coup dur lié à une blessure.",
+     "ton": "negatif"
+    }
+   ],
+   "form_last5": {
+    "detail": [
+     {
+      "competition": "PL",
+      "date": "2026-11-08T14:00:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Brentford FC",
+      "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-11-22T14:00:00Z",
+      "goals_against": 2,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "Hull City AFC",
+      "result": "D"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 0,
+      "goals_for": 4,
+      "home": true,
+      "opponent": "Universitatea Craiova",
+      "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-11-29T14:05:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": true,
+      "opponent": "Newcastle United FC",
+      "result": "D"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-12-02T20:15:00Z",
+      "goals_against": 0,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "AFC Bournemouth",
+      "result": "N"
+     }
+    ],
+    "goals_against": 3,
+    "goals_for": 6,
+    "matches": 5,
+    "points": 7,
+    "sequence": "VDVDN"
+   },
+   "form_venue_last5": {
+    "detail": [
+     {
+      "competition": "PL",
+      "date": "2026-09-19T14:00:00Z",
+      "goals_against": 0,
+      "goals_for": 3,
+      "home": true,
+      "opponent": "Arsenal FC",
+      "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-10-18T13:00:00Z",
+      "goals_against": 0,
+      "goals_for": 5,
+      "home": true,
+      "opponent": "Crystal Palace FC",
+      "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-11-08T14:00:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Brentford FC",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 0,
+      "goals_for": 4,
+      "home": true,
+      "opponent": "Universitatea Craiova",
+      "result": "V"
+     },
+     {
+      "competition": "PL",
+      "date": "2026-11-29T14:05:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": true,
+      "opponent": "Newcastle United FC",
+      "result": "D"
+     }
+    ],
+    "goals_against": 1,
+    "goals_for": 14,
+    "matches": 5,
+    "points": 12,
+    "sequence": "VVVVD"
+   },
+   "name": "Brighton & Hove Albion FC",
+   "profile": {
+    "european_trip": false,
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats · 5 derniers matchs",
+       "raw": "7 pts sur 15 possibles",
+       "value": 47,
+       "weight": 18
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats · saison (historique)",
+       "raw": "1.88 pt par match sur 16 matchs",
+       "value": 63,
+       "weight": 10
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Résultats · dynamique",
+       "raw": "1.4 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
+       "value": 33,
+       "weight": 8
+      },
+      {
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "1.2 but par match sur les 5 derniers, 1.94 sur la saison, moyenne des compétitions 1.4",
+       "value": 58,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.62 sur la saison, moyenne 1.4",
+       "value": 97,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
+       "raw": "moyenne des joueurs sur 1 match(s) noté(s) cette saison",
+       "value": 56,
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "value": 30,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "value": 100,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": "2.0 pt par match au match suivant une défaite (4 fois)",
+       "value": 67,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": "0.69 but d'écart par match en seconde période",
+       "value": 71,
+       "weight": 6
+      },
+      {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+       "value": 60,
+       "weight": 2
+      }
+     ],
+     "confidence": "moyen",
+     "coverage_pct": 89,
+     "kind": "estimation",
+     "value": 59
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+       "key": "stake",
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 92 % de chances en cas de victoire, 35 % en cas de défaite, soit 57 points d'écart",
+       "value": 100,
+       "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
+       "weight": 10
+      },
+      {
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "10 déclaration(s) : 4 positive(s), 1 négative(s)",
+       "value": 65,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "dernier match nul",
+       "value": 50,
+       "weight": 12
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "5.1 jours depuis le match précédent connu",
+       "value": 80,
+       "weight": 10
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
+       "value": 81,
+       "weight": 13
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 100,
+     "kind": "estimation",
+     "value": 82
+    },
+    "rest_days": 5.1,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 66.7,
+      "draw": 2,
+      "failed_to_score_pct": 44.4,
+      "goals_against_per_game": 0.89,
+      "goals_for_per_game": 1.33,
+      "lost": 3,
+      "played": 9,
+      "points_per_game": 1.56,
+      "scored_2_plus_pct": 33.3,
+      "unbeaten_pct": 66.7,
+      "win_pct": 44.4,
+      "won": 4
+     },
+     "by_competition": {
+      "ECL": {
+       "clean_sheet_pct": 100.0,
+       "draw": 1,
+       "failed_to_score_pct": 33.3,
+       "goals_against_per_game": 0.0,
+       "goals_for_per_game": 1.67,
+       "lost": 0,
+       "played": 3,
+       "points_per_game": 2.33,
+       "scored_2_plus_pct": 33.3,
+       "unbeaten_pct": 100.0,
+       "win_pct": 66.7,
+       "won": 2
+      },
+      "PL": {
+       "clean_sheet_pct": 61.5,
+       "draw": 2,
+       "failed_to_score_pct": 30.8,
+       "goals_against_per_game": 0.77,
+       "goals_for_per_game": 2.0,
+       "lost": 4,
+       "played": 13,
+       "points_per_game": 1.77,
+       "scored_2_plus_pct": 53.8,
+       "unbeaten_pct": 69.2,
+       "win_pct": 53.8,
+       "won": 7
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 71.4,
+      "draw": 1,
+      "failed_to_score_pct": 14.3,
+      "goals_against_per_game": 0.29,
+      "goals_for_per_game": 2.71,
+      "lost": 1,
+      "played": 7,
+      "points_per_game": 2.29,
+      "scored_2_plus_pct": 71.4,
+      "unbeaten_pct": 85.7,
+      "win_pct": 71.4,
+      "won": 5
+     },
+     "last10": {
+      "clean_sheet_pct": 70.0,
+      "draw": 2,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 0.5,
+      "goals_for_per_game": 1.3,
+      "lost": 3,
+      "played": 10,
+      "points_per_game": 1.7,
+      "scored_2_plus_pct": 30.0,
+      "unbeaten_pct": 70.0,
+      "win_pct": 50.0,
+      "won": 5
+     },
+     "last5": {
+      "clean_sheet_pct": 60.0,
+      "draw": 1,
+      "failed_to_score_pct": 60.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 1.2,
+      "lost": 2,
+      "played": 5,
+      "points_per_game": 1.4,
+      "scored_2_plus_pct": 40.0,
+      "unbeaten_pct": 60.0,
+      "win_pct": 40.0,
+      "won": 2
+     },
+     "overall": {
+      "clean_sheet_pct": 68.8,
+      "draw": 3,
+      "failed_to_score_pct": 31.2,
+      "goals_against_per_game": 0.62,
+      "goals_for_per_game": 1.94,
+      "lost": 4,
+      "played": 16,
+      "points_per_game": 1.88,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 75.0,
+      "win_pct": 56.2,
+      "won": 9
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 1,
+      "current_winless": 2,
+      "current_wins": 0,
+      "longest_unbeaten": 6,
+      "longest_wins": 4
+     },
+     "vs_bottom_half": {
+      "clean_sheet_pct": 80.0,
+      "draw": 0,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 0.4,
+      "goals_for_per_game": 3.2,
+      "lost": 1,
+      "played": 5,
+      "points_per_game": 2.4,
+      "scored_2_plus_pct": 80.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 4
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 50.0,
+      "draw": 2,
+      "failed_to_score_pct": 37.5,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 1.25,
+      "lost": 3,
+      "played": 8,
+      "points_per_game": 1.38,
+      "scored_2_plus_pct": 37.5,
+      "unbeaten_pct": 62.5,
+      "win_pct": 37.5,
+      "won": 3
+     }
+    }
+   },
+   "quality": {
+    "competition": "PL",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 8,
+     "top1_pct": 20,
+     "top3_pct": 50,
+     "top_scorer": "Pascal Groß"
+    },
+    "finishing": 1.5,
+    "goals_against": 0.77,
+    "goals_for": 2.0,
+    "goals_prevented": 7.9,
+    "matches": 13,
+    "on_target_against": 3.4,
+    "on_target_for": 5.5,
+    "save_pct": 77.3,
+    "shots_against": 11.1,
+    "shots_for": 17.3,
+    "xg_against": 1.38,
+    "xg_for": 1.88
+   },
+   "scorers": [
+    {
+     "assists": 4,
+     "competition": "PL",
+     "goals": 4,
+     "played": 13,
+     "player": "Pascal Groß"
+    },
+    {
+     "assists": null,
+     "competition": "PL",
+     "goals": 3,
+     "played": 8,
+     "player": "Jack Hinshelwood"
+    },
+    {
+     "assists": 2,
+     "competition": "PL",
+     "goals": 3,
+     "played": 13,
+     "player": "Charalampos Kostoulas"
+    },
+    {
+     "assists": 1,
+     "competition": "PL",
+     "goals": 3,
+     "played": 12,
+     "player": "Yasin Ayari"
+    },
+    {
+     "assists": 3,
+     "competition": "PL",
+     "goals": 2,
+     "played": 13,
+     "player": "Maxim De Cuyper"
+    },
+    {
+     "assists": null,
+     "competition": "PL",
+     "goals": 2,
+     "played": 10,
+     "player": "Malick Yalcouyé"
+    },
+    {
+     "assists": 2,
+     "competition": "PL",
+     "goals": 2,
+     "played": 13,
+     "player": "Diego Gómez"
+    },
+    {
+     "assists": null,
+     "competition": "PL",
+     "goals": 1,
+     "played": 13,
+     "player": "Luka Vušković"
+    }
+   ],
+   "standing": {
+    "competition": "Ligue Conférence",
+    "draw": 1,
+    "goal_difference": 5,
+    "goals_against": 0,
+    "goals_for": 5,
+    "lost": 0,
+    "matchday": null,
+    "played": 3,
+    "points": 7,
+    "points_gap": {
+     "24e (dernier barragiste)": 4,
+     "25e (premier éliminé)": 4,
+     "8e (qualification directe)": 1
+    },
+    "position": 5,
+    "teams": 36,
+    "won": 2
+   }
+  }
+ },
+ "freeze_at": "2026-12-10T19:30:00Z",
+ "frozen": false,
+ "home": true,
+ "key": "fd-7672115",
+ "kickoff": "2026-12-10T20:00:00Z",
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "opponent": "Monaco",
+ "opponent_fd_id": 548,
+ "round": "LEAGUE_STAGE",
+ "updated_at": "2026-12-04T17:19:10Z"
+}

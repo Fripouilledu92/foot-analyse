@@ -466,9 +466,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.1,
-    "draw": -3.2,
-    "home": 3.3
+    "away": 0.3,
+    "draw": -2.5,
+    "home": 2.2
    },
    "implied": {
     "away": 20.6,
@@ -477,9 +477,9 @@
    },
    "margin_pct": 6.2,
    "model": {
-    "away": 20.5,
-    "draw": 19.8,
-    "home": 59.7
+    "away": 20.9,
+    "draw": 20.5,
+    "home": 58.6
    },
    "odds": {
     "away": 4.58,
@@ -502,7 +502,7 @@
      "home": 1.6
     }
    },
-   "seen_at": "2026-12-04T17:12:49Z",
+   "seen_at": "2026-12-04T17:19:09Z",
    "stale": null
   },
   "match": {
@@ -516,9 +516,9 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 21.4,
-     "draw": 19.8,
-     "home_win": 58.8
+     "away_win": 21.8,
+     "draw": 20.5,
+     "home_win": 57.7
     },
     "factor_away": 1.0,
     "factor_home": 0.95,
@@ -526,11 +526,11 @@
    },
    "available": true,
    "away_clean_sheet": 10.3,
-   "away_win": 20.5,
+   "away_win": 20.9,
    "base": {
-    "away_win": 21.4,
-    "draw": 19.8,
-    "home_win": 58.8
+    "away_win": 21.8,
+    "draw": 20.5,
+    "home_win": 57.7
    },
    "both_score": 64.6,
    "confidence": "faible",
@@ -541,13 +541,13 @@
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 19.8,
+   "draw": 20.5,
    "expected_goals": {
     "away": 1.27,
     "home": 2.28
    },
    "home_clean_sheet": 28.0,
-   "home_win": 59.7,
+   "home_win": 58.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -620,20 +620,50 @@
      0.4
     ]
    ],
+   "steps": [
+    {
+     "away_win": 21.3,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 19.6,
+     "home_win": 59.1,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 22.8,
+     "detail": "composition officielle",
+     "draw": 20.4,
+     "home_win": 56.8,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 20.4,
+     "detail": "forme : avantage Aston Villa FC (27 pts) ; motivation et enjeu : avantage Crystal Palace FC (7 pts)",
+     "draw": 19.6,
+     "home_win": 60.0,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 20.9,
+     "detail": "Chaos contre Équilibré : résultat plus incertain",
+     "draw": 20.5,
+     "home_win": 58.6,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
    "style": {
     "away": {
-     "close_pct": 50,
-     "goals_per_match": 3.75,
-     "label": "Spectacle",
+     "close_pct": 58,
+     "goals_per_match": 3.67,
+     "label": "Équilibré",
      "matches": 12,
-     "text": "beaucoup de buts et des matchs qui basculent nettement"
+     "text": "ni fermé ni débridé"
     },
     "before": {
      "away_win": 20.4,
      "draw": 19.6,
      "home_win": 60.0
     },
-    "effect": "presque neutre",
+    "effect": "résultat plus incertain",
     "home": {
      "close_pct": 75,
      "goals_per_match": 3.25,
@@ -1843,5 +1873,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T17:12:50Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

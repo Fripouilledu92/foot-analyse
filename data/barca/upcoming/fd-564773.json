@@ -346,9 +346,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.4,
-    "draw": 0.8,
-    "home": -0.4
+    "away": 0.1,
+    "draw": 1.7,
+    "home": -1.8
    },
    "implied": {
     "away": 7.1,
@@ -357,9 +357,9 @@
    },
    "margin_pct": 6.3,
    "model": {
-    "away": 6.7,
-    "draw": 11.9,
-    "home": 81.4
+    "away": 7.2,
+    "draw": 12.8,
+    "home": 80.0
    },
    "odds": {
     "away": 13.31,
@@ -382,7 +382,7 @@
      "home": 1.1
     }
    },
-   "seen_at": "2026-12-04T17:12:49Z",
+   "seen_at": "2026-12-04T17:19:09Z",
    "stale": null
   },
   "match": {
@@ -396,9 +396,9 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 7.6,
-     "draw": 11.9,
-     "home_win": 80.5
+     "away_win": 8.1,
+     "draw": 12.8,
+     "home_win": 79.1
     },
     "factor_away": 1.014,
     "factor_home": 0.889,
@@ -406,11 +406,11 @@
    },
    "available": true,
    "away_clean_sheet": 6.7,
-   "away_win": 6.7,
+   "away_win": 7.2,
    "base": {
-    "away_win": 7.6,
-    "draw": 11.9,
-    "home_win": 80.5
+    "away_win": 8.1,
+    "draw": 12.8,
+    "home_win": 79.1
    },
    "both_score": 48.6,
    "confidence": "faible",
@@ -421,13 +421,13 @@
     "level_note": null,
     "motivation_gap": -2
    },
-   "draw": 11.9,
+   "draw": 12.8,
    "expected_goals": {
     "away": 0.73,
     "home": 2.71
    },
    "home_clean_sheet": 48.0,
-   "home_win": 81.4,
+   "home_win": 80.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -500,13 +500,43 @@
      0.1
     ]
    ],
+   "steps": [
+    {
+     "away_win": 8.6,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 13.6,
+     "home_win": 77.9,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 10.8,
+     "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 16.1,
+     "home_win": 73.0,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 7.6,
+     "detail": "forme : avantage FC Barcelona (53 pts) ; motivation et enjeu : avantage RC Celta de Vigo (2 pts)",
+     "draw": 13.6,
+     "home_win": 78.8,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 7.2,
+     "detail": "Spectacle contre Équilibré : favori renforcé",
+     "draw": 12.8,
+     "home_win": 80.0,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
    "style": {
     "away": {
-     "close_pct": 75,
-     "goals_per_match": 1.92,
-     "label": "Verrou",
+     "close_pct": 83,
+     "goals_per_match": 2.42,
+     "label": "Équilibré",
      "matches": 12,
-     "text": "peu de buts, des matchs qui se jouent à un détail"
+     "text": "ni fermé ni débridé"
     },
     "before": {
      "away_win": 7.6,
@@ -1810,5 +1840,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T17:12:50Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

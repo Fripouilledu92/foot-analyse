@@ -70,10 +70,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 3,
-    "availability": 81,
+    "availability": 27,
     "doubtful": 1,
-    "factor": 0.962,
-    "factor_defense": 1.043,
+    "factor": 0.801,
+    "factor_defense": 1.197,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -82,21 +82,21 @@
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 12,
       "player": "C. Riad",
       "reason": "Knee Injury - ACL",
       "seen": {
        "goals_against": 2.5,
-       "goals_against_season": 2.46,
+       "goals_against_season": 2.17,
        "goals_for": 1.25,
-       "goals_for_season": 1.15,
+       "goals_for_season": 1.44,
        "matches": 12,
        "points_per_game": 0.58
       },
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 12 match(s) : 1.25 but(s) marqué(s) par match contre 1.15 en moyenne, 2.5 encaissé(s) contre 2.46 ; déjà absent d'environ 12 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+      "weight": "moyen",
+      "why": "sans lui sur 12 match(s) : 1.25 but(s) marqué(s) par match contre 1.44 en moyenne, 2.5 encaissé(s) contre 2.17 ; déjà absent d'environ 12 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -104,21 +104,21 @@
       "chance_share_pct": 0.0,
       "chances_created": 0,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 10,
       "player": "I. Sarr",
       "reason": "Groin Injury",
       "seen": {
        "goals_against": 2.6,
-       "goals_against_season": 2.46,
+       "goals_against_season": 2.17,
        "goals_for": 1.2,
-       "goals_for_season": 1.15,
+       "goals_for_season": 1.44,
        "matches": 10,
        "points_per_game": 0.3
       },
       "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 10 match(s) : 1.2 but(s) marqué(s) par match contre 1.15 en moyenne, 2.6 encaissé(s) contre 2.46 ; déjà absent d'environ 10 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+      "weight": "fort",
+      "why": "sans lui sur 10 match(s) : 1.2 but(s) marqué(s) par match contre 1.44 en moyenne, 2.6 encaissé(s) contre 2.17 ; déjà absent d'environ 10 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -126,21 +126,21 @@
       "chance_share_pct": 0.9,
       "chances_created": 1,
       "goals": 0,
-      "key": false,
+      "key": true,
       "missed": 8,
       "player": "T. Tomiyasu",
       "reason": "Calf Injury",
       "seen": {
        "goals_against": 2.62,
-       "goals_against_season": 2.46,
+       "goals_against_season": 2.17,
        "goals_for": 1.12,
-       "goals_for_season": 1.15,
+       "goals_for_season": 1.44,
        "matches": 8,
        "points_per_game": 0.38
       },
       "status": "absent",
-      "weight": "faible",
-      "why": "sans lui sur 8 match(s) : 1.12 but(s) marqué(s) par match contre 1.15 en moyenne, 2.62 encaissé(s) contre 2.46 ; déjà absent d'environ 8 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+      "weight": "fort",
+      "why": "sans lui sur 8 match(s) : 1.12 but(s) marqué(s) par match contre 1.44 en moyenne, 2.62 encaissé(s) contre 2.17 ; déjà absent d'environ 8 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
      },
      {
       "assists": 0,
@@ -161,7 +161,59 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "T. Tomiyasu (0 buts, 0 passes décisives) est annoncé absent : Calf Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Crystal Palace FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "T. Tomiyasu forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "I. Sarr (0 buts, 0 passes décisives) est annoncé absent : Groin Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Crystal Palace FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "I. Sarr forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "C. Riad (0 buts, 0 passes décisives) est annoncé absent : Knee Injury - ACL.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Crystal Palace FC",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "C. Riad forfait"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -318,7 +370,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 54,
-    "team": 23
+    "team": 32
    },
    "motivation": {
     "confidence": "faible",
@@ -446,9 +498,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -1.9,
-    "draw": -4.3,
-    "home": 6.2
+    "away": -0.5,
+    "draw": -3.2,
+    "home": 3.7
    },
    "implied": {
     "away": 20.6,
@@ -457,9 +509,9 @@
    },
    "margin_pct": 6.2,
    "model": {
-    "away": 18.7,
-    "draw": 18.7,
-    "home": 62.6
+    "away": 20.1,
+    "draw": 19.8,
+    "home": 60.1
    },
    "odds": {
     "away": 4.58,
@@ -482,7 +534,7 @@
      "home": 1.6
     }
    },
-   "seen_at": "2026-12-04T17:12:49Z",
+   "seen_at": "2026-12-04T17:19:09Z",
    "stale": null
   },
   "match": {
@@ -495,29 +547,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 8.9,
-   "away_win": 18.7,
+   "away_clean_sheet": 9.3,
+   "away_win": 20.1,
    "base": {
-    "away_win": 21.4,
-    "draw": 19.8,
-    "home_win": 58.8
+    "away_win": 21.8,
+    "draw": 20.5,
+    "home_win": 57.7
    },
-   "both_score": 65.3,
+   "both_score": 65.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -31,
-    "goal_shift_pct": -5.0,
+    "form_gap": -22,
+    "goal_shift_pct": -3.3,
     "level_note": null,
     "motivation_gap": 7
    },
-   "draw": 18.7,
+   "draw": 19.8,
    "expected_goals": {
-    "away": 1.26,
-    "home": 2.42
+    "away": 1.28,
+    "home": 2.37
    },
-   "home_clean_sheet": 28.3,
-   "home_win": 62.6,
+   "home_clean_sheet": 27.7,
+   "home_win": 60.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -529,17 +581,17 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 7.7
+     "probability": 7.9
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.5
+     "probability": 7.4
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 7.4
+     "probability": 7.3
     },
     {
      "away": 0,
@@ -552,58 +604,81 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 71.1,
+   "over_2_5": 70.7,
    "score_grid": [
     [
-     2.5,
-     3.2,
-     2.0,
-     0.8,
+     2.6,
+     3.3,
+     2.1,
+     0.9,
      0.3
     ],
     [
      6.1,
-     7.7,
-     4.9,
-     2.0,
-     0.6
+     7.9,
+     5.1,
+     2.2,
+     0.7
     ],
     [
-     7.4,
+     7.3,
      9.3,
-     5.9,
-     2.5,
+     6.0,
+     2.6,
      0.8
     ],
     [
-     5.9,
-     7.5,
+     5.7,
+     7.4,
      4.7,
      2.0,
-     0.6
+     0.7
     ],
     [
-     3.6,
-     4.5,
-     2.9,
+     3.4,
+     4.4,
+     2.8,
      1.2,
      0.4
     ]
    ],
+   "steps": [
+    {
+     "away_win": 21.3,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 19.6,
+     "home_win": 59.1,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 19.5,
+     "detail": "forme : avantage Aston Villa FC (22 pts) ; motivation et enjeu : avantage Crystal Palace FC (7 pts)",
+     "draw": 18.9,
+     "home_win": 61.5,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 20.1,
+     "detail": "Chaos contre Équilibré : résultat plus incertain",
+     "draw": 19.8,
+     "home_win": 60.1,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
    "style": {
     "away": {
-     "close_pct": 50,
-     "goals_per_match": 3.75,
-     "label": "Spectacle",
+     "close_pct": 58,
+     "goals_per_match": 3.67,
+     "label": "Équilibré",
      "matches": 12,
-     "text": "beaucoup de buts et des matchs qui basculent nettement"
+     "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 18.6,
-     "draw": 18.5,
-     "home_win": 62.8
+     "away_win": 19.5,
+     "draw": 18.9,
+     "home_win": 61.5
     },
-    "effect": "presque neutre",
+    "effect": "résultat plus incertain",
     "home": {
      "close_pct": 75,
      "goals_per_match": 3.25,
@@ -762,16 +837,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.8 but par match sur les 5 derniers, 1.38 sur la saison, moyenne des compétitions 1.38",
-       "value": 60,
+       "raw": "1.8 but par match sur les 5 derniers, 1.38 sur la saison, moyenne des compétitions 1.43",
+       "value": 58,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.54 sur la saison, moyenne 1.38",
-       "value": 43,
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.54 sur la saison, moyenne 1.43",
+       "value": 45,
        "weight": 8
       },
       {
@@ -1285,15 +1360,6 @@
     "detail": [
      {
       "competition": "PL",
-      "date": "2026-10-31T17:30:00Z",
-      "goals_against": 2,
-      "goals_for": 0,
-      "home": false,
-      "opponent": "Tottenham Hotspur FC",
-      "result": "D"
-     },
-     {
-      "competition": "PL",
       "date": "2026-11-08T14:00:00Z",
       "goals_against": 3,
       "goals_for": 1,
@@ -1309,6 +1375,15 @@
       "home": false,
       "opponent": "Coventry City FC",
       "result": "D"
+     },
+     {
+      "competition": "EL",
+      "date": "2026-11-26T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Real Sociedad",
+      "result": "V"
      },
      {
       "competition": "PL",
@@ -1329,23 +1404,14 @@
       "result": "D"
      }
     ],
-    "goals_against": 13,
-    "goals_for": 6,
+    "goals_against": 12,
+    "goals_for": 8,
     "matches": 5,
-    "points": 0,
-    "sequence": "DDDDD"
+    "points": 3,
+    "sequence": "DDVDD"
    },
    "form_venue_last5": {
     "detail": [
-     {
-      "competition": "PL",
-      "date": "2026-09-20T13:00:00Z",
-      "goals_against": 0,
-      "goals_for": 0,
-      "home": false,
-      "opponent": "Leeds United FC",
-      "result": "N"
-     },
      {
       "competition": "PL",
       "date": "2026-10-18T13:00:00Z",
@@ -1354,6 +1420,15 @@
       "home": false,
       "opponent": "Brighton & Hove Albion FC",
       "result": "D"
+     },
+     {
+      "competition": "EL",
+      "date": "2026-10-22T19:00:00Z",
+      "goals_against": 2,
+      "goals_for": 2,
+      "home": false,
+      "opponent": "Beşiktaş",
+      "result": "N"
      },
      {
       "competition": "PL",
@@ -1383,11 +1458,11 @@
       "result": "D"
      }
     ],
-    "goals_against": 12,
-    "goals_for": 3,
+    "goals_against": 14,
+    "goals_for": 5,
     "matches": 5,
     "points": 1,
-    "sequence": "NDDDD"
+    "sequence": "DNDDD"
    },
    "name": "Crystal Palace FC",
    "profile": {
@@ -1398,40 +1473,40 @@
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
        "label": "Résultats · 5 derniers matchs",
-       "raw": "0 pts sur 15 possibles",
-       "value": 0,
+       "raw": "3 pts sur 15 possibles",
+       "value": 20,
        "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "0.54 pt par match sur 13 matchs",
-       "value": 18,
+       "raw": "0.83 pt par match sur 18 matchs",
+       "value": 28,
        "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
-       "raw": "0.0 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
-       "value": 0,
+       "raw": "0.6 pt par match sur les 5 derniers, 0.4 sur les 5 d'avant",
+       "value": 37,
        "weight": 8
       },
       {
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.38",
-       "value": 43,
+       "raw": "1.6 but par match sur les 5 derniers, 1.44 sur la saison, moyenne des compétitions 1.43",
+       "value": 54,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.46 sur la saison, moyenne 1.38",
-       "value": 8,
+       "raw": "2.4 but encaissé par match sur les 5 derniers, 2.17 sur la saison, moyenne 1.43",
+       "value": 20,
        "weight": 8
       },
       {
@@ -1462,8 +1537,8 @@
        "definition": "points pris au match qui suit une défaite, rapportés à 3",
        "key": "bounce",
        "label": "Mental · rebond après une défaite",
-       "raw": "0.44 pt par match au match suivant une défaite (9 fois)",
-       "value": 15,
+       "raw": "1.1 pt par match au match suivant une défaite (10 fois)",
+       "value": 37,
        "weight": 5
       },
       {
@@ -1479,7 +1554,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "3 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 81,
+       "value": 27,
        "weight": 7
       },
       {
@@ -1494,15 +1569,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+       "value": 60,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 91,
      "kind": "estimation",
-     "value": 27
+     "value": 33
     },
     "motivation": {
      "components": [
@@ -1534,7 +1609,7 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "7 défaite(s) de suite",
+       "raw": "2 défaite(s) de suite",
        "value": 35,
        "weight": 12
       },
@@ -1563,20 +1638,34 @@
     "rest_days": 2.8,
     "win_stats": {
      "away": {
-      "clean_sheet_pct": 14.3,
-      "draw": 1,
-      "failed_to_score_pct": 57.1,
-      "goals_against_per_game": 2.29,
-      "goals_for_per_game": 0.86,
-      "lost": 5,
-      "played": 7,
-      "points_per_game": 0.57,
-      "scored_2_plus_pct": 28.6,
-      "unbeaten_pct": 28.6,
-      "win_pct": 14.3,
+      "clean_sheet_pct": 11.1,
+      "draw": 2,
+      "failed_to_score_pct": 44.4,
+      "goals_against_per_game": 2.33,
+      "goals_for_per_game": 1.11,
+      "lost": 6,
+      "played": 9,
+      "points_per_game": 0.56,
+      "scored_2_plus_pct": 44.4,
+      "unbeaten_pct": 33.3,
+      "win_pct": 11.1,
       "won": 1
      },
      "by_competition": {
+      "EL": {
+       "clean_sheet_pct": 20.0,
+       "draw": 2,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.4,
+       "goals_for_per_game": 2.2,
+       "lost": 1,
+       "played": 5,
+       "points_per_game": 1.6,
+       "scored_2_plus_pct": 80.0,
+       "unbeaten_pct": 80.0,
+       "win_pct": 40.0,
+       "won": 2
+      },
       "PL": {
        "clean_sheet_pct": 7.7,
        "draw": 1,
@@ -1593,67 +1682,67 @@
       }
      },
      "home": {
-      "clean_sheet_pct": 0.0,
-      "draw": 0,
-      "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 2.67,
-      "goals_for_per_game": 1.5,
+      "clean_sheet_pct": 11.1,
+      "draw": 1,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 2.0,
+      "goals_for_per_game": 1.78,
       "lost": 5,
-      "played": 6,
-      "points_per_game": 0.5,
-      "scored_2_plus_pct": 50.0,
-      "unbeaten_pct": 16.7,
-      "win_pct": 16.7,
-      "won": 1
+      "played": 9,
+      "points_per_game": 1.11,
+      "scored_2_plus_pct": 55.6,
+      "unbeaten_pct": 44.4,
+      "win_pct": 33.3,
+      "won": 3
      },
      "last10": {
-      "clean_sheet_pct": 10.0,
-      "draw": 1,
-      "failed_to_score_pct": 40.0,
+      "clean_sheet_pct": 0.0,
+      "draw": 2,
+      "failed_to_score_pct": 30.0,
       "goals_against_per_game": 2.4,
       "goals_for_per_game": 1.1,
-      "lost": 8,
+      "lost": 7,
       "played": 10,
-      "points_per_game": 0.4,
+      "points_per_game": 0.5,
       "scored_2_plus_pct": 40.0,
-      "unbeaten_pct": 20.0,
+      "unbeaten_pct": 30.0,
       "win_pct": 10.0,
       "won": 1
      },
      "last5": {
       "clean_sheet_pct": 0.0,
       "draw": 0,
-      "failed_to_score_pct": 20.0,
-      "goals_against_per_game": 2.6,
-      "goals_for_per_game": 1.2,
-      "lost": 5,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 2.4,
+      "goals_for_per_game": 1.6,
+      "lost": 4,
       "played": 5,
-      "points_per_game": 0.0,
-      "scored_2_plus_pct": 40.0,
-      "unbeaten_pct": 0.0,
-      "win_pct": 0.0,
-      "won": 0
+      "points_per_game": 0.6,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 20.0,
+      "win_pct": 20.0,
+      "won": 1
      },
      "overall": {
-      "clean_sheet_pct": 7.7,
-      "draw": 1,
-      "failed_to_score_pct": 38.5,
-      "goals_against_per_game": 2.46,
-      "goals_for_per_game": 1.15,
-      "lost": 10,
-      "played": 13,
-      "points_per_game": 0.54,
-      "scored_2_plus_pct": 38.5,
-      "unbeaten_pct": 23.1,
-      "win_pct": 15.4,
-      "won": 2
+      "clean_sheet_pct": 11.1,
+      "draw": 3,
+      "failed_to_score_pct": 27.8,
+      "goals_against_per_game": 2.17,
+      "goals_for_per_game": 1.44,
+      "lost": 11,
+      "played": 18,
+      "points_per_game": 0.83,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 38.9,
+      "win_pct": 22.2,
+      "won": 4
      },
      "streaks": {
-      "current_losses": 7,
+      "current_losses": 2,
       "current_unbeaten": 0,
-      "current_winless": 7,
+      "current_winless": 2,
       "current_wins": 0,
-      "longest_unbeaten": 2,
+      "longest_unbeaten": 3,
       "longest_wins": 1
      },
      "vs_bottom_half": {
@@ -1772,5 +1861,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T17:12:50Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }

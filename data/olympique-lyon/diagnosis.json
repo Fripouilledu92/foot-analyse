@@ -89,21 +89,12 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "FL1",
-     "date": "2026-09-12T18:45:00Z",
-     "goals_against": 0,
+     "competition": "EL",
+     "date": "2026-10-22T19:00:00Z",
+     "goals_against": 3,
      "goals_for": 0,
      "home": false,
-     "opponent": "Paris FC",
-     "result": "N"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-10-09T18:45:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Racing Club de Lens",
+     "opponent": "TSG Hoffenheim",
      "result": "D"
     },
     {
@@ -114,6 +105,15 @@
      "home": false,
      "opponent": "Paris Saint-Germain FC",
      "result": "D"
+    },
+    {
+     "competition": "EL",
+     "date": "2026-11-05T17:45:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Real Sociedad",
+     "result": "N"
     },
     {
      "competition": "FL1",
@@ -134,30 +134,21 @@
      "result": "V"
     }
    ],
-   "goals_against": 6,
+   "goals_against": 8,
    "goals_for": 2,
    "matches": 5,
    "points": 4,
-   "sequence": "NDDDV"
+   "sequence": "DDNDV"
   },
   "form_home_last5": {
    "detail": [
     {
-     "competition": "FL1",
-     "date": "2026-09-04T17:00:00Z",
-     "goals_against": 1,
+     "competition": "EL",
+     "date": "2026-10-15T16:45:00Z",
+     "goals_against": 2,
      "goals_for": 3,
      "home": true,
-     "opponent": "AJ Auxerre",
-     "result": "V"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-09-19T18:45:00Z",
-     "goals_against": 0,
-     "goals_for": 4,
-     "home": true,
-     "opponent": "Stade Rennais FC 1901",
+     "opponent": "Crystal Palace",
      "result": "V"
     },
     {
@@ -179,6 +170,15 @@
      "result": "V"
     },
     {
+     "competition": "EL",
+     "date": "2026-11-26T20:00:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Lillestrøm",
+     "result": "N"
+    },
+    {
      "competition": "FL1",
      "date": "2026-11-29T19:45:00Z",
      "goals_against": 3,
@@ -188,31 +188,22 @@
      "result": "D"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 12,
+   "goals_against": 6,
+   "goals_for": 8,
    "matches": 5,
-   "points": 12,
-   "sequence": "VVVVD"
+   "points": 10,
+   "sequence": "VVVND"
   },
   "form_last5": {
    "detail": [
     {
-     "competition": "FL1",
-     "date": "2026-10-26T19:30:00Z",
-     "goals_against": 2,
-     "goals_for": 0,
+     "competition": "EL",
+     "date": "2026-11-05T17:45:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
      "home": false,
-     "opponent": "Paris Saint-Germain FC",
-     "result": "D"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-11-01T16:15:00Z",
-     "goals_against": 0,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "Angers SCO",
-     "result": "V"
+     "opponent": "Real Sociedad",
+     "result": "N"
     },
     {
      "competition": "FL1",
@@ -233,6 +224,15 @@
      "result": "V"
     },
     {
+     "competition": "EL",
+     "date": "2026-11-26T20:00:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Lillestrøm",
+     "result": "N"
+    },
+    {
      "competition": "FL1",
      "date": "2026-11-29T19:45:00Z",
      "goals_against": 3,
@@ -242,11 +242,11 @@
      "result": "D"
     }
    ],
-   "goals_against": 7,
-   "goals_for": 4,
+   "goals_against": 6,
+   "goals_for": 3,
    "matches": 5,
-   "points": 6,
-   "sequence": "DVDVD"
+   "points": 5,
+   "sequence": "NDVND"
   },
   "form_score": {
    "components": [
@@ -254,40 +254,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "6 pts sur 15 possibles",
-     "value": 40,
+     "raw": "5 pts sur 15 possibles",
+     "value": 33,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.67 pt par match sur 12 matchs",
-     "value": 56,
+     "raw": "1.65 pt par match sur 17 matchs",
+     "value": 55,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "1.2 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-     "value": 24,
+     "raw": "1.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
+     "value": 20,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "0.8 but par match sur les 5 derniers, 1.42 sur la saison, moyenne des compétitions 1.5",
-     "value": 37,
+     "raw": "0.6 but par match sur les 5 derniers, 1.35 sur la saison, moyenne des compétitions 1.5",
+     "value": 32,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.4 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.5",
-     "value": 67,
+     "raw": "1.2 but encaissé par match sur les 5 derniers, 1.12 sur la saison, moyenne 1.5",
+     "value": 69,
      "weight": 8
     },
     {
@@ -318,8 +318,8 @@
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "3.0 pt par match au match suivant une défaite (3 fois)",
-     "value": 100,
+     "raw": "2.25 pt par match au match suivant une défaite (4 fois)",
+     "value": 75,
      "weight": 5
     },
     {
@@ -350,15 +350,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 51
+   "value": 46
   },
   "internal_issues": [],
   "minor_announcements": 3,
@@ -498,6 +498,21 @@
    }
   ],
   "season_outlook": {
+   "EL": {
+    "competition": "Ligue Europa",
+    "goals": [
+     {
+      "key": "top8",
+      "label": "Qualification directe (8 premiers)",
+      "probability": 2.7
+     },
+     {
+      "key": "top24",
+      "label": "Barrages (24 premiers)",
+      "probability": 78.5
+     }
+    ]
+   },
    "FL1": {
     "competition": "Ligue 1",
     "goals": [
@@ -525,10 +540,10 @@
    }
   },
   "season_record": {
-   "goals_against": 12,
-   "goals_for": 17,
-   "played": 12,
-   "sequence": "VNVNVDVDVDVD"
+   "goals_against": 19,
+   "goals_for": 23,
+   "played": 17,
+   "sequence": "VNVNVVDVVDDVNDVND"
   },
   "staff": {
    "coach": "Paulo Fonseca",
@@ -543,6 +558,25 @@
    }
   },
   "standings": {
+   "EL": {
+    "competition": "Ligue Europa",
+    "draw": 2,
+    "goal_difference": -1,
+    "goals_against": 7,
+    "goals_for": 6,
+    "lost": 1,
+    "matchday": null,
+    "played": 5,
+    "points": 8,
+    "points_gap": {
+     "24e (dernier barragiste)": 2,
+     "25e (premier éliminé)": 2,
+     "8e (qualification directe)": -2
+    },
+    "position": 14,
+    "teams": 36,
+    "won": 2
+   },
    "FL1": {
     "competition": "Ligue 1",
     "draw": 2,
@@ -565,8 +599,8 @@
    }
   },
   "style": {
-   "close_pct": 42,
-   "goals_per_match": 2.42,
+   "close_pct": 50,
+   "goals_per_match": 2.58,
    "label": "Contrôle",
    "matches": 12,
    "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
@@ -574,20 +608,34 @@
   "team": "Olympique Lyonnais",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 50.0,
-    "draw": 1,
-    "failed_to_score_pct": 50.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 0.67,
-    "lost": 3,
-    "played": 6,
-    "points_per_game": 1.17,
-    "scored_2_plus_pct": 16.7,
-    "unbeaten_pct": 50.0,
+    "clean_sheet_pct": 33.3,
+    "draw": 2,
+    "failed_to_score_pct": 44.4,
+    "goals_against_per_game": 1.22,
+    "goals_for_per_game": 0.78,
+    "lost": 4,
+    "played": 9,
+    "points_per_game": 1.22,
+    "scored_2_plus_pct": 22.2,
+    "unbeaten_pct": 55.6,
     "win_pct": 33.3,
-    "won": 2
+    "won": 3
    },
    "by_competition": {
+    "EL": {
+     "clean_sheet_pct": 20.0,
+     "draw": 2,
+     "failed_to_score_pct": 40.0,
+     "goals_against_per_game": 1.4,
+     "goals_for_per_game": 1.2,
+     "lost": 1,
+     "played": 5,
+     "points_per_game": 1.6,
+     "scored_2_plus_pct": 40.0,
+     "unbeaten_pct": 80.0,
+     "win_pct": 40.0,
+     "won": 2
+    },
     "FL1": {
      "clean_sheet_pct": 41.7,
      "draw": 2,
@@ -604,68 +652,68 @@
     }
    },
    "home": {
-    "clean_sheet_pct": 33.3,
-    "draw": 1,
-    "failed_to_score_pct": 0.0,
+    "clean_sheet_pct": 37.5,
+    "draw": 2,
+    "failed_to_score_pct": 12.5,
     "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.17,
+    "goals_for_per_game": 2.0,
     "lost": 1,
-    "played": 6,
-    "points_per_game": 2.17,
-    "scored_2_plus_pct": 66.7,
-    "unbeaten_pct": 83.3,
-    "win_pct": 66.7,
-    "won": 4
+    "played": 8,
+    "points_per_game": 2.12,
+    "scored_2_plus_pct": 62.5,
+    "unbeaten_pct": 87.5,
+    "win_pct": 62.5,
+    "won": 5
    },
    "last10": {
-    "clean_sheet_pct": 40.0,
-    "draw": 1,
-    "failed_to_score_pct": 30.0,
-    "goals_against_per_game": 1.1,
-    "goals_for_per_game": 1.4,
+    "clean_sheet_pct": 30.0,
+    "draw": 2,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 1.4,
+    "goals_for_per_game": 1.0,
     "lost": 4,
     "played": 10,
-    "points_per_game": 1.6,
-    "scored_2_plus_pct": 40.0,
+    "points_per_game": 1.4,
+    "scored_2_plus_pct": 30.0,
     "unbeaten_pct": 60.0,
-    "win_pct": 50.0,
-    "won": 5
+    "win_pct": 40.0,
+    "won": 4
    },
    "last5": {
     "clean_sheet_pct": 40.0,
-    "draw": 0,
+    "draw": 2,
     "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 0.8,
-    "lost": 3,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 0.6,
+    "lost": 2,
     "played": 5,
-    "points_per_game": 1.2,
-    "scored_2_plus_pct": 20.0,
-    "unbeaten_pct": 40.0,
-    "win_pct": 40.0,
-    "won": 2
+    "points_per_game": 1.0,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 60.0,
+    "win_pct": 20.0,
+    "won": 1
    },
    "overall": {
-    "clean_sheet_pct": 41.7,
-    "draw": 2,
-    "failed_to_score_pct": 25.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 1.42,
-    "lost": 4,
-    "played": 12,
-    "points_per_game": 1.67,
-    "scored_2_plus_pct": 41.7,
-    "unbeaten_pct": 66.7,
-    "win_pct": 50.0,
-    "won": 6
+    "clean_sheet_pct": 35.3,
+    "draw": 4,
+    "failed_to_score_pct": 29.4,
+    "goals_against_per_game": 1.12,
+    "goals_for_per_game": 1.35,
+    "lost": 5,
+    "played": 17,
+    "points_per_game": 1.65,
+    "scored_2_plus_pct": 41.2,
+    "unbeaten_pct": 70.6,
+    "win_pct": 47.1,
+    "won": 8
    },
    "streaks": {
     "current_losses": 1,
     "current_unbeaten": 0,
-    "current_winless": 1,
+    "current_winless": 2,
     "current_wins": 0,
-    "longest_unbeaten": 5,
-    "longest_wins": 1
+    "longest_unbeaten": 6,
+    "longest_wins": 2
    },
    "vs_bottom_half": {
     "clean_sheet_pct": 60.0,
@@ -703,5 +751,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Olympique Lyonnais",
- "updated_at": "2026-12-04T16:15:00Z"
+ "updated_at": "2026-12-04T17:19:10Z"
 }
