@@ -383,3 +383,13 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
   font-size: 0.82rem; font-weight: 700; letter-spacing: 0.01em; -webkit-tap-highlight-color: transparent; }
 .brand img { display: block; border-radius: 7px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12); }
 .brand:active { opacity: 0.6; }
+
+/* Filtre des matchs à venir */
+.flts { display: grid; gap: 16px; margin-top: 6px; }
+@media (min-width: 720px) { .flts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; } }
+.flt { display: block; }
+.flt .t { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 0.88rem; font-weight: 600; }
+.flt .t b { font-weight: 600; color: var(--blue); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.flt input[type=range] { width: 100%; margin: 10px 0 6px; accent-color: var(--blue); height: 28px; }
+.fx .fav { grid-column: 1 / -1; font-size: 0.78rem; color: var(--text2); padding-top: 6px; margin-top: 4px; border-top: 0.5px solid var(--hair); }
+.fx .fav b { color: var(--text); }
