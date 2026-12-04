@@ -344,14 +344,14 @@ function renderMatch(p, team, i, open = i === 0) {
   const f = p.facts, m = f.model, o = f.opponent, t = f.team, fb = o.fallback;
   const xgT = m.available ? (p.home ? m.expected_goals.home : m.expected_goals.away) : null, xgO = m.available ? (p.home ? m.expected_goals.away : m.expected_goals.home) : null;
   const probsHtml = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)} <span class="sub">à 90 minutes</span></p>${probDonut(p, team)}
+    ${marketBlock(p.facts.market, homeName, awayName)}
     ${m.context ? `<div class="note" style="margin-top:12px"><b>Ce qui entre dans ces probabilités.</b> Modèle de buts seul : ${esc(short(homeName))} ${fr(m.base.home_win)} %, nul ${fr(m.base.draw)} %, ${esc(short(awayName))} ${fr(m.base.away_win)} %.
       Puis écart de forme ${m.context.form_gap === null ? "N/A" : signed(p.home ? m.context.form_gap : m.context.form_gap) + " pts"} et de motivation ${m.context.motivation_gap === null ? "N/A" : signed(m.context.motivation_gap) + " pts"} en faveur de ${esc(short(team.name))} :
       buts attendus de ${esc(short(team.name))} ${m.context.goal_shift_pct >= 0 ? "+" : "−"}${fr(Math.abs(m.context.goal_shift_pct))} %, ceux de l'adversaire dans l'autre sens. L'enjeu est compris dans la motivation.
       ${m.levels ? `<br><b>Niveau des championnats.</b> Peu de matchs européens ont été joués : la force de chaque équipe dans son championnat est ajoutée, ramenée au niveau de ce championnat (${esc(m.levels.home.league)} ${fr(m.levels.home.level, 2)}, ${esc(m.levels.away.league)} ${fr(m.levels.away.level, 2)} ; Premier League = 1). Les matchs européens comptent pour ${m.levels.home.european_weight_pct} %. Ces coefficients sont une estimation de départ.` : ""}
       ${m.context.level_note ? `<br><b>Forme.</b> ${esc(m.context.level_note.charAt(0).toUpperCase() + m.context.level_note.slice(1))}.` : ""}</div>` : ""}
-    ${marketBlock(p.facts.market, homeName, awayName)}
     ${m.adjustment ? `<p class="note" style="margin-top:12px"><b>Probabilités corrigées après la composition officielle.</b> Avant correction : ${esc(short(homeName))} ${fr(m.adjustment.before.home_win)} %, nul ${fr(m.adjustment.before.draw)} %, ${esc(short(awayName))} ${fr(m.adjustment.before.away_win)} %. ${esc(m.adjustment.reason)}.</p>` : ""}`
-    : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>`;
+    : `<p class="note">Probabilités : N/A. ${esc(m.reason)}. ${fb?.available ? "Les deux équipes ne jouent pas dans le même championnat : leurs chiffres ne sont pas comparables par le modèle, mais le bilan de l'adversaire est affiché plus bas." : ""}</p>` + marketBlock(p.facts.market, homeName, awayName);
   const indic = m.available ? `<div class="rings">
       <div>${ring((xgT / Math.max(3, xgT, xgO)) * 100, { text: fr(xgT, 2), sub: "buts", tipText: `Buts attendus ${team.name}` })}<div class="lab">Buts attendus<br>${esc(short(team.name))}</div></div>
       <div>${ring((xgO / Math.max(3, xgT, xgO)) * 100, { text: fr(xgO, 2), sub: "buts", color: "var(--orange)", tipText: `Buts attendus ${p.opponent}` })}<div class="lab">Buts attendus<br>${esc(short(p.opponent))}</div></div>
