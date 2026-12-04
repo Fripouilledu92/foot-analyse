@@ -1,9 +1,89 @@
 {
  "facts": {
-  "absences": [],
-  "announcements": [],
+  "absences": [
+   {
+    "categorie": "blessure",
+    "cle": "indisponibles-14-journee-serie-a",
+    "confirme": false,
+    "date": "2026-12-03",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "faible",
+    "nb_sources": 1,
+    "personnes": [],
+    "resume": "Point sur les joueurs indisponibles à travers la Serie A pour la quatorzième journée.",
+    "ton": "neutre"
+   }
+  ],
+  "announcements": [
+   {
+    "categorie": "avant_match",
+    "cle": "avant-match-lazio-atalanta-compo",
+    "confirme": false,
+    "date": "2026-12-04",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Gennaro Gattuso",
+     "Krstovic",
+     "Tavares",
+     "Taylor"
+    ],
+    "pourquoi": "La gestion de l'état physique de joueurs clés comme Taylor et Tavares peut influencer la performance de l'équipe lors de ce match.",
+    "resume": "A l'approche de Lazio-Atalanta, Gennaro Gattuso gère les retours de Taylor et Tavares tandis que Krstovic devrait être titulaire.",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/probabili-formazioni/lazio-atalanta-probabili-formazioni-taylor-verra-rischiato-krstovic-titolare-2300337",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-04T15:20:05Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "contrat_transfert",
+    "cle": "transfert-frattesi-option-achat",
+    "confirme": false,
+    "date": "2026-12-04",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Frattesi"
+    ],
+    "pourquoi": "L'avenir à long terme d'un joueur dans l'effectif est en jeu, bien que cela dépende des contrôles financiers du club.",
+    "resume": "La Lazio étudie l'option de transformer immédiatement le prêt de Frattesi en un achat définitif lors du mercato de Noël.",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/04-153023935/il_regalo_di_natale_del_calciomercato_della_lazio_cos_pu_arrivare_subito_il_riscatto_di_frattesi/",
+      "media": "Corriere dello Sport",
+      "published_at": "2026-12-04T07:56:10Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "positif"
+   }
+  ],
   "breaking": [],
-  "contracts": [],
+  "contracts": [
+   {
+    "categorie": "contrat_transfert",
+    "cle": "transfert-frattesi-option-achat",
+    "confirme": false,
+    "date": "2026-12-04",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Frattesi"
+    ],
+    "resume": "La Lazio étudie l'option de transformer immédiatement le prêt de Frattesi en un achat définitif lors du mercato de Noël.",
+    "ton": "positif"
+   }
+  ],
   "form_away_last5": {
    "detail": [
     {
@@ -279,7 +359,7 @@
    "value": 83
   },
   "internal_issues": [],
-  "minor_announcements": 0,
+  "minor_announcements": 10,
   "motivation_next": {
    "competition": "Serie A",
    "components": [
@@ -303,8 +383,8 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "aucune déclaration relayée par une source reconnue",
-     "value": null,
+     "raw": "5 déclaration(s) : 3 positive(s), 0 négative(s)",
+     "value": 80,
      "weight": 25
     },
     {
@@ -333,12 +413,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 64,
+   "coverage_pct": 88,
    "home": true,
    "kickoff": "2026-12-06T14:00:00Z",
    "kind": "estimation",
    "opponent": "Atalanta BC",
-   "value": 72
+   "value": 74
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -621,5 +701,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SS Lazio",
- "updated_at": "2026-12-04T01:56:34Z"
+ "updated_at": "2026-12-04T14:35:30Z"
 }

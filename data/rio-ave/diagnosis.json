@@ -1,0 +1,597 @@
+{
+ "facts": {
+  "absences": [],
+  "announcements": [],
+  "breaking": [],
+  "contracts": [],
+  "form_away_last5": {
+   "detail": [
+    {
+     "competition": "PPL",
+     "date": "2026-08-22T17:00:00Z",
+     "goals_against": 0,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "GD Estoril Praia",
+     "result": "V"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-09-06T14:30:00Z",
+     "goals_against": 4,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "CD Santa Clara",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-09-19T17:00:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "FC Alverca",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-01T18:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Académico de Viseu FC",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-28T15:30:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "FC Arouca",
+     "result": "N"
+    }
+   ],
+   "goals_against": 7,
+   "goals_for": 3,
+   "matches": 5,
+   "points": 4,
+   "sequence": "VDDDN"
+  },
+  "form_home_last5": {
+   "detail": [
+    {
+     "competition": "PPL",
+     "date": "2026-08-28T19:15:00Z",
+     "goals_against": 4,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Sporting Clube de Portugal",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-09-14T17:45:00Z",
+     "goals_against": 3,
+     "goals_for": 3,
+     "home": true,
+     "opponent": "CF Estrela da Amadora",
+     "result": "N"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-10-11T14:30:00Z",
+     "goals_against": 2,
+     "goals_for": 3,
+     "home": true,
+     "opponent": "CD Nacional",
+     "result": "V"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-10-25T18:00:00Z",
+     "goals_against": 4,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "FC Famalicão",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-08T20:30:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Sporting Clube de Braga",
+     "result": "D"
+    }
+   ],
+   "goals_against": 14,
+   "goals_for": 6,
+   "matches": 5,
+   "points": 4,
+   "sequence": "DNVDD"
+  },
+  "form_last5": {
+   "detail": [
+    {
+     "competition": "PPL",
+     "date": "2026-10-11T14:30:00Z",
+     "goals_against": 2,
+     "goals_for": 3,
+     "home": true,
+     "opponent": "CD Nacional",
+     "result": "V"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-10-25T18:00:00Z",
+     "goals_against": 4,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "FC Famalicão",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-01T18:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Académico de Viseu FC",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-08T20:30:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Sporting Clube de Braga",
+     "result": "D"
+    },
+    {
+     "competition": "PPL",
+     "date": "2026-11-28T15:30:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "FC Arouca",
+     "result": "N"
+    }
+   ],
+   "goals_against": 9,
+   "goals_for": 4,
+   "matches": 5,
+   "points": 4,
+   "sequence": "VDDDN"
+  },
+  "form_score": {
+   "components": [
+    {
+     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "key": "recent",
+     "label": "Résultats · 5 derniers matchs",
+     "raw": "4 pts sur 15 possibles",
+     "value": 27,
+     "weight": 18
+    },
+    {
+     "definition": "points par match depuis le début de la saison, rapportés à 3",
+     "key": "season",
+     "label": "Résultats · saison (historique)",
+     "raw": "0.67 pt par match sur 12 matchs",
+     "value": 22,
+     "weight": 10
+    },
+    {
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Résultats · dynamique",
+     "raw": "0.8 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
+     "value": 36,
+     "weight": 8
+    },
+    {
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": "0.8 but par match sur les 5 derniers, 0.75 sur la saison, moyenne des compétitions 1.31",
+     "value": 30,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": "1.8 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.31",
+     "value": 28,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": null,
+     "value": null,
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+     "value": 0,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": "1.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+     "value": 31,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": "1.0 pt par match au match suivant une défaite (8 fois)",
+     "value": 33,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": "-0.83 but d'écart par match en seconde période",
+     "value": 25,
+     "weight": 6
+    },
+    {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
+     "weight": 2
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 72,
+   "kind": "estimation",
+   "value": 28
+  },
+  "internal_issues": [],
+  "minor_announcements": 0,
+  "motivation_next": {
+   "competition": "Primeira Liga",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Maintien ; 43 % de chances en cas de victoire, 21 % en cas de défaite, soit 22 points d'écart",
+     "value": 77,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "aucune déclaration relayée par une source reconnue",
+     "value": null,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "dernier match nul",
+     "value": 50,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "8.0 jours depuis le match précédent connu",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": null,
+     "value": null,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 64,
+   "home": true,
+   "kickoff": "2026-12-06T15:30:00Z",
+   "kind": "estimation",
+   "opponent": "Casa Pia AC",
+   "value": 79
+  },
+  "players_in_form": null,
+  "players_note": "aucun match de la saison en cours n'a encore été noté",
+  "quality": {
+   "competition": "PPL",
+   "finishing": 1.2,
+   "goals_against": 2.0,
+   "goals_for": 0.75,
+   "goals_prevented": -3.9,
+   "matches": 12,
+   "on_target_against": 5.2,
+   "on_target_for": 3.2,
+   "save_pct": 61.3,
+   "shots_against": 15.2,
+   "shots_for": 7.9,
+   "xg_against": 1.68,
+   "xg_for": 0.65
+  },
+  "scorers": [
+   {
+    "assists": 1,
+    "competition": "PPL",
+    "goals": 3,
+    "played": 12,
+    "player": "Jalen Blesa"
+   },
+   {
+    "assists": null,
+    "competition": "PPL",
+    "goals": 1,
+    "played": 12,
+    "player": "Tamble Monteiro"
+   },
+   {
+    "assists": null,
+    "competition": "PPL",
+    "goals": 1,
+    "played": 12,
+    "player": "Francisco Petrasso"
+   },
+   {
+    "assists": null,
+    "competition": "PPL",
+    "goals": 1,
+    "played": 12,
+    "player": "Roland Galčík"
+   }
+  ],
+  "season_outlook": {
+   "PPL": {
+    "competition": "Primeira Liga",
+    "goals": [
+     {
+      "key": "title",
+      "label": "Titre",
+      "probability": 0.0
+     },
+     {
+      "key": "top4",
+      "label": "Ligue des champions (4 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "top6",
+      "label": "Europe (6 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "safe",
+      "label": "Maintien",
+      "probability": 31.8
+     }
+    ]
+   }
+  },
+  "season_record": {
+   "goals_against": 24,
+   "goals_for": 9,
+   "played": 12,
+   "sequence": "DDVDDNDVDDDN"
+  },
+  "staff": {
+   "coach": "Sotiris Sylaidopoulos",
+   "coach_source": "effectif officiel",
+   "criterion_14_coach_motivation": {
+    "reason": "moins de 3 déclarations confirmées de Sotiris Sylaidopoulos sur 14 jours",
+    "value": null
+   },
+   "criterion_15_assistant_motivation": {
+    "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
+    "value": null
+   }
+  },
+  "standings": {
+   "PPL": {
+    "competition": "Primeira Liga",
+    "draw": 2,
+    "goal_difference": -15,
+    "goals_against": 24,
+    "goals_for": 9,
+    "lost": 8,
+    "matchday": 13,
+    "played": 12,
+    "points": 8,
+    "points_gap": {
+     "18e (premier relégable)": 6,
+     "1er": -28,
+     "4e (dernière place en Ligue des champions)": -16,
+     "6e (Europe)": -13
+    },
+    "position": 17,
+    "teams": 18,
+    "won": 2
+   }
+  },
+  "style": {
+   "close_pct": 58,
+   "goals_per_match": 2.75,
+   "label": "Équilibré",
+   "matches": 12,
+   "text": "ni fermé ni débridé"
+  },
+  "team": "Rio Ave FC",
+  "win_stats": {
+   "away": {
+    "clean_sheet_pct": 33.3,
+    "draw": 1,
+    "failed_to_score_pct": 66.7,
+    "goals_against_per_game": 1.33,
+    "goals_for_per_game": 0.5,
+    "lost": 4,
+    "played": 6,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 16.7,
+    "unbeaten_pct": 33.3,
+    "win_pct": 16.7,
+    "won": 1
+   },
+   "by_competition": {
+    "PPL": {
+     "clean_sheet_pct": 16.7,
+     "draw": 2,
+     "failed_to_score_pct": 66.7,
+     "goals_against_per_game": 2.0,
+     "goals_for_per_game": 0.75,
+     "lost": 8,
+     "played": 12,
+     "points_per_game": 0.67,
+     "scored_2_plus_pct": 25.0,
+     "unbeaten_pct": 33.3,
+     "win_pct": 16.7,
+     "won": 2
+    }
+   },
+   "home": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 66.7,
+    "goals_against_per_game": 2.67,
+    "goals_for_per_game": 1.0,
+    "lost": 4,
+    "played": 6,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 33.3,
+    "win_pct": 16.7,
+    "won": 1
+   },
+   "last10": {
+    "clean_sheet_pct": 20.0,
+    "draw": 2,
+    "failed_to_score_pct": 60.0,
+    "goals_against_per_game": 2.1,
+    "goals_for_per_game": 0.9,
+    "lost": 6,
+    "played": 10,
+    "points_per_game": 0.8,
+    "scored_2_plus_pct": 30.0,
+    "unbeaten_pct": 40.0,
+    "win_pct": 20.0,
+    "won": 2
+   },
+   "last5": {
+    "clean_sheet_pct": 20.0,
+    "draw": 1,
+    "failed_to_score_pct": 60.0,
+    "goals_against_per_game": 1.8,
+    "goals_for_per_game": 0.8,
+    "lost": 3,
+    "played": 5,
+    "points_per_game": 0.8,
+    "scored_2_plus_pct": 20.0,
+    "unbeaten_pct": 40.0,
+    "win_pct": 20.0,
+    "won": 1
+   },
+   "overall": {
+    "clean_sheet_pct": 16.7,
+    "draw": 2,
+    "failed_to_score_pct": 66.7,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 0.75,
+    "lost": 8,
+    "played": 12,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 25.0,
+    "unbeaten_pct": 33.3,
+    "win_pct": 16.7,
+    "won": 2
+   },
+   "streaks": {
+    "current_losses": 0,
+    "current_unbeaten": 1,
+    "current_winless": 4,
+    "current_wins": 0,
+    "longest_unbeaten": 1,
+    "longest_wins": 1
+   },
+   "vs_bottom_half": {
+    "clean_sheet_pct": 25.0,
+    "draw": 1,
+    "failed_to_score_pct": 25.0,
+    "goals_against_per_game": 2.25,
+    "goals_for_per_game": 2.0,
+    "lost": 1,
+    "played": 4,
+    "points_per_game": 1.75,
+    "scored_2_plus_pct": 75.0,
+    "unbeaten_pct": 75.0,
+    "win_pct": 50.0,
+    "won": 2
+   },
+   "vs_top_half": {
+    "clean_sheet_pct": 12.5,
+    "draw": 1,
+    "failed_to_score_pct": 87.5,
+    "goals_against_per_game": 1.88,
+    "goals_for_per_game": 0.12,
+    "lost": 7,
+    "played": 8,
+    "points_per_game": 0.12,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 12.5,
+    "win_pct": 0.0,
+    "won": 0
+   }
+  }
+ },
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+ "team": "Rio Ave FC",
+ "updated_at": "2026-12-04T14:35:30Z"
+}

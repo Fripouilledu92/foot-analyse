@@ -2,7 +2,7 @@
  "competition": "Bundesliga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T00:54:16Z",
+   "fetched_at": "2026-12-04T14:19:22Z",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
@@ -33,10 +33,10 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 9,
-    "availability": 0,
-    "doubtful": 1,
-    "factor": 0.803,
-    "factor_defense": 1.088,
+    "availability": 2,
+    "doubtful": 0,
+    "factor": 0.821,
+    "factor_defense": 1.083,
     "goal_share_missing_pct": 32.6,
     "list": [
      {
@@ -173,21 +173,6 @@
       "status": "absent",
       "weight": "faible",
       "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
-     },
-     {
-      "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
-      "goals": 3,
-      "key": true,
-      "missed": 0,
-      "player": "D. Upamecano",
-      "reason": "Knee Injury",
-      "seen": null,
-      "status": "incertain",
-      "weight": "moyen",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
      }
     ],
     "raw_factor": 0.837
@@ -208,7 +193,7 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-04T00:54:16Z",
+    "time": "2026-12-04T14:19:22Z",
     "title": "A. Davies forfait"
    },
    {
@@ -225,7 +210,7 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-04T00:54:16Z",
+    "time": "2026-12-04T14:19:22Z",
     "title": "I. Saibari forfait"
    },
    {
@@ -242,7 +227,7 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-04T00:54:16Z",
+    "time": "2026-12-04T14:19:22Z",
     "title": "H. Kane forfait"
    }
   ],
@@ -393,9 +378,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.5,
-    "draw": 6.6,
-    "home": -9.2
+    "away": 2.1,
+    "draw": 6.2,
+    "home": -8.4
    },
    "implied": {
     "away": 9.1,
@@ -404,9 +389,9 @@
    },
    "margin_pct": 10.4,
    "model": {
-    "away": 11.6,
-    "draw": 16.7,
-    "home": 71.7
+    "away": 11.2,
+    "draw": 16.3,
+    "home": 72.5
    },
    "odds": {
     "away": 10,
@@ -440,19 +425,19 @@
      "draw": 13.3,
      "home_win": 77.8
     },
-    "factor_away": 1.08,
-    "factor_home": 0.811,
+    "factor_away": 1.075,
+    "factor_home": 0.829,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.9,
-   "away_win": 11.6,
+   "away_clean_sheet": 8.4,
+   "away_win": 11.2,
    "base": {
     "away_win": 8.9,
     "draw": 13.3,
     "home_win": 77.8
    },
-   "both_score": 53.1,
+   "both_score": 53.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -461,39 +446,39 @@
     "level_note": null,
     "motivation_gap": 22
    },
-   "draw": 16.7,
+   "draw": 16.3,
    "expected_goals": {
     "away": 0.88,
-    "home": 2.42
+    "home": 2.48
    },
    "home_clean_sheet": 41.7,
-   "home_win": 71.7,
+   "home_win": 72.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.9
+     "probability": 10.8
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 9.0
+     "probability": 9.4
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.8
+     "probability": 8.9
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 8.7
     },
     {
      "away": 1,
-     "home": 1,
+     "home": 3,
      "probability": 7.8
     }
    ],
@@ -502,40 +487,40 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.0,
+   "over_2_5": 65.0,
    "score_grid": [
     [
-     3.7,
-     3.2,
-     1.4,
+     3.5,
+     3.1,
+     1.3,
      0.4,
      0.1
     ],
     [
-     9.0,
+     8.7,
+     7.6,
+     3.3,
+     1.0,
+     0.2
+    ],
+    [
+     10.8,
+     9.4,
+     4.1,
+     1.2,
+     0.3
+    ],
+    [
+     8.9,
      7.8,
      3.4,
      1.0,
      0.2
     ],
     [
-     10.9,
-     9.5,
-     4.2,
-     1.2,
-     0.3
-    ],
-    [
-     8.8,
-     7.7,
-     3.4,
-     1.0,
-     0.2
-    ],
-    [
-     5.3,
-     4.6,
-     2.0,
+     5.5,
+     4.8,
+     2.1,
      0.6,
      0.1
     ]
@@ -549,9 +534,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 11.7,
-     "draw": 16.8,
-     "home_win": 71.5
+     "away_win": 11.3,
+     "draw": 16.4,
+     "home_win": 72.4
     },
     "effect": "presque neutre",
     "home": {
@@ -1234,8 +1219,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "9 absent(s) et 1 incertain(s) annoncés ; 32.6 % des buts de l'équipe manquants",
-       "value": 0,
+       "raw": "9 absent(s) et 0 incertain(s) annoncés ; 32.6 % des buts de l'équipe manquants",
+       "value": 2,
        "weight": 7
       },
       {
@@ -1605,5 +1590,5 @@
  "opponent": "SC Paderborn 07",
  "opponent_fd_id": 29,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:56:34Z"
+ "updated_at": "2026-12-04T14:35:30Z"
 }

@@ -1,0 +1,597 @@
+{
+ "facts": {
+  "absences": [],
+  "announcements": [],
+  "breaking": [],
+  "contracts": [],
+  "form_away_last5": {
+   "detail": [
+    {
+     "competition": "SA",
+     "date": "2026-09-20T18:45:00Z",
+     "goals_against": 3,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "AC Milan",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-10-18T10:30:00Z",
+     "goals_against": 0,
+     "goals_for": 3,
+     "home": false,
+     "opponent": "Udinese Calcio",
+     "result": "V"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-10-29T17:30:00Z",
+     "goals_against": 5,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Frosinone Calcio",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-07T14:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Torino FC",
+     "result": "N"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-21T14:00:00Z",
+     "goals_against": 3,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "SS Lazio",
+     "result": "D"
+    }
+   ],
+   "goals_against": 12,
+   "goals_for": 5,
+   "matches": 5,
+   "points": 4,
+   "sequence": "DVDND"
+  },
+  "form_home_last5": {
+   "detail": [
+    {
+     "competition": "SA",
+     "date": "2026-09-13T13:00:00Z",
+     "goals_against": 2,
+     "goals_for": 3,
+     "home": true,
+     "opponent": "AC Monza",
+     "result": "V"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-10-11T13:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Bologna FC 1909",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-10-25T17:00:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Juventus FC",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-01T17:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Genoa CFC",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-30T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Atalanta BC",
+     "result": "D"
+    }
+   ],
+   "goals_against": 10,
+   "goals_for": 6,
+   "matches": 5,
+   "points": 3,
+   "sequence": "VDDDD"
+  },
+  "form_last5": {
+   "detail": [
+    {
+     "competition": "SA",
+     "date": "2026-10-29T17:30:00Z",
+     "goals_against": 5,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Frosinone Calcio",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-01T17:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Genoa CFC",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-07T14:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Torino FC",
+     "result": "N"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-21T14:00:00Z",
+     "goals_against": 3,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "SS Lazio",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-11-30T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Atalanta BC",
+     "result": "D"
+    }
+   ],
+   "goals_against": 13,
+   "goals_for": 4,
+   "matches": 5,
+   "points": 1,
+   "sequence": "DDNDD"
+  },
+  "form_score": {
+   "components": [
+    {
+     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "key": "recent",
+     "label": "Résultats · 5 derniers matchs",
+     "raw": "1 pts sur 15 possibles",
+     "value": 7,
+     "weight": 18
+    },
+    {
+     "definition": "points par match depuis le début de la saison, rapportés à 3",
+     "key": "season",
+     "label": "Résultats · saison (historique)",
+     "raw": "0.77 pt par match sur 13 matchs",
+     "value": 26,
+     "weight": 10
+    },
+    {
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Résultats · dynamique",
+     "raw": "0.2 pt par match sur les 5 derniers, 1.2 sur les 5 d'avant",
+     "value": 0,
+     "weight": 8
+    },
+    {
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": "0.8 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.54",
+     "value": 29,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": "2.6 but encaissé par match sur les 5 derniers, 2.08 sur la saison, moyenne 1.54",
+     "value": 24,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": null,
+     "value": null,
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+     "value": 0,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+     "value": 100,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": "0.88 pt par match au match suivant une défaite (8 fois)",
+     "value": 29,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": "-0.38 but d'écart par match en seconde période",
+     "value": 38,
+     "weight": 6
+    },
+    {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
+     "weight": 2
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 72,
+   "kind": "estimation",
+   "value": 25
+  },
+  "internal_issues": [],
+  "minor_announcements": 0,
+  "motivation_next": {
+   "competition": "Serie A",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Maintien ; 73 % de chances en cas de victoire, 56 % en cas de défaite, soit 18 points d'écart",
+     "value": 63,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "aucune déclaration relayée par une source reconnue",
+     "value": null,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "2 défaite(s) de suite",
+     "value": 35,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "5.1 jours depuis le match précédent connu",
+     "value": 80,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": null,
+     "value": null,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 64,
+   "home": false,
+   "kickoff": "2026-12-05T19:45:00Z",
+   "kind": "estimation",
+   "opponent": "SSC Napoli",
+   "value": 66
+  },
+  "players_in_form": null,
+  "players_note": "aucun match de la saison en cours n'a encore été noté",
+  "quality": {
+   "competition": "SA",
+   "finishing": -3.3,
+   "goals_against": 2.08,
+   "goals_for": 1.0,
+   "goals_prevented": -3.9,
+   "matches": 13,
+   "on_target_against": 5.5,
+   "on_target_for": 4.7,
+   "save_pct": 62.5,
+   "shots_against": 13.8,
+   "shots_for": 12.5,
+   "xg_against": 1.78,
+   "xg_for": 1.25
+  },
+  "scorers": [
+   {
+    "assists": 1,
+    "competition": "SA",
+    "goals": 2,
+    "played": 11,
+    "player": "Tiago Gabriel"
+   },
+   {
+    "assists": 2,
+    "competition": "SA",
+    "goals": 2,
+    "played": 10,
+    "player": "Lassana Coulibaly"
+   },
+   {
+    "assists": null,
+    "competition": "SA",
+    "goals": 2,
+    "played": 13,
+    "player": "Konan N'Dri"
+   },
+   {
+    "assists": 1,
+    "competition": "SA",
+    "goals": 1,
+    "played": 13,
+    "player": "Olaf Gorter"
+   }
+  ],
+  "season_outlook": {
+   "SA": {
+    "competition": "Serie A",
+    "goals": [
+     {
+      "key": "title",
+      "label": "Titre",
+      "probability": 0.0
+     },
+     {
+      "key": "top4",
+      "label": "Ligue des champions (4 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "top6",
+      "label": "Europe (6 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "safe",
+      "label": "Maintien",
+      "probability": 60.8
+     }
+    ]
+   }
+  },
+  "season_record": {
+   "goals_against": 27,
+   "goals_for": 13,
+   "played": 13,
+   "sequence": "VDDVDDVDDDNDD"
+  },
+  "staff": {
+   "coach": "Eusebio Di Francesco",
+   "coach_source": "effectif officiel",
+   "criterion_14_coach_motivation": {
+    "reason": "moins de 3 déclarations confirmées de Eusebio Di Francesco sur 14 jours",
+    "value": null
+   },
+   "criterion_15_assistant_motivation": {
+    "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
+    "value": null
+   }
+  },
+  "standings": {
+   "SA": {
+    "competition": "Serie A",
+    "draw": 1,
+    "goal_difference": -14,
+    "goals_against": 27,
+    "goals_for": 13,
+    "lost": 9,
+    "matchday": 14,
+    "played": 13,
+    "points": 10,
+    "points_gap": {
+     "18e (premier relégable)": 1,
+     "1er": -25,
+     "4e (dernière place en Ligue des champions)": -20,
+     "6e (Europe)": -13
+    },
+    "position": 15,
+    "teams": 20,
+    "won": 3
+   }
+  },
+  "style": {
+   "close_pct": 50,
+   "goals_per_match": 3.17,
+   "label": "Contrôle",
+   "matches": 12,
+   "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+  },
+  "team": "US Lecce",
+  "win_stats": {
+   "away": {
+    "clean_sheet_pct": 28.6,
+    "draw": 1,
+    "failed_to_score_pct": 42.9,
+    "goals_against_per_game": 1.86,
+    "goals_for_per_game": 1.0,
+    "lost": 4,
+    "played": 7,
+    "points_per_game": 1.0,
+    "scored_2_plus_pct": 28.6,
+    "unbeaten_pct": 42.9,
+    "win_pct": 28.6,
+    "won": 2
+   },
+   "by_competition": {
+    "SA": {
+     "clean_sheet_pct": 15.4,
+     "draw": 1,
+     "failed_to_score_pct": 38.5,
+     "goals_against_per_game": 2.08,
+     "goals_for_per_game": 1.0,
+     "lost": 9,
+     "played": 13,
+     "points_per_game": 0.77,
+     "scored_2_plus_pct": 23.1,
+     "unbeaten_pct": 30.8,
+     "win_pct": 23.1,
+     "won": 3
+    }
+   },
+   "home": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 2.33,
+    "goals_for_per_game": 1.0,
+    "lost": 5,
+    "played": 6,
+    "points_per_game": 0.5,
+    "scored_2_plus_pct": 16.7,
+    "unbeaten_pct": 16.7,
+    "win_pct": 16.7,
+    "won": 1
+   },
+   "last10": {
+    "clean_sheet_pct": 10.0,
+    "draw": 1,
+    "failed_to_score_pct": 30.0,
+    "goals_against_per_game": 2.2,
+    "goals_for_per_game": 1.1,
+    "lost": 7,
+    "played": 10,
+    "points_per_game": 0.7,
+    "scored_2_plus_pct": 20.0,
+    "unbeaten_pct": 30.0,
+    "win_pct": 20.0,
+    "won": 2
+   },
+   "last5": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 20.0,
+    "goals_against_per_game": 2.6,
+    "goals_for_per_game": 0.8,
+    "lost": 4,
+    "played": 5,
+    "points_per_game": 0.2,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 20.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "overall": {
+    "clean_sheet_pct": 15.4,
+    "draw": 1,
+    "failed_to_score_pct": 38.5,
+    "goals_against_per_game": 2.08,
+    "goals_for_per_game": 1.0,
+    "lost": 9,
+    "played": 13,
+    "points_per_game": 0.77,
+    "scored_2_plus_pct": 23.1,
+    "unbeaten_pct": 30.8,
+    "win_pct": 23.1,
+    "won": 3
+   },
+   "streaks": {
+    "current_losses": 2,
+    "current_unbeaten": 0,
+    "current_winless": 6,
+    "current_wins": 0,
+    "longest_unbeaten": 1,
+    "longest_wins": 1
+   },
+   "vs_bottom_half": {
+    "clean_sheet_pct": 33.3,
+    "draw": 1,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 1.67,
+    "lost": 2,
+    "played": 6,
+    "points_per_game": 1.67,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 66.7,
+    "win_pct": 50.0,
+    "won": 3
+   },
+   "vs_top_half": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 57.1,
+    "goals_against_per_game": 3.0,
+    "goals_for_per_game": 0.43,
+    "lost": 7,
+    "played": 7,
+    "points_per_game": 0.0,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 0.0,
+    "win_pct": 0.0,
+    "won": 0
+   }
+  }
+ },
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+ "team": "US Lecce",
+ "updated_at": "2026-12-04T14:35:30Z"
+}

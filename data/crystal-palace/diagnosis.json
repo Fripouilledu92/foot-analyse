@@ -1,0 +1,677 @@
+{
+ "facts": {
+  "absences": [],
+  "announcements": [],
+  "breaking": [],
+  "contracts": [],
+  "form_away_last5": {
+   "detail": [
+    {
+     "competition": "PL",
+     "date": "2026-09-20T13:00:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Leeds United FC",
+     "result": "N"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-10-18T13:00:00Z",
+     "goals_against": 5,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Brighton & Hove Albion FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-10-31T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Tottenham Hotspur FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-21T15:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Coventry City FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-02T19:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Chelsea FC",
+     "result": "D"
+    }
+   ],
+   "goals_against": 12,
+   "goals_for": 3,
+   "matches": 5,
+   "points": 1,
+   "sequence": "NDDDD"
+  },
+  "form_home_last5": {
+   "detail": [
+    {
+     "competition": "PL",
+     "date": "2026-09-12T14:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Ipswich Town FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-10-11T13:00:00Z",
+     "goals_against": 1,
+     "goals_for": 3,
+     "home": true,
+     "opponent": "Nottingham Forest FC",
+     "result": "V"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-10-25T14:00:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Newcastle United FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-08T14:00:00Z",
+     "goals_against": 3,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Liverpool FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-29T14:05:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Hull City AFC",
+     "result": "D"
+    }
+   ],
+   "goals_against": 12,
+   "goals_for": 8,
+   "matches": 5,
+   "points": 3,
+   "sequence": "DVDDD"
+  },
+  "form_last5": {
+   "detail": [
+    {
+     "competition": "PL",
+     "date": "2026-10-31T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Tottenham Hotspur FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-08T14:00:00Z",
+     "goals_against": 3,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Liverpool FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-21T15:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Coventry City FC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-11-29T14:05:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Hull City AFC",
+     "result": "D"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-02T19:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Chelsea FC",
+     "result": "D"
+    }
+   ],
+   "goals_against": 13,
+   "goals_for": 6,
+   "matches": 5,
+   "points": 0,
+   "sequence": "DDDDD"
+  },
+  "form_score": {
+   "components": [
+    {
+     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "key": "recent",
+     "label": "Résultats · 5 derniers matchs",
+     "raw": "0 pts sur 15 possibles",
+     "value": 0,
+     "weight": 18
+    },
+    {
+     "definition": "points par match depuis le début de la saison, rapportés à 3",
+     "key": "season",
+     "label": "Résultats · saison (historique)",
+     "raw": "0.54 pt par match sur 13 matchs",
+     "value": 18,
+     "weight": 10
+    },
+    {
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Résultats · dynamique",
+     "raw": "0.0 pt par match sur les 5 derniers, 0.8 sur les 5 d'avant",
+     "value": 0,
+     "weight": 8
+    },
+    {
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": "1.2 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.38",
+     "value": 43,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": "2.6 but encaissé par match sur les 5 derniers, 2.46 sur la saison, moyenne 1.38",
+     "value": 8,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": "moyenne des joueurs sur 1 match(s) noté(s) cette saison",
+     "value": 41,
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
+     "value": 44,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": null,
+     "value": null,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": "0.44 pt par match au match suivant une défaite (9 fois)",
+     "value": 15,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": "-0.62 but d'écart par match en seconde période",
+     "value": 32,
+     "weight": 6
+    },
+    {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
+     "weight": 2
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 85,
+   "kind": "estimation",
+   "value": 22
+  },
+  "internal_issues": [],
+  "minor_announcements": 0,
+  "motivation_next": {
+   "competition": "Premier League",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Maintien ; 21 % de chances en cas de victoire, 9 % en cas de défaite, soit 12 points d'écart",
+     "value": 46,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "aucune déclaration relayée par une source reconnue",
+     "value": null,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "7 défaite(s) de suite",
+     "value": 35,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "2.8 jours depuis le match précédent connu",
+     "value": 30,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
+     "value": 40,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 76,
+   "home": false,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "kind": "estimation",
+   "opponent": "Aston Villa FC",
+   "value": 48
+  },
+  "players_in_form": [
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 77,
+    "form_provider_rating": 5.88,
+    "goals": 0,
+    "name": "B. Chilwell",
+    "position": "D"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 72,
+    "form_provider_rating": 6.11,
+    "goals": 0,
+    "name": "J. Strand Larsen",
+    "position": "F"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 64,
+    "form_provider_rating": 6.46,
+    "goals": 0,
+    "name": "Q. Timber",
+    "position": "M"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 62,
+    "form_provider_rating": 6.0,
+    "goals": 0,
+    "name": "C. Richards",
+    "position": "D"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 44,
+    "form_provider_rating": 6.21,
+    "goals": 0,
+    "name": "A. Khalaili",
+    "position": "M"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 43,
+    "form_provider_rating": 7.51,
+    "goals": 1,
+    "name": "J. Mateta",
+    "position": "F"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 40,
+    "form_provider_rating": 6.33,
+    "goals": 0,
+    "name": "Yeremy Pino",
+    "position": "M"
+   },
+   {
+    "assists": 0,
+    "form_matches": 1,
+    "form_overall": 39,
+    "form_provider_rating": 5.74,
+    "goals": 0,
+    "name": "D. McNeil",
+    "position": "M"
+   }
+  ],
+  "players_note": null,
+  "quality": {
+   "competition": "PL",
+   "depth": {
+    "note": "sur les buteurs connus du classement des buteurs",
+    "scorers": 4,
+    "top1_pct": 38,
+    "top3_pct": 88,
+    "top_scorer": "Jørgen Strand Larsen"
+   },
+   "finishing": -2.8,
+   "goals_against": 2.46,
+   "goals_for": 1.15,
+   "goals_prevented": -5.0,
+   "matches": 13,
+   "on_target_against": 6.5,
+   "on_target_for": 3.8,
+   "save_pct": 61.9,
+   "shots_against": 18.1,
+   "shots_for": 10.8,
+   "xg_against": 2.08,
+   "xg_for": 1.37
+  },
+  "scorers": [
+   {
+    "assists": 1,
+    "competition": "PL",
+    "goals": 3,
+    "played": 11,
+    "player": "Jørgen Strand Larsen"
+   },
+   {
+    "assists": null,
+    "competition": "PL",
+    "goals": 2,
+    "played": 13,
+    "player": "Tyrick Mitchell"
+   },
+   {
+    "assists": 1,
+    "competition": "PL",
+    "goals": 2,
+    "played": 12,
+    "player": "Yeremi Pino"
+   },
+   {
+    "assists": null,
+    "competition": "PL",
+    "goals": 1,
+    "played": 9,
+    "player": "Ben Chilwell"
+   }
+  ],
+  "season_outlook": {
+   "PL": {
+    "competition": "Premier League",
+    "goals": [
+     {
+      "key": "title",
+      "label": "Titre",
+      "probability": 0.0
+     },
+     {
+      "key": "top4",
+      "label": "Ligue des champions (4 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "top6",
+      "label": "Europe (6 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "safe",
+      "label": "Maintien",
+      "probability": 11.9
+     }
+    ]
+   }
+  },
+  "season_record": {
+   "goals_against": 32,
+   "goals_for": 15,
+   "played": 13,
+   "sequence": "DDVDNVDDDDDDD"
+  },
+  "staff": {
+   "coach": "Pierre Sage",
+   "coach_source": "effectif officiel",
+   "criterion_14_coach_motivation": {
+    "reason": "moins de 3 déclarations confirmées de Pierre Sage sur 14 jours",
+    "value": null
+   },
+   "criterion_15_assistant_motivation": {
+    "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
+    "value": null
+   }
+  },
+  "standings": {
+   "PL": {
+    "competition": "Premier League",
+    "draw": 1,
+    "goal_difference": -17,
+    "goals_against": 32,
+    "goals_for": 15,
+    "lost": 10,
+    "matchday": 14,
+    "played": 13,
+    "points": 7,
+    "points_gap": {
+     "18e (premier relégable)": -2,
+     "1er": -23,
+     "4e (dernière place en Ligue des champions)": -16,
+     "6e (Europe)": -14
+    },
+    "position": 20,
+    "teams": 20,
+    "won": 2
+   }
+  },
+  "style": {
+   "close_pct": 50,
+   "goals_per_match": 3.75,
+   "label": "Spectacle",
+   "matches": 12,
+   "text": "beaucoup de buts et des matchs qui basculent nettement"
+  },
+  "team": "Crystal Palace FC",
+  "win_stats": {
+   "away": {
+    "clean_sheet_pct": 14.3,
+    "draw": 1,
+    "failed_to_score_pct": 57.1,
+    "goals_against_per_game": 2.29,
+    "goals_for_per_game": 0.86,
+    "lost": 5,
+    "played": 7,
+    "points_per_game": 0.57,
+    "scored_2_plus_pct": 28.6,
+    "unbeaten_pct": 28.6,
+    "win_pct": 14.3,
+    "won": 1
+   },
+   "by_competition": {
+    "PL": {
+     "clean_sheet_pct": 7.7,
+     "draw": 1,
+     "failed_to_score_pct": 38.5,
+     "goals_against_per_game": 2.46,
+     "goals_for_per_game": 1.15,
+     "lost": 10,
+     "played": 13,
+     "points_per_game": 0.54,
+     "scored_2_plus_pct": 38.5,
+     "unbeaten_pct": 23.1,
+     "win_pct": 15.4,
+     "won": 2
+    }
+   },
+   "home": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 2.67,
+    "goals_for_per_game": 1.5,
+    "lost": 5,
+    "played": 6,
+    "points_per_game": 0.5,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 16.7,
+    "win_pct": 16.7,
+    "won": 1
+   },
+   "last10": {
+    "clean_sheet_pct": 10.0,
+    "draw": 1,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 2.4,
+    "goals_for_per_game": 1.1,
+    "lost": 8,
+    "played": 10,
+    "points_per_game": 0.4,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 20.0,
+    "win_pct": 10.0,
+    "won": 1
+   },
+   "last5": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 20.0,
+    "goals_against_per_game": 2.6,
+    "goals_for_per_game": 1.2,
+    "lost": 5,
+    "played": 5,
+    "points_per_game": 0.0,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 0.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "overall": {
+    "clean_sheet_pct": 7.7,
+    "draw": 1,
+    "failed_to_score_pct": 38.5,
+    "goals_against_per_game": 2.46,
+    "goals_for_per_game": 1.15,
+    "lost": 10,
+    "played": 13,
+    "points_per_game": 0.54,
+    "scored_2_plus_pct": 38.5,
+    "unbeaten_pct": 23.1,
+    "win_pct": 15.4,
+    "won": 2
+   },
+   "streaks": {
+    "current_losses": 7,
+    "current_unbeaten": 0,
+    "current_winless": 7,
+    "current_wins": 0,
+    "longest_unbeaten": 2,
+    "longest_wins": 1
+   },
+   "vs_bottom_half": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 2.33,
+    "goals_for_per_game": 2.0,
+    "lost": 4,
+    "played": 6,
+    "points_per_game": 1.0,
+    "scored_2_plus_pct": 83.3,
+    "unbeaten_pct": 33.3,
+    "win_pct": 33.3,
+    "won": 2
+   },
+   "vs_top_half": {
+    "clean_sheet_pct": 14.3,
+    "draw": 1,
+    "failed_to_score_pct": 57.1,
+    "goals_against_per_game": 2.57,
+    "goals_for_per_game": 0.43,
+    "lost": 6,
+    "played": 7,
+    "points_per_game": 0.14,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 14.3,
+    "win_pct": 0.0,
+    "won": 0
+   }
+  }
+ },
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+ "team": "Crystal Palace FC",
+ "updated_at": "2026-12-04T14:35:30Z"
+}

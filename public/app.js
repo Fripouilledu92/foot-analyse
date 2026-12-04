@@ -825,7 +825,7 @@ function crest(id, name, size = 28) {
 
 // ---------- Mes équipes ----------
 function renderEquipes() {
-  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 30);
+  const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3).slice(0, 60);
   const row = (m) => { const p = m.probs;
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>

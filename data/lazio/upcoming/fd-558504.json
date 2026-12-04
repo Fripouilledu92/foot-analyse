@@ -347,8 +347,8 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -595,7 +595,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -843,7 +843,39 @@
    }
   },
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-lazio-atalanta-compo",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Gennaro Gattuso",
+      "Krstovic",
+      "Tavares",
+      "Taylor"
+     ],
+     "resume": "A l'approche de Lazio-Atalanta, Gennaro Gattuso gère les retours de Taylor et Tavares tandis que Krstovic devrait être titulaire.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-frattesi-option-achat",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Frattesi"
+     ],
+     "resume": "La Lazio étudie l'option de transformer immédiatement le prêt de Frattesi en un achat définitif lors du mercato de Noël.",
+     "ton": "positif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1089,8 +1121,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "5 déclaration(s) : 3 positive(s), 0 négative(s)",
+       "value": 80,
        "weight": 25
       },
       {
@@ -1119,9 +1151,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 72
+     "value": 74
     },
     "rest_days": 7.9,
     "win_stats": {
@@ -1356,5 +1388,5 @@
  "opponent": "Atalanta BC",
  "opponent_fd_id": 102,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T01:56:34Z"
+ "updated_at": "2026-12-04T14:35:30Z"
 }

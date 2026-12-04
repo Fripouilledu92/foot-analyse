@@ -1,0 +1,478 @@
+{
+ "facts": {
+  "absences": [],
+  "announcements": [],
+  "breaking": [],
+  "contracts": [],
+  "form_away_last5": {
+   "detail": [
+    {
+     "competition": "CL",
+     "date": "2026-10-13T16:45:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Sabah FK",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-10-20T16:45:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Fenerbahçe SK",
+     "result": "N"
+    }
+   ],
+   "goals_against": 4,
+   "goals_for": 2,
+   "matches": 2,
+   "points": 1,
+   "sequence": "DN"
+  },
+  "form_home_last5": {
+   "detail": [
+    {
+     "competition": "CL",
+     "date": "2026-09-10T19:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Racing Club de Lens",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-11-04T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Arsenal FC",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-11-25T17:45:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Villarreal CF",
+     "result": "D"
+    }
+   ],
+   "goals_against": 6,
+   "goals_for": 3,
+   "matches": 3,
+   "points": 0,
+   "sequence": "DDD"
+  },
+  "form_last5": {
+   "detail": [
+    {
+     "competition": "CL",
+     "date": "2026-09-10T19:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Racing Club de Lens",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-10-13T16:45:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Sabah FK",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-10-20T16:45:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Fenerbahçe SK",
+     "result": "N"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-11-04T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Arsenal FC",
+     "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-11-25T17:45:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Villarreal CF",
+     "result": "D"
+    }
+   ],
+   "goals_against": 10,
+   "goals_for": 5,
+   "matches": 5,
+   "points": 1,
+   "sequence": "DDNDD"
+  },
+  "form_score": {
+   "components": [
+    {
+     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "key": "recent",
+     "label": "Résultats · 5 derniers matchs",
+     "raw": "1 pts sur 15 possibles",
+     "value": 7,
+     "weight": 18
+    },
+    {
+     "definition": "points par match depuis le début de la saison, rapportés à 3",
+     "key": "season",
+     "label": "Résultats · saison (historique)",
+     "raw": "0.2 pt par match sur 5 matchs",
+     "value": 7,
+     "weight": 10
+    },
+    {
+     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Résultats · dynamique",
+     "raw": null,
+     "value": null,
+     "weight": 8
+    },
+    {
+     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "key": "attack",
+     "label": "Efficacité · attaque",
+     "raw": "1.0 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.88",
+     "value": 27,
+     "weight": 8
+    },
+    {
+     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "key": "defense",
+     "label": "Efficacité · défense",
+     "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.88",
+     "value": 47,
+     "weight": 8
+    },
+    {
+     "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+     "key": "play",
+     "label": "Jeu · 16 critères collectifs",
+     "raw": null,
+     "value": null,
+     "weight": 18
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+     "key": "comeback",
+     "label": "Mental · réaction quand l'équipe est menée",
+     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+     "value": 59,
+     "weight": 5
+    },
+    {
+     "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+     "key": "hold",
+     "label": "Mental · solidité quand l'équipe mène",
+     "raw": null,
+     "value": null,
+     "weight": 5
+    },
+    {
+     "definition": "points pris au match qui suit une défaite, rapportés à 3",
+     "key": "bounce",
+     "label": "Mental · rebond après une défaite",
+     "raw": "0.33 pt par match au match suivant une défaite (3 fois)",
+     "value": 11,
+     "weight": 5
+    },
+    {
+     "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+     "key": "stamina",
+     "label": "Physique · fin de match",
+     "raw": "-0.4 but d'écart par match en seconde période",
+     "value": 38,
+     "weight": 6
+    },
+    {
+     "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+     "key": "absent",
+     "label": "Physique · joueurs disponibles",
+     "raw": null,
+     "value": null,
+     "weight": 7
+    },
+    {
+     "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+     "key": "minutes",
+     "label": "Physique · charge réelle des titulaires",
+     "raw": null,
+     "value": null,
+     "weight": 4
+    },
+    {
+     "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+     "key": "load",
+     "label": "Physique · charge de matchs",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
+     "weight": 2
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 60,
+   "kind": "estimation",
+   "value": 25
+  },
+  "internal_issues": [],
+  "minor_announcements": 0,
+  "motivation_next": {
+   "competition": "Czech Liga",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "match à élimination directe, tour non précisé",
+     "value": 70,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": null,
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "aucune déclaration relayée par une source reconnue",
+     "value": null,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "2 défaite(s) de suite",
+     "value": 35,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "8.9 jours depuis le match précédent connu",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": null,
+     "value": null,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 54,
+   "home": false,
+   "kickoff": "2026-12-04T16:00:00Z",
+   "kind": "estimation",
+   "opponent": "Pardubice",
+   "value": 68
+  },
+  "players_in_form": null,
+  "players_note": "aucun match de la saison en cours n'a encore été noté",
+  "quality": null,
+  "scorers": [
+   {
+    "assists": null,
+    "competition": "CL",
+    "goals": 2,
+    "played": 4,
+    "player": "Danijel Sturm"
+   }
+  ],
+  "season_outlook": {
+   "CL": {
+    "competition": "UEFA Champions League",
+    "goals": [
+     {
+      "key": "top8",
+      "label": "Qualification directe (8 premiers)",
+      "probability": 0.0
+     },
+     {
+      "key": "top24",
+      "label": "Barrages (24 premiers)",
+      "probability": 0.9
+     }
+    ]
+   }
+  },
+  "season_record": {
+   "goals_against": 10,
+   "goals_for": 5,
+   "played": 5,
+   "sequence": "DDNDD"
+  },
+  "staff": {
+   "coach": "Jindřich Trpišovský",
+   "coach_source": "effectif officiel",
+   "criterion_14_coach_motivation": {
+    "reason": "moins de 3 déclarations confirmées de Jindřich Trpišovský sur 14 jours",
+    "value": null
+   },
+   "criterion_15_assistant_motivation": {
+    "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
+    "value": null
+   }
+  },
+  "standings": {
+   "CL": {
+    "competition": "UEFA Champions League",
+    "draw": 1,
+    "goal_difference": -5,
+    "goals_against": 10,
+    "goals_for": 5,
+    "lost": 4,
+    "matchday": 6,
+    "played": 5,
+    "points": 1,
+    "points_gap": {
+     "24e (dernier barragiste)": -5,
+     "25e (premier éliminé)": -4,
+     "8e (qualification directe)": -9
+    },
+    "position": 35,
+    "teams": 36,
+    "won": 0
+   }
+  },
+  "style": {
+   "close_pct": 80,
+   "goals_per_match": 3.0,
+   "label": "Équilibré",
+   "matches": 5,
+   "text": "ni fermé ni débridé"
+  },
+  "team": "SK Slavia Praha",
+  "win_stats": {
+   "away": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 50.0,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.0,
+    "lost": 1,
+    "played": 2,
+    "points_per_game": 0.5,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 50.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "by_competition": {
+    "CL": {
+     "clean_sheet_pct": 0.0,
+     "draw": 1,
+     "failed_to_score_pct": 40.0,
+     "goals_against_per_game": 2.0,
+     "goals_for_per_game": 1.0,
+     "lost": 4,
+     "played": 5,
+     "points_per_game": 0.2,
+     "scored_2_plus_pct": 40.0,
+     "unbeaten_pct": 20.0,
+     "win_pct": 0.0,
+     "won": 0
+    }
+   },
+   "home": {
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.0,
+    "lost": 3,
+    "played": 3,
+    "points_per_game": 0.0,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 0.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "last10": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.0,
+    "lost": 4,
+    "played": 5,
+    "points_per_game": 0.2,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 20.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "last5": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.0,
+    "lost": 4,
+    "played": 5,
+    "points_per_game": 0.2,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 20.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "overall": {
+    "clean_sheet_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.0,
+    "lost": 4,
+    "played": 5,
+    "points_per_game": 0.2,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 20.0,
+    "win_pct": 0.0,
+    "won": 0
+   },
+   "streaks": {
+    "current_losses": 2,
+    "current_unbeaten": 0,
+    "current_winless": 5,
+    "current_wins": 0,
+    "longest_unbeaten": 1,
+    "longest_wins": 0
+   }
+  }
+ },
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
+ "team": "SK Slavia Praha",
+ "updated_at": "2026-12-04T14:35:30Z"
+}
