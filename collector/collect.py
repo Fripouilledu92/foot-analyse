@@ -353,14 +353,17 @@ def collect_api_football(teams):
     for d in window[1:]:
         path = DATA / "_injuries" / f"{d}.json"
         old = read(path, None)
-        if old and parse(old["fetched_at"]) > NOW - timedelta(hours=6):
+        today_ids = sorted(str(fid) for idx in index.values() for fid, fx in idx.items() if fx["utc_date"][:10] == d)
+        # Relue toutes les 6 heures, ou tout de suite si un match suivi n'était pas encore connu lors du dernier relevé
+        # (équipe ajoutée entre-temps) : sinon sa fiche afficherait « aucun absent » à tort.
+        if old and parse(old["fetched_at"]) > NOW - timedelta(hours=6) and set(today_ids) <= set(old.get("covered", [])):
             continue
         try:
             resp = af_get("/injuries", date=d)
         except RuntimeError as e:
             errors.append(f"absents du {d} : {e}")
             continue
-        write(path, {"source": "api-football.com", "fetched_at": iso(NOW), "items": [
+        write(path, {"source": "api-football.com", "fetched_at": iso(NOW), "covered": today_ids, "items": [
             {"fixture": x["fixture"]["id"], "team_id": x["team"]["id"], "team": x["team"]["name"],
              "player_id": x["player"]["id"], "player": x["player"]["name"],
              "type": x["player"].get("type"), "reason": x["player"].get("reason")}

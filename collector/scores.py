@@ -177,13 +177,15 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
              None if len(prev) < 5 else f"{round(ppg(last), 2)} pt par match sur les 5 derniers, {round(ppg(prev), 2)} sur les 5 d'avant",
              "évolution entre les 5 derniers matchs et les 5 précédents ; 50 = stable"),
         part("attack", "Efficacité · attaque", 8,
-             None if not r5 or not avg_goals else clamp(50 * r5["goals_for_per_game"] / avg_goals),
-             None if not r5 or not avg_goals else f"{r5['goals_for_per_game']} but par match, moyenne des compétitions {round(avg_goals, 2)}",
-             "buts marqués par match sur 5 matchs ; 50 = la moyenne, 100 = le double"),
+             None if not r5 or not avg_goals else clamp(50 * (0.5 * r5["goals_for_per_game"] + 0.5 * rs["goals_for_per_game"]) / avg_goals),
+             None if not r5 or not avg_goals else f"{r5['goals_for_per_game']} but par match sur les 5 derniers, {rs['goals_for_per_game']} sur la saison, "
+                                                    f"moyenne des compétitions {round(avg_goals, 2)}",
+             "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = le double"),
         part("defense", "Efficacité · défense", 8,
-             None if not r5 or not avg_goals else clamp(100 - 50 * r5["goals_against_per_game"] / avg_goals),
-             None if not r5 or not avg_goals else f"{r5['goals_against_per_game']} but encaissé par match, moyenne {round(avg_goals, 2)}",
-             "buts encaissés par match sur 5 matchs ; 50 = la moyenne, 100 = aucun but encaissé"),
+             None if not r5 or not avg_goals else clamp(100 - 50 * (0.5 * r5["goals_against_per_game"] + 0.5 * rs["goals_against_per_game"]) / avg_goals),
+             None if not r5 or not avg_goals else f"{r5['goals_against_per_game']} but encaissé par match sur les 5 derniers, {rs['goals_against_per_game']} sur la saison, "
+                                                    f"moyenne {round(avg_goals, 2)}",
+             "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = aucun but encaissé"),
         part("play", "Jeu · 16 critères collectifs", 18, None if not play else play["value"],
              None if not play else f"moyenne des joueurs sur {play['matches']} match(s) noté(s) cette saison",
              "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. "

@@ -45,7 +45,7 @@ def effect(part, played, results, missed_dates, before, comps=None):
         gf_w, ga_w = sum(r["goals_for"] for r in without) / n, sum(r["goals_against"] for r in without) / n
         seen = {"matches": n, "goals_for": round(gf_w, 2), "goals_for_season": round(gf, 2),
                 "goals_against": round(ga_w, 2), "goals_against_season": round(ga, 2),
-                "points_per_game": round(sum(3 if r["result"] == "W" else 1 if r["result"] == "D" else 0 for r in without) / n, 2)}
+                "points_per_game": round(sum({"V": 3, "N": 1}.get(r["result"], 0) for r in without) / n, 2)}
         if gf > 0:
             att = (n * (1 - gf_w / gf) + SHRINK_ABS * prior) / (n + SHRINK_ABS)
         if ga > 0:
@@ -206,6 +206,10 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results):
     if not fid or not data:
         return None
     items = [x for x in data["items"] if str(x["fixture"]) == str(fid)]
+    if not items:
+        # Aucune ligne pour ce match : le fournisseur ne couvre pas ce championnat, ou la liste n'est pas encore relevée.
+        # On ne peut pas en conclure qu'il n'y a aucun absent : l'information manque.
+        return None
     history = c.read(HISTORY, {})
     dbs = {}
 

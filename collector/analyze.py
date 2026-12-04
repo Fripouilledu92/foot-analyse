@@ -303,9 +303,11 @@ def main():
     if not KEY:
         print("ERREUR clé Gemini manquante")
         sys.exit(1)
-    for team in teams:
-        if team.get("news_query"):
-            analyze_team(team, errors)
+    # Les équipes dont la presse est la moins analysée passent en premier, avec davantage d'appels : une équipe
+    # ajoutée récemment rattrape ainsi son retard au lieu d'attendre derrière celles qui sont déjà à jour.
+    depth = lambda t: len(c.read(c.DATA / t["slug"] / "news_analysis.json", {"items": {}})["items"])
+    for team in sorted((t for t in teams if t.get("news_query")), key=depth):
+        analyze_team(team, errors, max_calls=4 if depth(team) < 100 else None)
     for e in errors:
         print("ERREUR", e)
     sys.exit(1 if errors else 0)

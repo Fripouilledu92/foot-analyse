@@ -118,10 +118,22 @@ def main():
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
                 "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
-                "prev": prev_day(t),
+                "prev": prev_day(t), "depth": depth(t, facts),
                 "colors": (read(DATA / t["slug"] / "squad.json") or {}).get("colors"),
                 "short": (read(DATA / t["slug"] / "squad.json") or {}).get("short"),
                 "breaking": len(facts.get("breaking") or []) + len(((nxt_file(t) or {}).get("facts") or {}).get("breaking") or [])}
+
+    def depth(t, facts):
+        """Ce sur quoi repose vraiment l'analyse d'une équipe. Sert à dire franchement quand elle est encore mince."""
+        played = ((facts.get("win_stats") or {}).get("overall") or {}).get("played") or 0
+        analysed = len((read(DATA / t["slug"] / "news_analysis.json") or {}).get("items") or {})
+        rated = len((read(DATA / t["slug"] / "ratings.json") or {}).get("matches") or [])
+        checks = [("résultats de la saison", played >= 8, f"{played} match(s) joué(s)"),
+                  ("presse", analysed >= 50, f"{analysed} article(s) analysé(s)"),
+                  ("joueurs", rated >= 3, f"{rated} match(s) avec statistiques par joueur")]
+        ok = sum(c[1] for c in checks)
+        return {"level": "complète" if ok == 3 else "partielle" if ok == 2 else "en construction",
+                "checks": [{"label": c[0], "ok": c[1], "detail": c[2]} for c in checks]}
 
     def prev_day(t):
         days = (read(DATA / t["slug"] / "history.json") or {}).get("days", [])
