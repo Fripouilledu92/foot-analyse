@@ -244,14 +244,16 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
         # Toujours rien : l'avant-match de Sports Mole, lu automatiquement. Une seule source de presse, donc ces
         # absents ne comptent que pour moitié dans le calcul.
         sm = sportsmole.next_for(tdir.name, m["kickoff"][:10])
-        if sm and sm.get("ai"):
+        if sm and sm["team"].get("out") is not None:
             mine_id = team_af_id or -2
             items = [{"team_id": mine_id if k == "team" else -1, "player": x["player"],
                       "type": "Missing Fixture" if x["status"] == "absent" else "Questionable", "reason": x["reason"]}
                      for k in ("team", "opp") for x in sm[k]["out"] or []]
             team_af_id = mine_id
             press, link = True, sm["link"]
-            source, fetched = "Sports Mole (avant-match de presse, une seule source : compté pour moitié)", sm["fetched_at"]
+            source = ("Sports Mole (avant-match de presse, une seule source : compté pour moitié"
+                      + ("" if sm.get("ai") else " ; noms relevés par lecture automatique sans IA, moins fiable") + ")")
+            fetched = sm["fetched_at"]
     if not items:
         # Aucune ligne pour ce match : on ne peut pas en conclure qu'il n'y a aucun absent, l'information manque.
         return None

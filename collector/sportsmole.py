@@ -136,6 +136,60 @@ def absentees(body, home, away):
     return sides
 
 
+OUT_WORDS = ("sidelined", "ruled out", "miss", "absent", "unavailable", "suspended", "suspension", "banned", "ban ",
+             "surgery", "recovering", "treatment", "out of action", "will not feature", "remains out", "remain out",
+             "long-term", "sideline", "out of the contest", " is out", " are out", "torn", "ruptur", "fractur", "broken", "injured", "injury", "injuries")
+DOUBT_WORDS = ("doubt", "fitness test", "late call", "assessed", "could miss", "may miss", "might miss", "knock",
+               "touch and go", "be monitored", "question mark", "strain", "issue", "problem", "illness", "ill ", "sore")
+BACK_WORDS = ("back in", "is back", "are back", "return", "available again", "fit again", "recovered", "in contention",
+              "boost", "shaken off", "cleared", "served", "passed fit", "ready to")
+REASONS = (("hamstring", "ischio-jambiers"), ("knee", "genou"), ("ankle", "cheville"), ("calf", "mollet"), ("thigh", "cuisse"),
+           ("groin", "aine"), ("achilles", "tendon d'Achille"), ("foot", "pied"), ("back", "dos"), ("shoulder", "épaule"),
+           ("muscle", "muscle"), ("concussion", "commotion"), ("ill", "malade"), ("suspen", "suspendu"), ("ban", "suspendu"),
+           ("red card", "suspendu"), ("yellow", "suspendu"), ("knock", "coup"), ("surgery", "opération"), ("hip", "hanche"), ("heel", "talon"))
+NAME = re.compile(r"\b([A-Z][\w'’.-]+(?: (?:de|da|van|von|der|den|el|al|le|la|di|dos|ter|ten|[A-Z][\w'’.-]+)){1,3})")
+
+
+def by_rule(body, home, away, xis):
+    """Lecture sans IA, quand son quota est épuisé. Phrase par phrase : un nom de joueur, dans un morceau de phrase qui
+    parle d'absence et pas de retour. Les joueurs du onze probable sont écartés (annoncés titulaires). L'article parle
+    de l'équipe à domicile d'abord, puis de l'autre : le changement se fait au premier paragraphe qui nomme l'équipe
+    à l'extérieur. Moins fiable que l'IA : c'est dit dans la source affichée."""
+    starters = {news.normalize(n).split()[-1] for x in xis for n in x["xi"] if news.normalize(n).split()}
+    ht, at = tokens(home), tokens(away)
+    skip = {news.normalize(w) for w in (home + " " + away).split()}
+    sides, side, seen = ([], []), 0, set()
+    for k, para in enumerate(body.split("\n")):
+        head = tokens(*re.findall(r"[A-Z][\w-]+", para[:160]))
+        if k and side == 0 and same(at, head) and not same(ht, head):
+            side = 1
+        for sent in re.split(r"(?<=[.!?])\s+", para):
+            for seg in re.split(r" while | but | though | whereas |;", sent):
+                low = " " + seg.lower() + " "
+                found = []      # (nom, statut, raison)
+                # « Nom (genou) » : la forme la plus sûre, le joueur est à l'infirmerie.
+                for name, part in re.findall(NAME.pattern + r" \(([a-z ]{3,20})\)", seg):
+                    found.append((name, "absent", next((fr for en, fr in REASONS if en in part.lower()), part.lower())))
+                if not any(w in low for w in BACK_WORDS):
+                    status = "absent" if any(w in low for w in OUT_WORDS) else "incertain" if any(w in low for w in DOUBT_WORDS) else None
+                    if status and any(w in low for w in ("doubt", "could ", "may ", "might ", "fitness test")):
+                        status = "incertain"
+                    reason = next((fr for en, fr in REASONS if en in low), "raison non précisée")
+                    if status:
+                        found += [(n, status, reason) for n in NAME.findall(seg)]
+                        # Joueur désigné par un seul nom, sujet direct d'un verbe d'absence (« Yamal will be missing »).
+                        found += [(n, status, reason) for n in re.findall(r"\b([A-Z][\w'’-]{2,}) (?:will be missing|will miss|is out\b|is suspended|has been ruled out|remains out|is sidelined|will be sidelined|is ruled out|is unavailable|is banned|will be absent|is a doubt|is doubtful)", seg)]
+                for name, status, reason in found:
+                    name = re.sub(r"^(Due|Also|At|As|With|While|Meanwhile|However|The|And|But|Head|Coach|Manager|Boss|For|Goalkeeper|Defender|Midfielder|Striker|Forward|Winger|Captain|Skipper|Keeper) ", "", name).strip()
+                    parts = news.normalize(name).split()
+                    if (not parts or parts[-1] in starters or set(parts) & skip or not name.split()[-1][0].isupper()
+                            or any(name in x or x in name for x in seen)):
+                        continue
+                    seen.add(name)
+                    sides[side].append({"player": name, "status": status, "reason": reason})
+    return sides
+
+
 def main():
     store = c.read(DB / "next.json", {"matches": {}})
     todo = wanted()
@@ -167,7 +221,8 @@ def main():
                 pages[url] = None       # pas le bon match, ou page au format inattendu : on n'en tire rien
                 continue
             names = (xis[0]["label"], xis[1]["label"])
-            pages[url] = {"updated": upd, "xis": xis, "out": absentees(body, *names)}
+            out = absentees(body, *names)
+            pages[url] = {"updated": upd, "xis": xis, "ai": out is not None, "out": out or by_rule(body, *names, xis)}
         pg = pages[url]
         if not pg:
             continue
@@ -175,9 +230,9 @@ def main():
         out = pg["out"]
         store["matches"][f"{w['date']}|{w['slug']}"] = {
             "date": w["date"], "opponent": w["opponent"], "link": url, "updated": pg["updated"], "fetched_at": c.iso(c.NOW),
-            "ai": out is not None,
-            "team": {"name": pg["xis"][mine]["label"], "xi": pg["xis"][mine]["xi"], "out": out[mine] if out else None},
-            "opp": {"name": pg["xis"][opp]["label"], "xi": pg["xis"][opp]["xi"], "out": out[opp] if out else None}}
+            "ai": pg["ai"],
+            "team": {"name": pg["xis"][mine]["label"], "xi": pg["xis"][mine]["xi"], "out": out[mine]},
+            "opp": {"name": pg["xis"][opp]["label"], "xi": pg["xis"][opp]["xi"], "out": out[opp]}}
     c.write(DB / "next.json", store)
     done = sum(1 for v in store["matches"].values() if v.get("ai"))
     print(f"Sports Mole : {read} page(s) lue(s), {len(store['matches'])} match(s) avec onze probable, dont {done} avec absents extraits")
