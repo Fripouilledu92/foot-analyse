@@ -405,7 +405,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 62,
-    "team": 69
+    "team": 68
    },
    "motivation": {
     "confidence": "faible",
@@ -419,8 +419,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 48,
-    "team": 46
+    "opponent": 50,
+    "team": 44
    }
   },
   "head_to_head": [],
@@ -535,9 +535,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -11.5,
+    "away": -11.1,
     "draw": 4.0,
-    "home": 7.5
+    "home": 7.1
    },
    "implied": {
     "away": 48.4,
@@ -546,9 +546,9 @@
    },
    "margin_pct": 6.6,
    "model": {
-    "away": 36.9,
+    "away": 37.3,
     "draw": 31.1,
-    "home": 32.0
+    "home": 31.6
    },
    "odds": {
     "away": 1.94,
@@ -571,7 +571,7 @@
      "home": 3.6
     }
    },
-   "seen_at": "2026-12-05T17:39:13Z",
+   "seen_at": "2026-12-05T17:53:43Z",
    "stale": null
   },
   "match": {
@@ -594,8 +594,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 38.5,
-   "away_win": 36.9,
+   "away_clean_sheet": 38.8,
+   "away_win": 37.3,
    "base": {
     "away_win": 39.9,
     "draw": 30.2,
@@ -605,25 +605,25 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 7,
-    "goal_shift_pct": 1.1,
+    "form_gap": 6,
+    "goal_shift_pct": 0.3,
     "level_note": null,
-    "motivation_gap": -2
+    "motivation_gap": -6
    },
    "draw": 31.1,
    "expected_goals": {
-    "away": 1.05,
+    "away": 1.06,
     "home": 0.95
    },
-   "home_clean_sheet": 34.9,
-   "home_win": 32.0,
+   "home_clean_sheet": 34.6,
+   "home_win": 31.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 14.1
+     "probability": 14.3
     },
     {
      "away": 1,
@@ -638,12 +638,12 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 12.8
+     "probability": 12.7
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.5
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -651,24 +651,24 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 32.5,
+   "over_2_5": 32.6,
    "score_grid": [
     [
      13.4,
-     14.1,
-     7.5,
-     2.6,
+     14.3,
+     7.6,
+     2.7,
      0.7
     ],
     [
-     12.8,
+     12.7,
      13.5,
-     7.1,
+     7.2,
      2.5,
      0.7
     ],
     [
-     6.1,
+     6.0,
      6.4,
      3.4,
      1.2,
@@ -682,7 +682,7 @@
      0.1
     ],
     [
-     0.5,
+     0.4,
      0.5,
      0.3,
      0.1,
@@ -705,17 +705,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 37.2,
-     "detail": "forme : avantage Tottenham Hotspur FC (7 pts) ; motivation et enjeu : avantage Arsenal FC (2 pts)",
+     "away_win": 37.7,
+     "detail": "forme : avantage Tottenham Hotspur FC (6 pts) ; motivation et enjeu : avantage Arsenal FC (6 pts)",
      "draw": 30.7,
-     "home_win": 32.0,
+     "home_win": 31.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 36.9,
+     "away_win": 37.3,
      "detail": "Contrôle contre Équilibré : résultat plus incertain",
      "draw": 31.1,
-     "home_win": 32.0,
+     "home_win": 31.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -728,9 +728,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 37.2,
+     "away_win": 37.7,
      "draw": 30.7,
-     "home_win": 32.0
+     "home_win": 31.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -742,7 +742,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 134,
+    "matches": 130,
     "with_xg": 130
    }
   },
@@ -979,15 +979,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.54 sur la saison, moyenne des compétitions 1.39",
-       "value": 54,
+       "raw": "1.4 but par match sur les 5 derniers, 1.54 sur la saison, moyenne des compétitions 1.38",
+       "value": 55,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.77 sur la saison, moyenne 1.39",
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.77 sur la saison, moyenne 1.38",
        "value": 80,
        "weight": 8
       },
@@ -1067,8 +1067,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 36 % en cas de défaite, soit 14 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Titre ; 53 % de chances en cas de victoire, 37 % en cas de défaite, soit 16 points d'écart",
+       "value": 57,
        "weight": 35
       },
       {
@@ -1115,7 +1115,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 48
+     "value": 50
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1322,7 +1322,7 @@
     "points_gap": {
      "18e (premier relégable)": 19,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 7,
+     "4e (dernière place en Ligue des champions)": 6,
      "6e (Europe)": 8
     },
     "position": 1,
@@ -2177,7 +2177,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.39",
+       "raw": "1.4 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.38",
        "value": 46,
        "weight": 8
       },
@@ -2185,8 +2185,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.4 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.39",
-       "value": 94,
+       "raw": "0.4 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.38",
+       "value": 93,
        "weight": 8
       },
       {
@@ -2265,8 +2265,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 18 % de chances en cas de victoire, 7 % en cas de défaite, soit 10 points d'écart",
-       "value": 32,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 16 % de chances en cas de victoire, 8 % en cas de défaite, soit 8 points d'écart",
+       "value": 27,
        "weight": 35
       },
       {
@@ -2313,7 +2313,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 53
+     "value": 52
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -2492,7 +2492,7 @@
     "points_gap": {
      "18e (premier relégable)": 8,
      "1er": -11,
-     "4e (dernière place en Ligue des champions)": -4,
+     "4e (dernière place en Ligue des champions)": -5,
      "6e (Europe)": -3
     },
     "position": 10,
@@ -2533,5 +2533,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:39:16Z"
+ "updated_at": "2026-12-05T17:53:45Z"
 }
