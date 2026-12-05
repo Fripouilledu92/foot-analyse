@@ -2,7 +2,31 @@
  "competition": "Eredivisie",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Feyenoord perd Zechiël contre Willem II en raison d'une blessure.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "zechiel-absent-willem-ii",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTRQYVJZNVRaMWlSUWFtbl8zYkRvQTBIcHpyOGpxay1seVJlZDF3NVFNUGdPbU9MOTR1dWRxcmdBSm8wRmdUMG94ck9ZUWt1RVlDN01vYVY2OTQ0eUg2MzVYRE14eFI2VjVSMHNhYl9GVTRkZi1YMUo0MWJaZWR2WnlXTFVrSUpzMHR6WXZGQVZNM01xd09vcjRVTEt6UW5S?oc=5",
+      "media": "Tu Futbolero",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94V2lFc0pQalo0WkpIY3RZWUliNG1aQU9BU2JxT2RDTnRtOHZLR3pnN2FVNWFvX2tCU3AxcHhQOGJoUllRZDZteHRiUHdadHc?oc=5",
+      "media": "懂球帝",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Willem II Tilburg",
+    "time": "2026-12-04T14:20:27Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 13,
    "matches": [
@@ -835,19 +859,19 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
+     "categorie": "blessure",
      "cle": "zechiel-absent-willem-ii",
      "confirme": false,
      "date": "2026-12-04",
      "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
+     "impact": "fort",
+     "nb_sources": 2,
      "personnes": [
       "Hadj Moussa",
       "Zechiël"
      ],
-     "resume": "Zechiël est forfait pour le déplacement à Willem II tandis que Hadj Moussa est jugé apte pour Feyenoord.",
-     "ton": "neutre"
+     "resume": "Feyenoord perd Zechiël contre Willem II en raison d'une blessure.",
+     "ton": "negatif"
     },
     {
      "categorie": "discipline",
@@ -856,13 +880,29 @@
      "date": "2026-12-04",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 16,
+     "nb_sources": 17,
      "personnes": [
       "Chido Obi",
       "Streppel"
      ],
      "resume": "Chido Obi, joueur prêté par Manchester United, a été écarté par l'équipe dernière du classement pour non-respect des règles.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "willem-ii-excelsior-decembre-2026",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Jan Plug",
+      "Karst de Leeuw",
+      "Nathan Tjoe-A-On"
+     ],
+     "resume": "Willem II bat Excelsior 11-10 aux tirs au but en KNVB Beker après un raté de Jan Plug.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -885,7 +925,7 @@
      "date": "2026-12-04",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 4,
      "personnes": [
       "Ilyes Hamache"
      ],
@@ -962,18 +1002,6 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Moments forts du match entre De Graafschap Doetinchem et Willem II.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "willem-ii-excelsior-decembre-2026",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Willem II reçoit Excelsior au deuxième tour de la KNVB Beker après une défaite en septembre.",
      "ton": "neutre"
     }
    ],
@@ -1447,5 +1475,5 @@
  "opponent": "Telstar 1963",
  "opponent_fd_id": 1912,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T11:37:02Z"
+ "updated_at": "2026-12-05T11:52:20Z"
 }
