@@ -47,7 +47,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 52,
-    "team": 49
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
@@ -112,26 +112,26 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.4,
+   "away_clean_sheet": 19.5,
    "away_win": 28.8,
    "base": {
-    "away_win": 28.4,
+    "away_win": 28.3,
     "draw": 25.5,
-    "home_win": 46.1
+    "home_win": 46.2
    },
-   "both_score": 56.9,
+   "both_score": 56.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -5,
-    "goal_shift_pct": 0.9,
-    "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.9) : l'écart de forme brut de -3 devient -5 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": -4,
+    "goal_shift_pct": 1.0,
+    "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.9) : l'écart de forme brut de -2 devient -4 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 12
    },
    "draw": 25.6,
    "expected_goals": {
     "away": 1.22,
-    "home": 1.64
+    "home": 1.63
    },
    "home_clean_sheet": 29.4,
    "home_win": 45.6,
@@ -182,13 +182,13 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.6,
+   "over_2_5": 54.4,
    "score_grid": [
     [
      5.7,
      7.0,
      4.3,
-     1.7,
+     1.8,
      0.5
     ],
     [
@@ -222,7 +222,7 @@
    ],
    "steps": [
     {
-     "away_win": 28.1,
+     "away_win": 28.0,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 24.3,
      "home_win": 47.7,
@@ -230,9 +230,9 @@
     },
     {
      "away_win": 28.6,
-     "detail": "forme : avantage VfB Stuttgart (5 pts) ; motivation et enjeu : avantage Lille OSC (12 pts)",
+     "detail": "forme : avantage VfB Stuttgart (4 pts) ; motivation et enjeu : avantage Lille OSC (12 pts)",
      "draw": 24.4,
-     "home_win": 47.1,
+     "home_win": 47.0,
      "label": "Forme et motivation"
     },
     {
@@ -254,7 +254,7 @@
     "before": {
      "away_win": 28.6,
      "draw": 24.4,
-     "home_win": 47.1
+     "home_win": 47.0
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1052,7 +1052,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.83 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.42",
-       "value": 98,
+       "value": 99,
        "weight": 5
       },
       {
@@ -1099,15 +1099,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-       "value": 60,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 54
+     "value": 55
     },
     "motivation": {
      "components": [
@@ -1441,5 +1441,5 @@
  "opponent": "VfB Stuttgart",
  "opponent_fd_id": 10,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T19:38:04Z"
+ "updated_at": "2026-12-05T19:50:32Z"
 }
