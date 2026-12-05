@@ -2,7 +2,36 @@
  "competition": "UEFA Champions League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Roma, blessure de Wesley : l'actualité sur son état de santé et les matchs menacés.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-wesley-musculaire",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153044529/infortunio_muscolare_per_wesley_roma_in_emergenza_sulle_fasce_per_champions_e_derby_come_stanno_le_cose/",
+      "media": "Corriere dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4YzFYT0M0bEZDZ3d5eG1ZNTFwZzBreF9LbUs4Ui1PeVFGdy1KNXNvSEhMRjcxUXVDaE9JTVRTNkhoZGtLbnI0VDhPMEZ4Y1p5dzNvSmtUeDdMRVVsYmR0ZjFCT1FEMEZhcW9Cb3dGTkpmNXVVOWwxa0NjUGt6SEk?oc=5",
+      "media": "Sky Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/roma-domani-esami-wesley-laterale-rimediato-problema-muscolare-bologna-2300666",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-04T21:32:26Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 1,
    "matches": [
@@ -707,19 +736,95 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
-     "cle": "avant-match-bologne-roma",
+     "categorie": "declaration",
+     "cle": "bologne-roma-resultat",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 24,
+     "personnes": [
+      "Donyell Malen",
+      "Dybala",
+      "Gian Piero Gasperini",
+      "Skorupski",
+      "Soulé",
+      "Wesley"
+     ],
+     "resume": "Gian Piero Gasperini défend sa large rotation à la Roma après la fin de son invincibilité en Serie A face à Bologne.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-wesley-musculaire",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Gasperini",
+      "Wesley"
+     ],
+     "resume": "Roma, blessure de Wesley : l'actualité sur son état de santé et les matchs menacés.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "roma-interesse-udogie",
      "confirme": false,
-     "date": "2026-12-03",
+     "date": "2026-12-05",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 2,
+     "personnes": [
+      "Wesley"
+     ],
+     "resume": "La Roma s'intéresse à Udogie de Tottenham après la blessure de Wesley.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-roma-sporting",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Paulo Fonseca"
+     ],
+     "resume": "Fonseca, du Sporting, pense à la Roma en la qualifiant de match le plus difficile depuis son arrivée.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-bologne-roma",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "moyen",
+     "nb_sources": 6,
      "personnes": [
       "Koné",
       "Malen",
       "Pellegrini"
      ],
-     "resume": "Suivez le direct, les scores et les faits saillants du match de Serie A entre Bologne et la Roma le 4 décembre 2026.",
+     "resume": "Bologne affronte la Roma en Serie A Enilive.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "preparation-derby-de-la-capitale",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Balerdi"
+     ],
+     "resume": "La Roma et la Lazio se préparent pour un Derby della Capitale crucial.",
      "ton": "neutre"
     },
     {
@@ -805,18 +910,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "avant_match",
-     "cle": "preparation-derby-de-la-capitale",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "La Roma et la Lazio se préparent pour un Derby della Capitale crucial.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "roma-parma-0-0",
      "confirme": false,
@@ -854,18 +947,6 @@
      "personnes": [],
      "resume": "Faits marquants Roma vs Fiorentina : Roma 4-0 Fiorentina, buts et moments clés.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "roma-interesse-udogie",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "La Roma suit Udogie, un joueur lié à un retour en Serie A.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1360,7 +1441,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "raw": "6 déclaration(s) : 2 positive(s), 0 négative(s)",
        "value": 67,
        "weight": 25
       },
@@ -1669,37 +1750,27 @@
  "key": "fd-575419",
  "kickoff": "2026-12-08T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le Sporting Clube de Portugal se déplace avec de bons résultats récents en coupe d'Europe et une défense relativement solide à l'extérieur. L'équipe portugaise reste cependant sous la menace d'un rapport de force défavorable face à l'attaque romaine.",
+  "adversaire_fr": "Le Sporting Clube de Portugal s'appuie sur une défense solide en déplacement mais aborde ce match avec des incertitudes sur sa dynamique récente. Son entraîneur Paulo Fonseca qualifie d'ailleurs cette rencontre de match le plus difficile depuis son arrivée.",
   "available": true,
-  "conclusion_fr": "L'AS Roma est estimée favorite par le modèle statistique avec une probabilité de victoire importante. Le niveau de confiance est faible en raison des données partielles sur la motivation adverse.",
+  "conclusion_fr": "L'AS Roma doit faire face à la blessure de Wesley confirmée par la presse. Le modèle statistique donne l'AS Roma largement favorite avec une estimation de victoire à domicile, bien qu'il ne s'agisse que d'une estimation.",
   "confiance": "faible",
-  "enjeux_fr": "L'AS Roma vise les barrages avec un fort enjeu de qualification, tandis que le Sporting Clube de Portugal vise la qualification directe dans le top 8.",
-  "facts_hash": "a1aaf46a2ad6",
-  "generated_at": "2026-12-05T11:23:16Z",
+  "enjeux_fr": "L'AS Roma cherche à conforter sa position pour accéder aux barrages de la Ligue des Champions. Le Sporting Clube de Portugal vise quant à lui une qualification directe dans le top 8.",
+  "facts_hash": "99a75bd2ad24",
+  "generated_at": "2026-12-05T13:53:30Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
-   "Rodrigo Mora",
-   "Niccolo Pisilli",
-   "Mario Hermoso",
-   "Manu Koné",
-   "Santiago Castro",
-   "Emanuele Lulli",
-   "Leonardo Balerdi",
-   "Bryan Cristante",
    "Luis Suárez",
-   "Issa Doumbia",
-   "Geny Catamo",
-   "Rodrigo Zalazar"
+   "Issa Doumbia"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car la note de motivation du Sporting Clube de Portugal ne peut pas être calculée par manque de données et la couverture des profils est limitée.",
-  "rapport_de_force_fr": "L'AS Roma bénéficie d'une note de forme supérieure à celle de son adversaire, affichant des statistiques offensives solides à domicile. Le modèle statistique donne l'AS Roma largement favorite pour cette rencontre de Ligue des Champions.",
-  "scenario_fr": "Le match devrait être animé avec un nombre élevé de buts attendus, l'AS Roma prenant rapidement le jeu à son compte à domicile. Le Sporting tentera de résister et de procéder par contre-attaques pour préserver ses chances de qualification directe."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible en raison des données partielles sur la motivation de l'adversaire et des indicateurs de forme basés sur des estimations.",
+  "rapport_de_force_fr": "L'AS Roma présente une note de forme estimée à 71 contre 66 pour le Sporting Clube de Portugal. La motivation est estimée à 80 pour l'équipe hôte, tandis que celle de l'adversaire est non disponible en raison d'un manque de données.",
+  "scenario_fr": "Le modèle statistique indique une domination attendue de l'AS Roma avec des buts potentiels des deux côtés. Le match pourrait s'avérer ouvert et prolifique en occasions."
  },
  "opponent": "Sporting Clube de Portugal",
  "opponent_fd_id": 498,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T12:52:17Z"
+ "updated_at": "2026-12-05T13:53:30Z"
 }

@@ -2,7 +2,36 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Roma, blessure de Wesley : l'actualité sur son état de santé et les matchs menacés.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-wesley-musculaire",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/04-153044529/infortunio_muscolare_per_wesley_roma_in_emergenza_sulle_fasce_per_champions_e_derby_come_stanno_le_cose/",
+      "media": "Corriere dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4YzFYT0M0bEZDZ3d5eG1ZNTFwZzBreF9LbUs4Ui1PeVFGdy1KNXNvSEhMRjcxUXVDaE9JTVRTNkhoZGtLbnI0VDhPMEZ4Y1p5dzNvSmtUeDdMRVVsYmR0ZjFCT1FEMEZhcW9Cb3dGTkpmNXVVOWwxa0NjUGt6SEk?oc=5",
+      "media": "Sky Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/roma-domani-esami-wesley-laterale-rimediato-problema-muscolare-bologna-2300666",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-04T21:32:26Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -883,19 +912,95 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
-     "cle": "avant-match-bologne-roma",
+     "categorie": "declaration",
+     "cle": "bologne-roma-resultat",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 24,
+     "personnes": [
+      "Donyell Malen",
+      "Dybala",
+      "Gian Piero Gasperini",
+      "Skorupski",
+      "Soulé",
+      "Wesley"
+     ],
+     "resume": "Gian Piero Gasperini défend sa large rotation à la Roma après la fin de son invincibilité en Serie A face à Bologne.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-wesley-musculaire",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Gasperini",
+      "Wesley"
+     ],
+     "resume": "Roma, blessure de Wesley : l'actualité sur son état de santé et les matchs menacés.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "roma-interesse-udogie",
      "confirme": false,
-     "date": "2026-12-03",
+     "date": "2026-12-05",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 2,
+     "personnes": [
+      "Wesley"
+     ],
+     "resume": "La Roma s'intéresse à Udogie de Tottenham après la blessure de Wesley.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-roma-sporting",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Paulo Fonseca"
+     ],
+     "resume": "Fonseca, du Sporting, pense à la Roma en la qualifiant de match le plus difficile depuis son arrivée.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-bologne-roma",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "moyen",
+     "nb_sources": 6,
      "personnes": [
       "Koné",
       "Malen",
       "Pellegrini"
      ],
-     "resume": "Suivez le direct, les scores et les faits saillants du match de Serie A entre Bologne et la Roma le 4 décembre 2026.",
+     "resume": "Bologne affronte la Roma en Serie A Enilive.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "preparation-derby-de-la-capitale",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Balerdi"
+     ],
+     "resume": "La Roma et la Lazio se préparent pour un Derby della Capitale crucial.",
      "ton": "neutre"
     },
     {
@@ -981,18 +1086,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "avant_match",
-     "cle": "preparation-derby-de-la-capitale",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "La Roma et la Lazio se préparent pour un Derby della Capitale crucial.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "roma-parma-0-0",
      "confirme": false,
@@ -1030,18 +1123,6 @@
      "personnes": [],
      "resume": "Faits marquants Roma vs Fiorentina : Roma 4-0 Fiorentina, buts et moments clés.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "roma-interesse-udogie",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "La Roma suit Udogie, un joueur lié à un retour en Serie A.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1536,7 +1617,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "raw": "6 déclaration(s) : 2 positive(s), 0 négative(s)",
        "value": 67,
        "weight": 25
       },
@@ -1846,27 +1927,27 @@
  "key": "fd-558498",
  "kickoff": "2026-12-13T11:30:00Z",
  "narrative": {
-  "adversaire_fr": "La SS Lazio est invaincue cette saison en Serie A avec une solide défense et une bonne dynamique récente. C'est le leader du championnat.",
+  "adversaire_fr": "La Lazio est invaincue cette saison en Serie A avec onze victoires et deux matchs nuls en treize rencontres. Son attaque affiche une efficacité redoutable, s'appuyant notamment sur des joueurs performants dans la finition.",
   "available": true,
-  "conclusion_fr": "N/A. Le modèle statistique donne de légers avantages partagés et une forte incertitude dans ce derby.",
+  "conclusion_fr": "En raison de l'absence confirmée de Wesley pour la Roma et des dynamiques très proches des deux rivaux romains, l'issue de cette rencontre s'annonce incertaine. Le niveau de confiance est moyen car les indicateurs de forme et de motivation affichent des écarts mesurés.",
   "confiance": "moyen",
-  "enjeux_fr": "La AS Roma et la SS Lazio se disputent le titre en haut du classement de Serie A. Ce Derby della Capitale est crucial pour la tête du tournoi.",
-  "facts_hash": "3032d8dc1352",
-  "generated_at": "2026-12-05T11:23:16Z",
+  "enjeux_fr": "La Lazio occupe la première place de Serie A et vise à conforter son rang dans la course au titre. L'AS Roma se positionne à la deuxième place et cherche la victoire pour s'emparer de la tête du classement lors de ce Derby della Capitale crucial.",
+  "facts_hash": "e2a8a8b99737",
+  "generated_at": "2026-12-05T13:53:30Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
    "Tijjani Noslin",
-   "Davide Frattesi"
+   "Mattia Zaccagni"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne en raison de l'équilibre statistique entre les deux formations et de la nature imprévisible d'un derby.",
-  "rapport_de_force_fr": "La SS Lazio présente une meilleure note de forme et une plus grande motivation que la AS Roma. Le modèle statistique indique des chances très proches entre les deux équipes.",
-  "scenario_fr": "Un match ouvert et disputé est attendu, avec des buts des deux côtés selon les estimations. Les deux équipes chercheront à s'emparer de la victoire pour leurs objectifs de titre."
+  "pourquoi_confiance_fr": "Les notes de forme et de motivation comportent des indices de confiance faibles, et les estimations du modèle placent les deux équipes presque à égalité parfaite malgré le statut de leader de la Lazio.",
+  "rapport_de_force_fr": "La Lazio dispose d'une meilleure note de forme avec 82 contre 70 pour la Roma, ainsi que d'une motivation supérieure de 82 contre 74. Le modèle statistique estime des chances très proches avec 39,1 pour cent pour la Lazio, 39,6 pour cent pour l'AS Roma et 21,3 pour cent de match nul.",
+  "scenario_fr": "Le match devrait être ouvert et disputé entre deux formations du haut de tableau affichant de bonnes statistiques offensives. Les estimations prévoient un score potentiel serré, avec des probabilités notables pour un partage des points ou un succès étriqué de l'une ou l'autre équipe."
  },
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T12:52:17Z"
+ "updated_at": "2026-12-05T13:53:30Z"
 }

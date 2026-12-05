@@ -442,15 +442,15 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 63,
+    "opponent": 55,
     "team": 53
    }
   },
@@ -459,9 +459,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.6,
-    "draw": 1.0,
-    "home": -0.4
+    "away": -1.0,
+    "draw": 0.7,
+    "home": 0.3
    },
    "implied": {
     "away": 14.0,
@@ -470,9 +470,9 @@
    },
    "margin_pct": 7.1,
    "model": {
-    "away": 13.4,
-    "draw": 22.6,
-    "home": 64.0
+    "away": 13.0,
+    "draw": 22.3,
+    "home": 64.7
    },
    "odds": {
     "away": 6.65,
@@ -495,7 +495,7 @@
      "home": 1.33
     }
    },
-   "seen_at": "2026-12-05T13:37:32Z",
+   "seen_at": "2026-12-05T13:53:23Z",
    "stale": null
   },
   "match": {
@@ -518,29 +518,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 16.9,
-   "away_win": 13.4,
+   "away_clean_sheet": 16.6,
+   "away_win": 13.0,
    "base": {
     "away_win": 18.8,
     "draw": 23.2,
     "home_win": 58.0
    },
-   "both_score": 40.0,
+   "both_score": 39.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 31,
-    "goal_shift_pct": 4.8,
+    "goal_shift_pct": 6.1,
     "level_note": null,
-    "motivation_gap": -10
+    "motivation_gap": -2
    },
-   "draw": 22.6,
+   "draw": 22.3,
    "expected_goals": {
-    "away": 0.66,
-    "home": 1.78
+    "away": 0.65,
+    "home": 1.8
    },
-   "home_clean_sheet": 51.8,
-   "home_win": 64.0,
+   "home_clean_sheet": 52.2,
+   "home_win": 64.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -552,12 +552,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 13.8
+     "probability": 14.0
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.1
     },
     {
      "away": 1,
@@ -567,7 +567,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 8.8
+     "probability": 8.7
     }
    ],
    "matches_used": {
@@ -575,38 +575,38 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.9,
+   "over_2_5": 44.3,
    "score_grid": [
     [
-     8.8,
-     5.8,
-     1.9,
+     8.7,
+     5.6,
+     1.8,
      0.4,
      0.1
     ],
     [
      15.6,
-     10.2,
-     3.4,
+     10.1,
+     3.3,
      0.7,
      0.1
     ],
     [
-     13.8,
+     14.0,
      9.1,
      3.0,
-     0.7,
+     0.6,
      0.1
     ],
     [
-     8.2,
+     8.4,
      5.4,
      1.8,
      0.4,
      0.1
     ],
     [
-     3.6,
+     3.8,
      2.4,
      0.8,
      0.2,
@@ -629,17 +629,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 13.3,
-     "detail": "forme : avantage Lille OSC (31 pts) ; motivation et enjeu : avantage AJ Auxerre (10 pts)",
-     "draw": 22.4,
-     "home_win": 64.3,
+     "away_win": 12.9,
+     "detail": "forme : avantage Lille OSC (31 pts) ; motivation et enjeu : avantage AJ Auxerre (2 pts)",
+     "draw": 22.1,
+     "home_win": 65.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 13.4,
+     "away_win": 13.0,
      "detail": "Verrou contre Spectacle : presque neutre",
-     "draw": 22.6,
-     "home_win": 64.0,
+     "draw": 22.3,
+     "home_win": 64.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -652,9 +652,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 13.3,
-     "draw": 22.4,
-     "home_win": 64.3
+     "away_win": 12.9,
+     "draw": 22.1,
+     "home_win": 65.0
     },
     "effect": "presque neutre",
     "home": {
@@ -671,7 +671,38 @@
    }
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "declaration",
+     "cle": "colere-will-still-equipe",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Will Still"
+     ],
+     "resume": "Will Still met la pression sur son équipe.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "absences-lille-danois-faivre-tuanzebe",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Axel Tuanzebe",
+      "Kévin Danois",
+      "Romain Faivre"
+     ],
+     "resume": "Auxerre se déplace à Lille privé de Kévin Danois et Romain Faivre pour plusieurs semaines, ainsi que d'Axel Tuanzebe suspendu deux matches.",
+     "ton": "negatif"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -919,9 +950,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 0 positive(s), 1 négative(s)",
+       "value": 0,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -949,9 +980,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 63
+     "value": 55
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1297,6 +1328,32 @@
      "ton": "neutre"
     },
     {
+     "categorie": "resultat_match",
+     "cle": "resultat-lille-nantes",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Lille s'impose 2-0 contre Nantes avec des buts et des moments clés.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "retour-blessure-jaquez",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Jaquez"
+     ],
+     "resume": "Le VfB Stuttgart affronte le LOSC en Ligue des champions avec le retour de Jaquez après une fracture.",
+     "ton": "positif"
+    },
+    {
      "categorie": "blessure",
      "cle": "avant-match-stuttgart-lille",
      "confirme": false,
@@ -1306,6 +1363,20 @@
      "nb_sources": 2,
      "personnes": [],
      "resume": "Compositions et actualités des équipes avant le match de Ligue des champions entre Stuttgart et Lille.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-napoli-mukau",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Ngal'ayel Mukau"
+     ],
+     "resume": "Le Napoli sonde le milieu de terrain de Lille Ngal'ayel Mukau comme cible estivale.",
      "ton": "neutre"
     },
     {
@@ -1319,6 +1390,20 @@
      "personnes": [],
      "resume": "Lille - Angers: 1-0",
      "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rappel-ignacio-miramon-gimnasia",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Ignacio Miramón"
+     ],
+     "resume": "Lille s'apprête à rappeler Ignacio Miramón alors que Gimnasia pousse pour prolonger le prêt.",
+     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -1855,11 +1940,27 @@
  "key": "fd-559606",
  "kickoff": "2026-12-05T16:15:00Z",
  "narrative": {
-  "available": false,
-  "reason": "IA indisponible à ce passage"
+  "adversaire_fr": "L'AJ Auxerre présente des difficultés défensives importantes avec une moyenne de buts encaissés élevée sur la saison. L'équipe se déplace en plus lourdement affaiblie par de nombreux forfaits majeurs.",
+  "available": true,
+  "conclusion_fr": "Compte tenu des forfaits officiels confirmés et de la différence de forme, la victoire de Lille OSC est estimée probable à 64.7 pour cent. Le niveau de confiance est faible en raison des incertitudes inhérentes aux modèles statistiques.",
+  "confiance": "faible",
+  "enjeux_fr": "Lille OSC vise une place en Ligue des champions et cherche à réagir après une défaite en championnat. L'AJ Auxerre lutte pour son maintien et doit impérativement prendre des points pour s'éloigner de la zone rouge.",
+  "facts_hash": "9c9114905ae1",
+  "generated_at": "2026-12-05T13:53:30Z",
+  "joueurs_cles": [
+   "Ayase Ueda",
+   "Olivier Giroud",
+   "Cameron Archer",
+   "Ethan Mbappé"
+  ],
+  "kind": "opinion rédigée par IA à partir des faits ci-dessus",
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible car les notes de forme et de motivation reposent sur des estimations avec une couverture partielle, et les modèles de buts restent indicatifs.",
+  "rapport_de_force_fr": "Lille dispose d'un net avantage sur sa forme récente avec une note de 57 contre 26 pour Auxerre. La motivation des deux équipes est proche, mais l'infirmerie lourde des visiteurs désavantage nettement ces derniers.",
+  "scenario_fr": "Lille devrait dominer la possession et s'installer dans le camp adverse pour profiter des largesses de la défense auxerroise. Les locaux devront toutefois faire preuve de réalisme pour concrétiser leurs occasions face à un adversaire regroupé."
  },
  "opponent": "AJ Auxerre",
  "opponent_fd_id": 519,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T13:37:42Z"
+ "updated_at": "2026-12-05T13:53:30Z"
 }
