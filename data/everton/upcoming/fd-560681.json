@@ -303,7 +303,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 37,
+    "opponent": 38,
     "team": 51
    },
    "motivation": {
@@ -414,29 +414,37 @@
    }
   },
   "market": {
-   "bookmaker": "Moyenne du marché",
+   "bookmaker": "Winamax",
    "gap": {
-    "away": 0.2,
-    "draw": 2.2,
+    "away": -1.0,
+    "draw": 3.5,
     "home": -2.4
    },
    "implied": {
-    "away": 31.1,
-    "draw": 28.3,
-    "home": 40.6
+    "away": 32.4,
+    "draw": 27.0,
+    "home": 40.5
    },
-   "margin_pct": 6.6,
+   "margin_pct": 12.1,
    "model": {
-    "away": 31.3,
+    "away": 31.4,
     "draw": 30.5,
-    "home": 38.2
+    "home": 38.1
    },
    "odds": {
-    "away": 3.02,
-    "draw": 3.31,
-    "home": 2.31
+    "away": 2.75,
+    "draw": 3.3,
+    "home": 2.2
    },
    "open": {
+    "at": "2026-12-05T12:36:51Z",
+    "odds": {
+     "away": 2.75,
+     "draw": 3.3,
+     "home": 2.2
+    }
+   },
+   "previous": {
     "at": "2026-12-05T12:28:19Z",
     "odds": {
      "away": 3.02,
@@ -444,15 +452,7 @@
      "home": 2.31
     }
    },
-   "previous": {
-    "at": "2026-12-05T12:19:31Z",
-    "odds": {
-     "away": 2.75,
-     "draw": 3.3,
-     "home": 2.2
-    }
-   },
-   "seen_at": "2026-12-05T12:28:19Z",
+   "seen_at": "2026-12-05T12:36:51Z",
    "stale": null
   },
   "match": {
@@ -475,8 +475,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 29.5,
-   "away_win": 31.3,
+   "away_clean_sheet": 29.6,
+   "away_win": 31.4,
    "base": {
     "away_win": 31.4,
     "draw": 30.3,
@@ -486,18 +486,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 14,
-    "goal_shift_pct": 2.1,
+    "form_gap": 13,
+    "goal_shift_pct": 1.9,
     "level_note": null,
     "motivation_gap": -5
    },
    "draw": 30.5,
    "expected_goals": {
-    "away": 1.04,
+    "away": 1.05,
     "home": 1.22
    },
    "home_clean_sheet": 35.2,
-   "home_win": 38.2,
+   "home_win": 38.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -514,7 +514,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 10.8
+     "probability": 10.9
     },
     {
      "away": 0,
@@ -536,7 +536,7 @@
    "score_grid": [
     [
      10.4,
-     10.8,
+     10.9,
      5.7,
      2.0,
      0.5
@@ -586,17 +586,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 31.4,
-     "detail": "forme : avantage Everton FC (14 pts) ; motivation et enjeu : avantage Fulham FC (5 pts)",
+     "away_win": 31.5,
+     "detail": "forme : avantage Everton FC (13 pts) ; motivation et enjeu : avantage Fulham FC (5 pts)",
      "draw": 28.5,
-     "home_win": 40.1,
+     "home_win": 40.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 31.3,
+     "away_win": 31.4,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
      "draw": 30.5,
-     "home_win": 38.2,
+     "home_win": 38.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -609,9 +609,9 @@
      "text": "peu de buts, des matchs qui se jouent à un détail"
     },
     "before": {
-     "away_win": 31.4,
+     "away_win": 31.5,
      "draw": 28.5,
-     "home_win": 40.1
+     "home_win": 40.0
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1068,15 +1068,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 37
+     "value": 38
     },
     "motivation": {
      "components": [
@@ -1871,5 +1871,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T12:28:21Z"
+ "updated_at": "2026-12-05T12:36:53Z"
 }
