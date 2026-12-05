@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 46,
-    "team": 53
+    "opponent": 48,
+    "team": 55
    }
   },
   "head_to_head": [],
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 131,
+    "matches": 130,
     "with_xg": 130
    }
   },
@@ -792,8 +792,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 94 % de chances en cas de victoire, 87 % en cas de défaite, soit 6 points d'écart",
-       "value": 29,
+       "raw": "objectif le plus en jeu : Maintien ; 94 % de chances en cas de victoire, 86 % en cas de défaite, soit 8 points d'écart",
+       "value": 33,
        "weight": 35
       },
       {
@@ -840,7 +840,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 46
+     "value": 48
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -939,32 +939,32 @@
       "longest_wins": 2
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 28.6,
-      "draw": 2,
+      "clean_sheet_pct": 14.3,
+      "draw": 3,
       "failed_to_score_pct": 14.3,
-      "goals_against_per_game": 1.14,
+      "goals_against_per_game": 1.29,
       "goals_for_per_game": 1.0,
       "lost": 3,
       "played": 7,
-      "points_per_game": 1.14,
+      "points_per_game": 0.86,
       "scored_2_plus_pct": 14.3,
       "unbeaten_pct": 57.1,
-      "win_pct": 28.6,
-      "won": 2
+      "win_pct": 14.3,
+      "won": 1
      },
      "vs_top_half": {
-      "clean_sheet_pct": 16.7,
-      "draw": 4,
+      "clean_sheet_pct": 33.3,
+      "draw": 3,
       "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 1.33,
+      "goals_against_per_game": 1.17,
       "goals_for_per_game": 1.0,
       "lost": 2,
       "played": 6,
-      "points_per_game": 0.67,
+      "points_per_game": 1.0,
       "scored_2_plus_pct": 16.7,
       "unbeaten_pct": 66.7,
-      "win_pct": 0.0,
-      "won": 0
+      "win_pct": 16.7,
+      "won": 1
      }
     }
    },
@@ -1034,7 +1034,7 @@
      "18e (premier relégable)": 3,
      "1er": -18,
      "4e (dernière place en Ligue des champions)": -11,
-     "6e (Europe)": -10
+     "6e (Europe)": -11
     },
     "position": 16,
     "teams": 20,
@@ -1045,13 +1045,39 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
-     "cle": "avant-match-leeds-ipswich",
+     "categorie": "resultat_match",
+     "cle": "leeds-ipswich-resultat",
      "confirme": false,
      "date": "2026-12-05",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 9,
+     "nb_sources": 2,
+     "personnes": [
+      "Calvert-Lewin"
+     ],
+     "resume": "Calvert-Lewin ouvre le score en force pour Leeds face à Ipswich en direct.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "liverpool-leeds-suspensions-liverpool",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Bradley Barcola et Alexis Mac Allister sont suspendus pour le match de Liverpool face à Leeds.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-leeds-ipswich",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 13,
      "personnes": [
       "Longstaff",
       "Tanaka"
@@ -1093,12 +1119,12 @@
      "date": "2026-12-04",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 4,
      "personnes": [
       "Gudmundsson",
       "Jayden Bogle"
      ],
-     "resume": "Gudmundsson est incertain mais Bogle fait son retour pour la visite d'Ipswich.",
+     "resume": "Gudmundsson est apte à débuter le match de Leeds contre Ipswich.",
      "ton": "positif"
     },
     {
@@ -1402,8 +1428,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 24 % de chances en cas de victoire, 12 % en cas de défaite, soit 12 points d'écart",
-       "value": 44,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 19 % de chances en cas de victoire, 6 % en cas de défaite, soit 13 points d'écart",
+       "value": 46,
        "weight": 35
       },
       {
@@ -1450,7 +1476,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 67
+     "value": 68
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1549,32 +1575,32 @@
       "longest_wins": 3
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 80.0,
+      "clean_sheet_pct": 66.7,
       "draw": 3,
-      "failed_to_score_pct": 40.0,
-      "goals_against_per_game": 0.2,
-      "goals_for_per_game": 1.0,
+      "failed_to_score_pct": 33.3,
+      "goals_against_per_game": 0.33,
+      "goals_for_per_game": 1.5,
       "lost": 0,
-      "played": 5,
-      "points_per_game": 1.8,
-      "scored_2_plus_pct": 20.0,
+      "played": 6,
+      "points_per_game": 2.0,
+      "scored_2_plus_pct": 33.3,
       "unbeaten_pct": 100.0,
-      "win_pct": 40.0,
-      "won": 2
+      "win_pct": 50.0,
+      "won": 3
      },
      "vs_top_half": {
-      "clean_sheet_pct": 12.5,
+      "clean_sheet_pct": 14.3,
       "draw": 2,
-      "failed_to_score_pct": 25.0,
-      "goals_against_per_game": 1.25,
-      "goals_for_per_game": 1.5,
+      "failed_to_score_pct": 28.6,
+      "goals_against_per_game": 1.29,
+      "goals_for_per_game": 1.14,
       "lost": 3,
-      "played": 8,
-      "points_per_game": 1.38,
-      "scored_2_plus_pct": 25.0,
-      "unbeaten_pct": 62.5,
-      "win_pct": 37.5,
-      "won": 3
+      "played": 7,
+      "points_per_game": 1.14,
+      "scored_2_plus_pct": 14.3,
+      "unbeaten_pct": 57.1,
+      "win_pct": 28.6,
+      "won": 2
      }
     }
    },
@@ -1583,8 +1609,8 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 5,
-     "top1_pct": 36,
-     "top3_pct": 79,
+     "top1_pct": 40,
+     "top3_pct": 80,
      "top_scorer": "Dominic Calvert-Lewin"
     },
     "finishing": -2.2,
@@ -1604,7 +1630,7 @@
     {
      "assists": 2,
      "competition": "PL",
-     "goals": 5,
+     "goals": 6,
      "played": 14,
      "player": "Dominic Calvert-Lewin"
     },
@@ -1640,22 +1666,22 @@
    "standing": {
     "competition": "Premier League",
     "draw": 5,
-    "goal_difference": 6,
+    "goal_difference": 7,
     "goals_against": 11,
-    "goals_for": 17,
+    "goals_for": 18,
     "lost": 3,
     "matchday": 14,
-    "played": 13,
-    "points": 20,
+    "played": 14,
+    "points": 23,
     "points_gap": {
-     "18e (premier relégable)": 11,
-     "1er": -10,
-     "4e (dernière place en Ligue des champions)": -3,
-     "6e (Europe)": -2
+     "18e (premier relégable)": 14,
+     "1er": -7,
+     "4e (dernière place en Ligue des champions)": 0,
+     "6e (Europe)": 0
     },
-    "position": 8,
+    "position": 5,
     "teams": 20,
-    "won": 5
+    "won": 6
    }
   }
  },
@@ -1671,5 +1697,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T15:15:58Z"
+ "updated_at": "2026-12-05T15:28:04Z"
 }

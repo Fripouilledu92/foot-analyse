@@ -490,7 +490,7 @@
      "Fraîcheur"
     ],
     "opponent": 37,
-    "team": 50
+    "team": 49
    }
   },
   "head_to_head": [],
@@ -606,29 +606,37 @@
    }
   },
   "market": {
-   "bookmaker": "Winamax",
+   "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -2.5,
+    "away": -1.2,
     "draw": 0.1,
-    "home": 2.4
+    "home": 1.1
    },
    "implied": {
-    "away": 22.9,
-    "draw": 25.2,
-    "home": 51.9
+    "away": 21.6,
+    "draw": 25.1,
+    "home": 53.3
    },
-   "margin_pct": 11.9,
+   "margin_pct": 6.5,
    "model": {
     "away": 20.4,
-    "draw": 25.3,
-    "home": 54.3
+    "draw": 25.2,
+    "home": 54.4
    },
    "odds": {
-    "away": 3.9,
-    "draw": 3.55,
-    "home": 1.72
+    "away": 4.35,
+    "draw": 3.74,
+    "home": 1.76
    },
    "open": {
+    "at": "2026-12-05T15:28:02Z",
+    "odds": {
+     "away": 4.35,
+     "draw": 3.74,
+     "home": 1.76
+    }
+   },
+   "previous": {
     "at": "2026-12-05T15:15:56Z",
     "odds": {
      "away": 3.9,
@@ -636,15 +644,7 @@
      "home": 1.72
     }
    },
-   "previous": {
-    "at": "2026-12-05T14:59:14Z",
-    "odds": {
-     "away": 4.35,
-     "draw": 3.74,
-     "home": 1.76
-    }
-   },
-   "seen_at": "2026-12-05T15:15:56Z",
+   "seen_at": "2026-12-05T15:28:02Z",
    "stale": null
   },
   "match": {
@@ -667,7 +667,7 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 20.5,
+   "away_clean_sheet": 20.4,
    "away_win": 20.4,
    "base": {
     "away_win": 27.1,
@@ -679,17 +679,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -24,
-    "goal_shift_pct": -2.8,
+    "goal_shift_pct": -3.0,
     "level_note": null,
-    "motivation_gap": 13
+    "motivation_gap": 12
    },
-   "draw": 25.3,
+   "draw": 25.2,
    "expected_goals": {
     "away": 0.86,
     "home": 1.59
    },
-   "home_clean_sheet": 42.3,
-   "home_win": 54.3,
+   "home_clean_sheet": 42.4,
+   "home_win": 54.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -716,7 +716,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 8.7
+     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -724,10 +724,10 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 44.2,
+   "over_2_5": 44.3,
    "score_grid": [
     [
-     8.7,
+     8.6,
      7.4,
      3.2,
      0.9,
@@ -779,16 +779,16 @@
     },
     {
      "away_win": 20.3,
-     "detail": "forme : avantage Newcastle United FC (24 pts) ; motivation et enjeu : avantage Sunderland AFC (13 pts)",
-     "draw": 25.2,
-     "home_win": 54.5,
+     "detail": "forme : avantage Newcastle United FC (24 pts) ; motivation et enjeu : avantage Sunderland AFC (12 pts)",
+     "draw": 25.1,
+     "home_win": 54.6,
      "label": "Forme et motivation"
     },
     {
      "away_win": 20.4,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 25.3,
-     "home_win": 54.3,
+     "draw": 25.2,
+     "home_win": 54.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -802,8 +802,8 @@
     },
     "before": {
      "away_win": 20.3,
-     "draw": 25.2,
-     "home_win": 54.5
+     "draw": 25.1,
+     "home_win": 54.6
     },
     "effect": "presque neutre",
     "home": {
@@ -815,7 +815,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 131,
+    "matches": 130,
     "with_xg": 130
    }
   },
@@ -1052,7 +1052,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 9 % de chances en cas de victoire, 3 % en cas de défaite, soit 5 points d'écart",
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 10 % de chances en cas de victoire, 4 % en cas de défaite, soit 5 points d'écart",
        "value": 21,
        "weight": 35
       },
@@ -1199,32 +1199,32 @@
       "longest_wins": 2
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 14.3,
+      "clean_sheet_pct": 16.7,
       "draw": 1,
-      "failed_to_score_pct": 28.6,
-      "goals_against_per_game": 1.29,
-      "goals_for_per_game": 1.14,
+      "failed_to_score_pct": 33.3,
+      "goals_against_per_game": 1.33,
+      "goals_for_per_game": 1.0,
       "lost": 3,
-      "played": 7,
-      "points_per_game": 1.43,
-      "scored_2_plus_pct": 42.9,
-      "unbeaten_pct": 57.1,
-      "win_pct": 42.9,
-      "won": 3
-     },
-     "vs_top_half": {
-      "clean_sheet_pct": 33.3,
-      "draw": 3,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.67,
-      "goals_for_per_game": 1.67,
-      "lost": 1,
       "played": 6,
-      "points_per_game": 1.5,
-      "scored_2_plus_pct": 66.7,
-      "unbeaten_pct": 83.3,
+      "points_per_game": 1.17,
+      "scored_2_plus_pct": 33.3,
+      "unbeaten_pct": 50.0,
       "win_pct": 33.3,
       "won": 2
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 28.6,
+      "draw": 3,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.57,
+      "goals_for_per_game": 1.71,
+      "lost": 1,
+      "played": 7,
+      "points_per_game": 1.71,
+      "scored_2_plus_pct": 71.4,
+      "unbeaten_pct": 85.7,
+      "win_pct": 42.9,
+      "won": 3
      }
     }
    },
@@ -1301,9 +1301,9 @@
      "18e (premier relégable)": 10,
      "1er": -11,
      "4e (dernière place en Ligue des champions)": -4,
-     "6e (Europe)": -3
+     "6e (Europe)": -4
     },
-    "position": 10,
+    "position": 11,
     "teams": 20,
     "won": 5
    }
@@ -1761,8 +1761,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 48 % de chances en cas de victoire, 33 % en cas de défaite, soit 15 points d'écart",
-       "value": 55,
+       "raw": "objectif le plus en jeu : Maintien ; 46 % de chances en cas de victoire, 31 % en cas de défaite, soit 15 points d'écart",
+       "value": 54,
        "weight": 35
       },
       {
@@ -2017,7 +2017,7 @@
      "18e (premier relégable)": 0,
      "1er": -21,
      "4e (dernière place en Ligue des champions)": -14,
-     "6e (Europe)": -13
+     "6e (Europe)": -14
     },
     "position": 18,
     "teams": 20,
@@ -2037,5 +2037,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T15:15:58Z"
+ "updated_at": "2026-12-05T15:28:04Z"
 }
