@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 51,
-    "team": 52
+    "team": 55
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -2.7,
+    "away": -2.9,
     "draw": -1.4,
-    "home": 4.1
+    "home": 4.3
    },
    "implied": {
     "away": 39.8,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.9,
    "model": {
-    "away": 37.1,
+    "away": 36.9,
     "draw": 27.1,
-    "home": 35.8
+    "home": 36.0
    },
    "odds": {
     "away": 2.15,
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.1,
-   "away_win": 37.1,
+   "away_clean_sheet": 28.9,
+   "away_win": 36.9,
    "base": {
     "away_win": 36.6,
     "draw": 27.1,
@@ -243,17 +243,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -6,
-    "goal_shift_pct": -1.0,
+    "goal_shift_pct": -0.6,
     "level_note": null,
-    "motivation_gap": 1
+    "motivation_gap": 4
    },
    "draw": 27.1,
    "expected_goals": {
     "away": 1.26,
     "home": 1.24
    },
-   "home_clean_sheet": 28.2,
-   "home_win": 35.8,
+   "home_clean_sheet": 28.4,
+   "home_win": 36.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -265,12 +265,12 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 10.4
+     "probability": 10.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.1
+     "probability": 10.2
     },
     {
      "away": 0,
@@ -292,13 +292,13 @@
    "score_grid": [
     [
      8.2,
-     10.4,
-     6.6,
-     2.8,
+     10.3,
+     6.5,
+     2.7,
      0.9
     ],
     [
-     10.1,
+     10.2,
      12.8,
      8.1,
      3.4,
@@ -306,7 +306,7 @@
     ],
     [
      6.3,
-     7.9,
+     8.0,
      5.0,
      2.1,
      0.7
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 37.2,
-     "detail": "forme : avantage Nottingham Forest FC (6 pts) ; motivation et enjeu : avantage Sunderland AFC (1 pts)",
+     "away_win": 36.9,
+     "detail": "forme : avantage Nottingham Forest FC (6 pts) ; motivation et enjeu : avantage Sunderland AFC (4 pts)",
      "draw": 27.0,
-     "home_win": 35.8,
+     "home_win": 36.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 37.1,
+     "away_win": 36.9,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 27.1,
-     "home_win": 35.8,
+     "home_win": 36.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 37.2,
+     "away_win": 36.9,
      "draw": 27.0,
-     "home_win": 35.8
+     "home_win": 36.1
     },
     "effect": "presque neutre",
     "home": {
@@ -1131,12 +1131,14 @@
     {
      "categorie": "avant_match",
      "cle": "avant-match-newcastle-sunderland",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [],
+     "nb_sources": 6,
+     "personnes": [
+      "Regis Le Bris"
+     ],
      "resume": "Aperçu du match de Premier League entre Newcastle United et Sunderland, où Newcastle cherche sa revanche dans le derby de Tyne-Wear.",
      "ton": "neutre"
     },
@@ -1167,6 +1169,21 @@
      ],
      "resume": "Faits marquants de la Premier League : Liverpool bat Sunderland 2-1.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "interview-iraola-apres-liverpool-sunderland",
+     "confirme": true,
+     "date": "2026-12-03",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Andoni Iraola",
+      "Barcola"
+     ],
+     "resume": "Iraola raconte comment Barcola a surmonté les doutes avec un but à la 95e minute à Anfield.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1428,8 +1445,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 0 positive(s), 0 négative(s)",
-       "value": 50,
+       "raw": "4 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1460,7 +1477,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 55
+     "value": 57
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1688,5 +1705,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T22:34:49Z"
+ "updated_at": "2026-12-05T11:23:16Z"
 }
