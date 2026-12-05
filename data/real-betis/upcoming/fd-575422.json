@@ -70,8 +70,8 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.6,
-    "draw": -4.4,
+    "away": 9.5,
+    "draw": -4.3,
     "home": -5.2
    },
    "implied": {
@@ -81,8 +81,8 @@
    },
    "margin_pct": 11.5,
    "model": {
-    "away": 49.5,
-    "draw": 19.8,
+    "away": 49.4,
+    "draw": 19.9,
     "home": 30.7
    },
    "odds": {
@@ -100,7 +100,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-05T19:07:19Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Como 1907",
@@ -112,14 +112,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.1,
-   "away_win": 49.5,
+   "away_clean_sheet": 22.3,
+   "away_win": 49.4,
    "base": {
-    "away_win": 43.3,
+    "away_win": 43.4,
     "draw": 20.4,
-    "home_win": 36.3
+    "home_win": 36.2
    },
-   "both_score": 66.2,
+   "both_score": 65.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -128,12 +128,12 @@
     "level_note": null,
     "motivation_gap": -12
    },
-   "draw": 19.8,
+   "draw": 19.9,
    "expected_goals": {
-    "away": 1.89,
-    "home": 1.51
+    "away": 1.88,
+    "home": 1.5
    },
-   "home_clean_sheet": 15.1,
+   "home_clean_sheet": 15.3,
    "home_win": 30.7,
    "kind": "estimation",
    "levels": {
@@ -154,7 +154,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.5
+     "probability": 9.6
     },
     {
      "away": 2,
@@ -174,7 +174,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 6.3
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -182,18 +182,18 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.0,
+   "over_2_5": 65.6,
    "score_grid": [
     [
-     3.3,
-     6.3,
+     3.4,
+     6.4,
      6.0,
      3.8,
      1.8
     ],
     [
-     5.0,
-     9.5,
+     5.1,
+     9.6,
      9.0,
      5.7,
      2.7
@@ -202,14 +202,14 @@
      3.8,
      7.2,
      6.8,
-     4.3,
+     4.2,
      2.0
     ],
     [
      1.9,
      3.6,
      3.4,
-     2.2,
+     2.1,
      1.0
     ],
     [
@@ -222,23 +222,23 @@
    ],
    "steps": [
     {
-     "away_win": 41.7,
+     "away_win": 41.6,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 22.7,
-     "home_win": 35.7,
+     "home_win": 35.6,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 46.8,
+     "away_win": 46.7,
      "detail": "forme : avantage Como 1907 (26 pts) ; motivation et enjeu : avantage Como 1907 (12 pts)",
-     "draw": 22.2,
+     "draw": 22.3,
      "home_win": 31.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 49.5,
+     "away_win": 49.4,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 19.8,
+     "draw": 19.9,
      "home_win": 30.7,
      "label": "Style de jeu des deux équipes"
     }
@@ -252,8 +252,8 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 46.8,
-     "draw": 22.2,
+     "away_win": 46.7,
+     "draw": 22.3,
      "home_win": 31.0
     },
     "effect": "favori renforcé",
@@ -420,7 +420,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -1367,7 +1367,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
        "value": 72,
        "weight": 5
       },
@@ -1759,5 +1759,5 @@
  "opponent": "Como 1907",
  "opponent_fd_id": 7397,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T19:07:21Z"
+ "updated_at": "2026-12-05T19:23:05Z"
 }

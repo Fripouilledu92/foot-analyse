@@ -78,7 +78,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-05T19:07:19Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "FC Porto",
@@ -90,14 +90,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 12.1,
+   "away_clean_sheet": 12.2,
    "away_win": 24.9,
    "base": {
     "away_win": 26.0,
     "draw": 19.3,
     "home_win": 54.7
    },
-   "both_score": 66.6,
+   "both_score": 66.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -109,9 +109,9 @@
    "draw": 19.0,
    "expected_goals": {
     "away": 1.42,
-    "home": 2.11
+    "home": 2.1
    },
-   "home_clean_sheet": 24.2,
+   "home_clean_sheet": 24.3,
    "home_win": 56.1,
    "kind": "estimation",
    "levels": {
@@ -160,10 +160,10 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 68.4,
+   "over_2_5": 68.3,
    "score_grid": [
     [
-     2.9,
+     3.0,
      4.2,
      3.0,
      1.4,
@@ -194,7 +194,7 @@
      2.4,
      3.4,
      2.4,
-     1.2,
+     1.1,
      0.4
     ]
    ],
@@ -203,14 +203,14 @@
      "away_win": 26.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 21.2,
-     "home_win": 52.1,
+     "home_win": 52.0,
      "label": "Résultats et occasions de la saison"
     },
     {
      "away_win": 25.7,
      "detail": "forme : avantage Liverpool FC (16 pts) ; motivation et enjeu : avantage FC Porto (10 pts)",
      "draw": 21.0,
-     "home_win": 53.4,
+     "home_win": 53.3,
      "label": "Forme et motivation"
     },
     {
@@ -232,7 +232,7 @@
     "before": {
      "away_win": 25.7,
      "draw": 21.0,
-     "home_win": 53.4
+     "home_win": 53.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -398,7 +398,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -1030,7 +1030,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -1429,5 +1429,5 @@
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T19:07:21Z"
+ "updated_at": "2026-12-05T19:23:05Z"
 }
