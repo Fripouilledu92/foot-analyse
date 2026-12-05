@@ -68,6 +68,14 @@ jobs:
         continue-on-error: true
         if: always()
         run: python collector/ratings.py
+      - name: Feuilles de match APIfootball.com (compositions, stats par joueur)
+        if: always()
+        continue-on-error: true
+        env:
+          APIFOOTBALLCOM_KEY: ${{ secrets.APIFOOTBALLCOM_KEY }}
+          APF_PER_RUN: "20"
+          APF_TIME_BUDGET: "200"
+        run: python collector/apifootballcom.py
       - name: Avant-matchs Sports Mole (onze probable, absents annoncés)
         if: always()
         continue-on-error: true

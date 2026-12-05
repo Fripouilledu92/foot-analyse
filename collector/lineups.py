@@ -122,7 +122,7 @@ def from_sportmonks(m, team_af_id, fd_ids):
     side = lambda s, tid: {"team": {"id": tid, "name": s.get("name")}, "formation": None, "coach": None,
                            "startXI": [{"player": {"id": None, "name": n}} for n in s["xi"]],
                            "substitutes": [{"player": {"id": None, "name": n}} for n in s.get("bench") or []]}
-    return {"source": "sportmonks.com", "captured_at": nxt[2], "lineups": [side(nxt[0], team_af_id or -2), side(nxt[1], -1)]}
+    return {"source": nxt[0].get("source") or "sportmonks.com", "captured_at": nxt[2], "lineups": [side(nxt[0], team_af_id or -2), side(nxt[1], -1)]}
 
 
 def load(tdir, m):
@@ -238,7 +238,7 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
                       "reason": x["reason"] + (f", retour prévu le {x['until']}" if x.get("until") else "")}
                      for k in (0, 1) for x in nxt[k]["sidelined"]]
             team_af_id = mine_id
-            source, fetched = "sportmonks.com (joueurs indisponibles)", nxt[2]
+            source, fetched = (nxt[0].get("source") or "sportmonks.com") + " (joueurs indisponibles)", nxt[2]
     press, link = False, None
     if not items:
         # Toujours rien : l'avant-match de Sports Mole, lu automatiquement. Une seule source de presse, donc ces

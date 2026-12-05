@@ -657,7 +657,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
     af_team = team.get("af_id") or -2
     team_lu = opp_lu = None
     if lu:
-        usual = None if str(lu.get("source", "")).startswith("sportmonks") else lineups.usual_starters(players)   # identifiants différents
+        usual = None if str(lu.get("source", "")).startswith(("sportmonks", "apifootball")) else lineups.usual_starters(players)   # identifiants différents
         team_lu = lineups.check(lu, af_team, True, scorers, sum(r["goals_for"] for r in results), usual)
         opp_lu = lineups.check(lu, af_team, False, opp_scorers, sum(r["goals_for"] for r in opp_results))
     f_team, f_opp = (team_lu or {}).get("factor", 1.0), (opp_lu or {}).get("factor", 1.0)
