@@ -456,7 +456,7 @@
      "home": 4.2
     }
    },
-   "seen_at": "2026-12-05T19:50:30Z",
+   "seen_at": "2026-12-05T20:05:20Z",
    "stale": null
   },
   "match": {
@@ -632,8 +632,8 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -880,7 +880,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -1203,6 +1203,20 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-mcinnes-serie-jeunes",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Derek McInnes"
+     ],
+     "resume": "Derek McInnes s'exprime sur la série d'invincibilité et le jeune effectif de Rangers.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "victoire-rangers-championnat",
      "confirme": false,
@@ -1428,8 +1442,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-       "value": 60,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
@@ -1460,9 +1474,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1490,9 +1504,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 85,
      "kind": "estimation",
-     "value": 73
+     "value": 76
     },
     "rest_days": 5.0,
     "win_stats": {
@@ -1755,5 +1769,5 @@
  "opponent": "Hibernian",
  "opponent_fd_id": 900066,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T19:50:32Z"
+ "updated_at": "2026-12-05T20:05:21Z"
 }
