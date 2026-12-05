@@ -354,6 +354,40 @@
     "team": "Lille OSC",
     "time": "2026-12-04T14:19:22Z",
     "title": "T. Santos forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Lille : pas titulaires : Olivier Giroud (3 buts, 2 passes, remplaçant), Dilane Bakwa (2 buts, 1 passes, remplaçant), Soriba Diaoune (2 buts, 0 passes, remplaçant), Tiago Santos (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Lille",
+    "time": "2026-12-05T15:42:06Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Auxerre : pas titulaires : Daniel Namaso (3 buts, 2 passes, absent du groupe), Romain Faivre (2 buts, 3 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Auxerre",
+    "time": "2026-12-05T15:42:06Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -531,13 +565,126 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-05T15:42:06Z",
+    "coach": null,
+    "factor": 0.821,
+    "formation": null,
+    "goal_share_missing_pct": 35.7,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 6,
+      "name": "Cameron Archer",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 3,
+      "name": "Daniel Namaso",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Romain Faivre",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Daniel Namaso",
+     "Romain Faivre"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Mamoudou Cissokho",
+     "Paul Nardi",
+     "Cameron Archer",
+     "Pierre Ekwah",
+     "Marvin Senaya",
+     "Sinaly Diomandé",
+     "Naouirou Ahamada",
+     "Remy Labeau Lascary",
+     "Arthur Piedfort",
+     "Telli Siwe",
+     "Rayan Mandengue"
+    ],
+    "summary_fr": "Auxerre : pas titulaires : Daniel Namaso (3 buts, 2 passes, absent du groupe), Romain Faivre (2 buts, 3 passes, absent du groupe)",
+    "team": "Auxerre",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-05T15:42:06Z",
+    "coach": null,
+    "factor": 0.786,
+    "formation": null,
+    "goal_share_missing_pct": 42.9,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 3,
+      "name": "Olivier Giroud",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 0,
+      "goals": 5,
+      "name": "Ayase Ueda",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Dilane Bakwa",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Soriba Diaoune",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Tiago Santos",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Olivier Giroud",
+     "Dilane Bakwa",
+     "Soriba Diaoune",
+     "Tiago Santos"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Nabil Bentaleb",
+     "Calvin Verdonk",
+     "Berke Özer",
+     "Ayase Ueda",
+     "Benjamin André",
+     "Alexsandro Ribeiro",
+     "Hakon Arnar Haraldsson",
+     "Nathan Ngoy",
+     "Ethan Mbappé",
+     "Ngal'ayel Mukau",
+     "Maxima Goffi"
+    ],
+    "summary_fr": "Lille : pas titulaires : Olivier Giroud (3 buts, 2 passes, remplaçant), Dilane Bakwa (2 buts, 1 passes, remplaçant), Soriba Diaoune (2 buts, 0 passes, remplaçant), Tiago Santos (2 buts, 0 passes, absent du groupe)",
+    "team": "Lille",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -4.3,
-    "draw": -0.5,
-    "home": 4.8
+    "away": 3.6,
+    "draw": 4.8,
+    "home": -8.4
    },
    "implied": {
     "away": 14.0,
@@ -546,9 +693,9 @@
    },
    "margin_pct": 7.1,
    "model": {
-    "away": 9.7,
-    "draw": 21.1,
-    "home": 69.2
+    "away": 17.6,
+    "draw": 26.4,
+    "home": 56.0
    },
    "odds": {
     "away": 6.65,
@@ -571,7 +718,7 @@
      "home": 1.3
     }
    },
-   "seen_at": "2026-12-05T15:28:02Z",
+   "seen_at": "2026-12-05T15:42:13Z",
    "stale": null
   },
   "match": {
@@ -589,19 +736,19 @@
      "draw": 23.2,
      "home_win": 58.0
     },
-    "factor_away": 0.633,
-    "factor_home": 1.138,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.821,
+    "factor_home": 0.786,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 16.0,
-   "away_win": 9.7,
+   "away_clean_sheet": 22.6,
+   "away_win": 17.6,
    "base": {
     "away_win": 18.8,
     "draw": 23.2,
     "home_win": 58.0
    },
-   "both_score": 33.5,
+   "both_score": 38.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -610,40 +757,40 @@
     "level_note": null,
     "motivation_gap": -2
    },
-   "draw": 21.1,
+   "draw": 26.4,
    "expected_goals": {
-    "away": 0.51,
-    "home": 1.83
+    "away": 0.7,
+    "home": 1.49
    },
-   "home_clean_sheet": 60.1,
-   "home_win": 69.2,
+   "home_clean_sheet": 49.8,
+   "home_win": 56.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 17.6
+     "probability": 16.7
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 16.1
-    },
-    {
-     "away": 0,
-     "home": 3,
-     "probability": 9.8
-    },
-    {
-     "away": 0,
-     "home": 0,
-     "probability": 9.6
+     "probability": 12.5
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 9.0
+     "probability": 11.7
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 11.2
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 8.7
     }
    ],
    "matches_used": {
@@ -651,39 +798,39 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 41.4,
+   "over_2_5": 37.3,
    "score_grid": [
     [
-     9.6,
-     4.9,
-     1.2,
-     0.2,
-     0.0
+     11.2,
+     7.8,
+     2.7,
+     0.6,
+     0.1
     ],
     [
-     17.6,
-     9.0,
+     16.7,
+     11.7,
+     4.1,
+     0.9,
+     0.2
+    ],
+    [
+     12.5,
+     8.7,
+     3.0,
+     0.7,
+     0.1
+    ],
+    [
+     6.2,
+     4.3,
+     1.5,
+     0.3,
+     0.1
+    ],
+    [
      2.3,
-     0.4,
-     0.0
-    ],
-    [
-     16.1,
-     8.2,
-     2.1,
-     0.4,
-     0.0
-    ],
-    [
-     9.8,
-     5.0,
-     1.3,
-     0.2,
-     0.0
-    ],
-    [
-     4.5,
-     2.3,
+     1.6,
      0.6,
      0.1,
      0.0
@@ -698,24 +845,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 9.3,
-     "detail": "11 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 18.8,
-     "home_win": 71.9,
+     "away_win": 19.7,
+     "detail": "composition officielle",
+     "draw": 27.5,
+     "home_win": 52.8,
      "label": "Absents et composition"
     },
     {
-     "away_win": 9.6,
+     "away_win": 17.4,
      "detail": "forme : avantage Lille OSC (31 pts) ; motivation et enjeu : avantage AJ Auxerre (2 pts)",
-     "draw": 20.9,
-     "home_win": 69.5,
+     "draw": 26.3,
+     "home_win": 56.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 9.7,
+     "away_win": 17.6,
      "detail": "Verrou contre Spectacle : presque neutre",
-     "draw": 21.1,
-     "home_win": 69.2,
+     "draw": 26.4,
+     "home_win": 56.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -728,9 +875,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 9.6,
-     "draw": 20.9,
-     "home_win": 69.5
+     "away_win": 17.4,
+     "draw": 26.3,
+     "home_win": 56.3
     },
     "effect": "presque neutre",
     "home": {
@@ -1266,44 +1413,7 @@
     "won": 3
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-05T15:15:39Z",
-   "link": "https://www.sportsmole.co.uk/football/lille/preview/lille-vs-auxerre-prediction-team-news-lineups_610364.html",
-   "opponent": {
-    "name": "Auxerre",
-    "xi": [
-     "Nardi",
-     "Siwe",
-     "Diomande",
-     "Makosso",
-     "Zossou",
-     "Ahamada",
-     "Ekwah",
-     "Akpa",
-     "Faivre",
-     "Danois",
-     "Archer"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "name": "Lille",
-    "xi": [
-     "Ozer",
-     "Goffi",
-     "Ngoy",
-     "Alexandro",
-     "Perraud",
-     "Haraldsson",
-     "Bentaleb",
-     "Andre",
-     "Mbappe Lottin",
-     "Ueda",
-     "Diaoune"
-    ]
-   },
-   "updated": "02 Dec 2026 22:19"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -2038,5 +2148,5 @@
  "opponent": "AJ Auxerre",
  "opponent_fd_id": 519,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T15:28:04Z"
+ "updated_at": "2026-12-05T15:42:15Z"
 }
