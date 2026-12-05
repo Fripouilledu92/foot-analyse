@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 47,
-    "team": 56
+    "team": 63
    }
   },
   "head_to_head": [],
@@ -190,29 +190,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 20.7,
-   "away_win": 18.9,
+   "away_clean_sheet": 20.4,
+   "away_win": 18.5,
    "base": {
     "away_win": 22.1,
     "draw": 29.0,
     "home_win": 48.9
    },
-   "both_score": 40.9,
+   "both_score": 40.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 37,
-    "goal_shift_pct": 9.1,
+    "goal_shift_pct": 10.3,
     "level_note": null,
-    "motivation_gap": 9
+    "motivation_gap": 16
    },
-   "draw": 27.7,
+   "draw": 27.6,
    "expected_goals": {
-    "away": 0.73,
-    "home": 1.57
+    "away": 0.72,
+    "home": 1.59
    },
-   "home_clean_sheet": 48.4,
-   "home_win": 53.4,
+   "home_clean_sheet": 48.7,
+   "home_win": 53.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -224,17 +224,17 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 12.4
+     "probability": 12.6
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.5
+     "probability": 11.4
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 10.0
+     "probability": 9.9
     },
     {
      "away": 1,
@@ -247,38 +247,38 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 40.4,
+   "over_2_5": 40.7,
    "score_grid": [
     [
-     10.0,
-     7.3,
+     9.9,
+     7.1,
      2.6,
      0.6,
      0.1
     ],
     [
      15.8,
-     11.5,
-     4.2,
+     11.4,
+     4.1,
      1.0,
      0.2
     ],
     [
-     12.4,
+     12.6,
      9.0,
-     3.3,
+     3.2,
      0.8,
      0.1
     ],
     [
-     6.5,
-     4.7,
+     6.7,
+     4.8,
      1.7,
      0.4,
      0.1
     ],
     [
-     2.6,
+     2.7,
      1.9,
      0.7,
      0.2,
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 17.1,
-     "detail": "forme : avantage Leeds United FC (37 pts) ; motivation et enjeu : avantage Leeds United FC (9 pts)",
-     "draw": 25.2,
-     "home_win": 57.7,
+     "away_win": 16.7,
+     "detail": "forme : avantage Leeds United FC (37 pts) ; motivation et enjeu : avantage Leeds United FC (16 pts)",
+     "draw": 25.0,
+     "home_win": 58.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 18.9,
+     "away_win": 18.5,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
-     "draw": 27.7,
-     "home_win": 53.4,
+     "draw": 27.6,
+     "home_win": 53.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "peu de buts, des matchs qui se jouent à un détail"
     },
     "before": {
-     "away_win": 17.1,
-     "draw": 25.2,
-     "home_win": 57.7
+     "away_win": 16.7,
+     "draw": 25.0,
+     "home_win": 58.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 134,
+    "matches": 135,
     "with_xg": 130
    }
   },
@@ -713,7 +713,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.2 but encaissé par match sur les 5 derniers, 1.23 sur la saison, moyenne 1.39",
-       "value": 60,
+       "value": 61,
        "weight": 8
       },
       {
@@ -729,7 +729,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
-       "value": 59,
+       "value": 60,
        "weight": 5
       },
       {
@@ -792,7 +792,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 94 % de chances en cas de victoire, 87 % en cas de défaite, soit 7 points d'écart",
+       "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 86 % en cas de défaite, soit 7 points d'écart",
        "value": 31,
        "weight": 35
       },
@@ -1351,7 +1351,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
-       "value": 59,
+       "value": 60,
        "weight": 5
       },
       {
@@ -1414,8 +1414,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 30 % de chances en cas de victoire, 19 % en cas de défaite, soit 11 points d'écart",
-       "value": 41,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 63 % de chances en cas de victoire, 42 % en cas de défaite, soit 20 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -1462,7 +1462,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 68
+     "value": 72
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1683,5 +1683,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T18:08:41Z"
+ "updated_at": "2026-12-05T18:51:53Z"
 }

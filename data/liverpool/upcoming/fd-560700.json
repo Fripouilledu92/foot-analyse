@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 39,
-    "team": 61
+    "opponent": 42,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -190,29 +190,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.0,
-   "away_win": 19.7,
+   "away_clean_sheet": 22.3,
+   "away_win": 20.1,
    "base": {
     "away_win": 21.9,
     "draw": 25.3,
     "home_win": 52.8
    },
-   "both_score": 44.3,
+   "both_score": 44.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 6,
-    "goal_shift_pct": 4.6,
+    "goal_shift_pct": 3.7,
     "level_note": null,
-    "motivation_gap": 22
+    "motivation_gap": 16
    },
-   "draw": 24.4,
+   "draw": 24.6,
    "expected_goals": {
-    "away": 0.84,
-    "home": 1.51
+    "away": 0.85,
+    "home": 1.5
    },
-   "home_clean_sheet": 43.2,
-   "home_win": 55.9,
+   "home_clean_sheet": 42.9,
+   "home_win": 55.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -224,17 +224,17 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 12.1
+     "probability": 12.2
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 10.9
+     "probability": 10.8
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 9.5
+     "probability": 9.6
     },
     {
      "away": 1,
@@ -247,38 +247,38 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 41.8,
+   "over_2_5": 41.6,
    "score_grid": [
     [
-     9.5,
-     8.0,
-     3.3,
-     0.9,
+     9.6,
+     8.1,
+     3.4,
+     1.0,
      0.2
     ],
     [
      14.4,
-     12.1,
+     12.2,
      5.1,
-     1.4,
+     1.5,
      0.3
     ],
     [
-     10.9,
+     10.8,
      9.1,
-     3.8,
+     3.9,
      1.1,
      0.2
     ],
     [
-     5.5,
+     5.4,
      4.6,
      1.9,
      0.5,
      0.1
     ],
     [
-     2.1,
+     2.0,
      1.7,
      0.7,
      0.2,
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 20.8,
-     "detail": "forme : avantage Liverpool FC (6 pts) ; motivation et enjeu : avantage Liverpool FC (22 pts)",
-     "draw": 26.0,
-     "home_win": 53.2,
+     "away_win": 21.2,
+     "detail": "forme : avantage Liverpool FC (6 pts) ; motivation et enjeu : avantage Liverpool FC (16 pts)",
+     "draw": 26.2,
+     "home_win": 52.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.7,
+     "away_win": 20.1,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 24.4,
-     "home_win": 55.9,
+     "draw": 24.6,
+     "home_win": 55.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 20.8,
-     "draw": 26.0,
-     "home_win": 53.2
+     "away_win": 21.2,
+     "draw": 26.2,
+     "home_win": 52.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 134,
+    "matches": 135,
     "with_xg": 130
    }
   },
@@ -505,7 +505,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.58",
+       "raw": "1.4 but par match sur les 5 derniers, 1.15 sur la saison, moyenne des compétitions 1.59",
        "value": 40,
        "weight": 8
       },
@@ -513,7 +513,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.4 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.58",
+       "raw": "0.4 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.59",
        "value": 99,
        "weight": 8
       },
@@ -530,7 +530,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 39,
+       "value": 40,
        "weight": 5
       },
       {
@@ -593,8 +593,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 18 % de chances en cas de victoire, 9 % en cas de défaite, soit 9 points d'écart",
-       "value": 28,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 20 % de chances en cas de victoire, 9 % en cas de défaite, soit 11 points d'écart",
+       "value": 33,
        "weight": 35
       },
       {
@@ -641,7 +641,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 39
+     "value": 42
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -1300,7 +1300,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.58",
+       "raw": "2.0 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.59",
        "value": 67,
        "weight": 8
       },
@@ -1308,7 +1308,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.32 sur la saison, moyenne 1.58",
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.32 sur la saison, moyenne 1.59",
        "value": 72,
        "weight": 8
       },
@@ -1388,8 +1388,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 39 % de chances en cas de victoire, 22 % en cas de défaite, soit 18 points d'écart",
-       "value": 57,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 37 % de chances en cas de victoire, 22 % en cas de défaite, soit 15 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -1436,7 +1436,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 61
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1713,5 +1713,5 @@
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T18:36:53Z"
+ "updated_at": "2026-12-05T18:51:53Z"
 }
