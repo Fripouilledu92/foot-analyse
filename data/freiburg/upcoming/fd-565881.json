@@ -297,7 +297,7 @@
    },
    {
     "confirmed": true,
-    "detail": "TSG Hoffenheim : pas titulaires : Adam Daghim (2 buts, 2 passes, absent du groupe), Adam Hložek (2 buts, 1 passes, absent du groupe)",
+    "detail": "TSG Hoffenheim : pas titulaires : Bambase Conte (2 buts, 2 passes, remplaçant), Tim Lemperle (2 buts, 0 passes, remplaçant)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
     "level": "fort",
@@ -309,8 +309,25 @@
      }
     ],
     "team": "TSG Hoffenheim",
-    "time": "2026-12-05T13:22:25Z",
+    "time": "2026-12-05T13:37:33Z",
     "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "SC Freiburg : pas titulaire : Derry Scherhant (2 buts, 5 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "SC Freiburg",
+    "time": "2026-12-05T13:37:33Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -474,7 +491,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-05T13:22:25Z",
+    "captured_at": "2026-12-05T13:37:33Z",
     "coach": null,
     "factor": 0.875,
     "formation": null,
@@ -484,19 +501,19 @@
       "assists": 2,
       "goals": 2,
       "name": "Adam Daghim",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 2,
       "goals": 2,
       "name": "Bambase Conte",
-      "status": "titulaire"
+      "status": "remplaçant"
      },
      {
       "assists": 1,
       "goals": 2,
       "name": "Adam Hložek",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 1,
@@ -508,38 +525,38 @@
       "assists": 0,
       "goals": 2,
       "name": "Tim Lemperle",
-      "status": "titulaire"
+      "status": "remplaçant"
      }
     ],
     "level": "fort",
     "missing_key": [
-     "Adam Daghim",
-     "Adam Hložek"
+     "Bambase Conte",
+     "Tim Lemperle"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Oliver Baumann",
      "Leon Avdullahu",
      "Patrick Wimmer",
+     "Adam Hlozek",
      "Fisnik Asllani",
      "Bernardo",
-     "Tim Lemperle",
-     "Bambasé Conté",
+     "Adam Daghim",
      "Alexander Prass",
      "Andrej Kramaric",
      "Koki Machida",
      "Vladimír Coufal"
     ],
-    "summary_fr": "TSG Hoffenheim : pas titulaires : Adam Daghim (2 buts, 2 passes, absent du groupe), Adam Hložek (2 buts, 1 passes, absent du groupe)",
+    "summary_fr": "TSG Hoffenheim : pas titulaires : Bambase Conte (2 buts, 2 passes, remplaçant), Tim Lemperle (2 buts, 0 passes, remplaçant)",
     "team": "TSG Hoffenheim",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-05T13:22:25Z",
+    "captured_at": "2026-12-05T13:37:33Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.96,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 8.0,
     "key_players": [
      {
       "assists": 1,
@@ -551,7 +568,7 @@
       "assists": 5,
       "goals": 2,
       "name": "Derry Scherhant",
-      "status": "titulaire"
+      "status": "absent du groupe"
      },
      {
       "assists": 0,
@@ -572,23 +589,25 @@
       "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Derry Scherhant"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Mio Backhaus",
      "Philipp Lienhart",
-     "Derry Scherhant",
      "Maximilian Eggestein",
      "Yuito Suzuki",
      "Yannik Engelhardt",
-     "Niklas Beste",
+     "Cyriaque Irié",
      "Matthias Ginter",
      "Philipp Treu",
      "Igor Matanovic",
+     "Vincenzo Grifo",
      "Jordy Makengo"
     ],
-    "summary_fr": "SC Freiburg : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "SC Freiburg : pas titulaire : Derry Scherhant (2 buts, 5 passes, absent du groupe)",
     "team": "SC Freiburg",
     "usual_starters_in_xi": null
    }
@@ -596,9 +615,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -13.7,
-    "draw": -7.4,
-    "home": 21.1
+    "away": -12.9,
+    "draw": -6.5,
+    "home": 19.4
    },
    "implied": {
     "away": 24.8,
@@ -607,9 +626,9 @@
    },
    "margin_pct": 6.8,
    "model": {
-    "away": 11.1,
-    "draw": 16.4,
-    "home": 72.5
+    "away": 11.9,
+    "draw": 17.3,
+    "home": 70.8
    },
    "odds": {
     "away": 3.78,
@@ -632,7 +651,7 @@
      "home": 1.7
     }
    },
-   "seen_at": "2026-12-05T13:22:24Z",
+   "seen_at": "2026-12-05T13:37:32Z",
    "stale": null
   },
   "match": {
@@ -651,18 +670,18 @@
      "home_win": 63.5
     },
     "factor_away": 0.875,
-    "factor_home": 1.0,
+    "factor_home": 0.96,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 9.3,
-   "away_win": 11.1,
+   "away_clean_sheet": 10.2,
+   "away_win": 11.9,
    "base": {
     "away_win": 17.2,
     "draw": 19.3,
     "home_win": 63.5
    },
-   "both_score": 51.7,
+   "both_score": 51.2,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -671,40 +690,40 @@
     "level_note": null,
     "motivation_gap": 8
    },
-   "draw": 16.4,
+   "draw": 17.3,
    "expected_goals": {
     "away": 0.84,
-    "home": 2.38
+    "home": 2.28
    },
    "home_clean_sheet": 43.0,
-   "home_win": 72.5,
+   "home_win": 70.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.3
+     "probability": 11.4
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 10.0
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 9.5
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.9
+     "probability": 8.7
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.0
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -712,40 +731,40 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.4,
+   "over_2_5": 60.4,
    "score_grid": [
     [
-     4.0,
-     3.4,
-     1.4,
+     4.4,
+     3.7,
+     1.6,
      0.4,
      0.1
     ],
     [
-     9.5,
-     8.0,
-     3.4,
+     10.0,
+     8.5,
+     3.6,
      1.0,
      0.2
     ],
     [
-     11.3,
-     9.5,
-     4.0,
+     11.4,
+     9.7,
+     4.1,
      1.1,
      0.2
     ],
     [
-     8.9,
-     7.5,
-     3.2,
+     8.7,
+     7.3,
+     3.1,
      0.9,
      0.2
     ],
     [
-     5.3,
-     4.5,
-     1.9,
+     5.0,
+     4.2,
+     1.8,
      0.5,
      0.1
     ]
@@ -759,24 +778,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 14.9,
+     "away_win": 15.8,
      "detail": "composition officielle",
-     "draw": 19.4,
-     "home_win": 65.7,
+     "draw": 20.2,
+     "home_win": 64.0,
      "label": "Absents et composition"
     },
     {
-     "away_win": 11.5,
+     "away_win": 12.3,
      "detail": "forme : avantage SC Freiburg (40 pts) ; motivation et enjeu : avantage SC Freiburg (8 pts)",
-     "draw": 17.1,
-     "home_win": 71.4,
+     "draw": 17.9,
+     "home_win": 69.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 11.1,
+     "away_win": 11.9,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 16.4,
-     "home_win": 72.5,
+     "draw": 17.3,
+     "home_win": 70.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -789,9 +808,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 11.5,
-     "draw": 17.1,
-     "home_win": 71.4
+     "away_win": 12.3,
+     "draw": 17.9,
+     "home_win": 69.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -1955,34 +1974,29 @@
  "key": "fd-565881",
  "kickoff": "2026-12-05T14:30:00Z",
  "narrative": {
-  "adversaire_fr": "TSG 1899 Hoffenheim éprouve des difficultés à l'extérieur avec 4 défaites en 5 déplacements et une défense perméable. L'équipe doit en outre composer avec plusieurs absences notables et une composition officielle remaniée. Sa dynamique récente montre une série de deux défaites consécutives.",
+  "adversaire_fr": "Le TSG 1899 Hoffenheim connaît une dynamique délicate et doit composer avec plusieurs absences notables. L'équipe encaisse un nombre important de buts en moyenne cette saison.",
   "available": true,
-  "conclusion_fr": "Composition officielle : TSG Hoffenheim doit se passer de plusieurs titulaires comme Adam Daghim et Adam Hložek. SC Freiburg part avec un net avantage pour s'imposer dans cette rencontre de Bundesliga. Le niveau de confiance est élevé en raison de l'écart important de forme et des absences adverses.",
+  "conclusion_fr": "Compte tenu de la composition officielle et des nombreux absents du TSG 1899 Hoffenheim, le SC Freiburg part avec un net avantage. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux matchs de championnat.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « élevé » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "SC Freiburg vise une place en Ligue des champions en occupant la 3e place du classement. TSG 1899 Hoffenheim lutte pour son maintien en se positionnant à la 15e place. Les deux formations ont donc des objectifs de fin de saison très différents.",
-  "facts_hash": "91f985bf86c0",
-  "generated_at": "2026-12-05T12:28:21Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Le SC Freiburg vise une place dans le top quatre pour se qualifier en Ligue des champions. De son côté, le TSG 1899 Hoffenheim lutte pour son maintien en Bundesliga.",
+  "facts_hash": "27e580c89249",
+  "generated_at": "2026-12-05T13:37:42Z",
   "joueurs_cles": [
    "Igor Matanovic",
    "Yuito Suzuki",
    "Maximilian Eggestein",
-   "Yannik Engelhardt",
-   "Derry Scherhant",
    "Adam Daghim",
-   "Bambase Conte",
-   "Adam Hložek",
-   "Alexander Prass",
-   "Tim Lemperle"
+   "Adam Hložek"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est élevée car l'écart de forme est très prononcé en faveur de SC Freiburg et l'adversaire est affaibli par des absences majeures ainsi qu'une composition remaniée.",
-  "rapport_de_force_fr": "SC Freiburg affiche une nette supériorité avec une note de forme de 76 contre 36 pour son adversaire. La motivation est également à l'avantage de SC Freiburg avec 48 points contre 40 pour TSG 1899 Hoffenheim. Le modèle statistique donne SC Freiburg favori avec une estimation de 72.5 % de chances de victoire.",
-  "scenario_fr": "SC Freiburg devrait dominer les débats grâce à sa solidité à domicile et son efficacité offensive. TSG 1899 Hoffenheim tentera de résister mais son effectif diminué risque de céder face aux offensives adverses. Le scénario le plus probable est une victoire maîtrisée de SC Freiburg."
+  "pourquoi_confiance_fr": "La confiance est modérée car, bien que les signaux statistiques et de forme soient nettement en faveur du SC Freiburg, un match de Bundesliga réserve toujours des surprises.",
+  "rapport_de_force_fr": "Le SC Freiburg dispose d'une meilleure note de forme par rapport au TSG 1899 Hoffenheim. L'estimation statistique donne l'équipe hôte favorisée pour cette rencontre.",
+  "scenario_fr": "Le SC Freiburg devrait confirmer sa solidité à domicile et imposer son rythme. Le TSG 1899 Hoffenheim tentera de résister malgré un onze remanié et un secteur défensif affaibli."
  },
  "opponent": "TSG 1899 Hoffenheim",
  "opponent_fd_id": 2,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T13:22:32Z"
+ "updated_at": "2026-12-05T13:37:42Z"
 }
