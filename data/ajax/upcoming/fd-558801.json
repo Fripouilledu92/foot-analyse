@@ -2,26 +2,7 @@
  "competition": "Eredivisie",
  "facts": {
   "absences": null,
-  "breaking": [
-   {
-    "confirmed": false,
-    "detail": "Michel annonce l'absence pour plusieurs mois d'Owen Wijndal à l'Ajax en raison d'une grave blessure au genou.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "blessure-owen-wijndal-genou",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://www.mundodeportivo.com/futbol/internacional/20261204/1004259026/nuevo-descalabro-michel.html",
-      "media": "Mundo Deportivo",
-      "reliability": "reconnu"
-     }
-    ],
-    "team": "AFC Ajax",
-    "time": "2026-12-04T08:41:25Z",
-    "title": "Blessure, forfait ou retour"
-   }
-  ],
+  "breaking": [],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -243,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.7,
+   "away_clean_sheet": 9.6,
    "away_win": 21.0,
    "base": {
     "away_win": 22.7,
     "draw": 18.6,
     "home_win": 58.7
    },
-   "both_score": 67.5,
+   "both_score": 67.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -277,7 +258,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 7.9
+     "probability": 7.8
     },
     {
      "away": 1,
@@ -287,7 +268,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 6.7
+     "probability": 6.6
     },
     {
      "away": 2,
@@ -300,24 +281,24 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 71.7,
+   "over_2_5": 71.8,
    "score_grid": [
     [
      2.4,
-     3.4,
+     3.3,
      2.3,
      1.1,
      0.4
     ],
     [
      5.7,
-     7.9,
+     7.8,
      5.4,
      2.5,
      0.9
     ],
     [
-     6.7,
+     6.6,
      9.2,
      6.3,
      2.9,
@@ -939,6 +920,18 @@
      ],
      "resume": "Blessure grave d'un joueur clé à l'Ajax et opportunité pour Jofre Torrents.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "recherche-renforts-mercato-janvier",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "L'Ajax cible des renforts pour deux postes lors du mercato de janvier.",
+     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -1186,9 +1179,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 75,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1216,9 +1209,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 37
+     "value": 43
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1460,5 +1453,5 @@
  "opponent": "SC Cambuur-Leeuwarden",
  "opponent_fd_id": 1909,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-04T22:34:49Z"
+ "updated_at": "2026-12-05T11:01:52Z"
 }
