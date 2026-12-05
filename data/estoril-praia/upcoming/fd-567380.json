@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 61,
-    "team": 33
+    "opponent": 58,
+    "team": 37
    }
   },
   "head_to_head": [],
@@ -190,29 +190,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 50.3,
-   "away_win": 65.6,
+   "away_clean_sheet": 49.9,
+   "away_win": 64.9,
    "base": {
     "away_win": 56.8,
     "draw": 24.9,
     "home_win": 18.3
    },
-   "both_score": 42.4,
+   "both_score": 42.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -54,
-    "goal_shift_pct": -13.9,
+    "goal_shift_pct": -13.0,
     "level_note": null,
-    "motivation_gap": -28
+    "motivation_gap": -21
    },
-   "draw": 21.5,
+   "draw": 21.8,
    "expected_goals": {
-    "away": 1.92,
+    "away": 1.9,
     "home": 0.69
    },
-   "home_clean_sheet": 14.7,
-   "home_win": 12.9,
+   "home_clean_sheet": 14.9,
+   "home_win": 13.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -224,22 +224,22 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 13.6
+     "probability": 13.5
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 9.7
+     "probability": 9.9
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.3
+     "probability": 9.4
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 8.7
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -247,33 +247,33 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.3,
+   "over_2_5": 48.0,
    "score_grid": [
     [
-     7.4,
+     7.5,
      14.2,
-     13.6,
-     8.7,
-     4.2
+     13.5,
+     8.5,
+     4.1
     ],
     [
-     5.1,
-     9.7,
-     9.3,
-     6.0,
-     2.9
+     5.2,
+     9.9,
+     9.4,
+     5.9,
+     2.8
     ],
     [
-     1.7,
+     1.8,
+     3.4,
      3.3,
-     3.2,
      2.1,
      1.0
     ],
     [
      0.4,
      0.8,
-     0.7,
+     0.8,
      0.5,
      0.2
     ],
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 66.7,
-     "detail": "forme : avantage CD Santa Clara (54 pts) ; motivation et enjeu : avantage CD Santa Clara (28 pts)",
-     "draw": 20.8,
-     "home_win": 12.5,
+     "away_win": 66.1,
+     "detail": "forme : avantage CD Santa Clara (54 pts) ; motivation et enjeu : avantage CD Santa Clara (21 pts)",
+     "draw": 21.1,
+     "home_win": 12.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 65.6,
+     "away_win": 64.9,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
-     "draw": 21.5,
-     "home_win": 12.9,
+     "draw": 21.8,
+     "home_win": 13.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "peu de buts, des matchs qui se jouent à un détail"
     },
     "before": {
-     "away_win": 66.7,
-     "draw": 20.8,
-     "home_win": 12.5
+     "away_win": 66.1,
+     "draw": 21.1,
+     "home_win": 12.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 108,
+    "matches": 109,
     "with_xg": 107
    }
   },
@@ -495,7 +495,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.5 sur la saison, moyenne des compétitions 1.32",
+       "raw": "1.4 but par match sur les 5 derniers, 1.5 sur la saison, moyenne des compétitions 1.33",
        "value": 56,
        "weight": 8
       },
@@ -503,7 +503,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 0.67 sur la saison, moyenne 1.32",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 0.67 sur la saison, moyenne 1.33",
        "value": 87,
        "weight": 8
       },
@@ -583,8 +583,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 77 % de chances en cas de victoire, 61 % en cas de défaite, soit 15 points d'écart",
-       "value": 52,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 75 % de chances en cas de victoire, 61 % en cas de défaite, soit 14 points d'écart",
+       "value": 48,
        "weight": 35
       },
       {
@@ -631,7 +631,7 @@
      "confidence": "faible",
      "coverage_pct": 76,
      "kind": "estimation",
-     "value": 70
+     "value": 68
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -786,14 +786,14 @@
      "assists": 1,
      "competition": "PPL",
      "goals": 5,
-     "played": 10,
+     "played": 11,
      "player": "Gonçalo Paciência"
     },
     {
      "assists": null,
      "competition": "PPL",
      "goals": 3,
-     "played": 10,
+     "played": 11,
      "player": "Brenner"
     },
     {
@@ -807,7 +807,7 @@
      "assists": 1,
      "competition": "PPL",
      "goals": 2,
-     "played": 12,
+     "played": 13,
      "player": "Vinícius"
     },
     {
@@ -821,7 +821,7 @@
      "assists": 2,
      "competition": "PPL",
      "goals": 1,
-     "played": 11,
+     "played": 12,
      "player": "José Tavares"
     }
    ],
@@ -990,7 +990,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 0.55 sur la saison, moyenne des compétitions 1.32",
+       "raw": "0.8 but par match sur les 5 derniers, 0.55 sur la saison, moyenne des compétitions 1.33",
        "value": 25,
        "weight": 8
       },
@@ -998,7 +998,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.32",
+       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.33",
        "value": 4,
        "weight": 8
       },
@@ -1078,8 +1078,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 5 % de chances en cas de victoire, 2 % en cas de défaite, soit 3 points d'écart",
-       "value": 19,
+       "raw": "objectif le plus en jeu : Maintien ; 7 % de chances en cas de victoire, 2 % en cas de défaite, soit 5 points d'écart",
+       "value": 26,
        "weight": 35
       },
       {
@@ -1126,7 +1126,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 43
+     "value": 47
     },
     "rest_days": 5.9,
     "win_stats": {
@@ -1312,5 +1312,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:23:28Z"
+ "updated_at": "2026-12-05T17:39:16Z"
 }
