@@ -17,7 +17,7 @@
      "opponent": "Hull City AFC",
      "team": {
       "goals_against": 2,
-      "goals_for": 1,
+      "goals_for": 0,
       "home": true,
       "result": "D"
      }
@@ -159,7 +159,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 62,
-    "team": 59
+    "team": 58
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.9,
-    "draw": 2.7,
-    "home": -5.6
+    "away": 2.4,
+    "draw": 2.1,
+    "home": -4.5
    },
    "implied": {
     "away": 20.8,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.4,
    "model": {
-    "away": 23.7,
-    "draw": 25.1,
-    "home": 51.2
+    "away": 23.2,
+    "draw": 24.5,
+    "home": 52.3
    },
    "odds": {
     "away": 4.1,
@@ -231,36 +231,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 20.2,
-   "away_win": 23.7,
+   "away_clean_sheet": 20.1,
+   "away_win": 23.2,
    "base": {
-    "away_win": 24.2,
-    "draw": 25.3,
-    "home_win": 50.5
+    "away_win": 23.8,
+    "draw": 24.7,
+    "home_win": 51.5
    },
    "both_score": 50.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -3,
-    "goal_shift_pct": -1.0,
+    "form_gap": -4,
+    "goal_shift_pct": -1.2,
     "level_note": null,
     "motivation_gap": -3
    },
-   "draw": 25.1,
+   "draw": 24.5,
    "expected_goals": {
-    "away": 1.0,
+    "away": 0.99,
     "home": 1.6
    },
    "home_clean_sheet": 37.0,
-   "home_win": 51.2,
+   "home_win": 52.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 11.9
+     "probability": 12.0
     },
     {
      "away": 1,
@@ -298,7 +298,7 @@
      0.3
     ],
     [
-     11.9,
+     12.0,
      11.9,
      5.9,
      2.0,
@@ -335,34 +335,34 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.6,
-     "detail": "forme : avantage Arsenal FC (3 pts) ; motivation et enjeu : avantage Arsenal FC (3 pts)",
+     "away_win": 23.5,
+     "detail": "forme : avantage Arsenal FC (4 pts) ; motivation et enjeu : avantage Arsenal FC (3 pts)",
      "draw": 25.0,
-     "home_win": 51.4,
+     "home_win": 51.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 23.7,
-     "detail": "Équilibré contre Contrôle : presque neutre",
-     "draw": 25.1,
-     "home_win": 51.2,
+     "away_win": 23.2,
+     "detail": "Équilibré contre Contrôle : favori renforcé",
+     "draw": 24.5,
+     "home_win": 52.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
    "style": {
     "away": {
-     "close_pct": 42,
-     "goals_per_match": 2.58,
+     "close_pct": 33,
+     "goals_per_match": 2.5,
      "label": "Contrôle",
      "matches": 12,
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 23.6,
+     "away_win": 23.5,
      "draw": 25.0,
-     "home_win": 51.4
+     "home_win": 51.6
     },
-    "effect": "presque neutre",
+    "effect": "favori renforcé",
     "home": {
      "close_pct": 83,
      "goals_per_match": 2.5,
@@ -609,7 +609,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.54 sur la saison, moyenne des compétitions 1.44",
+       "raw": "1.4 but par match sur les 5 derniers, 1.54 sur la saison, moyenne des compétitions 1.43",
        "value": 52,
        "weight": 8
       },
@@ -617,7 +617,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.77 sur la saison, moyenne 1.44",
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.77 sur la saison, moyenne 1.43",
        "value": 82,
        "weight": 8
       },
@@ -641,7 +641,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.2 pt par match en menant à la mi-temps (5 matchs), moyenne 2.4",
+       "raw": "2.2 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
        "value": 46,
        "weight": 5
       },
@@ -965,6 +965,18 @@
    "events": [
     {
      "categorie": "avant_match",
+     "cle": "d337d41e7802d028",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Score en direct du match Bournemouth contre Hull du 5 décembre 2026.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
      "cle": "bournemouth-brighton-dec-2026",
      "confirme": true,
      "date": "2026-12-03",
@@ -1044,18 +1056,6 @@
       "Wieffer"
      ],
      "resume": "Avant-match de Premier League AFC Bournemouth contre Brighton & Hove Albion : actualités de l'équipe et point sur les blessures.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "d337d41e7802d028",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Score en direct du match Bournemouth contre Hull du 5 décembre 2026.",
      "ton": "neutre"
     },
     {
@@ -1178,14 +1178,14 @@
       "competition": "PL",
       "date": "2026-12-05T15:00:00Z",
       "goals_against": 2,
-      "goals_for": 1,
+      "goals_for": 0,
       "home": true,
       "opponent": "Hull City AFC",
       "result": "D"
      }
     ],
     "goals_against": 4,
-    "goals_for": 7,
+    "goals_for": 6,
     "matches": 5,
     "points": 10,
     "sequence": "VVVND"
@@ -1277,15 +1277,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.79 sur la saison, moyenne des compétitions 1.44",
-       "value": 57,
+       "raw": "1.2 but par match sur les 5 derniers, 1.74 sur la saison, moyenne des compétitions 1.43",
+       "value": 52,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.44",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.43",
        "value": 80,
        "weight": 8
       },
@@ -1301,7 +1301,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.43",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
        "value": 0,
        "weight": 5
       },
@@ -1309,7 +1309,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.12 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.12 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 44,
        "weight": 5
       },
@@ -1325,8 +1325,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.21 but d'écart par match en seconde période",
-       "value": 44,
+       "raw": "-0.29 but d'écart par match en seconde période",
+       "value": 41,
        "weight": 6
       },
       {
@@ -1357,7 +1357,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 53
+     "value": 52
     },
     "motivation": {
      "components": [
@@ -1449,9 +1449,9 @@
       "PL": {
        "clean_sheet_pct": 35.7,
        "draw": 4,
-       "failed_to_score_pct": 14.3,
+       "failed_to_score_pct": 21.4,
        "goals_against_per_game": 1.21,
-       "goals_for_per_game": 1.5,
+       "goals_for_per_game": 1.43,
        "lost": 4,
        "played": 14,
        "points_per_game": 1.57,
@@ -1464,9 +1464,9 @@
      "home": {
       "clean_sheet_pct": 60.0,
       "draw": 3,
-      "failed_to_score_pct": 20.0,
+      "failed_to_score_pct": 30.0,
       "goals_against_per_game": 0.6,
-      "goals_for_per_game": 1.6,
+      "goals_for_per_game": 1.5,
       "lost": 2,
       "played": 10,
       "points_per_game": 1.8,
@@ -1478,9 +1478,9 @@
      "last10": {
       "clean_sheet_pct": 50.0,
       "draw": 1,
-      "failed_to_score_pct": 10.0,
+      "failed_to_score_pct": 20.0,
       "goals_against_per_game": 0.6,
-      "goals_for_per_game": 2.0,
+      "goals_for_per_game": 1.9,
       "lost": 1,
       "played": 10,
       "points_per_game": 2.5,
@@ -1492,9 +1492,9 @@
      "last5": {
       "clean_sheet_pct": 40.0,
       "draw": 1,
-      "failed_to_score_pct": 20.0,
+      "failed_to_score_pct": 40.0,
       "goals_against_per_game": 0.8,
-      "goals_for_per_game": 1.4,
+      "goals_for_per_game": 1.2,
       "lost": 1,
       "played": 5,
       "points_per_game": 2.0,
@@ -1506,9 +1506,9 @@
      "overall": {
       "clean_sheet_pct": 36.8,
       "draw": 4,
-      "failed_to_score_pct": 10.5,
+      "failed_to_score_pct": 15.8,
       "goals_against_per_game": 1.05,
-      "goals_for_per_game": 1.79,
+      "goals_for_per_game": 1.74,
       "lost": 4,
       "played": 19,
       "points_per_game": 1.95,
@@ -1542,9 +1542,9 @@
      "vs_top_half": {
       "clean_sheet_pct": 28.6,
       "draw": 2,
-      "failed_to_score_pct": 28.6,
+      "failed_to_score_pct": 42.9,
       "goals_against_per_game": 1.71,
-      "goals_for_per_game": 1.0,
+      "goals_for_per_game": 0.86,
       "lost": 4,
       "played": 7,
       "points_per_game": 0.71,
@@ -1663,5 +1663,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:09:48Z"
+ "updated_at": "2026-12-05T17:23:28Z"
 }

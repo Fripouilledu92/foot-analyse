@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 71,
-    "team": 63
+    "team": 64
    }
   },
   "head_to_head": [],
@@ -191,7 +191,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 18.2,
-   "away_win": 28.6,
+   "away_win": 28.7,
    "base": {
     "away_win": 27.7,
     "draw": 21.9,
@@ -202,17 +202,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 13,
-    "goal_shift_pct": 1.4,
+    "goal_shift_pct": 1.6,
     "level_note": null,
-    "motivation_gap": -8
+    "motivation_gap": -7
    },
    "draw": 22.1,
    "expected_goals": {
     "away": 1.29,
-    "home": 1.71
+    "home": 1.7
    },
    "home_clean_sheet": 27.6,
-   "home_win": 49.3,
+   "home_win": 49.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -295,16 +295,16 @@
     },
     {
      "away_win": 29.0,
-     "detail": "forme : avantage Parma Calcio 1913 (13 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (8 pts)",
+     "detail": "forme : avantage Parma Calcio 1913 (13 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (7 pts)",
      "draw": 23.8,
-     "home_win": 47.3,
+     "home_win": 47.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.6,
+     "away_win": 28.7,
      "detail": "Spectacle contre Contrôle : favori renforcé",
      "draw": 22.1,
-     "home_win": 49.3,
+     "home_win": 49.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -319,7 +319,7 @@
     "before": {
      "away_win": 29.0,
      "draw": 23.8,
-     "home_win": 47.3
+     "home_win": 47.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 131,
+    "matches": 132,
     "with_xg": 130
    }
   },
@@ -504,7 +504,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.43",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
        "value": 0,
        "weight": 5
       },
@@ -568,8 +568,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 75 % de chances en cas de victoire, 54 % en cas de défaite, soit 21 points d'écart",
-       "value": 73,
+       "raw": "objectif le plus en jeu : Maintien ; 71 % de chances en cas de victoire, 51 % en cas de défaite, soit 21 points d'écart",
+       "value": 72,
        "weight": 35
       },
       {
@@ -831,7 +831,7 @@
      "18e (premier relégable)": 0,
      "1er": -26,
      "4e (dernière place en Ligue des champions)": -21,
-     "6e (Europe)": -15
+     "6e (Europe)": -17
     },
     "position": 18,
     "teams": 20,
@@ -842,13 +842,27 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "milan-parma-retours-blessures",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Luka Modric"
+     ],
+     "resume": "Vidéo sur trois retours importants pour le match contre Milan.",
+     "ton": "positif"
+    },
+    {
      "categorie": "declaration",
      "cle": "gilardino-declaration-avant-milan",
      "confirme": false,
      "date": "2026-12-05",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "personnes": [
       "Alberto Gilardino",
       "Lontani"
@@ -885,20 +899,6 @@
       "Romero"
      ],
      "resume": "Romero et Drobnic font leur retour dans le groupe de Parme pour le match contre Milan.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "milan-parma-retours-blessures",
-     "confirme": true,
-     "date": "2026-12-04",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Luka Modric"
-     ],
-     "resume": "Vidéo sur trois retours importants pour le match contre Milan.",
      "ton": "positif"
     }
    ],
@@ -1067,15 +1067,15 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.43",
-       "value": 23,
+       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+       "value": 24,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1131,8 +1131,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 51 % de chances en cas de victoire, 32 % en cas de défaite, soit 19 points d'écart",
-       "value": 67,
+       "raw": "objectif le plus en jeu : Maintien ; 52 % de chances en cas de victoire, 32 % en cas de défaite, soit 20 points d'écart",
+       "value": 69,
        "weight": 35
       },
       {
@@ -1179,7 +1179,7 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 66
+     "value": 67
     },
     "rest_days": 5.9,
     "win_stats": {
@@ -1352,7 +1352,7 @@
      "18e (premier relégable)": -1,
      "1er": -27,
      "4e (dernière place en Ligue des champions)": -22,
-     "6e (Europe)": -16
+     "6e (Europe)": -18
     },
     "position": 19,
     "teams": 20,
@@ -1372,5 +1372,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:09:48Z"
+ "updated_at": "2026-12-05T17:23:28Z"
 }

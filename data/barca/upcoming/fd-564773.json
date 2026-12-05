@@ -467,7 +467,7 @@
      "home": 1.13
     }
    },
-   "seen_at": "2026-12-05T17:09:25Z",
+   "seen_at": "2026-12-05T17:23:22Z",
    "stale": null
   },
   "match": {
@@ -864,7 +864,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.43",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
        "value": 39,
        "weight": 5
       },
@@ -872,7 +872,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.4",
+       "raw": "1.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 21,
        "weight": 5
       },
@@ -1204,6 +1204,20 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-deco-mercato-hivernal",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Deco"
+     ],
+     "resume": "Deco affirme qu'aucun recrutement ne sera possible cet hiver si aucun joueur ne part.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "compo-barca-celta-vigo",
      "confirme": true,
@@ -1218,20 +1232,6 @@
      ],
      "resume": "La liste du Barça pour affronter le Celta comprend la nouveauté positive de Fermín López.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-deco-mercato-hivernal",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Deco"
-     ],
-     "resume": "Deco affirme qu'aucun recrutement ne sera possible cet hiver si aucun joueur ne part.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -1422,7 +1422,7 @@
      "date": "2026-12-04",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 7,
      "personnes": [
       "Hansi Flick"
      ],
@@ -1685,7 +1685,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.43",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
        "value": 100,
        "weight": 5
       },
@@ -1693,7 +1693,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (14 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (14 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -2121,5 +2121,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:09:48Z"
+ "updated_at": "2026-12-05T17:23:28Z"
 }

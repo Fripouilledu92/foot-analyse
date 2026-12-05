@@ -75,7 +75,42 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "FC Porto : pas titulaires : Borja Sainz (6 buts, 1 passes, remplaçant), André Silva (4 buts, 2 passes, remplaçant), William da Silva (2 buts, 2 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Porto",
+    "time": "2026-12-05T17:23:15Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Santa Clara : pas titulaires : Vinícius (2 buts, 1 passes, absent du groupe), Tiago Ribeiro (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Santa Clara",
+    "time": "2026-12-05T17:23:15Z",
+    "title": "Composition officielle remaniée"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -251,13 +286,137 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-05T17:23:15Z",
+    "coach": null,
+    "factor": 0.889,
+    "formation": null,
+    "goal_share_missing_pct": 22.2,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 5,
+      "name": "Gonçalo Paciência",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Brenner",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Vinícius",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 2,
+      "goals": 1,
+      "name": "José Tavares",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Tiago Ribeiro",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Vinícius",
+     "Tiago Ribeiro"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Gonçalo Paciência",
+     "Pedro Pacheco",
+     "Pedro Ferreira",
+     "Lucas França",
+     "Guilherme Romão",
+     "Lucas Soares",
+     "Vinícius Lopes",
+     "Daniel Borges",
+     "Brenner",
+     "Emanuel Fernandes",
+     "José Tavares"
+    ],
+    "summary_fr": "Santa Clara : pas titulaires : Vinícius (2 buts, 1 passes, absent du groupe), Tiago Ribeiro (2 buts, 0 passes, absent du groupe)",
+    "team": "Santa Clara",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-05T17:23:15Z",
+    "coach": null,
+    "factor": 0.833,
+    "formation": null,
+    "goal_share_missing_pct": 33.3,
+    "key_players": [
+     {
+      "assists": 5,
+      "goals": 8,
+      "name": "Gabriel Veiga",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 6,
+      "name": "Borja Sainz",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 2,
+      "goals": 4,
+      "name": "André Silva",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Victor Froholdt",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "William da Silva",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Borja Sainz",
+     "André Silva",
+     "William da Silva"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Jan Bednarek",
+     "Diogo Costa",
+     "Pepê",
+     "Pablo Rosario",
+     "Jakub Kiwior",
+     "Zaidu Sanusi",
+     "Gabri Veiga",
+     "Martim Fernandes",
+     "Samu Aghehowa",
+     "William Gomes",
+     "Victor Froholdt"
+    ],
+    "summary_fr": "FC Porto : pas titulaires : Borja Sainz (6 buts, 1 passes, remplaçant), André Silva (4 buts, 2 passes, remplaçant), William da Silva (2 buts, 2 passes, remplaçant)",
+    "team": "FC Porto",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -12.8,
-    "draw": 4.5,
-    "home": 8.3
+    "away": -17.3,
+    "draw": 7.8,
+    "home": 9.5
    },
    "implied": {
     "away": 65.4,
@@ -266,9 +425,9 @@
    },
    "margin_pct": 7.6,
    "model": {
-    "away": 52.6,
-    "draw": 26.4,
-    "home": 21.0
+    "away": 48.1,
+    "draw": 29.7,
+    "home": 22.2
    },
    "odds": {
     "away": 1.42,
@@ -291,7 +450,7 @@
      "home": 6.75
     }
    },
-   "seen_at": "2026-12-05T17:09:25Z",
+   "seen_at": "2026-12-05T17:23:22Z",
    "stale": null
   },
   "match": {
@@ -303,16 +462,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 51.3,
+     "draw": 26.7,
+     "home_win": 22.0
+    },
+    "factor_away": 0.833,
+    "factor_home": 0.889,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
+   },
    "available": true,
-   "away_clean_sheet": 43.6,
-   "away_win": 52.6,
+   "away_clean_sheet": 47.8,
+   "away_win": 48.1,
    "base": {
     "away_win": 51.3,
     "draw": 26.7,
     "home_win": 22.0
    },
-   "both_score": 43.7,
-   "confidence": "moyen",
+   "both_score": 37.2,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 24,
@@ -320,40 +489,40 @@
     "level_note": null,
     "motivation_gap": -17
    },
-   "draw": 26.4,
+   "draw": 29.7,
    "expected_goals": {
-    "away": 1.49,
-    "home": 0.83
+    "away": 1.24,
+    "home": 0.74
    },
-   "home_clean_sheet": 22.5,
-   "home_win": 21.0,
+   "home_clean_sheet": 28.8,
+   "home_win": 22.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 14.6
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 12.1
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 10.9
+     "probability": 17.1
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 9.8
+     "probability": 13.8
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 12.7
     },
     {
      "away": 2,
+     "home": 0,
+     "probability": 10.7
+    },
+    {
+     "away": 0,
      "home": 1,
-     "probability": 9.1
+     "probability": 10.2
     }
    ],
    "matches_used": {
@@ -361,40 +530,40 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 41.0,
+   "over_2_5": 31.8,
    "score_grid": [
     [
-     9.8,
-     14.6,
-     10.9,
-     5.4,
-     2.0
+     13.8,
+     17.1,
+     10.7,
+     4.4,
+     1.4
     ],
     [
-     8.1,
-     12.1,
-     9.1,
-     4.5,
-     1.7
+     10.2,
+     12.7,
+     7.9,
+     3.3,
+     1.0
     ],
     [
-     3.4,
-     5.0,
      3.8,
-     1.9,
-     0.7
+     4.7,
+     2.9,
+     1.2,
+     0.4
     ],
     [
      0.9,
-     1.4,
-     1.0,
-     0.5,
-     0.2
+     1.1,
+     0.7,
+     0.3,
+     0.1
     ],
     [
      0.2,
-     0.3,
      0.2,
+     0.1,
      0.1,
      0.0
     ]
@@ -408,17 +577,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 52.8,
+     "away_win": 47.0,
+     "detail": "composition officielle",
+     "draw": 30.0,
+     "home_win": 23.0,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 48.3,
      "detail": "forme : avantage FC Porto (24 pts) ; motivation et enjeu : avantage CD Santa Clara (17 pts)",
-     "draw": 26.3,
-     "home_win": 20.9,
+     "draw": 29.6,
+     "home_win": 22.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 52.6,
+     "away_win": 48.1,
      "detail": "Verrou contre Contrôle : presque neutre",
-     "draw": 26.4,
-     "home_win": 21.0,
+     "draw": 29.7,
+     "home_win": 22.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -431,9 +607,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 52.8,
-     "draw": 26.3,
-     "home_win": 20.9
+     "away_win": 48.3,
+     "draw": 29.6,
+     "home_win": 22.1
     },
     "effect": "presque neutre",
     "home": {
@@ -641,7 +817,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -960,44 +1136,7 @@
     "won": 7
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-05T11:10:50Z",
-   "link": "https://www.sportsmole.co.uk/football/porto/preview/santa-clara-vs-porto-prediction-team-news-lineups_610465.html",
-   "opponent": {
-    "name": "Santa Clara",
-    "xi": [
-     "Franca",
-     "L Soares",
-     "Moreira",
-     "Pacheco",
-     "Romao",
-     "Tavares",
-     "Borges",
-     "Vasconcelos",
-     "Brenner",
-     "Paciencia",
-     "Vinicius"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "name": "Porto",
-    "xi": [
-     "D Costa",
-     "A Costa",
-     "Bednarek",
-     "Kiwior",
-     "Sanusi",
-     "G Veiga",
-     "Rosario",
-     "Froholdt",
-     "Sainz",
-     "Samu",
-     "Pepe"
-    ]
-   },
-   "updated": "03 Dec 2026 21:02"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1339,7 +1478,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1736,5 +1875,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T17:09:48Z"
+ "updated_at": "2026-12-05T17:23:28Z"
 }
