@@ -250,6 +250,40 @@
     "team": "FC Barcelona",
     "time": "2026-12-04T14:19:22Z",
     "title": "Lamine Yamal forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Barcelona : pas titulaires : Lamine Yamal (15 buts, 15 passes, absent du groupe), Raphinha (23 buts, 2 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Barcelona",
+    "time": "2026-12-05T19:07:11Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Celta Vigo : pas titulaires : Ferran Jutglà (3 buts, 0 passes, remplaçant), Iago Aspas (1 buts, 1 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Celta Vigo",
+    "time": "2026-12-05T19:07:11Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -422,52 +456,163 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 46,
-    "team": 48
+    "opponent": 41,
+    "team": 49
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-05T19:07:11Z",
+    "coach": null,
+    "factor": 0.833,
+    "formation": null,
+    "goal_share_missing_pct": 33.3,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Ferran Jutglà",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Pablo Duran",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 1,
+      "name": "Iago Aspas",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Ferran Jutglà",
+     "Iago Aspas"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Marcos Alonso",
+     "Ionuț Radu",
+     "Sebastián Cáceres",
+     "Sergio Carreira",
+     "Álvaro Núñez",
+     "Ilaix Moriba",
+     "Couhaib Driouech",
+     "Javier Rueda",
+     "Pablo Durán",
+     "Javi Rodríguez",
+     "Andrés Antañón"
+    ],
+    "summary_fr": "Celta Vigo : pas titulaires : Ferran Jutglà (3 buts, 0 passes, remplaçant), Iago Aspas (1 buts, 1 passes, remplaçant)",
+    "team": "Celta Vigo",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-05T19:07:11Z",
+    "coach": null,
+    "factor": 0.75,
+    "formation": null,
+    "goal_share_missing_pct": 50.0,
+    "key_players": [
+     {
+      "assists": 15,
+      "goals": 15,
+      "name": "Lamine Yamal",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 2,
+      "goals": 23,
+      "name": "Raphinha",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 7,
+      "goals": 9,
+      "name": "Fermín López",
+      "status": "titulaire"
+     },
+     {
+      "assists": 5,
+      "goals": 5,
+      "name": "Anthony Gordon",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 5,
+      "name": "Karim Adeyemi",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Lamine Yamal",
+     "Raphinha"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "João Cancelo",
+     "Gabriel Jesus",
+     "Rodri",
+     "Jules Koundé",
+     "Eric García",
+     "Anthony Gordon",
+     "Joan García",
+     "Karim Adeyemi",
+     "Gavi",
+     "Fermín López",
+     "Pau Cubarsí"
+    ],
+    "summary_fr": "Barcelona : pas titulaires : Lamine Yamal (15 buts, 15 passes, absent du groupe), Raphinha (23 buts, 2 passes, remplaçant)",
+    "team": "Barcelona",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
-   "bookmaker": "Moyenne du marché",
+   "bookmaker": "Winamax",
    "gap": {
-    "away": -1.5,
-    "draw": 0.1,
-    "home": 1.4
+    "away": -0.1,
+    "draw": 3.4,
+    "home": -3.2
    },
    "implied": {
-    "away": 7.1,
-    "draw": 11.1,
-    "home": 81.8
+    "away": 7.6,
+    "draw": 11.4,
+    "home": 80.9
    },
-   "margin_pct": 6.3,
+   "margin_pct": 9.3,
    "model": {
-    "away": 5.6,
-    "draw": 11.2,
-    "home": 83.2
+    "away": 7.5,
+    "draw": 14.8,
+    "home": 77.7
    },
    "odds": {
-    "away": 13.31,
-    "draw": 8.47,
-    "home": 1.15
+    "away": 12,
+    "draw": 8,
+    "home": 1.13
    },
    "open": {
-    "at": "2026-12-05T15:28:02Z",
-    "odds": {
-     "away": 13.31,
-     "draw": 8.47,
-     "home": 1.15
-    }
-   },
-   "previous": {
-    "at": "2026-12-05T15:15:56Z",
+    "at": "2026-12-05T19:07:19Z",
     "odds": {
      "away": 12,
      "draw": 8,
      "home": 1.13
     }
    },
-   "seen_at": "2026-12-05T18:51:51Z",
+   "previous": {
+    "at": "2026-12-05T18:51:51Z",
+    "odds": {
+     "away": 13.31,
+     "draw": 8.47,
+     "home": 1.15
+    }
+   },
+   "seen_at": "2026-12-05T19:07:19Z",
    "stale": null
   },
   "match": {
@@ -485,61 +630,61 @@
      "draw": 12.9,
      "home_win": 78.9
     },
-    "factor_away": 0.899,
-    "factor_home": 0.91,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.833,
+    "factor_home": 0.75,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 5.9,
-   "away_win": 5.6,
+   "away_clean_sheet": 9.4,
+   "away_win": 7.5,
    "base": {
     "away_win": 8.2,
     "draw": 12.9,
     "home_win": 78.9
    },
-   "both_score": 45.0,
+   "both_score": 41.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 56,
-    "goal_shift_pct": 12.2,
+    "goal_shift_pct": 13.2,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": 8
    },
-   "draw": 11.2,
+   "draw": 14.8,
    "expected_goals": {
-    "away": 0.65,
-    "home": 2.82
+    "away": 0.62,
+    "home": 2.37
    },
-   "home_clean_sheet": 52.2,
-   "home_win": 83.2,
+   "home_clean_sheet": 53.8,
+   "home_win": 77.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 12.4
-    },
-    {
-     "away": 0,
-     "home": 3,
-     "probability": 11.7
+     "probability": 14.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.8
+     "probability": 11.9
     },
     {
      "away": 0,
-     "home": 4,
-     "probability": 8.2
+     "home": 3,
+     "probability": 11.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.1
+     "probability": 8.8
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 7.4
     }
    ],
    "matches_used": {
@@ -547,42 +692,42 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 67.4,
+   "over_2_5": 57.4,
    "score_grid": [
     [
+     5.0,
      3.1,
-     2.0,
-     0.7,
-     0.1,
+     1.0,
+     0.2,
      0.0
     ],
     [
-     8.8,
-     5.7,
-     1.9,
-     0.4,
-     0.1
-    ],
-    [
-     12.4,
-     8.1,
-     2.6,
-     0.6,
-     0.1
-    ],
-    [
-     11.7,
-     7.6,
-     2.5,
+     11.9,
+     7.4,
+     2.3,
      0.5,
      0.1
     ],
     [
-     8.2,
-     5.4,
-     1.7,
+     14.1,
+     8.8,
+     2.7,
+     0.6,
+     0.1
+    ],
+    [
+     11.2,
+     6.9,
+     2.1,
      0.4,
      0.1
+    ],
+    [
+     6.6,
+     4.1,
+     1.3,
+     0.3,
+     0.0
     ]
    ],
    "steps": [
@@ -594,24 +739,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 9.0,
-     "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 15.1,
-     "home_win": 76.0,
+     "away_win": 11.3,
+     "detail": "composition officielle",
+     "draw": 19.0,
+     "home_win": 69.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 6.0,
-     "detail": "forme : avantage FC Barcelona (56 pts) ; motivation et enjeu : avantage FC Barcelona (2 pts)",
-     "draw": 12.0,
-     "home_win": 82.0,
+     "away_win": 7.9,
+     "detail": "forme : avantage FC Barcelona (56 pts) ; motivation et enjeu : avantage FC Barcelona (8 pts)",
+     "draw": 15.6,
+     "home_win": 76.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 5.6,
+     "away_win": 7.5,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 11.2,
-     "home_win": 83.2,
+     "draw": 14.8,
+     "home_win": 77.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -624,9 +769,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 6.0,
-     "draw": 12.0,
-     "home_win": 82.0
+     "away_win": 7.9,
+     "draw": 15.6,
+     "home_win": 76.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -638,7 +783,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 144,
+    "matches": 142,
     "with_xg": 141
    }
   },
@@ -865,7 +1010,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 40,
+       "value": 39,
        "weight": 5
       },
       {
@@ -928,8 +1073,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 87 % en cas de défaite, soit 9 points d'écart",
-       "value": 36,
+       "raw": "objectif le plus en jeu : Maintien ; 94 % de chances en cas de victoire, 89 % en cas de défaite, soit 5 points d'écart",
+       "value": 25,
        "weight": 35
       },
       {
@@ -976,7 +1121,7 @@
      "confidence": "faible",
      "coverage_pct": 76,
      "kind": "estimation",
-     "value": 46
+     "value": 41
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1124,21 +1269,21 @@
      "assists": null,
      "competition": "PD",
      "goals": 3,
-     "played": 14,
+     "played": 15,
      "player": "Ferran Jutglà"
     },
     {
      "assists": null,
      "competition": "PD",
      "goals": 3,
-     "played": 13,
+     "played": 14,
      "player": "Pablo Duran"
     },
     {
      "assists": 1,
      "competition": "PD",
      "goals": 1,
-     "played": 13,
+     "played": 14,
      "player": "Iago Aspas"
     }
    ],
@@ -1163,44 +1308,7 @@
     "won": 2
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-05T13:21:29Z",
-   "link": "https://www.sportsmole.co.uk/football/barcelona/race-for-the-la-liga-title/preview/barcelona-vs-celta-vigo-prediction-team-news-lineups_610400.html",
-   "opponent": {
-    "name": "Celta Vigo",
-    "xi": [
-     "Radu",
-     "Rodriguez",
-     "Lago",
-     "Alonso",
-     "Rueda",
-     "Moriba",
-     "Antanon",
-     "Galan",
-     "Alvarez",
-     "Duran",
-     "Swedberg"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "name": "Barcelona",
-    "xi": [
-     "J Garcia",
-     "Kounde",
-     "Cubarsi",
-     "E Garcia",
-     "Martin",
-     "Rodri",
-     "Pedri",
-     "Olmo",
-     "Fermin",
-     "Gordon",
-     "Raphinha"
-    ]
-   },
-   "updated": "04 Dec 2026 14:47"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1749,8 +1857,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 96 % de chances en cas de victoire, 92 % en cas de défaite, soit 4 points d'écart",
-       "value": 23,
+       "raw": "objectif le plus en jeu : Titre ; 96 % de chances en cas de victoire, 91 % en cas de défaite, soit 5 points d'écart",
+       "value": 26,
        "weight": 35
       },
       {
@@ -1797,7 +1905,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 47
+     "value": 48
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1943,9 +2051,9 @@
     "competition": "PD",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 9,
+     "scorers": 8,
      "top1_pct": 35,
-     "top3_pct": 71,
+     "top3_pct": 72,
      "top_scorer": "Raphinha"
     },
     "finishing": 10.4,
@@ -1966,7 +2074,7 @@
      "assists": 2,
      "competition": "PD",
      "goals": 19,
-     "played": 14,
+     "played": 15,
      "player": "Raphinha"
     },
     {
@@ -1980,7 +2088,7 @@
      "assists": 5,
      "competition": "PD",
      "goals": 8,
-     "played": 13,
+     "played": 14,
      "player": "Fermín López"
     },
     {
@@ -2015,7 +2123,7 @@
      "assists": 1,
      "competition": "PD",
      "goals": 3,
-     "played": 12,
+     "played": 13,
      "player": "Gabriel Jesus"
     },
     {
@@ -2029,21 +2137,21 @@
      "assists": 2,
      "competition": "PD",
      "goals": 2,
-     "played": 15,
+     "played": 16,
      "player": "Karim Adeyemi"
     },
     {
      "assists": 5,
      "competition": "PD",
      "goals": 2,
-     "played": 15,
+     "played": 16,
      "player": "Anthony Gordon"
     },
     {
      "assists": 4,
      "competition": "PD",
      "goals": 2,
-     "played": 12,
+     "played": 13,
      "player": "Dani Olmo"
     },
     {
@@ -2059,13 +2167,6 @@
      "goals": 1,
      "played": 5,
      "player": "Fermín López"
-    },
-    {
-     "assists": 4,
-     "competition": "PD",
-     "goals": 1,
-     "played": 15,
-     "player": "Pedri"
     }
    ],
    "standing": {
@@ -2121,5 +2222,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T18:51:53Z"
+ "updated_at": "2026-12-05T19:07:21Z"
 }
