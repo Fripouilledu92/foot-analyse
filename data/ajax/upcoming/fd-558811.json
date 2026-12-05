@@ -2,17 +2,47 @@
  "competition": "Eredivisie",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-05T11:10:50Z",
+   "fetched_at": "2026-12-05T13:21:29Z",
    "link": "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 4,
-    "availability": 84,
+    "absent": 6,
+    "availability": 70,
     "doubtful": 0,
-    "factor": 0.985,
-    "factor_defense": 1.02,
-    "goal_share_missing_pct": 0.0,
+    "factor": 0.95,
+    "factor_defense": 1.03,
+    "goal_share_missing_pct": 11.1,
     "list": [
+     {
+      "assists": 2,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 3,
+      "key": true,
+      "missed": 0,
+      "player": "Dani de Wit",
+      "reason": "suspendu",
+      "seen": null,
+      "status": "absent",
+      "weight": "moyen",
+      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Noah Ohio",
+      "reason": "ligaments croisés",
+      "seen": null,
+      "status": "absent",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     },
      {
       "assists": 0,
       "chance_matches": null,
@@ -22,7 +52,7 @@
       "key": false,
       "missed": 0,
       "player": "Alonzo Engwanda",
-      "reason": "genou",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -37,7 +67,7 @@
       "key": false,
       "missed": 0,
       "player": "Kevin Paredes",
-      "reason": "genou",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -74,10 +104,10 @@
       "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
-    "raw_factor": 1.0
+    "raw_factor": 0.944
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié)",
    "team": {
     "absent": 6,
     "availability": 71,
@@ -110,11 +140,26 @@
       "key": true,
       "missed": 1,
       "player": "Jorthy Mokio",
-      "reason": "genou",
+      "reason": "jambe cassée",
       "seen": null,
       "status": "absent",
       "weight": "moyen",
       "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Marc-Andre ter Stegen",
+      "reason": "blessure",
+      "seen": null,
+      "status": "absent",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
      {
       "assists": 0,
@@ -140,7 +185,7 @@
       "key": false,
       "missed": 0,
       "player": "Simon Adingra",
-      "reason": "genou",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -155,22 +200,7 @@
       "key": false,
       "missed": 0,
       "player": "Viktor Tsygankov",
-      "reason": "genou",
-      "seen": null,
-      "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
-     },
-     {
-      "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
-      "goals": 0,
-      "key": false,
-      "missed": 0,
-      "player": "Dani de Wit",
-      "reason": "suspendu",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -183,7 +213,24 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Jorthy Mokio (4 buts, 1 passes décisives) est annoncé absent : genou.",
+    "detail": "Dani de Wit (3 buts, 2 passes décisives) est annoncé absent : suspendu.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Utrecht",
+    "time": "2026-12-05T13:21:29Z",
+    "title": "Dani de Wit forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Jorthy Mokio (4 buts, 1 passes décisives) est annoncé absent : jambe cassée.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -195,7 +242,7 @@
      }
     ],
     "team": "AFC Ajax",
-    "time": "2026-12-05T11:10:50Z",
+    "time": "2026-12-05T13:21:29Z",
     "title": "Jorthy Mokio forfait"
    }
   ],
@@ -354,7 +401,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 43,
+    "opponent": 42,
     "team": 75
    },
    "motivation": {
@@ -378,9 +425,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 5.3,
-    "draw": 1.4,
-    "home": -6.7
+    "away": 4.3,
+    "draw": 1.2,
+    "home": -5.5
    },
    "implied": {
     "away": 12.8,
@@ -389,9 +436,9 @@
    },
    "margin_pct": 7.7,
    "model": {
-    "away": 18.1,
-    "draw": 17.7,
-    "home": 64.2
+    "away": 17.1,
+    "draw": 17.5,
+    "home": 65.4
    },
    "odds": {
     "away": 7.27,
@@ -414,7 +461,7 @@
      "home": 1.25
     }
    },
-   "seen_at": "2026-12-05T13:07:30Z",
+   "seen_at": "2026-12-05T13:22:24Z",
    "stale": null
   },
   "match": {
@@ -432,46 +479,51 @@
      "draw": 17.7,
      "home_win": 63.5
     },
-    "factor_away": 1.013,
-    "factor_home": 0.97,
+    "factor_away": 0.977,
+    "factor_home": 0.98,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
    "away_clean_sheet": 7.5,
-   "away_win": 18.1,
+   "away_win": 17.1,
    "base": {
     "away_win": 18.8,
     "draw": 17.7,
     "home_win": 63.5
    },
-   "both_score": 68.0,
+   "both_score": 66.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 32,
-    "goal_shift_pct": 3.6,
+    "form_gap": 33,
+    "goal_shift_pct": 3.8,
     "level_note": null,
     "motivation_gap": -19
    },
-   "draw": 17.7,
+   "draw": 17.5,
    "expected_goals": {
-    "away": 1.33,
+    "away": 1.28,
     "home": 2.59
    },
-   "home_clean_sheet": 26.5,
-   "home_win": 64.2,
+   "home_clean_sheet": 27.9,
+   "home_win": 65.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.7
+     "probability": 7.8
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 7.0
     },
     {
      "away": 1,
@@ -480,13 +532,8 @@
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 6.7
-    },
-    {
-     "away": 2,
-     "home": 2,
-     "probability": 5.9
+     "home": 3,
+     "probability": 6.1
     }
    ],
    "matches_used": {
@@ -494,42 +541,42 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.9,
+   "over_2_5": 74.2,
    "score_grid": [
     [
-     2.0,
-     2.6,
-     1.8,
-     0.8,
-     0.3
+     2.1,
+     2.7,
+     1.7,
+     0.7,
+     0.2
     ],
     [
-     5.2,
+     5.4,
      6.9,
-     4.5,
-     2.0,
-     0.7
+     4.4,
+     1.9,
+     0.6
     ],
     [
-     6.7,
-     8.9,
-     5.9,
-     2.6,
-     0.9
+     7.0,
+     9.0,
+     5.7,
+     2.4,
+     0.8
     ],
     [
-     5.8,
-     7.7,
-     5.1,
-     2.2,
-     0.7
-    ],
-    [
-     3.7,
+     6.1,
+     7.8,
      5.0,
-     3.3,
-     1.5,
-     0.5
+     2.1,
+     0.7
+    ],
+    [
+     3.9,
+     5.0,
+     3.2,
+     1.4,
+     0.4
     ]
    ],
    "steps": [
@@ -541,24 +588,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 19.9,
-     "detail": "10 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 18.1,
-     "home_win": 62.0,
+     "away_win": 18.7,
+     "detail": "12 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 17.8,
+     "home_win": 63.5,
      "label": "Absents et composition"
     },
     {
-     "away_win": 17.9,
-     "detail": "forme : avantage AFC Ajax (32 pts) ; motivation et enjeu : avantage FC Utrecht (19 pts)",
-     "draw": 17.5,
-     "home_win": 64.5,
+     "away_win": 17.0,
+     "detail": "forme : avantage AFC Ajax (33 pts) ; motivation et enjeu : avantage FC Utrecht (19 pts)",
+     "draw": 17.3,
+     "home_win": 65.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 18.1,
+     "away_win": 17.1,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 17.7,
-     "home_win": 64.2,
+     "draw": 17.5,
+     "home_win": 65.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -571,9 +618,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 17.9,
-     "draw": 17.5,
-     "home_win": 64.5
+     "away_win": 17.0,
+     "draw": 17.3,
+     "home_win": 65.7
     },
     "effect": "presque neutre",
     "home": {
@@ -790,8 +837,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 84,
+       "raw": "6 absent(s) et 0 incertain(s) annoncés ; 11.1 % des buts de l'équipe manquants",
+       "value": 70,
        "weight": 7
       },
       {
@@ -814,7 +861,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 43
+     "value": 42
     },
     "motivation": {
      "components": [
@@ -1086,7 +1133,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-05T11:10:50Z",
+   "fetched_at": "2026-12-05T13:21:29Z",
    "link": "https://www.sportsmole.co.uk/football/ajax/preview/ajax-vs-utrecht-prediction-team-news-lineups_610564.html",
    "opponent": {
     "name": "FC Utrecht",
@@ -1121,7 +1168,7 @@
      "Arokodare"
     ]
    },
-   "updated": "05 Dec 2026 10:07"
+   "updated": "05 Dec 2026 11:13"
   },
   "team": {
    "events": [
@@ -1750,5 +1797,5 @@
  "opponent": "FC Utrecht",
  "opponent_fd_id": 676,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T13:07:33Z"
+ "updated_at": "2026-12-05T13:22:32Z"
 }
