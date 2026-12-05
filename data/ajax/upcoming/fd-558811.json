@@ -379,7 +379,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 44,
-    "team": 76
+    "team": 77
    },
    "motivation": {
     "confidence": "faible",
@@ -400,29 +400,37 @@
   "head_to_head": [],
   "lineup": null,
   "market": {
-   "bookmaker": "Winamax",
+   "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 2.5,
-    "draw": 0.8,
-    "home": -3.2
+    "away": 3.5,
+    "draw": 0.3,
+    "home": -3.8
    },
    "implied": {
-    "away": 13.9,
-    "draw": 15.8,
-    "home": 70.2
+    "away": 12.8,
+    "draw": 16.3,
+    "home": 70.9
    },
-   "margin_pct": 14.8,
+   "margin_pct": 7.7,
    "model": {
-    "away": 16.4,
+    "away": 16.3,
     "draw": 16.6,
-    "home": 67.0
+    "home": 67.1
    },
    "odds": {
-    "away": 6.25,
-    "draw": 5.5,
-    "home": 1.24
+    "away": 7.27,
+    "draw": 5.69,
+    "home": 1.31
    },
    "open": {
+    "at": "2026-12-05T22:20:55Z",
+    "odds": {
+     "away": 7.27,
+     "draw": 5.69,
+     "home": 1.31
+    }
+   },
+   "previous": {
     "at": "2026-12-05T22:06:12Z",
     "odds": {
      "away": 6.25,
@@ -430,15 +438,7 @@
      "home": 1.24
     }
    },
-   "previous": {
-    "at": "2026-12-05T21:50:18Z",
-    "odds": {
-     "away": 7.27,
-     "draw": 5.69,
-     "home": 1.31
-    }
-   },
-   "seen_at": "2026-12-05T22:06:12Z",
+   "seen_at": "2026-12-05T22:20:55Z",
    "stale": null
   },
   "match": {
@@ -461,8 +461,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 6.4,
-   "away_win": 16.4,
+   "away_clean_sheet": 6.3,
+   "away_win": 16.3,
    "base": {
     "away_win": 18.8,
     "draw": 17.7,
@@ -472,8 +472,8 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 32,
-    "goal_shift_pct": 5.2,
+    "form_gap": 33,
+    "goal_shift_pct": 5.4,
     "level_note": null,
     "motivation_gap": -9
    },
@@ -482,8 +482,8 @@
     "away": 1.33,
     "home": 2.76
    },
-   "home_clean_sheet": 26.4,
-   "home_win": 67.0,
+   "home_clean_sheet": 26.5,
+   "home_win": 67.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -505,7 +505,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 6.2
+     "probability": 6.1
     },
     {
      "away": 0,
@@ -518,7 +518,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 77.4,
+   "over_2_5": 77.5,
    "score_grid": [
     [
      1.7,
@@ -529,7 +529,7 @@
     ],
     [
      4.6,
-     6.2,
+     6.1,
      4.1,
      1.8,
      0.6
@@ -537,7 +537,7 @@
     [
      6.4,
      8.5,
-     5.7,
+     5.6,
      2.5,
      0.8
     ],
@@ -549,7 +549,7 @@
      0.8
     ],
     [
-     4.0,
+     4.1,
      5.4,
      3.6,
      1.6,
@@ -572,17 +572,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 16.3,
-     "detail": "forme : avantage AFC Ajax (32 pts) ; motivation et enjeu : avantage FC Utrecht (9 pts)",
+     "away_win": 16.2,
+     "detail": "forme : avantage AFC Ajax (33 pts) ; motivation et enjeu : avantage FC Utrecht (9 pts)",
      "draw": 16.4,
-     "home_win": 67.3,
+     "home_win": 67.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 16.4,
+     "away_win": 16.3,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 16.6,
-     "home_win": 67.0,
+     "home_win": 67.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -595,9 +595,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 16.3,
+     "away_win": 16.2,
      "draw": 16.4,
-     "home_win": 67.3
+     "home_win": 67.4
     },
     "effect": "presque neutre",
     "home": {
@@ -1586,7 +1586,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 63,
        "weight": 5
       },
       {
@@ -1949,5 +1949,5 @@
  "opponent": "FC Utrecht",
  "opponent_fd_id": 676,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T22:06:14Z"
+ "updated_at": "2026-12-05T22:20:56Z"
 }

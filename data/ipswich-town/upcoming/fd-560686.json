@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 48,
-    "team": 57
+    "opponent": 49,
+    "team": 62
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.4,
-    "draw": -0.8,
-    "home": 1.2
+    "away": -0.8,
+    "draw": -0.7,
+    "home": 1.5
    },
    "implied": {
     "away": 41.9,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.4,
    "model": {
-    "away": 41.5,
-    "draw": 24.9,
-    "home": 33.6
+    "away": 41.1,
+    "draw": 25.0,
+    "home": 33.9
    },
    "odds": {
     "away": 2.05,
@@ -219,7 +219,7 @@
     }
    },
    "seen_at": "2026-12-05T22:06:12Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Newcastle United FC",
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.2,
-   "away_win": 41.5,
+   "away_clean_sheet": 23.0,
+   "away_win": 41.1,
    "base": {
     "away_win": 38.6,
     "draw": 25.0,
@@ -243,17 +243,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -30,
-    "goal_shift_pct": -4.5,
+    "goal_shift_pct": -4.0,
     "level_note": null,
-    "motivation_gap": 9
+    "motivation_gap": 13
    },
-   "draw": 24.9,
+   "draw": 25.0,
    "expected_goals": {
-    "away": 1.66,
-    "home": 1.46
+    "away": 1.65,
+    "home": 1.47
    },
-   "home_clean_sheet": 19.0,
-   "home_win": 33.6,
+   "home_clean_sheet": 19.2,
+   "home_win": 33.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -265,12 +265,12 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 8.9
+     "probability": 8.8
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.8
+     "probability": 7.9
     },
     {
      "away": 1,
@@ -288,25 +288,25 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.4,
+   "over_2_5": 60.3,
    "score_grid": [
     [
      4.4,
      7.3,
-     6.1,
-     3.4,
+     6.0,
+     3.3,
      1.4
     ],
     [
-     6.4,
+     6.5,
      10.7,
-     8.9,
+     8.8,
      4.9,
      2.0
     ],
     [
-     4.7,
-     7.8,
+     4.8,
+     7.9,
      6.5,
      3.6,
      1.5
@@ -315,11 +315,11 @@
      2.3,
      3.8,
      3.2,
-     1.7,
+     1.8,
      0.7
     ],
     [
-     0.8,
+     0.9,
      1.4,
      1.2,
      0.6,
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 42.6,
-     "detail": "forme : avantage Newcastle United FC (30 pts) ; motivation et enjeu : avantage Ipswich Town FC (9 pts)",
-     "draw": 23.6,
-     "home_win": 33.8,
+     "away_win": 42.2,
+     "detail": "forme : avantage Newcastle United FC (30 pts) ; motivation et enjeu : avantage Ipswich Town FC (13 pts)",
+     "draw": 23.7,
+     "home_win": 34.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 41.5,
+     "away_win": 41.1,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 24.9,
-     "home_win": 33.6,
+     "draw": 25.0,
+     "home_win": 33.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 42.6,
-     "draw": 23.6,
-     "home_win": 33.8
+     "away_win": 42.2,
+     "draw": 23.7,
+     "home_win": 34.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 136,
+    "matches": 137,
     "with_xg": 130
    }
   },
@@ -546,7 +546,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.4 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
-       "value": 48,
+       "value": 47,
        "weight": 5
       },
       {
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 12 % de chances en cas de victoire, 4 % en cas de défaite, soit 8 points d'écart",
-       "value": 27,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 13 % de chances en cas de victoire, 4 % en cas de défaite, soit 9 points d'écart",
+       "value": 29,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 48
+     "value": 49
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1213,8 +1213,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 66 % de chances en cas de victoire, 52 % en cas de défaite, soit 14 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Maintien ; 67 % de chances en cas de victoire, 50 % en cas de défaite, soit 17 points d'écart",
+       "value": 60,
        "weight": 35
       },
       {
@@ -1261,7 +1261,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 65
+     "value": 67
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1496,5 +1496,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T22:06:14Z"
+ "updated_at": "2026-12-05T22:20:56Z"
 }

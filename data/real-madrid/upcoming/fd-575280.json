@@ -85,7 +85,7 @@
     }
    },
    "seen_at": "2026-12-05T22:06:12Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Real Madrid CF",
@@ -104,7 +104,7 @@
     "draw": 23.1,
     "home_win": 42.6
    },
-   "both_score": 66.7,
+   "both_score": 66.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -118,7 +118,7 @@
     "away": 1.54,
     "home": 1.89
    },
-   "home_clean_sheet": 21.4,
+   "home_clean_sheet": 21.3,
    "home_win": 45.2,
    "kind": "estimation",
    "levels": {
@@ -167,12 +167,12 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.6,
+   "over_2_5": 66.7,
    "score_grid": [
     [
      3.2,
      5.0,
-     3.9,
+     3.8,
      2.0,
      0.8
     ],
@@ -201,7 +201,7 @@
      1.7,
      2.6,
      2.0,
-     1.0,
+     1.1,
      0.4
     ]
    ],
@@ -887,7 +887,7 @@
       "Eduardo Camavinga",
       "José Mourinho",
       "Kylian Mbappé",
-      "Vinicius Junior"
+      "Vinícius Júnior"
      ],
      "resume": "Notes du Real Madrid contre la Real Sociedad : Arda Guler brille, l’équipe de Mourinho écrase les locaux après la pause.",
      "ton": "positif"
@@ -1342,8 +1342,8 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Athletic Club (Primera Division)",
+       "value": 99,
        "weight": 10
       },
       {
@@ -1669,5 +1669,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T22:06:14Z"
+ "updated_at": "2026-12-05T22:20:56Z"
 }
