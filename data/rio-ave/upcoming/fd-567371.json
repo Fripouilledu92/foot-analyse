@@ -7,17 +7,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
-    "availability": 92,
+    "availability": 96,
     "doubtful": 0,
-    "factor": 0.993,
-    "factor_defense": 1.01,
+    "factor": 1.02,
+    "factor_defense": 0.98,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -25,23 +25,30 @@
       "reason": "suspendu",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 7,
       "player": "Andre Gomes",
       "reason": "adducteurs",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.43,
+       "goals_against_season": 1.75,
+       "goals_for": 1.0,
+       "goals_for_season": 0.58,
+       "matches": 7,
+       "points_per_game": 1.14
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 7 match(s) : 1.0 but(s) marqué(s) par match contre 0.58 en moyenne, 1.43 encaissé(s) contre 1.75 ; déjà absent d'environ 7 des 12 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 1.0
@@ -50,17 +57,17 @@
    "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié)",
    "team": {
     "absent": 0,
-    "availability": 94,
+    "availability": 92,
     "doubtful": 3,
-    "factor": 0.994,
-    "factor_defense": 1.008,
+    "factor": 0.939,
+    "factor_defense": 0.98,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 11,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -68,38 +75,52 @@
       "reason": "dos",
       "seen": null,
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 11,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 8,
       "player": "Ze Carlos",
       "reason": "raison non précisée",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.75,
+       "goals_against_season": 2.0,
+       "goals_for": 0.62,
+       "goals_for_season": 0.75,
+       "matches": 8,
+       "points_per_game": 0.88
+      },
       "status": "incertain",
       "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "why": "sans lui sur 8 match(s) : 0.62 but(s) marqué(s) par match contre 0.75 en moyenne, 1.75 encaissé(s) contre 2.0 ; déjà absent d'environ 8 des 12 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 11,
+      "chance_share_pct": 3.3,
+      "chances_created": 2,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 1,
       "player": "Marius Vrousai",
       "reason": "raison non précisée",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 2.0,
+       "goals_for": 0.0,
+       "goals_for_season": 0.75,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 1 match(s) : 0.0 but(s) marqué(s) par match contre 0.75 en moyenne, 0.0 encaissé(s) contre 2.0 ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -261,7 +282,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 38,
+    "opponent": 39,
     "team": 34
    },
    "motivation": {
@@ -285,9 +306,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 8.0,
-    "draw": 0.2,
-    "home": -8.1
+    "away": 10.5,
+    "draw": 0.3,
+    "home": -10.7
    },
    "implied": {
     "away": 29.4,
@@ -296,9 +317,9 @@
    },
    "margin_pct": 7.9,
    "model": {
-    "away": 37.4,
-    "draw": 28.6,
-    "home": 34.0
+    "away": 39.9,
+    "draw": 28.7,
+    "home": 31.4
    },
    "odds": {
     "away": 3.15,
@@ -321,7 +342,7 @@
      "home": 2.05
     }
    },
-   "seen_at": "2026-12-05T14:44:36Z",
+   "seen_at": "2026-12-05T14:59:14Z",
    "stale": null
   },
   "match": {
@@ -333,57 +354,67 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 37.4,
+     "draw": 28.5,
+     "home_win": 34.1
+    },
+    "factor_away": 1.0,
+    "factor_home": 0.92,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 34.0,
-   "away_win": 37.4,
+   "away_clean_sheet": 36.2,
+   "away_win": 39.9,
    "base": {
     "away_win": 37.4,
     "draw": 28.5,
     "home_win": 34.1
    },
-   "both_score": 45.0,
-   "confidence": "moyen",
+   "both_score": 44.2,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -4,
-    "goal_shift_pct": -0.2,
+    "form_gap": -5,
+    "goal_shift_pct": -0.4,
     "level_note": null,
     "motivation_gap": 4
    },
-   "draw": 28.6,
+   "draw": 28.7,
    "expected_goals": {
-    "away": 1.14,
-    "home": 1.08
+    "away": 1.18,
+    "home": 1.02
    },
-   "home_clean_sheet": 31.8,
-   "home_win": 34.0,
+   "home_clean_sheet": 30.8,
+   "home_win": 31.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 13.4
+     "probability": 13.3
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 12.4
+     "probability": 13.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 11.7
+     "probability": 11.3
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 10.8
+     "probability": 11.1
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 7.6
+     "probability": 7.9
     }
    ],
    "matches_used": {
@@ -391,41 +422,41 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 38.4,
+   "over_2_5": 37.6,
    "score_grid": [
     [
-     10.8,
-     12.4,
-     7.1,
-     2.7,
-     0.8
+     11.1,
+     13.1,
+     7.7,
+     3.0,
+     0.9
     ],
     [
-     11.7,
-     13.4,
-     7.6,
-     2.9,
-     0.8
+     11.3,
+     13.3,
+     7.9,
+     3.1,
+     0.9
     ],
     [
-     6.3,
-     7.2,
-     4.1,
+     5.8,
+     6.8,
+     4.0,
      1.6,
      0.5
     ],
     [
+     2.0,
      2.3,
-     2.6,
-     1.5,
-     0.6,
+     1.4,
+     0.5,
      0.2
     ],
     [
+     0.5,
      0.6,
-     0.7,
-     0.4,
-     0.2,
+     0.3,
+     0.1,
      0.0
     ]
    ],
@@ -438,17 +469,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 37.2,
-     "detail": "forme : avantage Casa Pia AC (4 pts) ; motivation et enjeu : avantage Rio Ave FC (4 pts)",
-     "draw": 28.9,
-     "home_win": 33.9,
+     "away_win": 39.1,
+     "detail": "2 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 29.4,
+     "home_win": 31.5,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 39.5,
+     "detail": "forme : avantage Casa Pia AC (5 pts) ; motivation et enjeu : avantage Rio Ave FC (4 pts)",
+     "draw": 29.0,
+     "home_win": 31.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 37.4,
+     "away_win": 39.9,
      "detail": "Équilibré contre Équilibré : favori renforcé",
-     "draw": 28.6,
-     "home_win": 34.0,
+     "draw": 28.7,
+     "home_win": 31.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -461,9 +499,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 37.2,
-     "draw": 28.9,
-     "home_win": 33.9
+     "away_win": 39.5,
+     "draw": 29.0,
+     "home_win": 31.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -681,7 +719,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "value": 96,
        "weight": 7
       },
       {
@@ -704,7 +742,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 38
+     "value": 39
     },
     "motivation": {
      "components": [
@@ -1245,7 +1283,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "0 absent(s) et 3 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 94,
+       "value": 92,
        "weight": 7
       },
       {
@@ -1531,5 +1569,5 @@
  "opponent": "Casa Pia AC",
  "opponent_fd_id": 6618,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T14:44:40Z"
+ "updated_at": "2026-12-05T14:59:20Z"
 }
