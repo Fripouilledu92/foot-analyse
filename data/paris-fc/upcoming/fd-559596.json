@@ -173,7 +173,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 68,
+    "opponent": 63,
     "team": 57
    }
   },
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.0,
-    "draw": 0.6,
-    "home": -2.6
+    "away": 2.3,
+    "draw": 0.9,
+    "home": -3.2
    },
    "implied": {
     "away": 18.3,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 20.3,
-    "draw": 20.1,
-    "home": 59.6
+    "away": 20.6,
+    "draw": 20.4,
+    "home": 59.0
    },
    "odds": {
     "away": 4.7,
@@ -219,7 +219,7 @@
     }
    },
    "seen_at": "2026-12-05T21:35:51Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Paris FC",
@@ -231,36 +231,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 14.8,
-   "away_win": 20.3,
+   "away_clean_sheet": 15.0,
+   "away_win": 20.6,
    "base": {
     "away_win": 24.0,
     "draw": 21.4,
     "home_win": 54.6
    },
-   "both_score": 56.7,
+   "both_score": 56.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -24,
-    "goal_shift_pct": -6.2,
+    "goal_shift_pct": -5.5,
     "level_note": null,
-    "motivation_gap": -11
+    "motivation_gap": -6
    },
-   "draw": 20.1,
+   "draw": 20.4,
    "expected_goals": {
     "away": 1.1,
-    "home": 1.91
+    "home": 1.9
    },
-   "home_clean_sheet": 33.4,
-   "home_win": 59.6,
+   "home_clean_sheet": 33.2,
+   "home_win": 59.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.3
+     "probability": 10.4
     },
     {
      "away": 1,
@@ -288,18 +288,18 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.9,
+   "over_2_5": 57.7,
    "score_grid": [
     [
-     4.9,
-     5.4,
+     5.0,
+     5.5,
      3.0,
      1.1,
      0.3
     ],
     [
      9.4,
-     10.3,
+     10.4,
      5.7,
      2.1,
      0.6
@@ -307,21 +307,21 @@
     [
      9.0,
      9.9,
-     5.4,
+     5.5,
      2.0,
-     0.5
+     0.6
     ],
     [
-     5.8,
+     5.7,
      6.3,
      3.5,
      1.3,
-     0.3
+     0.4
     ],
     [
-     2.8,
+     2.7,
      3.0,
-     1.7,
+     1.6,
      0.6,
      0.2
     ]
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.4,
-     "detail": "forme : avantage Paris Saint-Germain FC (24 pts) ; motivation et enjeu : avantage Paris Saint-Germain FC (11 pts)",
-     "draw": 22.1,
-     "home_win": 56.4,
+     "away_win": 21.8,
+     "detail": "forme : avantage Paris Saint-Germain FC (24 pts) ; motivation et enjeu : avantage Paris Saint-Germain FC (6 pts)",
+     "draw": 22.3,
+     "home_win": 55.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.3,
+     "away_win": 20.6,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 20.1,
-     "home_win": 59.6,
+     "draw": 20.4,
+     "home_win": 59.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 21.4,
-     "draw": 22.1,
-     "home_win": 56.4
+     "away_win": 21.8,
+     "draw": 22.3,
+     "home_win": 55.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 110,
+    "matches": 111,
     "with_xg": 108
    }
   },
@@ -521,7 +521,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.6 but par match sur les 5 derniers, 2.23 sur la saison, moyenne des compétitions 1.5",
+       "raw": "2.6 but par match sur les 5 derniers, 2.23 sur la saison, moyenne des compétitions 1.49",
        "value": 91,
        "weight": 8
       },
@@ -529,7 +529,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.5",
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.49",
        "value": 91,
        "weight": 8
       },
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 94 % de chances en cas de victoire, 81 % en cas de défaite, soit 13 points d'écart",
-       "value": 48,
+       "raw": "objectif le plus en jeu : Titre ; 95 % de chances en cas de victoire, 85 % en cas de défaite, soit 10 points d'écart",
+       "value": 40,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 68
+     "value": 63
     },
     "rest_days": 7.9,
     "win_stats": {
@@ -756,32 +756,32 @@
       "longest_wins": 10
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 42.9,
-      "draw": 1,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 0.71,
-      "goals_for_per_game": 2.57,
-      "lost": 0,
-      "played": 7,
-      "points_per_game": 2.71,
-      "scored_2_plus_pct": 85.7,
-      "unbeaten_pct": 100.0,
-      "win_pct": 85.7,
-      "won": 6
-     },
-     "vs_top_half": {
       "clean_sheet_pct": 33.3,
       "draw": 1,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.17,
-      "goals_for_per_game": 1.83,
-      "lost": 1,
+      "goals_against_per_game": 0.83,
+      "goals_for_per_game": 2.67,
+      "lost": 0,
       "played": 6,
-      "points_per_game": 2.17,
-      "scored_2_plus_pct": 66.7,
-      "unbeaten_pct": 83.3,
-      "win_pct": 66.7,
-      "won": 4
+      "points_per_game": 2.67,
+      "scored_2_plus_pct": 83.3,
+      "unbeaten_pct": 100.0,
+      "win_pct": 83.3,
+      "won": 5
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 42.9,
+      "draw": 1,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 1.86,
+      "lost": 1,
+      "played": 7,
+      "points_per_game": 2.29,
+      "scored_2_plus_pct": 71.4,
+      "unbeaten_pct": 85.7,
+      "win_pct": 71.4,
+      "won": 5
      }
     }
    },
@@ -883,10 +883,10 @@
     "played": 13,
     "points": 32,
     "points_gap": {
-     "18e (premier relégable)": 30,
+     "18e (premier relégable)": 27,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 11,
-     "6e (Europe)": 12
+     "4e (dernière place en Ligue des champions)": 10,
+     "6e (Europe)": 11
     },
     "position": 1,
     "teams": 18,
@@ -1255,15 +1255,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.5",
-       "value": 62,
+       "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.49",
+       "value": 63,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.5",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.49",
        "value": 85,
        "weight": 8
       },
@@ -1335,7 +1335,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 66
+     "value": 67
     },
     "motivation": {
      "components": [
@@ -1343,8 +1343,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 84 % de chances en cas de victoire, 69 % en cas de défaite, soit 16 points d'écart",
-       "value": 52,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 84 % de chances en cas de victoire, 68 % en cas de défaite, soit 16 points d'écart",
+       "value": 53,
        "weight": 35
       },
       {
@@ -1492,9 +1492,9 @@
      "vs_bottom_half": {
       "clean_sheet_pct": 50.0,
       "draw": 1,
-      "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 0.83,
-      "goals_for_per_game": 1.83,
+      "failed_to_score_pct": 16.7,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 2.0,
       "lost": 1,
       "played": 6,
       "points_per_game": 2.17,
@@ -1506,9 +1506,9 @@
      "vs_top_half": {
       "clean_sheet_pct": 33.3,
       "draw": 1,
-      "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 1.0,
-      "goals_for_per_game": 1.67,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 0.83,
+      "goals_for_per_game": 1.5,
       "lost": 2,
       "played": 6,
       "points_per_game": 1.67,
@@ -1546,58 +1546,58 @@
      "assists": 5,
      "competition": "FL1",
      "goals": 9,
-     "played": 12,
+     "played": 13,
      "player": "Lassine Sinayoko"
     },
     {
      "assists": 2,
      "competition": "FL1",
      "goals": 3,
-     "played": 12,
+     "played": 13,
      "player": "Maxime López"
     },
     {
      "assists": 3,
      "competition": "FL1",
      "goals": 2,
-     "played": 12,
+     "played": 13,
      "player": "Pablo Pagis"
     },
     {
      "assists": 1,
      "competition": "FL1",
      "goals": 2,
-     "played": 10,
+     "played": 11,
      "player": "Luca Koleosho"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 1,
-     "played": 9,
+     "played": 10,
      "player": "Samir Chergui"
     },
     {
      "assists": null,
      "competition": "FL1",
      "goals": 1,
-     "played": 9,
+     "played": 10,
      "player": "Vincent Marchetti"
     }
    ],
    "standing": {
     "competition": "Ligue 1",
-    "draw": 2,
+    "draw": 3,
     "goal_difference": 10,
     "goals_against": 11,
     "goals_for": 21,
     "lost": 3,
     "matchday": 13,
-    "played": 12,
-    "points": 23,
+    "played": 13,
+    "points": 24,
     "points_gap": {
-     "18e (premier relégable)": 21,
-     "1er": -9,
+     "18e (premier relégable)": 19,
+     "1er": -8,
      "4e (dernière place en Ligue des champions)": 2,
      "6e (Europe)": 3
     },
@@ -1646,5 +1646,5 @@
  "opponent": "Paris Saint-Germain FC",
  "opponent_fd_id": 524,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T21:35:53Z"
+ "updated_at": "2026-12-05T21:50:19Z"
 }

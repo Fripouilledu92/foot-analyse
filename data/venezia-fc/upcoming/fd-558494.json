@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 32,
-    "team": 48
+    "opponent": 30,
+    "team": 50
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -3.2,
+    "away": -2.9,
     "draw": -1.2,
-    "home": 4.4
+    "home": 4.1
    },
    "implied": {
     "away": 34.4,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.3,
    "model": {
-    "away": 31.2,
+    "away": 31.5,
     "draw": 27.0,
-    "home": 41.8
+    "home": 41.5
    },
    "odds": {
     "away": 2.5,
@@ -219,7 +219,7 @@
     }
    },
    "seen_at": "2026-12-05T21:35:51Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Venezia FC",
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 26.6,
-   "away_win": 31.2,
+   "away_clean_sheet": 26.9,
+   "away_win": 31.5,
    "base": {
     "away_win": 29.9,
     "draw": 26.8,
@@ -243,17 +243,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -1,
-    "goal_shift_pct": 2.2,
+    "goal_shift_pct": 2.8,
     "level_note": null,
-    "motivation_gap": 16
+    "motivation_gap": 20
    },
    "draw": 27.0,
    "expected_goals": {
     "away": 1.11,
-    "home": 1.32
+    "home": 1.31
    },
-   "home_clean_sheet": 33.0,
-   "home_win": 41.8,
+   "home_clean_sheet": 32.8,
+   "home_win": 41.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -270,7 +270,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.7
+     "probability": 9.8
     },
     {
      "away": 0,
@@ -292,28 +292,28 @@
    "score_grid": [
     [
      8.8,
-     9.7,
-     5.4,
+     9.8,
+     5.5,
      2.0,
      0.6
     ],
     [
      11.6,
      12.9,
-     7.1,
-     2.6,
+     7.2,
+     2.7,
      0.7
     ],
     [
-     7.7,
+     7.6,
      8.5,
      4.7,
-     1.7,
+     1.8,
      0.5
     ],
     [
-     3.4,
-     3.8,
+     3.3,
+     3.7,
      2.1,
      0.8,
      0.2
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 31.2,
-     "detail": "forme : avantage Cagliari Calcio (1 pts) ; motivation et enjeu : avantage Venezia FC (16 pts)",
+     "away_win": 31.5,
+     "detail": "forme : avantage Cagliari Calcio (1 pts) ; motivation et enjeu : avantage Venezia FC (20 pts)",
      "draw": 27.3,
-     "home_win": 41.5,
+     "home_win": 41.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 31.2,
+     "away_win": 31.5,
      "detail": "Équilibré contre Contrôle : favori renforcé",
      "draw": 27.0,
-     "home_win": 41.8,
+     "home_win": 41.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 31.2,
+     "away_win": 31.5,
      "draw": 27.3,
-     "home_win": 41.5
+     "home_win": 41.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 133,
+    "matches": 134,
     "with_xg": 130
    }
   },
@@ -521,7 +521,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 0.77 sur la saison, moyenne des compétitions 1.55",
+       "raw": "0.8 but par match sur les 5 derniers, 0.77 sur la saison, moyenne des compétitions 1.54",
        "value": 25,
        "weight": 8
       },
@@ -529,8 +529,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.8 but encaissé par match sur les 5 derniers, 1.38 sur la saison, moyenne 1.55",
-       "value": 49,
+       "raw": "1.8 but encaissé par match sur les 5 derniers, 1.38 sur la saison, moyenne 1.54",
+       "value": 48,
        "weight": 8
       },
       {
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 95 % en cas de défaite, soit 4 points d'écart",
-       "value": 22,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 96 % en cas de défaite, soit 3 points d'écart",
+       "value": 18,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 32
+     "value": 30
     },
     "rest_days": 4.8,
     "win_stats": {
@@ -1024,15 +1024,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.4 but par match sur les 5 derniers, 0.62 sur la saison, moyenne des compétitions 1.55",
-       "value": 16,
+       "raw": "0.4 but par match sur les 5 derniers, 0.62 sur la saison, moyenne des compétitions 1.54",
+       "value": 17,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.55",
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.54",
        "value": 43,
        "weight": 8
       },
@@ -1112,8 +1112,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 26 % de chances en cas de victoire, 15 % en cas de défaite, soit 11 points d'écart",
-       "value": 43,
+       "raw": "objectif le plus en jeu : Maintien ; 25 % de chances en cas de victoire, 13 % en cas de défaite, soit 12 points d'écart",
+       "value": 45,
        "weight": 35
       },
       {
@@ -1160,7 +1160,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 56
+     "value": 57
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -1353,5 +1353,5 @@
  "opponent": "Cagliari Calcio",
  "opponent_fd_id": 104,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T21:35:53Z"
+ "updated_at": "2026-12-05T21:50:19Z"
 }

@@ -742,15 +742,15 @@
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.5",
-     "value": 62,
+     "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.49",
+     "value": 63,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.5",
+     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.49",
      "value": 85,
      "weight": 8
     },
@@ -822,7 +822,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 66
+   "value": 67
   },
   "internal_issues": [],
   "minor_announcements": 12,
@@ -833,8 +833,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 84 % de chances en cas de victoire, 69 % en cas de défaite, soit 16 points d'écart",
-     "value": 52,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 84 % de chances en cas de victoire, 68 % en cas de défaite, soit 16 points d'écart",
+     "value": 53,
      "weight": 35
     },
     {
@@ -915,42 +915,42 @@
     "assists": 5,
     "competition": "FL1",
     "goals": 9,
-    "played": 12,
+    "played": 13,
     "player": "Lassine Sinayoko"
    },
    {
     "assists": 2,
     "competition": "FL1",
     "goals": 3,
-    "played": 12,
+    "played": 13,
     "player": "Maxime López"
    },
    {
     "assists": 3,
     "competition": "FL1",
     "goals": 2,
-    "played": 12,
+    "played": 13,
     "player": "Pablo Pagis"
    },
    {
     "assists": 1,
     "competition": "FL1",
     "goals": 2,
-    "played": 10,
+    "played": 11,
     "player": "Luca Koleosho"
    },
    {
     "assists": null,
     "competition": "FL1",
     "goals": 1,
-    "played": 9,
+    "played": 10,
     "player": "Samir Chergui"
    },
    {
     "assists": null,
     "competition": "FL1",
     "goals": 1,
-    "played": 9,
+    "played": 10,
     "player": "Vincent Marchetti"
    }
   ],
@@ -961,17 +961,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 5.8
+      "probability": 5.0
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 75.0
+      "probability": 74.2
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 89.4
+      "probability": 89.2
      },
      {
       "key": "safe",
@@ -1002,17 +1002,17 @@
   "standings": {
    "FL1": {
     "competition": "Ligue 1",
-    "draw": 2,
+    "draw": 3,
     "goal_difference": 10,
     "goals_against": 11,
     "goals_for": 21,
     "lost": 3,
     "matchday": 13,
-    "played": 12,
-    "points": 23,
+    "played": 13,
+    "points": 24,
     "points_gap": {
-     "18e (premier relégable)": 21,
-     "1er": -9,
+     "18e (premier relégable)": 19,
+     "1er": -8,
      "4e (dernière place en Ligue des champions)": 2,
      "6e (Europe)": 3
     },
@@ -1127,9 +1127,9 @@
    "vs_bottom_half": {
     "clean_sheet_pct": 50.0,
     "draw": 1,
-    "failed_to_score_pct": 33.3,
-    "goals_against_per_game": 0.83,
-    "goals_for_per_game": 1.83,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 2.0,
     "lost": 1,
     "played": 6,
     "points_per_game": 2.17,
@@ -1141,9 +1141,9 @@
    "vs_top_half": {
     "clean_sheet_pct": 33.3,
     "draw": 1,
-    "failed_to_score_pct": 33.3,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 1.67,
+    "failed_to_score_pct": 50.0,
+    "goals_against_per_game": 0.83,
+    "goals_for_per_game": 1.5,
     "lost": 2,
     "played": 6,
     "points_per_game": 1.67,
@@ -1169,5 +1169,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Paris FC",
- "updated_at": "2026-12-05T21:19:33Z"
+ "updated_at": "2026-12-05T21:50:19Z"
 }

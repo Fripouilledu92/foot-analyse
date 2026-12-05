@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 71,
-    "team": 64
+    "opponent": 72,
+    "team": 77
    }
   },
   "head_to_head": [],
@@ -190,55 +190,55 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.2,
-   "away_win": 28.7,
+   "away_clean_sheet": 18.8,
+   "away_win": 29.9,
    "base": {
     "away_win": 27.7,
     "draw": 21.9,
     "home_win": 50.4
    },
-   "both_score": 59.2,
+   "both_score": 59.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 13,
-    "goal_shift_pct": 1.6,
+    "goal_shift_pct": 3.4,
     "level_note": null,
-    "motivation_gap": -7
+    "motivation_gap": 5
    },
-   "draw": 22.1,
+   "draw": 22.3,
    "expected_goals": {
-    "away": 1.29,
-    "home": 1.7
+    "away": 1.31,
+    "home": 1.67
    },
-   "home_clean_sheet": 27.6,
-   "home_win": 49.2,
+   "home_clean_sheet": 26.9,
+   "home_win": 47.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.0
+     "probability": 11.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.6
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 7.3
+     "probability": 8.5
     },
     {
      "away": 2,
      "home": 1,
+     "probability": 7.3
+    },
+    {
+     "away": 0,
+     "home": 2,
      "probability": 7.1
     }
    ],
@@ -247,40 +247,40 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 57.5,
+   "over_2_5": 57.3,
    "score_grid": [
     [
-     5.0,
-     6.5,
-     4.2,
-     1.8,
+     5.1,
+     6.6,
+     4.4,
+     1.9,
      0.6
     ],
     [
-     8.6,
-     11.0,
-     7.1,
-     3.0,
+     8.5,
+     11.1,
+     7.3,
+     3.2,
      1.0
     ],
     [
-     7.3,
-     9.4,
-     6.0,
-     2.6,
-     0.8
+     7.1,
+     9.3,
+     6.1,
+     2.7,
+     0.9
     ],
     [
-     4.1,
-     5.3,
+     3.9,
+     5.2,
      3.4,
      1.5,
      0.5
     ],
     [
-     1.8,
-     2.3,
-     1.5,
+     1.6,
+     2.2,
+     1.4,
      0.6,
      0.2
     ]
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 29.0,
-     "detail": "forme : avantage Parma Calcio 1913 (13 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (7 pts)",
-     "draw": 23.8,
-     "home_win": 47.2,
+     "away_win": 30.1,
+     "detail": "forme : avantage Parma Calcio 1913 (13 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (5 pts)",
+     "draw": 23.9,
+     "home_win": 45.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.7,
+     "away_win": 29.9,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 22.1,
-     "home_win": 49.2,
+     "draw": 22.3,
+     "home_win": 47.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 29.0,
-     "draw": 23.8,
-     "home_win": 47.2
+     "away_win": 30.1,
+     "draw": 23.9,
+     "home_win": 45.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 133,
+    "matches": 134,
     "with_xg": 130
    }
   },
@@ -480,7 +480,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 1.23 sur la saison, moyenne des compétitions 1.55",
+       "raw": "0.8 but par match sur les 5 derniers, 1.23 sur la saison, moyenne des compétitions 1.54",
        "value": 33,
        "weight": 8
       },
@@ -488,7 +488,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.38 sur la saison, moyenne 1.55",
+       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.38 sur la saison, moyenne 1.54",
        "value": 13,
        "weight": 8
       },
@@ -568,8 +568,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 74 % de chances en cas de victoire, 53 % en cas de défaite, soit 21 points d'écart",
-       "value": 72,
+       "raw": "objectif le plus en jeu : Maintien ; 68 % de chances en cas de victoire, 47 % en cas de défaite, soit 21 points d'écart",
+       "value": 74,
        "weight": 35
       },
       {
@@ -616,7 +616,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 71
+     "value": 72
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1043,7 +1043,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match sur les 5 derniers, 0.77 sur la saison, moyenne des compétitions 1.55",
+       "raw": "1.0 but par match sur les 5 derniers, 0.77 sur la saison, moyenne des compétitions 1.54",
        "value": 29,
        "weight": 8
       },
@@ -1051,8 +1051,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.55",
-       "value": 37,
+       "raw": "2.0 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.54",
+       "value": 36,
        "weight": 8
       },
       {
@@ -1131,8 +1131,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 52 % de chances en cas de victoire, 32 % en cas de défaite, soit 20 points d'écart",
-       "value": 70,
+       "raw": "objectif le plus en jeu : Maintien ; 51 % de chances en cas de victoire, 25 % en cas de défaite, soit 27 points d'écart",
+       "value": 90,
        "weight": 35
       },
       {
@@ -1179,7 +1179,7 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 68
+     "value": 77
     },
     "rest_days": 5.9,
     "win_stats": {
@@ -1372,5 +1372,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T21:19:33Z"
+ "updated_at": "2026-12-05T21:50:19Z"
 }
