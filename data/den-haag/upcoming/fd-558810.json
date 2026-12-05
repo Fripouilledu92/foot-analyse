@@ -277,8 +277,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 59,
-    "team": 73
+    "opponent": 58,
+    "team": 68
    }
   },
   "head_to_head": [],
@@ -286,9 +286,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 3.7,
+    "away": 4.1,
     "draw": -1.7,
-    "home": -2.0
+    "home": -2.4
    },
    "implied": {
     "away": 33.7,
@@ -297,9 +297,9 @@
    },
    "margin_pct": 7.8,
    "model": {
-    "away": 37.4,
+    "away": 37.8,
     "draw": 24.6,
-    "home": 38.0
+    "home": 37.6
    },
    "odds": {
     "away": 2.75,
@@ -315,7 +315,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-05T21:50:18Z",
+   "seen_at": "2026-12-05T22:06:12Z",
    "stale": null
   },
   "match": {
@@ -338,8 +338,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 21.0,
-   "away_win": 37.4,
+   "away_clean_sheet": 21.2,
+   "away_win": 37.8,
    "base": {
     "away_win": 36.9,
     "draw": 24.4,
@@ -350,17 +350,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -11,
-    "goal_shift_pct": -0.1,
+    "goal_shift_pct": -0.7,
     "level_note": null,
-    "motivation_gap": 14
+    "motivation_gap": 10
    },
    "draw": 24.6,
    "expected_goals": {
-    "away": 1.55,
-    "home": 1.56
+    "away": 1.56,
+    "home": 1.55
    },
-   "home_clean_sheet": 21.3,
-   "home_win": 38.0,
+   "home_clean_sheet": 21.1,
+   "home_win": 37.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -370,23 +370,23 @@
      "probability": 10.8
     },
     {
-     "away": 1,
-     "home": 2,
-     "probability": 8.4
-    },
-    {
      "away": 2,
      "home": 1,
      "probability": 8.4
     },
     {
-     "away": 0,
-     "home": 1,
-     "probability": 7.0
+     "away": 1,
+     "home": 2,
+     "probability": 8.4
     },
     {
      "away": 1,
      "home": 0,
+     "probability": 7.0
+    },
+    {
+     "away": 0,
+     "home": 1,
      "probability": 6.9
     }
    ],
@@ -399,16 +399,16 @@
    "score_grid": [
     [
      4.5,
-     6.9,
+     7.0,
      5.4,
      2.8,
      1.1
     ],
     [
-     7.0,
+     6.9,
      10.8,
      8.4,
-     4.3,
+     4.4,
      1.7
     ],
     [
@@ -420,7 +420,7 @@
     ],
     [
      2.8,
-     4.4,
+     4.3,
      3.4,
      1.7,
      0.7
@@ -449,17 +449,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 37.8,
-     "detail": "forme : avantage SBV Excelsior (11 pts) ; motivation et enjeu : avantage ADO Den Haag (14 pts)",
+     "away_win": 38.2,
+     "detail": "forme : avantage SBV Excelsior (11 pts) ; motivation et enjeu : avantage ADO Den Haag (10 pts)",
      "draw": 23.8,
-     "home_win": 38.3,
+     "home_win": 37.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 37.4,
+     "away_win": 37.8,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 24.6,
-     "home_win": 38.0,
+     "home_win": 37.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -472,9 +472,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 37.8,
+     "away_win": 38.2,
      "draw": 23.8,
-     "home_win": 38.3
+     "home_win": 37.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -486,7 +486,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 130,
+    "matches": 131,
     "with_xg": 126
    }
   },
@@ -635,7 +635,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 1.43 sur la saison, moyenne des compétitions 1.89",
+       "raw": "0.8 but par match sur les 5 derniers, 1.43 sur la saison, moyenne des compétitions 1.87",
        "value": 30,
        "weight": 8
       },
@@ -643,7 +643,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.21 sur la saison, moyenne 1.89",
+       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.21 sur la saison, moyenne 1.87",
        "value": 36,
        "weight": 8
       },
@@ -723,8 +723,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 85 % en cas de défaite, soit 10 points d'écart",
-       "value": 41,
+       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 86 % en cas de défaite, soit 10 points d'écart",
+       "value": 40,
        "weight": 35
       },
       {
@@ -771,7 +771,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 59
+     "value": 58
     },
     "rest_days": 8.0,
     "win_stats": {
@@ -1235,7 +1235,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.89",
+       "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.87",
        "value": 39,
        "weight": 8
       },
@@ -1243,8 +1243,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.4 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.89",
-       "value": 38,
+       "raw": "2.4 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.87",
+       "value": 37,
        "weight": 8
       },
       {
@@ -1323,8 +1323,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 58 % de chances en cas de victoire, 35 % en cas de défaite, soit 23 points d'écart",
-       "value": 78,
+       "raw": "objectif le plus en jeu : Maintien ; 57 % de chances en cas de victoire, 37 % en cas de défaite, soit 20 points d'écart",
+       "value": 70,
        "weight": 35
       },
       {
@@ -1371,7 +1371,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 77
+     "value": 73
     },
     "rest_days": 7.2,
     "win_stats": {
@@ -1578,5 +1578,5 @@
  "opponent": "SBV Excelsior",
  "opponent_fd_id": 670,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T21:50:19Z"
+ "updated_at": "2026-12-05T22:06:14Z"
 }
