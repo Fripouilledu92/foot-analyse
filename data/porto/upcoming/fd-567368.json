@@ -2,21 +2,37 @@
  "competition": "Primeira Liga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-04T21:36:32Z",
+   "fetched_at": "2026-12-05T11:10:50Z",
    "link": "https://www.sportsmole.co.uk/football/porto/preview/santa-clara-vs-porto-prediction-team-news-lineups_610465.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
+    "availability": 98,
+    "doubtful": 1,
+    "factor": 0.998,
+    "factor_defense": 1.002,
     "goal_share_missing_pct": 0.0,
-    "list": [],
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "MT",
+      "reason": "blessure",
+      "seen": null,
+      "status": "incertain",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     }
+    ],
     "raw_factor": 1.0
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié)",
    "team": {
     "absent": 1,
     "availability": 94,
@@ -34,7 +50,7 @@
       "key": false,
       "missed": 0,
       "player": "Vasco Sousa",
-      "reason": "raison non précisée",
+      "reason": "en phase de récupération",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -49,7 +65,7 @@
       "key": false,
       "missed": 0,
       "player": "Chris Smalling",
-      "reason": "raison non précisée",
+      "reason": "ligament collatéral médial",
       "seen": null,
       "status": "incertain",
       "weight": "faible",
@@ -275,7 +291,7 @@
      "home": 6.25
     }
    },
-   "seen_at": "2026-12-05T11:01:37Z",
+   "seen_at": "2026-12-05T11:12:29Z",
    "stale": null
   },
   "match": {
@@ -293,12 +309,12 @@
      "draw": 26.7,
      "home_win": 22.0
     },
-    "factor_away": 0.994,
-    "factor_home": 1.008,
+    "factor_away": 0.996,
+    "factor_home": 1.006,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 43.9,
+   "away_clean_sheet": 44.0,
    "away_win": 53.0,
    "base": {
     "away_win": 51.3,
@@ -402,10 +418,10 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 51.1,
+     "away_win": 51.2,
      "detail": "1 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
      "draw": 26.7,
-     "home_win": 22.2,
+     "home_win": 22.1,
      "label": "Absents et composition"
     },
     {
@@ -651,8 +667,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 100,
+       "raw": "0 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 98,
        "weight": 7
       },
       {
@@ -947,7 +963,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-04T21:36:32Z",
+   "fetched_at": "2026-12-05T11:10:50Z",
    "link": "https://www.sportsmole.co.uk/football/porto/preview/santa-clara-vs-porto-prediction-team-news-lineups_610465.html",
    "opponent": {
     "name": "Santa Clara",
@@ -1663,5 +1679,5 @@
  "opponent": "CD Santa Clara",
  "opponent_fd_id": 5530,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T11:01:52Z"
+ "updated_at": "2026-12-05T11:12:31Z"
 }
