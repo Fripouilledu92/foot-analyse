@@ -7,17 +7,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
-    "availability": 92,
+    "availability": 95,
     "doubtful": 0,
-    "factor": 0.993,
-    "factor_defense": 1.01,
+    "factor": 1.009,
+    "factor_defense": 1.017,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -25,23 +25,30 @@
       "reason": "ischio-jambiers",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.8,
+      "chances_created": 1,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 8,
       "player": "Paolo Gozzi",
       "reason": "cuisse",
-      "seen": null,
+      "seen": {
+       "goals_against": 2.12,
+       "goals_against_season": 1.83,
+       "goals_for": 1.0,
+       "goals_for_season": 0.92,
+       "matches": 8,
+       "points_per_game": 0.88
+      },
       "status": "absent",
       "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "why": "sans lui sur 8 match(s) : 1.0 but(s) marqué(s) par match contre 0.92 en moyenne, 2.12 encaissé(s) contre 1.83 ; déjà absent d'environ 8 des 12 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
      }
     ],
     "raw_factor": 1.0
@@ -50,86 +57,121 @@
    "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable)",
    "team": {
     "absent": 3,
-    "availability": 84,
+    "availability": 64,
     "doubtful": 2,
-    "factor": 0.985,
-    "factor_defense": 1.02,
+    "factor": 0.898,
+    "factor_defense": 1.07,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 5.9,
+      "chances_created": 7,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 5,
       "player": "Pavel Sulc",
       "reason": "dos",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.4,
+       "goals_against_season": 1.12,
+       "goals_for": 0.8,
+       "goals_for_season": 1.35,
+       "matches": 5,
+       "points_per_game": 1.2
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 5 match(s) : 0.8 but(s) marqué(s) par match contre 1.35 en moyenne, 1.4 encaissé(s) contre 1.12 ; a déjà manqué environ 5 des 17 matchs joués"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 4.2,
+      "chances_created": 5,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 5,
       "player": "Tyler Morton",
       "reason": "dos",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.2,
+       "goals_against_season": 1.12,
+       "goals_for": 1.2,
+       "goals_for_season": 1.35,
+       "matches": 5,
+       "points_per_game": 1.8
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 5 match(s) : 1.2 but(s) marqué(s) par match contre 1.35 en moyenne, 1.2 encaissé(s) contre 1.12 ; a déjà manqué environ 5 des 17 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 11,
       "player": "Mohamed Ouedraogo",
       "reason": "dos",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.09,
+       "goals_against_season": 1.12,
+       "goals_for": 1.36,
+       "goals_for_season": 1.35,
+       "matches": 11,
+       "points_per_game": 1.55
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 11 match(s) : 1.36 but(s) marqué(s) par match contre 1.35 en moyenne, 1.09 encaissé(s) contre 1.12 ; déjà absent d'environ 11 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 2.5,
+      "chances_created": 3,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 6,
       "player": "Julien Duranville",
       "reason": "pied",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.17,
+       "goals_against_season": 1.12,
+       "goals_for": 1.67,
+       "goals_for_season": 1.35,
+       "matches": 6,
+       "points_per_game": 1.33
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 6 match(s) : 1.67 but(s) marqué(s) par match contre 1.35 en moyenne, 1.17 encaissé(s) contre 1.12 ; a déjà manqué environ 6 des 17 matchs joués"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 12,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 10,
       "player": "Clinton Mata",
       "reason": "pied",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.1,
+       "goals_against_season": 1.12,
+       "goals_for": 1.3,
+       "goals_for_season": 1.35,
+       "matches": 10,
+       "points_per_game": 1.4
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 10 match(s) : 1.3 but(s) marqué(s) par match contre 1.35 en moyenne, 1.1 encaissé(s) contre 1.12 ; déjà absent d'environ 10 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 1.0
@@ -137,22 +179,38 @@
   },
   "breaking": [
    {
-    "confirmed": false,
-    "detail": "Carlos Vicens n'est pas rassurant au sujet de Loïs Openda.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "blessure-lois-openda",
-    "kind": "presse",
+    "confirmed": true,
+    "detail": "Tyler Morton (0 buts, 0 passes décisives) est annoncé absent : dos.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
     "level": "fort",
     "sources": [
      {
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JKYXVOUFMta1RncVg4WlhmeGNkd2h3dE05ZVN2bUpCMUtKejViLXNLZG9COFhYUm1lcTZNOFhJREppeEZ5SzNGODY2dTNIZVh3NXl0UU1SZUlDUjhhM1VKMWw0Ry1VckYzSUVPeDlGUm1tS25jampZckROX2JCUmVIa21sN0ZMMFlzc2VOdzNqcWZvbGVZaQ?oc=5",
-      "media": "Foot en France",
-      "reliability": "non classé"
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
      }
     ],
     "team": "Olympique Lyonnais",
-    "time": "2026-12-04T15:20:00Z",
-    "title": "Blessure, forfait ou retour"
+    "time": "2026-12-05T13:21:29Z",
+    "title": "Tyler Morton forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Pavel Sulc (0 buts, 0 passes décisives) est annoncé absent : dos.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Olympique Lyonnais",
+    "time": "2026-12-05T13:21:29Z",
+    "title": "Pavel Sulc forfait"
    }
   ],
   "common_opponents": {
@@ -310,8 +368,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 50,
-    "team": 49
+    "opponent": 51,
+    "team": 48
    },
    "motivation": {
     "confidence": "faible",
@@ -334,9 +392,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -5.2,
-    "draw": -1.3,
-    "home": 6.5
+    "away": -10.0,
+    "draw": -0.2,
+    "home": 10.2
    },
    "implied": {
     "away": 48.2,
@@ -345,9 +403,9 @@
    },
    "margin_pct": 7.0,
    "model": {
-    "away": 43.0,
-    "draw": 25.0,
-    "home": 32.0
+    "away": 38.2,
+    "draw": 26.1,
+    "home": 35.7
    },
    "odds": {
     "away": 1.94,
@@ -370,7 +428,7 @@
      "home": 3.4
     }
    },
-   "seen_at": "2026-12-05T14:33:38Z",
+   "seen_at": "2026-12-05T14:44:36Z",
    "stale": null
   },
   "match": {
@@ -388,41 +446,41 @@
      "draw": 24.6,
      "home_win": 29.7
     },
-    "factor_away": 0.995,
-    "factor_home": 1.013,
+    "factor_away": 0.913,
+    "factor_home": 1.08,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 32.6,
-   "away_win": 43.0,
+   "away_clean_sheet": 31.9,
+   "away_win": 38.2,
    "base": {
     "away_win": 45.7,
     "draw": 24.6,
     "home_win": 29.7
    },
-   "both_score": 49.1,
+   "both_score": 47.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -1,
-    "goal_shift_pct": -3.0,
+    "form_gap": -3,
+    "goal_shift_pct": -3.4,
     "level_note": null,
     "motivation_gap": -19
    },
-   "draw": 25.0,
+   "draw": 26.1,
    "expected_goals": {
-    "away": 1.3,
-    "home": 1.12
+    "away": 1.18,
+    "home": 1.14
    },
-   "home_clean_sheet": 27.1,
-   "home_win": 32.0,
+   "home_clean_sheet": 30.6,
+   "home_win": 35.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.9
+     "probability": 13.2
     },
     {
      "away": 1,
@@ -432,17 +490,17 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 9.9
+     "probability": 11.1
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 8.8
+     "probability": 9.7
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.4
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -450,38 +508,38 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.7,
+   "over_2_5": 41.2,
    "score_grid": [
     [
-     8.8,
+     9.7,
      11.5,
-     7.5,
-     3.3,
-     1.1
-    ],
-    [
-     9.9,
-     12.9,
-     8.4,
-     3.7,
-     1.2
-    ],
-    [
-     5.6,
-     7.2,
-     4.7,
-     2.1,
-     0.7
-    ],
-    [
-     2.1,
+     6.8,
      2.7,
-     1.8,
-     0.8,
-     0.3
+     0.8
     ],
     [
-     0.6,
+     11.1,
+     13.2,
+     7.8,
+     3.1,
+     0.9
+    ],
+    [
+     6.4,
+     7.6,
+     4.5,
+     1.8,
+     0.5
+    ],
+    [
+     2.4,
+     2.9,
+     1.7,
+     0.7,
+     0.2
+    ],
+    [
+     0.7,
      0.8,
      0.5,
      0.2,
@@ -497,24 +555,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 42.5,
+     "away_win": 37.8,
      "detail": "5 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 26.9,
-     "home_win": 30.6,
+     "draw": 27.4,
+     "home_win": 34.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 40.8,
-     "detail": "forme : avantage ES Troyes AC (1 pts) ; motivation et enjeu : avantage ES Troyes AC (19 pts)",
-     "draw": 27.3,
-     "home_win": 31.9,
+     "away_win": 36.9,
+     "detail": "forme : avantage ES Troyes AC (3 pts) ; motivation et enjeu : avantage ES Troyes AC (19 pts)",
+     "draw": 28.2,
+     "home_win": 34.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 43.0,
+     "away_win": 38.2,
      "detail": "Contrôle contre Contrôle : favori renforcé",
-     "draw": 25.0,
-     "home_win": 32.0,
+     "draw": 26.1,
+     "home_win": 35.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -527,9 +585,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 40.8,
-     "draw": 27.3,
-     "home_win": 31.9
+     "away_win": 36.9,
+     "draw": 28.2,
+     "home_win": 34.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -747,7 +805,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "value": 95,
        "weight": 7
       },
       {
@@ -770,7 +828,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 50
+     "value": 51
     },
     "motivation": {
      "components": [
@@ -1144,7 +1202,7 @@
      "date": "2026-12-04",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 6,
      "personnes": [
       "Carlos Vicens"
      ],
@@ -1184,10 +1242,11 @@
      "date": "2026-12-04",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "fort",
-     "nb_sources": 1,
+     "nb_sources": 5,
      "personnes": [
       "Carlos Vicens",
-      "Loïs Openda"
+      "Loïs Openda",
+      "Mads Bidstrup"
      ],
      "resume": "Carlos Vicens n'est pas rassurant au sujet de Loïs Openda.",
      "ton": "negatif"
@@ -1391,7 +1450,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "3 absent(s) et 2 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 84,
+       "value": 64,
        "weight": 7
       },
       {
@@ -1414,7 +1473,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 49
+     "value": 48
     },
     "motivation": {
      "components": [
@@ -1719,5 +1778,5 @@
  "opponent": "ES Troyes AC",
  "opponent_fd_id": 531,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T14:33:47Z"
+ "updated_at": "2026-12-05T14:44:40Z"
 }
