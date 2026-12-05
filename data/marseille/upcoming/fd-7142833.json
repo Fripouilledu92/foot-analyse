@@ -640,6 +640,67 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "auxerre-om-resultat",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 9,
+     "personnes": [
+      "Gouiri",
+      "Paixão"
+     ],
+     "resume": "L'OM s'impose 2-0 face à Auxerre et monte sur le podium.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "interet-bayern-amine-gouiri",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Amine Gouiri",
+      "Chris Waddle",
+      "De Zerbi"
+     ],
+     "resume": "Amine Gouiri juge son début de saison avec l'OM.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "nice-om-resultat",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Morgan Sanson",
+      "Sofiane Diop"
+     ],
+     "resume": "En l'absence de Sofiane Diop, Morgan Sanson postule pour débuter avec Nice contre l'OM.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "quatre-joueurs-marche-transferts-hiver",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Amine Gouiri",
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio souhaite le statu quo au mercato pour l'OM et pense qu'Amine Gouiri restera jusqu'à la fin de la saison.",
+     "ton": "positif"
+    },
+    {
      "categorie": "discipline",
      "cle": "sanctions-uefa-violences-levski",
      "confirme": true,
@@ -720,20 +781,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "blessure",
-     "cle": "retour-kondogbia-nice",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [
-      "Kondogbia"
-     ],
-     "resume": "Kondogbia pourrait être de retour pour Marseille contre Nice.",
-     "ton": "positif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "ajorque-renvoye-a-marseille",
      "confirme": false,
@@ -748,18 +795,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "resultat_match",
-     "cle": "nice-om-resultat",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Résumé de la victoire de Marseille contre Nice sur le score de trois buts à zéro, avec les buts et moments clés.",
-     "ton": "positif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "fin-ere-mccourt-om",
      "confirme": false,
@@ -771,18 +806,6 @@
       "McCourt"
      ],
      "resume": "L'OM perd tout et l'ère McCourt touche à sa fin.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "quatre-joueurs-marche-transferts-hiver",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "OM, quatre joueurs poussés dehors !",
      "ton": "negatif"
     },
     {
@@ -810,21 +833,6 @@
      "personnes": [],
      "resume": "Le parquet bulgare ouvre une enquête pour tentatives d'homicide volontaire suite aux incidents lors du match Marseille-Levski Sofia.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "auxerre-om-resultat",
-     "confirme": false,
-     "date": "2026-11-30",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 8,
-     "personnes": [
-      "Gouiri",
-      "Paixão"
-     ],
-     "resume": "L'OM s'impose 2-0 face à Auxerre et monte sur le podium.",
-     "ton": "positif"
     },
     {
      "categorie": "autre",
@@ -1110,8 +1118,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "3 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 83,
        "weight": 25
       },
       {
@@ -1140,9 +1148,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 88
+     "value": 87
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1401,5 +1409,5 @@
  "opponent": "Celta Vigo",
  "opponent_fd_id": 558,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T12:52:17Z"
+ "updated_at": "2026-12-05T13:07:33Z"
 }

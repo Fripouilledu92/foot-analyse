@@ -2,15 +2,15 @@
  "competition": "Primeira Liga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-05T11:00:03Z",
+   "fetched_at": "2026-12-05T13:06:32Z",
    "link": "https://www.sportsmole.co.uk/football/benfica/preview/nacional-vs-benfica-prediction-team-news-lineups_610463.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 1,
-    "availability": 97,
-    "doubtful": 0,
-    "factor": 0.99,
-    "factor_defense": 1.002,
+    "absent": 2,
+    "availability": 89,
+    "doubtful": 2,
+    "factor": 0.983,
+    "factor_defense": 1.012,
     "goal_share_missing_pct": 7.7,
     "list": [
      {
@@ -22,17 +22,62 @@
       "key": false,
       "missed": 7,
       "player": "Leo Santos",
-      "reason": "dos",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
       "why": "déjà absent d'environ 7 des 12 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Filipe Soares",
+      "reason": "blessure",
+      "seen": null,
+      "status": "absent",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Igor Liziero",
+      "reason": "reprise",
+      "seen": null,
+      "status": "incertain",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Ulisses",
+      "reason": "blessure",
+      "seen": null,
+      "status": "incertain",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
     "raw_factor": 0.962
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié)",
    "team": {
     "absent": 1,
     "availability": 94,
@@ -50,7 +95,7 @@
       "key": false,
       "missed": 0,
       "player": "Leandro Barreiro",
-      "reason": "raison non précisée",
+      "reason": "muscle",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -231,7 +276,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 59,
+    "opponent": 58,
     "team": 84
    },
    "motivation": {
@@ -255,9 +300,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -1.7,
-    "draw": 0.2,
-    "home": 1.5
+    "away": -1.4,
+    "draw": 0.1,
+    "home": 1.3
    },
    "implied": {
     "away": 81.5,
@@ -266,9 +311,9 @@
    },
    "margin_pct": 7.6,
    "model": {
-    "away": 79.8,
-    "draw": 12.1,
-    "home": 8.1
+    "away": 80.1,
+    "draw": 12.0,
+    "home": 7.9
    },
    "odds": {
     "away": 1.14,
@@ -291,7 +336,7 @@
      "home": 10.5
     }
    },
-   "seen_at": "2026-12-05T12:52:13Z",
+   "seen_at": "2026-12-05T13:07:30Z",
    "stale": null
   },
   "match": {
@@ -303,42 +348,52 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 77.5,
+     "draw": 13.1,
+     "home_win": 9.4
+    },
+    "factor_away": 1.006,
+    "factor_home": 0.991,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 43.8,
-   "away_win": 79.8,
+   "away_clean_sheet": 44.2,
+   "away_win": 80.1,
    "base": {
     "away_win": 77.5,
     "draw": 13.1,
     "home_win": 9.4
    },
-   "both_score": 51.7,
-   "confidence": "moyen",
+   "both_score": 51.4,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 25,
-    "goal_shift_pct": 4.2,
+    "form_gap": 26,
+    "goal_shift_pct": 4.4,
     "level_note": null,
     "motivation_gap": -6
    },
-   "draw": 12.1,
+   "draw": 12.0,
    "expected_goals": {
     "away": 2.53,
     "home": 0.82
    },
    "home_clean_sheet": 8.0,
-   "home_win": 8.1,
+   "home_win": 7.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 0,
-     "probability": 11.2
+     "probability": 11.3
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 9.4
+     "probability": 9.5
     },
     {
      "away": 2,
@@ -361,13 +416,13 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.1,
+   "over_2_5": 65.0,
    "score_grid": [
     [
      3.5,
      8.9,
-     11.2,
-     9.4,
+     11.3,
+     9.5,
      6.0
     ],
     [
@@ -389,7 +444,7 @@
      0.8,
      1.0,
      0.9,
-     0.6
+     0.5
     ],
     [
      0.1,
@@ -408,17 +463,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 74.3,
-     "detail": "forme : avantage Sport Lisboa e Benfica (25 pts) ; motivation et enjeu : avantage CD Nacional (6 pts)",
-     "draw": 15.6,
-     "home_win": 10.1,
+     "away_win": 72.4,
+     "detail": "3 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 16.5,
+     "home_win": 11.2,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 74.5,
+     "detail": "forme : avantage Sport Lisboa e Benfica (26 pts) ; motivation et enjeu : avantage CD Nacional (6 pts)",
+     "draw": 15.5,
+     "home_win": 9.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 79.8,
+     "away_win": 80.1,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 12.1,
-     "home_win": 8.1,
+     "draw": 12.0,
+     "home_win": 7.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -431,9 +493,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 74.3,
-     "draw": 15.6,
-     "home_win": 10.1
+     "away_win": 74.5,
+     "draw": 15.5,
+     "home_win": 9.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -675,8 +737,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 7.7 % des buts de l'équipe manquants",
-       "value": 97,
+       "raw": "2 absent(s) et 2 incertain(s) annoncés ; 7.7 % des buts de l'équipe manquants",
+       "value": 89,
        "weight": 7
       },
       {
@@ -699,7 +761,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 59
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -985,7 +1047,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-05T11:00:03Z",
+   "fetched_at": "2026-12-05T13:06:32Z",
    "link": "https://www.sportsmole.co.uk/football/benfica/preview/nacional-vs-benfica-prediction-team-news-lineups_610463.html",
    "opponent": {
     "name": "Nacional",
@@ -1047,7 +1109,7 @@
      "impact": "moyen",
      "nb_sources": 7,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Lukebakio malheureux : l'ailier veut quitter Benfica dès maintenant.",
      "ton": "negatif"
@@ -1088,7 +1150,7 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Dodi Lukebakio dans le viseur de Beşiktaş, Benfica veut 20 M€.",
      "ton": "neutre"
@@ -1814,27 +1876,27 @@
  "key": "fd-567369",
  "kickoff": "2026-12-05T15:30:00Z",
  "narrative": {
-  "adversaire_fr": "Le CD Nacional présente une défense friable à domicile et encaisse en moyenne 1,67 but par match cette saison. L'équipe peine à réagir lorsqu'elle est menée à la mi-temps.",
+  "adversaire_fr": "Le CD Nacional évolue à domicile mais présente des difficultés récurrentes sur le plan défensif cette saison. L'équipe peine à rivaliser face aux cadors du championnat malgré quelques victoires récentes. Sa solidité dépendra de sa capacité à contenir le potentiel offensif adverse.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des incertitudes sur les composantes de forme et de motivation. Les estimations statistiques placent le Benfica nettement favori de cette rencontre.",
-  "confiance": "moyen",
-  "enjeux_fr": "Le CD Nacional lutte pour son maintien en Primeira Liga avec un enjeu de points important. Le Sport Lisboa e Benfica vise le titre de champion et cherche à conforter sa place sur le podium.",
-  "facts_hash": "a4eedfd85616",
-  "generated_at": "2026-12-05T12:19:34Z",
+  "conclusion_fr": "Le Sport Lisboa e Benfica dispose de tous les atouts pour l'emporter malgré son statut de S, bien que la prudence reste de mise. Le niveau de confiance est faible en raison des incertitudes inhérentes aux estimations statistiques. La dynamique des deux équipes justifie toutefois la faveur accordée aux visiteurs.",
+  "confiance": "faible",
+  "enjeux_fr": "CD Nacional lutte pour son maintien en Primeira Liga avec un enjeu de sécuriser sa place. De son côté, le Sport Lisboa e Benfica vise le titre de champion et cherche à conforter sa place sur le podium. Les deux formations ont donc des objectifs très différents mais cruciaux pour la suite de leur saison.",
+  "facts_hash": "a428d2b967b4",
+  "generated_at": "2026-12-05T13:07:33Z",
   "joueurs_cles": [
    "Vangelis Pavlidis",
    "Gianluca Prestianni",
    "Miguel Baeza",
-   "Zé Vitor"
+   "Abdel Kader Njoya"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est modérée car les scores de forme et de motivation reposent sur des estimations partielles avec une couverture limitée.",
-  "rapport_de_force_fr": "Benfica dispose d'une forme supérieure avec une note de 84 contre 59 pour le CD Nacional. Les statistiques des adversaires communs montrent une nette domination du Benfica dans leurs confrontations respectives.",
-  "scenario_fr": "Le modèle statistique estime une forte probabilité de victoire pour le Sport Lisboa e Benfica autour de 79,8 %. Le match devrait voir Benfica dominer le jeu et imposer son rythme offensif face à un adversaire regroupé."
+  "pourquoi_confiance_fr": "La confiance est faible car les notes de forme et de motivation reposent sur des estimations partielles avec une couverture limitée. De plus, les absences et incertitudes de dernière minute introduisent de l'imprévisibilité.",
+  "rapport_de_force_fr": "Le Sport Lisboa e Benfica affiche une supériorité nette dans le jeu et au classement général par rapport à son adversaire du jour. Les estimations statistiques placent le visiteur comme net favori de la rencontre. L'écart de forme générale penche nettement en faveur du club de Lisbonne.",
+  "scenario_fr": "Le Sport Lisboa e Benfica devrait confisquer le ballon et imposer un rythme soutenu dès les premières minutes. Le CD Nacional cherchera probablement à opérer en contre-attaque pour surprendre une défense adverse. Le modèle statistique anticipe une rencontre avec des buts et une domination logique des visiteurs."
  },
  "opponent": "CD Nacional",
  "opponent_fd_id": 5529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T12:52:17Z"
+ "updated_at": "2026-12-05T13:07:33Z"
 }
