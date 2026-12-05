@@ -730,8 +730,8 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-     "value": 60,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
@@ -743,22 +743,22 @@
   "internal_issues": [],
   "minor_announcements": 18,
   "motivation_next": {
-   "competition": "Premier League",
+   "competition": "Ligue Europa",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 57 % de chances en cas de victoire, 43 % en cas de défaite, soit 14 points d'écart",
-     "value": 39,
+     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 100 % de chances en cas de victoire, 100 % en cas de défaite, soit 0 points d'écart",
+     "value": 10,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Arsenal FC (Premier League)",
+     "value": 62,
      "weight": 10
     },
     {
@@ -781,8 +781,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "2.8 jours depuis le match précédent connu",
-     "value": 30,
+     "raw": "5.2 jours depuis le match précédent connu",
+     "value": 80,
      "weight": 10
     },
     {
@@ -797,10 +797,10 @@
    "confidence": "faible",
    "coverage_pct": 100,
    "home": true,
-   "kickoff": "2026-12-05T15:00:00Z",
+   "kickoff": "2026-12-10T20:00:00Z",
    "kind": "estimation",
-   "opponent": "Hull City AFC",
-   "value": 58
+   "opponent": "Viktoria Plzeň",
+   "value": 50
   },
   "players_in_form": [
    {
@@ -1192,5 +1192,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Bournemouth",
- "updated_at": "2026-12-05T14:44:40Z"
+ "updated_at": "2026-12-05T15:15:58Z"
 }
