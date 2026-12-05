@@ -46,7 +46,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 66,
+    "opponent": 65,
     "team": 69
    },
    "motivation": {
@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -2.0,
+    "away": -2.2,
     "draw": -1.3,
-    "home": 3.2
+    "home": 3.4
    },
    "implied": {
     "away": 37.9,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 12.4,
    "model": {
-    "away": 35.9,
+    "away": 35.7,
     "draw": 23.8,
-    "home": 40.3
+    "home": 40.5
    },
    "odds": {
     "away": 2.35,
@@ -112,29 +112,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.5,
-   "away_win": 35.9,
+   "away_clean_sheet": 18.4,
+   "away_win": 35.7,
    "base": {
     "away_win": 34.8,
     "draw": 23.8,
     "home_win": 41.4
    },
-   "both_score": 64.7,
+   "both_score": 64.6,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 1,
-    "goal_shift_pct": -1.5,
-    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.92) : l'écart de forme brut de +3 devient +1 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 2,
+    "goal_shift_pct": -1.3,
+    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.92) : l'écart de forme brut de +4 devient +2 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -12
    },
    "draw": 23.8,
    "expected_goals": {
-    "away": 1.58,
+    "away": 1.57,
     "home": 1.69
    },
-   "home_clean_sheet": 20.7,
-   "home_win": 40.3,
+   "home_clean_sheet": 20.8,
+   "home_win": 40.5,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -174,7 +174,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 6.4
+     "probability": 6.5
     }
    ],
    "matches_used": {
@@ -182,7 +182,7 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.4,
+   "over_2_5": 63.3,
    "score_grid": [
     [
      3.8,
@@ -192,29 +192,29 @@
      1.0
     ],
     [
-     6.4,
+     6.5,
      10.2,
      8.0,
      4.2,
-     1.7
+     1.6
     ],
     [
-     5.4,
+     5.5,
      8.6,
      6.8,
-     3.6,
+     3.5,
      1.4
     ],
     [
      3.1,
-     4.8,
+     4.9,
      3.8,
      2.0,
      0.8
     ],
     [
      1.3,
-     2.0,
+     2.1,
      1.6,
      0.8,
      0.3
@@ -229,17 +229,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 36.1,
-     "detail": "forme : avantage Borussia Dortmund (1 pts) ; motivation et enjeu : avantage FC Internazionale Milano (12 pts)",
+     "away_win": 35.9,
+     "detail": "forme : avantage Borussia Dortmund (2 pts) ; motivation et enjeu : avantage FC Internazionale Milano (12 pts)",
      "draw": 23.1,
-     "home_win": 40.8,
+     "home_win": 41.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.9,
+     "away_win": 35.7,
      "detail": "Verrou contre Spectacle : résultat plus incertain",
      "draw": 23.8,
-     "home_win": 40.3,
+     "home_win": 40.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -252,9 +252,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 36.1,
+     "away_win": 35.9,
      "draw": 23.1,
-     "home_win": 40.8
+     "home_win": 41.0
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -397,7 +397,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.79",
-       "value": 78,
+       "value": 77,
        "weight": 8
       },
       {
@@ -620,8 +620,7 @@
       "longest_unbeaten": 3,
       "longest_wins": 3
      },
-     "vs_bottom_half": null,
-     "vs_top_half": {
+     "vs_bottom_half": {
       "clean_sheet_pct": 100.0,
       "draw": 0,
       "failed_to_score_pct": 0.0,
@@ -634,7 +633,8 @@
       "unbeaten_pct": 100.0,
       "win_pct": 100.0,
       "won": 1
-     }
+     },
+     "vs_top_half": null
     }
    },
    "quality": {
@@ -1612,7 +1612,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.43",
        "value": 100,
        "weight": 5
       },
@@ -1620,7 +1620,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
        "value": 42,
        "weight": 5
       },
@@ -1837,32 +1837,32 @@
       "longest_wins": 5
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 66.7,
+      "clean_sheet_pct": 71.4,
       "draw": 1,
-      "failed_to_score_pct": 16.7,
-      "goals_against_per_game": 0.5,
-      "goals_for_per_game": 1.83,
+      "failed_to_score_pct": 14.3,
+      "goals_against_per_game": 0.43,
+      "goals_for_per_game": 1.71,
       "lost": 0,
-      "played": 6,
-      "points_per_game": 2.67,
-      "scored_2_plus_pct": 66.7,
+      "played": 7,
+      "points_per_game": 2.71,
+      "scored_2_plus_pct": 57.1,
       "unbeaten_pct": 100.0,
-      "win_pct": 83.3,
-      "won": 5
+      "win_pct": 85.7,
+      "won": 6
      },
      "vs_top_half": {
-      "clean_sheet_pct": 40.0,
+      "clean_sheet_pct": 25.0,
       "draw": 2,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.2,
-      "goals_for_per_game": 1.4,
+      "goals_against_per_game": 1.5,
+      "goals_for_per_game": 1.5,
       "lost": 1,
-      "played": 5,
-      "points_per_game": 1.6,
-      "scored_2_plus_pct": 40.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 40.0,
-      "won": 2
+      "played": 4,
+      "points_per_game": 1.25,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 75.0,
+      "win_pct": 25.0,
+      "won": 1
      }
     }
    },
@@ -1982,5 +1982,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T16:23:11Z"
+ "updated_at": "2026-12-05T17:09:48Z"
 }

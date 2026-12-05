@@ -486,8 +486,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 65,
-    "team": 72
+    "opponent": 68,
+    "team": 74
    }
   },
   "head_to_head": [
@@ -508,9 +508,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 6.1,
+    "away": 6.0,
     "draw": -1.6,
-    "home": -4.5
+    "home": -4.4
    },
    "implied": {
     "away": 56.8,
@@ -519,9 +519,9 @@
    },
    "margin_pct": 8.0,
    "model": {
-    "away": 62.9,
+    "away": 62.8,
     "draw": 21.3,
-    "home": 15.8
+    "home": 15.9
    },
    "odds": {
     "away": 1.63,
@@ -544,7 +544,7 @@
      "home": 4.2
     }
    },
-   "seen_at": "2026-12-05T16:54:27Z",
+   "seen_at": "2026-12-05T17:09:25Z",
    "stale": null
   },
   "match": {
@@ -568,28 +568,28 @@
    },
    "available": true,
    "away_clean_sheet": 40.7,
-   "away_win": 62.9,
+   "away_win": 62.8,
    "base": {
     "away_win": 58.0,
     "draw": 23.1,
     "home_win": 18.9
    },
-   "both_score": 52.3,
+   "both_score": 52.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 31,
-    "goal_shift_pct": 7.5,
+    "goal_shift_pct": 7.4,
     "level_note": null,
-    "motivation_gap": 7
+    "motivation_gap": 6
    },
    "draw": 21.3,
    "expected_goals": {
     "away": 2.14,
     "home": 0.9
    },
-   "home_clean_sheet": 11.7,
-   "home_win": 15.8,
+   "home_clean_sheet": 11.8,
+   "home_win": 15.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -624,7 +624,7 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.6,
+   "over_2_5": 58.5,
    "score_grid": [
     [
      4.8,
@@ -678,17 +678,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 65.9,
-     "detail": "forme : avantage Rangers (31 pts) ; motivation et enjeu : avantage Rangers (7 pts)",
+     "away_win": 65.8,
+     "detail": "forme : avantage Rangers (31 pts) ; motivation et enjeu : avantage Rangers (6 pts)",
      "draw": 19.5,
-     "home_win": 14.6,
+     "home_win": 14.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 62.9,
+     "away_win": 62.8,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 21.3,
-     "home_win": 15.8,
+     "home_win": 15.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -701,9 +701,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 65.9,
+     "away_win": 65.8,
      "draw": 19.5,
-     "home_win": 14.6
+     "home_win": 14.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -715,7 +715,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 95,
+    "matches": 99,
     "with_xg": 95
    }
   },
@@ -865,7 +865,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.6 but par match sur les 5 derniers, 1.19 sur la saison, moyenne des compétitions 1.57",
-       "value": 44,
+       "value": 45,
        "weight": 8
       },
       {
@@ -873,7 +873,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.8 but encaissé par match sur les 5 derniers, 1.62 sur la saison, moyenne 1.57",
-       "value": 46,
+       "value": 45,
        "weight": 8
       },
       {
@@ -888,7 +888,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.1 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.42",
+       "raw": "0.1 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.43",
        "value": 12,
        "weight": 5
       },
@@ -896,7 +896,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -952,8 +952,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 70 % de chances en cas de victoire, 53 % en cas de défaite, soit 17 points d'écart",
-       "value": 61,
+       "raw": "objectif le plus en jeu : Maintien ; 74 % de chances en cas de victoire, 55 % en cas de défaite, soit 19 points d'écart",
+       "value": 67,
        "weight": 35
       },
       {
@@ -1000,7 +1000,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 65
+     "value": 68
     },
     "rest_days": 5.0,
     "win_stats": {
@@ -1241,11 +1241,11 @@
     "points": 17,
     "points_gap": {
      "18e (premier relégable)": null,
-     "1er": -22,
+     "1er": -23,
      "4e (dernière place en Ligue des champions)": -8,
      "6e (Europe)": -3
     },
-    "position": 9,
+    "position": 10,
     "teams": 12,
     "won": 5
    }
@@ -1445,7 +1445,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.4 but par match sur les 5 derniers, 1.94 sur la saison, moyenne des compétitions 1.57",
-       "value": 75,
+       "value": 76,
        "weight": 8
       },
       {
@@ -1453,7 +1453,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.8 but encaissé par match sur les 5 derniers, 0.81 sur la saison, moyenne 1.57",
-       "value": 91,
+       "value": 90,
        "weight": 8
       },
       {
@@ -1468,7 +1468,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "1.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.43",
        "value": 100,
        "weight": 5
       },
@@ -1476,7 +1476,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.71 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
+       "raw": "2.71 pt par match en menant à la mi-temps (7 matchs), moyenne 2.4",
        "value": 76,
        "weight": 5
       },
@@ -1532,8 +1532,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 54 % de chances en cas de victoire, 38 % en cas de défaite, soit 17 points d'écart",
-       "value": 60,
+       "raw": "objectif le plus en jeu : Titre ; 44 % de chances en cas de victoire, 26 % en cas de défaite, soit 18 points d'écart",
+       "value": 64,
        "weight": 35
       },
       {
@@ -1580,7 +1580,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 76
+     "value": 78
     },
     "rest_days": 5.0,
     "win_stats": {
@@ -1821,11 +1821,11 @@
     "points": 39,
     "points_gap": {
      "18e (premier relégable)": null,
-     "1er": 0,
+     "1er": -1,
      "4e (dernière place en Ligue des champions)": 14,
      "6e (Europe)": 19
     },
-    "position": 1,
+    "position": 2,
     "teams": 12,
     "won": 12
    }
@@ -1843,5 +1843,5 @@
  "opponent": "Hibernian",
  "opponent_fd_id": 900066,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T16:54:29Z"
+ "updated_at": "2026-12-05T17:09:48Z"
 }

@@ -537,7 +537,7 @@
      "key": "defense",
      "label": "Efficacité · défense",
      "raw": "0.8 but encaissé par match sur les 5 derniers, 1.28 sur la saison, moyenne 1.67",
-     "value": 81,
+     "value": 82,
      "weight": 8
     },
     {
@@ -552,15 +552,15 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-     "value": 40,
+     "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.43",
+     "value": 39,
      "weight": 5
     },
     {
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+     "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
      "value": 72,
      "weight": 5
     },
@@ -613,14 +613,14 @@
   "internal_issues": [],
   "minor_announcements": 5,
   "motivation_next": {
-   "competition": "Serie A",
+   "competition": "UEFA Champions League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Titre ; 22 % de chances en cas de victoire, 12 % en cas de défaite, soit 10 points d'écart",
-     "value": 41,
+     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 64 % de chances en cas de victoire, 8 % en cas de défaite, soit 56 points d'écart",
+     "value": 100,
      "weight": 35
     },
     {
@@ -651,8 +651,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "6.9 jours depuis le match précédent connu",
-     "value": 90,
+     "raw": "4.1 jours depuis le match précédent connu",
+     "value": 65,
      "weight": 10
     },
     {
@@ -667,10 +667,10 @@
    "confidence": "faible",
    "coverage_pct": 76,
    "home": false,
-   "kickoff": "2026-12-05T17:00:00Z",
+   "kickoff": "2026-12-09T20:00:00Z",
    "kind": "estimation",
-   "opponent": "Frosinone Calcio",
-   "value": 61
+   "opponent": "Borussia Dortmund",
+   "value": 84
   },
   "players_in_form": [
    {
@@ -877,17 +877,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 17.1
+      "probability": 16.9
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 92.0
+      "probability": 88.9
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 99.6
+      "probability": 99.7
      },
      {
       "key": "safe",
@@ -937,18 +937,18 @@
    },
    "SA": {
     "competition": "Serie A",
-    "draw": 2,
+    "draw": 3,
     "goal_difference": 19,
     "goals_against": 17,
     "goals_for": 36,
     "lost": 1,
     "matchday": 14,
-    "played": 13,
-    "points": 32,
+    "played": 14,
+    "points": 33,
     "points_gap": {
-     "18e (premier relégable)": 23,
-     "1er": -3,
-     "4e (dernière place en Ligue des champions)": 2,
+     "18e (premier relégable)": 24,
+     "1er": -2,
+     "4e (dernière place en Ligue des champions)": 3,
      "6e (Europe)": 9
     },
     "position": 3,
@@ -1118,5 +1118,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Internazionale Milano",
- "updated_at": "2026-12-05T16:23:11Z"
+ "updated_at": "2026-12-05T17:09:48Z"
 }

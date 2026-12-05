@@ -158,7 +158,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 83,
+    "opponent": 84,
     "team": 83
    },
    "motivation": {
@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 82,
-    "team": 85
+    "opponent": 79,
+    "team": 82
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -3.0,
-    "draw": -5.1,
-    "home": 8.0
+    "away": -2.7,
+    "draw": -5.2,
+    "home": 7.8
    },
    "implied": {
     "away": 45.1,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 42.1,
-    "draw": 21.3,
-    "home": 36.6
+    "away": 42.4,
+    "draw": 21.2,
+    "home": 36.4
    },
    "odds": {
     "away": 1.9,
@@ -232,7 +232,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 20.3,
-   "away_win": 42.1,
+   "away_win": 42.4,
    "base": {
     "away_win": 42.5,
     "draw": 21.2,
@@ -242,18 +242,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 0,
-    "goal_shift_pct": 0.5,
+    "form_gap": -1,
+    "goal_shift_pct": 0.3,
     "level_note": null,
     "motivation_gap": 3
    },
-   "draw": 21.3,
+   "draw": 21.2,
    "expected_goals": {
-    "away": 1.71,
-    "home": 1.6
+    "away": 1.72,
+    "home": 1.59
    },
    "home_clean_sheet": 18.0,
-   "home_win": 36.6,
+   "home_win": 36.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -305,7 +305,7 @@
      2.1
     ],
     [
-     4.7,
+     4.6,
      8.0,
      6.8,
      3.9,
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 41.0,
-     "detail": "forme : égalité ; motivation et enjeu : avantage SS Lazio (3 pts)",
-     "draw": 23.0,
-     "home_win": 36.1,
+     "away_win": 41.1,
+     "detail": "forme : avantage AS Roma (1 pts) ; motivation et enjeu : avantage SS Lazio (3 pts)",
+     "draw": 22.9,
+     "home_win": 35.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 42.1,
+     "away_win": 42.4,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 21.3,
-     "home_win": 36.6,
+     "draw": 21.2,
+     "home_win": 36.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 41.0,
-     "draw": 23.0,
-     "home_win": 36.1
+     "away_win": 41.1,
+     "draw": 22.9,
+     "home_win": 35.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 132,
+    "matches": 131,
     "with_xg": 130
    }
   },
@@ -545,7 +545,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.43",
        "value": 59,
        "weight": 5
       },
@@ -553,7 +553,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.78 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
+       "raw": "2.78 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
        "value": 81,
        "weight": 5
       },
@@ -593,8 +593,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 57 % de chances en cas de victoire, 30 % en cas de défaite, soit 27 points d'écart",
-       "value": 91,
+       "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 26 % en cas de défaite, soit 25 points d'écart",
+       "value": 86,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 82
+     "value": 79
     },
     "rest_days": 8.7,
     "win_stats": {
@@ -886,7 +886,7 @@
      "18e (premier relégable)": 24,
      "1er": -2,
      "4e (dernière place en Ligue des champions)": 3,
-     "6e (Europe)": 10
+     "6e (Europe)": 9
     },
     "position": 2,
     "teams": 20,
@@ -1178,7 +1178,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.8 but par match sur les 5 derniers, 2.31 sur la saison, moyenne des compétitions 1.53",
-       "value": 95,
+       "value": 94,
        "weight": 8
       },
       {
@@ -1209,7 +1209,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
+       "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
        "value": 58,
        "weight": 5
       },
@@ -1265,8 +1265,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 48 % de chances en cas de victoire, 23 % en cas de défaite, soit 26 points d'écart",
-       "value": 87,
+       "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 27 % en cas de défaite, soit 24 points d'écart",
+       "value": 82,
        "weight": 35
       },
       {
@@ -1313,7 +1313,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 84
+     "value": 82
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1528,7 +1528,7 @@
      "18e (premier relégable)": 26,
      "1er": 0,
      "4e (dernière place en Ligue des champions)": 5,
-     "6e (Europe)": 12
+     "6e (Europe)": 11
     },
     "position": 1,
     "teams": 20,
@@ -1548,5 +1548,5 @@
  "opponent": "AS Roma",
  "opponent_fd_id": 100,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T16:23:11Z"
+ "updated_at": "2026-12-05T17:09:48Z"
 }
