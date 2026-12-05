@@ -7,17 +7,17 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 2,
-    "availability": 65,
+    "availability": 54,
     "doubtful": 0,
-    "factor": 0.907,
-    "factor_defense": 1.018,
+    "factor": 0.841,
+    "factor_defense": 1.024,
     "goal_share_missing_pct": 17.9,
     "list": [
      {
       "assists": 4,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 13,
+      "chance_share_pct": 14.2,
+      "chances_created": 29,
       "goals": 3,
       "key": true,
       "missed": 0,
@@ -25,23 +25,30 @@
       "reason": "Calf Injury",
       "seen": null,
       "status": "absent",
-      "weight": "moyen",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "weight": "fort",
+      "why": "titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 13,
+      "chance_share_pct": 1.5,
+      "chances_created": 3,
       "goals": 2,
       "key": true,
-      "missed": 3,
+      "missed": 6,
       "player": "D. Birligea",
       "reason": "Thigh Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.5,
+       "goals_against_season": 1.54,
+       "goals_for": 1.67,
+       "goals_for_season": 2.15,
+       "matches": 6,
+       "points_per_game": 1.33
+      },
       "status": "absent",
-      "weight": "moyen",
-      "why": "a déjà manqué environ 3 des 13 matchs joués"
+      "weight": "fort",
+      "why": "sans lui sur 6 match(s) : 1.67 but(s) marqué(s) par match contre 2.15 en moyenne, 1.5 encaissé(s) contre 1.54 ; déjà absent d'environ 6 des 13 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
      }
     ],
     "raw_factor": 0.911
@@ -50,56 +57,77 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 2,
-    "availability": 77,
+    "availability": 83,
     "doubtful": 1,
-    "factor": 0.956,
-    "factor_defense": 1.023,
+    "factor": 1.02,
+    "factor_defense": 0.98,
     "goal_share_missing_pct": 6.5,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 13,
+      "chance_share_pct": 9.9,
+      "chances_created": 20,
       "goals": 3,
       "key": true,
       "missed": 3,
       "player": "H. Calhanoglu",
       "reason": "Muscle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.67,
+       "goals_against_season": 1.28,
+       "goals_for": 3.67,
+       "goals_for_season": 2.56,
+       "matches": 3,
+       "points_per_game": 2.33
+      },
       "status": "absent",
       "weight": "moyen",
-      "why": "a déjà manqué environ 3 des 18 matchs joués"
+      "why": "sans lui sur 3 match(s) : 3.67 but(s) marqué(s) par match contre 2.56 en moyenne, 1.67 encaissé(s) contre 1.28 ; a déjà manqué environ 3 des 18 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 13,
+      "chance_share_pct": 3.5,
+      "chances_created": 7,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 2,
       "player": "A. Bastoni",
       "reason": "Muscle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 1.28,
+       "goals_for": 3.5,
+       "goals_for_season": 2.56,
+       "matches": 2,
+       "points_per_game": 3.0
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 2 match(s) : 3.5 but(s) marqué(s) par match contre 2.56 en moyenne, 0.0 encaissé(s) contre 1.28 ; a déjà manqué environ 2 des 18 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 13,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 3,
       "player": "J. Martinez",
       "reason": "Thigh Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.33,
+       "goals_against_season": 1.28,
+       "goals_for": 2.67,
+       "goals_for_season": 2.56,
+       "matches": 3,
+       "points_per_game": 3.0
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 3 match(s) : 2.67 but(s) marqué(s) par match contre 2.56 en moyenne, 0.33 encaissé(s) contre 1.28 ; a déjà manqué environ 3 des 18 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.967
@@ -313,8 +341,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 62,
-    "team": 80
+    "opponent": 61,
+    "team": 81
    },
    "motivation": {
     "confidence": "faible",
@@ -337,9 +365,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 5.7,
-    "draw": -6.0,
-    "home": 0.3
+    "away": 12.1,
+    "draw": -7.8,
+    "home": -4.3
    },
    "implied": {
     "away": 63.1,
@@ -348,9 +376,9 @@
    },
    "margin_pct": 6.3,
    "model": {
-    "away": 68.8,
-    "draw": 12.7,
-    "home": 18.5
+    "away": 75.2,
+    "draw": 10.9,
+    "home": 13.9
    },
    "odds": {
     "away": 1.49,
@@ -373,7 +401,7 @@
      "home": 4.75
     }
    },
-   "seen_at": "2026-12-05T14:23:23Z",
+   "seen_at": "2026-12-05T14:33:38Z",
    "stale": null
   },
   "match": {
@@ -391,61 +419,61 @@
      "draw": 13.2,
      "home_win": 23.2
     },
-    "factor_away": 0.973,
-    "factor_home": 0.928,
+    "factor_away": 1.044,
+    "factor_home": 0.824,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 21.9,
-   "away_win": 68.8,
+   "away_clean_sheet": 24.6,
+   "away_win": 75.2,
    "base": {
     "away_win": 63.6,
     "draw": 13.2,
     "home_win": 23.2
    },
-   "both_score": 72.0,
+   "both_score": 70.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 18,
-    "goal_shift_pct": 4.0,
+    "form_gap": 20,
+    "goal_shift_pct": 4.4,
     "level_note": null,
     "motivation_gap": 2
    },
-   "draw": 12.7,
+   "draw": 10.9,
    "expected_goals": {
-    "away": 2.55,
-    "home": 1.52
+    "away": 2.73,
+    "home": 1.4
    },
-   "home_clean_sheet": 7.9,
-   "home_win": 18.5,
+   "home_clean_sheet": 6.6,
+   "home_win": 13.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 8.5
+     "probability": 8.4
     },
     {
      "away": 3,
      "home": 1,
-     "probability": 7.2
+     "probability": 7.6
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.6
-    },
-    {
-     "away": 2,
-     "home": 2,
-     "probability": 6.4
+     "probability": 6.2
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 5.6
+     "probability": 6.0
+    },
+    {
+     "away": 2,
+     "home": 2,
+     "probability": 5.9
     }
    ],
    "matches_used": {
@@ -453,42 +481,42 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 77.1,
+   "over_2_5": 78.0,
    "score_grid": [
     [
-     1.7,
+     1.6,
      4.4,
-     5.6,
-     4.7,
-     3.0
-    ],
-    [
-     2.6,
-     6.6,
-     8.5,
-     7.2,
-     4.6
-    ],
-    [
-     2.0,
-     5.0,
-     6.4,
+     6.0,
      5.5,
-     3.5
+     3.7
     ],
     [
-     1.0,
-     2.6,
-     3.3,
+     2.3,
+     6.2,
+     8.4,
+     7.6,
+     5.2
+    ],
+    [
+     1.6,
+     4.3,
+     5.9,
+     5.4,
+     3.7
+    ],
+    [
+     0.7,
+     2.0,
      2.8,
-     1.8
+     2.5,
+     1.7
     ],
     [
-     0.4,
+     0.3,
+     0.7,
      1.0,
-     1.2,
-     1.0,
-     0.7
+     0.9,
+     0.6
     ]
    ],
    "steps": [
@@ -500,24 +528,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 56.9,
+     "away_win": 63.8,
      "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 18.8,
-     "home_win": 24.3,
+     "draw": 17.3,
+     "home_win": 18.9,
      "label": "Absents et composition"
     },
     {
-     "away_win": 59.8,
-     "detail": "forme : avantage FC Internazionale Milano (18 pts) ; motivation et enjeu : avantage FC Internazionale Milano (2 pts)",
-     "draw": 18.3,
-     "home_win": 21.8,
+     "away_win": 65.4,
+     "detail": "forme : avantage FC Internazionale Milano (20 pts) ; motivation et enjeu : avantage FC Internazionale Milano (2 pts)",
+     "draw": 16.9,
+     "home_win": 17.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 68.8,
+     "away_win": 75.2,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 12.7,
-     "home_win": 18.5,
+     "draw": 10.9,
+     "home_win": 13.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -530,9 +558,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 59.8,
-     "draw": 18.3,
-     "home_win": 21.8
+     "away_win": 65.4,
+     "draw": 16.9,
+     "home_win": 17.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -763,7 +791,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 0 incertain(s) annoncés ; 17.9 % des buts de l'équipe manquants",
-       "value": 65,
+       "value": 54,
        "weight": 7
       },
       {
@@ -786,7 +814,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 62
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -1106,6 +1134,20 @@
    "events": [
     {
      "categorie": "contrat_transfert",
+     "cle": "negociation-contrat-bastoni",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Alessandro Bastoni"
+     ],
+     "resume": "L'Inter souhaite prolonger le contrat d'Alessandro Bastoni après des rumeurs l'envoyant au FC Barcelone.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "negociation-contrat-thuram",
      "confirme": false,
      "date": "2026-12-05",
@@ -1420,7 +1462,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "2 absent(s) et 1 incertain(s) annoncés ; 6.5 % des buts de l'équipe manquants",
-       "value": 77,
+       "value": 83,
        "weight": 7
       },
       {
@@ -1443,7 +1485,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 75
+     "value": 76
     },
     "motivation": {
      "components": [
@@ -1777,14 +1819,14 @@
  "key": "fd-558501",
  "kickoff": "2026-12-05T17:00:00Z",
  "narrative": {
-  "adversaire_fr": "Frosinone Calcio s'appuie sur une bonne dynamique à domicile avec cinq victoires consécutives sur ses derniers matchs dans son stade. L'équipe encaisse toutefois 1,54 but par match en moyenne cette saison. Elle devra composer sans plusieurs joueurs importants pour ce match.",
+  "adversaire_fr": "Frosinone Calcio s'appuie sur de solides performances à domicile avec plusieurs victoires consécutives sur sa pelouse. L'équipe doit cependant composer avec des absences notables au sein de son effectif offensif.",
   "available": true,
-  "conclusion_fr": "En raison des forfaits confirmés de D. Birligea et G. Kvernadze côté Frosinone et de H. Calhanoglu côté Inter, le modèle statistique donne l'Inter favori avec une estimation de 68,8 pour cent. Le niveau de confiance est moyen en raison des incertitudes sur les compositions et les dynamiques extérieures.",
+  "conclusion_fr": "Compte tenu des forfaits confirmés de H. Calhanoglu pour l'Inter ainsi que de G. Kvernadze et D. Birligea pour Frosinone, l'estimation de buts a été ajustée. L'Inter Milan reste favori mais la prudence est de mise au vu des incertitudes sur les dynamiques à l'extérieur.",
   "confiance": "faible",
   "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le FC Internazionale Milano vise la tête du classement de Serie A pour rester au contact de la première place. Frosinone Calcio joue pour une place dans le top six qualificatif pour l'Europe. Les deux équipes ont un objectif élevé à défendre dans ce championnat.",
-  "facts_hash": "a7c938268fcf",
-  "generated_at": "2026-12-05T13:07:33Z",
+  "enjeux_fr": "L'Inter Milan vise les premières places du championnat pour rester dans la course au titre. Frosinone Calcio cherche à conforter sa position dans le top 6 qualificatif pour l'Europe.",
+  "facts_hash": "68ce588e0136",
+  "generated_at": "2026-12-05T14:33:47Z",
   "joueurs_cles": [
    "Marcus Thuram-Ulien",
    "Lautaro Martínez",
@@ -1793,12 +1835,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car l'Inter présente des performances variables à l'extérieur sous la direction de Cristian Chivu et plusieurs absences notables affectent les deux effectifs, malgré un net avantage statistique pour les visiteurs.",
-  "rapport_de_force_fr": "Le FC Internazionale Milano affiche une meilleure forme globale avec une note de 80 contre 62 pour Frosinone Calcio. La motivation est proche entre les deux formations, avec un léger avantage pour l'Inter. Le modèle statistique estime les chances de victoire de l'Inter à 68,8 pour cent contre 18,5 pour cent pour Frosinone.",
-  "scenario_fr": "Le match devrait offrir du spectacle avec un total élevé de buts attendus selon les profils des deux équipes. Le FC Internazionale Milano cherchera à imposer son jeu offensif dès les premières minutes. Frosinone Calcio tentera de résister en s'appuyant sur ses performances habituelles à domicile."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des écarts de forme notables mais pondérée par les absences importantes des deux côtés et la difficulté habituelle des matchs à l'extérieur.",
+  "rapport_de_force_fr": "L'Inter Milan dispose d'une note de forme supérieure à celle de son adversaire et d'une dynamique favorable. Les estimations statistiques placent le FC Internazionale Milano comme favori pour cette rencontre à l'extérieur.",
+  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec une probabilité élevée de buts des deux côtés. L'Inter Milan devrait confisquer le ballon et multiplier les occasions malgré les absences, tandis que Frosinone tentera de contrer à domicile."
  },
  "opponent": "Frosinone Calcio",
  "opponent_fd_id": 470,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T14:23:32Z"
+ "updated_at": "2026-12-05T14:33:47Z"
 }

@@ -7,56 +7,77 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 81,
+    "availability": 56,
     "doubtful": 2,
-    "factor": 0.966,
-    "factor_defense": 1.02,
+    "factor": 0.862,
+    "factor_defense": 1.013,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 14,
+      "chance_share_pct": 6.2,
+      "chances_created": 7,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 7,
       "player": "M. Roman",
       "reason": "Knee Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.14,
+       "goals_against_season": 1.0,
+       "goals_for": 0.57,
+       "goals_for_season": 0.86,
+       "matches": 7,
+       "points_per_game": 0.86
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 7 match(s) : 0.57 but(s) marqué(s) par match contre 0.86 en moyenne, 1.14 encaissé(s) contre 1.0 ; déjà absent d'environ 7 des 14 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 1,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 14,
+      "chance_share_pct": 8.0,
+      "chances_created": 9,
       "goals": 1,
-      "key": true,
-      "missed": 1,
+      "key": false,
+      "missed": 2,
       "player": "I. Aspas",
       "reason": "Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 1.0,
+       "goals_for": 2.5,
+       "goals_for_season": 0.86,
+       "matches": 2,
+       "points_per_game": 2.0
+      },
       "status": "incertain",
-      "weight": "moyen",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 2 match(s) : 2.5 but(s) marqué(s) par match contre 0.86 en moyenne, 0.0 encaissé(s) contre 1.0 ; a déjà manqué environ 2 des 14 matchs joués"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 14,
+      "chance_share_pct": 0.9,
+      "chances_created": 1,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 10,
       "player": "B. Iglesias",
       "reason": "Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.1,
+       "goals_against_season": 1.0,
+       "goals_for": 0.5,
+       "goals_for_season": 0.86,
+       "matches": 10,
+       "points_per_game": 0.8
+      },
       "status": "incertain",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 10 match(s) : 0.5 but(s) marqué(s) par match contre 0.86 en moyenne, 1.1 encaissé(s) contre 1.0 ; déjà absent d'environ 10 des 14 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -65,17 +86,17 @@
    "source": "api-football.com (liste officielle des absents)",
    "team": {
     "absent": 5,
-    "availability": 37,
+    "availability": 20,
     "doubtful": 0,
-    "factor": 0.872,
-    "factor_defense": 1.05,
+    "factor": 0.87,
+    "factor_defense": 1.107,
     "goal_share_missing_pct": 19.7,
     "list": [
      {
       "assists": 15,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 15,
+      "chance_share_pct": 18.6,
+      "chances_created": 47,
       "goals": 15,
       "key": true,
       "missed": 1,
@@ -84,13 +105,13 @@
       "seen": null,
       "status": "absent",
       "weight": "fort",
-      "why": "aucun match sans lui observé : poids estimé d'après sa part des buts et des occasions créées"
+      "why": "titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 15,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
       "missed": 0,
@@ -98,59 +119,114 @@
       "reason": "Knee Injury - ACL",
       "seen": null,
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 15,
+      "chance_share_pct": 3.2,
+      "chances_created": 8,
       "goals": 0,
-      "key": false,
-      "missed": 0,
+      "key": true,
+      "missed": 4,
       "player": "M. Bernal",
       "reason": "Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.5,
+       "goals_against_season": 1.2,
+       "goals_for": 3.25,
+       "goals_for_season": 3.8,
+       "matches": 4,
+       "points_per_game": 2.25
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 3.25 but(s) marqué(s) par match contre 3.8 en moyenne, 1.5 encaissé(s) contre 1.2 ; a déjà manqué environ 4 des 20 matchs joués"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 15,
+      "chance_share_pct": 0.4,
+      "chances_created": 1,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 10,
       "player": "F. de Jong",
       "reason": "Calf Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.2,
+       "goals_for": 4.1,
+       "goals_for_season": 3.8,
+       "matches": 10,
+       "points_per_game": 3.0
+      },
       "status": "absent",
-      "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "weight": "l'équipe fait mieux sans lui",
+      "why": "sans lui sur 10 match(s) : 4.1 but(s) marqué(s) par match contre 3.8 en moyenne, 1.0 encaissé(s) contre 1.2 ; déjà absent d'environ 10 des 20 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
      },
      {
       "assists": 0,
-      "chance_matches": null,
-      "chance_share_pct": null,
-      "chances_created": null,
+      "chance_matches": 15,
+      "chance_share_pct": 2.4,
+      "chances_created": 6,
       "goals": 0,
       "key": false,
-      "missed": 0,
+      "missed": 7,
       "player": "X. Espart",
       "reason": "Ankle Injury",
-      "seen": null,
+      "seen": {
+       "goals_against": 1.29,
+       "goals_against_season": 1.2,
+       "goals_for": 4.0,
+       "goals_for_season": 3.8,
+       "matches": 7,
+       "points_per_game": 3.0
+      },
       "status": "absent",
       "weight": "faible",
-      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+      "why": "sans lui sur 7 match(s) : 4.0 but(s) marqué(s) par match contre 3.8 en moyenne, 1.29 encaissé(s) contre 1.2 ; a déjà manqué environ 7 des 20 matchs joués"
      }
     ],
     "raw_factor": 0.901
    }
   },
   "breaking": [
+   {
+    "confirmed": true,
+    "detail": "M. Roman (0 buts, 0 passes décisives) est annoncé absent : Knee Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "RC Celta de Vigo",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "M. Roman forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "M. Bernal (0 buts, 0 passes décisives) est annoncé absent : Injury.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Barcelona",
+    "time": "2026-12-04T14:19:22Z",
+    "title": "M. Bernal forfait"
+   },
    {
     "confirmed": true,
     "detail": "Lamine Yamal (15 buts, 15 passes décisives) est annoncé absent : Hamstring Injury.",
@@ -324,8 +400,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 33,
-    "team": 86
+    "opponent": 31,
+    "team": 85
    },
    "motivation": {
     "confidence": "faible",
@@ -348,9 +424,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.2,
-    "draw": 1.3,
-    "home": -1.1
+    "away": -1.2,
+    "draw": 0.7,
+    "home": 0.5
    },
    "implied": {
     "away": 7.1,
@@ -359,9 +435,9 @@
    },
    "margin_pct": 6.3,
    "model": {
-    "away": 6.9,
-    "draw": 12.4,
-    "home": 80.7
+    "away": 5.9,
+    "draw": 11.8,
+    "home": 82.3
    },
    "odds": {
     "away": 13.31,
@@ -384,7 +460,7 @@
      "home": 1.13
     }
    },
-   "seen_at": "2026-12-05T14:23:23Z",
+   "seen_at": "2026-12-05T14:33:38Z",
    "stale": null
   },
   "match": {
@@ -402,61 +478,61 @@
      "draw": 12.9,
      "home_win": 78.9
     },
-    "factor_away": 1.014,
-    "factor_home": 0.889,
+    "factor_away": 0.954,
+    "factor_home": 0.881,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
    "away_clean_sheet": 6.5,
-   "away_win": 6.9,
+   "away_win": 5.9,
    "base": {
     "away_win": 8.2,
     "draw": 12.9,
     "home_win": 78.9
    },
-   "both_score": 48.2,
+   "both_score": 44.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 53,
-    "goal_shift_pct": 12.5,
+    "form_gap": 54,
+    "goal_shift_pct": 12.7,
     "level_note": null,
     "motivation_gap": 8
    },
-   "draw": 12.4,
+   "draw": 11.8,
    "expected_goals": {
-    "away": 0.72,
+    "away": 0.64,
     "home": 2.74
    },
-   "home_clean_sheet": 48.5,
-   "home_win": 80.7,
+   "home_clean_sheet": 52.5,
+   "home_win": 82.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.8
+     "probability": 12.8
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 10.8
+     "probability": 11.6
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.6
+     "probability": 9.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.5
+     "probability": 8.2
     },
     {
-     "away": 1,
-     "home": 3,
-     "probability": 7.8
+     "away": 0,
+     "home": 4,
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -464,41 +540,41 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 67.1,
+   "over_2_5": 65.6,
    "score_grid": [
     [
-     3.1,
-     2.3,
-     0.8,
+     3.4,
+     2.2,
+     0.7,
      0.2,
      0.0
     ],
     [
-     8.6,
-     6.2,
-     2.3,
-     0.5,
-     0.1
-    ],
-    [
-     11.8,
-     8.5,
-     3.1,
-     0.7,
-     0.1
-    ],
-    [
-     10.8,
-     7.8,
-     2.8,
-     0.7,
-     0.1
-    ],
-    [
-     7.4,
-     5.3,
+     9.3,
+     6.0,
      1.9,
+     0.4,
+     0.1
+    ],
+    [
+     12.8,
+     8.2,
+     2.6,
+     0.6,
+     0.1
+    ],
+    [
+     11.6,
+     7.5,
+     2.4,
      0.5,
+     0.1
+    ],
+    [
+     8.0,
+     5.1,
+     1.7,
+     0.4,
      0.1
     ]
    ],
@@ -511,24 +587,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 10.9,
+     "away_win": 10.2,
      "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 16.2,
-     "home_win": 72.9,
+     "draw": 16.1,
+     "home_win": 73.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 7.3,
-     "detail": "forme : avantage FC Barcelona (53 pts) ; motivation et enjeu : avantage FC Barcelona (8 pts)",
-     "draw": 13.2,
-     "home_win": 79.5,
+     "away_win": 6.3,
+     "detail": "forme : avantage FC Barcelona (54 pts) ; motivation et enjeu : avantage FC Barcelona (8 pts)",
+     "draw": 12.6,
+     "home_win": 81.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 6.9,
+     "away_win": 5.9,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 12.4,
-     "home_win": 80.7,
+     "draw": 11.8,
+     "home_win": 82.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -541,9 +617,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 7.3,
-     "draw": 13.2,
-     "home_win": 79.5
+     "away_win": 6.3,
+     "draw": 12.6,
+     "home_win": 81.1
     },
     "effect": "favori renforcé",
     "home": {
@@ -814,7 +890,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 2 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 81,
+       "value": 56,
        "weight": 7
       },
       {
@@ -837,7 +913,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 33
+     "value": 31
     },
     "motivation": {
      "components": [
@@ -1620,7 +1696,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 19.7 % des buts de l'équipe manquants",
-       "value": 37,
+       "value": 20,
        "weight": 7
       },
       {
@@ -1643,7 +1719,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 80
+     "value": 79
     },
     "motivation": {
      "components": [
@@ -1998,30 +2074,30 @@
  "key": "fd-564773",
  "kickoff": "2026-12-05T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le RC Celta de Vigo traverse une période délicate avec des difficultés offensives marquées en déplacement. L'équipe cherche à réagir malgré une série négative de matchs sans victoire.",
+  "adversaire_fr": "Le RC Celta de Vigo présente des difficultés offensives notables, tournant à moins d'un but marqué par match en championnat. L'équipe peine particulièrement en déplacement et reste sur une série de résultats négatifs. Sa défense encaisse régulièrement, ce qui l'expose face aux meilleures attaques de la compétition.",
   "available": true,
-  "conclusion_fr": "Lamine Yamal est forfait pour ce match en raison d'une blessure à la cuisse. Le niveau de confiance est moyen en raison des incertitudes sur l'effectif et des estimations statistiques.",
+  "conclusion_fr": "En raison de la longue absence confirmée de M. Roman côté adverse, le FC Barcelona aborde ce match en position de force malgré ses propres forfaits. La dynamique actuelle penche nettement en faveur des locaux selon les estimations statistiques. Le niveau de confiance pour ce pronostic est moyen.",
   "confiance": "faible",
   "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le FC Barcelona joue pour conforter sa place de leader et sa course au titre en Primera Division. Le RC Celta de Vigo lutte pour son maintien en championnat.",
-  "facts_hash": "6a39bb033317",
-  "generated_at": "2026-12-05T13:37:42Z",
+  "enjeux_fr": "Le FC Barcelona vise la victoire pour conforter sa première place en Liga et maintenir son avance en tête du classement. De son côté, le RC Celta de Vigo lutte pour s'éloigner de la zone de relégation et cherche des points précieux pour assurer son maintien. Les deux formations abordent cette rencontre avec des objectifs comptables très différents.",
+  "facts_hash": "036421c5a25e",
+  "generated_at": "2026-12-05T14:33:47Z",
   "joueurs_cles": [
    "Raphinha",
-   "Fermín López",
    "Pedri",
    "Dani Olmo",
+   "Fermín López",
    "Pablo Duran",
-   "Iago Aspas"
+   "Ferran Jutglà"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est modérée car, malgré un net avantage statistique et de forme pour le FC Barcelona, plusieurs absences notables pèsent sur l'animation offensive.",
-  "rapport_de_force_fr": "Le FC Barcelona bénéficie d'une forme supérieure avec 86 points contre 33 pour son adversaire. Le modèle statistique indique une estimation de victoire large pour l'équipe à domicile.",
-  "scenario_fr": "Le FC Barcelona devrait dominer la possession et se procurer de nombreuses occasions face au bloc adverse. Le RC Celta de Vigo tentera de résister et de exploiter les contres."
+  "pourquoi_confiance_fr": "La supériorité statistique du FC Barcelona et sa dynamique globale sont très nettes, mais les absences notables dans l'effectif blaugrana et la nature imprévisible du football justifient une prudence mesurée.",
+  "rapport_de_force_fr": "Le FC Barcelona dispose d'un net avantage avec une forme récente bien supérieure et une attaque très prolifique cette saison. Le RC Celta de Vigo traverse une période plus compliquée avec des difficultés récurrentes à s'imposer à l'extérieur. Le modèle statistique confère d'ailleurs un net ascendant aux locaux pour cette affiche.",
+  "scenario_fr": "Le FC Barcelona devrait monopoliser le ballon et imposer un rythme élevé dès les premières minutes pour destabiliser le bloc adverse. Le RC Celta de Vigo cherchera sans doute à faire dos rond et à exploiter les opportunités en contre-attaque. Les Blaugrana tenteront de plier la rencontre rapidement grâce à leur efficacité offensive."
  },
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T14:23:32Z"
+ "updated_at": "2026-12-05T14:33:47Z"
 }
