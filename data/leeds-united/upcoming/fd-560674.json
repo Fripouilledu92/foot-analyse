@@ -415,45 +415,45 @@
    }
   },
   "market": {
-   "bookmaker": "Moyenne du marché",
+   "bookmaker": "Winamax",
    "gap": {
-    "away": -3.2,
-    "draw": -1.7,
-    "home": 4.9
+    "away": -3.8,
+    "draw": -1.2,
+    "home": 5.0
    },
    "implied": {
-    "away": 14.3,
-    "draw": 20.4,
-    "home": 65.3
+    "away": 14.9,
+    "draw": 19.9,
+    "home": 65.2
    },
-   "margin_pct": 6.3,
+   "margin_pct": 11.9,
    "model": {
     "away": 11.1,
     "draw": 18.7,
     "home": 70.2
    },
    "odds": {
-    "away": 6.57,
-    "draw": 4.62,
-    "home": 1.44
+    "away": 6,
+    "draw": 4.5,
+    "home": 1.37
    },
    "open": {
-    "at": "2026-12-04T22:34:48Z",
-    "odds": {
-     "away": 6.57,
-     "draw": 4.62,
-     "home": 1.44
-    }
-   },
-   "previous": {
-    "at": "2026-12-04T22:19:20Z",
+    "at": "2026-12-05T11:37:00Z",
     "odds": {
      "away": 6,
      "draw": 4.5,
      "home": 1.37
     }
    },
-   "seen_at": "2026-12-05T11:23:14Z",
+   "previous": {
+    "at": "2026-12-05T11:23:14Z",
+    "odds": {
+     "away": 6.57,
+     "draw": 4.62,
+     "home": 1.44
+    }
+   },
+   "seen_at": "2026-12-05T11:37:00Z",
    "stale": null
   },
   "match": {
@@ -1128,6 +1128,88 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-leeds-ipswich",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Longstaff",
+      "Tanaka"
+     ],
+     "resume": "Compositions pour le match de Premier League entre Leeds United et Ipswich Town.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "tarik-muharemovic-appels-statistiques",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Tarik Muharemovic"
+     ],
+     "resume": "Leeds United va recevoir de nombreux appels concernant Tarik Muharemovic suite à la révélation de nouvelles statistiques.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "manchester-city-leeds-resultat",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 22,
+     "personnes": [
+      "Daniel Farke",
+      "Erling Haaland"
+     ],
+     "resume": "Manchester City s'impose 2-0 contre Leeds United en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "bournemouth-leeds-resultat",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Bournemouth s'impose face à Leeds sur le score de 2-0 en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "chelsea-leeds-resultat",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Leeds s'impose largement 4-1 sur la pelouse de Chelsea en Premier League.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "conférence-presse-gary-oneil-ipswich",
+     "confirme": true,
+     "date": "2026-12-04",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Gary O'Neil"
+     ],
+     "resume": "Conférence de presse de Gary O'Neil avant le match Leeds United contre Ipswich Town.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "okafor-confiance-farke",
      "confirme": true,
@@ -1161,12 +1243,13 @@
     {
      "categorie": "vie_du_groupe",
      "cle": "lockout-toxique-bamford",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "personnes": [
+      "Daniel Farke",
       "Patrick Bamford"
      ],
      "resume": "Patrick Bamford révèle une mise à l'écart toxique à Leeds.",
@@ -1185,21 +1268,6 @@
      ],
      "resume": "Conférence de presse de Daniel Farke avant Leeds United contre Ipswich Town.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "manchester-city-leeds-resultat",
-     "confirme": true,
-     "date": "2026-12-03",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 21,
-     "personnes": [
-      "Daniel Farke",
-      "Erling Haaland"
-     ],
-     "resume": "Manchester City s'impose 2-0 contre Leeds United en Premier League.",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -1447,8 +1515,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 3 positive(s), 0 négative(s)",
-       "value": 100,
+       "raw": "4 déclaration(s) : 3 positive(s), 0 négative(s)",
+       "value": 88,
        "weight": 25
       },
       {
@@ -1479,7 +1547,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 65
+     "value": 62
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1700,5 +1768,5 @@
  "opponent": "Ipswich Town FC",
  "opponent_fd_id": 349,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T11:23:16Z"
+ "updated_at": "2026-12-05T11:37:02Z"
 }
