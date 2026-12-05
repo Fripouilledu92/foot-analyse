@@ -97,14 +97,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 15.2,
+   "away_clean_sheet": 15.1,
    "away_win": 31.8,
    "base": {
-    "away_win": 34.3,
+    "away_win": 34.2,
     "draw": 23.2,
-    "home_win": 42.5
+    "home_win": 42.6
    },
-   "both_score": 66.6,
+   "both_score": 66.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -118,7 +118,7 @@
     "away": 1.54,
     "home": 1.89
    },
-   "home_clean_sheet": 21.5,
+   "home_clean_sheet": 21.4,
    "home_win": 45.3,
    "kind": "estimation",
    "levels": {
@@ -167,10 +167,10 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.5,
+   "over_2_5": 66.6,
    "score_grid": [
     [
-     3.3,
+     3.2,
      5.0,
      3.8,
      2.0,
@@ -195,11 +195,11 @@
      5.6,
      4.3,
      2.2,
-     0.8
+     0.9
     ],
     [
      1.7,
-     2.6,
+     2.7,
      2.0,
      1.0,
      0.4
@@ -210,7 +210,7 @@
      "away_win": 34.4,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 22.5,
-     "home_win": 43.1,
+     "home_win": 43.2,
      "label": "Résultats et occasions de la saison"
     },
     {
@@ -493,7 +493,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.4",
+       "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 42,
        "weight": 5
       },
@@ -761,6 +761,23 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "forme-arda-guler",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Antonio Rüdiger",
+      "Arda Güler",
+      "José Mourinho",
+      "Mesut Özil"
+     ],
+     "resume": "Un Arda Güler étincelant ramène le Real à Saint-Sébastien sur le chemin de la victoire.",
+     "ton": "positif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "volonte-depart-endrick-milan",
      "confirme": true,
@@ -788,7 +805,7 @@
      "impact": "fort",
      "nb_sources": 33,
      "personnes": [
-      "Arda Guler",
+      "Arda Güler",
       "Eduardo Camavinga",
       "Jose Mourinho",
       "Jude Bellingham",
@@ -812,23 +829,6 @@
      ],
      "resume": "Mourinho et la 'pique' au VAR : « Tu es calme, mon ami. Reste tranquille, bois ton petit café... »",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "forme-arda-guler",
-     "confirme": true,
-     "date": "2026-12-03",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Antonio Rüdiger",
-      "Arda Guler",
-      "José Mourinho",
-      "Mesut Özil"
-     ],
-     "resume": "Un Arda Güler étincelant ramène le Real à Saint-Sébastien sur le chemin de la victoire.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -883,7 +883,7 @@
      "nb_sources": 46,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Guler",
+      "Arda Güler",
       "Eduardo Camavinga",
       "José Mourinho",
       "Kylian Mbappé",
@@ -1278,7 +1278,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1669,5 +1669,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T19:23:05Z"
+ "updated_at": "2026-12-05T19:38:04Z"
 }

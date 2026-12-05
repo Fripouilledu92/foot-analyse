@@ -398,8 +398,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 48,
-    "team": 52
+    "opponent": 40,
+    "team": 48
    }
   },
   "head_to_head": [],
@@ -407,9 +407,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 13.3,
-    "draw": -4.7,
-    "home": -8.6
+    "away": 13.7,
+    "draw": -4.9,
+    "home": -8.8
    },
    "implied": {
     "away": 59.4,
@@ -418,9 +418,9 @@
    },
    "margin_pct": 7.9,
    "model": {
-    "away": 72.7,
-    "draw": 16.2,
-    "home": 11.1
+    "away": 73.1,
+    "draw": 16.0,
+    "home": 10.9
    },
    "odds": {
     "away": 1.56,
@@ -443,7 +443,7 @@
      "home": 3.95
     }
    },
-   "seen_at": "2026-12-05T19:23:03Z",
+   "seen_at": "2026-12-05T19:38:02Z",
    "stale": null
   },
   "match": {
@@ -466,29 +466,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 42.7,
-   "away_win": 72.7,
+   "away_clean_sheet": 42.9,
+   "away_win": 73.1,
    "base": {
     "away_win": 67.3,
     "draw": 17.5,
     "home_win": 15.2
    },
-   "both_score": 52.0,
+   "both_score": 51.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 27,
-    "goal_shift_pct": 6.2,
+    "goal_shift_pct": 6.8,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": 8
    },
-   "draw": 16.2,
+   "draw": 16.0,
    "expected_goals": {
-    "away": 2.39,
+    "away": 2.4,
     "home": 0.85
    },
-   "home_clean_sheet": 9.2,
-   "home_win": 11.1,
+   "home_clean_sheet": 9.1,
+   "home_win": 10.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -505,17 +505,17 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.0
+     "probability": 7.9
     }
    ],
    "matches_used": {
@@ -523,32 +523,32 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.8,
+   "over_2_5": 63.0,
    "score_grid": [
     [
      3.9,
-     9.4,
+     9.3,
      11.2,
-     8.9,
-     5.3
+     9.0,
+     5.4
     ],
     [
      3.3,
-     8.0,
+     7.9,
      9.5,
      7.6,
-     4.5
+     4.6
     ],
     [
      1.4,
-     3.4,
-     4.1,
+     3.3,
+     4.0,
      3.2,
      1.9
     ],
     [
      0.4,
-     1.0,
+     0.9,
      1.1,
      0.9,
      0.5
@@ -577,17 +577,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 71.4,
-     "detail": "forme : avantage FC Twente '65 (27 pts) ; motivation et enjeu : avantage FC Twente '65 (4 pts)",
-     "draw": 17.0,
-     "home_win": 11.6,
+     "away_win": 71.8,
+     "detail": "forme : avantage FC Twente '65 (27 pts) ; motivation et enjeu : avantage FC Twente '65 (8 pts)",
+     "draw": 16.8,
+     "home_win": 11.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 72.7,
+     "away_win": 73.1,
      "detail": "Équilibré contre Équilibré : favori renforcé",
-     "draw": 16.2,
-     "home_win": 11.1,
+     "draw": 16.0,
+     "home_win": 10.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -600,9 +600,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 71.4,
-     "draw": 17.0,
-     "home_win": 11.6
+     "away_win": 71.8,
+     "draw": 16.8,
+     "home_win": 11.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -614,7 +614,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 127,
+    "matches": 128,
     "with_xg": 126
    }
   },
@@ -763,16 +763,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.77",
-       "value": 35,
+       "raw": "0.8 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.76",
+       "value": 36,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.2 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.77",
-       "value": 37,
+       "raw": "2.2 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.76",
+       "value": 36,
        "weight": 8
       },
       {
@@ -795,7 +795,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.75 pt par match en menant à la mi-temps (4 matchs), moyenne 2.4",
+       "raw": "1.75 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 36,
        "weight": 5
       },
@@ -851,8 +851,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 89 % en cas de défaite, soit 9 points d'écart",
-       "value": 37,
+       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 91 % en cas de défaite, soit 5 points d'écart",
+       "value": 24,
        "weight": 35
       },
       {
@@ -899,7 +899,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 48
+     "value": 40
     },
     "rest_days": 7.8,
     "win_stats": {
@@ -1091,8 +1091,8 @@
     "points": 17,
     "points_gap": {
      "18e (premier relégable)": 10,
-     "1er": -16,
-     "4e (dernière place en Ligue des champions)": -11,
+     "1er": -18,
+     "4e (dernière place en Ligue des champions)": -10,
      "6e (Europe)": -9
     },
     "position": 11,
@@ -1439,7 +1439,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.8 but par match sur les 5 derniers, 2.41 sur la saison, moyenne des compétitions 1.77",
+       "raw": "1.8 but par match sur les 5 derniers, 2.41 sur la saison, moyenne des compétitions 1.76",
        "value": 63,
        "weight": 8
       },
@@ -1447,8 +1447,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.77",
-       "value": 82,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.76",
+       "value": 81,
        "weight": 8
       },
       {
@@ -1471,7 +1471,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.4",
+       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -1527,8 +1527,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 16 % de chances en cas de victoire, 7 % en cas de défaite, soit 9 points d'écart",
-       "value": 38,
+       "raw": "objectif le plus en jeu : Titre ; 15 % de chances en cas de victoire, 7 % en cas de défaite, soit 7 points d'écart",
+       "value": 32,
        "weight": 35
       },
       {
@@ -1575,7 +1575,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 59
+     "value": 56
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -1802,8 +1802,8 @@
     "points": 30,
     "points_gap": {
      "18e (premier relégable)": 23,
-     "1er": -3,
-     "4e (dernière place en Ligue des champions)": 2,
+     "1er": -5,
+     "4e (dernière place en Ligue des champions)": 3,
      "6e (Europe)": 4
     },
     "position": 2,
@@ -1824,5 +1824,5 @@
  "opponent": "Go Ahead Eagles",
  "opponent_fd_id": 718,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T19:23:05Z"
+ "updated_at": "2026-12-05T19:38:04Z"
 }

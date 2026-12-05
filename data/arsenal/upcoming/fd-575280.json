@@ -67,9 +67,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.6,
+    "away": -1.7,
     "draw": 0.5,
-    "home": 1.0
+    "home": 1.1
    },
    "implied": {
     "away": 35.0,
@@ -78,9 +78,9 @@
    },
    "margin_pct": 12.2,
    "model": {
-    "away": 33.4,
+    "away": 33.3,
     "draw": 23.1,
-    "home": 43.5
+    "home": 43.6
    },
    "odds": {
     "away": 2.55,
@@ -116,14 +116,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 15.9,
-   "away_win": 33.4,
+   "away_clean_sheet": 15.8,
+   "away_win": 33.3,
    "base": {
-    "away_win": 34.3,
+    "away_win": 34.2,
     "draw": 23.2,
-    "home_win": 42.5
+    "home_win": 42.6
    },
-   "both_score": 66.7,
+   "both_score": 66.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -138,7 +138,7 @@
     "home": 1.84
    },
    "home_clean_sheet": 20.6,
-   "home_win": 43.5,
+   "home_win": 43.6,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -186,7 +186,7 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.4,
+   "over_2_5": 66.5,
    "score_grid": [
     [
      3.3,
@@ -219,7 +219,7 @@
     [
      1.6,
      2.5,
-     1.9,
+     2.0,
      1.0,
      0.4
     ]
@@ -229,21 +229,21 @@
      "away_win": 34.4,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 22.5,
-     "home_win": 43.1,
+     "home_win": 43.2,
      "label": "Résultats et occasions de la saison"
     },
     {
      "away_win": 33.4,
      "detail": "forme : avantage Real Madrid CF (26 pts) ; motivation et enjeu : avantage Arsenal FC (44 pts)",
      "draw": 22.4,
-     "home_win": 44.2,
+     "home_win": 44.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 33.4,
+     "away_win": 33.3,
      "detail": "Équilibré contre Spectacle : résultat plus incertain",
      "draw": 23.1,
-     "home_win": 43.5,
+     "home_win": 43.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -258,7 +258,7 @@
     "before": {
      "away_win": 33.4,
      "draw": 22.4,
-     "home_win": 44.2
+     "home_win": 44.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -392,7 +392,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.6 but par match sur les 5 derniers, 3.6 sur la saison, moyenne des compétitions 1.59",
+       "raw": "3.6 but par match sur les 5 derniers, 3.6 sur la saison, moyenne des compétitions 1.58",
        "value": 100,
        "weight": 8
       },
@@ -400,8 +400,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.6 sur la saison, moyenne 1.59",
-       "value": 50,
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.6 sur la saison, moyenne 1.58",
+       "value": 49,
        "weight": 8
       },
       {
@@ -424,7 +424,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -937,15 +937,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.61 sur la saison, moyenne des compétitions 1.59",
-       "value": 47,
+       "raw": "1.4 but par match sur les 5 derniers, 1.61 sur la saison, moyenne des compétitions 1.58",
+       "value": 48,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 0.78 sur la saison, moyenne 1.59",
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 0.78 sur la saison, moyenne 1.58",
        "value": 81,
        "weight": 8
       },
@@ -969,7 +969,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.4",
+       "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
        "value": 45,
        "weight": 5
       },
@@ -1355,5 +1355,5 @@
  "opponent": "Real Madrid CF",
  "opponent_fd_id": 86,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-05T19:23:05Z"
+ "updated_at": "2026-12-05T19:38:04Z"
 }
