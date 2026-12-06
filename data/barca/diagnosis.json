@@ -1227,15 +1227,6 @@
    "detail": [
     {
      "competition": "PD",
-     "date": "2026-10-25T20:00:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": true,
-     "opponent": "Real Madrid CF",
-     "result": "D"
-    },
-    {
-     "competition": "PD",
      "date": "2026-10-31T20:00:00Z",
      "goals_against": 1,
      "goals_for": 6,
@@ -1269,25 +1260,25 @@
      "home": true,
      "opponent": "Club Atlético de Madrid",
      "result": "V"
+    },
+    {
+     "competition": "PD",
+     "date": "2026-12-05T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "RC Celta de Vigo",
+     "result": "V"
     }
    ],
-   "goals_against": 6,
-   "goals_for": 15,
+   "goals_against": 5,
+   "goals_for": 18,
    "matches": 5,
-   "points": 12,
-   "sequence": "DVVVV"
+   "points": 15,
+   "sequence": "VVVVV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "PD",
-     "date": "2026-11-08T20:00:00Z",
-     "goals_against": 1,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "Club Atlético de Madrid",
-     "result": "V"
-    },
     {
      "competition": "PD",
      "date": "2026-11-22T13:00:00Z",
@@ -1323,10 +1314,19 @@
      "home": true,
      "opponent": "Club Atlético de Madrid",
      "result": "V"
+    },
+    {
+     "competition": "PD",
+     "date": "2026-12-05T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "RC Celta de Vigo",
+     "result": "V"
     }
    ],
    "goals_against": 6,
-   "goals_for": 16,
+   "goals_for": 18,
    "matches": 5,
    "points": 15,
    "sequence": "VVVVV"
@@ -1345,7 +1345,7 @@
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.7 pt par match sur 20 matchs",
+     "raw": "2.71 pt par match sur 21 matchs",
      "value": 90,
      "weight": 10
     },
@@ -1361,7 +1361,7 @@
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "3.2 but par match sur les 5 derniers, 3.8 sur la saison, moyenne des compétitions 1.63",
+     "raw": "3.6 but par match sur les 5 derniers, 3.81 sur la saison, moyenne des compétitions 1.63",
      "value": 100,
      "weight": 8
     },
@@ -1369,7 +1369,7 @@
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.63",
+     "raw": "1.2 but encaissé par match sur les 5 derniers, 1.19 sur la saison, moyenne 1.63",
      "value": 72,
      "weight": 8
     },
@@ -1393,7 +1393,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "3.0 pt par match en menant à la mi-temps (14 matchs), moyenne 2.41",
+     "raw": "3.0 pt par match en menant à la mi-temps (15 matchs), moyenne 2.41",
      "value": 100,
      "weight": 5
     },
@@ -1409,8 +1409,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "1.6 but d'écart par match en seconde période",
-     "value": 98,
+     "raw": "1.62 but d'écart par match en seconde période",
+     "value": 99,
      "weight": 6
     },
     {
@@ -1433,8 +1433,8 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
@@ -1508,7 +1508,7 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "7 victoire(s) de suite",
+     "raw": "8 victoire(s) de suite",
      "value": 100,
      "weight": 12
     },
@@ -1756,7 +1756,7 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 95.2
+      "probability": 98.1
      },
      {
       "key": "top4",
@@ -1777,10 +1777,10 @@
    }
   },
   "season_record": {
-   "goals_against": 24,
-   "goals_for": 76,
-   "played": 20,
-   "sequence": "VVVVVVVVVVVDDVVVVVVV"
+   "goals_against": 25,
+   "goals_for": 80,
+   "played": 21,
+   "sequence": "VVVVVVVVVVVDDVVVVVVVV"
   },
   "staff": {
    "coach": "H. Flick",
@@ -1837,7 +1837,7 @@
   },
   "style": {
    "close_pct": 33,
-   "goals_per_match": 4.67,
+   "goals_per_match": 4.83,
    "label": "Spectacle",
    "matches": 12,
    "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -1874,40 +1874,40 @@
      "won": 4
     },
     "PD": {
-     "clean_sheet_pct": 26.7,
+     "clean_sheet_pct": 25.0,
      "draw": 0,
      "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 1.13,
-     "goals_for_per_game": 3.87,
+     "goals_against_per_game": 1.12,
+     "goals_for_per_game": 3.88,
      "lost": 1,
-     "played": 15,
-     "points_per_game": 2.8,
-     "scored_2_plus_pct": 93.3,
-     "unbeaten_pct": 93.3,
-     "win_pct": 93.3,
-     "won": 14
+     "played": 16,
+     "points_per_game": 2.81,
+     "scored_2_plus_pct": 93.8,
+     "unbeaten_pct": 93.8,
+     "win_pct": 93.8,
+     "won": 15
     }
    },
    "home": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 27.3,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.1,
-    "goals_for_per_game": 3.7,
+    "goals_against_per_game": 1.09,
+    "goals_for_per_game": 3.73,
     "lost": 1,
-    "played": 10,
-    "points_per_game": 2.7,
-    "scored_2_plus_pct": 90.0,
-    "unbeaten_pct": 90.0,
-    "win_pct": 90.0,
-    "won": 9
+    "played": 11,
+    "points_per_game": 2.73,
+    "scored_2_plus_pct": 90.9,
+    "unbeaten_pct": 90.9,
+    "win_pct": 90.9,
+    "won": 10
    },
    "last10": {
     "clean_sheet_pct": 10.0,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.5,
-    "goals_for_per_game": 3.3,
+    "goals_against_per_game": 1.4,
+    "goals_for_per_game": 3.2,
     "lost": 2,
     "played": 10,
     "points_per_game": 2.4,
@@ -1921,7 +1921,7 @@
     "draw": 0,
     "failed_to_score_pct": 0.0,
     "goals_against_per_game": 1.2,
-    "goals_for_per_game": 3.2,
+    "goals_for_per_game": 3.6,
     "lost": 0,
     "played": 5,
     "points_per_game": 3.0,
@@ -1931,40 +1931,40 @@
     "won": 5
    },
    "overall": {
-    "clean_sheet_pct": 25.0,
+    "clean_sheet_pct": 23.8,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 3.8,
+    "goals_against_per_game": 1.19,
+    "goals_for_per_game": 3.81,
     "lost": 2,
-    "played": 20,
-    "points_per_game": 2.7,
-    "scored_2_plus_pct": 95.0,
-    "unbeaten_pct": 90.0,
-    "win_pct": 90.0,
-    "won": 18
+    "played": 21,
+    "points_per_game": 2.71,
+    "scored_2_plus_pct": 95.2,
+    "unbeaten_pct": 90.5,
+    "win_pct": 90.5,
+    "won": 19
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 7,
+    "current_unbeaten": 8,
     "current_winless": 0,
-    "current_wins": 7,
+    "current_wins": 8,
     "longest_unbeaten": 11,
     "longest_wins": 11
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 42.9,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.83,
-    "goals_for_per_game": 4.5,
+    "goals_against_per_game": 0.86,
+    "goals_for_per_game": 4.43,
     "lost": 0,
-    "played": 6,
+    "played": 7,
     "points_per_game": 3.0,
     "scored_2_plus_pct": 100.0,
     "unbeaten_pct": 100.0,
     "win_pct": 100.0,
-    "won": 6
+    "won": 7
    },
    "vs_top_half": {
     "clean_sheet_pct": 11.1,
@@ -1997,5 +1997,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Barcelona",
- "updated_at": "2026-12-06T18:06:15Z"
+ "updated_at": "2026-12-06T18:21:20Z"
 }
