@@ -320,7 +320,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.33 but par match sur les 5 derniers, 1.33 sur la saison, moyenne des compétitions 1.75",
+       "raw": "1.33 but par match sur les 5 derniers, 1.33 sur la saison, moyenne des compétitions 1.77",
        "value": 38,
        "weight": 8
       },
@@ -328,7 +328,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.33 but encaissé par match sur les 5 derniers, 0.33 sur la saison, moyenne 1.75",
+       "raw": "0.33 but encaissé par match sur les 5 derniers, 0.33 sur la saison, moyenne 1.77",
        "value": 100,
        "weight": 8
       },
@@ -580,6 +580,52 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "michel-ecarte-zinchenko-remplacement-wijndal",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "M3ichel",
+      "Míchel",
+      "Owen Wijndal",
+      "Zinchenko"
+     ],
+     "resume": "L'entraîneur Míchel annonce le remplaçant d'Owen Wijndal au poste d'arrière gauche.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "declaration-tolu-arokodare-rester-ajax",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Jordi Cruijff",
+      "Tolu Arokodare"
+     ],
+     "resume": "Tolu Arokodare confirme que l'Ajax a une option d'achat sur son profil.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-timber-arena",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Timber"
+     ],
+     "resume": "Timber déclare que le score de 0-0 dans l'Arena n'est pas suffisant pour l'équipe.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-ajax-fc-den-bosch-5-2",
      "confirme": false,
@@ -595,6 +641,20 @@
      ],
      "resume": "Schéma du match Ajax Amsterdam contre FC Den Bosch se solde sur le score de 5-2.",
      "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-de-jong-psv",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "De Jong"
+     ],
+     "resume": "De Jong comprend que les supporters du PSV soient heureux de la situation de l'Ajax.",
+     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -646,21 +706,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-tolu-arokodare-rester-ajax",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Jordi Cruijff",
-      "Tolu Arokodare"
-     ],
-     "resume": "Arokodare souhaite rester définitivement à l'Ajax après un prêt impressionnant.",
-     "ton": "positif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "arrivee-diego-pugno-ajax",
      "confirme": false,
@@ -683,8 +728,8 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Michel",
       "Mohamed Abdalla",
+      "Míchel",
       "Sheddy Barglan"
      ],
      "resume": "Large victoire ou performance marquante de l'Ajax de Michel.",
@@ -756,22 +801,6 @@
      ],
      "resume": "Le renouvellement d'Ouazane avec l'Ajax est bloqué en raison d'un salaire demandé de 4 à 5 millions d'euros par an.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "michel-ecarte-zinchenko-remplacement-wijndal",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "M3ichel",
-      "Wijndal",
-      "Zinchenko"
-     ],
-     "resume": "Míchel écarte Zinchenko comme solution pour le poste d'arrière gauche de l'Ajax après la blessure de Wijndal.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -970,15 +999,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.2 but par match sur les 5 derniers, 2.53 sur la saison, moyenne des compétitions 1.75",
-       "value": 73,
+       "raw": "2.2 but par match sur les 5 derniers, 2.53 sur la saison, moyenne des compétitions 1.77",
+       "value": 72,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.06 sur la saison, moyenne 1.75",
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.06 sur la saison, moyenne 1.77",
        "value": 94,
        "weight": 8
       },
@@ -1003,7 +1032,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 63,
        "weight": 5
       },
       {
@@ -1074,8 +1103,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 3 positive(s), 0 négative(s)",
-       "value": 88,
+       "raw": "9 déclaration(s) : 4 positive(s), 2 négative(s)",
+       "value": 61,
        "weight": 25
       },
       {
@@ -1106,7 +1135,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 80
+     "value": 74
     },
     "rest_days": 4.3,
     "win_stats": {
@@ -1365,5 +1394,5 @@
  "opponent": "Sint-Truiden",
  "opponent_fd_id": 781146,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T12:36:38Z"
+ "updated_at": "2026-12-06T12:52:12Z"
 }
