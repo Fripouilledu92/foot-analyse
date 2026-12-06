@@ -13,6 +13,10 @@ const safeLink = (u) => (/^https?:\/\//.test(u || "") ? esc(u) : "#");
 const fmt = (iso, opts) => (iso ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", ...opts }).format(new Date(iso)) : "N/A");
 const dateTime = (iso) => fmt(iso, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 const day = (iso) => fmt(iso, { day: "numeric", month: "short" });
+// Un joueur qui marque dans deux compétitions apparaît deux fois dans les listes : on additionne ses buts.
+const topScorers = (list, n = 4) => { const by = new Map();
+  for (const s of list || []) by.set(s.player, (by.get(s.player) || 0) + (s.goals || 0));
+  return [...by].map(([player, goals]) => ({ player, goals })).sort((a, b) => b.goals - a.goals).slice(0, n); };
 const fr = (n, d = 1) => (n === null || n === undefined ? "N/A" : Number(n).toLocaleString("fr-FR", { maximumFractionDigits: d }));
 const pill = (kind, label, icon = "") => `<span class="pill ${kind}">${icon}${esc(label)}</span>`;
 const conf = (c) => (c ? pill("", "confiance " + c) : "");
@@ -365,7 +369,7 @@ function renderMatch(p, team, i, open = i === 0) {
     <p class="sub">${x.standing ? `${x.standing.position}e sur ${x.standing.teams} en ${esc(x.standing.competition)} · ${x.standing.points} pts` : "Classement N/A"}</p>
     <p style="margin:8px 0 4px">${seq(x.form_last5?.sequence)}</p>
     <p class="fine" style="margin-top:4px">${(isTeam ? p.home : !p.home) ? "À domicile" : "À l'extérieur"} ${seq(x.form_venue_last5?.sequence)}</p>
-    <p class="fine">Buteurs : ${(x.scorers || []).slice(0, 4).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
+    <p class="fine">Buteurs : ${topScorers(x.scorers).map((s) => `${esc(s.player)} (${s.goals})`).join(", ") || "N/A"}</p></div>`;
   const fbNote = !fb ? "" : fb.available
     ? `<p class="note">Bilan de ${esc(short(p.opponent))} en ${esc(fb.league)} tiré de <a href="${safeLink(fb.source_url)}" target="_blank" rel="noopener noreferrer">${esc(fb.source)}</a>, d'après ${fb.matches_in_table} matchs saisis, page mise à jour le ${esc(fb.page_updated || "N/A")}. Fiabilité ${esc(fb.reliability)}.</p>
        <div class="chips" style="margin:10px 0">${(fb.scores_list || []).map((r) => `<span class="chip"><span class="res ${esc(r.result)}">${r.goals_for}-${r.goals_against}</span> ${r.home ? "dom." : "ext."} ${esc(short(r.opponent))}</span>`).join("")}</div>

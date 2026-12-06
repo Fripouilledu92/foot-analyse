@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.0,
-    "draw": -2.0,
-    "home": 2.9
+    "away": -0.5,
+    "draw": -1.7,
+    "home": 2.1
    },
    "implied": {
     "away": 29.1,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 28.1,
-    "draw": 25.7,
-    "home": 46.2
+    "away": 28.6,
+    "draw": 26.0,
+    "home": 45.4
    },
    "odds": {
     "away": 2.95,
@@ -212,7 +212,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-05T23:39:53Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Rio Ave FC",
@@ -224,14 +224,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.9,
-   "away_win": 28.1,
+   "away_clean_sheet": 22.7,
+   "away_win": 28.6,
    "base": {
-    "away_win": 27.1,
-    "draw": 25.5,
-    "home_win": 47.4
+    "away_win": 27.6,
+    "draw": 25.8,
+    "home_win": 46.6
    },
-   "both_score": 52.6,
+   "both_score": 52.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -240,40 +240,40 @@
     "level_note": null,
     "motivation_gap": -1
    },
-   "draw": 25.7,
+   "draw": 26.0,
    "expected_goals": {
     "away": 1.12,
-    "home": 1.52
+    "home": 1.48
    },
    "home_clean_sheet": 32.7,
-   "home_win": 46.2,
+   "home_win": 45.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.2
+     "probability": 12.3
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.9
+     "probability": 11.0
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.2
+     "probability": 9.1
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 8.3
     },
     {
      "away": 0,
      "home": 2,
      "probability": 8.2
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -281,64 +281,64 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.1,
+   "over_2_5": 48.2,
    "score_grid": [
     [
-     7.2,
-     8.0,
-     4.5,
+     7.4,
+     8.3,
+     4.6,
      1.7,
      0.5
     ],
     [
-     10.9,
-     12.2,
-     6.8,
-     2.5,
+     11.0,
+     12.3,
+     6.9,
+     2.6,
      0.7
     ],
     [
      8.2,
-     9.2,
-     5.2,
+     9.1,
+     5.1,
      1.9,
      0.5
     ],
     [
-     4.2,
-     4.7,
-     2.6,
-     1.0,
+     4.0,
+     4.5,
+     2.5,
+     0.9,
      0.3
     ],
     [
-     1.6,
-     1.8,
-     1.0,
-     0.4,
+     1.5,
+     1.7,
+     0.9,
+     0.3,
      0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 27.0,
+     "away_win": 27.5,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 25.4,
-     "home_win": 47.6,
+     "draw": 25.7,
+     "home_win": 46.8,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 28.0,
+     "away_win": 28.5,
      "detail": "forme : avantage Rio Ave FC (10 pts) ; motivation et enjeu : avantage CS Marítimo (1 pts)",
-     "draw": 25.6,
-     "home_win": 46.4,
+     "draw": 25.9,
+     "home_win": 45.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.1,
+     "away_win": 28.6,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 25.7,
-     "home_win": 46.2,
+     "draw": 26.0,
+     "home_win": 45.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -351,9 +351,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 28.0,
-     "draw": 25.6,
-     "home_win": 46.4
+     "away_win": 28.5,
+     "draw": 25.9,
+     "home_win": 45.6
     },
     "effect": "presque neutre",
     "home": {
@@ -1487,5 +1487,5 @@
  "opponent": "CS Marítimo",
  "opponent_fd_id": 5575,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-05T23:40:10Z"
+ "updated_at": "2026-12-06T01:42:03Z"
 }
