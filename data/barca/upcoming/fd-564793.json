@@ -220,8 +220,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 45,
-    "team": 51
+    "opponent": 39,
+    "team": 54
    }
   },
   "head_to_head": [],
@@ -237,29 +237,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 0.9,
-   "away_win": 2.2,
+   "away_clean_sheet": 0.8,
+   "away_win": 2.1,
    "base": {
     "away_win": 4.3,
     "draw": 4.9,
     "home_win": 90.8
    },
-   "both_score": 64.3,
+   "both_score": 64.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 66,
-    "goal_shift_pct": 15.1,
+    "goal_shift_pct": 16.2,
     "level_note": null,
-    "motivation_gap": 6
+    "motivation_gap": 15
    },
-   "draw": 2.5,
+   "draw": 2.4,
    "expected_goals": {
-    "away": 1.05,
-    "home": 4.8
+    "away": 1.04,
+    "home": 4.84
    },
-   "home_clean_sheet": 35.1,
-   "home_win": 95.3,
+   "home_clean_sheet": 35.4,
+   "home_win": 95.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -281,12 +281,12 @@
     {
      "away": 0,
      "home": 5,
-     "probability": 6.5
+     "probability": 6.6
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 5.9
+     "probability": 5.8
     }
    ],
    "matches_used": {
@@ -294,7 +294,7 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 92.7,
+   "over_2_5": 92.8,
    "score_grid": [
     [
      0.3,
@@ -304,7 +304,7 @@
      0.0
     ],
     [
-     1.5,
+     1.4,
      1.5,
      0.8,
      0.3,
@@ -312,16 +312,16 @@
     ],
     [
      3.5,
-     3.7,
+     3.6,
      1.9,
-     0.7,
+     0.6,
      0.2
     ],
     [
      5.6,
-     5.9,
-     3.1,
-     1.1,
+     5.8,
+     3.0,
+     1.0,
      0.3
     ],
     [
@@ -341,17 +341,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 3.1,
-     "detail": "forme : avantage FC Barcelona (66 pts) ; motivation et enjeu : avantage FC Barcelona (6 pts)",
-     "draw": 5.3,
-     "home_win": 91.6,
+     "away_win": 3.0,
+     "detail": "forme : avantage FC Barcelona (66 pts) ; motivation et enjeu : avantage FC Barcelona (15 pts)",
+     "draw": 5.1,
+     "home_win": 91.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 2.2,
+     "away_win": 2.1,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 2.5,
-     "home_win": 95.3,
+     "draw": 2.4,
+     "home_win": 95.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -364,9 +364,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 3.1,
-     "draw": 5.3,
-     "home_win": 91.6
+     "away_win": 3.0,
+     "draw": 5.1,
+     "home_win": 91.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -378,7 +378,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 149,
+    "matches": 150,
     "with_xg": 141
    }
   },
@@ -527,16 +527,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.49",
-       "value": 49,
+       "raw": "1.2 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.5",
+       "value": 48,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "3.2 but encaissé par match sur les 5 derniers, 1.9 sur la saison, moyenne 1.49",
-       "value": 14,
+       "raw": "3.2 but encaissé par match sur les 5 derniers, 1.9 sur la saison, moyenne 1.5",
+       "value": 15,
        "weight": 8
       },
       {
@@ -615,8 +615,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 20 % de chances en cas de victoire, 8 % en cas de défaite, soit 12 points d'écart",
-       "value": 36,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 16 % de chances en cas de victoire, 9 % en cas de défaite, soit 7 points d'écart",
+       "value": 25,
        "weight": 35
       },
       {
@@ -663,7 +663,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 45
+     "value": 39
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1449,7 +1449,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.6 but par match sur les 5 derniers, 3.81 sur la saison, moyenne des compétitions 1.63",
+       "raw": "3.6 but par match sur les 5 derniers, 3.81 sur la saison, moyenne des compétitions 1.65",
        "value": 100,
        "weight": 8
       },
@@ -1457,8 +1457,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.19 sur la saison, moyenne 1.63",
-       "value": 72,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.19 sur la saison, moyenne 1.65",
+       "value": 73,
        "weight": 8
       },
       {
@@ -1537,8 +1537,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 98 % de chances en cas de victoire, 94 % en cas de défaite, soit 3 points d'écart",
-       "value": 20,
+       "raw": "objectif le plus en jeu : Titre ; 99 % de chances en cas de victoire, 94 % en cas de défaite, soit 5 points d'écart",
+       "value": 25,
        "weight": 35
       },
       {
@@ -1585,7 +1585,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 58
+     "value": 60
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1904,5 +1904,5 @@
  "opponent": "Real Sociedad de Fútbol",
  "opponent_fd_id": 92,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T21:42:55Z"
+ "updated_at": "2026-12-06T22:19:14Z"
 }

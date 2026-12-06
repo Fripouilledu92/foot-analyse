@@ -1326,15 +1326,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "PD",
-     "date": "2026-10-25T15:15:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "RC Celta de Vigo",
-     "result": "N"
-    },
-    {
      "competition": "CL",
      "date": "2026-11-04T20:00:00Z",
      "goals_against": 2,
@@ -1369,13 +1360,22 @@
      "home": false,
      "opponent": "ŠK Slovan Bratislava",
      "result": "V"
+    },
+    {
+     "competition": "PD",
+     "date": "2026-12-06T20:00:00Z",
+     "goals_against": 5,
+     "goals_for": 6,
+     "home": false,
+     "opponent": "Club Atlético de Madrid",
+     "result": "V"
     }
    ],
-   "goals_against": 3,
-   "goals_for": 6,
+   "goals_against": 8,
+   "goals_for": 12,
    "matches": 5,
-   "points": 8,
-   "sequence": "NDVNV"
+   "points": 10,
+   "sequence": "DVNVV"
   },
   "form_home_last5": {
    "detail": [
@@ -1434,15 +1434,6 @@
   "form_last5": {
    "detail": [
     {
-     "competition": "CL",
-     "date": "2026-11-04T20:00:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Borussia Dortmund",
-     "result": "D"
-    },
-    {
      "competition": "PD",
      "date": "2026-11-08T13:00:00Z",
      "goals_against": 0,
@@ -1477,13 +1468,22 @@
      "home": true,
      "opponent": "Rayo Vallecano de Madrid",
      "result": "D"
+    },
+    {
+     "competition": "PD",
+     "date": "2026-12-06T20:00:00Z",
+     "goals_against": 5,
+     "goals_for": 6,
+     "home": false,
+     "opponent": "Club Atlético de Madrid",
+     "result": "V"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 6,
+   "goals_against": 7,
+   "goals_for": 11,
    "matches": 5,
-   "points": 7,
-   "sequence": "DVNVD"
+   "points": 10,
+   "sequence": "VNVDV"
   },
   "form_score": {
    "components": [
@@ -1491,40 +1491,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "7 pts sur 15 possibles",
-     "value": 47,
+     "raw": "10 pts sur 15 possibles",
+     "value": 67,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.05 pt par match sur 19 matchs",
-     "value": 68,
+     "raw": "2.1 pt par match sur 20 matchs",
+     "value": 70,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "1.4 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-     "value": 33,
+     "raw": "2.0 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
+     "value": 75,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.2 but par match sur les 5 derniers, 1.63 sur la saison, moyenne des compétitions 1.63",
-     "value": 43,
+     "raw": "2.2 but par match sur les 5 derniers, 1.85 sur la saison, moyenne des compétitions 1.65",
+     "value": 65,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 1.21 sur la saison, moyenne 1.63",
-     "value": 82,
+     "raw": "1.4 but encaissé par match sur les 5 derniers, 1.4 sur la saison, moyenne 1.65",
+     "value": 62,
      "weight": 8
     },
     {
@@ -1539,7 +1539,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+     "raw": "2.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
      "value": 100,
      "weight": 5
     },
@@ -1555,7 +1555,7 @@
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "3.0 pt par match au match suivant une défaite (3 fois)",
+     "raw": "3.0 pt par match au match suivant une défaite (4 fois)",
      "value": 100,
      "weight": 5
     },
@@ -1563,8 +1563,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.11 but d'écart par match en seconde période",
-     "value": 53,
+     "raw": "0.2 but d'écart par match en seconde période",
+     "value": 56,
      "weight": 6
     },
     {
@@ -1587,15 +1587,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 62
+   "value": 72
   },
   "internal_issues": [
    {
@@ -1685,8 +1685,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 défaite(s) de suite",
-     "value": 42,
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
      "weight": 12
     },
     {
@@ -1712,7 +1712,7 @@
    "kickoff": "2026-12-09T17:45:00Z",
    "kind": "estimation",
    "opponent": "Como 1907",
-   "value": 71
+   "value": 74
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1721,8 +1721,8 @@
    "depth": {
     "note": "sur les buteurs connus du classement des buteurs",
     "scorers": 6,
-    "top1_pct": 24,
-    "top3_pct": 64,
+    "top1_pct": 22,
+    "top3_pct": 59,
     "top_scorer": "Cucho Hernández"
    },
    "finishing": 0.2,
@@ -1742,7 +1742,7 @@
    {
     "assists": null,
     "competition": "PD",
-    "goals": 4,
+    "goals": 5,
     "played": 12,
     "player": "Abdessamad Ezzalzouli"
    },
@@ -1796,17 +1796,17 @@
     "player": "Isco"
    },
    {
+    "assists": 1,
+    "competition": "PD",
+    "goals": 2,
+    "played": 14,
+    "player": "Troy Parrott"
+   },
+   {
     "assists": null,
     "competition": "CL",
     "goals": 1,
     "played": 5,
-    "player": "Troy Parrott"
-   },
-   {
-    "assists": 1,
-    "competition": "PD",
-    "goals": 1,
-    "played": 14,
     "player": "Troy Parrott"
    }
   ],
@@ -1837,12 +1837,12 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 50.2
+      "probability": 66.1
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 84.5
+      "probability": 93.5
      },
      {
       "key": "safe",
@@ -1853,10 +1853,10 @@
    }
   },
   "season_record": {
-   "goals_against": 23,
-   "goals_for": 31,
-   "played": 19,
-   "sequence": "VVDVVVVNVVDVNVDVNVD"
+   "goals_against": 28,
+   "goals_for": 37,
+   "played": 20,
+   "sequence": "VVDVVVVNVVDVNVDVNVDV"
   },
   "staff": {
    "coach": "Manuel Pellegrini",
@@ -1894,8 +1894,8 @@
     "competition": "Primera Division",
     "draw": 3,
     "goal_difference": 5,
-    "goals_against": 20,
-    "goals_for": 25,
+    "goals_against": 22,
+    "goals_for": 27,
     "lost": 3,
     "matchday": 23,
     "played": 15,
@@ -1913,7 +1913,7 @@
   },
   "style": {
    "close_pct": 67,
-   "goals_per_match": 2.92,
+   "goals_per_match": 3.67,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1921,18 +1921,18 @@
   "team": "Real Betis Balompié",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 36.4,
     "draw": 3,
-    "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 1.5,
+    "failed_to_score_pct": 9.1,
+    "goals_against_per_game": 1.55,
+    "goals_for_per_game": 1.91,
     "lost": 2,
-    "played": 10,
-    "points_per_game": 1.8,
-    "scored_2_plus_pct": 50.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 50.0,
-    "won": 5
+    "played": 11,
+    "points_per_game": 1.91,
+    "scored_2_plus_pct": 54.5,
+    "unbeaten_pct": 81.8,
+    "win_pct": 54.5,
+    "won": 6
    },
    "by_competition": {
     "CL": {
@@ -1950,18 +1950,18 @@
      "won": 4
     },
     "PD": {
-     "clean_sheet_pct": 42.9,
+     "clean_sheet_pct": 40.0,
      "draw": 3,
-     "failed_to_score_pct": 14.3,
-     "goals_against_per_game": 1.21,
-     "goals_for_per_game": 1.5,
+     "failed_to_score_pct": 13.3,
+     "goals_against_per_game": 1.47,
+     "goals_for_per_game": 1.8,
      "lost": 3,
-     "played": 14,
-     "points_per_game": 1.93,
-     "scored_2_plus_pct": 42.9,
-     "unbeaten_pct": 78.6,
-     "win_pct": 57.1,
-     "won": 8
+     "played": 15,
+     "points_per_game": 2.0,
+     "scored_2_plus_pct": 46.7,
+     "unbeaten_pct": 80.0,
+     "win_pct": 60.0,
+     "won": 9
     }
    },
    "home": {
@@ -1982,8 +1982,8 @@
     "clean_sheet_pct": 40.0,
     "draw": 2,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 1.4,
+    "goals_against_per_game": 1.5,
+    "goals_for_per_game": 1.7,
     "lost": 3,
     "played": 10,
     "points_per_game": 1.7,
@@ -1996,35 +1996,35 @@
     "clean_sheet_pct": 40.0,
     "draw": 1,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 0.8,
-    "goals_for_per_game": 1.2,
-    "lost": 2,
+    "goals_against_per_game": 1.4,
+    "goals_for_per_game": 2.2,
+    "lost": 1,
     "played": 5,
-    "points_per_game": 1.4,
-    "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 60.0,
-    "win_pct": 40.0,
-    "won": 2
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 60.0,
+    "unbeaten_pct": 80.0,
+    "win_pct": 60.0,
+    "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 42.1,
+    "clean_sheet_pct": 40.0,
     "draw": 3,
-    "failed_to_score_pct": 10.5,
-    "goals_against_per_game": 1.21,
-    "goals_for_per_game": 1.63,
+    "failed_to_score_pct": 10.0,
+    "goals_against_per_game": 1.4,
+    "goals_for_per_game": 1.85,
     "lost": 4,
-    "played": 19,
-    "points_per_game": 2.05,
-    "scored_2_plus_pct": 47.4,
-    "unbeaten_pct": 78.9,
-    "win_pct": 63.2,
-    "won": 12
+    "played": 20,
+    "points_per_game": 2.1,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 80.0,
+    "win_pct": 65.0,
+    "won": 13
    },
    "streaks": {
-    "current_losses": 1,
-    "current_unbeaten": 0,
-    "current_winless": 1,
-    "current_wins": 0,
+    "current_losses": 0,
+    "current_unbeaten": 1,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 7,
     "longest_wins": 4
    },
@@ -2043,18 +2043,18 @@
     "won": 5
    },
    "vs_top_half": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 33.3,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 1.4,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 2.17,
     "lost": 1,
-    "played": 5,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 60.0,
-    "won": 3
+    "played": 6,
+    "points_per_game": 2.17,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 83.3,
+    "win_pct": 66.7,
+    "won": 4
    }
   }
  },
@@ -2073,5 +2073,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Real Betis Balompié",
- "updated_at": "2026-12-06T21:37:14Z"
+ "updated_at": "2026-12-06T22:19:14Z"
 }
