@@ -174,7 +174,7 @@
      "Fraîcheur"
     ],
     "opponent": 40,
-    "team": 44
+    "team": 48
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 12.1,
-    "draw": -3.2,
-    "home": -8.9
+    "away": 11.7,
+    "draw": -3.1,
+    "home": -8.6
    },
    "implied": {
     "away": 37.1,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 12.3,
    "model": {
-    "away": 49.2,
-    "draw": 23.4,
-    "home": 27.4
+    "away": 48.8,
+    "draw": 23.5,
+    "home": 27.7
    },
    "odds": {
     "away": 2.4,
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 26.9,
-   "away_win": 49.2,
+   "away_clean_sheet": 26.7,
+   "away_win": 48.8,
    "base": {
     "away_win": 45.7,
     "draw": 23.9,
@@ -243,24 +243,24 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -29,
-    "goal_shift_pct": -5.1,
+    "goal_shift_pct": -4.5,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": 8
    },
-   "draw": 23.4,
+   "draw": 23.5,
    "expected_goals": {
-    "away": 1.86,
-    "home": 1.31
+    "away": 1.84,
+    "home": 1.32
    },
-   "home_clean_sheet": 15.6,
-   "home_win": 27.4,
+   "home_clean_sheet": 15.8,
+   "home_win": 27.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.3
     },
     {
      "away": 2,
@@ -280,7 +280,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 6.7
+     "probability": 6.8
     }
    ],
    "matches_used": {
@@ -288,33 +288,33 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.4,
+   "over_2_5": 61.3,
    "score_grid": [
     [
      4.2,
      7.8,
      7.2,
-     4.5,
-     2.1
+     4.4,
+     2.0
     ],
     [
-     5.5,
-     10.2,
+     5.6,
+     10.3,
      9.5,
-     5.9,
+     5.8,
      2.7
     ],
     [
-     3.6,
-     6.7,
-     6.2,
+     3.7,
+     6.8,
+     6.3,
      3.9,
      1.8
     ],
     [
      1.6,
-     2.9,
-     2.7,
+     3.0,
+     2.8,
      1.7,
      0.8
     ],
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 50.2,
-     "detail": "forme : avantage Le Mans FC (29 pts) ; motivation et enjeu : avantage Le Havre AC (4 pts)",
+     "away_win": 49.7,
+     "detail": "forme : avantage Le Mans FC (29 pts) ; motivation et enjeu : avantage Le Havre AC (8 pts)",
      "draw": 22.7,
-     "home_win": 27.2,
+     "home_win": 27.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 49.2,
+     "away_win": 48.8,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 23.4,
-     "home_win": 27.4,
+     "draw": 23.5,
+     "home_win": 27.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 50.2,
+     "away_win": 49.7,
      "draw": 22.7,
-     "home_win": 27.2
+     "home_win": 27.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 116,
+    "matches": 115,
     "with_xg": 108
    }
   },
@@ -616,16 +616,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.49",
-       "value": 42,
+       "raw": "1.2 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.47",
+       "value": 43,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.69 sur la saison, moyenne 1.49",
-       "value": 52,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.69 sur la saison, moyenne 1.47",
+       "value": 51,
        "weight": 8
       },
       {
@@ -641,7 +641,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.8 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
-       "value": 96,
+       "value": 95,
        "weight": 5
       },
       {
@@ -664,7 +664,7 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.15 but d'écart par match en seconde période",
+       "raw": "-0.17 but d'écart par match en seconde période",
        "value": 45,
        "weight": 6
       },
@@ -704,8 +704,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 94 % en cas de défaite, soit 3 points d'écart",
-       "value": 20,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 95 % en cas de défaite, soit 3 points d'écart",
+       "value": 19,
        "weight": 35
       },
       {
@@ -1287,7 +1287,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 0.92 sur la saison, moyenne des compétitions 1.49",
+       "raw": "0.8 but par match sur les 5 derniers, 0.92 sur la saison, moyenne des compétitions 1.47",
        "value": 29,
        "weight": 8
       },
@@ -1295,8 +1295,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.15 sur la saison, moyenne 1.49",
-       "value": 20,
+       "raw": "2.6 but encaissé par match sur les 5 derniers, 2.15 sur la saison, moyenne 1.47",
+       "value": 19,
        "weight": 8
       },
       {
@@ -1335,8 +1335,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.62 but d'écart par match en seconde période",
-       "value": 32,
+       "raw": "-0.67 but d'écart par match en seconde période",
+       "value": 30,
        "weight": 6
       },
       {
@@ -1375,8 +1375,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 7 % de chances en cas de victoire, 3 % en cas de défaite, soit 4 points d'écart",
-       "value": 22,
+       "raw": "objectif le plus en jeu : Maintien ; 8 % de chances en cas de victoire, 2 % en cas de défaite, soit 6 points d'écart",
+       "value": 28,
        "weight": 35
       },
       {
@@ -1423,7 +1423,7 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 47
+     "value": 50
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1630,5 +1630,5 @@
  "opponent": "Le Mans FC",
  "opponent_fd_id": 535,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T21:37:14Z"
+ "updated_at": "2026-12-06T21:52:19Z"
 }

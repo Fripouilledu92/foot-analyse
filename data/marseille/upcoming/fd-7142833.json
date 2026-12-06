@@ -77,9 +77,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -5.7,
-    "draw": 0.6,
-    "home": 5.1
+    "away": -5.6,
+    "draw": 0.4,
+    "home": 5.2
    },
    "implied": {
     "away": 33.0,
@@ -88,9 +88,9 @@
    },
    "margin_pct": 12.3,
    "model": {
-    "away": 27.3,
-    "draw": 28.0,
-    "home": 44.7
+    "away": 27.4,
+    "draw": 27.8,
+    "home": 44.8
    },
    "odds": {
     "away": 2.7,
@@ -119,14 +119,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.4,
-   "away_win": 27.3,
+   "away_clean_sheet": 23.1,
+   "away_win": 27.4,
    "base": {
     "away_win": 30.8,
-    "draw": 28.5,
-    "home_win": 40.7
+    "draw": 28.4,
+    "home_win": 40.8
    },
-   "both_score": 49.4,
+   "both_score": 49.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -135,13 +135,13 @@
     "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.92) : l'écart de forme brut de +39 devient +32 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 6
    },
-   "draw": 28.0,
+   "draw": 27.8,
    "expected_goals": {
-    "away": 1.03,
-    "home": 1.45
+    "away": 1.04,
+    "home": 1.47
    },
-   "home_clean_sheet": 35.5,
-   "home_win": 44.7,
+   "home_clean_sheet": 35.3,
+   "home_win": 44.8,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -161,12 +161,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 12.5
+     "probability": 12.4
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 12.1
+     "probability": 11.9
     },
     {
      "away": 1,
@@ -181,7 +181,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 8.6
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -189,18 +189,18 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.3,
+   "over_2_5": 45.8,
    "score_grid": [
     [
-     8.3,
-     8.6,
+     8.2,
+     8.5,
      4.4,
      1.5,
      0.4
     ],
     [
-     12.1,
-     12.5,
+     11.9,
+     12.4,
      6.5,
      2.2,
      0.6
@@ -214,13 +214,13 @@
     ],
     [
      4.3,
-     4.4,
+     4.5,
      2.3,
      0.8,
      0.2
     ],
     [
-     1.5,
+     1.6,
      1.6,
      0.8,
      0.3,
@@ -231,22 +231,22 @@
     {
      "away_win": 30.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 27.0,
-     "home_win": 42.2,
+     "draw": 26.9,
+     "home_win": 42.3,
      "label": "Résultats et occasions de la saison"
     },
     {
      "away_win": 26.9,
      "detail": "forme : avantage Olympique de Marseille (32 pts) ; motivation et enjeu : avantage Olympique de Marseille (6 pts)",
-     "draw": 26.4,
-     "home_win": 46.8,
+     "draw": 26.2,
+     "home_win": 46.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 27.3,
+     "away_win": 27.4,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 28.0,
-     "home_win": 44.7,
+     "draw": 27.8,
+     "home_win": 44.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -260,8 +260,8 @@
     },
     "before": {
      "away_win": 26.9,
-     "draw": 26.4,
-     "home_win": 46.8
+     "draw": 26.2,
+     "home_win": 46.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1298,15 +1298,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.49",
-       "value": 57,
+       "raw": "1.6 but par match sur les 5 derniers, 1.71 sur la saison, moyenne des compétitions 1.48",
+       "value": 58,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.35 sur la saison, moyenne 1.49",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.35 sur la saison, moyenne 1.48",
        "value": 73,
        "weight": 8
       },
@@ -1581,8 +1581,8 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 6,
-     "top1_pct": 41,
-     "top3_pct": 73,
+     "top1_pct": 39,
+     "top3_pct": 70,
      "top_scorer": "Amine Gouiri"
     },
     "finishing": 5.1,
@@ -1637,7 +1637,7 @@
     {
      "assists": null,
      "competition": "FL1",
-     "goals": 1,
+     "goals": 2,
      "played": 10,
      "player": "Pierre Emile Højbjerg"
     }
@@ -1693,5 +1693,5 @@
  "opponent": "Celta Vigo",
  "opponent_fd_id": 558,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T21:49:40Z"
+ "updated_at": "2026-12-06T21:52:19Z"
 }
