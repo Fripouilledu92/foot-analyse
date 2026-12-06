@@ -10,7 +10,7 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 15,
+    "nb_sources": 20,
     "personnes": [],
     "pourquoi": "L'annulation de dernière minute modifie le calendrier et perturbe la préparation de l'équipe pour la rencontre.",
     "resume": "La KNVB annule le match d'Eredivisie entre Excelsior et ADO quatre heures avant le coup d'envoi.",
@@ -479,7 +479,7 @@
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.88",
+     "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.91",
      "value": 39,
      "weight": 8
     },
@@ -487,7 +487,7 @@
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.4 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.88",
+     "raw": "2.4 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.91",
      "value": 38,
      "weight": 8
     },
@@ -585,8 +585,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Maintien ; 54 % de chances en cas de victoire, 31 % en cas de défaite, soit 23 points d'écart",
-     "value": 79,
+     "raw": "objectif le plus en jeu : Maintien ; 51 % de chances en cas de victoire, 29 % en cas de défaite, soit 21 points d'écart",
+     "value": 73,
      "weight": 35
     },
     {
@@ -617,8 +617,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
-     "value": null,
+     "raw": "6.9 jours depuis le match précédent connu",
+     "value": 90,
      "weight": 10
     },
     {
@@ -631,7 +631,7 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 54,
+   "coverage_pct": 64,
    "home": false,
    "kickoff": "2026-12-13T13:30:00Z",
    "kind": "estimation",
@@ -707,7 +707,7 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 46.4
+      "probability": 43.8
      }
     ]
    }
@@ -891,5 +891,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "ADO Den Haag",
- "updated_at": "2026-12-06T15:58:40Z"
+ "updated_at": "2026-12-06T16:08:33Z"
 }
