@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 60,
-    "team": 28
+    "opponent": 62,
+    "team": 27
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 1.1,
+    "away": 1.3,
     "draw": 0.7,
-    "home": -1.9
+    "home": -2.1
    },
    "implied": {
     "away": 19.7,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 6.7,
    "model": {
-    "away": 20.8,
+    "away": 21.0,
     "draw": 22.5,
-    "home": 56.7
+    "home": 56.5
    },
    "odds": {
     "away": 4.77,
@@ -218,7 +218,7 @@
      "home": 1.43
     }
    },
-   "seen_at": "2026-12-06T14:53:34Z",
+   "seen_at": "2026-12-06T15:08:41Z",
    "stale": null
   },
   "match": {
@@ -231,29 +231,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 15.1,
-   "away_win": 20.8,
+   "away_clean_sheet": 15.2,
+   "away_win": 21.0,
    "base": {
     "away_win": 18.7,
     "draw": 21.6,
     "home_win": 59.7
    },
-   "both_score": 55.2,
+   "both_score": 55.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 2,
-    "goal_shift_pct": -4.3,
+    "goal_shift_pct": -4.7,
     "level_note": null,
-    "motivation_gap": -32
+    "motivation_gap": -35
    },
    "draw": 22.5,
    "expected_goals": {
     "away": 1.05,
-    "home": 1.89
+    "home": 1.88
    },
-   "home_clean_sheet": 35.0,
-   "home_win": 56.7,
+   "home_clean_sheet": 34.8,
+   "home_win": 56.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -280,7 +280,7 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 6.3
+     "probability": 6.2
     }
    ],
    "matches_used": {
@@ -288,11 +288,11 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.4,
+   "over_2_5": 56.3,
    "score_grid": [
     [
      5.3,
-     5.5,
+     5.6,
      2.9,
      1.0,
      0.3
@@ -301,7 +301,7 @@
      10.0,
      10.5,
      5.5,
-     1.9,
+     2.0,
      0.5
     ],
     [
@@ -312,16 +312,16 @@
      0.5
     ],
     [
-     6.0,
-     6.3,
+     5.9,
+     6.2,
      3.3,
      1.2,
      0.3
     ],
     [
      2.8,
-     3.0,
-     1.6,
+     2.9,
+     1.5,
      0.5,
      0.1
     ]
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 20.7,
-     "detail": "forme : avantage Club Atlético de Madrid (2 pts) ; motivation et enjeu : avantage Real Betis Balompié (32 pts)",
+     "away_win": 20.9,
+     "detail": "forme : avantage Club Atlético de Madrid (2 pts) ; motivation et enjeu : avantage Real Betis Balompié (35 pts)",
      "draw": 22.3,
-     "home_win": 57.0,
+     "home_win": 56.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.8,
+     "away_win": 21.0,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 22.5,
-     "home_win": 56.7,
+     "home_win": 56.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 20.7,
+     "away_win": 20.9,
      "draw": 22.3,
-     "home_win": 57.0
+     "home_win": 56.7
     },
     "effect": "presque neutre",
     "home": {
@@ -372,12 +372,24 @@
     }
    },
    "xg_coverage": {
-    "matches": 146,
+    "matches": 147,
     "with_xg": 141
    }
   },
   "opponent": {
    "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "atletico-madrid-real-betis-avant-match",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Présentation des compositions probables et du contexte pour le match entre l'Atlético de Madrid et le Real Betis Balompié.",
+     "ton": "neutre"
+    },
     {
      "categorie": "avant_match",
      "cle": "tirage-sort-copa-zamora-betis",
@@ -534,7 +546,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match sur les 5 derniers, 1.63 sur la saison, moyenne des compétitions 1.64",
+       "raw": "1.2 but par match sur les 5 derniers, 1.63 sur la saison, moyenne des compétitions 1.63",
        "value": 43,
        "weight": 8
       },
@@ -542,7 +554,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.21 sur la saison, moyenne 1.64",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.21 sur la saison, moyenne 1.63",
        "value": 82,
        "weight": 8
       },
@@ -622,8 +634,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 64 % de chances en cas de victoire, 48 % en cas de défaite, soit 17 points d'écart",
-       "value": 55,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 63 % de chances en cas de victoire, 46 % en cas de défaite, soit 18 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -670,7 +682,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 60
+     "value": 62
     },
     "rest_days": 8.3,
     "win_stats": {
@@ -1106,7 +1118,7 @@
      "impact": "moyen",
      "nb_sources": 20,
      "personnes": [
-      "Dodò",
+      "Dodo",
       "Giay",
       "Moretto"
      ],
@@ -1354,7 +1366,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Cristián Romero",
+      "Cristian Romero",
       "Cuti Romero",
       "Diego Simeone"
      ],
@@ -1749,7 +1761,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 1.8 sur la saison, moyenne des compétitions 1.64",
+       "raw": "2.0 but par match sur les 5 derniers, 1.8 sur la saison, moyenne des compétitions 1.63",
        "value": 61,
        "weight": 8
       },
@@ -1757,8 +1769,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 0.95 sur la saison, moyenne 1.64",
-       "value": 79,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 0.95 sur la saison, moyenne 1.63",
+       "value": 78,
        "weight": 8
       },
       {
@@ -1774,7 +1786,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
-       "value": 59,
+       "value": 60,
        "weight": 5
       },
       {
@@ -1837,8 +1849,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 1 % de chances en cas de victoire, 0 % en cas de défaite, soit 1 points d'écart",
-       "value": 12,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 100 % de chances en cas de victoire, 99 % en cas de défaite, soit 0 points d'écart",
+       "value": 11,
        "weight": 35
       },
       {
@@ -1885,7 +1897,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 38
+     "value": 37
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -2182,5 +2194,5 @@
  "opponent": "Real Betis Balompié",
  "opponent_fd_id": 90,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T14:53:38Z"
+ "updated_at": "2026-12-06T15:08:45Z"
 }

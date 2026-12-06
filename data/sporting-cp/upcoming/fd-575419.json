@@ -2,7 +2,26 @@
  "competition": "UEFA Champions League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Wesley va rater trois matchs importants avec le Sporting contre la Roma, le derby et la Juventus.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-wesley-matchs-rates",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/sporting-derby-juventus-partite-banali-wesley-saltera-roma-2300990",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Sporting Clube de Portugal",
+    "time": "2026-12-06T12:52:06Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 1,
    "matches": [
@@ -189,11 +208,11 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 80.3,
+   "over_2_5": 80.2,
    "score_grid": [
     [
      1.4,
-     1.7,
+     1.8,
      1.1,
      0.5,
      0.2
@@ -700,6 +719,20 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-wesley-matchs-rates",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Wesley"
+     ],
+     "resume": "Wesley va rater trois matchs importants avec le Sporting contre la Roma, le derby et la Juventus.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "paulo-fonseca-retour-olimpico",
      "confirme": false,
@@ -738,7 +771,7 @@
      "personnes": [
       "Luis Guilherme",
       "Luis Suárez",
-      "Maxi Araújo",
+      "Maxi Araujo",
       "Paulo Fonseca"
      ],
      "resume": "Un but de l'Uruguayen Maxi Araújo a assuré la remontée du Sporting de Portugal, réduit à dix, face au Marítimo (3-2), marqué aussi par le premier capitanat du Colombien Luis Suárez.",
@@ -1381,5 +1414,5 @@
  "opponent": "AS Roma",
  "opponent_fd_id": 100,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T14:53:38Z"
+ "updated_at": "2026-12-06T15:08:45Z"
 }

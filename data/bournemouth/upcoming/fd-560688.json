@@ -202,7 +202,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 52,
+    "opponent": 55,
     "team": 54
    }
   },
@@ -211,9 +211,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.1,
-    "draw": 1.1,
-    "home": -1.0
+    "away": -0.3,
+    "draw": 1.0,
+    "home": -0.7
    },
    "implied": {
     "away": 20.8,
@@ -222,9 +222,9 @@
    },
    "margin_pct": 17.4,
    "model": {
-    "away": 20.7,
-    "draw": 23.5,
-    "home": 55.8
+    "away": 20.5,
+    "draw": 23.4,
+    "home": 56.1
    },
    "odds": {
     "away": 4.1,
@@ -260,8 +260,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.3,
-   "away_win": 20.7,
+   "away_clean_sheet": 18.1,
+   "away_win": 20.5,
    "base": {
     "away_win": 21.1,
     "draw": 23.6,
@@ -272,17 +272,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -5,
-    "goal_shift_pct": -0.7,
+    "goal_shift_pct": -1.1,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": -1
    },
-   "draw": 23.5,
+   "draw": 23.4,
    "expected_goals": {
     "away": 0.95,
-    "home": 1.7
+    "home": 1.71
    },
-   "home_clean_sheet": 38.5,
-   "home_win": 55.8,
+   "home_clean_sheet": 38.7,
+   "home_win": 56.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -317,7 +317,7 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.5,
+   "over_2_5": 49.6,
    "score_grid": [
     [
      7.0,
@@ -338,7 +338,7 @@
      9.7,
      4.6,
      1.5,
-     0.4
+     0.3
     ],
     [
      5.8,
@@ -348,8 +348,8 @@
      0.2
     ],
     [
+     2.5,
      2.4,
-     2.3,
      1.1,
      0.4,
      0.1
@@ -364,17 +364,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.1,
-     "detail": "forme : avantage Arsenal FC (5 pts) ; motivation et enjeu : avantage AFC Bournemouth (2 pts)",
-     "draw": 24.0,
-     "home_win": 54.9,
+     "away_win": 20.9,
+     "detail": "forme : avantage Arsenal FC (5 pts) ; motivation et enjeu : avantage Arsenal FC (1 pts)",
+     "draw": 23.9,
+     "home_win": 55.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.7,
+     "away_win": 20.5,
      "detail": "Équilibré contre Contrôle : favori renforcé",
-     "draw": 23.5,
-     "home_win": 55.8,
+     "draw": 23.4,
+     "home_win": 56.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -387,9 +387,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 21.1,
-     "draw": 24.0,
-     "home_win": 54.9
+     "away_win": 20.9,
+     "draw": 23.9,
+     "home_win": 55.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -407,6 +407,20 @@
   },
   "opponent": {
    "events": [
+    {
+     "categorie": "contrat_transfert",
+     "cle": "arteta-promet-renforts-janvier",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Mikel Arteta"
+     ],
+     "resume": "Mikel Arteta promet de renforcer l'effectif d'Arsenal en janvier après quatre matches nuls consécutifs.",
+     "ton": "neutre"
+    },
     {
      "categorie": "blessure",
      "cle": "retour-saliba-avant-derby-tottenham",
@@ -769,8 +783,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 0 positive(s), 2 négative(s)",
-       "value": 33,
+       "raw": "7 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 43,
        "weight": 25
       },
       {
@@ -801,7 +815,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 52
+     "value": 55
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1691,33 +1705,33 @@
  "key": "fd-560688",
  "kickoff": "2026-12-13T14:00:00Z",
  "narrative": {
-  "adversaire_fr": "Arsenal FC présente une solide défense avec seulement 0,77 but encaissé par match cette saison en Premier League. L'équipe à domicile affiche de bonnes statistiques de victoires sur son terrain avec une proportion élevée de clean sheets.",
+  "adversaire_fr": "Arsenal FC possède une défense rigoureuse qui encaisse peu de buts mais traverse une période avec plusieurs matchs nuls récents. L'équipe locale s'appuie sur des joueurs créatifs pour faire la différence au terme d'un match équilibré.",
   "available": true,
-  "conclusion_fr": "Aucune composition officielle ni alerte de dernière minute confirmée n'est disponible pour modifier l'approche. Le niveau de confiance est moyen en raison des estimations statistiques et des profils de forme. La victoire d'Arsenal FC reste l'hypothèse privilégiée par le modèle.",
+  "conclusion_fr": "La rumeur non confirmée concernant le retour de William Saliba est signalée pour information sans modifier l'analyse. Le modèle statistique estime la victoire d'Arsenal FC à 56.1 %, le match nul à 23.4 % et la victoire de Bournemouth à 20.5 %.",
   "confiance": "moyen",
-  "enjeux_fr": "Arsenal FC vise le titre de champion en Premier League avec une place de leader à défendre. AFC Bournemouth lutte pour une place européenne dans le top 6 de la compétition.",
-  "facts_hash": "72d5fd60a254",
-  "generated_at": "2026-12-06T12:36:38Z",
+  "enjeux_fr": "Arsenal FC vise le titre en Premier League et souhaite conforter sa première place au classement. AFC Bournemouth cherche à s'imposer dans la course aux places européennes en se rapprochant du top 6.",
+  "facts_hash": "41482da75304",
+  "generated_at": "2026-12-06T15:08:45Z",
   "joueurs_cles": [
-   "Marcus Tavernier",
-   "Evanilson",
-   "Justin Kluivert",
-   "Alex Scott",
    "Kai Havertz",
    "Bukayo Saka",
    "Martin Ødegaard",
    "Bruno Guimarães",
    "Noni Madueke",
-   "Eberechi Eze"
+   "Eberechi Eze",
+   "Marcus Tavernier",
+   "Evanilson",
+   "Justin Kluivert",
+   "Alex Scott"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car les estimations reposent sur un modèle statistique de buts et des scores de forme dont la couverture n'est pas totale, malgré des indices cohérents.",
-  "rapport_de_force_fr": "Le modèle statistique donne l'avantage à Arsenal FC avec une estimation de 55,8 % de chances de victoire. La forme récente est légèrement en faveur d'Arsenal FC, tandis que la motivation est proche des deux côtés.",
-  "scenario_fr": "Le match devrait voir Arsenal FC dominer la possession et chercher à verrouiller le score grâce à sa solidité défensive. AFC Bournemouth tentera de s'appuyer sur ses attaquants efficaces pour surprendre en contre-attaque."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les cotes et le modèle statistique indiquent un net avantage pour Arsenal FC à domicile, mais les récentes prestations des deux équipes montrent des dynamiques partagées.",
+  "rapport_de_force_fr": "Arsenal FC présente un score de forme estimé à 63 avec une dynamique de 1.8 point par match sur ses cinq dernières sorties et un profil à domicile solide. AFC Bournemouth affiche un score de forme de 52 et s'appuie sur une bonne efficacité défensive malgré une récente défaite contre Hull City.",
+  "scenario_fr": "Arsenal FC devrait confisquer le ballon et tenter de dicter le tempo à domicile face à un adversaire bien en place. AFC Bournemouth cherchera à exploiter la moindre opportunité en contre-attaque pour surprendre la défense adverse."
  },
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T14:53:38Z"
+ "updated_at": "2026-12-06T15:08:45Z"
 }
