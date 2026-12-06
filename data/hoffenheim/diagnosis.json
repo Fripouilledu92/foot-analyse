@@ -739,15 +739,6 @@
    "detail": [
     {
      "competition": "BL1",
-     "date": "2026-09-20T17:30:00Z",
-     "goals_against": 3,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "SC Paderborn 07",
-     "result": "D"
-    },
-    {
-     "competition": "BL1",
      "date": "2026-10-18T15:30:00Z",
      "goals_against": 1,
      "goals_for": 2,
@@ -781,13 +772,22 @@
      "home": false,
      "opponent": "Eintracht Frankfurt",
      "result": "D"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-05T14:30:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "SC Freiburg",
+     "result": "N"
     }
    ],
-   "goals_against": 8,
+   "goals_against": 6,
    "goals_for": 4,
    "matches": 5,
-   "points": 4,
-   "sequence": "DVDND"
+   "points": 5,
+   "sequence": "VDNDN"
   },
   "form_home_last5": {
    "detail": [
@@ -846,15 +846,6 @@
   "form_last5": {
    "detail": [
     {
-     "competition": "EL",
-     "date": "2026-11-05T17:45:00Z",
-     "goals_against": 1,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Crystal Palace",
-     "result": "N"
-    },
-    {
      "competition": "BL1",
      "date": "2026-11-08T18:30:00Z",
      "goals_against": 1,
@@ -889,13 +880,22 @@
      "home": true,
      "opponent": "FC Augsburg",
      "result": "D"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-05T14:30:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "SC Freiburg",
+     "result": "N"
     }
    ],
    "goals_against": 8,
    "goals_for": 6,
    "matches": 5,
    "points": 7,
-   "sequence": "NVDVD"
+   "sequence": "VDVDN"
   },
   "form_score": {
    "components": [
@@ -911,32 +911,32 @@
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.19 pt par match sur 16 matchs",
-     "value": 40,
+     "raw": "1.18 pt par match sur 17 matchs",
+     "value": 39,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "1.4 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-     "value": 38,
+     "raw": "1.4 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
+     "value": 33,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.2 but par match sur les 5 derniers, 1.56 sur la saison, moyenne des compétitions 1.62",
-     "value": 43,
+     "raw": "1.2 but par match sur les 5 derniers, 1.53 sur la saison, moyenne des compétitions 1.61",
+     "value": 42,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.6 but encaissé par match sur les 5 derniers, 1.81 sur la saison, moyenne 1.62",
-     "value": 47,
+     "raw": "1.6 but encaissé par match sur les 5 derniers, 1.76 sur la saison, moyenne 1.61",
+     "value": 48,
      "weight": 8
     },
     {
@@ -967,16 +967,16 @@
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "1.25 pt par match au match suivant une défaite (8 fois)",
-     "value": 42,
+     "raw": "1.22 pt par match au match suivant une défaite (9 fois)",
+     "value": 41,
      "weight": 5
     },
     {
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.45 but d'écart par match en seconde période",
-     "value": 36,
+     "raw": "-0.42 but d'écart par match en seconde période",
+     "value": 38,
      "weight": 6
     },
     {
@@ -999,15 +999,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 41
+   "value": 40
   },
   "internal_issues": [
    {
@@ -1086,8 +1086,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 défaite(s) de suite",
-     "value": 42,
+     "raw": "dernier match nul",
+     "value": 50,
      "weight": 12
     },
     {
@@ -1113,7 +1113,7 @@
    "kickoff": "2026-12-10T17:45:00Z",
    "kind": "estimation",
    "opponent": "Anderlecht",
-   "value": 83
+   "value": 84
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1207,12 +1207,12 @@
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 0.4
+      "probability": 0.5
      },
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 90.8
+      "probability": 93.0
      }
     ]
    },
@@ -1233,10 +1233,10 @@
    }
   },
   "season_record": {
-   "goals_against": 29,
-   "goals_for": 25,
-   "played": 16,
-   "sequence": "DDVDDDDVVVDNVDVD"
+   "goals_against": 30,
+   "goals_for": 26,
+   "played": 17,
+   "sequence": "DDVDDDDVVVDNVDVDN"
   },
   "staff": {
    "coach": "Christian Ilzer",
@@ -1292,41 +1292,41 @@
    }
   },
   "style": {
-   "close_pct": 50,
-   "goals_per_match": 3.25,
-   "label": "Spectacle",
+   "close_pct": 58,
+   "goals_per_match": 3.08,
+   "label": "Équilibré",
    "matches": 12,
-   "text": "beaucoup de buts et des matchs qui basculent nettement"
+   "text": "ni fermé ni débridé"
   },
   "team": "TSG 1899 Hoffenheim",
   "win_stats": {
    "away": {
     "clean_sheet_pct": 0.0,
-    "draw": 1,
-    "failed_to_score_pct": 42.9,
-    "goals_against_per_game": 1.86,
-    "goals_for_per_game": 0.86,
+    "draw": 2,
+    "failed_to_score_pct": 37.5,
+    "goals_against_per_game": 1.75,
+    "goals_for_per_game": 0.88,
     "lost": 5,
-    "played": 7,
-    "points_per_game": 0.57,
-    "scored_2_plus_pct": 28.6,
-    "unbeaten_pct": 28.6,
-    "win_pct": 14.3,
+    "played": 8,
+    "points_per_game": 0.62,
+    "scored_2_plus_pct": 25.0,
+    "unbeaten_pct": 37.5,
+    "win_pct": 12.5,
     "won": 1
    },
    "by_competition": {
     "BL1": {
-     "clean_sheet_pct": 9.1,
-     "draw": 0,
-     "failed_to_score_pct": 27.3,
-     "goals_against_per_game": 2.0,
-     "goals_for_per_game": 1.45,
+     "clean_sheet_pct": 8.3,
+     "draw": 1,
+     "failed_to_score_pct": 25.0,
+     "goals_against_per_game": 1.92,
+     "goals_for_per_game": 1.42,
      "lost": 7,
-     "played": 11,
-     "points_per_game": 1.09,
-     "scored_2_plus_pct": 63.6,
-     "unbeaten_pct": 36.4,
-     "win_pct": 36.4,
+     "played": 12,
+     "points_per_game": 1.08,
+     "scored_2_plus_pct": 58.3,
+     "unbeaten_pct": 41.7,
+     "win_pct": 33.3,
      "won": 4
     },
     "EL": {
@@ -1360,15 +1360,15 @@
    },
    "last10": {
     "clean_sheet_pct": 20.0,
-    "draw": 1,
+    "draw": 2,
     "failed_to_score_pct": 30.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 1.6,
-    "lost": 4,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 1.5,
+    "lost": 3,
     "played": 10,
-    "points_per_game": 1.6,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 60.0,
+    "points_per_game": 1.7,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 70.0,
     "win_pct": 50.0,
     "won": 5
    },
@@ -1387,23 +1387,23 @@
     "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 12.5,
-    "draw": 1,
-    "failed_to_score_pct": 25.0,
-    "goals_against_per_game": 1.81,
-    "goals_for_per_game": 1.56,
+    "clean_sheet_pct": 11.8,
+    "draw": 2,
+    "failed_to_score_pct": 23.5,
+    "goals_against_per_game": 1.76,
+    "goals_for_per_game": 1.53,
     "lost": 9,
-    "played": 16,
-    "points_per_game": 1.19,
-    "scored_2_plus_pct": 62.5,
-    "unbeaten_pct": 43.8,
-    "win_pct": 37.5,
+    "played": 17,
+    "points_per_game": 1.18,
+    "scored_2_plus_pct": 58.8,
+    "unbeaten_pct": 47.1,
+    "win_pct": 35.3,
     "won": 6
    },
    "streaks": {
-    "current_losses": 1,
-    "current_unbeaten": 0,
-    "current_winless": 1,
+    "current_losses": 0,
+    "current_unbeaten": 1,
+    "current_winless": 2,
     "current_wins": 0,
     "longest_unbeaten": 3,
     "longest_wins": 3
@@ -1423,17 +1423,17 @@
     "won": 3
    },
    "vs_top_half": {
-    "clean_sheet_pct": 20.0,
-    "draw": 0,
-    "failed_to_score_pct": 60.0,
-    "goals_against_per_game": 2.0,
+    "clean_sheet_pct": 16.7,
+    "draw": 1,
+    "failed_to_score_pct": 50.0,
+    "goals_against_per_game": 1.83,
     "goals_for_per_game": 1.0,
     "lost": 4,
-    "played": 5,
-    "points_per_game": 0.6,
-    "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 20.0,
-    "win_pct": 20.0,
+    "played": 6,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 33.3,
+    "win_pct": 16.7,
     "won": 1
    }
   }
@@ -1444,5 +1444,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "TSG 1899 Hoffenheim",
- "updated_at": "2026-12-06T16:39:05Z"
+ "updated_at": "2026-12-06T16:56:27Z"
 }
