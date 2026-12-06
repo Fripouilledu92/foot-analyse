@@ -897,6 +897,35 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-tsg-avant-freiburg",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Christian Ilzer",
+      "Oliver Baumann"
+     ],
+     "resume": "Christian Ilzer exprime son souhait de réduire l'écart avec Fribourg.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "freiburg-hoffenheim-resultat",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Ibrahim Maza"
+     ],
+     "resume": "Fribourg et Hoffenheim se neutralisent sur le score de 1-1.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "freiburg-hoffenheim-avant-match",
      "confirme": true,
@@ -1054,18 +1083,6 @@
      "personnes": [],
      "resume": "Match nul un partout entre Başakşehir et Hoffenheim en Ligue Europa.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "freiburg-hoffenheim-resultat",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "Le TSG Hoffenheim s'impose grâce à un but salvateur contre le SC Fribourg.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -1436,9 +1453,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 0 positive(s), 0 négative(s)",
+       "value": 50,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1466,9 +1483,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 85,
      "kind": "estimation",
-     "value": 32
+     "value": 34
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1717,5 +1734,5 @@
  "opponent": "FC Bayern München",
  "opponent_fd_id": 5,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:20:56Z"
+ "updated_at": "2026-12-06T13:51:26Z"
 }

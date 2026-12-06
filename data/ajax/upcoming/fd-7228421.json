@@ -1,0 +1,1399 @@
+{
+ "competition": "Ligue Conférence",
+ "facts": {
+  "absences": null,
+  "breaking": [],
+  "common_opponents": null,
+  "comparable": {
+   "form": {
+    "confidence": "moyen",
+    "left_out": [
+     "Résultats · dynamique",
+     "Jeu · 16 critères collectifs",
+     "Mental · réaction quand l'équipe est menée",
+     "Mental · solidité quand l'équipe mène",
+     "Physique · fin de match",
+     "Physique · joueurs disponibles",
+     "Physique · charge réelle des titulaires"
+    ],
+    "on": [
+     "Résultats · 5 derniers matchs",
+     "Résultats · saison (historique)",
+     "Efficacité · attaque",
+     "Efficacité · défense",
+     "Mental · rebond après une défaite",
+     "Physique · charge de matchs"
+    ],
+    "opponent": 18,
+    "team": 79
+   },
+   "motivation": {
+    "confidence": "faible",
+    "left_out": [
+     "Priorité dans le calendrier",
+     "Ton des déclarations",
+     "Envie montrée sur le terrain"
+    ],
+    "on": [
+     "Enjeu réel du match",
+     "Confiance",
+     "Fraîcheur"
+    ],
+    "opponent": 86,
+    "team": 83
+   }
+  },
+  "head_to_head": [],
+  "lineup": null,
+  "market": null,
+  "match": {
+   "away_team": "Getafe",
+   "competition": "Ligue Conférence",
+   "home_team": "AFC Ajax",
+   "kickoff": "2026-12-17T20:00:00Z",
+   "knockout": false,
+   "round": "LEAGUE_STAGE"
+  },
+  "model": {
+   "available": true,
+   "away_clean_sheet": 11.5,
+   "away_win": 10.8,
+   "base": {
+    "away_win": 13.4,
+    "draw": 19.0,
+    "home_win": 67.6
+   },
+   "both_score": 47.1,
+   "confidence": "faible",
+   "context": {
+    "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
+    "form_gap": 39,
+    "goal_shift_pct": 7.6,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.92) : l'écart de forme brut de +61 devient +39 une fois chaque forme ramenée au niveau de son championnat",
+    "motivation_gap": -3
+   },
+   "draw": 17.0,
+   "expected_goals": {
+    "away": 0.76,
+    "home": 2.16
+   },
+   "home_clean_sheet": 46.8,
+   "home_win": 72.2,
+   "kind": "estimation",
+   "levels": {
+    "away": {
+     "domestic_matches": 14,
+     "european_weight_pct": 40,
+     "league": "PD",
+     "level": 0.92
+    },
+    "home": {
+     "domestic_matches": 14,
+     "european_weight_pct": 33,
+     "league": "DED",
+     "level": 0.7
+    }
+   },
+   "likely_scores": [
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 12.6
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 11.7
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 9.6
+    },
+    {
+     "away": 0,
+     "home": 3,
+     "probability": 9.1
+    },
+    {
+     "away": 1,
+     "home": 1,
+     "probability": 8.9
+    }
+   ],
+   "matches_used": {
+    "away": 4,
+    "home": 3
+   },
+   "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
+   "over_2_5": 55.8,
+   "score_grid": [
+    [
+     5.4,
+     4.1,
+     1.6,
+     0.4,
+     0.1
+    ],
+    [
+     11.7,
+     8.9,
+     3.4,
+     0.9,
+     0.2
+    ],
+    [
+     12.6,
+     9.6,
+     3.6,
+     0.9,
+     0.2
+    ],
+    [
+     9.1,
+     6.9,
+     2.6,
+     0.7,
+     0.1
+    ],
+    [
+     4.9,
+     3.7,
+     1.4,
+     0.4,
+     0.1
+    ]
+   ],
+   "steps": [
+    {
+     "away_win": 14.4,
+     "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
+     "draw": 20.5,
+     "home_win": 65.2,
+     "label": "Résultats et occasions de la saison"
+    },
+    {
+     "away_win": 11.8,
+     "detail": "forme : avantage AFC Ajax (39 pts) ; motivation et enjeu : avantage Getafe (3 pts)",
+     "draw": 18.6,
+     "home_win": 69.5,
+     "label": "Forme et motivation"
+    },
+    {
+     "away_win": 10.8,
+     "detail": "Équilibré contre Contrôle : favori renforcé",
+     "draw": 17.0,
+     "home_win": 72.2,
+     "label": "Style de jeu des deux équipes"
+    }
+   ],
+   "style": {
+    "away": {
+     "close_pct": 50,
+     "goals_per_match": 2.5,
+     "label": "Contrôle",
+     "matches": 12,
+     "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
+    },
+    "before": {
+     "away_win": 11.8,
+     "draw": 18.6,
+     "home_win": 69.5
+    },
+    "effect": "favori renforcé",
+    "home": {
+     "close_pct": 58,
+     "goals_per_match": 3.42,
+     "label": "Équilibré",
+     "matches": 12,
+     "text": "ni fermé ni débridé"
+    }
+   },
+   "xg_coverage": {
+    "matches": 55,
+    "with_xg": 0
+   }
+  },
+  "opponent": {
+   "events": null,
+   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "fallback": null,
+   "form_last5": {
+    "detail": [
+     {
+      "competition": "ECL",
+      "date": "2026-10-15T16:45:00Z",
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": false,
+      "opponent": "Universitatea Craiova",
+      "result": "N"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-10-22T16:45:00Z",
+      "goals_against": 5,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Lugano",
+      "result": "D"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-05T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": true,
+      "opponent": "Brighton & Hove Albion",
+      "result": "D"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "Iberia 1999",
+      "result": "D"
+     }
+    ],
+    "goals_against": 8,
+    "goals_for": 3,
+    "matches": 4,
+    "points": 1,
+    "sequence": "NDDD"
+   },
+   "form_venue_last5": {
+    "detail": [
+     {
+      "competition": "ECL",
+      "date": "2026-10-15T16:45:00Z",
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": false,
+      "opponent": "Universitatea Craiova",
+      "result": "N"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "Iberia 1999",
+      "result": "D"
+     }
+    ],
+    "goals_against": 2,
+    "goals_for": 1,
+    "matches": 2,
+    "points": 1,
+    "sequence": "ND"
+   },
+   "name": "Getafe",
+   "profile": {
+    "european_trip": false,
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats · 5 derniers matchs",
+       "raw": "1 pts sur 12 possibles",
+       "value": 8,
+       "weight": 18
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats · saison (historique)",
+       "raw": "0.25 pt par match sur 4 matchs",
+       "value": 8,
+       "weight": 10
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Résultats · dynamique",
+       "raw": null,
+       "value": null,
+       "weight": 8
+      },
+      {
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "0.75 but par match sur les 5 derniers, 0.75 sur la saison, moyenne des compétitions 1.75",
+       "value": 21,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.0 sur la saison, moyenne 1.75",
+       "value": 43,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
+       "raw": null,
+       "value": null,
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": "0.0 pt par match au match suivant une défaite (2 fois)",
+       "value": 0,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": null,
+       "value": null,
+       "weight": 6
+      },
+      {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
+       "weight": 2
+      }
+     ],
+     "reason": "trop peu de données pour calculer cette note",
+     "value": null
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+       "key": "stake",
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 37 % de chances en cas de victoire, 0 % en cas de défaite, soit 37 points d'écart",
+       "value": 100,
+       "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": null,
+       "value": null,
+       "weight": 10
+      },
+      {
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "presse de cette équipe non suivie",
+       "value": null,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "3 défaite(s) de suite",
+       "value": 35,
+       "weight": 12
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "7.1 jours depuis le match précédent connu",
+       "value": 100,
+       "weight": 10
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": null,
+       "value": null,
+       "weight": 13
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 54,
+     "kind": "estimation",
+     "value": 86
+    },
+    "rest_days": 7.1,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 0.5,
+      "lost": 1,
+      "played": 2,
+      "points_per_game": 0.5,
+      "scored_2_plus_pct": 0.0,
+      "unbeaten_pct": 50.0,
+      "win_pct": 0.0,
+      "won": 0
+     },
+     "by_competition": {
+      "ECL": {
+       "clean_sheet_pct": 0.0,
+       "draw": 1,
+       "failed_to_score_pct": 50.0,
+       "goals_against_per_game": 2.0,
+       "goals_for_per_game": 0.75,
+       "lost": 3,
+       "played": 4,
+       "points_per_game": 0.25,
+       "scored_2_plus_pct": 25.0,
+       "unbeaten_pct": 25.0,
+       "win_pct": 0.0,
+       "won": 0
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 0.0,
+      "draw": 0,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 3.0,
+      "goals_for_per_game": 1.0,
+      "lost": 2,
+      "played": 2,
+      "points_per_game": 0.0,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 0.0,
+      "win_pct": 0.0,
+      "won": 0
+     },
+     "last10": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 2.0,
+      "goals_for_per_game": 0.75,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.25,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 0.0,
+      "won": 0
+     },
+     "last5": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 2.0,
+      "goals_for_per_game": 0.75,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.25,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 0.0,
+      "won": 0
+     },
+     "overall": {
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
+      "failed_to_score_pct": 50.0,
+      "goals_against_per_game": 2.0,
+      "goals_for_per_game": 0.75,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.25,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 0.0,
+      "won": 0
+     },
+     "streaks": {
+      "current_losses": 3,
+      "current_unbeaten": 0,
+      "current_winless": 4,
+      "current_wins": 0,
+      "longest_unbeaten": 1,
+      "longest_wins": 0
+     },
+     "vs_bottom_half": null,
+     "vs_top_half": null
+    }
+   },
+   "quality": {
+    "competition": "PD",
+    "finishing": -1.5,
+    "goals_against": 1.5,
+    "goals_for": 0.57,
+    "goals_prevented": 1.2,
+    "matches": 14,
+    "on_target_against": 5.1,
+    "on_target_for": 2.5,
+    "save_pct": 70.8,
+    "shots_against": 15.3,
+    "shots_for": 10.5,
+    "xg_against": 1.59,
+    "xg_for": 0.68
+   },
+   "scorers": [],
+   "standing": {
+    "competition": "Ligue Conférence",
+    "draw": 1,
+    "goal_difference": -5,
+    "goals_against": 8,
+    "goals_for": 3,
+    "lost": 3,
+    "matchday": null,
+    "played": 4,
+    "points": 1,
+    "points_gap": {
+     "24e (dernier barragiste)": -2,
+     "25e (premier éliminé)": -2,
+     "8e (qualification directe)": -5
+    },
+    "position": 32,
+    "teams": 36,
+    "won": 0
+   }
+  },
+  "probable": null,
+  "team": {
+   "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "michel-ecarte-zinchenko-remplacement-wijndal",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "M3ichel",
+      "Míchel",
+      "Owen Wijndal",
+      "Zinchenko"
+     ],
+     "resume": "L'entraîneur Míchel annonce le remplaçant d'Owen Wijndal au poste d'arrière gauche.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "declaration-tolu-arokodare-rester-ajax",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Jordi Cruijff",
+      "Tolu Arokodare"
+     ],
+     "resume": "Tolu Arokodare confirme que l'Ajax a une option d'achat sur son profil.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-timber-arena",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Timber"
+     ],
+     "resume": "Timber déclare que le score de 0-0 dans l'Arena n'est pas suffisant pour l'équipe.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-ajax-fc-den-bosch-5-2",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 23,
+     "personnes": [
+      "Maarten Paes",
+      "Mohamed Abdalla",
+      "Steven Berghuis",
+      "Tolu Arokodare"
+     ],
+     "resume": "Schéma du match Ajax Amsterdam contre FC Den Bosch se solde sur le score de 5-2.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-de-jong-psv",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "De Jong"
+     ],
+     "resume": "De Jong comprend que les supporters du PSV soient heureux de la situation de l'Ajax.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "compo-ajax-utrecht",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Composition d'équipe pour le match Ajax contre Utrecht lors de la 15e journée d'Eredivisie du 6 décembre 2026.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-marche-titulaire-ajax",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 9,
+     "personnes": [
+      "Aaron Bouwman",
+      "Anton Gaaei",
+      "Maduro",
+      "Neres",
+      "Simon Adingra"
+     ],
+     "resume": "Un joueur titulaire de l'Ajax attire un intérêt généralisé sur le marché.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-owen-wijndal-genou",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 7,
+     "personnes": [
+      "Baas",
+      "Jofre Torrents",
+      "Maduro",
+      "Michel Gonzalez",
+      "Owen Wijndal",
+      "Zinchenko"
+     ],
+     "resume": "Michel annonce l'absence pour plusieurs mois d'Owen Wijndal à l'Ajax en raison d'une grave blessure au genou.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "arrivee-diego-pugno-ajax",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Diego Pugno"
+     ],
+     "resume": "Diego Pugno fait ses débuts avec l'Ajax en prêt de la Juventus.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "victoire-ajax-michel",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 10,
+     "personnes": [
+      "Michel",
+      "Mohamed Abdalla",
+      "Sheddy Barglan"
+     ],
+     "resume": "Large victoire ou performance marquante de l'Ajax de Michel.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "victoire-ajax-traore",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 8,
+     "personnes": [
+      "Tolu Arokodare",
+      "Traoré"
+     ],
+     "resume": "Le remplaçant Traoré apporte le soulagement à l'Ajax en marquant le seul but de la victoire 0-1.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-ajax-psv-1-3",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Défaite 1-3 de l'Ajax face au PSV en Eredivisie.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-caio-henrique-hiver",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Caio Henrique"
+     ],
+     "resume": "Caio Henrique est forfait avec l'Ajax jusqu'à la trêve hivernale.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-ajax-getafe-conference-league",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le PSV est en tête de l'Eredivisie avec 32 points alors que l'Ajax affronte six matches avant la trêve hivernale.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "renouvellement-ouazane-bloque-salaire",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Ouazane"
+     ],
+     "resume": "Le renouvellement d'Ouazane avec l'Ajax est bloqué en raison d'un salaire demandé de 4 à 5 millions d'euros par an.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-abdellah-ouazane-autocritique",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Abdellah Ouazane"
+     ],
+     "resume": "Abdellah Ouazane déclare qu'il se critique parfois trop mais qu'il en apprend.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-piece-cle-ajax-jofre-torrents",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Jofre Torrents",
+      "Owen Wijndal"
+     ],
+     "resume": "Blessure grave d'un joueur clé à l'Ajax et opportunité pour Jofre Torrents.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "arrivee-ter-stegen-pret-fc-barcelone",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Marc-André ter Stegen"
+     ],
+     "resume": "L'Ajax Amsterdam annonce l'arrivée du gardien Ter Stegen en prêt du FC Barcelone.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "recherche-renforts-mercato-janvier",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "L'Ajax cible des renforts pour deux postes lors du mercato de janvier.",
+     "ton": "neutre"
+    }
+   ],
+   "form_last5": {
+    "detail": [
+     {
+      "competition": "DED",
+      "date": "2026-10-31T20:00:00Z",
+      "goals_against": 0,
+      "goals_for": 1,
+      "home": true,
+      "opponent": "AZ",
+      "result": "V"
+     },
+     {
+      "competition": "DED",
+      "date": "2026-11-08T13:30:00Z",
+      "goals_against": 2,
+      "goals_for": 2,
+      "home": false,
+      "opponent": "FC Twente '65",
+      "result": "N"
+     },
+     {
+      "competition": "DED",
+      "date": "2026-11-22T13:30:00Z",
+      "goals_against": 0,
+      "goals_for": 3,
+      "home": true,
+      "opponent": "ADO Den Haag",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 0,
+      "goals_for": 4,
+      "home": true,
+      "opponent": "Thun",
+      "result": "V"
+     },
+     {
+      "competition": "DED",
+      "date": "2026-11-29T13:30:00Z",
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": false,
+      "opponent": "Feyenoord Rotterdam",
+      "result": "N"
+     }
+    ],
+    "goals_against": 3,
+    "goals_for": 11,
+    "matches": 5,
+    "points": 11,
+    "sequence": "VNVVN"
+   },
+   "form_venue_last5": {
+    "detail": [
+     {
+      "competition": "DED",
+      "date": "2026-10-10T19:00:00Z",
+      "goals_against": 1,
+      "goals_for": 1,
+      "home": true,
+      "opponent": "NEC",
+      "result": "N"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-10-22T19:00:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Atalanta",
+      "result": "V"
+     },
+     {
+      "competition": "DED",
+      "date": "2026-10-31T20:00:00Z",
+      "goals_against": 0,
+      "goals_for": 1,
+      "home": true,
+      "opponent": "AZ",
+      "result": "V"
+     },
+     {
+      "competition": "DED",
+      "date": "2026-11-22T13:30:00Z",
+      "goals_against": 0,
+      "goals_for": 3,
+      "home": true,
+      "opponent": "ADO Den Haag",
+      "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-11-26T17:45:00Z",
+      "goals_against": 0,
+      "goals_for": 4,
+      "home": true,
+      "opponent": "Thun",
+      "result": "V"
+     }
+    ],
+    "goals_against": 1,
+    "goals_for": 11,
+    "matches": 5,
+    "points": 13,
+    "sequence": "NVVVV"
+   },
+   "name": "AFC Ajax",
+   "profile": {
+    "european_trip": false,
+    "form_score": {
+     "components": [
+      {
+       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "key": "recent",
+       "label": "Résultats · 5 derniers matchs",
+       "raw": "11 pts sur 15 possibles",
+       "value": 73,
+       "weight": 18
+      },
+      {
+       "definition": "points par match depuis le début de la saison, rapportés à 3",
+       "key": "season",
+       "label": "Résultats · saison (historique)",
+       "raw": "2.06 pt par match sur 17 matchs",
+       "value": 69,
+       "weight": 10
+      },
+      {
+       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Résultats · dynamique",
+       "raw": "2.2 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
+       "value": 69,
+       "weight": 8
+      },
+      {
+       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "key": "attack",
+       "label": "Efficacité · attaque",
+       "raw": "2.2 but par match sur les 5 derniers, 2.53 sur la saison, moyenne des compétitions 1.75",
+       "value": 73,
+       "weight": 8
+      },
+      {
+       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "key": "defense",
+       "label": "Efficacité · défense",
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.06 sur la saison, moyenne 1.75",
+       "value": 94,
+       "weight": 8
+      },
+      {
+       "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
+       "key": "play",
+       "label": "Jeu · 16 critères collectifs",
+       "raw": "moyenne des joueurs sur 1 match(s) noté(s) cette saison",
+       "value": 56,
+       "weight": 18
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
+       "key": "comeback",
+       "label": "Mental · réaction quand l'équipe est menée",
+       "raw": null,
+       "value": null,
+       "weight": 5
+      },
+      {
+       "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
+       "key": "hold",
+       "label": "Mental · solidité quand l'équipe mène",
+       "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
+       "value": 62,
+       "weight": 5
+      },
+      {
+       "definition": "points pris au match qui suit une défaite, rapportés à 3",
+       "key": "bounce",
+       "label": "Mental · rebond après une défaite",
+       "raw": "3.0 pt par match au match suivant une défaite (2 fois)",
+       "value": 100,
+       "weight": 5
+      },
+      {
+       "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
+       "key": "stamina",
+       "label": "Physique · fin de match",
+       "raw": "0.57 but d'écart par match en seconde période",
+       "value": 67,
+       "weight": 6
+      },
+      {
+       "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
+       "key": "absent",
+       "label": "Physique · joueurs disponibles",
+       "raw": null,
+       "value": null,
+       "weight": 7
+      },
+      {
+       "definition": "minutes réellement jouées par les titulaires sur 10 jours ; 100 jusqu'à un match complet, puis ça baisse. N/A tant que moins de deux matchs de la saison sont notés",
+       "key": "minutes",
+       "label": "Physique · charge réelle des titulaires",
+       "raw": null,
+       "value": null,
+       "weight": 4
+      },
+      {
+       "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
+       "key": "load",
+       "label": "Physique · charge de matchs",
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
+       "weight": 2
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 85,
+     "kind": "estimation",
+     "value": 72
+    },
+    "motivation": {
+     "components": [
+      {
+       "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+       "key": "stake",
+       "label": "Enjeu réel du match",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 62 % de chances en cas de victoire, 5 % en cas de défaite, soit 57 points d'écart",
+       "value": 100,
+       "weight": 35
+      },
+      {
+       "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+       "key": "priority",
+       "label": "Priorité dans le calendrier",
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
+       "weight": 10
+      },
+      {
+       "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+       "key": "tone",
+       "label": "Ton des déclarations",
+       "raw": "9 déclaration(s) : 4 positive(s), 2 négative(s)",
+       "value": 61,
+       "weight": 25
+      },
+      {
+       "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+       "key": "momentum",
+       "label": "Confiance",
+       "raw": "dernier match nul",
+       "value": 50,
+       "weight": 12
+      },
+      {
+       "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+       "key": "freshness",
+       "label": "Fraîcheur",
+       "raw": "4.0 jours depuis le match précédent connu",
+       "value": 65,
+       "weight": 10
+      },
+      {
+       "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+       "key": "desire",
+       "label": "Envie montrée sur le terrain",
+       "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
+       "value": 37,
+       "weight": 13
+      }
+     ],
+     "confidence": "faible",
+     "coverage_pct": 100,
+     "kind": "estimation",
+     "value": 74
+    },
+    "rest_days": 4.0,
+    "win_stats": {
+     "away": {
+      "clean_sheet_pct": 25.0,
+      "draw": 2,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.12,
+      "goals_for_per_game": 2.75,
+      "lost": 1,
+      "played": 8,
+      "points_per_game": 2.12,
+      "scored_2_plus_pct": 75.0,
+      "unbeaten_pct": 87.5,
+      "win_pct": 62.5,
+      "won": 5
+     },
+     "by_competition": {
+      "DED": {
+       "clean_sheet_pct": 28.6,
+       "draw": 5,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.14,
+       "goals_for_per_game": 2.57,
+       "lost": 1,
+       "played": 14,
+       "points_per_game": 2.07,
+       "scored_2_plus_pct": 71.4,
+       "unbeaten_pct": 92.9,
+       "win_pct": 57.1,
+       "won": 8
+      },
+      "ECL": {
+       "clean_sheet_pct": 66.7,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 0.67,
+       "goals_for_per_game": 2.33,
+       "lost": 1,
+       "played": 3,
+       "points_per_game": 2.0,
+       "scored_2_plus_pct": 66.7,
+       "unbeaten_pct": 66.7,
+       "win_pct": 66.7,
+       "won": 2
+      }
+     },
+     "home": {
+      "clean_sheet_pct": 44.4,
+      "draw": 3,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.0,
+      "goals_for_per_game": 2.33,
+      "lost": 1,
+      "played": 9,
+      "points_per_game": 2.0,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 88.9,
+      "win_pct": 55.6,
+      "won": 5
+     },
+     "last10": {
+      "clean_sheet_pct": 40.0,
+      "draw": 3,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.9,
+      "goals_for_per_game": 2.2,
+      "lost": 1,
+      "played": 10,
+      "points_per_game": 2.1,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 90.0,
+      "win_pct": 60.0,
+      "won": 6
+     },
+     "last5": {
+      "clean_sheet_pct": 60.0,
+      "draw": 2,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.6,
+      "goals_for_per_game": 2.2,
+      "lost": 0,
+      "played": 5,
+      "points_per_game": 2.2,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 60.0,
+      "won": 3
+     },
+     "overall": {
+      "clean_sheet_pct": 35.3,
+      "draw": 5,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.06,
+      "goals_for_per_game": 2.53,
+      "lost": 2,
+      "played": 17,
+      "points_per_game": 2.06,
+      "scored_2_plus_pct": 70.6,
+      "unbeaten_pct": 88.2,
+      "win_pct": 58.8,
+      "won": 10
+     },
+     "streaks": {
+      "current_losses": 0,
+      "current_unbeaten": 8,
+      "current_winless": 1,
+      "current_wins": 0,
+      "longest_unbeaten": 8,
+      "longest_wins": 4
+     },
+     "vs_bottom_half": {
+      "clean_sheet_pct": 37.5,
+      "draw": 2,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 0.88,
+      "goals_for_per_game": 3.0,
+      "lost": 0,
+      "played": 8,
+      "points_per_game": 2.5,
+      "scored_2_plus_pct": 87.5,
+      "unbeaten_pct": 100.0,
+      "win_pct": 75.0,
+      "won": 6
+     },
+     "vs_top_half": {
+      "clean_sheet_pct": 16.7,
+      "draw": 3,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.5,
+      "goals_for_per_game": 2.0,
+      "lost": 1,
+      "played": 6,
+      "points_per_game": 1.5,
+      "scored_2_plus_pct": 50.0,
+      "unbeaten_pct": 83.3,
+      "win_pct": 33.3,
+      "won": 2
+     }
+    }
+   },
+   "quality": {
+    "competition": "DED",
+    "depth": {
+     "note": "sur les buteurs connus du classement des buteurs",
+     "scorers": 6,
+     "top1_pct": 26,
+     "top3_pct": 70,
+     "top_scorer": "Julian Brandt"
+    },
+    "finishing": 8.6,
+    "goals_against": 1.14,
+    "goals_for": 2.57,
+    "goals_prevented": 3.2,
+    "matches": 14,
+    "on_target_against": 4.0,
+    "on_target_for": 6.8,
+    "save_pct": 71.4,
+    "shots_against": 11.6,
+    "shots_for": 19.1,
+    "xg_against": 1.37,
+    "xg_for": 1.96
+   },
+   "scorers": [
+    {
+     "assists": 2,
+     "competition": "DED",
+     "goals": 7,
+     "played": 14,
+     "player": "Julian Brandt"
+    },
+    {
+     "assists": 1,
+     "competition": "DED",
+     "goals": 7,
+     "played": 15,
+     "player": "Toluwalas Arokodare"
+    },
+    {
+     "assists": 2,
+     "competition": "DED",
+     "goals": 5,
+     "played": 15,
+     "player": "Davy Klaassen"
+    },
+    {
+     "assists": 1,
+     "competition": "DED",
+     "goals": 4,
+     "played": 13,
+     "player": "Jorthy Mokio"
+    },
+    {
+     "assists": 1,
+     "competition": "DED",
+     "goals": 2,
+     "played": 15,
+     "player": "Abdellah Ouazane"
+    },
+    {
+     "assists": 3,
+     "competition": "DED",
+     "goals": 2,
+     "played": 7,
+     "player": "Kasper Dolberg"
+    }
+   ],
+   "standing": {
+    "competition": "Ligue Conférence",
+    "draw": 0,
+    "goal_difference": 5,
+    "goals_against": 2,
+    "goals_for": 7,
+    "lost": 1,
+    "matchday": null,
+    "played": 3,
+    "points": 6,
+    "points_gap": {
+     "24e (dernier barragiste)": 3,
+     "25e (premier éliminé)": 3,
+     "8e (qualification directe)": 0
+    },
+    "position": 9,
+    "teams": 36,
+    "won": 2
+   }
+  }
+ },
+ "freeze_at": "2026-12-17T19:30:00Z",
+ "frozen": false,
+ "home": true,
+ "key": "fd-7228421",
+ "kickoff": "2026-12-17T20:00:00Z",
+ "narrative": {
+  "available": false,
+  "reason": "IA indisponible à ce passage"
+ },
+ "opponent": "Getafe",
+ "opponent_fd_id": 82,
+ "round": "LEAGUE_STAGE",
+ "updated_at": "2026-12-06T13:51:26Z"
+}
