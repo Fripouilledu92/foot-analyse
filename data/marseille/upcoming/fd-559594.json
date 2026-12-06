@@ -2,7 +2,26 @@
  "competition": "Ligue 1",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Bruno Genesio a dévoilé un groupe de 21 joueurs pour affronter Nice, marqué par un grand retour et des absents.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "om-groupe-nice-retour-absents",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.footmercato.net/a7089442608270202901-om-le-groupe-pour-le-derby-face-a-nice-avec-un-grand-retour-mais-des-absents",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Olympique de Marseille",
+    "time": "2026-12-06T10:29:55Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -219,7 +238,7 @@
     }
    },
    "seen_at": "2026-12-06T13:06:08Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Olympique de Marseille",
@@ -897,6 +916,72 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "maintien-balerdi-as-roma",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Leonardo Balerdi"
+     ],
+     "resume": "L'AS Roma aurait décidé de conserver Leonardo Balerdi malgré les contraintes économiques de l'Olympique de Marseille.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "om-nice-compositions-probables",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "L'OM reçoit l'OGC Nice en clôture de la 13e journée de Ligue 1 avec des compositions probables attendues de Bruno Genesio et Olivier Pantaloni.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "om-groupe-nice-retour-absents",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio a dévoilé un groupe de 21 joueurs pour affronter Nice, marqué par un grand retour et des absents.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "om-nice-derby-podium",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "L'Olympique de Marseille et l'OGC Nice s'affrontent au Vélodrome avec le podium en ligne de mire.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "violences-supporters-velodrome-levski",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 18,
+     "personnes": [],
+     "resume": "Images des affrontements entre supporters au Vélodrome lors d'OM-Levski Sofia.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "auxerre-om-resultat",
      "confirme": true,
@@ -986,20 +1071,6 @@
      "personnes": [],
      "resume": "Quelles sanctions l'OM risque-t-il après les violences contre le Levski Sofia en Ligue Europa ?",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "wahi-retour-attente-reponse",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Wahi"
-     ],
-     "resume": "Wahi revient et Marseille attend sa réponse.",
-     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1119,18 +1190,6 @@
       "Tuanzebe"
      ],
      "resume": "Carton rouge reçu par Tuanzebe à la 45e+2 minute lors du match contre Auxerre.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "discipline",
-     "cle": "violences-supporters-velodrome-levski",
-     "confirme": true,
-     "date": "2026-11-28",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [],
-     "resume": "Images des affrontements entre supporters au Vélodrome lors d'OM-Levski Sofia.",
      "ton": "negatif"
     }
    ],
@@ -1379,8 +1438,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 2 positive(s), 1 négative(s)",
-       "value": 62,
+       "raw": "6 déclaration(s) : 4 positive(s), 1 négative(s)",
+       "value": 75,
        "weight": 25
       },
       {
@@ -1411,7 +1470,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 60
+     "value": 63
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -1647,28 +1706,27 @@
  "key": "fd-559594",
  "kickoff": "2026-12-13T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "L'Olympique Lyonnais montre des difficultés récentes avec une série de cinq matchs compliquée en championnat. Cependant, l'équipe à domicile affiche de la solidité lorsqu'elle mène à la mi-temps.",
+  "adversaire_fr": "L'Olympique Lyonnais peine à retrouver de la régularité sur ses derniers matchs de championnat avec des difficultés offensives récentes. L'équipe locale s'appuie toutefois sur sa solidité à domicile lorsqu'elle parvient à mener au score.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des écarts serrés entre les deux formations. L'avantage du terrain pour l'Olympique Lyonnais pèse dans la balance malgré de meilleures notes de forme pour l'Olympique de Marseille.",
+  "conclusion_fr": "Compte tenu de la dynamique actuelle favorable aux Marseillais et des estimations statistiques, l'issue de cette rencontre demeure ouverte malgré le léger ascendant lyonnais à domicile.",
   "confiance": "moyen",
-  "enjeux_fr": "L'Olympique de Marseille et l'Olympique Lyonnais visent tous deux une place dans les quatre premiers pour se qualifier en Ligue des champions. Ce match est donc crucial dans la course au podium en Ligue 1.",
-  "facts_hash": "de5848b6d34d",
-  "generated_at": "2026-12-06T12:22:00Z",
+  "enjeux_fr": "L'Olympique Lyonnais et l'Olympique de Marseille visent une place dans le top quatre qualificatif pour la Ligue des champions. Les deux équipes se tiennent de près au classement de Ligue 1 avec un léger avantage comptable pour Marseille.",
+  "facts_hash": "deacb34e9dc8",
+  "generated_at": "2026-12-06T13:20:56Z",
   "joueurs_cles": [
    "Amine Gouiri",
    "Igor Paixão",
-   "Pierre-Emile Højbjerg",
    "Ernest Nuamah",
    "Corentin Tolisso"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique relève un léger avantage pour l'Olympique Lyonnais à domicile, tandis que l'Olympique de Marseille possède de meilleurs scores de forme et de motivation.",
-  "rapport_de_force_fr": "L'Olympique de Marseille dispose d'un avantage sur la forme (62 contre 47) et sur la motivation (60 contre 51) par rapport à l'Olympique Lyonnais. Le modèle statistique donne l'Olympique Lyonnais favori à domicile avec une estimation de 45,7 % de chances de victoire.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec des buts des deux côtés, les scores les plus probables étant un match nul 1-1 ou une victoire 2-1 de l'Olympique Lyonnais. L'Olympique de Marseille cherchera à faire valoir sa meilleure dynamique récente."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur des modèles statistiques et des indicateurs de forme aux données partielles, malgré des écarts mesurés entre les deux formations.",
+  "rapport_de_force_fr": "L'Olympique de Marseille affiche une meilleure forme récente avec une note de 62 contre 47 pour l'Olympique Lyonnais. La motivation est également estimée à l'avantage des Marseillais avec un score de 60 contre 51.",
+  "scenario_fr": "Le modèle statistique anticipe un match disputé avec des buts des deux côtés et une légère domination de l'Olympique Lyonnais à domicile. Les estimations accordent une chance de victoire d'environ 46 pourcent pour Lyon et 31 pourcent pour Marseille."
  },
  "opponent": "Olympique Lyonnais",
  "opponent_fd_id": 523,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:06:12Z"
+ "updated_at": "2026-12-06T13:20:56Z"
 }
