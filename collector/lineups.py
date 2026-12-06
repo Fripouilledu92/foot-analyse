@@ -68,8 +68,9 @@ def effect(part, played, results, missed_dates, before, comps=None, regular=None
               "faible" if loss < 0.03 else "moyen" if loss < 0.08 else "fort")
     why = []
     if n >= 1:
-        why.append(f"sans lui sur {n} match(s) : {seen['goals_for']} but(s) marqué(s) par match contre {seen['goals_for_season']} en moyenne, "
-                   f"{seen['goals_against']} encaissé(s) contre {seen['goals_against_season']}")
+        fr = lambda x: str(x).replace(".", ",")     # virgule décimale, à la française
+        why.append(f"sans lui sur {n} match(s) : {fr(seen['goals_for'])} but(s) marqué(s) par match contre {fr(seen['goals_for_season'])} en moyenne, "
+                   f"{fr(seen['goals_against'])} encaissé(s) contre {fr(seen['goals_against_season'])}")
     if missed >= 2 and n_all:
         why.append(f"déjà absent d'environ {missed} des {n_all} matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
                    if absorbed >= 0.4 else f"a déjà manqué environ {missed} des {n_all} matchs joués")
@@ -212,6 +213,40 @@ def breaking(team_events, opp_events, team_lu, opp_lu, team_name, opp_name):
 
 # ---------- absents officiels (blessés, suspendus) et charge de minutes ----------
 
+PARTS = (("cruciate", "ligament croisé du genou"), ("acl", "ligament croisé du genou"), ("meniscus", "ménisque"), ("knee", "genou"),
+         ("hamstring", "ischio-jambiers"), ("achilles", "tendon d'Achille"), ("ankle", "cheville"), ("calf", "mollet"),
+         ("thigh", "cuisse"), ("groin", "aine"), ("adductor", "adducteurs"), ("hip", "hanche"), ("foot", "pied"), ("toe", "orteil"),
+         ("heel", "talon"), ("leg", "jambe"), ("back", "dos"), ("shoulder", "épaule"), ("collarbone", "clavicule"), ("rib", "côte"),
+         ("head", "tête"), ("concussion", "commotion"), ("hand", "main"), ("wrist", "poignet"), ("arm", "bras"), ("muscle", "muscle"))
+WHOLE = (("red card", "suspendu (carton rouge)"), ("yellow card", "suspendu (cumul de cartons jaunes)"), ("suspen", "suspendu"),
+         ("illness", "malade"), ("ill", "malade"), ("virus", "malade"), ("surgery", "opération"), ("inactive", "hors du groupe"),
+         ("loan", "prêté par l'adversaire : ne peut pas jouer ce match"), ("personal", "raisons personnelles"),
+         ("national", "retenu en sélection"), ("coach", "choix de l'entraîneur"), ("rest", "au repos"), ("knock", "coup"),
+         ("fitness", "manque de condition"), ("unknown", "motif non précisé"))
+
+
+def reason_fr(text):
+    """Motif d'absence en français. Les fournisseurs l'écrivent en anglais (« Knee Injury », « Red Card »)."""
+    if not text:
+        return "motif non précisé"
+    base, _, tail = text.partition(", retour prévu le ")
+    low = " " + base.lower() + " "
+    out = next((fr for en, fr in WHOLE if en in low and not (en in ("ill", "rest") and f" {en} " not in low)), None)
+    if not out:
+        part = next((fr for en, fr in PARTS if en in low), None)
+        if part:
+            kind = "fracture" if ("broken" in low or "fractur" in low) else "rupture" if ("tear" in low or "ruptur" in low) else "blessure"
+            out = "blessure musculaire" if part == "muscle" and kind == "blessure" else f"{kind} : {part}"
+        elif any(w in low for w in ("injur", "problem", "strain")):
+            out = "blessure (sans précision)"
+        else:
+            out = base.strip()          # déjà en français, ou motif inconnu : laissé tel quel
+    if tail:
+        y, m, d = (tail.split("-") + ["", ""])[:3]
+        out += f", retour prévu le {d}/{m}/{y}" if d and m else f", retour prévu le {tail}"
+    return out
+
+
 def pkey(name):
     """Clé de rapprochement entre les deux fournisseurs : nom de famille + initiale du prénom."""
     parts = news.normalize(name).split()
@@ -292,7 +327,7 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
             f_def *= 1 + k * (e["f_def"] - 1)
             if out:
                 share += goal_part
-            rows.append({"player": x["player"], "status": "absent" if out else "incertain", "reason": x["reason"],
+            rows.append({"player": x["player"], "status": "absent" if out else "incertain", "reason": reason_fr(x["reason"]),
                          "goals": g["goals"], "assists": g["assists"], "key": e["weight"] in ("moyen", "fort"),
                          "weight": e["weight"], "why": e["why"], "seen": e["seen"], "missed": e["missed"],
                          "chances_created": ch["created"] if ch else None,

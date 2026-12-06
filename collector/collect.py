@@ -151,7 +151,7 @@ def _af_get(path, **params):
     j = fetch("api_football", url, {"x-apisports-key": AF_KEY})
     if j.get("errors"):  # ce service répond 200 même en cas de refus
         if "suspended" in str(j["errors"]).lower():
-            AF_DOWN[0] = "compte API-Football suspendu par le fournisseur : compositions, absents officiels et stats de joueurs indisponibles"
+            AF_DOWN[0] = "compte API-Football suspendu par le fournisseur : sa liste officielle d'absents n'est plus mise à jour. Compositions, absents et stats de joueurs viennent maintenant de Sportmonks, APIfootball.com et Sports Mole"
             raise RuntimeError(AF_DOWN[0])
         raise RuntimeError(f"API-Football {path} {params}: {j['errors']}")
     return j["response"]
