@@ -173,8 +173,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 51,
-    "team": 42
+    "opponent": 46,
+    "team": 47
    }
   },
   "head_to_head": [],
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.2,
+    "away": 0.2,
     "draw": -2.1,
-    "home": 0.9
+    "home": 1.9
    },
    "implied": {
     "away": 42.4,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 12.4,
    "model": {
-    "away": 43.6,
+    "away": 42.6,
     "draw": 21.9,
-    "home": 34.5
+    "home": 35.5
    },
    "odds": {
     "away": 2.1,
@@ -231,8 +231,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.7,
-   "away_win": 43.6,
+   "away_clean_sheet": 16.2,
+   "away_win": 42.6,
    "base": {
     "away_win": 36.6,
     "draw": 22.0,
@@ -243,44 +243,44 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -43,
-    "goal_shift_pct": -9.5,
+    "goal_shift_pct": -8.1,
     "level_note": null,
-    "motivation_gap": -9
+    "motivation_gap": 1
    },
    "draw": 21.9,
    "expected_goals": {
-    "away": 2.04,
-    "home": 1.79
+    "away": 2.01,
+    "home": 1.82
    },
-   "home_clean_sheet": 13.0,
-   "home_win": 34.5,
+   "home_clean_sheet": 13.4,
+   "home_win": 35.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 7.9
+     "probability": 8.0
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.1
+     "probability": 7.2
     },
     {
      "away": 3,
      "home": 1,
-     "probability": 5.5
+     "probability": 5.4
     }
    ],
    "matches_used": {
@@ -288,40 +288,40 @@
     "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 73.6,
+   "over_2_5": 73.5,
    "score_grid": [
     [
      2.2,
      4.4,
-     4.5,
-     3.1,
-     1.6
-    ],
-    [
-     3.9,
-     7.9,
-     8.1,
-     5.5,
-     2.8
-    ],
-    [
-     3.5,
-     7.1,
-     7.2,
-     4.9,
-     2.5
-    ],
-    [
-     2.1,
-     4.2,
-     4.3,
+     4.4,
      2.9,
      1.5
     ],
     [
-     0.9,
-     1.9,
-     1.9,
+     4.0,
+     8.0,
+     8.0,
+     5.4,
+     2.7
+    ],
+    [
+     3.6,
+     7.2,
+     7.3,
+     4.9,
+     2.4
+    ],
+    [
+     2.2,
+     4.4,
+     4.4,
+     2.9,
+     1.5
+    ],
+    [
+     1.0,
+     2.0,
+     2.0,
      1.3,
      0.7
     ]
@@ -335,17 +335,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 44.3,
-     "detail": "forme : avantage Eintracht Frankfurt (43 pts) ; motivation et enjeu : avantage Eintracht Frankfurt (9 pts)",
+     "away_win": 43.2,
+     "detail": "forme : avantage Eintracht Frankfurt (43 pts) ; motivation et enjeu : avantage Borussia Mönchengladbach (1 pts)",
      "draw": 21.1,
-     "home_win": 34.6,
+     "home_win": 35.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 43.6,
+     "away_win": 42.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 21.9,
-     "home_win": 34.5,
+     "home_win": 35.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +358,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 44.3,
+     "away_win": 43.2,
      "draw": 21.1,
-     "home_win": 34.6
+     "home_win": 35.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 107,
+    "matches": 108,
     "with_xg": 99
    }
   },
@@ -671,7 +671,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.7",
+       "raw": "2.0 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.71",
        "value": 55,
        "weight": 8
       },
@@ -679,7 +679,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.7",
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.92 sur la saison, moyenne 1.71",
        "value": 57,
        "weight": 8
       },
@@ -759,8 +759,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 17 % de chances en cas de victoire, 6 % en cas de défaite, soit 11 points d'écart",
-       "value": 33,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 14 % de chances en cas de victoire, 7 % en cas de défaite, soit 7 points d'écart",
+       "value": 25,
        "weight": 35
       },
       {
@@ -807,7 +807,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 51
+     "value": 46
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1501,7 +1501,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match sur les 5 derniers, 1.33 sur la saison, moyenne des compétitions 1.7",
+       "raw": "1.0 but par match sur les 5 derniers, 1.33 sur la saison, moyenne des compétitions 1.71",
        "value": 34,
        "weight": 8
       },
@@ -1509,8 +1509,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.67 sur la saison, moyenne 1.7",
-       "value": 31,
+       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.67 sur la saison, moyenne 1.71",
+       "value": 32,
        "weight": 8
       },
       {
@@ -1589,8 +1589,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 17 % de chances en cas de victoire, 9 % en cas de défaite, soit 8 points d'écart",
-       "value": 35,
+       "raw": "objectif le plus en jeu : Maintien ; 19 % de chances en cas de victoire, 8 % en cas de défaite, soit 11 points d'écart",
+       "value": 44,
        "weight": 35
       },
       {
@@ -1637,7 +1637,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 41
+     "value": 44
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1858,5 +1858,5 @@
  "opponent": "Eintracht Frankfurt",
  "opponent_fd_id": 19,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T18:21:20Z"
+ "updated_at": "2026-12-06T18:50:22Z"
 }
