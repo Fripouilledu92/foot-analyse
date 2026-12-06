@@ -618,7 +618,13 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
     if code is None:  # coupe nationale : on se rabat sur le championnat si l'adversaire y joue
         cup, code = True, domestic
         opp_id = find_domestic(m["opponent"], standings, domestic) if domestic else None
-    opp_results = scores.team_results(opp_id, comps) if opp_id else []
+    # L'adversaire est jugé sur TOUS ses matchs connus (son championnat compris), pas seulement sur les compétitions
+    # qu'il partage avec l'équipe analysée : sinon un adversaire européen n'était vu que sur ses matchs de coupe d'Europe.
+    if not _EVERY:
+        _EVERY.update({f.stem: c.read(f, {"matches": []}) for f in sorted((c.DATA / "_matches").glob("*.json"))})
+    opp_own = {k: v for k, v in _EVERY.items()
+               if opp_id and any(opp_id in (x["home_id"], x["away_id"]) for x in v["matches"])} or comps
+    opp_results = scores.team_results(opp_id, opp_own) if opp_id else []
     if opp_id and code:
         home_id, away_id = (team["fd_id"], opp_id) if m["home"] else (opp_id, team["fd_id"])
         estimate = model(code, home_id, away_id, comps)
@@ -646,7 +652,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                       for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                       if x["team_id"] == team["fd_id"]), key=lambda x: -(x["goals"] or 0))
     opp_scorers = sorted(({"player": x["player"], "goals": x["goals"], "assists": x["assists"], "played": x.get("played"), "competition": code_}
-                          for code_ in comps
+                          for code_ in opp_own
                           for x in c.read(c.DATA / "_scorers" / f"{code_}.json", {"scorers": []})["scorers"]
                           if opp_id and x["team_id"] == opp_id), key=lambda x: -(x["goals"] or 0))
     # Absents officiels (blessés, suspendus), publiés la veille et le jour du match.
@@ -692,7 +698,7 @@ def preview(team, tdir, m, comps, standings, results, first, players=None, extra
                         recent_events(tdir, ("fort", "moyen", "faible")), m["kickoff"], players,
                         stake=extra.get("stake"), priority=extra.get("priority"), play=extra.get("play"),
                         absent=(missing or {}).get("team"), load=extra.get("load"))
-    opp_prof = profile(opp_id, opp_results, comps, standings, None if cup else opp_stand, knockout,
+    opp_prof = profile(opp_id, opp_results, opp_own, standings, None if cup else opp_stand, knockout,
                        recent_events(opp_dir, ("fort", "moyen", "faible")) if (opp_dir / "events.json").exists() else None,
                        m["kickoff"], af_id=opp_af, stake=stake_for(opp_id, m),
                        absent=(missing or {}).get("opponent")) if opp_id else None

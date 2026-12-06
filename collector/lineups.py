@@ -10,6 +10,7 @@ La correction est volontairement simple et prudente : on retire à l'équipe la 
 de la part de ses buts marquée par les absents, avec un plancher. C'est une
 estimation, affichée avec le pronostic d'avant correction.
 """
+import re
 from datetime import timedelta
 
 import collect as c
@@ -21,7 +22,9 @@ import sportsmole
 BREAKING_WINDOW = timedelta(hours=24)
 BREAKING_CATEGORIES = ("blessure", "suspension", "discipline", "vie_du_groupe")
 MIN_FACTOR = 0.6
-SHRINK_ABS = 4      # nombre de matchs « sans lui » à partir duquel le constat pèse autant que l'a priori
+SHRINK_ABS = 12     # nombre de matchs « sans lui » à partir duquel le constat pèse autant que l'a priori
+MIN_SEEN = 3        # en dessous, les matchs « sans lui » ne prouvent rien (un seul match = du bruit) : non comptés
+SURE_SEEN = 6       # en dessous, le constat peut réduire le poids d'un joueur de moitié au plus, jamais l'annuler
 HISTORY = c.DATA / "_state" / "absences_history.json"
 
 
@@ -52,10 +55,14 @@ def effect(part, played, results, missed_dates, before, comps=None, regular=None
         seen = {"matches": n, "goals_for": round(gf_w, 2), "goals_for_season": round(gf, 2),
                 "goals_against": round(ga_w, 2), "goals_against_season": round(ga, 2),
                 "points_per_game": round(sum({"V": 3, "N": 1}.get(r["result"], 0) for r in without) / n, 2)}
-        if gf > 0:
+        # Les buts d'un match varient beaucoup d'une fois sur l'autre : un ou deux matchs sans le joueur ne disent rien
+        # de son importance. Le constat ne compte qu'à partir de MIN_SEEN matchs, et pèse peu tant qu'ils sont rares.
+        if n >= MIN_SEEN and gf > 0:
             att = (n * (1 - gf_w / gf) + SHRINK_ABS * prior) / (n + SHRINK_ABS)
-        if ga > 0:
+        if n >= MIN_SEEN and ga > 0:
             dfn = (n * (ga_w / ga - 1) + SHRINK_ABS * base_def) / (n + SHRINK_ABS)
+        if n < SURE_SEEN:
+            att, dfn = max(att, 0.5 * prior), max(dfn, 0.5 * base_def)
     att, dfn = max(-0.10, min(0.40, att)), max(-0.10, min(0.30, dfn))
     # « played » ne couvre que les compétitions où le joueur figure au classement des buteurs : on compare à ces matchs-là.
     in_comps = sum(1 for r in done if not comps or r.get("competition") in comps)
@@ -64,13 +71,17 @@ def effect(part, played, results, missed_dates, before, comps=None, regular=None
     undo = lambda f: f / ((1 - absorbed) + f * absorbed)   # la moyenne de l'équipe contient déjà une part de matchs sans lui
     f_att, f_def = undo(1 - att), undo(1 + dfn)
     loss = (1 - f_att) + (f_def - 1)
-    weight = ("l'équipe fait mieux sans lui" if loss < -0.01 else "sans effet mesurable" if loss < 0.01 else
+    # « Fait mieux sans lui » ne se dit que d'un titulaire habituel, sur assez de matchs : pour un remplaçant, l'écart
+    # vient surtout des matchs qu'il joue (rotation, adversaires), pas de lui.
+    weight = ("l'équipe fait mieux sans lui" if loss < -0.01 and regular is True and n >= SURE_SEEN else
+              "sans effet mesurable" if loss < 0.01 else
               "faible" if loss < 0.03 else "moyen" if loss < 0.08 else "fort")
     why = []
     if n >= 1:
         fr = lambda x: str(x).replace(".", ",")     # virgule décimale, à la française
         why.append(f"sans lui sur {n} match(s) : {fr(seen['goals_for'])} but(s) marqué(s) par match contre {fr(seen['goals_for_season'])} en moyenne, "
-                   f"{fr(seen['goals_against'])} encaissé(s) contre {fr(seen['goals_against_season'])}")
+                   f"{fr(seen['goals_against'])} encaissé(s) contre {fr(seen['goals_against_season'])}"
+                   + (" (trop peu de matchs pour en tirer une conclusion : non compté)" if n < MIN_SEEN else ""))
     if missed >= 2 and n_all:
         why.append(f"déjà absent d'environ {missed} des {n_all} matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
                    if absorbed >= 0.4 else f"a déjà manqué environ {missed} des {n_all} matchs joués")
@@ -90,7 +101,7 @@ def effect(part, played, results, missed_dates, before, comps=None, regular=None
 def tally(scorers_):
     agg = {}
     for s in scorers_ or []:
-        a = agg.setdefault(pkey(s["player"]), {"goals": 0, "assists": 0, "played": None, "comps": set()})
+        a = agg.setdefault(pkey(s["player"]), {"goals": 0, "assists": 0, "played": None, "comps": set(), "name": s["player"]})
         a["goals"] += s.get("goals") or 0
         a["assists"] += s.get("assists") or 0
         if s.get("played") is not None:
@@ -253,6 +264,85 @@ def pkey(name):
     return (parts[-1] + "|" + parts[0][0]) if parts else ""
 
 
+JUNK = set("""league ligue liga cup coupe copa trophy champions europa conference premier bundesliga serie eredivisie
+stadium stadion stade arena park camp nou bernabeu anfield trafford emirates etihad wembley san siro road lane
+city united fc cf club real athletic atletico sporting""".split())
+_NAMES = {}
+
+
+def roster(fd_id):
+    """Noms connus du groupe d'une équipe : effectif relevé (équipes suivies) et joueurs vus sur ses feuilles de match."""
+    if fd_id in _NAMES:
+        return _NAMES[fd_id]
+    names = set()
+    slug = next((t["slug"] for t in c.read(c.TEAMS_FILE, []) if t.get("fd_id") == fd_id), None)
+    _NAMES[("full", fd_id)] = bool(slug)      # effectif complet connu (équipe suivie) ou seulement les joueurs vus jouer
+    if slug:
+        names |= {p["name"] for p in (c.read(c.DATA / slug / "squad.json", {}) or {}).get("squad", [])}
+    for db in (sportmonks.load(fd_id),):
+        for mt in (db or {}).get("matches", {}).values():
+            names |= {p["name"] for p in mt["players"].values()}
+    _NAMES[fd_id] = [t for t in (news.normalize(n).split() for n in names) if t]
+    return _NAMES[fd_id]
+
+
+def in_roster(name, ros):
+    """Ce nom désigne-t-il un joueur du groupe ? Même nom de famille, et même prénom ou même initiale s'il y en a un."""
+    nt = news.normalize(name).split()
+    if not nt:
+        return False
+    for rt in ros:
+        if len(rt) == 1 and rt[0] in nt:      # joueur connu sous un seul nom (« Emerson », « Rodri »)
+            return True
+        if nt[-1] not in rt and not (len(nt) >= 2 and " ".join(nt[-2:]) in " ".join(rt)):
+            continue
+        if len(nt) == 1 or len(rt) == 1 or nt[0] in rt or nt[0][0] == rt[0][0]:
+            return True
+    return False
+
+
+def club_words():
+    if "clubs" not in _NAMES:
+        _NAMES["clubs"] = {news.normalize(x[k]) for f in (c.DATA / "_matches").glob("*.json")
+                           for x in c.read(f, {"matches": []})["matches"] for k in ("home", "away") if x.get(k)}
+    return _NAMES["clubs"]
+
+
+def press_clean(sm, fd_ids):
+    """Absents lus dans la presse, contrôlés : on ne garde qu'un nom qui est un joueur du groupe de l'équipe.
+
+    L'article cite aussi des clubs, des stades, des compétitions et des joueurs d'autres équipes : sans ce contrôle,
+    « Champions League », « Camp Nou » ou un joueur du Real Madrid se retrouvaient dans les absents.
+    Un joueur rangé du mauvais côté mais connu dans l'autre groupe est replacé. Quand on ne connaît pas le groupe
+    d'une équipe (adversaire jamais observé), on écarte au moins ce qui n'est manifestement pas un joueur."""
+    ros = {"team": roster(fd_ids[0]), "opp": roster(fd_ids[1])}
+    out, dropped = {"team": [], "opp": []}, []
+    for k, other in (("team", "opp"), ("opp", "team")):
+        for x in sm[k].get("out") or []:
+            name = re.sub(r"['’]s$", "", x["player"].strip(" .,;:"))
+            nt = news.normalize(name).split()
+            junk = (not nt or set(nt) & JUNK or news.normalize(name) in club_words()
+                    or (len(nt) > 1 and any(set(nt) <= set(w.split()) for w in club_words())))
+            mine, theirs = in_roster(name, ros[k]), in_roster(name, ros[other])
+            known = len(ros[k]) >= 14 and _NAMES.get(("full", fd_ids[0 if k == "team" else 1]))   # effectif complet connu
+            if junk and not mine:
+                dropped.append(name)
+            elif mine or (not known and not theirs):
+                out[k].append({**x, "player": name})
+            elif theirs or (not junk and _NAMES.get(("full", fd_ids[0 if k == "team" else 1])) and not _NAMES.get(("full", fd_ids[1 if k == "team" else 0]))):
+                # connu dans l'autre groupe, ou inconnu d'un effectif complet alors que l'autre n'est connu qu'en partie
+                # (joueur blessé de longue date d'un adversaire non suivi) : rangé de l'autre côté
+                out[other].append({**x, "player": name})
+            else:
+                dropped.append(name)
+    seen = set()
+    for k in out:
+        out[k] = [x for x in out[k] if not (pkey(x["player"]) in seen or seen.add(pkey(x["player"])))]
+    if dropped:
+        print(f"presse : {len(dropped)} nom(s) écarté(s), pas des joueurs du groupe ({', '.join(dropped[:8])})")
+    return out
+
+
 def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd_ids=(None, None)):
     """Absents annoncés par le fournisseur pour ce match, des deux côtés, chacun pesé selon ce qu'il change vraiment.
 
@@ -281,13 +371,15 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
         sm = sportsmole.next_for(tdir.name, m["kickoff"][:10])
         if sm and sm["team"].get("out") is not None:
             mine_id = team_af_id or -2
+            clean = press_clean(sm, fd_ids)
             items = [{"team_id": mine_id if k == "team" else -1, "player": x["player"],
                       "type": "Missing Fixture" if x["status"] == "absent" else "Questionable", "reason": x["reason"]}
-                     for k in ("team", "opp") for x in sm[k]["out"] or []]
+                     for k in ("team", "opp") for x in clean[k]]
             team_af_id = mine_id
             press, link = True, sm["link"]
             source = ("Sports Mole (avant-match de presse, une seule source : compté pour moitié"
-                      + ("" if sm.get("ai") else " ; noms relevés par lecture automatique sans IA, moins fiable") + ")")
+                      + ("" if sm.get("ai") else " ; noms relevés par lecture automatique sans IA, moins fiable")
+                      + " ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)")
             fetched = sm["fetched_at"]
     if not items:
         # Aucune ligne pour ce match : on ne peut pas en conclure qu'il n'y a aucun absent, l'information manque.
@@ -302,7 +394,10 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
         for x in items:
             if (x["team_id"] == team_af_id) != mine:
                 continue
-            g = agg.get(pkey(x["player"]), {"goals": 0, "assists": 0, "played": None, "comps": set()})
+            g = agg.get(pkey(x["player"]))
+            if not g:   # même joueur écrit autrement par les deux sources (« Bartra » / « Marc Bartra »)
+                hit = teamdb.best_name(x["player"], [v["name"] for v in agg.values()])
+                g = next((v for v in agg.values() if v["name"] == hit), None) or {"goals": 0, "assists": 0, "played": None, "comps": set()}
             out = x["type"] == "Missing Fixture"
             goal_part = (g["goals"] / goals) if goals else 0
             dates = set((history.get(str(x["team_id"]), {}).get(pkey(x["player"])) or {}).get("dates", []))
@@ -312,12 +407,13 @@ def absences(tdir, m, team_af_id, scorers, opp_scorers, results, opp_results, fd
             if x["team_id"] not in dbs:
                 dbs[x["team_id"]] = sportmonks.load(fd_ids[0] if mine else fd_ids[1]) or teamdb.load(x["team_id"])
             db = dbs[x["team_id"]]
-            dates |= teamdb.missed_dates(db, pkey(x["player"]), m["kickoff"][:10])
-            ch = teamdb.chances(db, pkey(x["player"]), m["kickoff"][:10])
+            key = teamdb.resolve(db, x["player"]) or pkey(x["player"])
+            dates |= teamdb.missed_dates(db, key, m["kickoff"][:10])
+            ch = teamdb.chances(db, key, m["kickoff"][:10])
             # Niveau offensif : les buts, et les occasions créées dès qu'on en a observé assez (un créateur compte aussi).
             part = goal_part if not ch else 0.65 * goal_part + 0.35 * ch["share"]
             e = effect(part, g["played"], res, dates, m["kickoff"][:10], g["comps"],
-                       teamdb.regular(db, pkey(x["player"]), m["kickoff"][:10]))
+                       teamdb.regular(db, key, m["kickoff"][:10]))
             k = 1 if out else 0.5   # incertain : moitié de l'effet
             if press:
                 k *= 0.5            # source de presse unique : moitié de l'effet

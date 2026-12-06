@@ -159,6 +159,32 @@ def _af_get(path, **params):
 
 # ---------- football-data.org : calendrier, résultats, classements ----------
 
+def late_scores(comp):
+    """Scores que football-data.org tarde à publier : match joué depuis plus de 3 heures mais encore « à venir » chez lui.
+
+    Constaté le 2026-12-06 : son classement comptait déjà une journée de Liga que sa liste de matchs donnait sans score.
+    Toutes les statistiques de l'équipe perdaient alors un match. On reprend le score des feuilles de match déjà
+    relevées (APIfootball.com, Sportmonks), seulement si les feuilles des DEUX équipes donnent le même score.
+    Renvoie le nombre de matchs complétés."""
+    index = (read(DATA / "_smdb" / "index.json", {}) or {}).get("teams", {})
+    limit, fixed, sheets = iso(NOW - timedelta(hours=3)), 0, {}
+
+    def sheet(team_id, day):
+        sm = index.get(str(team_id))
+        if sm and sm not in sheets:
+            sheets[sm] = (read(DATA / "_smdb" / f"{sm}.json", {}) or {}).get("matches", {})
+        got = [x for x in sheets.get(sm, {}).values() if x["date"][:10] == day]
+        return (got[0]["goals_for"], got[0]["goals_against"]) if len(got) == 1 else None
+    for m in comp["matches"]:
+        if m["status"] in ("FINISHED", "POSTPONED", "CANCELLED", "SUSPENDED", "AWARDED") or m["utc_date"] > limit:
+            continue
+        h, a = sheet(m["home_id"], m["utc_date"][:10]), sheet(m["away_id"], m["utc_date"][:10])
+        if h and a and h == a[::-1]:
+            m.update(status="FINISHED", home_goals=h[0], away_goals=h[1], score_source="feuilles de match (score pas encore publié par football-data.org)")
+            fixed += 1
+    return fixed
+
+
 def collect_football_data(teams):
     """Une lecture par compétition (et non plus par équipe) : le coût ne grandit pas avec le nombre d'équipes.
 
@@ -196,6 +222,8 @@ def collect_football_data(teams):
                 errors.append(f"matchs {code} : {e}")
         if not comp:
             continue
+        if late_scores(comp):
+            write(path, comp)
         finished = sum(m["status"] == "FINISHED" for m in comp["matches"])
         table_path = DATA / "_standings" / f"{code}.json"
         table = read(table_path, None)

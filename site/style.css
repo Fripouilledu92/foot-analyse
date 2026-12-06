@@ -402,3 +402,20 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 table.steps { margin-top: 10px; } table.steps th { font-size: 0.74rem; color: var(--text2); font-weight: 600; text-align: left; padding-bottom: 6px; }
 table.steps th.r, table.steps td.r { text-align: right; white-space: nowrap; } table.steps td { vertical-align: top; }
 table.steps tr.final td { border-top: 1.5px solid var(--text); font-weight: 700; } table.steps .dl { font-size: 0.7rem; font-weight: 600; }
+
+/* ---------- onze sur un demi-terrain ---------- */
+.pitch { position: relative; margin: 8px 0 4px; padding: 30px 6px 16px; border-radius: 16px; overflow: hidden;
+  display: flex; flex-direction: column; gap: 14px; min-height: 330px; justify-content: space-between;
+  background: repeating-linear-gradient(180deg, #2f8f4e 0 46px, #2b8548 46px 92px); }
+.pitch::before { content: ""; position: absolute; left: 50%; top: -46px; width: 92px; height: 92px; transform: translateX(-50%);
+  border: 1.5px solid rgba(255, 255, 255, 0.45); border-radius: 50%; }                      /* rond central */
+.pitch::after { content: ""; position: absolute; left: 22%; right: 22%; bottom: -1.5px; height: 52px;
+  border: 1.5px solid rgba(255, 255, 255, 0.45); border-bottom: 0; }                        /* surface de réparation */
+.pitch-sys { position: absolute; top: 8px; right: 10px; z-index: 1; font-size: 0.72rem; font-weight: 600; color: #fff;
+  background: rgba(0, 0, 0, 0.28); border-radius: 99px; padding: 2px 9px; font-variant-numeric: tabular-nums; }
+.pitch-row { position: relative; z-index: 1; display: flex; justify-content: space-around; align-items: flex-start; gap: 4px; }
+.pl { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pl i { width: 22px; height: 22px; border-radius: 50%; background: var(--kit); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3); }
+.pl span { max-width: 100%; font-size: 0.72rem; font-weight: 600; line-height: 1.15; color: #fff; text-align: center;
+  overflow-wrap: anywhere; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55); }
+@media (prefers-contrast: more) { .pitch { background: #1f6b38; } }

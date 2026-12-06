@@ -26,6 +26,56 @@ def pkey(name):
     return (parts[-1] + "|" + parts[0][0]) if parts else ""
 
 
+def best_name(name, candidates):
+    """Parmi des noms de joueurs d'une même équipe, celui qui désigne le même joueur que « name ». None si aucun ou doute.
+
+    Les fournisseurs n'écrivent pas les noms pareil : « Marcus Thuram-Ulien » / « M. Thuram », « Bartra » / « M. Bartra »,
+    « Nicolás Ezequiel Fernández » / « E. Fernández ». La seule clé « nom + initiale » ratait ces joueurs, qui passaient
+    alors pour des joueurs « qui ne jouent presque pas »."""
+    nt = news.normalize(name).split()
+    if not nt:
+        return None
+    scored = []
+    for cand in candidates:
+        ct = news.normalize(cand).split()
+        if not ct:
+            continue
+        if ct == nt:
+            scored.append((100, cand))
+            continue
+        common = {t for t in nt if len(t) >= 3} & {t for t in ct if len(t) >= 3}
+        if not common:
+            continue
+        score = 50 + 10 * len(common) + (10 if nt[-1] == ct[-1] else 0)
+        if len(nt) > 1 and len(ct) > 1:
+            if nt[0][0] == ct[0][0]:
+                score += 10
+            elif ct[0][0] in {t[0] for t in nt} or nt[0][0] in {t[0] for t in ct}:
+                score += 5          # initiale d'un deuxième prénom (« E. Fernández » pour Nicolás Ezequiel)
+            elif len(common) < 2:
+                score -= 25         # même nom de famille, autre prénom : un autre joueur
+        scored.append((score, cand))
+    scored.sort(reverse=True)
+    if not scored or scored[0][0] < 60 or (len(scored) > 1 and scored[1][0] == scored[0][0] and scored[1][1] != scored[0][1]):
+        return None
+    return scored[0][1]
+
+
+def resolve(db, name):
+    """Clé de ce joueur dans la base d'une équipe (None si on ne l'y trouve pas)."""
+    if not db:
+        return None
+    cache = db.setdefault("_names", {})
+    if not cache:
+        for m in db["matches"].values():
+            for k, pl in m["players"].items():
+                cache.setdefault(pl["name"], k)
+    if pkey(name) in cache.values():
+        return pkey(name)
+    hit = best_name(name, cache)
+    return cache[hit] if hit else None
+
+
 def rows(side):
     out = {}
     for p in side.get("players", []):

@@ -105,9 +105,11 @@ def parse(text):
     upd = re.search(r"Last updated: (\d{2} \w{3} \d{4} \d{2}:\d{2})", text) or re.search(r"\|\s*(\d{2} \w{3} \d{4} \d{2}:\d{2})", text)
     xis = []
     for label, line in re.findall(r"^[ \t]*(.+?) possible starting lineup:[ \t]*\n\s*([^\n]+)", text, re.M):
-        names = [n.strip() for n in re.split(r"[;,]", line) if n.strip()]
+        rows = [[n.strip() for n in part.split(",") if n.strip()] for part in line.split(";")]
+        names = [n for r in rows for n in r]
         if len(names) == 11:
-            xis.append({"label": label.strip(), "xi": names})
+            # « lines » : nombre de joueurs par ligne, du gardien aux attaquants (ex. 1-4-2-3-1), pour dessiner le terrain.
+            xis.append({"label": label.strip(), "xi": names, "lines": [len(r) for r in rows if r]})
     start, end = text.find("\nTeam News"), text.find("possible starting lineup")
     body = text[start + 10:end] if 0 <= start < end else ""
     body = "\n".join(l.strip() for l in body.splitlines()[:-1] if l.strip() and not l.strip().startswith("©"))
@@ -196,7 +198,8 @@ def main():
     today = c.NOW.strftime("%Y-%m-%d")
     store["matches"] = {k: v for k, v in store["matches"].items() if v["date"] >= today}
     # Relu toutes les 8 heures ; toutes les 2 heures tant que l'IA n'a pas pu extraire les absents.
-    stale = lambda e: (not e or c.parse(e["fetched_at"]) < c.NOW - (REFRESH if e.get("ai") else timedelta(hours=2)))
+    stale = lambda e: (not e or "lines" not in e["team"]
+                       or c.parse(e["fetched_at"]) < c.NOW - (REFRESH if e.get("ai") else timedelta(hours=2)))
     need = [w for w in todo if stale(store["matches"].get(f"{w['date']}|{w['slug']}"))]
     if not need:
         print("Sports Mole : rien à relire")
@@ -231,8 +234,8 @@ def main():
         store["matches"][f"{w['date']}|{w['slug']}"] = {
             "date": w["date"], "opponent": w["opponent"], "link": url, "updated": pg["updated"], "fetched_at": c.iso(c.NOW),
             "ai": pg["ai"],
-            "team": {"name": pg["xis"][mine]["label"], "xi": pg["xis"][mine]["xi"], "out": out[mine]},
-            "opp": {"name": pg["xis"][opp]["label"], "xi": pg["xis"][opp]["xi"], "out": out[opp]}}
+            "team": {"name": pg["xis"][mine]["label"], "xi": pg["xis"][mine]["xi"], "lines": pg["xis"][mine]["lines"], "out": out[mine]},
+            "opp": {"name": pg["xis"][opp]["label"], "xi": pg["xis"][opp]["xi"], "lines": pg["xis"][opp]["lines"], "out": out[opp]}}
     c.write(DB / "next.json", store)
     done = sum(1 for v in store["matches"].values() if v.get("ai"))
     print(f"Sports Mole : {read} page(s) lue(s), {len(store['matches'])} match(s) avec onze probable, dont {done} avec absents extraits")
@@ -247,7 +250,8 @@ def probable(slug, date):
     e = next_for(slug, date)
     if not e:
         return None
-    return {"team": {"name": e["team"]["name"], "xi": e["team"]["xi"]}, "opponent": {"name": e["opp"]["name"], "xi": e["opp"]["xi"]},
+    return {"team": {"name": e["team"]["name"], "xi": e["team"]["xi"], "lines": e["team"].get("lines")},
+            "opponent": {"name": e["opp"]["name"], "xi": e["opp"]["xi"], "lines": e["opp"].get("lines")},
             "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
             "link": e["link"], "updated": e.get("updated"), "fetched_at": e["fetched_at"]}
 
