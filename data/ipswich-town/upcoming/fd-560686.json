@@ -546,7 +546,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.4 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
-       "value": 47,
+       "value": 48,
        "weight": 5
       },
       {
@@ -862,17 +862,84 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "leeds-ipswich-2-1",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 17,
+     "personnes": [
+      "Daniel Farke",
+      "Dominic Calvert-Lewin"
+     ],
+     "resume": "Calvert-Lewin marque en fin de match et Leeds bat Ipswich en direct.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "leeds-ipswich-compo",
      "confirme": true,
      "date": "2026-12-05",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 11,
+     "nb_sources": 14,
      "personnes": [
       "Daniel Farke"
      ],
-     "resume": "Suivez en direct les dernières nouvelles sur les équipes pour le match Leeds contre Ipswich.",
+     "resume": "Composition des équipes pour le match de Premier League entre Leeds United et Ipswich.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "leeds-ipswich-conference",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Gary O'Neil"
+     ],
+     "resume": "Déclarations de Gary O'Neil après la défaite d'Ipswich face à Leeds.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "ipswich-analyse-defensive",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Analyse sur Ipswich Town estimant que les Tractor Boys doivent resserrer leurs lignes.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "florentino-ipswich-profil",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Florentino Luís"
+     ],
+     "resume": "Florentino Luís inscrit son deuxième but sous les couleurs d'Ipswich Town.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "leeds-ipswich-en-direct",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Ipswich pousse pour obtenir une égalisation en direct contre Leeds.",
      "ton": "neutre"
     },
     {
@@ -888,20 +955,6 @@
      ],
      "resume": "Diop aborde la série sans victoire de l'équipe en affirmant que quelque chose ne va pas mais qu'ils continueront à travailler.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "leeds-ipswich-conference",
-     "confirme": true,
-     "date": "2026-12-05",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [
-      "Gary O'Neil"
-     ],
-     "resume": "Conférence de presse de Gary O'Neil avant Leeds United contre Ipswich Town.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -1229,8 +1282,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 67,
+       "raw": "4 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 38,
        "weight": 25
       },
       {
@@ -1261,7 +1314,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 67
+     "value": 59
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1496,5 +1549,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:20:56Z"
+ "updated_at": "2026-12-06T13:36:15Z"
 }

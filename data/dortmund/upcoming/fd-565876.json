@@ -2,7 +2,7 @@
  "competition": "Bundesliga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-06T13:20:54Z",
+   "fetched_at": "2026-12-06T13:36:12Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -252,7 +252,7 @@
      }
     ],
     "team": "FC Schalke 04",
-    "time": "2026-12-06T13:20:54Z",
+    "time": "2026-12-06T13:36:12Z",
     "title": "Luca Vozar forfait"
    },
    {
@@ -269,25 +269,8 @@
      }
     ],
     "team": "FC Schalke 04",
-    "time": "2026-12-06T13:20:54Z",
+    "time": "2026-12-06T13:36:12Z",
     "title": "Maximilian Wöber forfait"
-   },
-   {
-    "confirmed": true,
-    "detail": "Borussia Dortmund : pas titulaire : Fábio Silva (3 buts, 2 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "moyen",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Borussia Dortmund",
-    "time": "2026-12-06T13:20:54Z",
-    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -435,7 +418,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-06T13:20:54Z",
+    "captured_at": "2026-12-06T13:36:12Z",
     "coach": null,
     "factor": 1.0,
     "formation": null,
@@ -454,8 +437,8 @@
     "starters": [
      "Loris Karius",
      "Hasan Kuruçay",
+     "Robin Gosens",
      "Moussa Sylla",
-     "Satoshi Tanaka",
      "Kenan Karaman",
      "Dejan Ljubicic",
      "Soufiane El-Faouzi",
@@ -469,11 +452,11 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-06T13:20:54Z",
+    "captured_at": "2026-12-06T13:36:12Z",
     "coach": null,
-    "factor": 0.942,
+    "factor": 1.0,
     "formation": null,
-    "goal_share_missing_pct": 11.5,
+    "goal_share_missing_pct": 0.0,
     "key_players": [
      {
       "assists": 2,
@@ -491,7 +474,7 @@
       "assists": 2,
       "goals": 3,
       "name": "Fábio Silva",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 2,
@@ -500,25 +483,23 @@
       "status": "titulaire"
      }
     ],
-    "level": "moyen",
-    "missing_key": [
-     "Fábio Silva"
-    ],
+    "level": null,
+    "missing_key": [],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Gregor Kobel",
      "Waldemar Anton",
      "Nico Schlotterbeck",
+     "Ramy Bensebaini",
      "Jobe Bellingham",
      "Felix Nmecha",
      "Serhou Guirassy",
      "Maximilian Beier",
+     "Fábio Silva",
      "Joane Gadou",
-     "Daniel Svensson",
-     "Joey Veerman",
-     "Julian Ryerson"
+     "Joey Veerman"
     ],
-    "summary_fr": "Borussia Dortmund : pas titulaire : Fábio Silva (3 buts, 2 passes, absent du groupe)",
+    "summary_fr": "Borussia Dortmund : tous les joueurs décisifs sont titulaires",
     "team": "Borussia Dortmund",
     "usual_starters_in_xi": null
    }
@@ -526,9 +507,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -11.6,
-    "draw": 6.0,
-    "home": 5.6
+    "away": -9.6,
+    "draw": 5.2,
+    "home": 4.4
    },
    "implied": {
     "away": 58.2,
@@ -537,9 +518,9 @@
    },
    "margin_pct": 6.8,
    "model": {
-    "away": 46.6,
-    "draw": 28.3,
-    "home": 25.1
+    "away": 48.6,
+    "draw": 27.5,
+    "home": 23.9
    },
    "odds": {
     "away": 1.61,
@@ -562,7 +543,7 @@
      "home": 4.75
     }
    },
-   "seen_at": "2026-12-06T13:20:54Z",
+   "seen_at": "2026-12-06T13:36:12Z",
    "stale": null
   },
   "match": {
@@ -574,26 +555,16 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "adjustment": {
-    "before": {
-     "away_win": 44.0,
-     "draw": 28.3,
-     "home_win": 27.7
-    },
-    "factor_away": 0.942,
-    "factor_home": 1.0,
-    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
-   },
    "available": true,
    "away_clean_sheet": 37.9,
-   "away_win": 46.6,
+   "away_win": 48.6,
    "base": {
     "away_win": 44.0,
     "draw": 28.3,
     "home_win": 27.7
    },
-   "both_score": 48.7,
-   "confidence": "faible",
+   "both_score": 50.0,
+   "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 51,
@@ -601,40 +572,40 @@
     "level_note": null,
     "motivation_gap": -9
    },
-   "draw": 28.3,
+   "draw": 27.5,
    "expected_goals": {
-    "away": 1.54,
+    "away": 1.63,
     "home": 0.97
    },
-   "home_clean_sheet": 21.5,
-   "home_win": 25.1,
+   "home_clean_sheet": 19.5,
+   "home_win": 23.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 12.5
+     "probability": 12.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 12.1
+     "probability": 11.7
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 9.6
+     "probability": 9.9
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.3
+     "probability": 9.6
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 8.1
+     "probability": 7.4
     }
    ],
    "matches_used": {
@@ -642,39 +613,39 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.8,
+   "over_2_5": 48.2,
    "score_grid": [
     [
-     8.1,
-     12.5,
-     9.6,
-     4.9,
-     1.9
-    ],
-    [
-     7.9,
+     7.4,
      12.1,
-     9.3,
-     4.8,
-     1.8
+     9.9,
+     5.4,
+     2.2
     ],
     [
-     3.8,
-     5.9,
-     4.5,
-     2.3,
-     0.9
+     7.2,
+     11.7,
+     9.6,
+     5.2,
+     2.1
     ],
     [
-     1.2,
-     1.9,
+     3.5,
+     5.7,
+     4.6,
+     2.5,
+     1.0
+    ],
+    [
+     1.1,
+     1.8,
      1.5,
      0.8,
      0.3
     ],
     [
      0.3,
-     0.5,
+     0.4,
      0.4,
      0.2,
      0.1
@@ -689,24 +660,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 44.9,
-     "detail": "composition officielle",
-     "draw": 26.7,
-     "home_win": 28.3,
-     "label": "Absents et composition"
-    },
-    {
-     "away_win": 50.5,
+     "away_win": 52.9,
      "detail": "forme : avantage Borussia Dortmund (51 pts) ; motivation et enjeu : avantage FC Schalke 04 (9 pts)",
-     "draw": 25.7,
-     "home_win": 23.8,
+     "draw": 24.7,
+     "home_win": 22.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 46.6,
+     "away_win": 48.6,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
-     "draw": 28.3,
-     "home_win": 25.1,
+     "draw": 27.5,
+     "home_win": 23.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -719,9 +683,9 @@
      "text": "peu de buts, des matchs qui se jouent à un détail"
     },
     "before": {
-     "away_win": 50.5,
-     "draw": 25.7,
-     "home_win": 23.8
+     "away_win": 52.9,
+     "draw": 24.7,
+     "home_win": 22.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -2566,28 +2530,29 @@
  "key": "fd-565876",
  "kickoff": "2026-12-06T14:30:00Z",
  "narrative": {
-  "adversaire_fr": "Le FC Schalke 04 rencontre de grandes difficultés offensives cette saison avec seulement 0,55 but marqué par match. L'équipe encaisse en moyenne 1,73 but par rencontre et reste sur une lourde défaite contre Paderborn.",
+  "adversaire_fr": "Le FC Schalke 04 rencontre de grandes difficultés offensives cette saison avec très peu de buts marqués par match. L'équipe encaisse également beaucoup de buts et se montre vulnérable en fin de rencontre.",
   "available": true,
-  "conclusion_fr": "Composition officielle : Borussia Dortmund doit faire sans Fábio Silva absent du groupe, tandis que Schalke enregistre les forfaits de Luca Vozar et Maximilian Wöber. Avec une cote moyenne de 1.61 pour la victoire extérieure, le modèle estime l'away win à environ 46.6 %. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux derbys.",
-  "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le Borussia Dortmund vise une place en Ligue des champions pour conforter son rang dans le haut du classement. Le FC Schalke 04 lutte pour son maintien et cherche désespérément des points précieux à domicile.",
-  "facts_hash": "4069f26a1286",
-  "generated_at": "2026-12-06T12:36:38Z",
+  "conclusion_fr": "Schalke 04 : tous les joueurs décisifs sont titulaires. Le Borussia Dortmund part favori de cette confrontation mais la prudence reste de mise selon les estimations. Le niveau de confiance est moyen.",
+  "confiance": "moyen",
+  "enjeux_fr": "Le Borussia Dortmund vise une place en Ligue des champions pour conforter son objectif de saison. De son côté, le FC Schalke 04 lutte pour son maintien en Bundesliga.",
+  "facts_hash": "50f308d7e019",
+  "generated_at": "2026-12-06T13:36:15Z",
   "joueurs_cles": [
    "Sehrou Guirassy",
    "Felix Kalu Nmecha",
+   "Fábio Silva",
    "Maximilian Beier",
-   "Adil Aouchiche"
+   "Adil Aouchiche",
+   "Robin Gosens"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car l'écart de forme est très prononcé en faveur de Dortmund, mais la nature d'un derby et l'enjeu du maintien pour Schalke laissent place à l'incertitude.",
-  "rapport_de_force_fr": "Le Borussia Dortmund affiche une dynamique de forme bien supérieure avec un score de 72 contre 21 pour Schalke. Cependant, le modèle statistique accorde une chance non négligeable aux locaux, dans un rapport de force où Dortmund reste favori à l'extérieur.",
-  "scenario_fr": "Le Borussia Dortmund devrait monopoliser le ballon et imposer son rythme face à un bloc défensif bas. Schalke tentera de résister et de surprendre en contre-attaque malgré de nombreuses absences."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des incertitudes inhérentes au modèle statistique et de l'écart de motivation entre les deux équipes dans ce derby.",
+  "rapport_de_force_fr": "Le Borussia Dortmund possède un net avantage sur la forme avec une meilleure dynamique et des statistiques supérieures. Cependant, le FC Schalke 04 bénéficie d'une motivation légèrement supérieure pour ce derby.",
+  "scenario_fr": "Le modèle statistique anticipe une domination du Borussia Dortmund à l'extérieur avec des buts attendus en sa faveur. Le FC Schalke 04 tentera de verrouiller le jeu pour espérer un résultat positif."
  },
  "opponent": "FC Schalke 04",
  "opponent_fd_id": 6,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:20:56Z"
+ "updated_at": "2026-12-06T13:36:15Z"
 }
