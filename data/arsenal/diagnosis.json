@@ -93,7 +93,7 @@
      "Eberechi Eze",
      "Ezri Konsa",
      "Gabriel Magalhães",
-     "Jurrien Timber",
+     "Jurriën Timber",
      "Kai Havertz",
      "Martin Odegaard",
      "Martin Ødegaard",
@@ -791,15 +791,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "CL",
-     "date": "2026-10-21T19:00:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "FC Bayern München",
-     "result": "N"
-    },
-    {
      "competition": "PL",
      "date": "2026-11-01T16:30:00Z",
      "goals_against": 0,
@@ -834,13 +825,22 @@
      "home": false,
      "opponent": "Brentford FC",
      "result": "N"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-06T16:30:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Tottenham Hotspur FC",
+     "result": "N"
     }
    ],
-   "goals_against": 6,
-   "goals_for": 8,
+   "goals_against": 5,
+   "goals_for": 7,
    "matches": 5,
    "points": 9,
-   "sequence": "NVVNN"
+   "sequence": "VVNNN"
   },
   "form_home_last5": {
    "detail": [
@@ -900,15 +900,6 @@
    "detail": [
     {
      "competition": "PL",
-     "date": "2026-11-07T15:00:00Z",
-     "goals_against": 0,
-     "goals_for": 1,
-     "home": true,
-     "opponent": "Hull City AFC",
-     "result": "V"
-    },
-    {
-     "competition": "PL",
      "date": "2026-11-21T17:30:00Z",
      "goals_against": 2,
      "goals_for": 2,
@@ -942,13 +933,22 @@
      "home": false,
      "opponent": "Brentford FC",
      "result": "N"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-06T16:30:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Tottenham Hotspur FC",
+     "result": "N"
     }
    ],
-   "goals_against": 6,
+   "goals_against": 7,
    "goals_for": 7,
    "matches": 5,
-   "points": 7,
-   "sequence": "VNNNN"
+   "points": 5,
+   "sequence": "NNNNN"
   },
   "form_score": {
    "components": [
@@ -956,40 +956,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "7 pts sur 15 possibles",
-     "value": 47,
+     "raw": "5 pts sur 15 possibles",
+     "value": 33,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.28 pt par match sur 18 matchs",
-     "value": 76,
+     "raw": "2.21 pt par match sur 19 matchs",
+     "value": 74,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "1.4 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
-     "value": 18,
+     "raw": "1.0 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
+     "value": 0,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.4 but par match sur les 5 derniers, 1.61 sur la saison, moyenne des compétitions 1.57",
-     "value": 48,
+     "raw": "1.4 but par match sur les 5 derniers, 1.58 sur la saison, moyenne des compétitions 1.57",
+     "value": 47,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.2 but encaissé par match sur les 5 derniers, 0.78 sur la saison, moyenne 1.57",
-     "value": 81,
+     "raw": "1.4 but encaissé par match sur les 5 derniers, 0.79 sur la saison, moyenne 1.57",
+     "value": 75,
      "weight": 8
     },
     {
@@ -1004,8 +1004,8 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": null,
-     "value": null,
+     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+     "value": 60,
      "weight": 5
     },
     {
@@ -1013,7 +1013,7 @@
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
      "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
-     "value": 44,
+     "value": 45,
      "weight": 5
     },
     {
@@ -1028,8 +1028,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.44 but d'écart par match en seconde période",
-     "value": 63,
+     "raw": "0.47 but d'écart par match en seconde période",
+     "value": 64,
      "weight": 6
     },
     {
@@ -1052,15 +1052,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 80,
+   "coverage_pct": 85,
    "kind": "estimation",
-   "value": 54
+   "value": 49
   },
   "internal_issues": [],
   "minor_announcements": 19,
@@ -1203,9 +1203,9 @@
    "competition": "PL",
    "depth": {
     "note": "sur les buteurs connus du classement des buteurs",
-    "scorers": 7,
-    "top1_pct": 19,
-    "top3_pct": 57,
+    "scorers": 8,
+    "top1_pct": 17,
+    "top3_pct": 52,
     "top_scorer": "Eberechi Eze"
    },
    "finishing": -2.4,
@@ -1276,6 +1276,13 @@
     "competition": "PL",
     "goals": 2,
     "played": 14,
+    "player": "Gabriel Magalhães"
+   },
+   {
+    "assists": null,
+    "competition": "PL",
+    "goals": 2,
+    "played": 14,
     "player": "Eberechi Eze"
    },
    {
@@ -1308,12 +1315,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 49.8
+      "probability": 45.1
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 93.1
+      "probability": 92.8
      },
      {
       "key": "top6",
@@ -1329,10 +1336,10 @@
    }
   },
   "season_record": {
-   "goals_against": 14,
-   "goals_for": 29,
-   "played": 18,
-   "sequence": "VVVVVDVVVNVVVVNNNN"
+   "goals_against": 15,
+   "goals_for": 30,
+   "played": 19,
+   "sequence": "VVVVVDVVVNVVVVNNNNN"
   },
   "staff": {
    "coach": "Mikel Arteta",
@@ -1368,19 +1375,19 @@
    },
    "PL": {
     "competition": "Premier League",
-    "draw": 3,
-    "goal_difference": 9,
+    "draw": 4,
+    "goal_difference": 10,
     "goals_against": 11,
-    "goals_for": 20,
-    "lost": 2,
+    "goals_for": 21,
+    "lost": 1,
     "matchday": 14,
     "played": 14,
-    "points": 30,
+    "points": 31,
     "points_gap": {
-     "18e (premier relégable)": 18,
+     "18e (premier relégable)": 19,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 6,
-     "6e (Europe)": 8
+     "4e (dernière place en Ligue des champions)": 7,
+     "6e (Europe)": 9
     },
     "position": 1,
     "teams": 20,
@@ -1389,7 +1396,7 @@
   },
   "style": {
    "close_pct": 83,
-   "goals_per_match": 2.5,
+   "goals_per_match": 2.42,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1397,17 +1404,17 @@
   "team": "Arsenal FC",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 50.0,
-    "draw": 3,
-    "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 0.9,
-    "goals_for_per_game": 1.3,
+    "clean_sheet_pct": 45.5,
+    "draw": 4,
+    "failed_to_score_pct": 9.1,
+    "goals_against_per_game": 0.91,
+    "goals_for_per_game": 1.27,
     "lost": 1,
-    "played": 10,
-    "points_per_game": 2.1,
-    "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 90.0,
-    "win_pct": 60.0,
+    "played": 11,
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 36.4,
+    "unbeaten_pct": 90.9,
+    "win_pct": 54.5,
     "won": 6
    },
    "by_competition": {
@@ -1426,17 +1433,17 @@
      "won": 3
     },
     "PL": {
-     "clean_sheet_pct": 53.8,
-     "draw": 3,
-     "failed_to_score_pct": 7.7,
-     "goals_against_per_game": 0.77,
-     "goals_for_per_game": 1.54,
+     "clean_sheet_pct": 50.0,
+     "draw": 4,
+     "failed_to_score_pct": 7.1,
+     "goals_against_per_game": 0.79,
+     "goals_for_per_game": 1.5,
      "lost": 1,
-     "played": 13,
-     "points_per_game": 2.31,
-     "scored_2_plus_pct": 53.8,
-     "unbeaten_pct": 92.3,
-     "win_pct": 69.2,
+     "played": 14,
+     "points_per_game": 2.21,
+     "scored_2_plus_pct": 50.0,
+     "unbeaten_pct": 92.9,
+     "win_pct": 64.3,
      "won": 9
     }
    },
@@ -1455,53 +1462,53 @@
     "won": 6
    },
    "last10": {
-    "clean_sheet_pct": 40.0,
-    "draw": 5,
+    "clean_sheet_pct": 30.0,
+    "draw": 6,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.9,
+    "goals_against_per_game": 1.0,
     "goals_for_per_game": 1.5,
     "lost": 0,
     "played": 10,
-    "points_per_game": 2.0,
+    "points_per_game": 1.8,
     "scored_2_plus_pct": 50.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 50.0,
-    "won": 5
+    "win_pct": 40.0,
+    "won": 4
    },
    "last5": {
-    "clean_sheet_pct": 20.0,
-    "draw": 4,
+    "clean_sheet_pct": 0.0,
+    "draw": 5,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.2,
+    "goals_against_per_game": 1.4,
     "goals_for_per_game": 1.4,
     "lost": 0,
     "played": 5,
-    "points_per_game": 1.4,
+    "points_per_game": 1.0,
     "scored_2_plus_pct": 40.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 20.0,
-    "won": 1
+    "win_pct": 0.0,
+    "won": 0
    },
    "overall": {
-    "clean_sheet_pct": 50.0,
-    "draw": 5,
-    "failed_to_score_pct": 5.6,
-    "goals_against_per_game": 0.78,
-    "goals_for_per_game": 1.61,
+    "clean_sheet_pct": 47.4,
+    "draw": 6,
+    "failed_to_score_pct": 5.3,
+    "goals_against_per_game": 0.79,
+    "goals_for_per_game": 1.58,
     "lost": 1,
-    "played": 18,
-    "points_per_game": 2.28,
-    "scored_2_plus_pct": 55.6,
-    "unbeaten_pct": 94.4,
-    "win_pct": 66.7,
+    "played": 19,
+    "points_per_game": 2.21,
+    "scored_2_plus_pct": 52.6,
+    "unbeaten_pct": 94.7,
+    "win_pct": 63.2,
     "won": 12
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 12,
-    "current_winless": 4,
+    "current_unbeaten": 13,
+    "current_winless": 5,
     "current_wins": 0,
-    "longest_unbeaten": 12,
+    "longest_unbeaten": 13,
     "longest_wins": 5
    },
    "vs_bottom_half": {
@@ -1519,17 +1526,17 @@
     "won": 5
    },
    "vs_top_half": {
-    "clean_sheet_pct": 28.6,
-    "draw": 2,
-    "failed_to_score_pct": 14.3,
-    "goals_against_per_game": 1.14,
-    "goals_for_per_game": 1.29,
+    "clean_sheet_pct": 25.0,
+    "draw": 3,
+    "failed_to_score_pct": 12.5,
+    "goals_against_per_game": 1.12,
+    "goals_for_per_game": 1.25,
     "lost": 1,
-    "played": 7,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 42.9,
-    "unbeaten_pct": 85.7,
-    "win_pct": 57.1,
+    "played": 8,
+    "points_per_game": 1.88,
+    "scored_2_plus_pct": 37.5,
+    "unbeaten_pct": 87.5,
+    "win_pct": 50.0,
     "won": 4
    }
   }
@@ -1549,5 +1556,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Arsenal FC",
- "updated_at": "2026-12-06T18:21:20Z"
+ "updated_at": "2026-12-06T18:36:50Z"
 }

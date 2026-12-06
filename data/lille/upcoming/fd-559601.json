@@ -173,7 +173,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 51,
+    "opponent": 52,
     "team": 48
    }
   },
@@ -243,13 +243,13 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 4,
-    "goal_shift_pct": 0.4,
+    "goal_shift_pct": 0.2,
     "level_note": null,
-    "motivation_gap": -3
+    "motivation_gap": -4
    },
    "draw": 32.4,
    "expected_goals": {
-    "away": 0.88,
+    "away": 0.87,
     "home": 1.04
    },
    "home_clean_sheet": 41.7,
@@ -336,7 +336,7 @@
     },
     {
      "away_win": 29.8,
-     "detail": "forme : avantage Lille OSC (4 pts) ; motivation et enjeu : avantage FC Lorient (3 pts)",
+     "detail": "forme : avantage Lille OSC (4 pts) ; motivation et enjeu : avantage FC Lorient (4 pts)",
      "draw": 31.5,
      "home_win": 38.7,
      "label": "Forme et motivation"
@@ -372,7 +372,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 115,
+    "matches": 116,
     "with_xg": 108
    }
   },
@@ -521,7 +521,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match sur les 5 derniers, 0.92 sur la saison, moyenne des compétitions 1.65",
+       "raw": "1.0 but par match sur les 5 derniers, 0.92 sur la saison, moyenne des compétitions 1.66",
        "value": 29,
        "weight": 8
       },
@@ -529,7 +529,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.85 sur la saison, moyenne 1.65",
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 0.85 sur la saison, moyenne 1.66",
        "value": 87,
        "weight": 8
       },
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 20 % de chances en cas de victoire, 8 % en cas de défaite, soit 11 points d'écart",
-       "value": 34,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 23 % de chances en cas de victoire, 11 % en cas de défaite, soit 12 points d'écart",
+       "value": 35,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 51
+     "value": 52
     },
     "rest_days": 7.8,
     "win_stats": {
@@ -1218,16 +1218,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but par match sur les 5 derniers, 1.22 sur la saison, moyenne des compétitions 1.65",
-       "value": 37,
+       "raw": "1.2 but par match sur les 5 derniers, 1.22 sur la saison, moyenne des compétitions 1.66",
+       "value": 36,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.22 sur la saison, moyenne 1.65",
-       "value": 72,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.22 sur la saison, moyenne 1.66",
+       "value": 73,
        "weight": 8
       },
       {
@@ -1306,8 +1306,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 31 % de chances en cas de victoire, 15 % en cas de défaite, soit 16 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 60 % de chances en cas de victoire, 39 % en cas de défaite, soit 20 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -1315,7 +1315,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : VfB Stuttgart (UEFA Champions League)",
-       "value": 53,
+       "value": 52,
        "weight": 10
       },
       {
@@ -1354,7 +1354,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 45
+     "value": 44
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1633,5 +1633,5 @@
  "opponent": "FC Lorient",
  "opponent_fd_id": 525,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T18:21:20Z"
+ "updated_at": "2026-12-06T18:36:50Z"
 }
