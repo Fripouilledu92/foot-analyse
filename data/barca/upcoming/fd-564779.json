@@ -4,27 +4,9 @@
   "absences": null,
   "breaking": [
    {
-    "confirmed": false,
-    "detail": "Inquiétude au FC Barcelone concernant Pedri et João Cancelo malgré la bonne forme de l'équipe et la large victoire contre le Celta.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "blessures-pedri-cancelo-decembre-2026",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://www.footmercato.net/a8462791284556301855-barca-inquietude-pour-pedri-et-joao-cancelo",
-      "media": "Foot Mercato",
-      "reliability": "reconnu"
-     }
-    ],
-    "team": "FC Barcelona",
-    "time": "2026-12-06T09:11:03Z",
-    "title": "Blessure, forfait ou retour"
-   },
-   {
-    "confirmed": false,
+    "confirmed": true,
     "detail": "Pedri sera absent au moins dix jours et rate le match contre Manchester City après des examens médicaux.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-pedri-adducteur-decembre-2026",
     "kind": "presse",
     "level": "fort",
@@ -47,6 +29,24 @@
     ],
     "team": "FC Barcelona",
     "time": "2026-12-06T10:34:25Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Inquiétude au FC Barcelone concernant Pedri et João Cancelo malgré la bonne forme de l'équipe et la large victoire contre le Celta.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessures-pedri-cancelo-decembre-2026",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.footmercato.net/a8462791284556301855-barca-inquietude-pour-pedri-et-joao-cancelo",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Barcelona",
+    "time": "2026-12-06T09:11:03Z",
     "title": "Blessure, forfait ou retour"
    }
   ],
@@ -205,7 +205,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 22,
+    "opponent": 23,
     "team": 91
    },
    "motivation": {
@@ -285,18 +285,18 @@
     "draw": 8.0,
     "home_win": 5.3
    },
-   "both_score": 55.5,
+   "both_score": 55.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 69,
-    "goal_shift_pct": 15.8,
+    "form_gap": 68,
+    "goal_shift_pct": 15.6,
     "level_note": null,
     "motivation_gap": 6
    },
    "draw": 4.9,
    "expected_goals": {
-    "away": 4.12,
+    "away": 4.11,
     "home": 0.83
    },
    "home_clean_sheet": 1.7,
@@ -322,7 +322,7 @@
     {
      "away": 5,
      "home": 0,
-     "probability": 7.2
+     "probability": 7.1
     },
     {
      "away": 3,
@@ -335,7 +335,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 86.8,
+   "over_2_5": 86.7,
    "score_grid": [
     [
      0.7,
@@ -383,7 +383,7 @@
     },
     {
      "away_win": 90.3,
-     "detail": "forme : avantage FC Barcelona (69 pts) ; motivation et enjeu : avantage FC Barcelona (6 pts)",
+     "detail": "forme : avantage FC Barcelona (68 pts) ; motivation et enjeu : avantage FC Barcelona (6 pts)",
      "draw": 6.4,
      "home_win": 3.3,
      "label": "Forme et motivation"
@@ -593,7 +593,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.25 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
-       "value": 29,
+       "value": 30,
        "weight": 5
       },
       {
@@ -648,7 +648,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 22
+     "value": 23
     },
     "motivation": {
      "components": [
@@ -903,12 +903,32 @@
    "events": [
     {
      "categorie": "blessure",
-     "cle": "blessure-pedri-adducteur-decembre-2026",
-     "confirme": false,
+     "cle": "infirmerie-multiples-blessures-decembre-2026",
+     "confirme": true,
      "date": "2026-12-06",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 3,
+     "nb_sources": 7,
+     "personnes": [
+      "Christensen",
+      "De Jong",
+      "Lamine Yamal",
+      "Marc Bernal",
+      "Pedri",
+      "Roony",
+      "Xavi Espart"
+     ],
+     "resume": "Flick fait le point sur les nombreuses blessures de l'effectif, dont celles de Lamine Yamal, Christensen et Marc Bernal.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-pedri-adducteur-decembre-2026",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
      "personnes": [
       "Hansi Flick",
       "Joao Cancelo",
@@ -970,13 +990,14 @@
      "date": "2026-12-06",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 4,
      "personnes": [
       "Fermín López",
+      "Gordon",
       "Hansi Flick",
       "Raphinha Dias"
      ],
-     "resume": "Raphinha marque l'histoire du FC Barcelone en atteignant la barre des 100 buts avec le club après un doublé.",
+     "resume": "Raphinha inscrit ses 100 buts avec le Barça après un autre doublé lors de la victoire contre le Celta.",
      "ton": "positif"
     },
     {
@@ -986,11 +1007,13 @@
      "date": "2026-12-05",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 25,
+     "nb_sources": 31,
      "personnes": [
       "Gavi",
+      "Gordon",
       "Hansi Flick",
       "Lamine Yamal",
+      "Pedri",
       "Raphinha"
      ],
      "resume": "Highlights de la victoire 2-1 de Barcelone contre l'Atletico Madrid en Liga.",
@@ -999,15 +1022,19 @@
     {
      "categorie": "avant_match",
      "cle": "barca-celta-avant-match",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 5,
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 10,
      "personnes": [
-      "Hansi Flick"
+      "Gabriel Jesus",
+      "Gavi",
+      "Hansi Flick",
+      "Karim Adeyemi",
+      "Raphinha"
      ],
-     "resume": "Conférence de presse de Hansi Flick en avant-match du FC Barcelona face au Celta en Liga.",
+     "resume": "Composition pour le match de la 15e journée de Liga 2026/27 entre le FC Barcelone et le Celta Vigo.",
      "ton": "neutre"
     },
     {
@@ -1133,26 +1160,6 @@
      ],
      "resume": "Le Barça fixe une condition pour l'arrivée de nouvelles recrues.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "infirmerie-multiples-blessures-decembre-2026",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [
-      "Christensen",
-      "De Jong",
-      "Lamine Yamal",
-      "Marc Bernal",
-      "Pedri",
-      "Roony",
-      "Xavi Espart"
-     ],
-     "resume": "Christensen et Bernal sont absents de l'entraînement du Barça, confirmant les difficultés de l'infirmerie aux côtés de Lamine Yamal.",
-     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1559,8 +1566,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "11 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 64,
+       "raw": "12 déclaration(s) : 4 positive(s), 1 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1591,7 +1598,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 49
+     "value": 48
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1908,5 +1915,5 @@
  "opponent": "Málaga CF",
  "opponent_fd_id": 84,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T14:37:33Z"
+ "updated_at": "2026-12-06T14:53:38Z"
 }
