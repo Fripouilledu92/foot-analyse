@@ -844,7 +844,7 @@
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.0 but par match sur les 5 derniers, 1.84 sur la saison, moyenne des compétitions 1.43",
+     "raw": "2.0 but par match sur les 5 derniers, 1.84 sur la saison, moyenne des compétitions 1.42",
      "value": 73,
      "weight": 8
     },
@@ -852,7 +852,7 @@
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.6 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.43",
+     "raw": "0.6 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.42",
      "value": 85,
      "weight": 8
     },
@@ -965,16 +965,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 83 % de chances en cas de victoire, 69 % en cas de défaite, soit 14 points d'écart",
-     "value": 48,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 82 % de chances en cas de victoire, 68 % en cas de défaite, soit 14 points d'écart",
+     "value": 49,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Millwall FC (Championship)",
+     "value": 98,
      "weight": 10
     },
     {
@@ -1086,12 +1086,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 27.1
+      "probability": 25.5
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 75.0
+      "probability": 73.4
      },
      {
       "key": "top6",
@@ -1294,5 +1294,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Wolverhampton Wanderers FC",
- "updated_at": "2026-12-06T13:36:15Z"
+ "updated_at": "2026-12-06T14:21:31Z"
 }

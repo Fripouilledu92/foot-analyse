@@ -173,7 +173,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 48,
+    "opponent": 45,
     "team": 64
    }
   },
@@ -190,29 +190,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 27.4,
-   "away_win": 45.1,
+   "away_clean_sheet": 27.5,
+   "away_win": 45.5,
    "base": {
     "away_win": 42.2,
     "draw": 25.5,
     "home_win": 32.3
    },
-   "both_score": 59.2,
+   "both_score": 59.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 12,
-    "goal_shift_pct": 4.9,
+    "goal_shift_pct": 5.4,
     "level_note": null,
-    "motivation_gap": 16
+    "motivation_gap": 19
    },
-   "draw": 25.2,
+   "draw": 25.1,
    "expected_goals": {
     "away": 1.69,
-    "home": 1.3
+    "home": 1.29
    },
-   "home_clean_sheet": 18.5,
-   "home_win": 29.7,
+   "home_clean_sheet": 18.4,
+   "home_win": 29.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -224,22 +224,22 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 9.3
+     "probability": 9.4
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.5
+     "probability": 8.6
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.2
+     "probability": 7.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.1
     }
    ],
    "matches_used": {
@@ -251,22 +251,22 @@
    "score_grid": [
     [
      5.1,
-     8.5,
-     7.2,
+     8.6,
+     7.3,
      4.1,
      1.7
     ],
     [
-     6.6,
+     6.5,
      11.1,
-     9.3,
-     5.2,
+     9.4,
+     5.3,
      2.2
     ],
     [
-     4.3,
-     7.2,
-     6.1,
+     4.2,
+     7.1,
+     6.0,
      3.4,
      1.4
     ],
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 46.6,
-     "detail": "forme : avantage Wolverhampton Wanderers FC (12 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (16 pts)",
-     "draw": 23.9,
-     "home_win": 29.5,
+     "away_win": 46.9,
+     "detail": "forme : avantage Wolverhampton Wanderers FC (12 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (19 pts)",
+     "draw": 23.8,
+     "home_win": 29.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 45.1,
+     "away_win": 45.5,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 25.2,
-     "home_win": 29.7,
+     "draw": 25.1,
+     "home_win": 29.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 46.6,
-     "draw": 23.9,
-     "home_win": 29.5
+     "away_win": 46.9,
+     "draw": 23.8,
+     "home_win": 29.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -331,7 +331,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 227,
+    "matches": 228,
     "with_xg": 215
    }
   },
@@ -480,7 +480,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 1.95 sur la saison, moyenne des compétitions 1.43",
+       "raw": "2.0 but par match sur les 5 derniers, 1.95 sur la saison, moyenne des compétitions 1.42",
        "value": 76,
        "weight": 8
       },
@@ -488,7 +488,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.47 sur la saison, moyenne 1.43",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.47 sur la saison, moyenne 1.42",
        "value": 67,
        "weight": 8
       },
@@ -568,8 +568,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 20 % de chances en cas de victoire, 8 % en cas de défaite, soit 13 points d'écart",
-       "value": 36,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 21 % de chances en cas de victoire, 11 % en cas de défaite, soit 10 points d'écart",
+       "value": 31,
        "weight": 35
       },
       {
@@ -616,7 +616,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 48
+     "value": 45
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1229,7 +1229,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 1.84 sur la saison, moyenne des compétitions 1.43",
+       "raw": "2.0 but par match sur les 5 derniers, 1.84 sur la saison, moyenne des compétitions 1.42",
        "value": 73,
        "weight": 8
       },
@@ -1237,7 +1237,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.43",
+       "raw": "0.6 but encaissé par match sur les 5 derniers, 1.05 sur la saison, moyenne 1.42",
        "value": 85,
        "weight": 8
       },
@@ -1317,7 +1317,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 37 % de chances en cas de victoire, 22 % en cas de défaite, soit 15 points d'écart",
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 82 % de chances en cas de victoire, 66 % en cas de défaite, soit 16 points d'écart",
        "value": 54,
        "weight": 35
       },
@@ -1602,5 +1602,5 @@
  "opponent": "Norwich City FC",
  "opponent_fd_id": 68,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:36:15Z"
+ "updated_at": "2026-12-06T14:21:31Z"
 }
