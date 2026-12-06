@@ -14,7 +14,7 @@
      "Bradley",
      "Gakpo",
      "Gravenberch",
-     "Hugo Ekitike",
+     "Hugo Ekitiké",
      "Leoni",
      "Meunier"
     ],
@@ -546,7 +546,7 @@
      "Bradley",
      "Gakpo",
      "Gravenberch",
-     "Hugo Ekitike",
+     "Hugo Ekitiké",
      "Leoni",
      "Meunier"
     ],
@@ -954,6 +954,15 @@
   "form_away_last5": {
    "detail": [
     {
+     "competition": "PL",
+     "date": "2026-10-17T14:00:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Brentford FC",
+     "result": "V"
+    },
+    {
      "competition": "CL",
      "date": "2026-11-04T17:45:00Z",
      "goals_against": 3,
@@ -988,22 +997,13 @@
      "home": false,
      "opponent": "Everton FC",
      "result": "N"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-05T12:30:00Z",
-     "goals_against": 3,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Chelsea FC",
-     "result": "D"
     }
    ],
-   "goals_against": 8,
-   "goals_for": 9,
+   "goals_against": 6,
+   "goals_for": 11,
    "matches": 5,
-   "points": 7,
-   "sequence": "DVVND"
+   "points": 10,
+   "sequence": "VDVVN"
   },
   "form_home_last5": {
    "detail": [
@@ -1063,6 +1063,15 @@
    "detail": [
     {
      "competition": "PL",
+     "date": "2026-11-08T14:00:00Z",
+     "goals_against": 1,
+     "goals_for": 3,
+     "home": false,
+     "opponent": "Crystal Palace FC",
+     "result": "V"
+    },
+    {
+     "competition": "PL",
      "date": "2026-11-22T16:30:00Z",
      "goals_against": 0,
      "goals_for": 4,
@@ -1096,22 +1105,13 @@
      "home": true,
      "opponent": "Sunderland AFC",
      "result": "V"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-05T12:30:00Z",
-     "goals_against": 3,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Chelsea FC",
-     "result": "D"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 10,
+   "goals_against": 3,
+   "goals_for": 13,
    "matches": 5,
-   "points": 10,
-   "sequence": "VVNVD"
+   "points": 13,
+   "sequence": "VVVNV"
   },
   "form_score": {
    "components": [
@@ -1119,40 +1119,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "10 pts sur 15 possibles",
-     "value": 67,
+     "raw": "13 pts sur 15 possibles",
+     "value": 87,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.95 pt par match sur 19 matchs",
-     "value": 65,
+     "raw": "2.06 pt par match sur 18 matchs",
+     "value": 69,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "2.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-     "value": 65,
+     "raw": "2.6 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
+     "value": 92,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.0 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.58",
-     "value": 68,
+     "raw": "2.6 but par match sur les 5 derniers, 2.11 sur la saison, moyenne des compétitions 1.58",
+     "value": 83,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.0 but encaissé par match sur les 5 derniers, 1.32 sur la saison, moyenne 1.58",
-     "value": 72,
+     "raw": "0.6 but encaissé par match sur les 5 derniers, 1.22 sur la saison, moyenne 1.58",
+     "value": 85,
      "weight": 8
     },
     {
@@ -1167,7 +1167,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+     "raw": "1.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
      "value": 100,
      "weight": 5
     },
@@ -1191,8 +1191,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.37 but d'écart par match en seconde période",
-     "value": 61,
+     "raw": "0.5 but d'écart par match en seconde période",
+     "value": 65,
      "weight": 6
     },
     {
@@ -1215,15 +1215,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "5 match(s) joué(s) sur les 14 derniers jours",
-     "value": 40,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 67
+   "value": 77
   },
   "internal_issues": [],
   "minor_announcements": 18,
@@ -1258,8 +1258,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 défaite(s) de suite",
-     "value": 42,
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
      "weight": 12
     },
     {
@@ -1285,7 +1285,7 @@
    "kickoff": "2026-12-09T20:00:00Z",
    "kind": "estimation",
    "opponent": "FC Porto",
-   "value": 73
+   "value": 76
   },
   "players_in_form": [
    {
@@ -1485,17 +1485,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 2.4
+      "probability": 7.4
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 31.1
+      "probability": 55.5
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 62.4
+      "probability": 84.2
      },
      {
       "key": "safe",
@@ -1506,10 +1506,10 @@
    }
   },
   "season_record": {
-   "goals_against": 25,
+   "goals_against": 22,
    "goals_for": 38,
-   "played": 19,
-   "sequence": "NNVVNVDVVVVDDVVVNVD"
+   "played": 18,
+   "sequence": "NNVVNVDVVVVDDVVVNV"
   },
   "staff": {
    "coach": "Andoni Iraola",
@@ -1554,7 +1554,7 @@
     "played": 14,
     "points": 25,
     "points_gap": {
-     "18e (premier relégable)": 14,
+     "18e (premier relégable)": 13,
      "1er": -5,
      "4e (dernière place en Ligue des champions)": 1,
      "6e (Europe)": 3
@@ -1574,17 +1574,17 @@
   "team": "Liverpool FC",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 33.3,
     "draw": 2,
-    "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 2.2,
-    "lost": 2,
-    "played": 10,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 70.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 60.0,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 1.22,
+    "goals_for_per_game": 2.44,
+    "lost": 1,
+    "played": 9,
+    "points_per_game": 2.22,
+    "scored_2_plus_pct": 77.8,
+    "unbeaten_pct": 88.9,
+    "win_pct": 66.7,
     "won": 6
    },
    "by_competition": {
@@ -1603,17 +1603,17 @@
      "won": 4
     },
     "PL": {
-     "clean_sheet_pct": 35.7,
+     "clean_sheet_pct": 38.5,
      "draw": 4,
-     "failed_to_score_pct": 28.6,
-     "goals_against_per_game": 1.07,
-     "goals_for_per_game": 1.5,
-     "lost": 3,
-     "played": 14,
-     "points_per_game": 1.79,
-     "scored_2_plus_pct": 57.1,
-     "unbeaten_pct": 78.6,
-     "win_pct": 50.0,
+     "failed_to_score_pct": 23.1,
+     "goals_against_per_game": 0.92,
+     "goals_for_per_game": 1.62,
+     "lost": 2,
+     "played": 13,
+     "points_per_game": 1.92,
+     "scored_2_plus_pct": 61.5,
+     "unbeaten_pct": 84.6,
+     "win_pct": 53.8,
      "won": 7
     }
    },
@@ -1634,50 +1634,50 @@
    "last10": {
     "clean_sheet_pct": 30.0,
     "draw": 1,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.3,
-    "goals_for_per_game": 2.1,
-    "lost": 3,
+    "failed_to_score_pct": 10.0,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.3,
+    "lost": 2,
     "played": 10,
-    "points_per_game": 1.9,
-    "scored_2_plus_pct": 70.0,
-    "unbeaten_pct": 70.0,
-    "win_pct": 60.0,
-    "won": 6
+    "points_per_game": 2.2,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 80.0,
+    "win_pct": 70.0,
+    "won": 7
    },
    "last5": {
     "clean_sheet_pct": 40.0,
     "draw": 1,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.0,
-    "lost": 1,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 0.6,
+    "goals_for_per_game": 2.6,
+    "lost": 0,
     "played": 5,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 60.0,
-    "won": 3
+    "points_per_game": 2.6,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 100.0,
+    "win_pct": 80.0,
+    "won": 4
    },
    "overall": {
-    "clean_sheet_pct": 31.6,
+    "clean_sheet_pct": 33.3,
     "draw": 4,
-    "failed_to_score_pct": 21.1,
-    "goals_against_per_game": 1.32,
-    "goals_for_per_game": 2.0,
-    "lost": 4,
-    "played": 19,
-    "points_per_game": 1.95,
-    "scored_2_plus_pct": 68.4,
-    "unbeaten_pct": 78.9,
-    "win_pct": 57.9,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 1.22,
+    "goals_for_per_game": 2.11,
+    "lost": 3,
+    "played": 18,
+    "points_per_game": 2.06,
+    "scored_2_plus_pct": 72.2,
+    "unbeaten_pct": 83.3,
+    "win_pct": 61.1,
     "won": 11
    },
    "streaks": {
-    "current_losses": 1,
-    "current_unbeaten": 0,
-    "current_winless": 1,
-    "current_wins": 0,
+    "current_losses": 0,
+    "current_unbeaten": 5,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 6,
     "longest_wins": 4
    },
@@ -1685,46 +1685,46 @@
     "clean_sheet_pct": 42.9,
     "draw": 3,
     "failed_to_score_pct": 14.3,
-    "goals_against_per_game": 0.71,
-    "goals_for_per_game": 2.0,
+    "goals_against_per_game": 0.86,
+    "goals_for_per_game": 2.14,
     "lost": 0,
     "played": 7,
     "points_per_game": 2.14,
-    "scored_2_plus_pct": 71.4,
+    "scored_2_plus_pct": 85.7,
     "unbeaten_pct": 100.0,
     "win_pct": 57.1,
     "won": 4
    },
    "vs_top_half": {
-    "clean_sheet_pct": 28.6,
+    "clean_sheet_pct": 33.3,
     "draw": 1,
-    "failed_to_score_pct": 42.9,
-    "goals_against_per_game": 1.43,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 1.0,
     "goals_for_per_game": 1.0,
-    "lost": 3,
-    "played": 7,
-    "points_per_game": 1.43,
-    "scored_2_plus_pct": 42.9,
-    "unbeaten_pct": 57.1,
-    "win_pct": 42.9,
+    "lost": 2,
+    "played": 6,
+    "points_per_game": 1.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 66.7,
+    "win_pct": 50.0,
     "won": 3
    }
   }
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Le modèle statistique estime que l'équipe possède de bonnes chances de qualification directe en Ligue des champions. La dynamique générale reste solide malgré quelques faux pas récents.",
+  "conclusion_fr": "Liverpool réalise un parcours solide sur tous les fronts, porté par des individualités en forme et une attaque prolifique. Le modèle statistique estime des probabilités élevées pour la suite, notamment pour la qualification européenne en fin de saison. La capacité à maintenir cette rigueur sera déterminante pour les prochaines échéances.",
   "confiance": "élevé",
-  "contexte_fr": "Liverpool occupe actuellement la 3e place en Premier League et la 5e place en Ligue des champions. Le prochain match se jouera à domicile contre le FC Porto en Ligue des champions.",
-  "facts_hash": "c4b3dd7b8a8a",
-  "forme_fr": "Liverpool FC affiche un bilan global de 11 victoires, 4 matchs nuls et 4 défaites en 19 matchs. Sur ses 5 derniers matchs, l'équipe a pris 10 points avec 10 buts marqués et 5 encaissés.",
-  "generated_at": "2026-12-06T13:06:12Z",
+  "contexte_fr": "En Premier League, Liverpool occupe la 3e place avec 25 points après 14 matchs disputés. En Ligue des champions, l'équipe se positionne au 5e rang avec 12 points, affichant de bonnes chances estimées de qualification directe pour le top 8. Le prochain match opposera le club au FC Porto en UEFA Champions League.",
+  "facts_hash": "6c4dc5bae579",
+  "forme_fr": "Liverpool FC affiche une dynamique récente positive avec 13 points pris sur 15 possibles lors des cinq derniers matchs. L'équipe a notamment battu Sunderland 2-1 et Crystal Palace 3-1, tout en concédant un match nul 1-1 contre Everton. Les statistiques indiquent une moyenne de 2,6 buts marqués par match sur les cinq dernières rencontres.",
+  "generated_at": "2026-12-06T15:49:07Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "La charge de matchs est élevée avec 5 rencontres jouées sur les 14 derniers jours. L'efficacité offensive face aux équipes de la première moitié de tableau est plus limitée.",
-  "points_forts_fr": "L'attaque reste performante avec une moyenne de 2 buts par match sur la saison et les 5 dernières rencontres. L'équipe montre également une excellente solidité mentale quand elle mène ou lorsqu'elle doit réagir après avoir été menée."
+  "points_faibles_fr": "La défense concède en moyenne 1,22 but par match sur l'ensemble de la saison, malgré une amélioration récente. Les matchs se caractérisent par un style spectaculaire avec une moyenne globale de 3,83 buts par match, ce qui expose parfois l'arrière-garde. L'effectif doit en outre composer avec l'absence prolongée d'Hugo Ekitiké jusqu'à mi-février.",
+  "points_forts_fr": "L'attaque se montre particulièrement efficace avec une moyenne de 2,11 buts par match sur la saison et 2,6 lors des cinq dernières rencontres. La solidité mentale est également un atout majeur, l'équipe obtenant d'excellents résultats lorsqu'elle est menée ou lorsqu'elle doit défendre un avantage au score à la mi-temps. Florian Wirtz et Bradley Barcola se distinguent parmi les joueurs performants."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Liverpool FC",
- "updated_at": "2026-12-06T14:53:38Z"
+ "updated_at": "2026-12-06T15:49:07Z"
 }
