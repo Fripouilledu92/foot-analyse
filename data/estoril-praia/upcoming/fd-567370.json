@@ -2,7 +2,25 @@
  "competition": "Primeira Liga",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Vitoria Guimaraes : pas titulaires : Gustavo Silva (2 buts, 1 passes, absent du groupe), Arnel Jakupovic (2 buts, 0 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Vitoria Guimaraes",
+    "time": "2026-12-06T17:25:17Z",
+    "title": "Composition officielle remaniée"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -173,18 +191,102 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 36,
-    "team": 40
+    "opponent": 38,
+    "team": 36
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-06T17:25:17Z",
+    "coach": null,
+    "factor": 0.833,
+    "formation": null,
+    "goal_share_missing_pct": 33.3,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Gustavo Silva",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Arnel Jakupovic",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 1,
+      "goals": 1,
+      "name": "Samu",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Gustavo Silva",
+     "Arnel Jakupovic"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Tomas Rodrigues",
+     "Samu",
+     "Toni Borevković",
+     "Oliwier Zych",
+     "Telmo Arcanjo",
+     "Alioune Ndoye",
+     "Lohann Doucet",
+     "Gonçalo Nogueira",
+     "Tony Strata",
+     "Franck Ahmed Sidibé",
+     "Oumar Camara"
+    ],
+    "summary_fr": "Vitoria Guimaraes : pas titulaires : Gustavo Silva (2 buts, 1 passes, absent du groupe), Arnel Jakupovic (2 buts, 0 passes, remplaçant)",
+    "team": "Vitoria Guimaraes",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-06T17:25:17Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Yanis Begraoui",
+      "status": "titulaire"
+     }
+    ],
+    "level": null,
+    "missing_key": [],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Ferro",
+     "João Carvalho",
+     "Rafik Guitane",
+     "Jordan Holsgrove",
+     "Milan Robin",
+     "Yanis Begraoui",
+     "Antef Tsoungui",
+     "Ricard Sánchez",
+     "Stelios Andreou",
+     "Martin Turk",
+     "Axel Camblan"
+    ],
+    "summary_fr": "Estoril : tous les joueurs décisifs sont titulaires",
+    "team": "Estoril",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 10.9,
-    "draw": -1.6,
-    "home": -9.3
+    "away": 4.2,
+    "draw": 1.4,
+    "home": -5.6
    },
    "implied": {
     "away": 45.3,
@@ -193,9 +295,9 @@
    },
    "margin_pct": 8.1,
    "model": {
-    "away": 56.2,
-    "draw": 25.2,
-    "home": 18.6
+    "away": 49.5,
+    "draw": 28.2,
+    "home": 22.3
    },
    "odds": {
     "away": 2.04,
@@ -218,7 +320,7 @@
      "home": 2.45
     }
    },
-   "seen_at": "2026-12-06T17:06:43Z",
+   "seen_at": "2026-12-06T17:25:25Z",
    "stale": null
   },
   "match": {
@@ -230,57 +332,67 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "available": true,
-   "away_clean_sheet": 44.7,
-   "away_win": 56.2,
-   "base": {
-    "away_win": 53.4,
-    "draw": 26.1,
-    "home_win": 20.5
+   "adjustment": {
+    "before": {
+     "away_win": 52.8,
+     "draw": 26.2,
+     "home_win": 21.0
+    },
+    "factor_away": 0.833,
+    "factor_home": 1.0,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
-   "both_score": 45.0,
-   "confidence": "moyen",
+   "available": true,
+   "away_clean_sheet": 44.2,
+   "away_win": 49.5,
+   "base": {
+    "away_win": 52.8,
+    "draw": 26.2,
+    "home_win": 21.0
+   },
+   "both_score": 42.1,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -28,
-    "goal_shift_pct": -4.9,
+    "goal_shift_pct": -5.7,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": -2
    },
-   "draw": 25.2,
+   "draw": 28.2,
    "expected_goals": {
-    "away": 1.68,
-    "home": 0.81
+    "away": 1.41,
+    "home": 0.82
    },
-   "home_clean_sheet": 18.6,
-   "home_win": 18.6,
+   "home_clean_sheet": 24.4,
+   "home_win": 22.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 14.0
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 11.8
+     "probability": 15.2
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.3
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 9.5
+     "probability": 12.4
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 8.3
+     "probability": 10.8
+    },
+    {
+     "away": 2,
+     "home": 0,
+     "probability": 10.7
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 8.8
     }
    ],
    "matches_used": {
@@ -288,39 +400,39 @@
     "home": 11
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.3,
+   "over_2_5": 38.4,
    "score_grid": [
     [
-     8.3,
-     14.0,
-     11.8,
-     6.6,
-     2.8
+     10.8,
+     15.2,
+     10.7,
+     5.0,
+     1.8
     ],
     [
-     6.7,
-     11.3,
-     9.5,
-     5.3,
-     2.2
+     8.8,
+     12.4,
+     8.8,
+     4.1,
+     1.4
     ],
     [
-     2.7,
-     4.5,
-     3.8,
-     2.1,
-     0.9
+     3.6,
+     5.1,
+     3.6,
+     1.7,
+     0.6
     ],
     [
-     0.7,
-     1.2,
      1.0,
-     0.6,
+     1.4,
+     1.0,
+     0.5,
      0.2
     ],
     [
-     0.1,
      0.2,
+     0.3,
      0.2,
      0.1,
      0.0
@@ -328,24 +440,31 @@
    ],
    "steps": [
     {
-     "away_win": 55.2,
+     "away_win": 54.6,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 25.0,
-     "home_win": 19.8,
+     "draw": 25.1,
+     "home_win": 20.3,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 58.2,
-     "detail": "forme : avantage Vitória SC (28 pts) ; motivation et enjeu : avantage GD Estoril Praia (4 pts)",
-     "draw": 24.0,
-     "home_win": 17.8,
+     "away_win": 47.5,
+     "detail": "composition officielle",
+     "draw": 28.2,
+     "home_win": 24.4,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 51.0,
+     "detail": "forme : avantage Vitória SC (28 pts) ; motivation et enjeu : avantage Vitória SC (2 pts)",
+     "draw": 27.3,
+     "home_win": 21.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 56.2,
+     "away_win": 49.5,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
-     "draw": 25.2,
-     "home_win": 18.6,
+     "draw": 28.2,
+     "home_win": 22.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +477,9 @@
      "text": "peu de buts, des matchs qui se jouent à un détail"
     },
     "before": {
-     "away_win": 58.2,
-     "draw": 24.0,
-     "home_win": 17.8
+     "away_win": 51.0,
+     "draw": 27.3,
+     "home_win": 21.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -372,7 +491,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 111,
+    "matches": 108,
     "with_xg": 107
    }
   },
@@ -521,7 +640,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.35",
+       "raw": "1.4 but par match sur les 5 derniers, 1.0 sur la saison, moyenne des compétitions 1.32",
        "value": 45,
        "weight": 8
       },
@@ -529,8 +648,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.08 sur la saison, moyenne 1.35",
-       "value": 69,
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.08 sur la saison, moyenne 1.32",
+       "value": 68,
        "weight": 8
       },
       {
@@ -609,8 +728,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 97 % en cas de défaite, soit 1 points d'écart",
-       "value": 13,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 96 % en cas de défaite, soit 2 points d'écart",
+       "value": 16,
        "weight": 35
       },
       {
@@ -657,7 +776,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 36
+     "value": 38
     },
     "rest_days": 7.9,
     "win_stats": {
@@ -812,28 +931,28 @@
      "assists": null,
      "competition": "PPL",
      "goals": 2,
-     "played": 8,
+     "played": 9,
      "player": "Arnel Jakupovic"
     },
     {
      "assists": 1,
      "competition": "PPL",
      "goals": 1,
-     "played": 12,
+     "played": 13,
      "player": "Samu"
     },
     {
      "assists": null,
      "competition": "PPL",
      "goals": 1,
-     "played": 10,
+     "played": 11,
      "player": "Alioune Ndoye"
     },
     {
      "assists": null,
      "competition": "PPL",
      "goals": 1,
-     "played": 12,
+     "played": 13,
      "player": "Goncalo Nogueira"
     }
    ],
@@ -853,7 +972,7 @@
      "4e (dernière place en Ligue des champions)": -15,
      "6e (Europe)": -11
     },
-    "position": 14,
+    "position": 15,
     "teams": 18,
     "won": 2
    }
@@ -1046,7 +1165,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 0.55 sur la saison, moyenne des compétitions 1.35",
+       "raw": "0.8 but par match sur les 5 derniers, 0.55 sur la saison, moyenne des compétitions 1.32",
        "value": 25,
        "weight": 8
       },
@@ -1054,8 +1173,8 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.35",
-       "value": 6,
+       "raw": "3.0 but encaissé par match sur les 5 derniers, 2.09 sur la saison, moyenne 1.32",
+       "value": 4,
        "weight": 8
       },
       {
@@ -1134,8 +1253,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 7 % de chances en cas de victoire, 2 % en cas de défaite, soit 5 points d'écart",
-       "value": 25,
+       "raw": "objectif le plus en jeu : Maintien ; 4 % de chances en cas de victoire, 2 % en cas de défaite, soit 3 points d'écart",
+       "value": 18,
        "weight": 35
       },
       {
@@ -1182,7 +1301,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 49
+     "value": 46
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1330,7 +1449,7 @@
      "assists": null,
      "competition": "PPL",
      "goals": 3,
-     "played": 8,
+     "played": 9,
      "player": "Yanis Begraoui"
     }
    ],
@@ -1368,5 +1487,5 @@
  "opponent": "Vitória SC",
  "opponent_fd_id": 5543,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T17:06:45Z"
+ "updated_at": "2026-12-06T17:25:27Z"
 }
