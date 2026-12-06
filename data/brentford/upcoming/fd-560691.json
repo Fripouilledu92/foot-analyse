@@ -219,7 +219,7 @@
     }
    },
    "seen_at": "2026-12-06T12:21:58Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Brentford FC",
@@ -1072,6 +1072,32 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-brentford-elite",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Andrews déclare après le match que Brentford a dominé Manchester City en seconde période et possède une équipe talentueuse.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-brentford-manchester-city-1-1",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 14,
+     "personnes": [
+      "Igor Thiago"
+     ],
+     "resume": "Le Manchester City concède un match nul 1-1 sur la pelouse de Brentford.",
+     "ton": "positif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "compositions-brentford-manchester-city",
      "confirme": false,
@@ -1572,9 +1598,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "raw": "2 déclaration(s) : 2 positive(s), 0 négative(s)",
        "value": 100,
-       "weight": 8
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1604,7 +1630,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 70
+     "value": 73
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -1878,5 +1904,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T12:22:00Z"
+ "updated_at": "2026-12-06T12:36:38Z"
 }

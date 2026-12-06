@@ -828,6 +828,62 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "polemique-arbitrage-az-psv",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Stengs"
+     ],
+     "resume": "Geertruida envoie un message à Stengs après des plaintes formulées suite à AZ - PSV.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "az-psv-resultat",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 9,
+     "personnes": [
+      "Mateo Chávez",
+      "Sven Mijnans"
+     ],
+     "resume": "Le PSV vole trois points à l'AZ dans un temps additionnel fou.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-bosz-az-psv",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Peter Bosz critique le mécontentement de l'AZ en affirmant mériter cinq penaltis.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "altercation-bosz-goes",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Goes",
+      "Van Bommel"
+     ],
+     "resume": "Affrontement insolite entre Bosz et Goes, arrêté par l'intervention de Van Bommel.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "avenir-troy-parrott",
      "confirme": false,
@@ -1237,9 +1293,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1267,9 +1323,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 85,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 70
+     "value": 62
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1525,5 +1581,5 @@
  "opponent": "SBV Excelsior",
  "opponent_fd_id": 670,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T11:56:53Z"
+ "updated_at": "2026-12-06T12:36:38Z"
 }
