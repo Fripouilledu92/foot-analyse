@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Barry pourrait devoir être opéré selon Maxifoot.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "barry-operation-blessure",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdXV0UWhJU0RmbzZscVdqTlJMNTVDYVl1LVF1QUNTWlc2S2RMUWVrRFE0NGtReE9YSlhCOWdTelEyU2JFYTkyY2hVMEVPZVg0aFVoNk1lMU4wMGtwMVJaaXpFanZzcXJyQnR6blFpTlllUDJzY2dqVVlqMHRWVHNwVi1KMlhGdUE?oc=5",
+      "media": "Maxifoot",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Everton FC",
+    "time": "2026-12-05T12:52:58Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -182,16 +201,16 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.0,
-    "draw": -3.3,
-    "home": 11.3
+    "away": -7.9,
+    "draw": -3.5,
+    "home": 11.4
    },
    "implied": {
-    "away": 20.8,
-    "draw": 23.1,
-    "home": 56.1
+    "away": 20.7,
+    "draw": 23.3,
+    "home": 56.0
    },
-   "margin_pct": 17.2,
+   "margin_pct": 17.6,
    "model": {
     "away": 12.8,
     "draw": 19.8,
@@ -199,7 +218,7 @@
    },
    "odds": {
     "away": 4.1,
-    "draw": 3.7,
+    "draw": 3.65,
     "home": 1.52
    },
    "open": {
@@ -211,15 +230,15 @@
     }
    },
    "previous": {
-    "at": "2026-12-05T22:06:12Z",
+    "at": "2026-12-06T01:52:40Z",
     "odds": {
-     "away": 4.2,
+     "away": 4.1,
      "draw": 3.7,
      "home": 1.52
     }
    },
-   "seen_at": "2026-12-06T01:52:40Z",
-   "stale": true
+   "seen_at": "2026-12-06T12:21:58Z",
+   "stale": null
   },
   "match": {
    "away_team": "Everton FC",
@@ -945,17 +964,18 @@
      "ton": "positif"
     },
     {
-     "categorie": "declaration",
-     "cle": "david-moyes-plan-rotation-effectif",
+     "categorie": "contrat_transfert",
+     "cle": "charly-alcaraz-racing-club-everton",
      "confirme": false,
-     "date": "2026-12-06",
+     "date": "2026-12-05",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 5,
      "personnes": [
-      "David Moyes"
+      "Carlos Alcaraz",
+      "Charly Alcaraz"
      ],
-     "resume": "David Moyes explique sa réflexion derrière le plan de rotation d'Everton malgré la taille de l'effectif.",
+     "resume": "Charly Alcaraz accepte un retour au Racing Club mais les discussions sur l'indemnité avec Everton se poursuivent.",
      "ton": "neutre"
     },
     {
@@ -967,7 +987,7 @@
      "impact": "moyen",
      "nb_sources": 7,
      "personnes": [
-      "Ali Koc"
+      "Ali Koç"
      ],
      "resume": "Le groupe Friedkin étudie huit propositions d'intéressés pour les parts d'Everton.",
      "ton": "neutre"
@@ -1000,6 +1020,46 @@
       "Jake O'Brien"
      ],
      "resume": "Jake O'Brien admet son erreur lors de la défaite 2-1 d'Everton contre Aston Villa.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "point-medical-equipe-avant-fulham",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "James Tarkowski"
+     ],
+     "resume": "Le point sur l'effectif d'Everton en vue du match contre Fulham.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "barry-operation-blessure",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Barry"
+     ],
+     "resume": "Barry pourrait devoir être opéré selon Maxifoot.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "tyler-dibling-bancarisation-aston-villa",
+     "confirme": false,
+     "date": "2026-12-05",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Tyler Dibling a été mis sur le banc lors de la défaite 2-1 d'Everton contre Aston Villa après des éloges de Liverpool.",
      "ton": "negatif"
     },
     {
@@ -1047,6 +1107,20 @@
      "ton": "neutre"
     },
     {
+     "categorie": "declaration",
+     "cle": "david-moyes-avenir-everton",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "David Moyes"
+     ],
+     "resume": "David Moyes a-t-il juste confirmé son avenir à Everton avec sa réponse sur une question de transfert ?",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "everton-actualite-transfert-gabriel-sara",
      "confirme": false,
@@ -1075,18 +1149,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "blessure",
-     "cle": "point-medical-equipe-avant-fulham",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Le point sur l'effectif d'Everton en vue du match contre Fulham.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "avant_match",
      "cle": "avant-match-everton-fulham-compositions-pronostic",
      "confirme": false,
@@ -1096,6 +1158,20 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Présentation, pronostic, actualité des équipes et compositions probables pour le match Everton vs Fulham.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "everton-offre-officielle-lesley-ugochukwu",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Lesley Ugochukwu"
+     ],
+     "resume": "Ce que attend Everton suite à une offre officielle formulée pour Lesley Ugochukwu.",
      "ton": "neutre"
     },
     {
@@ -1831,5 +1907,5 @@
  "opponent": "Brighton & Hove Albion FC",
  "opponent_fd_id": 397,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T12:07:55Z"
+ "updated_at": "2026-12-06T12:22:00Z"
 }
