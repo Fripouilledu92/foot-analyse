@@ -608,6 +608,15 @@
    "detail": [
     {
      "competition": "FL1",
+     "date": "2026-09-12T18:45:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Olympique Lyonnais",
+     "result": "N"
+    },
+    {
+     "competition": "FL1",
      "date": "2026-09-19T15:15:00Z",
      "goals_against": 1,
      "goals_for": 2,
@@ -641,25 +650,25 @@
      "home": true,
      "opponent": "Angers SCO",
      "result": "V"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-12-05T19:45:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": true,
-     "opponent": "Le Mans FC",
-     "result": "N"
     }
    ],
    "goals_against": 5,
    "goals_for": 13,
    "matches": 5,
    "points": 13,
-   "sequence": "VVVVN"
+   "sequence": "NVVVV"
   },
   "form_last5": {
    "detail": [
+    {
+     "competition": "FL1",
+     "date": "2026-10-24T18:45:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "Racing Club de Lens",
+     "result": "D"
+    },
     {
      "competition": "FL1",
      "date": "2026-11-01T16:15:00Z",
@@ -695,22 +704,13 @@
      "home": false,
      "opponent": "Stade Brestois 29",
      "result": "D"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-12-05T19:45:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": true,
-     "opponent": "Le Mans FC",
-     "result": "N"
     }
    ],
-   "goals_against": 2,
-   "goals_for": 8,
+   "goals_against": 4,
+   "goals_for": 9,
    "matches": 5,
-   "points": 10,
-   "sequence": "VVVDN"
+   "points": 9,
+   "sequence": "DVVVD"
   },
   "form_score": {
    "components": [
@@ -718,40 +718,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "10 pts sur 15 possibles",
-     "value": 67,
+     "raw": "9 pts sur 15 possibles",
+     "value": 60,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.85 pt par match sur 13 matchs",
-     "value": 62,
+     "raw": "1.92 pt par match sur 12 matchs",
+     "value": 64,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "2.0 pt par match sur les 5 derniers, 1.4 sur les 5 d'avant",
-     "value": 75,
+     "raw": "1.8 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
+     "value": 51,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.6 but par match sur les 5 derniers, 1.62 sur la saison, moyenne des compétitions 1.47",
-     "value": 56,
+     "raw": "1.8 but par match sur les 5 derniers, 1.75 sur la saison, moyenne des compétitions 1.5",
+     "value": 62,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.4 but encaissé par match sur les 5 derniers, 0.85 sur la saison, moyenne 1.47",
-     "value": 98,
+     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.92 sur la saison, moyenne 1.5",
+     "value": 86,
      "weight": 8
     },
     {
@@ -782,16 +782,16 @@
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "2.33 pt par match au match suivant une défaite (3 fois)",
-     "value": 78,
+     "raw": "3.0 pt par match au match suivant une défaite (2 fois)",
+     "value": 100,
      "weight": 5
     },
     {
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.31 but d'écart par match en seconde période",
-     "value": 59,
+     "raw": "0.33 but d'écart par match en seconde période",
+     "value": 60,
      "weight": 6
     },
     {
@@ -814,7 +814,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -822,7 +822,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 70
+   "value": 67
   },
   "internal_issues": [],
   "minor_announcements": 12,
@@ -833,8 +833,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 77 % de chances en cas de victoire, 60 % en cas de défaite, soit 17 points d'écart",
-     "value": 55,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 85 % de chances en cas de victoire, 67 % en cas de défaite, soit 18 points d'écart",
+     "value": 58,
      "weight": 35
     },
     {
@@ -857,8 +857,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "1 défaite(s) de suite",
+     "value": 42,
      "weight": 12
     },
     {
@@ -961,17 +961,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 3.4
+      "probability": 5.8
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 66.9
+      "probability": 74.2
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 86.3
+      "probability": 89.6
      },
      {
       "key": "safe",
@@ -984,8 +984,8 @@
   "season_record": {
    "goals_against": 11,
    "goals_for": 21,
-   "played": 13,
-   "sequence": "NVVNVDVDVVVDN"
+   "played": 12,
+   "sequence": "NVVNVDVDVVVD"
   },
   "staff": {
    "coach": "Liam Rosenior",
@@ -1014,7 +1014,7 @@
      "18e (premier relégable)": 19,
      "1er": -8,
      "4e (dernière place en Ligue des champions)": 1,
-     "6e (Europe)": 2
+     "6e (Europe)": 3
     },
     "position": 2,
     "teams": 18,
@@ -1046,111 +1046,111 @@
    },
    "by_competition": {
     "FL1": {
-     "clean_sheet_pct": 46.2,
-     "draw": 3,
-     "failed_to_score_pct": 38.5,
-     "goals_against_per_game": 0.85,
-     "goals_for_per_game": 1.62,
+     "clean_sheet_pct": 41.7,
+     "draw": 2,
+     "failed_to_score_pct": 33.3,
+     "goals_against_per_game": 0.92,
+     "goals_for_per_game": 1.75,
      "lost": 3,
-     "played": 13,
-     "points_per_game": 1.85,
-     "scored_2_plus_pct": 46.2,
-     "unbeaten_pct": 76.9,
-     "win_pct": 53.8,
+     "played": 12,
+     "points_per_game": 1.92,
+     "scored_2_plus_pct": 50.0,
+     "unbeaten_pct": 75.0,
+     "win_pct": 58.3,
      "won": 7
     }
    },
    "home": {
-    "clean_sheet_pct": 57.1,
-    "draw": 2,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 0.71,
-    "goals_for_per_game": 2.29,
+    "clean_sheet_pct": 50.0,
+    "draw": 1,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 0.83,
+    "goals_for_per_game": 2.67,
     "lost": 0,
-    "played": 7,
-    "points_per_game": 2.43,
-    "scored_2_plus_pct": 71.4,
+    "played": 6,
+    "points_per_game": 2.67,
+    "scored_2_plus_pct": 83.3,
     "unbeaten_pct": 100.0,
-    "win_pct": 71.4,
+    "win_pct": 83.3,
     "won": 5
    },
    "last10": {
-    "clean_sheet_pct": 40.0,
-    "draw": 2,
-    "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 0.9,
-    "goals_for_per_game": 1.5,
+    "clean_sheet_pct": 30.0,
+    "draw": 1,
+    "failed_to_score_pct": 30.0,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 1.8,
     "lost": 3,
     "played": 10,
-    "points_per_game": 1.7,
-    "scored_2_plus_pct": 40.0,
+    "points_per_game": 1.9,
+    "scored_2_plus_pct": 50.0,
     "unbeaten_pct": 70.0,
-    "win_pct": 50.0,
-    "won": 5
+    "win_pct": 60.0,
+    "won": 6
    },
    "last5": {
-    "clean_sheet_pct": 60.0,
-    "draw": 1,
-    "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 0.4,
-    "goals_for_per_game": 1.6,
-    "lost": 1,
+    "clean_sheet_pct": 40.0,
+    "draw": 0,
+    "failed_to_score_pct": 20.0,
+    "goals_against_per_game": 0.8,
+    "goals_for_per_game": 1.8,
+    "lost": 2,
     "played": 5,
-    "points_per_game": 2.0,
+    "points_per_game": 1.8,
     "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 80.0,
+    "unbeaten_pct": 60.0,
     "win_pct": 60.0,
     "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 46.2,
-    "draw": 3,
-    "failed_to_score_pct": 38.5,
-    "goals_against_per_game": 0.85,
-    "goals_for_per_game": 1.62,
+    "clean_sheet_pct": 41.7,
+    "draw": 2,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 0.92,
+    "goals_for_per_game": 1.75,
     "lost": 3,
-    "played": 13,
-    "points_per_game": 1.85,
-    "scored_2_plus_pct": 46.2,
-    "unbeaten_pct": 76.9,
-    "win_pct": 53.8,
+    "played": 12,
+    "points_per_game": 1.92,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 75.0,
+    "win_pct": 58.3,
     "won": 7
    },
    "streaks": {
-    "current_losses": 0,
-    "current_unbeaten": 1,
-    "current_winless": 2,
+    "current_losses": 1,
+    "current_unbeaten": 0,
+    "current_winless": 1,
     "current_wins": 0,
     "longest_unbeaten": 5,
     "longest_wins": 3
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 57.1,
-    "draw": 2,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 0.86,
-    "goals_for_per_game": 1.71,
-    "lost": 1,
-    "played": 7,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 42.9,
-    "unbeaten_pct": 85.7,
-    "win_pct": 57.1,
-    "won": 4
+    "clean_sheet_pct": 50.0,
+    "draw": 1,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 0.67,
+    "goals_for_per_game": 1.33,
+    "lost": 2,
+    "played": 6,
+    "points_per_game": 1.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 66.7,
+    "win_pct": 50.0,
+    "won": 3
    },
    "vs_top_half": {
     "clean_sheet_pct": 33.3,
     "draw": 1,
-    "failed_to_score_pct": 50.0,
-    "goals_against_per_game": 0.83,
-    "goals_for_per_game": 1.5,
-    "lost": 2,
+    "failed_to_score_pct": 33.3,
+    "goals_against_per_game": 1.17,
+    "goals_for_per_game": 2.17,
+    "lost": 1,
     "played": 6,
-    "points_per_game": 1.67,
-    "scored_2_plus_pct": 50.0,
-    "unbeaten_pct": 66.7,
-    "win_pct": 50.0,
-    "won": 3
+    "points_per_game": 2.17,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 83.3,
+    "win_pct": 66.7,
+    "won": 4
    }
   }
  },
@@ -1169,5 +1169,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Paris FC",
- "updated_at": "2026-12-06T16:56:27Z"
+ "updated_at": "2026-12-06T17:36:25Z"
 }

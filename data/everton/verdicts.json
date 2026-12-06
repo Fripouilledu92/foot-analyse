@@ -1,12 +1,51 @@
 {
- "matches": [],
+ "matches": [
+  {
+   "actual": "draw",
+   "base_brier": 0.729,
+   "base_favorite_correct": false,
+   "base_predicted": {
+    "away_win": 31.2,
+    "draw": 30.4,
+    "home_win": 38.4
+   },
+   "brier": 0.717,
+   "competition": "Premier League",
+   "favorite": "home_win",
+   "favorite_correct": false,
+   "frozen_at": "2026-12-06T13:30:00Z",
+   "had_analysis": true,
+   "home": true,
+   "key": "fd-560681",
+   "kickoff": "2026-12-06T14:00:00Z",
+   "market_brier": 0.776,
+   "market_favorite_correct": false,
+   "market_predicted": {
+    "away_win": 31.1,
+    "draw": 28.3,
+    "home_win": 40.6
+   },
+   "opponent": "Fulham FC",
+   "opponent_fd_id": 63,
+   "predicted": {
+    "away_win": 29.5,
+    "draw": 31.1,
+    "home_win": 39.4
+   },
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "score_in_top5": false
+  }
+ ],
  "note": "Comparaison des pronostics figés avec les résultats à 90 minutes. Brier : 0 = parfait, 0,667 = pronostic au hasard, 2 = pire possible.",
  "summary": {
   "favorite_correct": 0,
-  "judged": 0,
-  "mean_base_brier": null,
-  "mean_brier": null,
-  "mean_brier_same_matches": null,
-  "with_base": 0
+  "judged": 1,
+  "mean_base_brier": 0.729,
+  "mean_brier": 0.717,
+  "mean_brier_same_matches": 0.717,
+  "with_base": 1
  }
 }
