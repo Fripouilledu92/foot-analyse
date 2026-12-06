@@ -694,18 +694,31 @@ function absencesBlock(p, team) {
     ${a.method ? `<p class="fine">${pill("estimation", "Estimation")} Poids de chaque absent : ${esc(a.method)}. Un joueur déjà absent depuis longtemps, ou bien remplacé, pèse peu ; un joueur sans but dont l'absence fait encaisser davantage pèse quand même. Le constat « sans lui » s'appuie sur peu de matchs au début : il gagne en poids avec le temps.</p>` : ""}`;
 }
 
+// Onze dessiné sur un demi-terrain : gardien en bas, attaquants en haut. « lines » = joueurs par ligne (ex. 1-4-2-3-1).
+function pitch(names, lines, color, label) {
+  const ok = Array.isArray(lines) && lines.length >= 3 && lines[0] === 1 && lines.reduce((a, b) => a + b, 0) === names.length && names.length === 11;
+  if (!ok) return `<div class="chips" style="margin:8px 0">${names.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>`;
+  let k = 0;
+  const rows = lines.map((n) => names.slice(k, (k += n)));
+  const system = lines.slice(1).join("-");
+  return `<div class="pitch" style="--kit:${color}" role="img" aria-label="${esc(label)} en ${system} : ${esc(names.join(", "))}">
+    <span class="pitch-sys">${system}</span>
+    ${rows.reverse().map((r) => `<div class="pitch-row">${r.map((n) => `<div class="pl"><i></i><span>${esc(n)}</span></div>`).join("")}</div>`).join("")}</div>`;
+}
+const formationLines = (f) => (/^\d(-\d){1,4}$/.test(f || "") ? [1, ...f.split("-").map(Number)] : null);
+
 function lineupBlock(p, team) {
   const lu = p.facts.lineup;
   if (!lu) {
     const pr = p.facts.probable;
     const xi = (x, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(x.name))}</p>
-      <div class="chips" style="margin:8px 0">${x.xi.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div></div>`;
+      ${pitch(x.xi, x.lines, color, "Onze probable de " + short(x.name))}</div>`;
     return (pr ? `<h3>Onze probable ${pill("estimation", "Estimation")}</h3><div class="row" style="align-items:flex-start">${xi(pr.team, "var(--blue)")}${xi(pr.opponent, "var(--orange)")}</div>
       <p class="fine">Onze imaginé par la rédaction de Sports Mole, pas la composition officielle. Il ne change aucune probabilité. Relevé ${dateTime(pr.fetched_at)}. <a href="${esc(pr.link)}" target="_blank" rel="noopener">Lire l'article</a></p>` : "")
       + `<h3>Composition officielle</h3><p class="note">Pas encore publiée. Elle paraît environ une heure avant le coup d'envoi et sera analysée automatiquement.</p>`;
   }
   const side = (x, color) => (!x ? `<div class="grow"><p class="note">N/A</p></div>` : `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(x.team))} · ${na(x.formation)}</p>
-    <div class="chips" style="margin:8px 0">${x.starters.map((n) => `<span class="chip">${esc(n)}</span>`).join("")}</div>
+    ${pitch(x.starters, formationLines(x.formation), color, "Composition de " + short(x.team))}
     ${x.key_players.length ? `<table>${x.key_players.map((k) => `<tr><td>${esc(k.name)}<br><span class="sub">${k.goals} buts · ${k.assists} passes déc.</span></td><td style="text-align:right">${k.status === "titulaire" ? pill("ok", "Titulaire") : pill("no", k.status === "remplaçant" ? "Remplaçant" : "Absent")}</td></tr>`).join("")}</table>` : `<p class="fine">Joueurs décisifs : N/A.</p>`}
     ${x.usual_starters_in_xi != null ? `<p class="fine">${x.usual_starters_in_xi} titulaires habituels sur 11.</p>` : ""}</div>`);
   return `<h3>Composition officielle ${pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(lu.team, "var(--blue)")}${side(lu.opponent, "var(--orange)")}</div>

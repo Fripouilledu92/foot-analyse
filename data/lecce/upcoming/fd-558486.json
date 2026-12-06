@@ -143,7 +143,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Mental · rebond après une défaite",
      "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
@@ -155,10 +154,11 @@
      "Efficacité · défense",
      "Mental · réaction quand l'équipe est menée",
      "Mental · solidité quand l'équipe mène",
+     "Mental · rebond après une défaite",
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 64,
+    "opponent": 75,
     "team": 38
    },
    "motivation": {
@@ -190,56 +190,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.9,
-   "away_win": 71.1,
+   "away_clean_sheet": 29.7,
+   "away_win": 72.8,
    "base": {
     "away_win": 68.5,
     "draw": 15.4,
     "home_win": 16.1
    },
-   "both_score": 66.0,
+   "both_score": 65.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -26,
-    "goal_shift_pct": -3.5,
+    "form_gap": -37,
+    "goal_shift_pct": -5.6,
     "level_note": null,
     "motivation_gap": 11
    },
-   "draw": 14.5,
+   "draw": 13.9,
    "expected_goals": {
-    "away": 2.64,
-    "home": 1.24
+    "away": 2.7,
+    "home": 1.22
    },
-   "home_clean_sheet": 7.1,
-   "home_win": 14.4,
+   "home_clean_sheet": 6.7,
+   "home_win": 13.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 8.9
+     "probability": 8.8
     },
     {
      "away": 3,
      "home": 1,
-     "probability": 7.9
+     "probability": 8.0
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.2
+     "probability": 7.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.8
+     "probability": 6.6
     },
     {
      "away": 3,
      "home": 0,
-     "probability": 6.3
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -247,33 +247,33 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.4,
+   "over_2_5": 74.9,
    "score_grid": [
     [
-     2.1,
+     2.0,
      5.4,
-     7.2,
-     6.3,
-     4.2
+     7.3,
+     6.6,
+     4.4
     ],
     [
-     2.6,
-     6.8,
-     8.9,
-     7.9,
-     5.2
+     2.4,
+     6.6,
+     8.8,
+     8.0,
+     5.4
     ],
     [
+     1.5,
+     4.0,
+     5.4,
+     4.8,
+     3.3
+    ],
+    [
+     0.6,
      1.6,
-     4.2,
-     5.5,
-     4.9,
-     3.2
-    ],
-    [
-     0.7,
-     1.7,
-     2.3,
+     2.2,
      2.0,
      1.3
     ],
@@ -294,17 +294,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 67.2,
-     "detail": "forme : avantage FC Internazionale Milano (26 pts) ; motivation et enjeu : avantage US Lecce (11 pts)",
-     "draw": 16.9,
-     "home_win": 15.9,
+     "away_win": 68.7,
+     "detail": "forme : avantage FC Internazionale Milano (37 pts) ; motivation et enjeu : avantage US Lecce (11 pts)",
+     "draw": 16.4,
+     "home_win": 14.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 71.1,
+     "away_win": 72.8,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 14.5,
-     "home_win": 14.4,
+     "draw": 13.9,
+     "home_win": 13.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +317,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 67.2,
-     "draw": 16.9,
-     "home_win": 15.9
+     "away_win": 68.7,
+     "draw": 16.4,
+     "home_win": 14.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -343,15 +343,6 @@
     "detail": [
      {
       "competition": "SA",
-      "date": "2026-10-31T19:45:00Z",
-      "goals_against": 3,
-      "goals_for": 1,
-      "home": false,
-      "opponent": "AC Milan",
-      "result": "D"
-     },
-     {
-      "competition": "SA",
       "date": "2026-11-08T17:00:00Z",
       "goals_against": 0,
       "goals_for": 2,
@@ -367,6 +358,15 @@
       "home": false,
       "opponent": "Atalanta BC",
       "result": "N"
+     },
+     {
+      "competition": "CL",
+      "date": "2026-11-25T20:00:00Z",
+      "goals_against": 0,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "VfB Stuttgart",
+      "result": "V"
      },
      {
       "competition": "SA",
@@ -387,23 +387,14 @@
       "result": "N"
      }
     ],
-    "goals_against": 11,
-    "goals_for": 15,
+    "goals_against": 8,
+    "goals_for": 16,
     "matches": 5,
-    "points": 8,
-    "sequence": "DVNVN"
+    "points": 11,
+    "sequence": "VNVVN"
    },
    "form_venue_last5": {
     "detail": [
-     {
-      "competition": "SA",
-      "date": "2026-10-17T16:00:00Z",
-      "goals_against": 1,
-      "goals_for": 3,
-      "home": false,
-      "opponent": "Bologna FC 1909",
-      "result": "V"
-     },
      {
       "competition": "SA",
       "date": "2026-10-28T17:30:00Z",
@@ -421,6 +412,15 @@
       "home": false,
       "opponent": "AC Milan",
       "result": "D"
+     },
+     {
+      "competition": "CL",
+      "date": "2026-11-03T20:00:00Z",
+      "goals_against": 0,
+      "goals_for": 3,
+      "home": false,
+      "opponent": "Feyenoord Rotterdam",
+      "result": "V"
      },
      {
       "competition": "SA",
@@ -441,11 +441,11 @@
       "result": "N"
      }
     ],
-    "goals_against": 12,
+    "goals_against": 11,
     "goals_for": 14,
     "matches": 5,
     "points": 8,
-    "sequence": "VVDNN"
+    "sequence": "VDVNN"
    },
    "name": "FC Internazionale Milano",
    "profile": {
@@ -456,40 +456,40 @@
        "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
        "key": "recent",
        "label": "Résultats · 5 derniers matchs",
-       "raw": "8 pts sur 15 possibles",
-       "value": 53,
+       "raw": "11 pts sur 15 possibles",
+       "value": 73,
        "weight": 18
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "2.36 pt par match sur 14 matchs",
-       "value": 79,
+       "raw": "2.21 pt par match sur 19 matchs",
+       "value": 74,
        "weight": 10
       },
       {
        "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Résultats · dynamique",
-       "raw": "1.6 pt par match sur les 5 derniers, 2.6 sur les 5 d'avant",
-       "value": 27,
+       "raw": "2.2 pt par match sur les 5 derniers, 2.4 sur les 5 d'avant",
+       "value": 59,
        "weight": 8
       },
       {
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.0 but par match sur les 5 derniers, 2.86 sur la saison, moyenne des compétitions 1.55",
-       "value": 100,
+       "raw": "3.2 but par match sur les 5 derniers, 2.63 sur la saison, moyenne des compétitions 1.68",
+       "value": 99,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.2 but encaissé par match sur les 5 derniers, 1.5 sur la saison, moyenne 1.55",
-       "value": 40,
+       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.42 sur la saison, moyenne 1.68",
+       "value": 58,
        "weight": 8
       },
       {
@@ -504,32 +504,32 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 80,
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "value": 60,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
-       "value": 66,
+       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "value": 72,
        "weight": 5
       },
       {
        "definition": "points pris au match qui suit une défaite, rapportés à 3",
        "key": "bounce",
        "label": "Mental · rebond après une défaite",
-       "raw": null,
-       "value": null,
+       "raw": "3.0 pt par match au match suivant une défaite (3 fois)",
+       "value": 100,
        "weight": 5
       },
       {
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "1.14 but d'écart par match en seconde période",
-       "value": 84,
+       "raw": "1.05 but d'écart par match en seconde période",
+       "value": 82,
        "weight": 6
       },
       {
@@ -552,15 +552,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-       "value": 100,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 72,
      "kind": "estimation",
-     "value": 64
+     "value": 75
     },
     "motivation": {
      "components": [
@@ -621,20 +621,34 @@
     "rest_days": 5.2,
     "win_stats": {
      "away": {
-      "clean_sheet_pct": 28.6,
+      "clean_sheet_pct": 33.3,
       "draw": 3,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 2.0,
-      "goals_for_per_game": 2.43,
-      "lost": 1,
-      "played": 7,
-      "points_per_game": 1.71,
-      "scored_2_plus_pct": 71.4,
-      "unbeaten_pct": 85.7,
-      "win_pct": 42.9,
-      "won": 3
+      "goals_against_per_game": 1.78,
+      "goals_for_per_game": 2.33,
+      "lost": 2,
+      "played": 9,
+      "points_per_game": 1.67,
+      "scored_2_plus_pct": 66.7,
+      "unbeaten_pct": 77.8,
+      "win_pct": 44.4,
+      "won": 4
      },
      "by_competition": {
+      "CL": {
+       "clean_sheet_pct": 60.0,
+       "draw": 0,
+       "failed_to_score_pct": 0.0,
+       "goals_against_per_game": 1.2,
+       "goals_for_per_game": 2.0,
+       "lost": 2,
+       "played": 5,
+       "points_per_game": 1.8,
+       "scored_2_plus_pct": 60.0,
+       "unbeaten_pct": 60.0,
+       "win_pct": 60.0,
+       "won": 3
+      },
       "SA": {
        "clean_sheet_pct": 35.7,
        "draw": 3,
@@ -651,67 +665,67 @@
       }
      },
      "home": {
-      "clean_sheet_pct": 42.9,
+      "clean_sheet_pct": 50.0,
       "draw": 0,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.0,
-      "goals_for_per_game": 3.29,
-      "lost": 0,
-      "played": 7,
-      "points_per_game": 3.0,
-      "scored_2_plus_pct": 100.0,
-      "unbeaten_pct": 100.0,
-      "win_pct": 100.0,
-      "won": 7
-     },
-     "last10": {
-      "clean_sheet_pct": 40.0,
-      "draw": 3,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.5,
-      "goals_for_per_game": 2.7,
+      "goals_against_per_game": 1.1,
+      "goals_for_per_game": 2.9,
       "lost": 1,
       "played": 10,
-      "points_per_game": 2.1,
+      "points_per_game": 2.7,
       "scored_2_plus_pct": 90.0,
       "unbeaten_pct": 90.0,
-      "win_pct": 60.0,
-      "won": 6
+      "win_pct": 90.0,
+      "won": 9
      },
-     "last5": {
-      "clean_sheet_pct": 40.0,
+     "last10": {
+      "clean_sheet_pct": 60.0,
       "draw": 2,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 2.2,
-      "goals_for_per_game": 3.0,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 2.5,
       "lost": 1,
-      "played": 5,
-      "points_per_game": 1.6,
+      "played": 10,
+      "points_per_game": 2.3,
       "scored_2_plus_pct": 80.0,
-      "unbeaten_pct": 80.0,
-      "win_pct": 40.0,
-      "won": 2
+      "unbeaten_pct": 90.0,
+      "win_pct": 70.0,
+      "won": 7
+     },
+     "last5": {
+      "clean_sheet_pct": 60.0,
+      "draw": 2,
+      "failed_to_score_pct": 0.0,
+      "goals_against_per_game": 1.6,
+      "goals_for_per_game": 3.2,
+      "lost": 0,
+      "played": 5,
+      "points_per_game": 2.2,
+      "scored_2_plus_pct": 100.0,
+      "unbeaten_pct": 100.0,
+      "win_pct": 60.0,
+      "won": 3
      },
      "overall": {
-      "clean_sheet_pct": 35.7,
+      "clean_sheet_pct": 42.1,
       "draw": 3,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.5,
-      "goals_for_per_game": 2.86,
-      "lost": 1,
-      "played": 14,
-      "points_per_game": 2.36,
-      "scored_2_plus_pct": 85.7,
-      "unbeaten_pct": 92.9,
-      "win_pct": 71.4,
-      "won": 10
+      "goals_against_per_game": 1.42,
+      "goals_for_per_game": 2.63,
+      "lost": 3,
+      "played": 19,
+      "points_per_game": 2.21,
+      "scored_2_plus_pct": 78.9,
+      "unbeaten_pct": 84.2,
+      "win_pct": 68.4,
+      "won": 13
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 4,
+      "current_unbeaten": 6,
       "current_winless": 1,
       "current_wins": 0,
-      "longest_unbeaten": 9,
+      "longest_unbeaten": 6,
       "longest_wins": 4
      },
      "vs_bottom_half": {
@@ -749,8 +763,8 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 9,
-     "top1_pct": 26,
-     "top3_pct": 63,
+     "top1_pct": 22,
+     "top3_pct": 61,
      "top_scorer": "Marcus Thuram-Ulien"
     },
     "finishing": 1.5,
@@ -789,6 +803,13 @@
      "player": "Lautaro Martínez"
     },
     {
+     "assists": 1,
+     "competition": "CL",
+     "goals": 3,
+     "played": 3,
+     "player": "Lautaro Martínez"
+    },
+    {
      "assists": null,
      "competition": "SA",
      "goals": 3,
@@ -801,6 +822,13 @@
      "goals": 3,
      "played": 14,
      "player": "Petar Sucic"
+    },
+    {
+     "assists": null,
+     "competition": "CL",
+     "goals": 2,
+     "played": 5,
+     "player": "Carlos Augusto Lobaton"
     },
     {
      "assists": 2,
@@ -821,6 +849,13 @@
      "competition": "SA",
      "goals": 2,
      "played": 12,
+     "player": "Ange-Yoan Bonny"
+    },
+    {
+     "assists": null,
+     "competition": "CL",
+     "goals": 1,
+     "played": 4,
      "player": "Ange-Yoan Bonny"
     },
     {
@@ -1585,5 +1620,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T21:37:14Z"
+ "updated_at": "2026-12-06T21:42:55Z"
 }
