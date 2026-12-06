@@ -238,8 +238,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 56,
-    "team": 58
+    "opponent": 59,
+    "team": 63
    }
   },
   "head_to_head": [],
@@ -256,35 +256,35 @@
   "model": {
    "available": true,
    "away_clean_sheet": 13.7,
-   "away_win": 15.5,
+   "away_win": 15.3,
    "base": {
     "away_win": 17.2,
     "draw": 19.2,
     "home_win": 63.6
    },
-   "both_score": 52.9,
+   "both_score": 52.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 17,
-    "goal_shift_pct": 3.8,
+    "goal_shift_pct": 4.1,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": 4
    },
-   "draw": 18.2,
+   "draw": 18.1,
    "expected_goals": {
     "away": 0.95,
     "home": 1.99
    },
-   "home_clean_sheet": 38.7,
-   "home_win": 66.3,
+   "home_clean_sheet": 38.8,
+   "home_win": 66.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 10.6
+     "probability": 10.5
     },
     {
      "away": 0,
@@ -304,7 +304,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 6.9
+     "probability": 7.0
     }
    ],
    "matches_used": {
@@ -312,19 +312,19 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.2,
+   "over_2_5": 56.3,
    "score_grid": [
     [
      5.3,
      5.0,
      2.4,
-     0.8,
+     0.7,
      0.2
     ],
     [
-     10.6,
+     10.5,
      10.0,
-     4.8,
+     4.7,
      1.5,
      0.4
     ],
@@ -336,14 +336,14 @@
      0.4
     ],
     [
-     6.9,
+     7.0,
      6.6,
      3.1,
      1.0,
      0.2
     ],
     [
-     3.4,
+     3.5,
      3.3,
      1.6,
      0.5,
@@ -359,17 +359,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 17.4,
-     "detail": "forme : avantage Sport Lisboa e Benfica (17 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (2 pts)",
-     "draw": 21.2,
-     "home_win": 61.5,
+     "away_win": 17.2,
+     "detail": "forme : avantage Sport Lisboa e Benfica (17 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (4 pts)",
+     "draw": 21.1,
+     "home_win": 61.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 15.5,
+     "away_win": 15.3,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 18.2,
-     "home_win": 66.3,
+     "draw": 18.1,
+     "home_win": 66.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -382,9 +382,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 17.4,
-     "draw": 21.2,
-     "home_win": 61.5
+     "away_win": 17.2,
+     "draw": 21.1,
+     "home_win": 61.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -396,7 +396,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 111,
+    "matches": 113,
     "with_xg": 107
    }
   },
@@ -545,7 +545,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.42",
+       "raw": "1.6 but par match sur les 5 derniers, 1.31 sur la saison, moyenne des compétitions 1.41",
        "value": 52,
        "weight": 8
       },
@@ -553,7 +553,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.08 sur la saison, moyenne 1.42",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.08 sur la saison, moyenne 1.41",
        "value": 78,
        "weight": 8
       },
@@ -633,8 +633,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 44 % de chances en cas de victoire, 29 % en cas de défaite, soit 15 points d'écart",
-       "value": 41,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 51 % de chances en cas de victoire, 34 % en cas de défaite, soit 17 points d'écart",
+       "value": 46,
        "weight": 35
       },
       {
@@ -681,7 +681,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 56
+     "value": 59
     },
     "rest_days": 9.0,
     "win_stats": {
@@ -1063,7 +1063,7 @@
      "impact": "moyen",
      "nb_sources": 7,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Lukebakio malheureux : l'ailier veut quitter Benfica dès maintenant.",
      "ton": "negatif"
@@ -1104,7 +1104,7 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Dodi Lukebakio dans le viseur de Beşiktaş, Benfica veut 20 M€.",
      "ton": "neutre"
@@ -1432,7 +1432,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.8 but par match sur les 5 derniers, 2.83 sur la saison, moyenne des compétitions 1.42",
+       "raw": "2.8 but par match sur les 5 derniers, 2.83 sur la saison, moyenne des compétitions 1.41",
        "value": 100,
        "weight": 8
       },
@@ -1440,7 +1440,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.4 but encaissé par match sur les 5 derniers, 0.94 sur la saison, moyenne 1.42",
+       "raw": "1.4 but encaissé par match sur les 5 derniers, 0.94 sur la saison, moyenne 1.41",
        "value": 64,
        "weight": 8
       },
@@ -1520,8 +1520,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 41 % de chances en cas de victoire, 28 % en cas de défaite, soit 13 points d'écart",
-       "value": 50,
+       "raw": "objectif le plus en jeu : Titre ; 42 % de chances en cas de victoire, 27 % en cas de défaite, soit 16 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -1568,7 +1568,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 65
+     "value": 68
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1840,5 +1840,5 @@
  "opponent": "Sporting Clube de Braga",
  "opponent_fd_id": 5613,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T17:36:25Z"
+ "updated_at": "2026-12-06T17:53:20Z"
 }
