@@ -321,7 +321,8 @@ def collect_api_football(teams):
                         fx["final"] = True
                     else:
                         fx["missed"] = True
-                        errors.append(f"{t['slug']} : match {fid} non capturé à temps")
+                        if not AF_DOWN[0]:   # compte suspendu : déjà signalé une fois, inutile de le répéter match par match
+                            errors.append(f"{t['slug']} : match {fid} non capturé à temps")
                 continue
             if kickoff - LINEUP_BEFORE <= NOW < kickoff + timedelta(minutes=20) and not fx.get("lineup_at"):
                 try:  # la composition officielle paraît environ une heure avant le match

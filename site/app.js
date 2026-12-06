@@ -13,6 +13,31 @@ const safeLink = (u) => (/^https?:\/\//.test(u || "") ? esc(u) : "#");
 const fmt = (iso, opts) => (iso ? new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", ...opts }).format(new Date(iso)) : "N/A");
 const dateTime = (iso) => fmt(iso, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 const day = (iso) => fmt(iso, { day: "numeric", month: "short" });
+// Motif d'absence en français, et virgule décimale : les fiches déjà calculées gardent l'ancien texte des fournisseurs.
+const PARTS_FR = [["cruciate", "ligament croisé du genou"], ["acl", "ligament croisé du genou"], ["meniscus", "ménisque"], ["knee", "genou"],
+  ["hamstring", "ischio-jambiers"], ["achilles", "tendon d'Achille"], ["ankle", "cheville"], ["calf", "mollet"], ["thigh", "cuisse"],
+  ["groin", "aine"], ["adductor", "adducteurs"], ["hip", "hanche"], ["foot", "pied"], ["toe", "orteil"], ["heel", "talon"], ["leg", "jambe"],
+  ["back", "dos"], ["shoulder", "épaule"], ["collarbone", "clavicule"], ["rib", "côte"], ["head", "tête"], ["concussion", "commotion"],
+  ["hand", "main"], ["wrist", "poignet"], ["arm", "bras"], ["muscle", "muscle"]];
+const WHOLE_FR = [["red card", "suspendu (carton rouge)"], ["yellow card", "suspendu (cumul de cartons jaunes)"], ["suspen", "suspendu"],
+  ["illness", "malade"], ["virus", "malade"], ["surgery", "opération"], ["inactive", "hors du groupe"],
+  ["loan", "prêté par l'adversaire : ne peut pas jouer ce match"], ["personal", "raisons personnelles"], ["national", "retenu en sélection"],
+  ["knock", "coup"], ["fitness", "manque de condition"], ["unknown", "motif non précisé"]];
+function reasonFr(text) {
+  if (!text) return "motif non précisé";
+  const [base, tail] = String(text).split(", retour prévu le ");
+  const low = " " + base.toLowerCase() + " ";
+  let out = (WHOLE_FR.find(([en]) => low.includes(en)) || [])[1];
+  if (!out) {
+    const part = (PARTS_FR.find(([en]) => low.includes(en)) || [])[1];
+    const kind = /broken|fractur/.test(low) ? "fracture" : /tear|ruptur/.test(low) ? "rupture" : "blessure";
+    out = part ? (part === "muscle" && kind === "blessure" ? "blessure musculaire" : `${kind} : ${part}`)
+      : /injur|problem|strain/.test(low) ? "blessure (sans précision)" : base.trim();
+  }
+  if (tail) { const [y, m, d] = tail.split("-"); out += `, retour prévu le ${d && m ? `${d}/${m}/${y}` : tail}`; }
+  return out;
+}
+const commaFr = (t) => String(t ?? "").replace(/(\d)\.(\d)/g, "$1,$2");
 // Un joueur qui marque dans deux compétitions apparaît deux fois dans les listes : on additionne ses buts.
 const topScorers = (list, n = 4) => { const by = new Map();
   for (const s of list || []) by.set(s.player, (by.get(s.player) || 0) + (s.goals || 0));
@@ -661,7 +686,7 @@ function absencesBlock(p, team) {
   const a = p.facts.absences;
   if (!a) return `<h3 style="margin-top:0">Blessés et suspendus</h3><p class="note">Aucune liste officielle n'est disponible pour ce match pour l'instant. Elle paraît la veille ou le jour du match, et certains championnats ne sont pas couverts par la source. Cela ne veut pas dire qu'il n'y a aucun absent : les blessures connues par la presse figurent dans les informations de l'équipe.</p>`;
   const side = (x, name, color) => `<div class="grow"><p class="sub" style="font-weight:600;color:${color}">${esc(short(name))} · ${x.absent} absent(s), ${x.doubtful} incertain(s)</p>
-    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(r.reason || "motif non précisé")}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}${r.chances_created != null ? ` · ${r.chances_created} occasion${r.chances_created > 1 ? "s" : ""} créée${r.chances_created > 1 ? "s" : ""} en ${r.chance_matches} matchs observés (${fr(r.chance_share_pct)} % de l'équipe)` : ""}</span>${r.why ? `<br><span class="fine">${esc(r.why)}</span>` : ""}</td>
+    ${x.list.length ? `<table>${x.list.map((r) => `<tr><td>${esc(r.player)}${r.weight ? " " + pill(r.weight === "fort" || r.weight === "moyen" ? "no" : "", "poids : " + r.weight) : r.key ? " " + pill("no", "joueur décisif") : ""}<br><span class="sub">${esc(reasonFr(r.reason))}${r.goals + r.assists ? ` · ${r.goals} buts, ${r.assists} passes` : ""}${r.chances_created != null ? ` · ${r.chances_created} occasion${r.chances_created > 1 ? "s" : ""} créée${r.chances_created > 1 ? "s" : ""} en ${r.chance_matches} matchs observés (${fr(r.chance_share_pct)} % de l'équipe)` : ""}</span>${r.why ? `<br><span class="fine">${esc(commaFr(r.why))}</span>` : ""}</td>
       <td style="text-align:right">${r.status === "absent" ? pill("no", "Absent") : pill("", "Incertain")}</td></tr>`).join("")}</table>` : `<p class="fine">Aucun absent annoncé.</p>`}
     <p class="fine">Disponibilité : ${x.availability}/100${x.goal_share_missing_pct ? ` · ${fr(x.goal_share_missing_pct)} % des buts de l'équipe manquants` : ""}.</p></div>`;
   return `<h3 style="margin-top:0">Blessés et suspendus ${a.press ? pill("estimation", "Presse, une source") : pill("fait", "Fait")}</h3><div class="row" style="align-items:flex-start">${side(a.team, team.name, "var(--blue)")}${side(a.opponent, p.opponent, "var(--orange)")}</div>
