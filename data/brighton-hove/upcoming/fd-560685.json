@@ -219,7 +219,7 @@
     }
    },
    "seen_at": "2026-12-06T01:52:40Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Everton FC",
@@ -546,14 +546,14 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 39,
+       "value": 40,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 42,
        "weight": 5
       },
@@ -890,7 +890,7 @@
       "Jack Hinshelwood",
       "Justin Kluivert",
       "Lewis Dunk",
-      "Luka Vuskovic",
+      "Luka Vušković",
       "Marco Rose",
       "Pascal Gross",
       "Pascal Groß"
@@ -1117,7 +1117,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Alphadjo Cisse"
+      "Alphadjo Cissé"
      ],
      "resume": "Alphadjo Cissé est dans le viseur de Chelsea et Brighton.",
      "ton": "neutre"
@@ -1131,7 +1131,7 @@
      "impact": "moyen",
      "nb_sources": 4,
      "personnes": [
-      "Luka Vušković",
+      "Luka Vuskovic",
       "Mauro Vuskovic"
      ],
      "resume": "Luka Vuskovic déclare que le refus de quatre entraîneurs de Tottenham a facilité son transfert à Brighton.",
@@ -1146,7 +1146,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Fabian Hurzeler",
+      "Fabian Hürzeler",
       "Marco Rose",
       "Stefanos Tzimas"
      ],
@@ -1479,7 +1479,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1826,27 +1826,33 @@
  "key": "fd-560685",
  "kickoff": "2026-12-13T14:00:00Z",
  "narrative": {
-  "adversaire_fr": "Everton reste sur une série de 3 matchs sans victoire toutes compétitions confondues. L'équipe éprouve de grandes difficultés offensives à l'extérieur avec seulement 0,71 but marqué par match. Face aux équipes de la première moitié de tableau, Everton n'a remporté aucun de ses 7 matchs cette saison.",
+  "adversaire_fr": "Everton FC présente une défense vulnérable à l'extérieur avec des statistiques de buts encaissés plus élevées. L'équipe a des difficultés face aux adversaires de la première moitié de tableau.",
   "available": true,
-  "conclusion_fr": "La composition officielle et la liste des absences sont N/A. Brighton dispose d'une assise solide à domicile et d'une dynamique plus favorable que les visiteurs. Une victoire de Brighton reste l'issue la plus probable selon le modèle d'estimation.",
-  "confiance": "faible",
-  "enjeux_fr": "Brighton occupe la 4e place avec 23 points et cherche à consolider sa position qualificative pour la Ligue des champions. Everton est 13e avec 17 points et compte 7 points d'avance sur le premier relégable pour assurer son maintien. La victoire permettrait aux locaux de rester au contact du sommet, alors qu'Everton vise à s'éloigner du bas de tableau.",
-  "facts_hash": "a163c7be866a",
-  "generated_at": "2026-12-05T16:54:29Z",
+  "conclusion_fr": "La victoire de Brighton & Hove Albion FC est estimée comme le scénario le plus probable par le modèle statistique. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux dynamiques de championnat.",
+  "confiance": "moyen",
+  "enjeux_fr": "Brighton & Hove Albion FC cherche à conforter sa place dans le top 4 du classement de Premier League. Everton FC lutte pour s'éloigner de la zone de relégation et consolider sa position au classement.",
+  "facts_hash": "3191f6cef043",
+  "generated_at": "2026-12-06T11:56:53Z",
   "joueurs_cles": [
    "Pascal Groß",
+   "Jack Hinshelwood",
+   "Charalampos Kostoulas",
+   "Yasin Ayari",
+   "Maxim De Cuyper",
+   "Malick Yalcouyé",
+   "Diego Gómez",
    "Thierno Barry",
    "Kiernan Dewsbury Hall",
-   "Maxim De Cuyper"
+   "James Tarkowski"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-latest",
-  "pourquoi_confiance_fr": "Les données relatives aux compositions officielles, aux absences et aux confrontations directes sont N/A. Ce manque d'informations impose de réduire le niveau de confiance de l'analyse.",
-  "rapport_de_force_fr": "Sur les éléments comparables, Brighton présente une meilleure forme avec un indice de 60 contre 47 pour Everton. La motivation comparable penche aussi pour Brighton à 53 contre 37 pour son adversaire. À domicile, Brighton affiche 71,4 % de victoires en championnat, tandis qu'Everton ne gagne que 14,3 % de ses déplacements.",
-  "scenario_fr": "Brighton devrait prendre le contrôle du jeu et mettre sous pression la défense adverse. Le modèle statistique estime la probabilité d'une victoire à domicile à 70,1 %, contre 17,9 % de nul et 12,0 % pour un succès visiteur. Les scores les plus probables selon les estimations sont 2-0 (12,2 %) et 1-0 (11,6 %)."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation possèdent une couverture partielle et reposent sur des estimations de modèle.",
+  "rapport_de_force_fr": "Brighton & Hove Albion FC dispose d'une meilleure note de forme et d'une motivation supérieure par rapport à Everton FC. Le modèle statistique confère un net avantage à Brighton & Hove Albion FC avec une estimation de victoire à domicile.",
+  "scenario_fr": "Brighton & Hove Albion FC devrait dominer la possession et imposer son contrôle grâce à sa solidité à domicile. Everton FC tentera de résister mais pourrait céder face aux phases offensives adverses."
  },
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T01:52:42Z"
+ "updated_at": "2026-12-06T11:56:53Z"
 }

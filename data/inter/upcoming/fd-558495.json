@@ -2,7 +2,31 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "problemes-defense-chivu",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/troppi-errori-regali-anticipo-difesa-inter-va-2300856",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/06-12-2026/inter-difesa-problemi-chivu-frosinone-analisi.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-05T22:15:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -219,7 +243,7 @@
     }
    },
    "seen_at": "2026-12-06T01:52:40Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Torino FC",
@@ -546,14 +570,14 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 39,
+       "value": 40,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 42,
        "weight": 5
       },
@@ -812,46 +836,46 @@
      "assists": null,
      "competition": "SA",
      "goals": 5,
-     "played": 11,
+     "played": 12,
      "player": "Che Adams"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 2,
-     "played": 13,
+     "played": 14,
      "player": "Sandro Kulenović"
     },
     {
      "assists": 1,
      "competition": "SA",
      "goals": 2,
-     "played": 13,
+     "played": 14,
      "player": "Giovanni Simeone"
     },
     {
-     "assists": null,
+     "assists": 1,
      "competition": "SA",
      "goals": 1,
-     "played": 13,
+     "played": 14,
      "player": "Pietro Comuzzo"
     }
    ],
    "standing": {
     "competition": "Serie A",
-    "draw": 2,
+    "draw": 3,
     "goal_difference": -4,
     "goals_against": 20,
     "goals_for": 16,
     "lost": 7,
     "matchday": 14,
-    "played": 13,
-    "points": 14,
+    "played": 14,
+    "points": 15,
     "points_gap": {
-     "18e (premier relégable)": 5,
-     "1er": -21,
-     "4e (dernière place en Ligue des champions)": -16,
-     "6e (Europe)": -10
+     "18e (premier relégable)": 6,
+     "1er": -20,
+     "4e (dernière place en Ligue des champions)": -15,
+     "6e (Europe)": -9
     },
     "position": 13,
     "teams": 20,
@@ -862,21 +886,131 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-sucic-apres-frosinone-inter",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Petar Sucic"
+     ],
+     "resume": "Petar Sucic déclare qu'encaisser autant de buts est inacceptable pour jouer le Scudetto.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "avenir-luis-henrique-inter",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Luis Henrique"
+     ],
+     "resume": "Luis Henrique exprime sa joie d'être de retour sur les terrains et sa grande motivation.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "statut-titulaire-pio-esposito",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Cristian Chivu",
+      "Pio Esposito"
+     ],
+     "resume": "Des analyses de chiffres expliquent pourquoi Pio Esposito doit être titulaire à l'Inter.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-mercato-defenseur-janvier",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "L'Inter réoriente son recrutement de janvier vers la signature d'un défenseur central.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "problemes-defense-chivu",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Akanji",
+      "Carlos Augusto",
+      "Cristian Chivu",
+      "Spence"
+     ],
+     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-frosinone-inter-4-4",
      "confirme": true,
      "date": "2026-12-06",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 9,
+     "nb_sources": 39,
      "personnes": [
+      "Carlos Augusto",
       "Cristian Chivu",
+      "Federico Dimarco",
+      "John Stones",
+      "Lautaro Martinez",
       "Luis Henrique",
       "Marcus Thuram",
-      "Pio Esposito"
+      "Pio Esposito",
+      "Spence"
      ],
-     "resume": "L'Inter arrache un match nul 4-4 sur le terrain de Frosinone grâce à un doublé du remplaçant Pio Esposito.",
+     "resume": "La spectaculaire remontée de l'Inter Milan à Frosinone.",
      "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "problemes-physiques-stones-inter",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "John Stones"
+     ],
+     "resume": "Stones estime que la rencontre s'est jouée sur deux visages et se dit prêt à jouer.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-frosinone-inter-zerbin",
+     "confirme": true,
+     "date": "2026-12-05",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Cristian Chivu",
+      "John Stones",
+      "Lautaro Martinez",
+      "Luka Sucic",
+      "Marcus Thuram",
+      "Zerbin"
+     ],
+     "resume": "Compositions officielles pour Frosinone-Inter avec Chivu qui titularise Stones et la ThuLa.",
+     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -951,20 +1085,6 @@
      ],
      "resume": "L'Inter est sur le point de sceller la prolongation de contrat de Federico Dimarco avec de nouveaux détails.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "problemes-physiques-stones-inter",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "John Stones"
-     ],
-     "resume": "Les problèmes physiques continus de John Stones poussent l'Inter à s'interroger sur le mercato de janvier.",
-     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1185,7 +1305,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
+       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
        "value": 72,
        "weight": 5
       },
@@ -1257,8 +1377,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 62,
+       "raw": "8 déclaration(s) : 2 positive(s), 1 négative(s)",
+       "value": 56,
        "weight": 25
       },
       {
@@ -1289,7 +1409,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 41
+     "value": 40
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1593,5 +1713,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T01:52:42Z"
+ "updated_at": "2026-12-06T11:56:53Z"
 }

@@ -100,7 +100,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-06T01:52:40Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Como 1907",
@@ -112,14 +112,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.2,
+   "away_clean_sheet": 19.3,
    "away_win": 41.3,
    "base": {
     "away_win": 43.3,
     "draw": 20.4,
     "home_win": 36.3
    },
-   "both_score": 66.2,
+   "both_score": 66.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -174,7 +174,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 5.9
+     "probability": 6.0
     }
    ],
    "matches_used": {
@@ -182,11 +182,11 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.3,
+   "over_2_5": 65.2,
    "score_grid": [
     [
      3.5,
-     5.9,
+     6.0,
      5.1,
      2.9,
      1.2
@@ -721,7 +721,7 @@
      "impact": "moyen",
      "nb_sources": 15,
      "personnes": [
-      "Cesc Fàbregas"
+      "Cesc Fabregas"
      ],
      "resume": "Cesc Fabregas vise les quarts de finale en Coppa Italia.",
      "ton": "neutre"
@@ -1210,7 +1210,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (10 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (10 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1584,32 +1584,28 @@
  "key": "fd-575422",
  "kickoff": "2026-12-09T17:45:00Z",
  "narrative": {
-  "adversaire_fr": "Le Real Betis Balompié affiche un parcours solide dans cette compétition avec quatre victoires en cinq matchs. L'équipe marque en moyenne 2,0 buts par match dans le tournoi tout en encaissant 1,2 but par rencontre.",
+  "adversaire_fr": "Le Real Betis Balompié présente une attaque efficace avec 2 buts par match en Ligue des champions et s'appuie sur une dynamique positive de quatre victoires sur ses cinq derniers matchs européens.",
   "available": true,
-  "conclusion_fr": "Compte tenu des compositions et des données statistiques disponibles, le niveau de confiance est moyen. Cette estimation repose sur l'analyse des dynamiques de forme et des enjeux de qualification directe.",
+  "conclusion_fr": "Le niveau de confiance est faible en raison de données partielles sur la motivation de l'adversaire et de l'incertitude des estimations statistiques. La rencontre s'annonce très équilibrée entre deux formations aux bilans similaires.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Les deux formations disputent la phase de ligue de l'UEFA Champions League avec un enjeu majeur pour la qualification directe dans le top 8. Une victoire rapproche considérablement cet objectif pour les deux camps.",
-  "facts_hash": "9b0d68b52503",
-  "generated_at": "2026-12-05T15:56:03Z",
+  "enjeux_fr": "Como 1907 et le Real Betis Balompié visent tous les deux la qualification directe pour les huit premiers de la Ligue des champions. Les deux équipes ont un enjeu maximal avec 12 points au compteur et une place convoitée dans le top 8.",
+  "facts_hash": "0b2ca94d5406",
+  "generated_at": "2026-12-06T11:56:53Z",
   "joueurs_cles": [
    "Anastasios Douvikas",
    "Nico Paz",
    "Martin Baturina",
-   "Assane Diao",
    "Cucho Hernández",
-   "Bartra",
-   "Isco",
-   "Troy Parrott"
+   "Isco"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car, bien que les données de forme et de classement soient bien documentées, la motivation de l'adversaire repose sur des données partielles et les estimations de modèles comportent toujours une part d'incertitude.",
-  "rapport_de_force_fr": "Le modèle statistique donne un avantage estimé à Como 1907 avec 47,0 % de chances de victoire contre 32,3 % pour le Real Betis Balompié. Les statistiques de forme récente sont proches mais Como 1907 présente une note de forme et une motivation légèrement supérieures selon les composantes comparables.",
-  "scenario_fr": "Le match s'annonce ouvert avec des attentes de buts élevées des deux côtés selon les profils de jeu. Le modèle anticipe des scores probables serrés mais penchent légèrement en faveur des visiteurs."
+  "pourquoi_confiance_fr": "La note de motivation du Real Betis Balompié repose sur trop peu de données pour être calculée pleinement, et le modèle statistique indique une confiance faible avec des probabilités très proches.",
+  "rapport_de_force_fr": "Le Real Betis Balompié bénéficie d'une meilleure note de forme (77 contre 69) et d'une motivation légèrement supérieure selon les composantes comparables. Les estimations statistiques donnent un léger avantage à Como 1907 à l'extérieur, mais l'écart reste très serré.",
+  "scenario_fr": "Le modèle statistique prévoit un match ouvert avec une probabilité élevée de buts des deux côtés, les scores les plus probables étant un match nul ou une courte victoire de chaque équipe."
  },
  "opponent": "Real Betis Balompié",
  "opponent_fd_id": 90,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T01:52:42Z"
+ "updated_at": "2026-12-06T11:56:53Z"
 }

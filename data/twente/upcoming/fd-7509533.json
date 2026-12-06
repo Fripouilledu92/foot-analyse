@@ -25,7 +25,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 54,
-    "team": 70
+    "team": 71
    },
    "motivation": {
     "confidence": "faible",
@@ -57,7 +57,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 17.7,
-   "away_win": 32.5,
+   "away_win": 32.6,
    "base": {
     "away_win": 30.8,
     "draw": 23.0,
@@ -67,9 +67,9 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 13,
-    "goal_shift_pct": 2.7,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +16 devient +13 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 14,
+    "goal_shift_pct": 2.9,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +17 devient +14 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 0
    },
    "draw": 23.2,
@@ -78,7 +78,7 @@
     "home": 1.73
    },
    "home_clean_sheet": 23.3,
-   "home_win": 44.3,
+   "home_win": 44.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -144,7 +144,7 @@
      0.7
     ],
     [
-     1.6,
+     1.5,
      2.3,
      1.6,
      0.8,
@@ -160,10 +160,10 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 32.5,
-     "detail": "forme : avantage FC Twente '65 (13 pts) ; motivation et enjeu : égalité",
+     "away_win": 32.6,
+     "detail": "forme : avantage FC Twente '65 (14 pts) ; motivation et enjeu : égalité",
      "draw": 23.2,
-     "home_win": 44.3,
+     "home_win": 44.2,
      "label": "Forme et motivation"
     }
    ],
@@ -264,15 +264,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.67 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.77",
-       "value": 47,
+       "raw": "1.67 but par match sur les 5 derniers, 1.67 sur la saison, moyenne des compétitions 1.75",
+       "value": 48,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.77",
+       "raw": "1.0 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.75",
        "value": 86,
        "weight": 8
       },
@@ -822,16 +822,16 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.8 but par match sur les 5 derniers, 2.41 sur la saison, moyenne des compétitions 1.77",
-       "value": 63,
+       "raw": "1.8 but par match sur les 5 derniers, 2.41 sur la saison, moyenne des compétitions 1.75",
+       "value": 64,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.77",
-       "value": 82,
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.75",
+       "value": 81,
        "weight": 8
       },
       {
@@ -854,7 +854,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.4",
+       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -894,15 +894,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 72
+     "value": 73
     },
     "motivation": {
      "components": [
@@ -1206,5 +1206,5 @@
  "opponent": "AGF",
  "opponent_fd_id": 701170,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T01:52:42Z"
+ "updated_at": "2026-12-06T11:56:53Z"
 }
