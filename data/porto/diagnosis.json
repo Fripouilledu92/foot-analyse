@@ -705,6 +705,15 @@
   "form_away_last5": {
    "detail": [
     {
+     "competition": "PPL",
+     "date": "2026-10-10T17:00:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "CS Marítimo",
+     "result": "V"
+    },
+    {
      "competition": "CL",
      "date": "2026-10-14T19:00:00Z",
      "goals_against": 3,
@@ -739,22 +748,13 @@
      "home": false,
      "opponent": "Feyenoord Rotterdam",
      "result": "V"
-    },
-    {
-     "competition": "PPL",
-     "date": "2026-12-05T18:00:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "CD Santa Clara",
-     "result": "N"
     }
    ],
-   "goals_against": 6,
+   "goals_against": 5,
    "goals_for": 8,
    "matches": 5,
-   "points": 10,
-   "sequence": "DVVVN"
+   "points": 12,
+   "sequence": "VDVVV"
   },
   "form_home_last5": {
    "detail": [
@@ -813,6 +813,15 @@
   "form_last5": {
    "detail": [
     {
+     "competition": "PPL",
+     "date": "2026-10-31T20:30:00Z",
+     "goals_against": 0,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "GD Estoril Praia",
+     "result": "V"
+    },
+    {
      "competition": "CL",
      "date": "2026-11-04T20:00:00Z",
      "goals_against": 1,
@@ -847,22 +856,13 @@
      "home": true,
      "opponent": "Sporting Clube de Portugal",
      "result": "V"
-    },
-    {
-     "competition": "PPL",
-     "date": "2026-12-05T18:00:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "CD Santa Clara",
-     "result": "N"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 11,
+   "goals_against": 2,
+   "goals_for": 13,
    "matches": 5,
-   "points": 13,
-   "sequence": "VVVVN"
+   "points": 15,
+   "sequence": "VVVVV"
   },
   "form_score": {
    "components": [
@@ -870,40 +870,40 @@
      "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
      "key": "recent",
      "label": "Résultats · 5 derniers matchs",
-     "raw": "13 pts sur 15 possibles",
-     "value": 87,
+     "raw": "15 pts sur 15 possibles",
+     "value": 100,
      "weight": 18
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.39 pt par match sur 18 matchs",
-     "value": 80,
+     "raw": "2.47 pt par match sur 17 matchs",
+     "value": 82,
      "weight": 10
     },
     {
      "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Résultats · dynamique",
-     "raw": "2.6 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-     "value": 92,
+     "raw": "3.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
+     "value": 100,
      "weight": 8
     },
     {
      "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.2 but par match sur les 5 derniers, 2.11 sur la saison, moyenne des compétitions 1.58",
-     "value": 74,
+     "raw": "2.6 but par match sur les 5 derniers, 2.12 sur la saison, moyenne des compétitions 1.58",
+     "value": 83,
      "weight": 8
     },
     {
      "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.78 sur la saison, moyenne 1.58",
-     "value": 92,
+     "raw": "0.4 but encaissé par match sur les 5 derniers, 0.71 sur la saison, moyenne 1.58",
+     "value": 100,
      "weight": 8
     },
     {
@@ -942,8 +942,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.67 but d'écart par match en seconde période",
-     "value": 70,
+     "raw": "0.71 but d'écart par match en seconde période",
+     "value": 71,
      "weight": 6
     },
     {
@@ -966,15 +966,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 84
+   "value": 91
   },
   "internal_issues": [
    {
@@ -1063,8 +1063,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "6 victoire(s) de suite",
+     "value": 100,
      "weight": 12
     },
     {
@@ -1090,7 +1090,7 @@
    "kickoff": "2026-12-09T20:00:00Z",
    "kind": "estimation",
    "opponent": "Liverpool FC",
-   "value": 80
+   "value": 87
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1217,7 +1217,7 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 62.1
+      "probability": 80.9
      },
      {
       "key": "top4",
@@ -1238,10 +1238,10 @@
    }
   },
   "season_record": {
-   "goals_against": 14,
-   "goals_for": 38,
-   "played": 18,
-   "sequence": "VVVVVDVVVDDVVVVVVN"
+   "goals_against": 12,
+   "goals_for": 36,
+   "played": 17,
+   "sequence": "VVVVVDVVVDDVVVVVV"
   },
   "staff": {
    "coach": "Francesco Farioli",
@@ -1297,26 +1297,26 @@
    }
   },
   "style": {
-   "close_pct": 58,
-   "goals_per_match": 3.17,
-   "label": "Équilibré",
+   "close_pct": 50,
+   "goals_per_match": 3.0,
+   "label": "Contrôle",
    "matches": 12,
-   "text": "ni fermé ni débridé"
+   "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
   },
   "team": "FC Porto",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 44.4,
-    "draw": 1,
+    "clean_sheet_pct": 50.0,
+    "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.89,
-    "goals_for_per_game": 2.11,
+    "goals_against_per_game": 0.75,
+    "goals_for_per_game": 2.12,
     "lost": 1,
-    "played": 9,
-    "points_per_game": 2.44,
-    "scored_2_plus_pct": 77.8,
-    "unbeaten_pct": 88.9,
-    "win_pct": 77.8,
+    "played": 8,
+    "points_per_game": 2.62,
+    "scored_2_plus_pct": 75.0,
+    "unbeaten_pct": 87.5,
+    "win_pct": 87.5,
     "won": 7
    },
    "by_competition": {
@@ -1335,17 +1335,17 @@
      "won": 2
     },
     "PPL": {
-     "clean_sheet_pct": 53.8,
-     "draw": 1,
+     "clean_sheet_pct": 58.3,
+     "draw": 0,
      "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 0.54,
-     "goals_for_per_game": 2.38,
+     "goals_against_per_game": 0.42,
+     "goals_for_per_game": 2.42,
      "lost": 0,
-     "played": 13,
-     "points_per_game": 2.85,
-     "scored_2_plus_pct": 92.3,
+     "played": 12,
+     "points_per_game": 3.0,
+     "scored_2_plus_pct": 91.7,
      "unbeaten_pct": 100.0,
-     "win_pct": 92.3,
+     "win_pct": 100.0,
      "won": 12
     }
    },
@@ -1365,52 +1365,52 @@
    },
    "last10": {
     "clean_sheet_pct": 40.0,
-    "draw": 1,
+    "draw": 0,
     "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 0.9,
-    "goals_for_per_game": 2.0,
+    "goals_against_per_game": 0.8,
+    "goals_for_per_game": 2.1,
     "lost": 2,
     "played": 10,
-    "points_per_game": 2.2,
+    "points_per_game": 2.4,
     "scored_2_plus_pct": 70.0,
     "unbeaten_pct": 80.0,
-    "win_pct": 70.0,
-    "won": 7
+    "win_pct": 80.0,
+    "won": 8
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
-    "draw": 1,
+    "clean_sheet_pct": 60.0,
+    "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.8,
-    "goals_for_per_game": 2.2,
+    "goals_against_per_game": 0.4,
+    "goals_for_per_game": 2.6,
     "lost": 0,
     "played": 5,
-    "points_per_game": 2.6,
+    "points_per_game": 3.0,
     "scored_2_plus_pct": 80.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 80.0,
-    "won": 4
+    "win_pct": 100.0,
+    "won": 5
    },
    "overall": {
-    "clean_sheet_pct": 44.4,
-    "draw": 1,
-    "failed_to_score_pct": 11.1,
-    "goals_against_per_game": 0.78,
-    "goals_for_per_game": 2.11,
+    "clean_sheet_pct": 47.1,
+    "draw": 0,
+    "failed_to_score_pct": 11.8,
+    "goals_against_per_game": 0.71,
+    "goals_for_per_game": 2.12,
     "lost": 3,
-    "played": 18,
-    "points_per_game": 2.39,
-    "scored_2_plus_pct": 77.8,
-    "unbeaten_pct": 83.3,
-    "win_pct": 77.8,
+    "played": 17,
+    "points_per_game": 2.47,
+    "scored_2_plus_pct": 76.5,
+    "unbeaten_pct": 82.4,
+    "win_pct": 82.4,
     "won": 14
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 7,
-    "current_winless": 1,
-    "current_wins": 0,
-    "longest_unbeaten": 7,
+    "current_unbeaten": 6,
+    "current_winless": 0,
+    "current_wins": 6,
+    "longest_unbeaten": 6,
     "longest_wins": 6
    },
    "vs_bottom_half": {
@@ -1428,17 +1428,17 @@
     "won": 6
    },
    "vs_top_half": {
-    "clean_sheet_pct": 71.4,
-    "draw": 1,
+    "clean_sheet_pct": 83.3,
+    "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.43,
-    "goals_for_per_game": 2.14,
+    "goals_against_per_game": 0.17,
+    "goals_for_per_game": 2.17,
     "lost": 0,
-    "played": 7,
-    "points_per_game": 2.71,
-    "scored_2_plus_pct": 85.7,
+    "played": 6,
+    "points_per_game": 3.0,
+    "scored_2_plus_pct": 83.3,
     "unbeaten_pct": 100.0,
-    "win_pct": 85.7,
+    "win_pct": 100.0,
     "won": 6
    }
   }
@@ -1458,5 +1458,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Porto",
- "updated_at": "2026-12-06T18:36:50Z"
+ "updated_at": "2026-12-06T19:49:53Z"
 }
