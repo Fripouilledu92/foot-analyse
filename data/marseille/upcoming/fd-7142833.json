@@ -97,7 +97,7 @@
    },
    "previous": null,
    "seen_at": "2026-12-06T14:21:29Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Celta Vigo",
@@ -109,14 +109,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.1,
+   "away_clean_sheet": 23.0,
    "away_win": 27.3,
    "base": {
-    "away_win": 30.8,
-    "draw": 28.4,
+    "away_win": 30.9,
+    "draw": 28.3,
     "home_win": 40.8
    },
-   "both_score": 49.6,
+   "both_score": 49.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -130,7 +130,7 @@
     "away": 1.04,
     "home": 1.47
    },
-   "home_clean_sheet": 35.5,
+   "home_clean_sheet": 35.4,
    "home_win": 44.9,
    "kind": "estimation",
    "levels": {
@@ -179,7 +179,7 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.7,
+   "over_2_5": 45.8,
    "score_grid": [
     [
      8.2,
@@ -212,7 +212,7 @@
     [
      1.6,
      1.6,
-     0.8,
+     0.9,
      0.3,
      0.1
     ]
@@ -222,7 +222,7 @@
      "away_win": 30.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 26.9,
-     "home_win": 42.3,
+     "home_win": 42.4,
      "label": "Résultats et occasions de la saison"
     },
     {
@@ -701,25 +701,13 @@
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "om-nice-derby-podium",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "L'Olympique de Marseille et l'OGC Nice s'affrontent au Vélodrome avec le podium en ligne de mire.",
-     "ton": "positif"
-    },
-    {
      "categorie": "discipline",
      "cle": "violences-supporters-velodrome-levski",
      "confirme": true,
      "date": "2026-12-05",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 18,
+     "nb_sources": 20,
      "personnes": [],
      "resume": "Images des affrontements entre supporters au Vélodrome lors d'OM-Levski Sofia.",
      "ton": "negatif"
@@ -746,9 +734,10 @@
      "date": "2026-12-04",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 10,
+     "nb_sources": 14,
      "personnes": [
       "Amine Gouiri",
+      "Bruno Genesio",
       "Chris Waddle",
       "De Zerbi",
       "Eric Di Meco",
@@ -790,6 +779,21 @@
      "ton": "positif"
     },
     {
+     "categorie": "blessure",
+     "cle": "retour-kondogbia-nice",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Geoffrey Kondogbia",
+      "Jonathan Clauss"
+     ],
+     "resume": "Geoffrey Kondogbia est sur le retour tandis qu'il y a de l'inquiétude pour un défenseur.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "sanctions-uefa-huis-clos-levski",
      "confirme": false,
@@ -804,16 +808,62 @@
      "ton": "negatif"
     },
     {
-     "categorie": "discipline",
-     "cle": "sanctions-uefa-violences-levski",
-     "confirme": true,
-     "date": "2026-12-03",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [],
-     "resume": "Quelles sanctions l'OM risque-t-il après les violences contre le Levski Sofia en Ligue Europa ?",
+     "categorie": "declaration",
+     "cle": "declaration-genesio-niveau-ligue-1",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio pousse un énorme coup de gueule sur le niveau de la Ligue 1.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "recherche-recrue-mercato-estival",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 9,
+     "personnes": [
+      "Bruno Genesio",
+      "William Clem",
+      "Yassir Zabiri"
+     ],
+     "resume": "Bruno Genesio fait une grosse annonce concernant le mercato de l'OM.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "tirage-coupe-de-france-castanet",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio lance un avertissement à ses troupes avant un match de Coupe de France.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "decision-forte-igor-paixao",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Igor Paixão"
+     ],
+     "resume": "Igor Paixao se confie sur un possible départ de l'OM cet hiver en indiquant que c'est le club qui décidera.",
+     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -842,20 +892,6 @@
      "personnes": [],
      "resume": "L'OM investit dans les infrastructures et signe de nouveaux contrats, une bonne nouvelle pour le fair-play financier de l'UEFA.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "decision-forte-igor-paixao",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Igor Paixão"
-     ],
-     "resume": "Mercato OM : Marseille prend une décision forte pour Igor Paixão.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -908,18 +944,6 @@
      "personnes": [],
      "resume": "Le parquet bulgare ouvre une enquête pour tentatives d'homicide volontaire suite aux incidents lors du match Marseille-Levski Sofia.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "autre",
-     "cle": "tirage-coupe-de-france-castanet",
-     "confirme": false,
-     "date": "2026-11-30",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "En Coupe de France, l'OM affrontera Castanet.",
-     "ton": "neutre"
     },
     {
      "categorie": "discipline",
@@ -1181,8 +1205,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 75,
+       "raw": "7 déclaration(s) : 5 positive(s), 2 négative(s)",
+       "value": 71,
        "weight": 25
       },
       {
@@ -1213,7 +1237,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 85
+     "value": 83
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1448,13 +1472,13 @@
  "key": "fd-7142833",
  "kickoff": "2026-12-10T17:45:00Z",
  "narrative": {
-  "adversaire_fr": "Le Celta Vigo traverse une période délicate avec plusieurs défaites consécutives en coupe d'Europe. L'équipe peine à trouver de la régularité offensive à l'extérieur.",
+  "adversaire_fr": "Le Celta Vigo traverse une période délicate en Ligue Europa avec quatre défaites lors de ses cinq derniers matchs dans la compétition. L'équipe espagnole affiche une défense friable et reste sur deux revers consécutifs sur la scène européenne.",
   "available": true,
-  "conclusion_fr": "Bruno Genesio a dévoilé un groupe de 21 joueurs pour affronter Nice, marqué par un grand retour et des absents, une information non confirmée pour ce match de coupe. Avec un niveau de confiance faible en raison des données partielles, l'Olympique de Marseille part avec un avantage estimé par le modèle.",
+  "conclusion_fr": "Concernant les dernières actualités, Bruno Genesio a dévoilé un groupe de 21 joueurs marqué par un grand retour et des absents, bien que cette information ne soit pas confirmée. Avec un niveau de confiance faible en raison des données parcellaires sur l'adversaire, l'Olympique de Marseille part tout de même favori selon les estimations du modèle de buts.",
   "confiance": "faible",
-  "enjeux_fr": "L'Olympique de Marseille et le Celta Vigo s'affrontent en Ligue Europa avec un enjeu crucial pour les places de barragistes. Une victoire est primordiale pour espérer se qualifier dans cette phase de ligue.",
-  "facts_hash": "ae3a4479003d",
-  "generated_at": "2026-12-06T13:36:15Z",
+  "enjeux_fr": "L'Olympique de Marseille et le Celta Vigo luttent pour sécuriser leur place en barrages de Ligue Europa, chaque équipe cherchant à conforter ses chances dans cette phase de ligue. Une victoire est capitale pour l'OM (24e) afin de distancer un concurrent direct, tandis que le Celta Vigo (32e) doit impérativement s'imposer pour combler son retard au classement.",
+  "facts_hash": "16b4b19aafbc",
+  "generated_at": "2026-12-06T14:37:33Z",
   "joueurs_cles": [
    "Amine Gouiri",
    "Igor Paixão",
@@ -1465,12 +1489,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Certaines données et profils statistiques sont incomplets ou absents, notamment pour l'adversaire, ce qui réduit la visibilité globale sur la rencontre.",
-  "rapport_de_force_fr": "L'Olympique de Marseille bénéficie d'une meilleure note de forme et d'une dynamique supérieure à celle de son adversaire. Le modèle statistique donne l'Olympique de Marseille favori pour cette rencontre.",
-  "scenario_fr": "L'Olympique de Marseille devrait confisquer le ballon et imposer son rythme face à un bloc adverse regroupé. Le Celta Vigo cherchera à procéder par des contres rapides pour surprendre la défense marseillaise."
+  "pourquoi_confiance_fr": "La confiance est faible car le profil de forme et de motivation du Celta Vigo repose sur trop peu de données, et les alertes de dernière minute ne sont pas confirmées.",
+  "rapport_de_force_fr": "L'Olympique de Marseille dispose d'un avantage notable sur la forme récente avec une note de 67 contre 31 pour le Celta Vigo. La motivation est également en faveur des Marseillais (94 contre 83), bien que les estimations statistiques du modèle donnent des chances de succès partagées entre les deux formations.",
+  "scenario_fr": "Le modèle statistique anticipe une rencontre équilibrée avec des scores probables serrés comme 1-1 ou 1-0 en faveur de l'OM. Les Marseillais tenteront de faire valoir leur dynamique positive face à un adversaire en difficulté à l'extérieur."
  },
  "opponent": "Celta Vigo",
  "opponent_fd_id": 558,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T14:21:31Z"
+ "updated_at": "2026-12-06T14:37:33Z"
 }

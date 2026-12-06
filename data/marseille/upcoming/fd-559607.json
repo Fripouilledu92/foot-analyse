@@ -386,35 +386,43 @@
      "Fraîcheur"
     ],
     "opponent": 74,
-    "team": 70
+    "team": 68
    }
   },
   "head_to_head": [],
   "lineup": null,
   "market": {
-   "bookmaker": "Winamax",
+   "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 9.9,
-    "draw": -2.7,
-    "home": -7.1
+    "away": 10.9,
+    "draw": -1.8,
+    "home": -9.1
    },
    "implied": {
-    "away": 28.4,
-    "draw": 25.6,
-    "home": 45.9
+    "away": 27.6,
+    "draw": 24.7,
+    "home": 47.7
    },
-   "margin_pct": 9.9,
+   "margin_pct": 7.0,
    "model": {
-    "away": 38.3,
+    "away": 38.5,
     "draw": 22.9,
-    "home": 38.8
+    "home": 38.6
    },
    "odds": {
-    "away": 3.2,
-    "draw": 3.55,
-    "home": 1.98
+    "away": 3.39,
+    "draw": 3.78,
+    "home": 1.96
    },
    "open": {
+    "at": "2026-12-06T14:37:32Z",
+    "odds": {
+     "away": 3.39,
+     "draw": 3.78,
+     "home": 1.96
+    }
+   },
+   "previous": {
     "at": "2026-12-06T14:21:29Z",
     "odds": {
      "away": 3.2,
@@ -422,15 +430,7 @@
      "home": 1.98
     }
    },
-   "previous": {
-    "at": "2026-12-06T14:08:47Z",
-    "odds": {
-     "away": 3.39,
-     "draw": 3.78,
-     "home": 1.96
-    }
-   },
-   "seen_at": "2026-12-06T14:21:29Z",
+   "seen_at": "2026-12-06T14:37:32Z",
    "stale": null
   },
   "match": {
@@ -453,8 +453,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 16.8,
-   "away_win": 38.3,
+   "away_clean_sheet": 16.9,
+   "away_win": 38.5,
    "base": {
     "away_win": 36.4,
     "draw": 22.6,
@@ -465,17 +465,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -14,
-    "goal_shift_pct": -3.3,
+    "goal_shift_pct": -3.6,
     "level_note": null,
-    "motivation_gap": -4
+    "motivation_gap": -6
    },
    "draw": 22.9,
    "expected_goals": {
-    "away": 1.77,
+    "away": 1.78,
     "home": 1.78
    },
-   "home_clean_sheet": 17.0,
-   "home_win": 38.8,
+   "home_clean_sheet": 16.9,
+   "home_win": 38.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -487,7 +487,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 2,
@@ -516,7 +516,7 @@
      2.9,
      5.1,
      4.5,
-     2.6,
+     2.7,
      1.2
     ],
     [
@@ -528,7 +528,7 @@
     ],
     [
      4.5,
-     8.1,
+     8.0,
      7.1,
      4.2,
      1.9
@@ -564,17 +564,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 38.7,
-     "detail": "forme : avantage OGC Nice (14 pts) ; motivation et enjeu : avantage OGC Nice (4 pts)",
+     "away_win": 38.9,
+     "detail": "forme : avantage OGC Nice (14 pts) ; motivation et enjeu : avantage OGC Nice (6 pts)",
      "draw": 22.1,
-     "home_win": 39.2,
+     "home_win": 39.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 38.3,
+     "away_win": 38.5,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 22.9,
-     "home_win": 38.8,
+     "home_win": 38.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -587,9 +587,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 38.7,
+     "away_win": 38.9,
      "draw": 22.1,
-     "home_win": 39.2
+     "home_win": 39.0
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -858,7 +858,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
-       "value": 89,
+       "value": 88,
        "weight": 5
       },
       {
@@ -1253,25 +1253,13 @@
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "om-nice-derby-podium",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "L'Olympique de Marseille et l'OGC Nice s'affrontent au Vélodrome avec le podium en ligne de mire.",
-     "ton": "positif"
-    },
-    {
      "categorie": "discipline",
      "cle": "violences-supporters-velodrome-levski",
      "confirme": true,
      "date": "2026-12-05",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 18,
+     "nb_sources": 20,
      "personnes": [],
      "resume": "Images des affrontements entre supporters au Vélodrome lors d'OM-Levski Sofia.",
      "ton": "negatif"
@@ -1298,9 +1286,10 @@
      "date": "2026-12-04",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 10,
+     "nb_sources": 14,
      "personnes": [
       "Amine Gouiri",
+      "Bruno Genesio",
       "Chris Waddle",
       "De Zerbi",
       "Eric Di Meco",
@@ -1342,6 +1331,21 @@
      "ton": "positif"
     },
     {
+     "categorie": "blessure",
+     "cle": "retour-kondogbia-nice",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Geoffrey Kondogbia",
+      "Jonathan Clauss"
+     ],
+     "resume": "Geoffrey Kondogbia est sur le retour tandis qu'il y a de l'inquiétude pour un défenseur.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "sanctions-uefa-huis-clos-levski",
      "confirme": false,
@@ -1356,16 +1360,62 @@
      "ton": "negatif"
     },
     {
-     "categorie": "discipline",
-     "cle": "sanctions-uefa-violences-levski",
-     "confirme": true,
-     "date": "2026-12-03",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [],
-     "resume": "Quelles sanctions l'OM risque-t-il après les violences contre le Levski Sofia en Ligue Europa ?",
+     "categorie": "declaration",
+     "cle": "declaration-genesio-niveau-ligue-1",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio pousse un énorme coup de gueule sur le niveau de la Ligue 1.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "recherche-recrue-mercato-estival",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 9,
+     "personnes": [
+      "Bruno Genesio",
+      "William Clem",
+      "Yassir Zabiri"
+     ],
+     "resume": "Bruno Genesio fait une grosse annonce concernant le mercato de l'OM.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "tirage-coupe-de-france-castanet",
+     "confirme": false,
+     "date": "2026-12-04",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio lance un avertissement à ses troupes avant un match de Coupe de France.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "decision-forte-igor-paixao",
+     "confirme": false,
+     "date": "2026-12-03",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Igor Paixão"
+     ],
+     "resume": "Igor Paixao se confie sur un possible départ de l'OM cet hiver en indiquant que c'est le club qui décidera.",
+     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1394,20 +1444,6 @@
      "personnes": [],
      "resume": "L'OM investit dans les infrastructures et signe de nouveaux contrats, une bonne nouvelle pour le fair-play financier de l'UEFA.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "decision-forte-igor-paixao",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Igor Paixão"
-     ],
-     "resume": "Mercato OM : Marseille prend une décision forte pour Igor Paixão.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -1460,18 +1496,6 @@
      "personnes": [],
      "resume": "Le parquet bulgare ouvre une enquête pour tentatives d'homicide volontaire suite aux incidents lors du match Marseille-Levski Sofia.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "autre",
-     "cle": "tirage-coupe-de-france-castanet",
-     "confirme": false,
-     "date": "2026-11-30",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "En Coupe de France, l'OM affrontera Castanet.",
-     "ton": "neutre"
     },
     {
      "categorie": "discipline",
@@ -1733,8 +1757,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 75,
+       "raw": "7 déclaration(s) : 5 positive(s), 2 négative(s)",
+       "value": 71,
        "weight": 25
       },
       {
@@ -1765,7 +1789,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 68
+     "value": 67
     },
     "rest_days": 7.2,
     "win_stats": {
@@ -2001,13 +2025,13 @@
  "key": "fd-559607",
  "kickoff": "2026-12-06T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "L'OGC Nice présente une note de forme de 78 supérieure à celle de l'Olympique de Marseille fixée à 64. L'adversaire s'appuie sur une attaque performante sur ses cinq derniers matchs avec une moyenne de 3,0 buts par rencontre.",
+  "adversaire_fr": "L'OGC Nice se déplace avec de solides arguments offensifs illustrés lors de ses derniers matchs en Ligue 1. L'équipe enregistre plusieurs absences notables comme Laurent Abergel, Antoine Mendy, Moise Bombito et Salis Abdul Samed, en plus de l'incertitude concernant Mohamed Abdelmonem.",
   "available": true,
-  "conclusion_fr": "Le forfait de Geoffrey Kondogbia a été confirmé du côté de l'Olympique de Marseille. Compte tenu de la proximité des statistiques et des estimations du modèle, l'incertitude reste forte pour cette rencontre.",
+  "conclusion_fr": "Compte tenu de l'équilibre des forces en présence et des estimations statistiques très proches, l'incertitude demeure totale pour ce derby. Le niveau de confiance est faible en raison de la volatilité des dynamiques et des absences des deux côtés.",
   "confiance": "faible",
-  "enjeux_fr": "L'Olympique de Marseille et l'OGC Nice s'affrontent au Vélodrome avec le podium et une place dans le top 4 en ligne de mire. L'enjeu est important pour les deux équipes qui visent une qualification en Ligue des champions.",
-  "facts_hash": "dfcd398a8a03",
-  "generated_at": "2026-12-06T14:21:31Z",
+  "enjeux_fr": "L'Olympique de Marseille et l'OGC Nice luttent pour se rapprocher du podium et de la Ligue des champions en Ligue 1. Une victoire permettrait à l'une ou l'autre équipe de conforter ses ambitions dans le haut du classement. L'enjeu est donc direct entre deux candidats aux places européennes.",
+  "facts_hash": "7d92f9cbd221",
+  "generated_at": "2026-12-06T14:37:33Z",
   "joueurs_cles": [
    "Amine Gouiri",
    "Igor Paixão",
@@ -2021,12 +2045,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les notes de forme et de motivation reposent sur des estimations et les probabilités de victoire sont très serrées entre les deux équipes.",
-  "rapport_de_force_fr": "Le modèle statistique donne l'Olympique de Marseille légèrement favori à domicile avec 38,8 % de chances de victoire, contre 38,3 % pour l'OGC Nice et 22,9 % de match nul. Les deux équipes affichent des dynamiques récentes similaires sur leurs cinq derniers matchs avec 12 points pris.",
-  "scenario_fr": "Le match s'annonce équilibré entre deux formations aux styles similaires. Le modèle prévoit une rencontre ouverte avec des buts des deux côtés, les scores probables incluant des parités ou de petits écarts en faveur de l'une ou l'autre équipe."
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les probabilités du modèle montrent un écart infime entre les deux équipes et que plusieurs incertitudes pèsent sur les effectifs.",
+  "rapport_de_force_fr": "Le modèle statistique estime des chances très proches entre les deux formations pour cette rencontre de Ligue 1. L'OGC Nice affiche une dynamique récente et des notes de forme et de motivation légèrement supérieures à celles de l'Olympique de Marseille. Cependant, l'avantage du terrain pèse en faveur des Marseillais dans ce duel équilibré.",
+  "scenario_fr": "Un match ouvert et équilibré est attendu entre deux équipes aux profils similaires et portées sur l'offensive. Les deux formations devraient se procurer des occasions, avec un score potentiel de type 1-1 ou 2-2 selon les estimations du modèle de buts. La solidité défensive et la gestion des temps forts dicteront l'issue de la partie."
  },
  "opponent": "OGC Nice",
  "opponent_fd_id": 522,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T14:21:31Z"
+ "updated_at": "2026-12-06T14:37:33Z"
 }

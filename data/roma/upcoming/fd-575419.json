@@ -70,9 +70,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -7.2,
-    "draw": -7.7,
-    "home": 15.0
+    "away": -7.3,
+    "draw": -7.8,
+    "home": 15.2
    },
    "implied": {
     "away": 17.5,
@@ -81,9 +81,9 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 10.3,
-    "draw": 11.7,
-    "home": 78.0
+    "away": 10.2,
+    "draw": 11.6,
+    "home": 78.2
    },
    "odds": {
     "away": 5.1,
@@ -107,7 +107,7 @@
     }
    },
    "seen_at": "2026-12-06T14:21:29Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Sporting Clube de Portugal",
@@ -119,14 +119,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 4.2,
-   "away_win": 10.3,
+   "away_clean_sheet": 4.1,
+   "away_win": 10.2,
    "base": {
-    "away_win": 11.8,
-    "draw": 12.8,
-    "home_win": 75.4
+    "away_win": 11.7,
+    "draw": 12.7,
+    "home_win": 75.6
    },
-   "both_score": 67.7,
+   "both_score": 67.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -135,13 +135,13 @@
     "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.68) : l'écart de forme brut de +6 devient +21 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -2
    },
-   "draw": 11.7,
+   "draw": 11.6,
    "expected_goals": {
     "away": 1.23,
-    "home": 3.18
+    "home": 3.2
    },
-   "home_clean_sheet": 29.4,
-   "home_win": 78.0,
+   "home_clean_sheet": 29.2,
+   "home_win": 78.2,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -161,17 +161,17 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.6
+     "probability": 7.5
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 6.6
+     "probability": 6.5
     },
     {
      "away": 1,
@@ -181,7 +181,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 6.2
+     "probability": 6.1
     }
    ],
    "matches_used": {
@@ -189,7 +189,7 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 81.4,
+   "over_2_5": 81.7,
    "score_grid": [
     [
      1.2,
@@ -199,54 +199,54 @@
      0.1
     ],
     [
-     3.9,
-     4.8,
+     3.8,
+     4.7,
      2.9,
      1.2,
      0.4
     ],
     [
-     6.2,
-     7.6,
-     4.7,
+     6.1,
+     7.5,
+     4.6,
      1.9,
      0.6
     ],
     [
-     6.6,
-     8.1,
-     4.9,
+     6.5,
+     8.0,
+     5.0,
      2.0,
      0.6
     ],
     [
      5.2,
      6.4,
-     3.9,
+     4.0,
      1.6,
      0.5
     ]
    ],
    "steps": [
     {
-     "away_win": 12.8,
+     "away_win": 12.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 14.3,
-     "home_win": 72.9,
+     "draw": 14.2,
+     "home_win": 73.1,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.2,
+     "away_win": 11.1,
      "detail": "forme : avantage AS Roma (21 pts) ; motivation et enjeu : avantage Sporting Clube de Portugal (2 pts)",
-     "draw": 13.3,
-     "home_win": 75.5,
+     "draw": 13.2,
+     "home_win": 75.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.3,
+     "away_win": 10.2,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 11.7,
-     "home_win": 78.0,
+     "draw": 11.6,
+     "home_win": 78.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -259,9 +259,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 11.2,
-     "draw": 13.3,
-     "home_win": 75.5
+     "away_win": 11.1,
+     "draw": 13.2,
+     "home_win": 75.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -395,7 +395,7 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.0 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.68",
+       "raw": "2.0 but par match sur les 5 derniers, 2.0 sur la saison, moyenne des compétitions 1.67",
        "value": 63,
        "weight": 8
       },
@@ -403,7 +403,7 @@
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.68",
+       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.2 sur la saison, moyenne 1.67",
        "value": 74,
        "weight": 8
       },
@@ -707,13 +707,13 @@
   "team": {
    "events": [
     {
-     "categorie": "contrat_transfert",
+     "categorie": "blessure",
      "cle": "blessure-wesley-musculaire",
      "confirme": true,
      "date": "2026-12-06",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
+     "impact": "fort",
+     "nb_sources": 18,
      "personnes": [
       "Gasp",
       "Gasperini",
@@ -722,7 +722,7 @@
       "Rensch",
       "Wesley"
      ],
-     "resume": "Le recrutement d'un latéral gauche est la priorité pour la Roma suite à la blessure de Wesley.",
+     "resume": "La Roma perd Wesley sur une blessure inquiétante après 13 minutes de jeu face à Bologne.",
      "ton": "negatif"
     },
     {
@@ -766,7 +766,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Kone"
+      "Manu Koné"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -778,8 +778,9 @@
      "date": "2026-12-05",
      "fiabilite": "élevée (source officielle)",
      "impact": "fort",
-     "nb_sources": 28,
+     "nb_sources": 55,
      "personnes": [
+      "Balerdi",
       "Donyell Malen",
       "Dybala",
       "Gian Piero Gasperini",
@@ -1302,15 +1303,15 @@
        "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.8 but par match sur les 5 derniers, 2.74 sur la saison, moyenne des compétitions 1.68",
-       "value": 93,
+       "raw": "2.8 but par match sur les 5 derniers, 2.74 sur la saison, moyenne des compétitions 1.67",
+       "value": 94,
        "weight": 8
       },
       {
        "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.16 sur la saison, moyenne 1.68",
+       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.16 sur la saison, moyenne 1.67",
        "value": 85,
        "weight": 8
       },
@@ -1715,28 +1716,28 @@
  "key": "fd-575419",
  "kickoff": "2026-12-08T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le Sporting Clube de Portugal se déplace avec un style de jeu équilibré et reste sur des performances solides en Ligue des Champions. Son entraîneur Paulo Fonseca a qualifié ce match de plus difficile depuis son arrivée.",
+  "adversaire_fr": "Le Sporting Clube de Portugal s'appuie sur une défense solide à l'extérieur en Ligue des Champions tout en affichant un style de jeu équilibré. L'équipe portugaise reste sur un match nul encourageant en coupe d'Europe et se déplace avec l'ambition de créer la surprise.",
   "available": true,
-  "conclusion_fr": "Avec un niveau de confiance faible en raison des données partielles, l'AS Roma part favorite selon les estimations du modèle statistique. La dynamique à domicile et l'enjeu des barrages pèsent en faveur des Italiens.",
+  "conclusion_fr": "N/A. L'analyse statistique donne l'AS Roma favorite, mais la prudence reste de mise au vu des profils de forme serrés.",
   "confiance": "faible",
-  "enjeux_fr": "L'AS Roma vise une place pour les barrages des 24 premiers et peut sécuriser grandement son objectif en cas de victoire. Le Sporting Clube de Portugal cherche quant à lui une qualification directe dans le top 8.",
-  "facts_hash": "afb4ab5ed931",
-  "generated_at": "2026-12-06T12:22:00Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "L'AS Roma vise à consolider sa position en vue des barrages avec un enjeu très fort sur sa qualification. Le Sporting Clube de Portugal cherche quant à lui à accrocher une place pour la qualification directe dans le top 8.",
+  "facts_hash": "07279dc4c698",
+  "generated_at": "2026-12-06T14:37:33Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
-   "Rodrigo Mora",
    "Luis Suárez",
    "Issa Doumbia"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de forme et de motivation sont notées comme N/A ou basées sur des couvertures partielles, et la couverture de presse de l'adversaire est limitée.",
-  "rapport_de_force_fr": "L'AS Roma présente une meilleure note de forme comparable de 72 contre 66 pour son adversaire. Le modèle statistique estime la probabilité de victoire de l'AS Roma à 78.0 %, celle du match nul à 11.7 % et celle du Sporting Clube de Portugal à 10.3 %.",
-  "scenario_fr": "Le profil des deux équipes laisse présager un match avec des buts, l'AS Roma affichant une forte efficacité offensive à domicile tandis que le Sporting tente de préserver ses chances de qualification directe. Le modèle anticipe des scores probables tels qu'une victoire 3 à 1 ou 2 à 1 pour l'équipe locale."
+  "pourquoi_confiance_fr": "La confiance est moyenne car, bien que les modèles statistiques et les notes de forme favorisent nettement l'AS Roma, certaines données de motivation reposent sur des estimations partielles.",
+  "rapport_de_force_fr": "L'AS Roma présente une note de forme de 72 contre 66 pour le Sporting Clube de Portugal, avec un avantage de forme pour les locaux après correction des championnats. Côté motivation, les deux équipes affichent des niveaux proches avec 80 pour l'AS Roma et 87 pour le Sporting. Les estimations statistiques placent l'AS Roma en position de favori avec une probabilité de victoire évaluée à 78.2 pour cent.",
+  "scenario_fr": "Le match devrait offrir un scénario ouvert avec un style de jeu porté sur le spectacle pour l'AS Roma. Les Italiens chercheront à imposer leur rythme offensif tandis que le Sporting tentera de procéder en contre pour exploiter les moindres espaces."
  },
  "opponent": "Sporting Clube de Portugal",
  "opponent_fd_id": 498,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-06T14:21:31Z"
+ "updated_at": "2026-12-06T14:37:33Z"
 }
