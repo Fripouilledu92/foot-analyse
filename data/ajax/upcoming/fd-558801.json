@@ -158,7 +158,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 45,
+    "opponent": 46,
     "team": 76
    },
    "motivation": {
@@ -182,9 +182,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.5,
+    "away": 8.7,
     "draw": 3.8,
-    "home": -12.3
+    "home": -12.5
    },
    "implied": {
     "away": 11.4,
@@ -193,9 +193,9 @@
    },
    "margin_pct": 17.0,
    "model": {
-    "away": 19.9,
+    "away": 20.1,
     "draw": 18.1,
-    "home": 62.0
+    "home": 61.8
    },
    "odds": {
     "away": 7.5,
@@ -225,7 +225,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 8.9,
-   "away_win": 19.9,
+   "away_win": 20.1,
    "base": {
     "away_win": 23.4,
     "draw": 19.2,
@@ -235,18 +235,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 31,
-    "goal_shift_pct": 6.1,
+    "form_gap": 30,
+    "goal_shift_pct": 5.9,
     "level_note": null,
     "motivation_gap": -2
    },
    "draw": 18.1,
    "expected_goals": {
     "away": 1.36,
-    "home": 2.43
+    "home": 2.42
    },
-   "home_clean_sheet": 25.7,
-   "home_win": 62.0,
+   "home_clean_sheet": 25.6,
+   "home_win": 61.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -281,7 +281,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 72.9,
+   "over_2_5": 72.8,
    "score_grid": [
     [
      2.3,
@@ -313,7 +313,7 @@
     ],
     [
      3.3,
-     4.5,
+     4.4,
      3.0,
      1.4,
      0.5
@@ -328,17 +328,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 20.3,
-     "detail": "forme : avantage AFC Ajax (31 pts) ; motivation et enjeu : avantage SC Cambuur-Leeuwarden (2 pts)",
-     "draw": 18.7,
-     "home_win": 60.9,
+     "away_win": 20.5,
+     "detail": "forme : avantage AFC Ajax (30 pts) ; motivation et enjeu : avantage SC Cambuur-Leeuwarden (2 pts)",
+     "draw": 18.8,
+     "home_win": 60.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.9,
+     "away_win": 20.1,
      "detail": "Équilibré contre Équilibré : favori renforcé",
      "draw": 18.1,
-     "home_win": 62.0,
+     "home_win": 61.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -351,9 +351,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 20.3,
-     "draw": 18.7,
-     "home_win": 60.9
+     "away_win": 20.5,
+     "draw": 18.8,
+     "home_win": 60.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -547,7 +547,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
-       "value": 44,
+       "value": 45,
        "weight": 5
       },
       {
@@ -855,6 +855,18 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "compo-ajax-utrecht",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Composition d'équipe pour le match Ajax contre Utrecht lors de la 15e journée d'Eredivisie du 6 décembre 2026.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "vie_du_groupe",
      "cle": "michel-ecarte-zinchenko-remplacement-wijndal",
      "confirme": false,
@@ -878,12 +890,30 @@
      "date": "2026-12-06",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 9,
      "personnes": [
       "Jordi Cruijff",
       "Tolu Arokodare"
      ],
      "resume": "Tolu Arokodare confirme que l'Ajax a une option d'achat sur son profil.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-marche-titulaire-ajax",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 10,
+     "personnes": [
+      "Aaron Bouwman",
+      "Anton Gaaei",
+      "Maduro",
+      "Neres",
+      "Simon Adingra"
+     ],
+     "resume": "Un joueur titulaire de l'Ajax attire un intérêt généralisé sur le marché.",
      "ton": "neutre"
     },
     {
@@ -930,36 +960,6 @@
      ],
      "resume": "De Jong comprend que les supporters du PSV soient heureux de la situation de l'Ajax.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "compo-ajax-utrecht",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Composition d'équipe pour le match Ajax contre Utrecht lors de la 15e journée d'Eredivisie du 6 décembre 2026.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "interet-marche-titulaire-ajax",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 9,
-     "personnes": [
-      "Aaron Bouwman",
-      "Anton Gaaei",
-      "Maduro",
-      "Neres",
-      "Simon Adingra"
-     ],
-     "resume": "Un joueur titulaire de l'Ajax attire un intérêt généralisé sur le marché.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1307,7 +1307,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
-       "value": 62,
+       "value": 63,
        "weight": 5
       },
       {
@@ -1670,5 +1670,5 @@
  "opponent": "SC Cambuur-Leeuwarden",
  "opponent_fd_id": 1909,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T13:51:26Z"
+ "updated_at": "2026-12-06T14:08:51Z"
 }

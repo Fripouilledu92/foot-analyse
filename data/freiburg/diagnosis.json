@@ -3,18 +3,24 @@
   "absences": [],
   "announcements": [
    {
-    "categorie": "avant_match",
+    "categorie": "resultat_match",
     "cle": "freiburg-hoffenheim-12-journee",
     "confirme": false,
     "date": "2026-12-05",
     "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "faible (aucune source reconnue)",
+    "fiabilite": "moyenne (un seul média reconnu)",
     "impact": "moyen",
-    "nb_sources": 15,
+    "nb_sources": 16,
     "personnes": [],
-    "pourquoi": "Les informations sur les compositions probables et l'horaire encadrent la préparation de la rencontre.",
-    "resume": "SC Freiburg x TSG Hoffenheim : horaire, compositions et où regarder (Bundesliga 05/12).",
+    "pourquoi": "Le score final du match détermine l'évolution directe de l'équipe au classement général.",
+    "resume": "Fribourg et Hoffenheim se quittent sur un score de un partout en Bundesliga.",
     "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU0hBRGtiUEFyVVFxODBMdW9HcVFSamxUNUxzRG1ZYnJpejkxa19WQmR5MngxTGZ1MDd6YnhvLXQ4bXItR09IY0l0NVh0cXNRRmtiN0ptVThOaE5JZDFCOTY5WnM1SE92N0hNTlZYUXoxYVRVb3ZNU1lyTzdEc0Iyc0RVbG40SjY0VXNuaGdoaFoxSmF5MUdRN1JkRHp0SmFzZkhMaTVCRGVPd29OS0JB?oc=5",
+      "media": "L'Équipe",
+      "published_at": "2026-12-04T17:06:13Z",
+      "reliability": "reconnu"
+     },
      {
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU2JRQzNqVnRaaXoyYTVTakMzN0tGOUcwbUZveFNJTFVMOWsyMFZFNVRDMDVRUHVkMmNZWFZ4MG9qaV94NXJtLVlSQjVDUGlwZFhiN3FLS1VreFJuajNtUmptZHVLUXNxalVTcDg2Ykd0MnVBeTJFbUptYkdlcGVTTXp0SWY4ZW1EYUx2OHRWSVNVQkdMRVE?oc=5",
       "media": "El Destape",
@@ -31,12 +37,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2xRcF9BSDNvbDh3M1IyVGlhcVFwSm9FQUE2UHVFb3JsYVBCS2JmUWUxVktId3VPbi1JYjJ3SGp6X1ZBV1FWNHdJVklBUHUxMjJZWldtQ0sxOG1XcEE3dy1VTk9tNXdzdWEza2dVYnY2em9neE9RR0lQdUFmaDdYUFVnQmpjMV9MOVJXc0ZR?oc=5",
       "media": "OneFootball",
       "published_at": "2026-12-03T11:24:06Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNE9vZUJzRmYydGhuZWFsLUlKVnB3NnVXUkl2eklvU3l1M2tOOWlCWEd6RG90NnNnQ1dNT3BxYWowTWlVc1FVcHZyR20yMkdzUElPWUViMmoyY0lReXBFcG1oUXFiNTZpZmFpR1VqaERFOUYyREdlZDlEN0o1WE9tM21nMXpQOFRNTkI4?oc=5",
-      "media": "Yahoo Sports",
-      "published_at": "2026-12-03T13:40:00Z",
       "reliability": "non classé"
      }
     ],
@@ -593,7 +593,7 @@
    "value": 67
   },
   "internal_issues": [],
-  "minor_announcements": 2,
+  "minor_announcements": 4,
   "motivation_next": {
    "competition": "Ligue Conférence",
    "components": [
@@ -617,9 +617,9 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "aucune déclaration relayée par une source reconnue",
-     "value": null,
-     "weight": 25
+     "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
+     "value": 75,
+     "weight": 17
     },
     {
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -647,12 +647,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 76,
+   "coverage_pct": 100,
    "home": true,
    "kickoff": "2026-12-10T17:45:00Z",
    "kind": "estimation",
    "opponent": "Panathinaikos",
-   "value": 84
+   "value": 82
   },
   "players_in_form": [
    {
@@ -1051,5 +1051,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SC Freiburg",
- "updated_at": "2026-12-06T12:52:12Z"
+ "updated_at": "2026-12-06T14:08:51Z"
 }
