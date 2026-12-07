@@ -25,7 +25,7 @@
      "Mental · rebond après une défaite",
      "Physique · charge de matchs"
     ],
-    "opponent": 42,
+    "opponent": 41,
     "team": 60
    },
    "motivation": {
@@ -49,9 +49,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 6.0,
+    "away": 5.8,
     "draw": 2.6,
-    "home": -8.6
+    "home": -8.4
    },
    "implied": {
     "away": 14.9,
@@ -60,9 +60,9 @@
    },
    "margin_pct": 11.7,
    "model": {
-    "away": 20.9,
+    "away": 20.7,
     "draw": 20.9,
-    "home": 58.2
+    "home": 58.4
    },
    "odds": {
     "away": 6,
@@ -98,8 +98,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.4,
-   "away_win": 20.9,
+   "away_clean_sheet": 13.3,
+   "away_win": 20.7,
    "base": {
     "away_win": 22.5,
     "draw": 21.5,
@@ -109,18 +109,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 14,
-    "goal_shift_pct": 3.2,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +18 devient +14 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 15,
+    "goal_shift_pct": 3.3,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +19 devient +15 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 2
    },
    "draw": 20.9,
    "expected_goals": {
     "away": 1.14,
-    "home": 2.01
+    "home": 2.02
    },
-   "home_clean_sheet": 32.0,
-   "home_win": 58.2,
+   "home_clean_sheet": 32.1,
+   "home_win": 58.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -161,7 +161,7 @@
      4.3,
      4.9,
      2.8,
-     1.1,
+     1.0,
      0.3
     ],
     [
@@ -202,17 +202,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.1,
-     "detail": "forme : avantage AZ (14 pts) ; motivation et enjeu : avantage AZ (2 pts)",
-     "draw": 21.4,
-     "home_win": 57.6,
+     "away_win": 21.0,
+     "detail": "forme : avantage AZ (15 pts) ; motivation et enjeu : avantage AZ (2 pts)",
+     "draw": 21.3,
+     "home_win": 57.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.9,
+     "away_win": 20.7,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 20.9,
-     "home_win": 58.2,
+     "home_win": 58.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -225,9 +225,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 21.1,
-     "draw": 21.4,
-     "home_win": 57.6
+     "away_win": 21.0,
+     "draw": 21.3,
+     "home_win": 57.7
     },
     "effect": "presque neutre",
     "home": {
@@ -347,11 +347,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (3 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-0 contre Marseille, buts attendus inconnus ; 2-3 contre Celje, buts attendus inconnus ; 1-3 contre TSG Hoffenheim, buts attendus inconnus",
-       "value": 47,
+       "raw": "1-0 contre Marseille, buts attendus 1.28 à 0.98 (estimés d’après les tirs) ; 2-3 contre Celje, buts attendus inconnus ; 1-3 contre TSG Hoffenheim, buts attendus inconnus",
+       "value": 43,
        "weight": 10
       },
       {
@@ -374,16 +374,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.33 but de performance par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 0.8 but par match sur la saison",
-       "value": 42,
+       "raw": "1.38 but de performance par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 0.8 but par match sur la saison",
+       "value": 43,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but de performance encaissé par match sur les 3 derniers, 1.9 attendu contre ces adversaires ; 1.8 encaissé par match sur la saison",
-       "value": 44,
+       "raw": "2.16 but de performance encaissé par match sur les 3 derniers, 1.9 attendu contre ces adversaires ; 1.8 encaissé par match sur la saison",
+       "value": 42,
        "weight": 7
       },
       {
@@ -454,7 +454,7 @@
      "confidence": "faible",
      "coverage_pct": 51,
      "kind": "estimation",
-     "value": 42
+     "value": 41
     },
     "motivation": {
      "components": [
@@ -633,6 +633,18 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "resultat_match",
+     "cle": "az-heracles-resultat",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "AZ bat Heracles 2-1 en Eredivisie.",
+     "ton": "positif"
+    },
     {
      "categorie": "declaration",
      "cle": "polemique-arbitrage-az-psv",
@@ -1402,5 +1414,5 @@
  "opponent": "Sturm Graz",
  "opponent_fd_id": 722396,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T14:36:43Z"
+ "updated_at": "2026-12-07T15:56:40Z"
 }
