@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 54,
-    "team": 43
+    "opponent": 51,
+    "team": 47
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -18.6,
-    "draw": 5.8,
-    "home": 12.8
+    "away": -18.0,
+    "draw": 5.7,
+    "home": 12.3
    },
    "implied": {
     "away": 57.4,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.1,
    "model": {
-    "away": 38.8,
-    "draw": 28.8,
-    "home": 32.4
+    "away": 39.4,
+    "draw": 28.7,
+    "home": 31.9
    },
    "odds": {
     "away": 1.5,
@@ -220,7 +220,7 @@
     }
    },
    "seen_at": "2026-12-07T22:21:13Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Sporting Clube de Portugal",
@@ -232,29 +232,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.0,
-   "away_win": 38.8,
+   "away_clean_sheet": 33.3,
+   "away_win": 39.4,
    "base": {
     "away_win": 39.7,
     "draw": 28.7,
     "home_win": 31.6
    },
-   "both_score": 48.0,
+   "both_score": 47.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 1,
-    "goal_shift_pct": -1.4,
+    "goal_shift_pct": -0.4,
     "level_note": null,
-    "motivation_gap": -11
+    "motivation_gap": -4
    },
-   "draw": 28.8,
+   "draw": 28.7,
    "expected_goals": {
-    "away": 1.26,
-    "home": 1.11
+    "away": 1.27,
+    "home": 1.1
    },
-   "home_clean_sheet": 28.4,
-   "home_win": 32.4,
+   "home_clean_sheet": 28.1,
+   "home_win": 31.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -266,12 +266,12 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 11.8
+     "probability": 11.9
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.4
+     "probability": 10.3
     },
     {
      "away": 0,
@@ -281,7 +281,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.3
     }
    ],
    "matches_used": {
@@ -293,28 +293,28 @@
    "score_grid": [
     [
      9.4,
-     11.8,
-     7.4,
-     3.1,
+     11.9,
+     7.6,
+     3.2,
      1.0
     ],
     [
-     10.4,
+     10.3,
      13.1,
-     8.2,
-     3.4,
+     8.3,
+     3.5,
      1.1
     ],
     [
-     5.8,
-     7.3,
+     5.6,
+     7.2,
      4.6,
      1.9,
      0.6
     ],
     [
      2.1,
-     2.7,
+     2.6,
      1.7,
      0.7,
      0.2
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 39.7,
-     "detail": "forme : avantage Sporting Clube de Portugal (1 pts) ; motivation et enjeu : avantage Gil Vicente FC (11 pts)",
-     "draw": 27.8,
-     "home_win": 32.5,
+     "away_win": 40.3,
+     "detail": "forme : avantage Sporting Clube de Portugal (1 pts) ; motivation et enjeu : avantage Gil Vicente FC (4 pts)",
+     "draw": 27.7,
+     "home_win": 31.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 38.8,
+     "away_win": 39.4,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 28.8,
-     "home_win": 32.4,
+     "draw": 28.7,
+     "home_win": 31.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 39.7,
-     "draw": 27.8,
-     "home_win": 32.5
+     "away_win": 40.3,
+     "draw": 27.7,
+     "home_win": 31.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -373,7 +373,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 115,
+    "matches": 116,
     "with_xg": 107
    }
   },
@@ -536,15 +536,15 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.78 but de performance par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 1.08 but par match sur la saison",
-       "value": 55,
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.96 but de performance encaissé par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 0.77 encaissé par match sur la saison",
-       "value": 76,
+       "raw": "0.96 but de performance encaissé par match sur les 3 derniers, 1.27 attendu contre ces adversaires ; 0.77 encaissé par match sur la saison",
+       "value": 77,
        "weight": 7
       },
       {
@@ -623,8 +623,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 67 % de chances en cas de victoire, 49 % en cas de défaite, soit 18 points d'écart",
-       "value": 48,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 63 % de chances en cas de victoire, 47 % en cas de défaite, soit 16 points d'écart",
+       "value": 43,
        "weight": 35
       },
       {
@@ -671,7 +671,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 54
+     "value": 51
     },
     "rest_days": 6.2,
     "win_stats": {
@@ -1154,7 +1154,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 57/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
+       "raw": "performance 57/100 sur les 3 derniers matchs, 82/100 sur les 3 d'avant",
        "value": 39,
        "weight": 6
       },
@@ -1250,8 +1250,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 91 % de chances en cas de victoire, 80 % en cas de défaite, soit 11 points d'écart",
-       "value": 40,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 91 % de chances en cas de victoire, 78 % en cas de défaite, soit 13 points d'écart",
+       "value": 46,
        "weight": 35
       },
       {
@@ -1298,7 +1298,7 @@
      "confidence": "faible",
      "coverage_pct": 87,
      "kind": "estimation",
-     "value": 51
+     "value": 54
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1606,5 +1606,5 @@
  "opponent": "Gil Vicente FC",
  "opponent_fd_id": 5533,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T22:21:14Z"
+ "updated_at": "2026-12-07T22:32:09Z"
 }
