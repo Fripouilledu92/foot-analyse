@@ -183,24 +183,24 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.9,
-    "draw": -2.2,
+    "away": 2.3,
+    "draw": -2.5,
     "home": 0.2
    },
    "implied": {
-    "away": 69.0,
-    "draw": 16.8,
+    "away": 68.6,
+    "draw": 17.1,
     "home": 14.3
    },
-   "margin_pct": 16.9,
+   "margin_pct": 16.7,
    "model": {
     "away": 70.9,
     "draw": 14.6,
     "home": 14.5
    },
    "odds": {
-    "away": 1.24,
-    "draw": 5.1,
+    "away": 1.25,
+    "draw": 5,
     "home": 6
    },
    "open": {
@@ -211,9 +211,16 @@
      "home": 6
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-06T22:35:34Z",
-   "stale": true
+   "previous": {
+    "at": "2026-12-06T22:35:34Z",
+    "odds": {
+     "away": 1.24,
+     "draw": 5.1,
+     "home": 6
+    }
+   },
+   "seen_at": "2026-12-07T17:49:20Z",
+   "stale": null
   },
   "match": {
    "away_team": "FC Internazionale Milano",
@@ -939,36 +946,37 @@
   "team": {
    "events": [
     {
-     "categorie": "resultat_match",
-     "cle": "resultat-napoli-lecce-0-1",
-     "confirme": true,
-     "date": "2026-12-06",
-     "fiabilite": "élevée (source officielle)",
-     "impact": "moyen",
-     "nb_sources": 38,
-     "personnes": [
-      "Berisha",
-      "Di Francesco",
-      "Falcone",
-      "Willem Geubbels"
-     ],
-     "resume": "Lecce bat Naples 0-1 grâce à un but décisif de Geubbels.",
-     "ton": "positif"
-    },
-    {
      "categorie": "blessure",
      "cle": "blessure-berisha-musculaire",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "confirme": true,
+     "date": "2026-12-07",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "personnes": [
       "Berisha",
       "Di Francesco"
      ],
      "resume": "Lecce, blessure pour Berisha : problème musculaire, Eusebio Di Francesco contraint au changement.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-napoli-lecce-0-1",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "moyen",
+     "nb_sources": 39,
+     "personnes": [
+      "Berisha",
+      "Di Francesco",
+      "Falcone",
+      "Scott McTominay",
+      "Willem Geubbels"
+     ],
+     "resume": "Lecce bat Naples 0-1 grâce à un but décisif de Geubbels.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1442,8 +1450,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 4 positive(s), 0 négative(s)",
-       "value": 83,
+       "raw": "7 déclaration(s) : 4 positive(s), 0 négative(s)",
+       "value": 79,
        "weight": 25
       },
       {
@@ -1474,7 +1482,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 68
+     "value": 67
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1681,5 +1689,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T14:36:43Z"
+ "updated_at": "2026-12-07T17:49:21Z"
 }
