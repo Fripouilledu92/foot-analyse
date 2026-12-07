@@ -27,7 +27,7 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 10,
+    "nb_sources": 11,
     "personnes": [],
     "pourquoi": "La défaite sur le score de 3 à 2 influence négativement la trajectoire sportive de l'équipe en championnat.",
     "resume": "Go Ahead Eagles bat le FC Twente 3-2 en Eredivisie.",
@@ -51,10 +51,10 @@
       "reliability": "reconnu"
      },
      {
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZERjaWpacVhiZFFRQ0Jabm56TWhKMHozSDNlTXRHLWU0ejlZTVhQSEE0Y09tWUtQLVNJM1FUN2d3bE1yRlFXWk5vMlFyNml1emxtS3J6dmlaNEwwaWl1Wk1MLWhZT0xLSGxwMkxid0FPdmtaaEU4aW4tSHFjSkZXNkVfV3VrNUU4eldEWVRoR3NqblpQbzZSRWxONEtFeFRO?oc=5",
-      "media": "OneFootball",
-      "published_at": "2026-12-06T14:00:00Z",
-      "reliability": "non classé"
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR0VHUUc0T3J1ZnFsb3BKa093dXJyUVB6ZW5pX3lHLWgyTTdZSzU5V2d1ZFdOaWZ1SEh4akVaLWR2ZWVVZWl1THNQTHQ5NG1hbUUwcDNyekpBUFMyWUVtZHdJNGoxc3V4eW85aUhfQVNJa3JkWngyODkyZEZ0aUgtTkc1ZV92U2R1M2YzbzJyVVhWLWloVnVWV3FCcXlHLWYxNXFPNGphbVlVd04wWTh2UUdJVUtjYmRyOGRPMw?oc=5",
+      "media": "Goal.com",
+      "published_at": "2026-12-06T15:36:26Z",
+      "reliability": "reconnu"
      }
     ],
     "ton": "negatif"
@@ -762,14 +762,27 @@
    "sequence": "NVDVD"
   },
   "form_score": {
+   "before_last": {
+    "date": "2026-12-06T13:30:00Z",
+    "match": "2-3 contre Go Ahead Eagles",
+    "value": 70
+   },
    "components": [
     {
-     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
-     "label": "Résultats · 5 derniers matchs",
-     "raw": "7 pts sur 15 possibles",
-     "value": 47,
-     "weight": 18
+     "label": "Résultats · 3 derniers matchs",
+     "raw": "3 pts sur 9 ; adversaires : SC Freiburg (très fort), NEC (moyen), Go Ahead Eagles (moyen)",
+     "value": 37,
+     "weight": 14
+    },
+    {
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "key": "chances",
+     "label": "Occasions · 3 derniers matchs",
+     "raw": "1-2 contre SC Freiburg, buts attendus 1.17 à 1.89 (estimés d’après les tirs) ; 1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.49 à 1.28 (estimés d’après les tirs)",
+     "value": 56,
+     "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -777,31 +790,31 @@
      "label": "Résultats · saison (historique)",
      "raw": "2.0 pt par match sur 18 matchs",
      "value": 67,
-     "weight": 10
-    },
-    {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-     "key": "trend",
-     "label": "Résultats · dynamique",
-     "raw": "1.4 pt par match sur les 5 derniers, 2.4 sur les 5 d'avant",
-     "value": 23,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Dynamique · 3 derniers contre 3 d'avant",
+     "raw": "performance 46/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
+     "value": 31,
+     "weight": 6
+    },
+    {
+     "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.6 but par match sur les 5 derniers, 2.39 sur la saison, moyenne des compétitions 1.75",
-     "value": 59,
-     "weight": 8
+     "raw": "1.3 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 2.39 but par match sur la saison",
+     "value": 55,
+     "weight": 7
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.6 but encaissé par match sur les 5 derniers, 1.11 sur la saison, moyenne 1.75",
-     "value": 69,
-     "weight": 8
+     "raw": "1.64 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+     "value": 72,
+     "weight": 7
     },
     {
      "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -1287,5 +1300,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Twente '65",
- "updated_at": "2026-12-06T20:33:18Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

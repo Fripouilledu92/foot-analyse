@@ -147,9 +147,10 @@
      "Physique · charge réelle des titulaires"
     ],
     "on": [
-     "Résultats · 5 derniers matchs",
+     "Résultats · 3 derniers matchs",
+     "Occasions · 3 derniers matchs",
      "Résultats · saison (historique)",
-     "Résultats · dynamique",
+     "Dynamique · 3 derniers contre 3 d'avant",
      "Efficacité · attaque",
      "Efficacité · défense",
      "Mental · réaction quand l'équipe est menée",
@@ -158,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 63,
-    "team": 61
+    "opponent": 62,
+    "team": 67
    },
    "motivation": {
     "confidence": "faible",
@@ -190,32 +191,37 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 19.6,
-   "away_win": 24.6,
+   "away_clean_sheet": 19.4,
+   "away_win": 23.9,
    "base": {
-    "away_win": 23.9,
-    "draw": 26.4,
-    "home_win": 49.7
+    "away_win": 24.0,
+    "draw": 26.5,
+    "home_win": 49.5
    },
-   "both_score": 51.3,
+   "both_score": 51.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -2,
-    "goal_shift_pct": -1.3,
+    "form_gap": 5,
+    "goal_shift_pct": 0.1,
     "level_note": null,
     "motivation_gap": -6
    },
    "draw": 26.5,
    "expected_goals": {
-    "away": 1.02,
-    "home": 1.63
+    "away": 1.0,
+    "home": 1.64
    },
-   "home_clean_sheet": 36.1,
-   "home_win": 48.9,
+   "home_clean_sheet": 36.8,
+   "home_win": 49.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 11.7
+    },
     {
      "away": 1,
      "home": 1,
@@ -223,8 +229,8 @@
     },
     {
      "away": 0,
-     "home": 1,
-     "probability": 11.5
+     "home": 2,
+     "probability": 9.6
     },
     {
      "away": 1,
@@ -233,13 +239,8 @@
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 9.4
-    },
-    {
-     "away": 1,
      "home": 0,
-     "probability": 7.2
+     "probability": 7.1
     }
    ],
    "matches_used": {
@@ -247,39 +248,39 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.3,
+   "over_2_5": 49.2,
    "score_grid": [
     [
      7.1,
-     7.2,
-     3.7,
+     7.1,
+     3.6,
      1.2,
      0.3
     ],
     [
-     11.5,
      11.7,
-     6.0,
-     2.0,
+     11.7,
+     5.8,
+     1.9,
      0.5
     ],
     [
-     9.4,
      9.6,
-     4.9,
-     1.7,
+     9.6,
+     4.8,
+     1.6,
      0.4
     ],
     [
-     5.1,
-     5.2,
+     5.3,
+     5.3,
      2.6,
      0.9,
      0.2
     ],
     [
-     2.1,
-     2.1,
+     2.2,
+     2.2,
      1.1,
      0.4,
      0.1
@@ -287,24 +288,24 @@
    ],
    "steps": [
     {
-     "away_win": 23.0,
+     "away_win": 23.1,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 24.5,
-     "home_win": 52.5,
+     "draw": 24.6,
+     "home_win": 52.3,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.7,
-     "detail": "forme : avantage Hull City AFC (2 pts) ; motivation et enjeu : avantage Hull City AFC (6 pts)",
-     "draw": 24.7,
-     "home_win": 51.6,
+     "away_win": 23.0,
+     "detail": "forme : avantage Manchester City FC (5 pts) ; motivation et enjeu : avantage Hull City AFC (6 pts)",
+     "draw": 24.6,
+     "home_win": 52.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 24.6,
+     "away_win": 23.9,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 26.5,
-     "home_win": 48.9,
+     "home_win": 49.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 23.7,
-     "draw": 24.7,
-     "home_win": 51.6
+     "away_win": 23.0,
+     "draw": 24.6,
+     "home_win": 52.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -504,14 +505,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-05T15:00:00Z",
+      "match": "2-0 contre AFC Bournemouth",
+      "value": 58
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "10 pts sur 15 possibles",
-       "value": 67,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "7 pts sur 9 ; adversaires : Crystal Palace FC (faible), Nottingham Forest FC (moyen), AFC Bournemouth (moyen)",
+       "value": 75,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "3-2 contre Crystal Palace FC, buts attendus 1.28 à 1.14 ; 1-1 contre Nottingham Forest FC, buts attendus 1.96 à 1.09 ; 2-0 contre AFC Bournemouth, buts attendus inconnus",
+       "value": 66,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -519,31 +533,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "1.5 pt par match sur 14 matchs",
        "value": 50,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "2.0 pt par match sur les 5 derniers, 0.6 sur les 5 d'avant",
-       "value": 95,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 70/100 sur les 3 derniers matchs, 44/100 sur les 3 d'avant",
+       "value": 69,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.38",
-       "value": 55,
-       "weight": 8
+       "raw": "1.87 but de performance par match sur les 3 derniers, 1.55 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+       "value": 58,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.8 but encaissé par match sur les 5 derniers, 1.0 sur la saison, moyenne 1.38",
-       "value": 79,
-       "weight": 8
+       "raw": "0.87 but de performance encaissé par match sur les 3 derniers, 1.29 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "value": 75,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -558,7 +572,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 39,
+       "value": 40,
        "weight": 5
       },
       {
@@ -613,7 +627,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 63
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -887,7 +901,7 @@
      "date": "2026-12-06",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 53,
+     "nb_sources": 54,
      "personnes": [
       "Ferran Soriano",
       "Khaldoun Al-Mubarak",
@@ -1128,7 +1142,7 @@
      "nb_sources": 82,
      "personnes": [
       "Elliot Anderson",
-      "Enzo Fernández",
+      "Enzo Fernandez",
       "Erling Haaland",
       "Jeremy Doku",
       "Maresca",
@@ -1305,14 +1319,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-05T20:00:00Z",
+      "match": "1-1 contre Brentford FC",
+      "value": 65
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "7 pts sur 15 possibles",
-       "value": 47,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "5 pts sur 9 ; adversaires : Arsenal FC (fort), Leeds United FC (fort), Brentford FC (fort)",
+       "value": 60,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "2-2 contre Arsenal FC, buts attendus 1.10 à 1.92 ; 2-0 contre Leeds United FC, buts attendus 1.03 à 0.49 ; 1-1 contre Brentford FC, buts attendus inconnus",
+       "value": 64,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1320,31 +1347,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "1.95 pt par match sur 19 matchs",
        "value": 65,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "1.4 pt par match sur les 5 derniers, 1.2 sur les 5 d'avant",
-       "value": 53,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 62/100 sur les 3 derniers matchs, 46/100 sur les 3 d'avant",
+       "value": 62,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 2.16 sur la saison, moyenne des compétitions 1.57",
-       "value": 63,
-       "weight": 8
+       "raw": "1.36 but de performance par match sur les 3 derniers, 1.12 attendu contre ces adversaires ; 2.16 but par match sur la saison",
+       "value": 69,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.2 but encaissé par match sur les 5 derniers, 1.37 sur la saison, moyenne 1.57",
-       "value": 65,
-       "weight": 8
+       "raw": "1.07 but de performance encaissé par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 1.37 encaissé par match sur la saison",
+       "value": 74,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -1414,7 +1441,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 60
+     "value": 64
     },
     "motivation": {
      "components": [
@@ -1749,5 +1776,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T23:34:31Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

@@ -435,14 +435,27 @@
    "sequence": "VVNDV"
   },
   "form_score": {
+   "before_last": {
+    "date": "2026-12-04T20:15:00Z",
+    "match": "3-2 contre CS Marítimo",
+    "value": 62
+   },
    "components": [
     {
-     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
-     "label": "Résultats · 5 derniers matchs",
-     "raw": "10 pts sur 15 possibles",
-     "value": 67,
-     "weight": 18
+     "label": "Résultats · 3 derniers matchs",
+     "raw": "4 pts sur 9 ; adversaires : Manchester United FC (fort), FC Porto (très fort), CS Marítimo (faible)",
+     "value": 48,
+     "weight": 14
+    },
+    {
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "key": "chances",
+     "label": "Occasions · 3 derniers matchs",
+     "raw": "2-2 contre Manchester United FC, buts attendus 1.36 à 0.68 (estimés d’après les tirs) ; 0-2 contre FC Porto, buts attendus 0.59 à 1.86 ; 3-2 contre CS Marítimo, buts attendus 2.17 à 0.79 (estimés d’après les tirs)",
+     "value": 66,
+     "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -450,31 +463,31 @@
      "label": "Résultats · saison (historique)",
      "raw": "2.06 pt par match sur 18 matchs",
      "value": 69,
-     "weight": 10
-    },
-    {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-     "key": "trend",
-     "label": "Résultats · dynamique",
-     "raw": "2.0 pt par match sur les 5 derniers, 1.8 sur les 5 d'avant",
-     "value": 65,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Dynamique · 3 derniers contre 3 d'avant",
+     "raw": "performance 57/100 sur les 3 derniers matchs, 88/100 sur les 3 d'avant",
+     "value": 37,
+     "weight": 6
+    },
+    {
+     "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.4 but par match sur les 5 derniers, 2.06 sur la saison, moyenne des compétitions 1.58",
+     "raw": "1.52 but de performance par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 2.06 but par match sur la saison",
      "value": 56,
-     "weight": 8
+     "weight": 7
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.2 but encaissé par match sur les 5 derniers, 1.17 sur la saison, moyenne 1.58",
-     "value": 71,
-     "weight": 8
+     "raw": "1.55 but de performance encaissé par match sur les 3 derniers, 1.97 attendu contre ces adversaires ; 1.17 encaissé par match sur la saison",
+     "value": 69,
+     "weight": 7
     },
     {
      "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -544,7 +557,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 68
+   "value": 62
   },
   "internal_issues": [
    {
@@ -789,12 +802,12 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 82.8
+      "probability": 85.6
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 97.6
+      "probability": 98.4
      },
      {
       "key": "safe",
@@ -1025,5 +1038,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sporting Clube de Portugal",
- "updated_at": "2026-12-06T23:34:31Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

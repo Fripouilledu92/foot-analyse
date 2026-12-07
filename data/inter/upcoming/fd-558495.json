@@ -147,9 +147,10 @@
      "Physique · charge réelle des titulaires"
     ],
     "on": [
-     "Résultats · 5 derniers matchs",
+     "Résultats · 3 derniers matchs",
+     "Occasions · 3 derniers matchs",
      "Résultats · saison (historique)",
-     "Résultats · dynamique",
+     "Dynamique · 3 derniers contre 3 d'avant",
      "Efficacité · attaque",
      "Efficacité · défense",
      "Mental · réaction quand l'équipe est menée",
@@ -158,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 30,
-    "team": 75
+    "opponent": 38,
+    "team": 76
    },
    "motivation": {
     "confidence": "faible",
@@ -182,8 +183,8 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.6,
-    "draw": -1.6,
+    "away": -0.4,
+    "draw": -1.8,
     "home": 2.2
    },
    "implied": {
@@ -193,8 +194,8 @@
    },
    "margin_pct": 11.8,
    "model": {
-    "away": 9.9,
-    "draw": 12.7,
+    "away": 10.1,
+    "draw": 12.5,
     "home": 77.4
    },
    "odds": {
@@ -231,39 +232,34 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 5.8,
-   "away_win": 9.9,
+   "away_clean_sheet": 5.4,
+   "away_win": 10.1,
    "base": {
-    "away_win": 13.5,
-    "draw": 15.2,
-    "home_win": 71.3
+    "away_win": 13.1,
+    "draw": 14.6,
+    "home_win": 72.3
    },
-   "both_score": 60.6,
+   "both_score": 62.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 45,
-    "goal_shift_pct": 9.7,
+    "form_gap": 38,
+    "goal_shift_pct": 8.2,
     "level_note": null,
     "motivation_gap": 2
    },
-   "draw": 12.7,
+   "draw": 12.5,
    "expected_goals": {
-    "away": 1.03,
-    "home": 2.85
+    "away": 1.08,
+    "home": 2.93
    },
-   "home_clean_sheet": 35.7,
+   "home_clean_sheet": 34.0,
    "home_win": 77.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
-     "home": 2,
-     "probability": 8.7
-    },
-    {
-     "away": 0,
      "home": 2,
      "probability": 8.4
     },
@@ -274,77 +270,82 @@
     },
     {
      "away": 0,
+     "home": 2,
+     "probability": 7.8
+    },
+    {
+     "away": 0,
      "home": 3,
-     "probability": 8.0
+     "probability": 7.6
     },
     {
      "away": 1,
-     "home": 1,
-     "probability": 6.1
+     "home": 4,
+     "probability": 6.0
     }
    ],
    "matches_used": {
-    "away": 13,
+    "away": 14,
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.3,
+   "over_2_5": 76.2,
    "score_grid": [
     [
-     2.1,
-     2.1,
+     1.8,
+     2.0,
      1.1,
      0.4,
      0.1
     ],
     [
-     5.9,
-     6.1,
+     5.4,
+     5.8,
      3.1,
      1.1,
      0.3
     ],
     [
+     7.8,
      8.4,
-     8.7,
      4.5,
-     1.5,
+     1.6,
      0.4
     ],
     [
-     8.0,
+     7.6,
      8.2,
-     4.2,
-     1.5,
+     4.4,
+     1.6,
      0.4
     ],
     [
-     5.7,
-     5.9,
-     3.0,
-     1.0,
+     5.6,
+     6.0,
+     3.2,
+     1.2,
      0.3
     ]
    ],
    "steps": [
     {
-     "away_win": 14.4,
+     "away_win": 14.1,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 16.7,
-     "home_win": 68.9,
+     "draw": 16.1,
+     "home_win": 69.8,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 10.8,
-     "detail": "forme : avantage FC Internazionale Milano (45 pts) ; motivation et enjeu : avantage FC Internazionale Milano (2 pts)",
-     "draw": 14.3,
-     "home_win": 74.8,
+     "away_win": 11.0,
+     "detail": "forme : avantage FC Internazionale Milano (38 pts) ; motivation et enjeu : avantage FC Internazionale Milano (2 pts)",
+     "draw": 14.1,
+     "home_win": 74.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 9.9,
+     "away_win": 10.1,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 12.7,
+     "draw": 12.5,
      "home_win": 77.4,
      "label": "Style de jeu des deux équipes"
     }
@@ -358,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 10.8,
-     "draw": 14.3,
-     "home_win": 74.8
+     "away_win": 11.0,
+     "draw": 14.1,
+     "home_win": 74.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -492,14 +493,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-06T11:30:00Z",
+      "match": "2-2 contre Genoa CFC",
+      "value": 35
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "2 pts sur 15 possibles",
-       "value": 13,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "1 pts sur 9 ; adversaires : SSC Napoli (moyen), SS Lazio (très fort), Genoa CFC (moyen)",
+       "value": 14,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "0-1 contre SSC Napoli, buts attendus 0.53 à 1.74 ; 1-2 contre SS Lazio, buts attendus 1.10 à 2.43 ; 2-2 contre Genoa CFC, buts attendus 2.00 à 1.23 (estimés d’après les tirs)",
+       "value": 44,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -507,31 +521,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "1.07 pt par match sur 14 matchs",
        "value": 36,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "0.4 pt par match sur les 5 derniers, 2.0 sur les 5 d'avant",
-       "value": 0,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 29/100 sur les 3 derniers matchs, 25/100 sur les 3 d'avant",
+       "value": 46,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 1.29 sur la saison, moyenne des compétitions 1.54",
-       "value": 34,
-       "weight": 8
+       "raw": "1.1 but de performance par match sur les 3 derniers, 1.24 attendu contre ces adversaires ; 1.29 but par match sur la saison",
+       "value": 44,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.57 sur la saison, moyenne 1.54",
-       "value": 49,
-       "weight": 8
+       "raw": "1.73 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.57 encaissé par match sur la saison",
+       "value": 47,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -546,7 +560,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 39,
+       "value": 40,
        "weight": 5
       },
       {
@@ -601,7 +615,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 30
+     "value": 38
     },
     "motivation": {
      "components": [
@@ -1243,14 +1257,27 @@
    "profile": {
     "european_trip": true,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-05T17:00:00Z",
+      "match": "4-4 contre Frosinone Calcio",
+      "value": 68
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "11 pts sur 15 possibles",
-       "value": 73,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "7 pts sur 9 ; adversaires : VfB Stuttgart (moyen), Genoa CFC (moyen), Frosinone Calcio (moyen)",
+       "value": 77,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "2-0 contre VfB Stuttgart, buts attendus 2.23 à 1.32 (estimés d’après les tirs) ; 4-0 contre Genoa CFC, buts attendus 2.35 à 0.90 ; 4-4 contre Frosinone Calcio, buts attendus 3.74 à 2.21 (estimés d’après les tirs)",
+       "value": 78,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1258,31 +1285,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "2.21 pt par match sur 19 matchs",
        "value": 74,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "2.2 pt par match sur les 5 derniers, 2.4 sur les 5 d'avant",
-       "value": 59,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 77/100 sur les 3 derniers matchs, 82/100 sur les 3 d'avant",
+       "value": 56,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.2 but par match sur les 5 derniers, 2.63 sur la saison, moyenne des compétitions 1.68",
-       "value": 99,
-       "weight": 8
+       "raw": "3.05 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.63 but par match sur la saison",
+       "value": 93,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.6 but encaissé par match sur les 5 derniers, 1.42 sur la saison, moyenne 1.68",
-       "value": 58,
-       "weight": 8
+       "raw": "1.41 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
+       "value": 64,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -1352,7 +1379,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 70
+     "value": 71
     },
     "motivation": {
      "components": [
@@ -1712,5 +1739,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T22:53:56Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

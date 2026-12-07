@@ -147,9 +147,10 @@
      "Physique · charge réelle des titulaires"
     ],
     "on": [
-     "Résultats · 5 derniers matchs",
+     "Résultats · 3 derniers matchs",
+     "Occasions · 3 derniers matchs",
      "Résultats · saison (historique)",
-     "Résultats · dynamique",
+     "Dynamique · 3 derniers contre 3 d'avant",
      "Efficacité · attaque",
      "Efficacité · défense",
      "Mental · réaction quand l'équipe est menée",
@@ -158,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 32,
-    "team": 31
+    "opponent": 39,
+    "team": 33
    },
    "motivation": {
     "confidence": "faible",
@@ -182,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 13.8,
-    "draw": -3.6,
-    "home": -10.2
+    "away": 13.4,
+    "draw": -3.5,
+    "home": -9.9
    },
    "implied": {
     "away": 39.5,
@@ -193,9 +194,9 @@
    },
    "margin_pct": 17.6,
    "model": {
-    "away": 53.3,
-    "draw": 22.2,
-    "home": 24.5
+    "away": 52.9,
+    "draw": 22.3,
+    "home": 24.8
    },
    "odds": {
     "away": 2.15,
@@ -231,29 +232,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.6,
-   "away_win": 53.3,
+   "away_clean_sheet": 28.5,
+   "away_win": 52.9,
    "base": {
-    "away_win": 48.9,
-    "draw": 23.0,
-    "home_win": 28.1
+    "away_win": 48.0,
+    "draw": 23.1,
+    "home_win": 28.9
    },
    "both_score": 61.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -1,
-    "goal_shift_pct": -6.0,
+    "form_gap": -6,
+    "goal_shift_pct": -6.9,
     "level_note": null,
     "motivation_gap": -40
    },
-   "draw": 22.2,
+   "draw": 22.3,
    "expected_goals": {
-    "away": 1.95,
-    "home": 1.25
+    "away": 1.93,
+    "home": 1.26
    },
-   "home_clean_sheet": 14.3,
-   "home_win": 24.5,
+   "home_clean_sheet": 14.4,
+   "home_win": 24.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -278,8 +279,8 @@
      "probability": 7.7
     },
     {
-     "away": 3,
-     "home": 1,
+     "away": 1,
+     "home": 2,
      "probability": 6.3
     }
    ],
@@ -288,7 +289,7 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.9,
+   "over_2_5": 61.8,
    "score_grid": [
     [
      4.1,
@@ -298,21 +299,21 @@
      2.4
     ],
     [
-     5.1,
+     5.2,
      10.0,
      9.7,
-     6.3,
-     3.1
+     6.2,
+     3.0
     ],
     [
      3.2,
-     6.2,
+     6.3,
      6.1,
      3.9,
      1.9
     ],
     [
-     1.3,
+     1.4,
      2.6,
      2.5,
      1.6,
@@ -328,24 +329,24 @@
    ],
    "steps": [
     {
-     "away_win": 49.1,
+     "away_win": 48.1,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 22.8,
-     "home_win": 28.0,
+     "draw": 23.0,
+     "home_win": 28.9,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 53.5,
-     "detail": "forme : avantage ADO Den Haag (1 pts) ; motivation et enjeu : avantage ADO Den Haag (40 pts)",
-     "draw": 22.0,
-     "home_win": 24.4,
+     "away_win": 53.2,
+     "detail": "forme : avantage ADO Den Haag (6 pts) ; motivation et enjeu : avantage ADO Den Haag (40 pts)",
+     "draw": 22.1,
+     "home_win": 24.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 53.3,
+     "away_win": 52.9,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 22.2,
-     "home_win": 24.5,
+     "draw": 22.3,
+     "home_win": 24.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 53.5,
-     "draw": 22.0,
-     "home_win": 24.4
+     "away_win": 53.2,
+     "draw": 22.1,
+     "home_win": 24.7
     },
     "effect": "presque neutre",
     "home": {
@@ -492,14 +493,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-11-29T11:15:00Z",
+      "match": "3-4 contre FC Utrecht",
+      "value": 38
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "3 pts sur 15 possibles",
-       "value": 20,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "3 pts sur 9 ; adversaires : Sparta Rotterdam (moyen), AFC Ajax (très fort), FC Utrecht (moyen)",
+       "value": 35,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "3-1 contre Sparta Rotterdam, buts attendus 1.72 à 2.24 ; 0-3 contre AFC Ajax, buts attendus 0.21 à 1.22 ; 3-4 contre FC Utrecht, buts attendus 2.49 à 1.73",
+       "value": 38,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -507,31 +521,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "0.64 pt par match sur 14 matchs",
        "value": 21,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "0.6 pt par match sur les 5 derniers, 1.0 sur les 5 d'avant",
-       "value": 22,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 36/100 sur les 3 derniers matchs, 48/100 sur les 3 d'avant",
+       "value": 40,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but par match sur les 5 derniers, 1.36 sur la saison, moyenne des compétitions 1.88",
-       "value": 39,
-       "weight": 8
+       "raw": "1.74 but de performance par match sur les 3 derniers, 2.19 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+       "value": 38,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.4 but encaissé par match sur les 5 derniers, 2.29 sur la saison, moyenne 1.88",
-       "value": 38,
-       "weight": 8
+       "raw": "2.2 but de performance encaissé par match sur les 3 derniers, 1.97 attendu contre ces adversaires ; 2.29 encaissé par match sur la saison",
+       "value": 42,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -601,7 +615,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 32
+     "value": 39
     },
     "motivation": {
      "components": [
@@ -1149,14 +1163,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-05T15:30:00Z",
+      "match": "1-0 contre Feyenoord Rotterdam",
+      "value": 24
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "5 pts sur 15 possibles",
-       "value": 33,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "4 pts sur 9 ; adversaires : FC Twente '65 (fort), FC Groningen (moyen), Feyenoord Rotterdam (fort)",
+       "value": 47,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "1-2 contre FC Twente '65, buts attendus 0.11 à 2.76 ; 1-1 contre FC Groningen, buts attendus 0.54 à 2.95 ; 1-0 contre Feyenoord Rotterdam, buts attendus 1.93 à 2.23 (estimés d’après les tirs)",
+       "value": 24,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1164,31 +1191,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "0.47 pt par match sur 15 matchs",
        "value": 16,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "1.0 pt par match sur les 5 derniers, 0.0 sur les 5 d'avant",
-       "value": 65,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 35/100 sur les 3 derniers matchs, 26/100 sur les 3 d'avant",
+       "value": 50,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.8 but par match sur les 5 derniers, 0.93 sur la saison, moyenne des compétitions 1.88",
-       "value": 23,
-       "weight": 8
+       "raw": "0.93 but de performance par match sur les 3 derniers, 1.62 attendu contre ces adversaires ; 0.93 but par match sur la saison",
+       "value": 27,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.2 but encaissé par match sur les 5 derniers, 2.87 sur la saison, moyenne 1.88",
-       "value": 32,
-       "weight": 8
+       "raw": "1.82 but de performance encaissé par match sur les 3 derniers, 2.27 attendu contre ces adversaires ; 2.87 encaissé par match sur la saison",
+       "value": 45,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -1258,7 +1285,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 31
+     "value": 33
     },
     "motivation": {
      "components": [
@@ -1507,5 +1534,5 @@
  "opponent": "ADO Den Haag",
  "opponent_fd_id": 680,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T22:53:56Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

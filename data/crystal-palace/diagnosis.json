@@ -641,14 +641,27 @@
    "sequence": "DVDDN"
   },
   "form_score": {
+   "before_last": {
+    "date": "2026-12-05T15:00:00Z",
+    "match": "3-3 contre Aston Villa FC",
+    "value": 39
+   },
    "components": [
     {
-     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
-     "label": "Résultats · 5 derniers matchs",
-     "raw": "4 pts sur 15 possibles",
-     "value": 27,
-     "weight": 18
+     "label": "Résultats · 3 derniers matchs",
+     "raw": "1 pts sur 9 ; adversaires : Hull City AFC (moyen), Chelsea FC (moyen), Aston Villa FC (moyen)",
+     "value": 12,
+     "weight": 14
+    },
+    {
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "key": "chances",
+     "label": "Occasions · 3 derniers matchs",
+     "raw": "2-3 contre Hull City AFC, buts attendus 1.14 à 1.28 ; 1-2 contre Chelsea FC, buts attendus 1.18 à 1.83 ; 3-3 contre Aston Villa FC, buts attendus inconnus",
+     "value": 48,
+     "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -656,31 +669,31 @@
      "label": "Résultats · saison (historique)",
      "raw": "0.84 pt par match sur 19 matchs",
      "value": 28,
-     "weight": 10
-    },
-    {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-     "key": "trend",
-     "label": "Résultats · dynamique",
-     "raw": "0.8 pt par match sur les 5 derniers, 0.4 sur les 5 d'avant",
-     "value": 46,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Dynamique · 3 derniers contre 3 d'avant",
+     "raw": "performance 30/100 sur les 3 derniers matchs, 34/100 sur les 3 d'avant",
+     "value": 42,
+     "weight": 6
+    },
+    {
+     "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.0 but par match sur les 5 derniers, 1.53 sur la saison, moyenne des compétitions 1.42",
-     "value": 66,
-     "weight": 8
+     "raw": "1.89 but de performance par match sur les 3 derniers, 1.44 attendu contre ces adversaires ; 1.53 but par match sur la saison",
+     "value": 64,
+     "weight": 7
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.4 but encaissé par match sur les 5 derniers, 2.21 sur la saison, moyenne 1.42",
-     "value": 19,
-     "weight": 8
+     "raw": "2.35 but de performance encaissé par match sur les 3 derniers, 1.63 attendu contre ces adversaires ; 2.21 encaissé par match sur la saison",
+     "value": 26,
+     "weight": 7
     },
     {
      "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -695,7 +708,7 @@
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
      "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
-     "value": 44,
+     "value": 45,
      "weight": 5
     },
     {
@@ -750,7 +763,7 @@
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 37
+   "value": 36
   },
   "internal_issues": [
    {
@@ -1224,5 +1237,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Crystal Palace FC",
- "updated_at": "2026-12-06T22:19:14Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

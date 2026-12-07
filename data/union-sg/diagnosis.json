@@ -4,6 +4,28 @@
   "announcements": [
    {
     "categorie": "resultat_match",
+    "cle": "union-saint-gilloise-braga-europa-league",
+    "confirme": false,
+    "date": "2026-12-05",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [],
+    "pourquoi": "Le résultat de ce match européen a un impact direct sur le parcours et le classement de l'équipe dans la compétition.",
+    "resume": "Match nul trois partout entre l'Union Saint-Gilloise et Braga en Ligue Europa.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcEktSzJGMW5rQ3lmdzhfeFdGMkdKLWpFSE9WQUotVUNWQ2hOWG52X0t4TmJIWDJIbHk5LTRQTjI4TVF1SmM2Xzhqd3l0ejI0SVd5YXdhcWU2YkpTd2VCcDlpeVhINXpiQS1mdU51bGhoR05NcUc1LU84a0ZldVB1TGgzYlBoQU1YcV92Qnk5Z0ppaHN6OUx4Si1VYkItREU?oc=5",
+      "media": "Corriere della Sera",
+      "published_at": "2026-12-05T15:29:51Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "resultat_match",
     "cle": "union-saint-gilloise-westerlo-coupe-de-belgique-2026-27",
     "confirme": true,
     "date": "2026-12-04",
@@ -202,14 +224,27 @@
    "sequence": "VVVNV"
   },
   "form_score": {
+   "before_last": {
+    "date": "2026-11-29T18:15:00Z",
+    "match": "3-1 contre Gent",
+    "value": 81
+   },
    "components": [
     {
-     "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+     "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
-     "label": "Résultats · 5 derniers matchs",
-     "raw": "13 pts sur 15 possibles",
-     "value": 87,
-     "weight": 18
+     "label": "Résultats · 3 derniers matchs",
+     "raw": "7 pts sur 9 ; adversaires : Kortrijk (faible), Lech Poznań (moyen), Gent (fort)",
+     "value": 74,
+     "weight": 14
+    },
+    {
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "key": "chances",
+     "label": "Occasions · 3 derniers matchs",
+     "raw": "1-0 contre Kortrijk, buts attendus 1.56 à 0.88 ; 2-2 contre Lech Poznań, buts attendus 2.98 à 0.68 (estimés d’après les tirs) ; 3-1 contre Gent, buts attendus 2.06 à 0.52",
+     "value": 81,
+     "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -217,31 +252,31 @@
      "label": "Résultats · saison (historique)",
      "raw": "2.56 pt par match sur 18 matchs",
      "value": 85,
-     "weight": 10
-    },
-    {
-     "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-     "key": "trend",
-     "label": "Résultats · dynamique",
-     "raw": "2.6 pt par match sur les 5 derniers, 2.2 sur les 5 d'avant",
-     "value": 82,
      "weight": 8
     },
     {
-     "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+     "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+     "key": "trend",
+     "label": "Dynamique · 3 derniers contre 3 d'avant",
+     "raw": "performance 78/100 sur les 3 derniers matchs, 85/100 sur les 3 d'avant",
+     "value": 55,
+     "weight": 6
+    },
+    {
+     "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.8 but par match sur les 5 derniers, 2.56 sur la saison, moyenne des compétitions 1.54",
-     "value": 78,
-     "weight": 8
+     "raw": "2.1 but de performance par match sur les 3 derniers, 1.47 attendu contre ces adversaires ; 2.56 but par match sur la saison",
+     "value": 85,
+     "weight": 7
     },
     {
-     "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+     "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.8 but encaissé par match sur les 5 derniers, 0.67 sur la saison, moyenne 1.54",
-     "value": 93,
-     "weight": 8
+     "raw": "0.85 but de performance encaissé par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 0.67 encaissé par match sur la saison",
+     "value": 85,
+     "weight": 7
     },
     {
      "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -311,7 +346,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 89
+   "value": 83
   },
   "internal_issues": [],
   "minor_announcements": 0,
@@ -647,5 +682,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Union Saint-Gilloise",
- "updated_at": "2026-12-06T22:35:35Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }

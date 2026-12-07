@@ -148,9 +148,10 @@
      "Physique · charge réelle des titulaires"
     ],
     "on": [
-     "Résultats · 5 derniers matchs",
+     "Résultats · 3 derniers matchs",
+     "Occasions · 3 derniers matchs",
      "Résultats · saison (historique)",
-     "Résultats · dynamique",
+     "Dynamique · 3 derniers contre 3 d'avant",
      "Efficacité · attaque",
      "Efficacité · défense",
      "Mental · réaction quand l'équipe est menée",
@@ -158,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 18,
-    "team": 21
+    "opponent": 22,
+    "team": 28
    },
    "motivation": {
     "confidence": "faible",
@@ -190,121 +191,121 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.5,
-   "away_win": 34.1,
+   "away_clean_sheet": 20.8,
+   "away_win": 35.5,
    "base": {
-    "away_win": 35.4,
-    "draw": 24.2,
-    "home_win": 40.4
+    "away_win": 36.5,
+    "draw": 24.8,
+    "home_win": 38.7
    },
-   "both_score": 63.3,
+   "both_score": 60.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 3,
-    "goal_shift_pct": -2.2,
+    "form_gap": 6,
+    "goal_shift_pct": -1.6,
     "level_note": null,
     "motivation_gap": -19
    },
-   "draw": 24.1,
+   "draw": 24.8,
    "expected_goals": {
-    "away": 1.5,
-    "home": 1.69
+    "away": 1.47,
+    "home": 1.57
    },
-   "home_clean_sheet": 22.4,
-   "home_win": 41.8,
+   "home_clean_sheet": 23.1,
+   "home_win": 39.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.5
+     "probability": 11.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.8
+     "probability": 8.7
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 7.8
+     "probability": 8.1
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.0
+     "probability": 7.5
     },
     {
-     "away": 2,
-     "home": 2,
-     "probability": 6.6
+     "away": 1,
+     "home": 0,
+     "probability": 7.0
     }
    ],
    "matches_used": {
     "away": 12,
-    "home": 11
+    "home": 12
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.7,
+   "over_2_5": 58.5,
    "score_grid": [
     [
-     4.1,
-     6.2,
-     4.6,
-     2.3,
+     4.8,
+     7.0,
+     5.2,
+     2.5,
      0.9
     ],
     [
-     7.0,
-     10.5,
-     7.8,
-     3.9,
-     1.5
+     7.5,
+     11.1,
+     8.1,
+     4.0,
+     1.4
     ],
     [
      5.9,
-     8.8,
-     6.6,
-     3.3,
-     1.2
+     8.7,
+     6.4,
+     3.1,
+     1.1
     ],
     [
+     3.1,
+     4.5,
      3.3,
-     5.0,
-     3.7,
-     1.9,
-     0.7
-    ],
-    [
-     1.4,
-     2.1,
      1.6,
-     0.8,
-     0.3
+     0.6
+    ],
+    [
+     1.2,
+     1.8,
+     1.3,
+     0.6,
+     0.2
     ]
    ],
    "steps": [
     {
-     "away_win": 35.6,
+     "away_win": 36.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 23.5,
-     "home_win": 40.9,
+     "draw": 24.1,
+     "home_win": 39.1,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 34.2,
-     "detail": "forme : avantage Borussia Mönchengladbach (3 pts) ; motivation et enjeu : avantage FC Schalke 04 (19 pts)",
-     "draw": 23.4,
-     "home_win": 42.5,
+     "away_win": 35.7,
+     "detail": "forme : avantage Borussia Mönchengladbach (6 pts) ; motivation et enjeu : avantage FC Schalke 04 (19 pts)",
+     "draw": 24.1,
+     "home_win": 40.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 34.1,
+     "away_win": 35.5,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 24.1,
-     "home_win": 41.8,
+     "draw": 24.8,
+     "home_win": 39.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -317,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 34.2,
-     "draw": 23.4,
-     "home_win": 42.5
+     "away_win": 35.7,
+     "draw": 24.1,
+     "home_win": 40.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -547,14 +548,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-06T14:30:00Z",
+      "match": "0-1 contre Borussia Dortmund",
+      "value": 24
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "1 pts sur 15 possibles",
-       "value": 7,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "1 pts sur 9 ; adversaires : VfB Stuttgart (moyen), SC Paderborn 07 (moyen), Borussia Dortmund (fort)",
+       "value": 13,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "0-0 contre VfB Stuttgart, buts attendus 1.83 à 2.46 ; 1-8 contre SC Paderborn 07, buts attendus 1.29 à 4.93 ; 0-1 contre Borussia Dortmund, buts attendus inconnus",
+       "value": 20,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -562,31 +576,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "0.58 pt par match sur 12 matchs",
        "value": 19,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "0.2 pt par match sur les 5 derniers, 1.0 sur les 5 d'avant",
-       "value": 4,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 16/100 sur les 3 derniers matchs, 23/100 sur les 3 d'avant",
+       "value": 37,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.4 but par match sur les 5 derniers, 0.5 sur la saison, moyenne des compétitions 1.71",
-       "value": 13,
-       "weight": 8
+       "raw": "0.69 but de performance par match sur les 3 derniers, 1.47 attendu contre ces adversaires ; 0.5 but par match sur la saison",
+       "value": 20,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.6 but encaissé par match sur les 5 derniers, 1.67 sur la saison, moyenne 1.71",
-       "value": 38,
-       "weight": 8
+       "raw": "2.9 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.67 encaissé par match sur la saison",
+       "value": 24,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -656,7 +670,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 18
+     "value": 22
     },
     "motivation": {
      "components": [
@@ -1370,14 +1384,27 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-05T14:30:00Z",
+      "match": "1-3 contre Bayer 04 Leverkusen",
+      "value": 29
+     },
      "components": [
       {
-       "definition": "points pris sur les 5 derniers matchs, rapportés au maximum",
+       "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
-       "label": "Résultats · 5 derniers matchs",
-       "raw": "2 pts sur 15 possibles",
-       "value": 13,
-       "weight": 18
+       "label": "Résultats · 3 derniers matchs",
+       "raw": "1 pts sur 9 ; adversaires : Borussia Dortmund (fort), SV Werder Bremen (moyen), Bayer 04 Leverkusen (fort)",
+       "value": 15,
+       "weight": 14
+      },
+      {
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "key": "chances",
+       "label": "Occasions · 3 derniers matchs",
+       "raw": "0-1 contre Borussia Dortmund, buts attendus 0.47 à 1.61 ; 3-3 contre SV Werder Bremen, buts attendus 2.71 à 1.47 ; 1-3 contre Bayer 04 Leverkusen, buts attendus inconnus",
+       "value": 49,
+       "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
@@ -1385,31 +1412,31 @@
        "label": "Résultats · saison (historique)",
        "raw": "0.42 pt par match sur 12 matchs",
        "value": 14,
-       "weight": 10
-      },
-      {
-       "definition": "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen",
-       "key": "trend",
-       "label": "Résultats · dynamique",
-       "raw": "0.4 pt par match sur les 5 derniers, 0.6 sur les 5 d'avant",
-       "value": 23,
        "weight": 8
       },
       {
-       "definition": "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)",
+       "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
+       "key": "trend",
+       "label": "Dynamique · 3 derniers contre 3 d'avant",
+       "raw": "performance 32/100 sur les 3 derniers matchs, 49/100 sur les 3 d'avant",
+       "value": 36,
+       "weight": 6
+      },
+      {
+       "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but par match sur les 5 derniers, 1.33 sur la saison, moyenne des compétitions 1.71",
-       "value": 34,
-       "weight": 8
+       "raw": "1.36 but de performance par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.33 but par match sur la saison",
+       "value": 45,
+       "weight": 7
       },
       {
-       "definition": "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)",
+       "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.0 but encaissé par match sur les 5 derniers, 2.67 sur la saison, moyenne 1.71",
-       "value": 32,
-       "weight": 8
+       "raw": "2.18 but de performance encaissé par match sur les 3 derniers, 1.99 attendu contre ces adversaires ; 2.67 encaissé par match sur la saison",
+       "value": 36,
+       "weight": 7
       },
       {
        "definition": "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. N/A tant qu'aucun match de la saison n'est noté",
@@ -1479,7 +1506,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 20
+     "value": 27
     },
     "motivation": {
      "components": [
@@ -1756,5 +1783,5 @@
  "opponent": "FC Schalke 04",
  "opponent_fd_id": 6,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-06T20:06:14Z"
+ "updated_at": "2026-12-07T12:16:30Z"
 }
