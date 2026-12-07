@@ -67,9 +67,24 @@ def num(v, kind=int):
         return 0 if kind is int else None
 
 
+def shots(m):
+    """Tirs du match par équipe : dans la surface, hors surface, cadrés. Sert à estimer les buts attendus quand la source
+    habituelle ne les donne pas (coupes d'Europe, matchs très récents). {} si absents."""
+    out = {}
+    for s in m.get("statistics") or []:
+        k = {"Shots Inside Box": "in", "Shots Outside Box": "out", "Shots On Goal": "on"}.get(s.get("type"))
+        if k and k not in out:
+            try:
+                out[k] = [int(s["home"]), int(s["away"])]
+            except (KeyError, TypeError, ValueError):
+                pass
+    return out if len(out) == 3 else {}
+
+
 def sheet(m):
     """Un match APIfootball -> une entrée par équipe, au format des feuilles Sportmonks. {} si la feuille est incomplète."""
     out = {}
+    sh = shots(m)
     stats = m.get("player_stats") or {}
     for side, opp in (("home", "away"), ("away", "home")):
         players = {}
@@ -91,6 +106,9 @@ def sheet(m):
             "entry": {"date": m["match_date"], "opponent": m[f"match_{opp}team_name"],
                       "goals_for": num(m.get(f"match_{side}team_score")), "goals_against": num(m.get(f"match_{opp}team_score")),
                       "players": players, "sidelined": []}}
+        if sh:
+            i, j = (0, 1) if side == "home" else (1, 0)
+            out[int(m[f"match_{side}team_id"])]["entry"]["shots"] = {k: [v[i], v[j]] for k, v in sh.items()}   # [pour, contre]
     return out
 
 
@@ -115,13 +133,14 @@ def link(code, seen):
 
 
 def periods(now):
-    """Tranches de 14 jours depuis le début de la saison, la plus récente d'abord."""
-    start = c.parse(f"{now.year if now.month >= 7 else now.year - 1}-08-01T00:00:00Z")
-    out, end = [], now
-    while end > start:
-        out.append(((end - timedelta(days=CHUNK - 1)).strftime("%Y-%m-%d"), end.strftime("%Y-%m-%d")))
-        end -= timedelta(days=CHUNK)
-    return out
+    """Tranches de 14 jours depuis le 1er août, la plus récente d'abord. Leurs dates sont fixes (comptées depuis le
+    début de la saison, pas depuis aujourd'hui) : une tranche déjà lue garde le même nom et n'est pas relue."""
+    a = c.parse(f"{now.year if now.month >= 7 else now.year - 1}-08-01T00:00:00Z")
+    out = []
+    while a <= now:
+        out.append((a.strftime("%Y-%m-%d"), (a + timedelta(days=CHUNK - 1)).strftime("%Y-%m-%d")))
+        a += timedelta(days=CHUNK)
+    return out[::-1]
 
 
 def lineups_today(index):
@@ -156,6 +175,7 @@ def main():
         print("APIfootball : clé absente, étape ignorée")
         return
     state = c.read(STATE, {"done": {}, "teams": {}})
+    state.setdefault("shots_since", "2026-12-07T13:00:00Z")   # date d'ajout des tirs : les tranches récentes lues avant sont relues
     index = c.read(DB / "index.json", {"teams": {}})
     dbs, calls, added = {}, 0, 0
     recent = c.NOW.strftime("%Y-%m-%d")
@@ -165,12 +185,15 @@ def main():
         return dbs.get(tid) or dbs.setdefault(tid, c.read(DB / f"{tid}.json", {"team_id": tid, "name": name, "league": code,
                                                                               "source": "apifootball.com", "matches": {}}))
     try:
-        for code, league in {**LEAGUES, **CUPS}.items():
-            for k, (a, b) in enumerate(periods(c.NOW)):
+        # Les tranches récentes de toutes les compétitions d'abord, puis les plus anciennes.
+        for k, code, league, (a, b) in sorted(((k, code, league, p) for code, league in {**LEAGUES, **CUPS}.items()
+                                               for k, p in enumerate(periods(c.NOW))), key=lambda x: x[0]):
+            if True:
                 tag = f"{code}|{a}"
-                # La tranche en cours est relue toutes les 6 heures (nouveaux matchs) ; les autres une seule fois.
+                # Les deux tranches les plus récentes (28 jours) sont relues toutes les 6 heures : nouveaux matchs et tirs
+                # (une tranche lue avant l'ajout des tirs est relue une fois). Les autres, une seule fois.
                 last = state["done"].get(tag)
-                if last and (k > 0 or c.parse(last) > c.NOW - timedelta(hours=6)):
+                if last and (k > 1 or c.parse(last) > c.NOW - timedelta(hours=6)) and (k > 1 or state.get("shots_since", "") <= last):
                     continue
                 if calls >= PER_RUN or time.monotonic() - STARTED > TIME_BUDGET:
                     raise Stop("budget du passage atteint")
@@ -204,6 +227,8 @@ def main():
     except Stop as e:
         seen = f"non relues ({e})"
     total = len(periods(c.NOW)) * len({**LEAGUES, **CUPS})
+    tags = {f"{code}|{a}" for code in {**LEAGUES, **CUPS} for a, _ in periods(c.NOW)}
+    state["done"] = {k: v for k, v in state["done"].items() if k in tags}   # oublie les anciens noms de tranches
     print(f"APIfootball : {calls} appel(s), {added} feuille(s) d'équipe ajoutée(s), {len(state['done'])}/{total} tranches lues ; "
           f"compositions du jour : {seen}")
 

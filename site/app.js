@@ -326,7 +326,7 @@ function renderDiagnostic(d) {
         ${probs(nm) ? `<div class="row" style="gap:14px">${ring(probs(nm).team, { size: 84, text: Math.round(probs(nm).team) + "%", sub: "victoire", tipText: "Estimation du modèle, à 90 minutes" })}</div>` : `<span class="pill">probabilités N/A</span>`}
       </div></section>` : ""}
   ${changesCard(d, i++)}
-  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Cinq volets réunis en une note : résultats, efficacité, jeu sur les 16 critères, mental et physique.", prev: yday?.form ?? null, prevParts: yday?.form_parts ?? null, trend: days.map((x) => ({ label: day(x.date), value: x.form ?? null, tip: `${day(x.date)} : forme ${x.form ?? "N/A"}` })) })}</section>
+  <section class="card c6" style="--i:${i++}">${scoreBlock(f.form_score, { eyebrow: "Note de forme globale", title: "Forme de l'équipe", sub: "Cinq volets réunis en une note : résultats, efficacité, jeu sur les 16 critères, mental et physique.", prev: f.form_score?.before_last?.value ?? null, prevLabel: f.form_score?.before_last ? `avant le dernier match (${f.form_score.before_last.match})` : null, prevParts: null, trend: days.map((x) => ({ label: day(x.date), value: x.form ?? null, tip: `${day(x.date)} : forme ${x.form ?? "N/A"}` })) })}</section>
   <section class="card c6" style="--i:${i++}">${f.motivation_next ? scoreBlock(f.motivation_next, { eyebrow: "Motivation · prochain match", title: `Envie de gagner contre ${short(f.motivation_next.opponent)}`, sub: "Enjeu réel du match, place dans le calendrier, déclarations, confiance, fraîcheur et envie sur le terrain. On mesure ce qui rend la motivation probable, pas la motivation elle-même.", prev: yday?.motivation ?? null, prevParts: yday?.motivation_parts ?? null }) : `<div class="eyebrow">Motivation · prochain match</div><p class="note">Aucun match à venir connu.</p>`}</section>
   ${outlookCard(f.season_outlook, i++)}
   <section class="card c8" style="--i:${i++}">${narrative(diag.narrative, "conclusion_fr", [["forme_fr", "Forme"], ["points_forts_fr", "Points forts"], ["points_faibles_fr", "Points faibles"], ["contexte_fr", "Contexte"]])}</section>
@@ -776,13 +776,13 @@ function components(score, prevParts) {
     <p>${esc(c.raw || "Donnée non disponible : cette composante est sortie du calcul, elle ne compte pas pour zéro.")}</p><p>${esc(c.definition)}</p></div>`; }).join("");
 }
 
-function scoreBlock(score, { eyebrow, title, sub = "", size = 132, prev = null, prevParts = null, trend = null }) {
-  const v = score?.value ?? null;
+function scoreBlock(score, { eyebrow, title, sub = "", size = 132, prev = null, prevParts = null, trend = null, prevLabel = null }) {
+  const v = score?.value ?? null, was = prevLabel || "hier";
   return `<div class="eyebrow">${esc(eyebrow)} ${pill("", "Estimation")} ${conf(score?.confidence)}</div>
-    <div class="row" style="flex-wrap:nowrap">${ring(v, { size, stroke: 14, sub: "/100", color: tone(v), prev, tipText: prev === null ? "" : `Hier : ${prev}/100. Foncé : niveau d'hier. Vif : gain. Clair : perte.` })}
+    <div class="row" style="flex-wrap:nowrap">${ring(v, { size, stroke: 14, sub: "/100", color: tone(v), prev, tipText: prev === null ? "" : `${prevLabel ? "Avant le dernier match" : "Hier"} : ${prev}/100. Foncé : niveau ${prevLabel ? "d'avant" : "d'hier"}. Vif : gain. Clair : perte.` })}
       <div class="grow"><h2>${esc(title)}</h2><p style="margin:4px 0 6px">${delta(v, prev)}</p><p class="sub">${esc(sub)}</p>
       ${v === null ? `<p class="fine">${esc(score?.reason || "N/A")}</p>` : score.coverage_pct < 100 ? `<p class="fine">Calculée sur ${score.coverage_pct} % des composantes, les autres sont N/A.</p>` : ""}</div></div>
-    ${prev !== null ? `<p class="fine"><span class="swatch" style="background:color-mix(in srgb, ${tone(v)} 58%, #000)"></span>niveau d'hier <span class="swatch" style="background:${tone(v)};margin-left:10px"></span>gain <span class="swatch" style="background:${tone(v)};opacity:0.25;margin-left:10px"></span>perte</p>` : `<p class="fine">La comparaison avec la veille apparaîtra demain : il faut deux jours calculés avec la même formule.</p>`}
+    ${prev !== null ? `<p class="fine"><span class="swatch" style="background:color-mix(in srgb, ${tone(v)} 58%, #000)"></span>niveau ${esc(was)} <span class="swatch" style="background:${tone(v)};margin-left:10px"></span>gain <span class="swatch" style="background:${tone(v)};opacity:0.25;margin-left:10px"></span>perte</p>` : `<p class="fine">La comparaison avec la veille apparaîtra demain : il faut deux jours calculés avec la même formule.</p>`}
     ${trend && trend.filter((x) => x.value !== null).length >= 3 ? `<h3>Évolution jour après jour</h3>${areaChart(trend, { max: 100, mid: 50, height: 110 })}` : ""}
     <details class="more"><summary>Voir le détail du calcul</summary>${components(score, prevParts)}</details>`;
 }
@@ -883,10 +883,12 @@ function band(text) {
   const c = teamColor(text), n = parseInt(c.slice(1), 16), lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255;
   return `background:radial-gradient(130% 150% at 0% 0%, color-mix(in srgb, ${c} 82%, #fff) 0%, ${c} 46%, color-mix(in srgb, ${c} 62%, #000) 100%);color:${lum > 0.68 ? "#1c1c1e" : "#fff"}`;
 }
+// Écussons absents de la source habituelle : image publique d'une autre banque, vérifiée à la main.
+const CREST_URL = { 866773: "https://media.api-sports.io/football/teams/1393.png" };
 function crest(id, name, size = 28) {
   // L'écusson s'affiche seul. Les initiales ne servent que de secours, si l'image est absente ou introuvable.
   const ini = short(name).split(/\s+/).map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-  return `<span class="crest ${id ? "" : "none"}" style="--s:${size}px" aria-hidden="true">${id ? `<img src="${Number(id) >= 900000 ? `https://cdn.sportmonks.com/images/soccer/teams/${(Number(id) - 900000) % 32}/${Number(id) - 900000}.png` : `https://crests.football-data.org/${Number(id)}.png`}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('none');this.remove()">` : ""}<b>${esc(ini)}</b></span>`;
+  return `<span class="crest ${id ? "" : "none"}" style="--s:${size}px" aria-hidden="true">${id ? `<img src="${CREST_URL[Number(id)] ? CREST_URL[Number(id)] : Number(id) >= 900000 ? `https://cdn.sportmonks.com/images/soccer/teams/${(Number(id) - 900000) % 32}/${Number(id) - 900000}.png` : `https://crests.football-data.org/${Number(id)}.png`}" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('none');this.remove()">` : ""}<b>${esc(ini)}</b></span>`;
 }
 
 // ---------- filtre des matchs à venir ----------
@@ -998,10 +1000,10 @@ function renderEquipes() {
         <p>${s.standing ? `${esc(s.standing.competition)} · ${s.standing.position}e sur ${s.standing.teams} · ${s.standing.points} pts` : "Classement national N/A"}${s.style ? ` · style ${esc(s.style)}` : ""}</p></div></div>
       <p class="sub" style="margin-top:14px">${s.next ? `Prochain match : ${esc(short(s.next.opponent))}, ${dateTime(s.next.kickoff)} (${s.next.home ? "domicile" : "extérieur"})` : "Aucun match à venir connu"}</p>
       <div class="rings" style="margin:16px 0 6px;grid-template-columns:repeat(3,1fr)">
-        <div>${ring(s.form?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.form?.value), prev: s.prev?.form ?? undefined })}<div class="lab">Forme<br>globale ${trendMark(s.form?.value, s.prev?.form, 0)}</div></div>
+        <div>${ring(s.form?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.form?.value), prev: s.form?.before_last?.value ?? undefined, tipText: s.form?.before_last ? `Avant le dernier match (${s.form.before_last.match}) : ${s.form.before_last.value}/100. Foncé : niveau d'avant. Vif : gain. Clair : perte.` : "" })}<div class="lab">Forme<br>globale ${trendMark(s.form?.value, s.form?.before_last?.value, 0)}</div></div>
         <div>${ring(s.motivation?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.motivation?.value), prev: s.prev?.motivation ?? undefined })}<div class="lab">Motivation<br>prochain match ${trendMark(s.motivation?.value, s.prev?.motivation, 0)}</div></div>
         <div>${ring(s.win_pct ?? null, { size: 96, stroke: 11, text: s.win_pct == null ? null : Math.round(s.win_pct) + "%", color: "var(--green)", prev: s.prev?.win_pct ?? undefined })}<div class="lab">Victoires<br>cette saison ${trendMark(s.win_pct, s.prev?.win_pct, 0)}</div></div></div>
-      ${s.prev?.method_changed ? `<p class="fine">Écarts de forme et de motivation : visibles à partir de demain, la méthode de calcul ayant changé aujourd'hui.</p>` : ""}
+      ${s.form?.before_last ? `<p class="fine">Forme : écart dû au dernier match (${esc(s.form.before_last.match)}).${s.prev?.method_changed ? " Motivation : écart visible à partir de demain, le calcul ayant changé aujourd'hui." : ""}</p>` : s.prev?.method_changed ? `<p class="fine">Écarts de forme et de motivation : visibles à partir de demain, la méthode de calcul ayant changé aujourd'hui.</p>` : ""}
       ${depthLine(s.depth)}
       <div class="row" style="justify-content:space-between;margin-top:10px">${seq(s.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
   }).join("");

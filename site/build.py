@@ -122,7 +122,7 @@ def main():
         facts = (read(DATA / t["slug"] / "diagnosis.json") or {}).get("facts") or {}
         nxt = facts.get("motivation_next") or {}
         table = next((s for s in (facts.get("standings") or {}).values() if s and s["teams"] <= 24), None)
-        return {"form": {k: (facts.get("form_score") or {}).get(k) for k in ("value", "confidence")},
+        return {"form": {k: (facts.get("form_score") or {}).get(k) for k in ("value", "confidence", "before_last")},
                 "motivation": {k: nxt.get(k) for k in ("value", "confidence")},
                 "next": {k: nxt.get(k) for k in ("opponent", "kickoff", "competition", "home")} if nxt else None,
                 "last5": (facts.get("form_last5") or {}).get("sequence"),

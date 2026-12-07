@@ -9,6 +9,7 @@ La motivation ne se mesure pas directement. La note ci-dessous additionne ce qui
 la rend probable (enjeu au classement, série en cours, ton des déclarations,
 fraîcheur). Sa confiance est donc toujours « faible ».
 """
+import math
 from datetime import timedelta
 
 import collect as c
@@ -34,7 +35,7 @@ def team_results(team_id, comps):
                 continue
             home = m["home_id"] == team_id
             gf, ga = (m["home_goals"], m["away_goals"]) if home else (m["away_goals"], m["home_goals"])
-            out.append({"date": m["utc_date"], "competition": code, "home": home,
+            out.append({"id": m.get("id"), "date": m["utc_date"], "competition": code, "home": home,
                         "opponent": m["away"] if home else m["home"],
                         "opponent_id": m["away_id"] if home else m["home_id"],
                         "goals_for": gf, "goals_against": ga, "result": outcome(gf, ga),
@@ -166,14 +167,47 @@ def toward(value, average, best):
     return clamp(50 * value / average if value <= average else 50 + 50 * (value - average) / (best - average))
 
 
-def form_score(results, avg_goals, players=None, play=None, base=None, recent_matches=None, absent=None, load=None):
+RECENT = 3          # la forme se juge sur les 3 derniers matchs : assez récent pour coller au moment présent
+HOME_EDGE = 1.12    # à domicile on marque environ 12 % de plus qu'à l'extérieur (et on encaisse d'autant moins)
+
+
+def match_reading(r, avg_goals):
+    """Lecture d'un match au-delà du score. Renvoie un dict :
+    expected_for / expected_against : buts qu'une équipe moyenne marquerait / encaisserait contre CET adversaire, à ce lieu ;
+    made_for / made_against : buts « de performance », moitié buts réels, moitié buts attendus quand on les a ;
+    result : 0 à 100, points pris corrigés par le niveau de l'adversaire ;
+    chances : 0 à 100, occasions créées moins occasions concédées, comparées à ce qu'on attend contre cet adversaire (50 = normal)."""
+    avg = avg_goals or 1.35
+    side = HOME_EDGE if r["home"] else 1 / HOME_EDGE
+    exp_for = avg * r.get("opp_dfn", 1.0) * side ** 0.5
+    exp_against = avg * r.get("opp_att", 1.0) / side ** 0.5
+    xg = r.get("xg_for") is not None
+    made_for = 0.5 * r["goals_for"] + 0.5 * r["xg_for"] if xg else r["goals_for"]
+    made_against = 0.5 * r["goals_against"] + 0.5 * r["xg_against"] if xg else r["goals_against"]
+    strength = math.sqrt(r.get("opp_att", 1.0) / r.get("opp_dfn", 1.0))   # > 1 : adversaire plus fort que la moyenne
+    result = clamp(100 * POINTS[r["result"]] / 3 + 25 * math.log(strength))
+    cf, ca = (r["xg_for"], r["xg_against"]) if xg else (r["goals_for"], r["goals_against"])
+    chances = clamp(50 + 25 * ((cf - exp_for) - (ca - exp_against)))
+    return {"expected_for": exp_for, "expected_against": exp_against, "made_for": made_for, "made_against": made_against,
+            "result": result, "chances": chances, "xg": xg, "strength": strength}
+
+
+def strength_word(s):
+    return "très fort" if s >= 1.35 else "fort" if s >= 1.12 else "faible" if s <= 0.8 else "très faible" if s <= 0.65 else "moyen"
+
+
+def form_score(results, avg_goals, players=None, play=None, base=None, recent_matches=None, absent=None, load=None, _before=True):
     """Note de forme globale, 0 à 100, en cinq volets : résultats, efficacité, jeu, mental, physique.
 
-    play : note collective sur les 16 critères (moyenne des joueurs, 5 derniers matchs notés), ou None.
+    La forme se juge sur les 3 derniers matchs, sans s'arrêter au score : chaque match est relu avec les buts attendus
+    (qualité des occasions) et le niveau de l'adversaire. Perdre 1-0 en ayant créé 3 buts attendus contre 0,1 reste un
+    bon match offensif ; gagner contre un adversaire très faible compte moins que contre un très fort.
+    play : note collective sur les 16 critères (moyenne des joueurs, 3 derniers matchs notés), ou None.
     base : repères de la compétition (voir baselines). recent_matches : matchs joués sur 14 jours."""
-    last, prev = results[-5:], results[-10:-5]
-    r5, rs = record(last), record(results)
-    ppg = lambda rows: sum(POINTS[r["result"]] for r in rows) / len(rows)
+    last, prev = results[-RECENT:], results[-2 * RECENT:-RECENT]
+    rl, rp = [match_reading(r, avg_goals) for r in last], [match_reading(r, avg_goals) for r in prev]
+    r3, rs = record(last), record(results)
+    mean = lambda xs: sum(xs) / len(xs)
     ht = [r for r in results if r.get("ht_for") is not None]
     behind = [POINTS[r["result"]] for r in ht if r["ht_for"] < r["ht_against"]]
     ahead = [POINTS[r["result"]] for r in ht if r["ht_for"] > r["ht_against"]]
@@ -181,27 +215,45 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
     second = [(r["goals_for"] - r["ht_for"]) - (r["goals_against"] - r["ht_against"]) for r in ht]
     base = base or {}
     ok = lambda rows, k: len(rows) >= k
+    perf = lambda rows: mean([0.5 * x["result"] + 0.5 * x["chances"] for x in rows])
+    n_xg = sum(x["xg"] for x in rl)
+    opp_txt = "" if not rl else " ; adversaires : " + ", ".join(f"{r['opponent']} ({strength_word(x['strength'])})" for r, x in zip(last, rl))
+    xg_txt = "" if not rl else " ; ".join(
+        f"{r['goals_for']}-{r['goals_against']} contre {r['opponent']}"
+        + (f", buts attendus {r['xg_for']:.2f} à {r['xg_against']:.2f}{' (estimés d’après les tirs)' if r.get('xg_estimated') else ''}" if x["xg"] else ", buts attendus inconnus")
+        for r, x in zip(last, rl))
+    att_ratio = None if not rl else 0.6 * sum(x["made_for"] for x in rl) / sum(x["expected_for"] for x in rl) + (
+        0.4 * rs["goals_for_per_game"] / avg_goals if avg_goals else 0.4)
+    def_ratio = None if not rl else 0.6 * sum(x["made_against"] for x in rl) / sum(x["expected_against"] for x in rl) + (
+        0.4 * rs["goals_against_per_game"] / avg_goals if avg_goals else 0.4)
     parts = [
-        part("recent", "Résultats · 5 derniers matchs", 18, None if not r5 else 100 * ppg(last) / 3,
-             None if not r5 else f"{sum(POINTS[r['result']] for r in last)} pts sur {3 * len(last)} possibles",
-             "points pris sur les 5 derniers matchs, rapportés au maximum"),
-        part("season", "Résultats · saison (historique)", 10, None if not rs else 100 * rs["points_per_game"] / 3,
+        part("recent", "Résultats · 3 derniers matchs", 14, None if not rl else mean([x["result"] for x in rl]),
+             None if not rl else f"{sum(POINTS[r['result']] for r in last)} pts sur {3 * len(last)}{opp_txt}",
+             "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus "
+             "quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)"),
+        part("chances", "Occasions · 3 derniers matchs", 10, None if not rl else mean([x["chances"] for x in rl]),
+             None if not rl else xg_txt,
+             "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les "
+             "mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. "
+             "Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs "
+             "(dans la surface et cadrés) ; sans tirs connus, on prend les buts réels" + ("" if n_xg == len(rl) else f" ({len(rl) - n_xg} match(s) concerné(s))")),
+        part("season", "Résultats · saison (historique)", 8, None if not rs else 100 * rs["points_per_game"] / 3,
              None if not rs else f"{rs['points_per_game']} pt par match sur {rs['played']} matchs",
              "points par match depuis le début de la saison, rapportés à 3"),
-        part("trend", "Résultats · dynamique", 8, None if len(prev) < 5 else clamp(50 + 25 * (ppg(last) - ppg(prev)) + 20 * (ppg(last) - 1.5)),
-             None if len(prev) < 5 else f"{round(ppg(last), 2)} pt par match sur les 5 derniers, {round(ppg(prev), 2)} sur les 5 d'avant",
-             "évolution entre les 5 derniers matchs et les 5 précédents, relevée ou abaissée selon le niveau actuel : "
-             "rester stable à 2,5 points par match vaut mieux que rester stable à 1 ; 50 = stable à un niveau moyen"),
-        part("attack", "Efficacité · attaque", 8,
-             None if not r5 or not avg_goals else above(( 0.5 * r5["goals_for_per_game"] + 0.5 * rs["goals_for_per_game"]) / avg_goals, 1.75),
-             None if not r5 or not avg_goals else f"{r5['goals_for_per_game']} but par match sur les 5 derniers, {rs['goals_for_per_game']} sur la saison, "
-                                                    f"moyenne des compétitions {round(avg_goals, 2)}",
-             "buts marqués par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 1,75 fois la moyenne (niveau des meilleures attaques)"),
-        part("defense", "Efficacité · défense", 8,
-             None if not r5 or not avg_goals else below((0.5 * r5["goals_against_per_game"] + 0.5 * rs["goals_against_per_game"]) / avg_goals, 0.4),
-             None if not r5 or not avg_goals else f"{r5['goals_against_per_game']} but encaissé par match sur les 5 derniers, {rs['goals_against_per_game']} sur la saison, "
-                                                    f"moyenne {round(avg_goals, 2)}",
-             "buts encaissés par match, moitié 5 derniers matchs, moitié saison ; 50 = la moyenne, 100 = 0,4 fois la moyenne (niveau des meilleures défenses)"),
+        part("trend", "Dynamique · 3 derniers contre 3 d'avant", 6, None if len(rp) < RECENT else clamp(50 + 0.5 * (perf(rl) - perf(rp)) + 0.3 * (perf(rl) - 50)),
+             None if len(rp) < RECENT else f"performance {round(perf(rl))}/100 sur les 3 derniers matchs, {round(perf(rp))}/100 sur les 3 d'avant",
+             "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs "
+             "et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen"),
+        part("attack", "Efficacité · attaque", 7, None if att_ratio is None else above(att_ratio, 1.75),
+             None if att_ratio is None else f"{round(mean([x['made_for'] for x in rl]), 2)} but de performance par match sur les 3 derniers, "
+                                           f"{round(mean([x['expected_for'] for x in rl]), 2)} attendu contre ces adversaires ; {rs['goals_for_per_game']} but par match sur la saison",
+             "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre "
+             "les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne"),
+        part("defense", "Efficacité · défense", 7, None if def_ratio is None else below(def_ratio, 0.4),
+             None if def_ratio is None else f"{round(mean([x['made_against'] for x in rl]), 2)} but de performance encaissé par match sur les 3 derniers, "
+                                           f"{round(mean([x['expected_against'] for x in rl]), 2)} attendu contre ces adversaires ; {rs['goals_against_per_game']} encaissé par match sur la saison",
+             "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne "
+             "encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne"),
         part("play", "Jeu · 16 critères collectifs", 18, None if not play else play["value"],
              None if not play else f"moyenne des joueurs sur {play['matches']} match(s) noté(s) cette saison",
              "moyenne, pondérée par le temps de jeu, des notes des joueurs sur les 16 critères ; 50 = niveau médian. "
@@ -239,7 +291,14 @@ def form_score(results, avg_goals, players=None, play=None, base=None, recent_ma
              None if recent_matches is None else f"{recent_matches} match(s) joué(s) sur les 14 derniers jours",
              "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées"),
     ]
-    return compose(parts, "moyen")
+    out = compose(parts, "moyen")
+    if _before and len(results) > RECENT:
+        # Même formule, sans le dernier match : montre ce que ce match a changé (comparaison toujours valable,
+        # même le jour où la formule est réglée).
+        b = form_score(results[:-1], avg_goals, players, play, base, recent_matches, absent, load, _before=False)
+        out["before_last"] = {"value": b.get("value"), "match": f"{last[-1]['goals_for']}-{last[-1]['goals_against']} contre {last[-1]['opponent']}",
+                              "date": last[-1]["date"]}
+    return out
 
 
 def tone_of_statements(events):
