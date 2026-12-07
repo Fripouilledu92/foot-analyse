@@ -2,15 +2,15 @@
  "competition": "UEFA Champions League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-07T14:36:02Z",
+   "fetched_at": "2026-12-07T23:35:30Z",
    "link": "https://www.sportsmole.co.uk/football/bayern-munich/champions-league/preview/bayern-vs-slavia-prague-prediction-team-news-lineups_610642.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 5,
-    "availability": 64,
-    "doubtful": 2,
-    "factor": 0.896,
-    "factor_defense": 1.029,
+    "availability": 62,
+    "doubtful": 3,
+    "factor": 0.895,
+    "factor_defense": 1.032,
     "goal_share_missing_pct": 40.0,
     "list": [
      {
@@ -67,7 +67,7 @@
       "key": false,
       "missed": 0,
       "player": "Adonija Ouanda",
-      "reason": "raison non précisée",
+      "reason": "ischio-jambiers",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -82,9 +82,24 @@
       "key": false,
       "missed": 0,
       "player": "Tomas Chory",
-      "reason": "problèmes disciplinaires",
+      "reason": "raison non précisée",
       "seen": null,
       "status": "absent",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Without Kane",
+      "reason": "malade",
+      "seen": null,
+      "status": "incertain",
       "weight": "faible",
       "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      },
@@ -122,14 +137,14 @@
     "raw_factor": 0.8
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 7,
-    "availability": 40,
-    "doubtful": 1,
-    "factor": 0.757,
-    "factor_defense": 0.98,
-    "goal_share_missing_pct": 29.5,
+    "absent": 8,
+    "availability": 36,
+    "doubtful": 0,
+    "factor": 0.749,
+    "factor_defense": 0.986,
+    "goal_share_missing_pct": 36.4,
     "list": [
      {
       "assists": 10,
@@ -178,6 +193,28 @@
      {
       "assists": 0,
       "chance_matches": 12,
+      "chance_share_pct": 2.7,
+      "chances_created": 6,
+      "goals": 3,
+      "key": true,
+      "missed": 1,
+      "player": "Dayot Upamecano",
+      "reason": "genou",
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 1.0,
+       "goals_for": 1.0,
+       "goals_for_season": 2.59,
+       "matches": 1,
+       "points_per_game": 3.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 1 match(s) : 1,0 but(s) marqué(s) par match contre 2,59 en moyenne, 0,0 encaissé(s) contre 1,0 (trop peu de matchs pour en tirer une conclusion : non compté) ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 12,
       "chance_share_pct": 7.7,
       "chances_created": 17,
       "goals": 2,
@@ -206,7 +243,7 @@
       "key": false,
       "missed": 8,
       "player": "Jamal Musiala",
-      "reason": "raison non précisée",
+      "reason": "ischio-jambiers",
       "seen": {
        "goals_against": 1.0,
        "goals_against_season": 1.0,
@@ -284,31 +321,9 @@
       "status": "absent",
       "weight": "faible",
       "why": "sans lui sur 3 match(s) : 3,33 but(s) marqué(s) par match contre 2,59 en moyenne, 0,67 encaissé(s) contre 1,0 ; a déjà manqué environ 3 des 17 matchs joués ; titulaire habituel d'après les feuilles de match observées"
-     },
-     {
-      "assists": 0,
-      "chance_matches": 12,
-      "chance_share_pct": 2.7,
-      "chances_created": 6,
-      "goals": 3,
-      "key": true,
-      "missed": 1,
-      "player": "Dayot Upamecano",
-      "reason": "genou",
-      "seen": {
-       "goals_against": 0.0,
-       "goals_against_season": 1.0,
-       "goals_for": 1.0,
-       "goals_for_season": 2.59,
-       "matches": 1,
-       "points_per_game": 3.0
-      },
-      "status": "incertain",
-      "weight": "moyen",
-      "why": "sans lui sur 1 match(s) : 1,0 but(s) marqué(s) par match contre 2,59 en moyenne, 0,0 encaissé(s) contre 1,0 (trop peu de matchs pour en tirer une conclusion : non compté) ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 0.852
+    "raw_factor": 0.818
    }
   },
   "breaking": [
@@ -326,7 +341,7 @@
      }
     ],
     "team": "SK Slavia Praha",
-    "time": "2026-12-07T14:36:02Z",
+    "time": "2026-12-07T23:35:30Z",
     "title": "Danijel Sturm forfait"
    },
    {
@@ -343,8 +358,25 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-07T14:36:02Z",
+    "time": "2026-12-07T23:35:30Z",
     "title": "Alphonso Davies forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Dayot Upamecano (3 buts, 0 passes décisives) est annoncé absent : genou.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-07T23:35:30Z",
+    "title": "Dayot Upamecano forfait"
    },
    {
     "confirmed": true,
@@ -360,7 +392,7 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-07T14:36:02Z",
+    "time": "2026-12-07T23:35:30Z",
     "title": "Ismael Saibari forfait"
    },
    {
@@ -377,7 +409,7 @@
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-07T14:36:02Z",
+    "time": "2026-12-07T23:35:30Z",
     "title": "Harry Kane forfait"
    },
    {
@@ -454,7 +486,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 44,
-    "team": 61
+    "team": 60
    },
    "motivation": {
     "confidence": "faible",
@@ -477,9 +509,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 5.5,
-    "draw": 9.6,
-    "home": -15.1
+    "away": 5.8,
+    "draw": 9.8,
+    "home": -15.6
    },
    "implied": {
     "away": 6.8,
@@ -488,9 +520,9 @@
    },
    "margin_pct": 8.8,
    "model": {
-    "away": 12.3,
-    "draw": 19.3,
-    "home": 68.4
+    "away": 12.6,
+    "draw": 19.5,
+    "home": 67.9
    },
    "odds": {
     "away": 13.5,
@@ -531,46 +563,46 @@
      "draw": 17.8,
      "home_win": 69.0
     },
-    "factor_away": 0.878,
-    "factor_home": 0.779,
+    "factor_away": 0.882,
+    "factor_home": 0.773,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.2,
-   "away_win": 12.3,
+   "away_clean_sheet": 8.4,
+   "away_win": 12.6,
    "base": {
     "away_win": 13.2,
     "draw": 17.8,
     "home_win": 69.0
    },
-   "both_score": 51.6,
+   "both_score": 51.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 26,
-    "goal_shift_pct": 14.9,
-    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +17 devient +26 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 25,
+    "goal_shift_pct": 14.7,
+    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +16 devient +25 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 58
    },
-   "draw": 19.3,
+   "draw": 19.5,
    "expected_goals": {
     "away": 0.82,
-    "home": 2.51
+    "home": 2.48
    },
-   "home_clean_sheet": 43.9,
-   "home_win": 68.4,
+   "home_clean_sheet": 43.8,
+   "home_win": 67.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.2
+     "probability": 11.3
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 1,
@@ -580,7 +612,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 9.0
+     "probability": 9.1
     },
     {
      "away": 1,
@@ -593,39 +625,39 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.6,
+   "over_2_5": 64.0,
    "score_grid": [
     [
-     3.6,
-     2.9,
-     1.2,
+     3.7,
+     3.0,
+     1.3,
      0.3,
      0.1
     ],
     [
-     9.0,
-     7.4,
-     3.0,
-     0.8,
+     9.1,
+     7.5,
+     3.1,
+     0.9,
      0.2
     ],
     [
-     11.2,
+     11.3,
      9.3,
      3.8,
-     1.0,
+     1.1,
      0.2
     ],
     [
-     9.4,
+     9.3,
      7.7,
      3.2,
      0.9,
      0.2
     ],
     [
-     5.9,
-     4.9,
+     5.8,
+     4.8,
      2.0,
      0.5,
      0.1
@@ -640,24 +672,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 14.2,
-     "detail": "12 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 18.7,
-     "home_win": 67.2,
+     "away_win": 14.4,
+     "detail": "13 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 18.8,
+     "home_win": 66.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 10.2,
-     "detail": "forme : avantage FC Bayern München (26 pts) ; motivation et enjeu : avantage FC Bayern München (58 pts)",
-     "draw": 15.8,
-     "home_win": 74.0,
+     "away_win": 10.4,
+     "detail": "forme : avantage FC Bayern München (25 pts) ; motivation et enjeu : avantage FC Bayern München (58 pts)",
+     "draw": 16.1,
+     "home_win": 73.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 12.3,
+     "away_win": 12.6,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 19.3,
-     "home_win": 68.4,
+     "draw": 19.5,
+     "home_win": 67.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -670,9 +702,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 10.2,
-     "draw": 15.8,
-     "home_win": 74.0
+     "away_win": 10.4,
+     "draw": 16.1,
+     "home_win": 73.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -875,8 +907,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "5 absent(s) et 2 incertain(s) annoncés ; 40.0 % des buts de l'équipe manquants",
-       "value": 64,
+       "raw": "5 absent(s) et 3 incertain(s) annoncés ; 40.0 % des buts de l'équipe manquants",
+       "value": 62,
        "weight": 7
       },
       {
@@ -899,7 +931,7 @@
      "confidence": "faible",
      "coverage_pct": 68,
      "kind": "estimation",
-     "value": 42
+     "value": 41
     },
     "motivation": {
      "components": [
@@ -1084,7 +1116,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-07T14:36:02Z",
+   "fetched_at": "2026-12-07T23:35:30Z",
    "link": "https://www.sportsmole.co.uk/football/bayern-munich/champions-league/preview/bayern-vs-slavia-prague-prediction-team-news-lineups_610642.html",
    "opponent": {
     "lines": [
@@ -1322,7 +1354,7 @@
      "impact": "moyen",
      "nb_sources": 12,
      "personnes": [
-      "Luis Díaz"
+      "Luis Diaz"
      ],
      "resume": "Luis Diaz explique pourquoi il a rejoint le Bayern Munich.",
      "ton": "positif"
@@ -1632,8 +1664,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "7 absent(s) et 1 incertain(s) annoncés ; 29.5 % des buts de l'équipe manquants",
-       "value": 40,
+       "raw": "8 absent(s) et 0 incertain(s) annoncés ; 36.4 % des buts de l'équipe manquants",
+       "value": 36,
        "weight": 7
       },
       {
@@ -1995,5 +2027,5 @@
  "opponent": "SK Slavia Praha",
  "opponent_fd_id": 930,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T22:32:09Z"
+ "updated_at": "2026-12-07T23:36:13Z"
 }

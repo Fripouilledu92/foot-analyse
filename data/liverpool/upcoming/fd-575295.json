@@ -1,8 +1,173 @@
 {
  "competition": "UEFA Champions League",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-07T23:35:30Z",
+   "link": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 4,
+    "availability": 57,
+    "doubtful": 1,
+    "factor": 0.907,
+    "factor_defense": 1.1,
+    "goal_share_missing_pct": 10.5,
+    "list": [
+     {
+      "assists": 3,
+      "chance_matches": 14,
+      "chance_share_pct": 8.1,
+      "chances_created": 15,
+      "goals": 1,
+      "key": true,
+      "missed": 5,
+      "player": "Cody Gakpo",
+      "reason": "mollet",
+      "seen": {
+       "goals_against": 1.6,
+       "goals_against_season": 1.32,
+       "goals_for": 1.4,
+       "goals_for_season": 2.0,
+       "matches": 5,
+       "points_per_game": 1.4
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 5 match(s) : 1,4 but(s) marqué(s) par match contre 2,0 en moyenne, 1,6 encaissé(s) contre 1,32 ; a déjà manqué environ 5 des 19 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 7.5,
+      "chances_created": 14,
+      "goals": 3,
+      "key": true,
+      "missed": 3,
+      "player": "Conor Bradley",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 2.33,
+       "goals_against_season": 1.32,
+       "goals_for": 1.33,
+       "goals_for_season": 2.0,
+       "matches": 3,
+       "points_per_game": 0.67
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 3 match(s) : 1,33 but(s) marqué(s) par match contre 2,0 en moyenne, 2,33 encaissé(s) contre 1,32 ; a déjà manqué environ 3 des 19 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 1,
+      "player": "Hugo Ekitike",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 3.0,
+       "goals_against_season": 1.32,
+       "goals_for": 0.0,
+       "goals_for_season": 2.0,
+       "matches": 1,
+       "points_per_game": 0.0
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 1 match(s) : 0,0 but(s) marqué(s) par match contre 2,0 en moyenne, 3,0 encaissé(s) contre 1,32 (trop peu de matchs pour en tirer une conclusion : non compté) ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Giovanni Leoni",
+      "reason": "raison non précisée",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 2.7,
+      "chances_created": 5,
+      "goals": 0,
+      "key": false,
+      "missed": 6,
+      "player": "Ryan Gravenberch",
+      "reason": "suspendu",
+      "seen": {
+       "goals_against": 1.17,
+       "goals_against_season": 1.32,
+       "goals_for": 2.0,
+       "goals_for_season": 2.0,
+       "matches": 6,
+       "points_per_game": 2.17
+      },
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 6 match(s) : 2,0 but(s) marqué(s) par match contre 2,0 en moyenne, 1,17 encaissé(s) contre 1,32 ; a déjà manqué environ 6 des 19 matchs joués"
+     }
+    ],
+    "raw_factor": 0.947
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Conor Bradley (3 buts, 0 passes décisives) est annoncé absent : raison non précisée.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-07T23:35:30Z",
+    "title": "Conor Bradley forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Cody Gakpo (1 buts, 3 passes décisives) est annoncé absent : mollet.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-07T23:35:30Z",
+    "title": "Cody Gakpo forfait"
+   }
+  ],
   "common_opponents": {
    "count": 1,
    "matches": [
@@ -32,7 +197,6 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -45,9 +209,10 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 78,
+    "opponent": 80,
     "team": 55
    },
    "motivation": {
@@ -71,9 +236,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.0,
-    "draw": -0.2,
-    "home": -7.7
+    "away": 11.4,
+    "draw": 1.3,
+    "home": -12.6
    },
    "implied": {
     "away": 16.3,
@@ -82,9 +247,9 @@
    },
    "margin_pct": 11.3,
    "model": {
-    "away": 24.3,
-    "draw": 19.3,
-    "home": 56.4
+    "away": 27.7,
+    "draw": 20.8,
+    "home": 51.5
    },
    "odds": {
     "away": 5.5,
@@ -112,30 +277,40 @@
    "round": "LEAGUE_STAGE"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 24.5,
+     "draw": 19.4,
+     "home_win": 56.1
+    },
+    "factor_away": 1.1,
+    "factor_home": 0.907,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 11.6,
-   "away_win": 24.3,
+   "away_clean_sheet": 14.2,
+   "away_win": 27.7,
    "base": {
     "away_win": 24.5,
     "draw": 19.4,
     "home_win": 56.1
    },
-   "both_score": 66.9,
+   "both_score": 65.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 2,
-    "goal_shift_pct": 0.2,
-    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.68) : l'écart de forme brut de -23 devient +2 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 1,
+    "goal_shift_pct": -0.0,
+    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.68) : l'écart de forme brut de -25 devient +1 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -1
    },
-   "draw": 19.3,
+   "draw": 20.8,
    "expected_goals": {
-    "away": 1.41,
-    "home": 2.16
+    "away": 1.42,
+    "home": 1.95
    },
-   "home_clean_sheet": 24.3,
-   "home_win": 56.4,
+   "home_clean_sheet": 24.2,
+   "home_win": 51.5,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -154,28 +329,28 @@
    "likely_scores": [
     {
      "away": 1,
+     "home": 1,
+     "probability": 9.5
+    },
+    {
+     "away": 1,
      "home": 2,
      "probability": 9.3
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 1,
-     "probability": 8.6
-    },
-    {
-     "away": 1,
-     "home": 3,
      "probability": 6.7
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 6.5
+     "home": 1,
+     "probability": 6.7
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.5
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -183,41 +358,41 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.2,
+   "over_2_5": 65.4,
    "score_grid": [
     [
-     2.8,
-     4.0,
-     2.8,
-     1.3,
-     0.5
+     3.4,
+     4.9,
+     3.5,
+     1.6,
+     0.6
     ],
     [
-     6.1,
-     8.6,
-     6.1,
-     2.9,
-     1.0
+     6.7,
+     9.5,
+     6.7,
+     3.2,
+     1.1
     ],
     [
-     6.5,
+     6.6,
      9.3,
-     6.5,
+     6.6,
      3.1,
      1.1
     ],
     [
-     4.7,
-     6.7,
-     4.7,
-     2.2,
-     0.8
+     4.3,
+     6.0,
+     4.3,
+     2.0,
+     0.7
     ],
     [
-     2.5,
-     3.6,
-     2.5,
-     1.2,
+     2.1,
+     3.0,
+     2.1,
+     1.0,
      0.4
     ]
    ],
@@ -230,17 +405,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 24.9,
-     "detail": "forme : avantage Liverpool FC (2 pts) ; motivation et enjeu : avantage FC Porto (1 pts)",
-     "draw": 20.6,
-     "home_win": 54.5,
+     "away_win": 31.1,
+     "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 21.8,
+     "home_win": 47.1,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 28.0,
+     "detail": "forme : avantage Liverpool FC (1 pts) ; motivation et enjeu : avantage FC Porto (1 pts)",
+     "draw": 22.0,
+     "home_win": 50.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 24.3,
+     "away_win": 27.7,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 19.3,
-     "home_win": 56.4,
+     "draw": 20.8,
+     "home_win": 51.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -253,9 +435,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 24.9,
-     "draw": 20.6,
-     "home_win": 54.5
+     "away_win": 28.0,
+     "draw": 22.0,
+     "home_win": 50.0
     },
     "effect": "favori renforcé",
     "home": {
@@ -390,7 +572,7 @@
      "before_last": {
       "date": "2026-12-05T18:00:00Z",
       "match": "2-2 contre CD Santa Clara",
-      "value": 82
+      "value": 84
      },
      "components": [
       {
@@ -485,8 +667,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -507,9 +689,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 78
+     "value": 80
     },
     "motivation": {
      "components": [
@@ -828,7 +1010,57 @@
     "won": 2
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-07T23:35:30Z",
+   "link": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html",
+   "opponent": {
+    "lines": [
+     1,
+     4,
+     3,
+     3
+    ],
+    "name": "Porto",
+    "xi": [
+     "D Costa",
+     "A Costa",
+     "Bednarek",
+     "Kiwior",
+     "Sanusi",
+     "Rosario",
+     "Veiga",
+     "Froholdt",
+     "Pepe",
+     "Samu",
+     "Pietuszewski"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Liverpool",
+    "xi": [
+     "Alisson",
+     "Araujo",
+     "Jacquet",
+     "Van Dijk",
+     "Tsimikas",
+     "Mac Allister",
+     "Nyoni",
+     "Barcola",
+     "Wirtz",
+     "Ngumoha",
+     "Isak"
+    ]
+   },
+   "updated": "07 Dec 2026 23:30"
+  },
   "team": {
    "events": [
     {
@@ -1035,7 +1267,7 @@
       "Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitiké",
+      "Hugo Ekitike",
       "Leoni",
       "Meunier"
      ],
@@ -1274,7 +1506,7 @@
      "before_last": {
       "date": "2026-12-05T12:30:00Z",
       "match": "0-3 contre Chelsea FC",
-      "value": 70
+      "value": 69
      },
      "components": [
       {
@@ -1369,8 +1601,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "4 absent(s) et 1 incertain(s) annoncés ; 10.5 % des buts de l'équipe manquants",
+       "value": 57,
        "weight": 7
       },
       {
@@ -1391,7 +1623,7 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
      "value": 57
     },
@@ -1744,5 +1976,5 @@
  "opponent": "FC Porto",
  "opponent_fd_id": 503,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T22:32:09Z"
+ "updated_at": "2026-12-07T23:36:13Z"
 }
