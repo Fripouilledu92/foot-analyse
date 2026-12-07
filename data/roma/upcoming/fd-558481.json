@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 53,
-    "team": 55
+    "opponent": 61,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -191,36 +191,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.0,
-   "away_win": 22.9,
+   "away_clean_sheet": 16.2,
+   "away_win": 23.4,
    "base": {
     "away_win": 23.4,
     "draw": 19.1,
     "home_win": 57.5
    },
-   "both_score": 58.5,
+   "both_score": 58.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 2,
-    "goal_shift_pct": 0.7,
+    "goal_shift_pct": -0.0,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": -3
    },
-   "draw": 18.9,
+   "draw": 19.1,
    "expected_goals": {
-    "away": 1.19,
-    "home": 1.83
+    "away": 1.2,
+    "home": 1.82
    },
-   "home_clean_sheet": 30.3,
-   "home_win": 58.2,
+   "home_clean_sheet": 30.1,
+   "home_win": 57.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.6
+     "probability": 10.7
     },
     {
      "away": 1,
@@ -240,7 +240,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 6.3
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -248,20 +248,20 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.2,
+   "over_2_5": 58.1,
    "score_grid": [
     [
      4.9,
-     5.8,
+     5.9,
      3.5,
      1.4,
      0.4
     ],
     [
      8.9,
-     10.6,
-     6.3,
-     2.5,
+     10.7,
+     6.4,
+     2.6,
      0.8
     ],
     [
@@ -272,14 +272,14 @@
      0.7
     ],
     [
-     5.0,
+     4.9,
      5.9,
      3.5,
      1.4,
      0.4
     ],
     [
-     2.3,
+     2.2,
      2.7,
      1.6,
      0.6,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 24.8,
-     "detail": "forme : avantage AS Roma (2 pts) ; motivation et enjeu : avantage AS Roma (2 pts)",
-     "draw": 22.9,
-     "home_win": 52.3,
+     "away_win": 25.2,
+     "detail": "forme : avantage AS Roma (2 pts) ; motivation et enjeu : avantage Juventus FC (3 pts)",
+     "draw": 23.0,
+     "home_win": 51.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 22.9,
+     "away_win": 23.4,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 18.9,
-     "home_win": 58.2,
+     "draw": 19.1,
+     "home_win": 57.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 24.8,
-     "draw": 22.9,
-     "home_win": 52.3
+     "away_win": 25.2,
+     "draw": 23.0,
+     "home_win": 51.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 139,
+    "matches": 138,
     "with_xg": 130
    }
   },
@@ -486,8 +486,8 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 61/100 sur les 3 derniers matchs, 59/100 sur les 3 d'avant",
-       "value": 54,
+       "raw": "performance 61/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
+       "value": 55,
        "weight": 6
       },
       {
@@ -502,7 +502,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.1 but de performance encaissé par match sur les 3 derniers, 1.27 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+       "raw": "1.1 but de performance encaissé par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
        "value": 67,
        "weight": 7
       },
@@ -518,7 +518,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 30,
        "weight": 5
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 57 % de chances en cas de victoire, 42 % en cas de défaite, soit 15 points d'écart",
-       "value": 42,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 62 % de chances en cas de victoire, 41 % en cas de défaite, soit 22 points d'écart",
+       "value": 56,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 53
+     "value": 61
     },
     "rest_days": 5.0,
     "win_stats": {
@@ -1540,7 +1540,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -1604,8 +1604,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 53 % de chances en cas de victoire, 40 % en cas de défaite, soit 13 points d'écart",
-       "value": 50,
+       "raw": "objectif le plus en jeu : Titre ; 52 % de chances en cas de victoire, 37 % en cas de défaite, soit 15 points d'écart",
+       "value": 55,
        "weight": 35
       },
       {
@@ -1652,7 +1652,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 61
+     "value": 63
     },
     "rest_days": 6.3,
     "win_stats": {
@@ -1954,5 +1954,5 @@
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T21:48:07Z"
+ "updated_at": "2026-12-07T22:04:52Z"
 }
