@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Championnat de Belgique, que nos deux sources habituelles de calendrier ne couvrent pas.
+"""Championnats de Belgique et de Turquie, que nos deux sources habituelles de calendrier ne couvrent pas.
 
   - Matchs joués, scores, buts attendus, tirs : fichier public de la saison sur football-data.co.uk.
   - Matchs à venir : ceux que Winamax propose déjà (date, heure, équipes), soit environ dix jours d'avance.
     Ce n'est donc pas un calendrier complet de la saison : seulement les prochains matchs.
   - Classement : calculé d'après les résultats.
 
-Le tout est écrit au même format que les autres championnats, sous le code BEL. Une équipe déjà suivie
-(Club Bruges, connu par la Ligue des champions) garde son identifiant ; les autres en reçoivent un, stable,
+Le tout est écrit au même format que les autres championnats, sous les codes BEL et TR1. Une équipe déjà suivie
+(Club Bruges, Galatasaray, connus par la Ligue des champions) garde son identifiant ; les autres en reçoivent un, stable,
 tiré de leur nom. Lu avec Obscura en mode normal, toutes les trois heures.
 """
 import csv
@@ -21,14 +21,18 @@ import collect as c
 import feeds
 import odds
 
-CODE, NAME, FILE, TOURNAMENT = "BEL", "Pro League (Belgique)", "B1", "Jupiler Pro League"
-OFFSET = 800000
 # Noms employés par Winamax -> noms du fichier de résultats
 FRENCH = {"club bruges": "Club Brugge", "cercle bruges": "Cercle Brugge", "malines": "Mechelen", "courtrai": "Kortrijk", "la gantoise": "Gent",
           "gand": "Gent", "anvers": "Antwerp", "royal antwerp": "Antwerp", "louvain": "Oud-Heverlee Leuven", "oh louvain": "Oud-Heverlee Leuven",
           "saint trond": "St Truiden", "union saint gilloise": "St. Gilloise", "la louviere": "RAAL La Louviere", "raal la louviere": "RAAL La Louviere",
           "standard de liege": "Standard", "standard liege": "Standard", "zulte waregem": "Waregem", "sk beveren": "Beveren", "lommel": "Lommel SK",
           "sporting charleroi": "Charleroi", "krc genk": "Genk", "rsc anderlecht": "Anderlecht"}
+
+
+# code, nom affiché, fichier football-data.co.uk, nom du championnat chez Winamax, décalage des identifiants, noms Winamax
+LEAGUES = [("BEL", "Pro League (Belgique)", "B1", "Jupiler Pro League", 800000, FRENCH, "Belgique"),
+           ("TR1", "Süper Lig (Turquie)", "T1", "Süper Lig", 6000000, {}, "Turquie")]
+OFFSET = 800000
 
 
 def team_id(name, followed):
@@ -53,9 +57,15 @@ def num(v):
 
 
 def main():
+    global CODE, NAME, FILE, TOURNAMENT, OFFSET, NAMES, LABEL
     if not os.path.exists(feeds.OBSCURA):
-        print("Belgique : navigateur Obscura absent, étape ignorée")
+        print("Belgique, Turquie : navigateur Obscura absent, étape ignorée")
         return
+    for CODE, NAME, FILE, TOURNAMENT, OFFSET, NAMES, LABEL in LEAGUES:
+        one()
+
+
+def one():
     path = c.DATA / "_matches" / f"{CODE}.json"
     old = c.read(path, None)
     if old and old.get("fetched_at", "") >= c.iso(c.NOW - timedelta(hours=3)):
@@ -63,7 +73,7 @@ def main():
     season = (lambda y: f"{y % 100:02d}{(y + 1) % 100:02d}")(c.NOW.year if c.NOW.month >= 7 else c.NOW.year - 1)
     text, err = feeds.run([f"https://www.football-data.co.uk/mmz4281/{season}/{FILE}.csv", "--dump", "original", "--timeout", "25"], 50)
     if text is None:
-        print(f"Belgique : résultats non lus ({err}), le dernier calendrier connu est conservé")
+        print(f"{LABEL} : résultats non lus ({err}), le dernier calendrier connu est conservé")
         return
     followed = [t for t in c.read(c.TEAMS_FILE, []) if CODE in t.get("competitions", [])]
     names, matches, stats = set(), [], {}
@@ -90,8 +100,8 @@ def main():
 
     def ours(label):
         k = odds.news.normalize(label)
-        if k in FRENCH:
-            return FRENCH[k]
+        if k in NAMES:
+            return NAMES[k]
         best = max(names, key=lambda n: odds.likeness([n], label), default=None)
         return best if best and odds.likeness([best], label) >= 0.75 else None
     if not offers:
@@ -135,8 +145,8 @@ def main():
                                                     "fetched_at": c.iso(c.NOW), "finished": finished, "matchday": None, "tables": [{"group": None, "table": ranked}]})
     if not (c.DATA / "_scorers" / f"{CODE}.json").exists():
         c.write(c.DATA / "_scorers" / f"{CODE}.json", {"source": "aucune source gratuite pour les buteurs de ce championnat", "competition": CODE, "scorers": []})
-    print(f"Belgique : {finished} matchs joués, {coming} à venir, {len(ranked)} équipes ; identifiants : "
-          + ", ".join(f"{n}={team_id(n, followed)}" for n in sorted(names) if "Brugge" in n or "Gilloise" in n))
+    print(f"{LABEL} : {finished} matchs joués, {coming} à venir, {len(ranked)} équipes ; équipes suivies : "
+          + (", ".join(f"{n}={team_id(n, followed)}" for n in sorted(names) if team_id(n, followed) < OFFSET) or "aucune"))
 
 
 if __name__ == "__main__":

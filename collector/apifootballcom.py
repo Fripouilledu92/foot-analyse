@@ -30,7 +30,7 @@ import teamdb
 KEY = os.environ.get("APIFOOTBALLCOM_KEY", "")
 BASE = "https://apiv3.apifootball.com/"
 # nos codes -> identifiants APIfootball. Premier League, Bundesliga et Écosse restent chez Sportmonks.
-LEAGUES = {"PD": 302, "SA": 207, "FL1": 168, "DED": 244, "PPL": 266, "BEL": 63}
+LEAGUES = {"PD": 302, "SA": 207, "FL1": 168, "DED": 244, "PPL": 266, "BEL": 63, "TR1": 322}
 CUPS = {"CL": 3, "EL": 4, "ECL": 683}      # matchs ajoutés aux équipes déjà reconnues dans leur championnat
 OFFSET = 5000000                           # identifiant d'équipe APIfootball décalé, pour ne se confondre avec aucun autre
 DB = c.DATA / "_smdb"
