@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Quel est le manque ressenti par Arsenal sans Gabriel Martinelli actuellement ?",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "analyse-absence-gabriel-martinelli",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQTZGdXBOM1FGd2RUZm16d3FnOWNpeVpFOUFYRGpFMUtrS0NnNDlab1N0UjAxMzRxeVdKaXNRaGJNaEVydS1mcHVMLWNPS19DQVo4N24zb2laSlNPTGR6TDV0OFktR2xWR2hYRWd5VjdmLVpKbWVOUW5YNlIxdU52aUlOaGlVbHJLU0FvRlgwRk05QTdhTWJ1VGtHSk9ZSFZwekdyd3d2UG9wMWg5VEdPV0tjVGp3Ym5NNXpJdFo1NnRtRjNoaUxXT1lxV3ZtbmNFRDJNaGYyUVExWE5UUlpmaHJOZ0xGdFhySkpBX0FMaw?oc=5",
+      "media": "DAZN",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Arsenal FC",
+    "time": "2026-12-06T19:41:27Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -870,6 +889,60 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-arteta-serie-sans-victoire",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Mikel Arteta"
+     ],
+     "resume": "Le message fort de Mikel Arteta avant le choc face au Real Madrid.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-mbappe-incertain",
+     "confirme": true,
+     "date": "2026-12-07",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Le Real Madrid retient son souffle pour Kylian Mbappé avant d'affronter Arsenal.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-arteta-garantie-janvier",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Mikel Arteta"
+     ],
+     "resume": "Arteta défend Arsenal en soulignant qu'ils n'ont connu qu'une seule défaite en championnat.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "analyse-absence-gabriel-martinelli",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Gabriel Martinelli"
+     ],
+     "resume": "Quel est le manque ressenti par Arsenal sans Gabriel Martinelli actuellement ?",
+     "ton": "negatif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "avant-match-tottenham-arsenal",
      "confirme": true,
@@ -898,7 +971,7 @@
       "Eberechi Eze",
       "Ezri Konsa",
       "Gabriel Magalhães",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Kai Havertz",
       "Martin Odegaard",
       "Martin Ødegaard",
@@ -938,7 +1011,7 @@
       "Bukayo Saka",
       "Declan Rice",
       "James Maddison",
-      "Martin Zubimendi"
+      "Martín Zubimendi"
      ],
      "resume": "Declan Rice fait son retour pour le match de Tottenham contre Arsenal.",
      "ton": "positif"
@@ -972,20 +1045,6 @@
      ],
      "resume": "Arsenal craint un coup du PSG sur un transfert de 80 millions après que Josh Kroenke a donné le feu vert.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-arteta-garantie-janvier",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [
-      "Mikel Arteta"
-     ],
-     "resume": "Mikel Arteta fait une « garantie » sur le mercato de janvier aux supporters d'Arsenal.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -1429,8 +1488,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 2 négative(s)",
-       "value": 38,
+       "raw": "9 déclaration(s) : 3 positive(s), 3 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1461,7 +1520,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 60
+     "value": 63
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1731,5 +1790,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T12:16:30Z"
+ "updated_at": "2026-12-07T13:09:08Z"
 }

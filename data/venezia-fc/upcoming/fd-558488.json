@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Le groupe de Venezia pour affronter Sassuolo enregistre les retours de Correia et Moreno, tandis que Franjic et Sverko sont absents.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "convoques-venezia-sassuolo",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/venezia-convocati-sassuolo-recuperati-correia-moreno-out-franjic-sverko-2301163",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Venezia FC",
+    "time": "2026-12-06T21:23:52Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -166,16 +185,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 47,
-    "team": 58
+    "opponent": 41,
+    "team": 57
    }
   },
   "head_to_head": [],
@@ -191,8 +210,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 24.4,
-   "away_win": 44.2,
+   "away_clean_sheet": 24.1,
+   "away_win": 43.6,
    "base": {
     "away_win": 43.6,
     "draw": 22.4,
@@ -203,17 +222,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -12,
-    "goal_shift_pct": -0.7,
+    "goal_shift_pct": 0.0,
     "level_note": null,
-    "motivation_gap": 11
+    "motivation_gap": 16
    },
    "draw": 22.4,
    "expected_goals": {
-    "away": 1.63,
-    "home": 1.41
+    "away": 1.62,
+    "home": 1.42
    },
-   "home_clean_sheet": 19.6,
-   "home_win": 33.4,
+   "home_clean_sheet": 19.9,
+   "home_win": 34.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +244,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 9.0
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 7.8
+     "probability": 8.9
     },
     {
      "away": 1,
@@ -238,9 +252,14 @@
      "probability": 7.8
     },
     {
+     "away": 1,
+     "home": 0,
+     "probability": 7.7
+    },
+    {
      "away": 0,
      "home": 1,
-     "probability": 6.7
+     "probability": 6.8
     }
    ],
    "matches_used": {
@@ -248,21 +267,21 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.6,
+   "over_2_5": 58.5,
    "score_grid": [
     [
      4.8,
-     7.8,
+     7.7,
      6.3,
      3.4,
      1.4
     ],
     [
-     6.7,
+     6.8,
      11.0,
-     9.0,
-     4.9,
-     2.0
+     8.9,
+     4.8,
+     1.9
     ],
     [
      4.8,
@@ -272,7 +291,7 @@
      1.4
     ],
     [
-     2.2,
+     2.3,
      3.7,
      3.0,
      1.6,
@@ -281,7 +300,7 @@
     [
      0.8,
      1.3,
-     1.0,
+     1.1,
      0.6,
      0.2
     ]
@@ -295,17 +314,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 42.8,
-     "detail": "forme : avantage AC Monza (12 pts) ; motivation et enjeu : avantage Venezia FC (11 pts)",
+     "away_win": 42.2,
+     "detail": "forme : avantage AC Monza (12 pts) ; motivation et enjeu : avantage Venezia FC (16 pts)",
      "draw": 24.0,
-     "home_win": 33.3,
+     "home_win": 33.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 44.2,
+     "away_win": 43.6,
      "detail": "Contrôle contre Spectacle : favori renforcé",
      "draw": 22.4,
-     "home_win": 33.4,
+     "home_win": 34.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +337,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 42.8,
+     "away_win": 42.2,
      "draw": 24.0,
-     "home_win": 33.3
+     "home_win": 33.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -1086,6 +1105,83 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "venezia-sassuolo-avant-match",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "D'Aversa",
+      "Nicola"
+     ],
+     "resume": "Le match entre Venezia et Sassuolo s'annonce comme un duel décisif pour le maintien.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "retour-adorante",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Andrea Adorante",
+      "Nicola"
+     ],
+     "resume": "L'entraîneur Nicola compte sur le retour d'Adorante, qu'il considère comme une ressource motivée.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "venezia-sassuolo-compo-14e",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Berardi",
+      "Lauberbach",
+      "Yeboah"
+     ],
+     "resume": "Les compositions probables de Venezia-Sassuolo avec le retour de Berardi et un ballottage entre Lauberbach et Yeboah.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "convoques-venezia-sassuolo",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Correia",
+      "Franjic",
+      "Moreno",
+      "Sverko"
+     ],
+     "resume": "Le groupe de Venezia pour affronter Sassuolo enregistre les retours de Correia et Moreno, tandis que Franjic et Sverko sont absents.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-nicola-concentration",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Nicola"
+     ],
+     "resume": "Nicola prévient son équipe de Venezia qu'elle ne doit pas être influencée par les résultats des autres formations.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "juventus-venezia-resultat",
      "confirme": false,
@@ -1109,34 +1205,6 @@
       "Nicola"
      ],
      "resume": "Le Venezia vise des recrutements en janvier alors que Nicola cherche un spécialiste des coups de pied arrêtés.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "venezia-sassuolo-compo-14e",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Berardi",
-      "Lauberbach",
-      "Yeboah"
-     ],
-     "resume": "Les compositions probables de Venezia-Sassuolo avec le retour de Berardi et un ballottage entre Lauberbach et Yeboah.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "venezia-sassuolo-avant-match",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Présentation, pronostic, actualités des équipes et compositions probables pour Venezia contre Sassuolo.",
      "ton": "neutre"
     },
     {
@@ -1424,9 +1492,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "2 déclaration(s) : 0 positive(s), 0 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1454,9 +1522,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 64,
+     "coverage_pct": 87,
      "kind": "estimation",
-     "value": 64
+     "value": 61
     },
     "rest_days": 8.0,
     "win_stats": {
@@ -1649,5 +1717,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T12:16:30Z"
+ "updated_at": "2026-12-07T13:09:08Z"
 }
