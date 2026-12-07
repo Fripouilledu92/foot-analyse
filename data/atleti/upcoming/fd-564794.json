@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 54,
-    "team": 39
+    "opponent": 51,
+    "team": 40
    }
   },
   "head_to_head": [],
@@ -191,36 +191,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 34.5,
-   "away_win": 50.5,
+   "away_clean_sheet": 34.8,
+   "away_win": 50.8,
    "base": {
     "away_win": 49.6,
     "draw": 25.5,
     "home_win": 24.9
    },
-   "both_score": 53.6,
+   "both_score": 53.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 18,
-    "goal_shift_pct": 1.4,
+    "goal_shift_pct": 2.0,
     "level_note": null,
-    "motivation_gap": -15
+    "motivation_gap": -11
    },
-   "draw": 25.3,
+   "draw": 25.2,
    "expected_goals": {
-    "away": 1.7,
+    "away": 1.71,
     "home": 1.06
    },
-   "home_clean_sheet": 18.2,
-   "home_win": 24.2,
+   "home_clean_sheet": 18.0,
+   "home_win": 24.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.4
+     "probability": 11.3
     },
     {
      "away": 1,
@@ -235,12 +235,12 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 9.1
+     "probability": 9.2
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 6.7
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -248,31 +248,31 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 52.3,
+   "over_2_5": 52.4,
    "score_grid": [
     [
      6.3,
      10.7,
-     9.1,
-     5.2,
-     2.2
-    ],
-    [
-     6.7,
-     11.4,
-     9.7,
-     5.5,
+     9.2,
+     5.3,
      2.3
     ],
     [
-     3.6,
-     6.1,
-     5.2,
-     2.9,
-     1.2
+     6.6,
+     11.3,
+     9.7,
+     5.6,
+     2.4
     ],
     [
-     1.3,
+     3.5,
+     6.0,
+     5.1,
+     2.9,
+     1.3
+    ],
+    [
+     1.2,
      2.1,
      1.8,
      1.0,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 52.4,
-     "detail": "forme : avantage Club Atlético de Madrid (18 pts) ; motivation et enjeu : avantage RC Celta de Vigo (15 pts)",
-     "draw": 24.0,
-     "home_win": 23.6,
+     "away_win": 52.8,
+     "detail": "forme : avantage Club Atlético de Madrid (18 pts) ; motivation et enjeu : avantage RC Celta de Vigo (11 pts)",
+     "draw": 23.9,
+     "home_win": 23.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 50.5,
+     "away_win": 50.8,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 25.3,
-     "home_win": 24.2,
+     "draw": 25.2,
+     "home_win": 24.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 52.4,
-     "draw": 24.0,
-     "home_win": 23.6
+     "away_win": 52.8,
+     "draw": 23.9,
+     "home_win": 23.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 150,
+    "matches": 151,
     "with_xg": 141
    }
   },
@@ -547,7 +547,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.21 but de performance par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 0.9 but par match sur la saison",
+       "raw": "1.21 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 0.9 but par match sur la saison",
        "value": 40,
        "weight": 7
       },
@@ -571,7 +571,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 30,
        "weight": 5
       },
@@ -635,8 +635,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 90 % de chances en cas de victoire, 75 % en cas de défaite, soit 15 points d'écart",
-       "value": 54,
+       "raw": "objectif le plus en jeu : Maintien ; 88 % de chances en cas de victoire, 75 % en cas de défaite, soit 13 points d'écart",
+       "value": 48,
        "weight": 35
       },
       {
@@ -683,7 +683,7 @@
      "confidence": "faible",
      "coverage_pct": 76,
      "kind": "estimation",
-     "value": 54
+     "value": 51
     },
     "rest_days": 5.8,
     "win_stats": {
@@ -1063,7 +1063,7 @@
      "impact": "moyen",
      "nb_sources": 20,
      "personnes": [
-      "Dodò",
+      "Dodô",
       "Giay",
       "Moretto"
      ],
@@ -1093,7 +1093,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Julian Alvarez"
+      "Julián Álvarez"
      ],
      "resume": "Le PSG consulte l'Atlético de Madrid pour Julian Alvarez au milieu d'une crise de blessures ; Arsenal reste attentif.",
      "ton": "neutre"
@@ -1199,7 +1199,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Julian Alvarez"
+      "Julián Álvarez"
      ],
      "resume": "Julian Alvarez retrouve le sourire alors que la star de l'Atlético de Madrid marque contre Elche pour son deuxième but en quatre jours.",
      "ton": "positif"
@@ -1232,7 +1232,7 @@
      "nb_sources": 5,
      "personnes": [
       "Diego Simeone",
-      "Julian Alvarez"
+      "Julián Álvarez"
      ],
      "resume": "\"Julián est heureux, il profite et redevient celui qu'il a toujours été\"",
      "ton": "positif"
@@ -1311,7 +1311,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Cristian Romero",
+      "Cristián Romero",
       "Cuti Romero",
       "Diego Simeone"
      ],
@@ -1743,7 +1743,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
        "value": 60,
        "weight": 5
       },
@@ -1807,8 +1807,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 2 points d'écart",
-       "value": 15,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 98 % de chances en cas de victoire, 96 % en cas de défaite, soit 2 points d'écart",
+       "value": 17,
        "weight": 35
       },
       {
@@ -2142,5 +2142,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T22:04:52Z"
+ "updated_at": "2026-12-07T22:21:14Z"
 }

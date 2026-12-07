@@ -204,7 +204,7 @@
      "Fraîcheur"
     ],
     "opponent": 36,
-    "team": 38
+    "team": 34
    }
   },
   "head_to_head": [],
@@ -212,9 +212,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.6,
-    "draw": -0.4,
-    "home": -0.3
+    "away": 0.8,
+    "draw": -0.2,
+    "home": -0.7
    },
    "implied": {
     "away": 9.5,
@@ -223,9 +223,9 @@
    },
    "margin_pct": 11.0,
    "model": {
-    "away": 10.1,
-    "draw": 12.5,
-    "home": 77.4
+    "away": 10.3,
+    "draw": 12.7,
+    "home": 77.0
    },
    "odds": {
     "away": 9.5,
@@ -248,8 +248,8 @@
      "home": 1.19
     }
    },
-   "seen_at": "2026-12-07T18:36:24Z",
-   "stale": true
+   "seen_at": "2026-12-07T22:21:13Z",
+   "stale": null
   },
   "match": {
    "away_team": "Torino FC",
@@ -261,36 +261,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 5.4,
-   "away_win": 10.1,
+   "away_clean_sheet": 5.5,
+   "away_win": 10.3,
    "base": {
     "away_win": 13.1,
     "draw": 14.6,
     "home_win": 72.3
    },
-   "both_score": 62.4,
+   "both_score": 62.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 38,
-    "goal_shift_pct": 8.2,
+    "goal_shift_pct": 7.6,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": -2
    },
-   "draw": 12.5,
+   "draw": 12.7,
    "expected_goals": {
     "away": 1.08,
-    "home": 2.93
+    "home": 2.91
    },
-   "home_clean_sheet": 34.0,
-   "home_win": 77.4,
+   "home_clean_sheet": 33.8,
+   "home_win": 77.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
+     "probability": 8.5
     },
     {
      "away": 1,
@@ -318,7 +318,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 76.2,
+   "over_2_5": 76.0,
    "score_grid": [
     [
      1.8,
@@ -330,26 +330,26 @@
     [
      5.4,
      5.8,
-     3.1,
+     3.2,
      1.1,
      0.3
     ],
     [
      7.8,
-     8.4,
+     8.5,
+     4.6,
+     1.7,
+     0.5
+    ],
+    [
+     7.6,
+     8.2,
      4.5,
      1.6,
      0.4
     ],
     [
-     7.6,
-     8.2,
-     4.4,
-     1.6,
-     0.4
-    ],
-    [
-     5.6,
+     5.5,
      6.0,
      3.2,
      1.2,
@@ -365,17 +365,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.0,
-     "detail": "forme : avantage FC Internazionale Milano (38 pts) ; motivation et enjeu : avantage FC Internazionale Milano (2 pts)",
-     "draw": 14.1,
-     "home_win": 74.9,
+     "away_win": 11.2,
+     "detail": "forme : avantage FC Internazionale Milano (38 pts) ; motivation et enjeu : avantage Torino FC (2 pts)",
+     "draw": 14.3,
+     "home_win": 74.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.1,
+     "away_win": 10.3,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 12.5,
-     "home_win": 77.4,
+     "draw": 12.7,
+     "home_win": 77.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -388,9 +388,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 11.0,
-     "draw": 14.1,
-     "home_win": 74.9
+     "away_win": 11.2,
+     "draw": 14.3,
+     "home_win": 74.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -402,7 +402,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 138,
+    "matches": 140,
     "with_xg": 130
    }
   },
@@ -565,7 +565,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.1 but de performance par match sur les 3 derniers, 1.24 attendu contre ces adversaires ; 1.29 but par match sur la saison",
-       "value": 44,
+       "value": 43,
        "weight": 7
       },
       {
@@ -588,7 +588,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
        "value": 40,
        "weight": 5
       },
@@ -1372,7 +1372,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 60,
        "weight": 5
       },
@@ -1436,8 +1436,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 91 % de chances en cas de victoire, 81 % en cas de défaite, soit 10 points d'écart",
-       "value": 36,
+       "raw": "objectif le plus en jeu : Titre ; 14 % de chances en cas de victoire, 8 % en cas de défaite, soit 6 points d'écart",
+       "value": 29,
        "weight": 35
       },
       {
@@ -1445,7 +1445,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Borussia Dortmund (UEFA Champions League)",
-       "value": 36,
+       "value": 30,
        "weight": 10
       },
       {
@@ -1484,7 +1484,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 45
+     "value": 42
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1788,5 +1788,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T22:04:52Z"
+ "updated_at": "2026-12-07T22:21:14Z"
 }
