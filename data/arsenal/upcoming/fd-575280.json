@@ -177,6 +177,34 @@
     "title": "Martin Zubimendi forfait"
    },
    {
+    "confirmed": true,
+    "detail": "Mbappé absent de l'entraînement du Real Madrid et incertain pour le match contre Arsenal.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-mbappe-incertain",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://rmcsport.bfmtv.com/football/kylian-mbappe/c-est-inquietant-la-presse-madrilene-preoccupee-l-etat-de-sante-flou-de-mbappe-avant-le-choc-contre-arsenal_AV-202612070295.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.footmercato.net/a8042021202973428298-le-real-madrid-retient-son-souffle-pour-kylian-mbappe",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261207/1004260210/mbappe-ausente-entrenamiento-real-madrid-duda-arsenal.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Arsenal FC",
+    "time": "2026-12-07T08:25:19Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
     "confirmed": false,
     "detail": "Quel est le manque ressenti par Arsenal sans Gabriel Martinelli actuellement ?",
     "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
@@ -1070,6 +1098,51 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-mbappe-incertain",
+     "confirme": true,
+     "date": "2026-12-07",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Mbappé absent de l'entraînement du Real Madrid et incertain pour le match contre Arsenal.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "analyse-dependance-declan-rice",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Alan Smith",
+      "Declan Rice",
+      "Gabriel Magalhães",
+      "Mikel Arteta"
+     ],
+     "resume": "Arteta insiste sur le fait qu'Arsenal est meilleur que la saison dernière, mais les statistiques disent le contraire.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-merino-serie-sans-victoire",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Declan Rice",
+      "Martin Ødegaard",
+      "Mikel Merino"
+     ],
+     "resume": "Pas de panique ! Declan Rice assure qu'Arsenal joue son meilleur football depuis des années malgré cinq nuls d'affilée.",
+     "ton": "positif"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-arteta-serie-sans-victoire",
      "confirme": false,
@@ -1082,18 +1155,6 @@
      ],
      "resume": "Le message fort de Mikel Arteta avant le choc face au Real Madrid.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-mbappe-incertain",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "Le Real Madrid retient son souffle pour Kylian Mbappé avant d'affronter Arsenal.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1152,7 +1213,7 @@
       "Eberechi Eze",
       "Ezri Konsa",
       "Gabriel Magalhães",
-      "Jurrien Timber",
+      "Jurriën Timber",
       "Kai Havertz",
       "Martin Odegaard",
       "Martin Ødegaard",
@@ -1363,21 +1424,6 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Une erreur de Donnarumma coûte cher à Manchester City alors qu'Arsenal fait match nul 2-2.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-merino-serie-sans-victoire",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Martin Ødegaard",
-      "Mikel Merino"
-     ],
-     "resume": "Ødegaard et Merino estiment qu'une réflexion est nécessaire après la perte de points d'Arsenal contre Brentford.",
      "ton": "neutre"
     },
     {
@@ -1669,8 +1715,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "9 déclaration(s) : 3 positive(s), 3 négative(s)",
-       "value": 50,
+       "raw": "11 déclaration(s) : 4 positive(s), 3 négative(s)",
+       "value": 55,
        "weight": 25
       },
       {
@@ -1701,7 +1747,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 70
+     "value": 71
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -1989,5 +2035,5 @@
  "opponent": "Real Madrid CF",
  "opponent_fd_id": 86,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T13:09:08Z"
+ "updated_at": "2026-12-07T14:36:43Z"
 }
