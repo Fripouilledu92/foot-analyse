@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -6.0,
-    "draw": -7.8,
-    "home": 13.8
+    "away": -6.2,
+    "draw": -8.5,
+    "home": 14.7
    },
    "implied": {
     "away": 8.6,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.8,
    "model": {
-    "away": 2.6,
-    "draw": 3.6,
-    "home": 93.8
+    "away": 2.4,
+    "draw": 2.9,
+    "home": 94.7
    },
    "odds": {
     "away": 10,
@@ -226,11 +226,11 @@
   "model": {
    "available": true,
    "away_clean_sheet": 1.0,
-   "away_win": 2.6,
+   "away_win": 2.4,
    "base": {
-    "away_win": 4.9,
-    "draw": 6.1,
-    "home_win": 89.0
+    "away_win": 4.5,
+    "draw": 5.2,
+    "home_win": 90.3
    },
    "both_score": 63.7,
    "confidence": "moyen",
@@ -241,13 +241,13 @@
     "level_note": null,
     "motivation_gap": 12
    },
-   "draw": 3.6,
+   "draw": 2.9,
    "expected_goals": {
     "away": 1.03,
     "home": 4.63
    },
    "home_clean_sheet": 35.6,
-   "home_win": 93.8,
+   "home_win": 94.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -336,10 +336,10 @@
      "label": "Forme et motivation"
     },
     {
-     "away_win": 2.6,
+     "away_win": 2.4,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 3.6,
-     "home_win": 93.8,
+     "draw": 2.9,
+     "home_win": 94.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -358,8 +358,8 @@
     },
     "effect": "favori renforcé",
     "home": {
-     "close_pct": 42,
-     "goals_per_match": 4.67,
+     "close_pct": 33,
+     "goals_per_match": 4.83,
      "label": "Spectacle",
      "matches": 12,
      "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -1429,6 +1429,15 @@
    "form_last5": {
     "detail": [
      {
+      "competition": "PD",
+      "date": "2026-11-22T13:00:00Z",
+      "goals_against": 2,
+      "goals_for": 3,
+      "home": true,
+      "opponent": "Villarreal CF",
+      "result": "V"
+     },
+     {
       "competition": "CL",
       "date": "2026-11-25T17:45:00Z",
       "goals_against": 1,
@@ -1463,25 +1472,25 @@
       "home": true,
       "opponent": "RC Celta de Vigo",
       "result": "V"
-     },
-     {
-      "competition": "CL",
-      "date": "2026-12-08T20:00:00Z",
-      "goals_against": 1,
-      "goals_for": 2,
-      "home": true,
-      "opponent": "Manchester City FC",
-      "result": "V"
      }
     ],
-    "goals_against": 5,
-    "goals_for": 17,
+    "goals_against": 6,
+    "goals_for": 18,
     "matches": 5,
     "points": 15,
     "sequence": "VVVVV"
    },
    "form_venue_last5": {
     "detail": [
+     {
+      "competition": "PD",
+      "date": "2026-10-31T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 6,
+      "home": true,
+      "opponent": "Deportivo Alavés",
+      "result": "V"
+     },
      {
       "competition": "CL",
       "date": "2026-11-03T20:00:00Z",
@@ -1517,19 +1526,10 @@
       "home": true,
       "opponent": "RC Celta de Vigo",
       "result": "V"
-     },
-     {
-      "competition": "CL",
-      "date": "2026-12-08T20:00:00Z",
-      "goals_against": 1,
-      "goals_for": 2,
-      "home": true,
-      "opponent": "Manchester City FC",
-      "result": "V"
      }
     ],
     "goals_against": 5,
-    "goals_for": 14,
+    "goals_for": 18,
     "matches": 5,
     "points": 15,
     "sequence": "VVVVV"
@@ -1539,8 +1539,8 @@
     "european_trip": false,
     "form_score": {
      "before_last": {
-      "date": "2026-12-08T20:00:00Z",
-      "match": "2-1 contre Manchester City FC",
+      "date": "2026-12-05T20:00:00Z",
+      "match": "4-1 contre RC Celta de Vigo",
       "value": 81
      },
      "components": [
@@ -1548,31 +1548,31 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "9 pts sur 9 ; adversaires : Club Atlético de Madrid (fort), RC Celta de Vigo (moyen), Manchester City FC (fort)",
+       "raw": "9 pts sur 9 ; adversaires : RC Deportivo La Coruña (moyen), Club Atlético de Madrid (fort), RC Celta de Vigo (moyen)",
        "value": 99,
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-1 contre Club Atlético de Madrid, buts attendus 2.56 à 0.57 ; 4-1 contre RC Celta de Vigo, buts attendus 3.68 à 1.24 ; 2-1 contre Manchester City FC, buts attendus inconnus",
-       "value": 98,
+       "raw": "5-1 contre RC Deportivo La Coruña, buts attendus 2.95 à 1.32 ; 2-1 contre Club Atlético de Madrid, buts attendus 2.56 à 0.57 ; 4-1 contre RC Celta de Vigo, buts attendus 3.68 à 1.24",
+       "value": 97,
        "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "2.73 pt par match sur 22 matchs",
-       "value": 91,
+       "raw": "2.71 pt par match sur 21 matchs",
+       "value": 90,
        "weight": 8
       },
       {
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 98/100 sur les 3 derniers matchs, 94/100 sur les 3 d'avant",
+       "raw": "performance 98/100 sur les 3 derniers matchs, 91/100 sur les 3 d'avant",
        "value": 67,
        "weight": 6
       },
@@ -1580,7 +1580,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.71 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 3.73 but par match sur la saison",
+       "raw": "3.37 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 3.81 but par match sur la saison",
        "value": 100,
        "weight": 7
       },
@@ -1588,8 +1588,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.97 but de performance encaissé par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 1.18 encaissé par match sur la saison",
-       "value": 83,
+       "raw": "1.02 but de performance encaissé par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.19 encaissé par match sur la saison",
+       "value": 77,
        "weight": 7
       },
       {
@@ -1612,7 +1612,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (16 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (15 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1628,8 +1628,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "1.55 but d'écart par match en seconde période",
-       "value": 96,
+       "raw": "1.62 but d'écart par match en seconde période",
+       "value": 99,
        "weight": 6
       },
       {
@@ -1652,8 +1652,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "5 match(s) joué(s) sur les 14 derniers jours",
-       "value": 40,
+       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+       "value": 60,
        "weight": 2
       }
      ],
@@ -1692,7 +1692,7 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "9 victoire(s) de suite",
+       "raw": "8 victoire(s) de suite",
        "value": 100,
        "weight": 12
       },
@@ -1736,18 +1736,18 @@
      },
      "by_competition": {
       "CL": {
-       "clean_sheet_pct": 16.7,
+       "clean_sheet_pct": 20.0,
        "draw": 0,
        "failed_to_score_pct": 0.0,
-       "goals_against_per_game": 1.33,
-       "goals_for_per_game": 3.33,
+       "goals_against_per_game": 1.4,
+       "goals_for_per_game": 3.6,
        "lost": 1,
-       "played": 6,
-       "points_per_game": 2.5,
+       "played": 5,
+       "points_per_game": 2.4,
        "scored_2_plus_pct": 100.0,
-       "unbeaten_pct": 83.3,
-       "win_pct": 83.3,
-       "won": 5
+       "unbeaten_pct": 80.0,
+       "win_pct": 80.0,
+       "won": 4
       },
       "PD": {
        "clean_sheet_pct": 25.0,
@@ -1765,39 +1765,39 @@
       }
      },
      "home": {
-      "clean_sheet_pct": 25.0,
+      "clean_sheet_pct": 27.3,
       "draw": 0,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.08,
-      "goals_for_per_game": 3.58,
+      "goals_against_per_game": 1.09,
+      "goals_for_per_game": 3.73,
       "lost": 1,
-      "played": 12,
-      "points_per_game": 2.75,
-      "scored_2_plus_pct": 91.7,
-      "unbeaten_pct": 91.7,
-      "win_pct": 91.7,
-      "won": 11
+      "played": 11,
+      "points_per_game": 2.73,
+      "scored_2_plus_pct": 90.9,
+      "unbeaten_pct": 90.9,
+      "win_pct": 90.9,
+      "won": 10
      },
      "last10": {
       "clean_sheet_pct": 10.0,
       "draw": 0,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.1,
+      "goals_against_per_game": 1.4,
       "goals_for_per_game": 3.2,
-      "lost": 1,
+      "lost": 2,
       "played": 10,
-      "points_per_game": 2.7,
+      "points_per_game": 2.4,
       "scored_2_plus_pct": 90.0,
-      "unbeaten_pct": 90.0,
-      "win_pct": 90.0,
-      "won": 9
+      "unbeaten_pct": 80.0,
+      "win_pct": 80.0,
+      "won": 8
      },
      "last5": {
       "clean_sheet_pct": 0.0,
       "draw": 0,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.0,
-      "goals_for_per_game": 3.4,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 3.6,
       "lost": 0,
       "played": 5,
       "points_per_game": 3.0,
@@ -1807,24 +1807,24 @@
       "won": 5
      },
      "overall": {
-      "clean_sheet_pct": 22.7,
+      "clean_sheet_pct": 23.8,
       "draw": 0,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.18,
-      "goals_for_per_game": 3.73,
+      "goals_against_per_game": 1.19,
+      "goals_for_per_game": 3.81,
       "lost": 2,
-      "played": 22,
-      "points_per_game": 2.73,
-      "scored_2_plus_pct": 95.5,
-      "unbeaten_pct": 90.9,
-      "win_pct": 90.9,
-      "won": 20
+      "played": 21,
+      "points_per_game": 2.71,
+      "scored_2_plus_pct": 95.2,
+      "unbeaten_pct": 90.5,
+      "win_pct": 90.5,
+      "won": 19
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 9,
+      "current_unbeaten": 8,
       "current_winless": 0,
-      "current_wins": 9,
+      "current_wins": 8,
       "longest_unbeaten": 11,
       "longest_wins": 11
      },
@@ -2028,5 +2028,5 @@
  "opponent": "Real Sociedad de Fútbol",
  "opponent_fd_id": 92,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T22:23:19Z"
+ "updated_at": "2026-12-08T22:35:25Z"
 }

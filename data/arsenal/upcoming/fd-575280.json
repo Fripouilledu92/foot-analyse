@@ -214,7 +214,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 30,
+    "opponent": 33,
     "team": 81
    }
   },
@@ -223,9 +223,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -4.1,
+    "away": -3.8,
     "draw": 1.7,
-    "home": 2.4
+    "home": 2.1
    },
    "implied": {
     "away": 33.7,
@@ -234,9 +234,9 @@
    },
    "margin_pct": 9.9,
    "model": {
-    "away": 29.6,
+    "away": 29.9,
     "draw": 23.6,
-    "home": 46.8
+    "home": 46.5
    },
    "odds": {
     "away": 2.7,
@@ -282,8 +282,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 16.3,
-   "away_win": 29.6,
+   "away_clean_sheet": 16.4,
+   "away_win": 29.9,
    "base": {
     "away_win": 33.9,
     "draw": 23.5,
@@ -294,17 +294,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -3,
-    "goal_shift_pct": 7.2,
+    "goal_shift_pct": 6.7,
     "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.92) : l'écart de forme brut de -9 devient -3 une fois chaque forme ramenée au niveau de son championnat",
-    "motivation_gap": 51
+    "motivation_gap": 48
    },
    "draw": 23.6,
    "expected_goals": {
     "away": 1.39,
-    "home": 1.82
+    "home": 1.81
    },
-   "home_clean_sheet": 25.0,
-   "home_win": 46.8,
+   "home_clean_sheet": 24.8,
+   "home_win": 46.5,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -324,7 +324,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.3
     },
     {
      "away": 1,
@@ -352,31 +352,31 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.1,
+   "over_2_5": 62.0,
    "score_grid": [
     [
      4.1,
-     5.6,
-     3.9,
+     5.7,
+     4.0,
      1.8,
      0.6
     ],
     [
      7.4,
-     10.2,
+     10.3,
      7.1,
      3.3,
-     1.1
+     1.2
     ],
     [
      6.7,
      9.3,
-     6.4,
+     6.5,
      3.0,
      1.0
     ],
     [
-     4.1,
+     4.0,
      5.6,
      3.9,
      1.8,
@@ -384,7 +384,7 @@
     ],
     [
      1.8,
-     2.6,
+     2.5,
      1.8,
      0.8,
      0.3
@@ -406,17 +406,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 29.5,
-     "detail": "forme : avantage Real Madrid CF (3 pts) ; motivation et enjeu : avantage Arsenal FC (51 pts)",
+     "away_win": 29.7,
+     "detail": "forme : avantage Real Madrid CF (3 pts) ; motivation et enjeu : avantage Arsenal FC (48 pts)",
      "draw": 22.9,
-     "home_win": 47.7,
+     "home_win": 47.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.6,
+     "away_win": 29.9,
      "detail": "Équilibré contre Spectacle : résultat plus incertain",
      "draw": 23.6,
-     "home_win": 46.8,
+     "home_win": 46.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -429,9 +429,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 29.5,
+     "away_win": 29.7,
      "draw": 22.9,
-     "home_win": 47.7
+     "home_win": 47.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -443,7 +443,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 99,
+    "matches": 90,
     "with_xg": 0
    }
   },
@@ -605,15 +605,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.72 but de performance par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 2.71 but par match sur la saison",
-       "value": 68,
+       "raw": "1.72 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 2.71 but par match sur la saison",
+       "value": 69,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
        "value": 85,
        "weight": 7
       },
@@ -693,8 +693,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 100 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
-       "value": 18,
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 100 % de chances en cas de victoire, 96 % en cas de défaite, soit 4 points d'écart",
+       "value": 23,
        "weight": 35
       },
       {
@@ -741,7 +741,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 30
+     "value": 33
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -1125,7 +1125,7 @@
       "Bukayo Saka",
       "Declan Rice",
       "James Maddison",
-      "Martín Zubimendi",
+      "Martin Zubimendi",
       "Mikel Arteta"
      ],
      "resume": "Zubimendi, de vuelta con el Arsenal",
@@ -1620,15 +1620,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.62 but de performance par match sur les 3 derniers, 1.27 attendu contre ces adversaires ; 1.58 but par match sur la saison",
-       "value": 61,
+       "raw": "1.62 but de performance par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.58 but par match sur la saison",
+       "value": 62,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.34 but de performance encaissé par match sur les 3 derniers, 1.84 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
+       "raw": "1.34 but de performance encaissé par match sur les 3 derniers, 1.83 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
        "value": 80,
        "weight": 7
       },
@@ -1708,7 +1708,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 92 % de chances en cas de victoire, 44 % en cas de défaite, soit 48 points d'écart",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 87 % de chances en cas de victoire, 32 % en cas de défaite, soit 55 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -2044,5 +2044,5 @@
  "opponent": "Real Madrid CF",
  "opponent_fd_id": 86,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T22:23:19Z"
+ "updated_at": "2026-12-08T22:35:25Z"
 }
