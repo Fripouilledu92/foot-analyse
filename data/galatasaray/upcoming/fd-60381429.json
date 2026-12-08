@@ -611,7 +611,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (11 matchs), moyenne des compétitions 0.41",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (11 matchs), moyenne des compétitions 0.42",
        "value": 0,
        "weight": 5
       },
@@ -898,7 +898,7 @@
      "date": "2026-12-08",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 85,
+     "nb_sources": 86,
      "personnes": [
       "Batrakov",
       "Dávinson Sánchez",
@@ -1322,7 +1322,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "1-0 contre Aston Villa FC, buts attendus 0.68 à 0.21 (estimés d’après les tirs) ; 1-1 contre Besiktas, buts attendus 0.95 à 1.18 ; 3-2 contre Rizespor, buts attendus 2.07 à 3.00",
-       "value": 63,
+       "value": 62,
        "weight": 10
       },
       {
@@ -1353,7 +1353,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.23 but de performance encaissé par match sur les 3 derniers, 2.21 attendu contre ces adversaires ; 1.47 encaissé par match sur la saison",
+       "raw": "1.23 but de performance encaissé par match sur les 3 derniers, 2.2 attendu contre ces adversaires ; 1.47 encaissé par match sur la saison",
        "value": 76,
        "weight": 7
       },
@@ -1441,8 +1441,8 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : PAE AEK (UEFA Champions League)",
+       "value": 78,
        "weight": 10
       },
       {
@@ -1481,7 +1481,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 56
+     "value": 53
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1640,11 +1640,18 @@
    },
    "scorers": [
     {
-     "assists": null,
+     "assists": 2,
      "competition": "CL",
      "goals": 4,
      "played": 6,
      "player": "Aleksey Batrakov"
+    },
+    {
+     "assists": 1,
+     "competition": "CL",
+     "goals": 2,
+     "played": 6,
+     "player": "Baris Yilmaz"
     }
    ],
    "standing": {
@@ -1681,5 +1688,5 @@
  "opponent": "Eyupspor",
  "opponent_fd_id": 6087199,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T21:39:54Z"
+ "updated_at": "2026-12-08T21:53:17Z"
 }
