@@ -1172,16 +1172,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 82 % de chances en cas de victoire, 68 % en cas de défaite, soit 14 points d'écart",
-     "value": 49,
+     "raw": "objectif le plus en jeu : Titre ; 29 % de chances en cas de victoire, 15 % en cas de défaite, soit 14 points d'écart",
+     "value": 51,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Millwall FC (Championship)",
-     "value": 98,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -1204,7 +1204,7 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "3.2 jours depuis le match précédent connu",
+     "raw": "3.8 jours depuis le match précédent connu",
      "value": 50,
      "weight": 10
     },
@@ -1219,11 +1219,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 85,
-   "home": false,
-   "kickoff": "2026-12-08T19:45:00Z",
+   "home": true,
+   "kickoff": "2026-12-12T15:00:00Z",
    "kind": "estimation",
-   "opponent": "Queens Park Rangers FC",
-   "value": 63
+   "opponent": "Millwall FC",
+   "value": 64
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1488,18 +1488,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Wolverhampton Wanderers FC réalise une solide saison en tête du Championship avec des statistiques offensives et défensives convaincantes. Les prochaines rencontres permettront de confirmer cette position de leader.",
+  "conclusion_fr": "Wolverhampton Wanderers FC réalise un parcours solide en tête du championnat avec des estimations de maintien et d'accession européenne élevées. Les estimations statistiques placent l'équipe en position favorable pour la suite de la saison.",
   "confiance": "faible",
-  "contexte_fr": "Sous la direction de César Peixoto, l'équipe évolue dans un style équilibré et se prépare à affronter Queens Park Rangers FC. Les estimations statistiques accordent à l'équipe des probabilités élevées pour le maintien et une qualification européenne.",
-  "facts_hash": "1c915eac1a1c",
-  "forme_fr": "Wolverhampton Wanderers FC occupe la première place du classement après 19 matchs joués, avec une série récente de bons résultats incluant une victoire 4-1 contre Southampton FC. L'équipe présente un bilan global de 11 victoires, 5 matchs nuls et 3 défaites en Championship.",
-  "generated_at": "2026-12-08T17:44:00Z",
+  "contexte_fr": "Sous la direction de César Peixoto, l'équipe évolue dans le championnat de Championship. Le prochain match oppose Wolverhampton Wanderers FC à Millwall FC à domicile.",
+  "facts_hash": "810469c026e1",
+  "forme_fr": "Wolverhampton Wanderers FC occupe la première place du classement en Championship avec 38 points après 19 matchs joués. L'équipe reste sur une série positive de 10 matchs sans défaite et a remporté sa dernière rencontre 4-1 contre Southampton FC.",
+  "generated_at": "2026-12-08T19:52:41Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "La dynamique récente montre une légère baisse de performance entre les derniers matchs et les précédents. Le modèle statistique indique aussi un nombre de buts préventifs négatif et des incertitudes non confirmées concernant des absences ou des risques de suspension.",
-  "points_forts_fr": "L'attaque performe bien avec une moyenne de 1,84 but par match sur la saison et un rendement offensif élevé lors des derniers matchs. La défense se montre également solide, n'encaissant que 0,59 but de performance par match sur la période récente. De plus, l'équipe affiche une excellente capacité à prendre des points lorsqu'elle mène ou lorsqu'elle est menée à la mi-temps."
+  "points_faibles_fr": "Le rebond après une défaite est évalué comme moyen, et la charge de matchs récente pèse sur l'effectif. De plus, plusieurs critères de jeu et de charge physique sont indisponibles ou notés N/A.",
+  "points_forts_fr": "L'attaque est très efficace avec une moyenne de 1,84 but par match sur la saison et de bons résultats récents. La défense se montre également solide, avec seulement 0,59 but encaissé par match sur les trois derniers matchs. Enfin, l'équipe affiche un excellent mental lorsqu'elle mène ou est menée à la mi-temps."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Wolverhampton Wanderers FC",
- "updated_at": "2026-12-08T19:36:01Z"
+ "updated_at": "2026-12-08T19:52:41Z"
 }
