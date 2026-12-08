@@ -899,14 +899,28 @@
     {
      "categorie": "resultat_match",
      "cle": "freiburg-hoffenheim-12-journee",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "confirme": true,
+     "date": "2026-12-06",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 20,
      "personnes": [],
      "resume": "Fribourg et Hoffenheim se quittent sur un score de un partout en Bundesliga.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-schuster-reglementation",
+     "confirme": false,
+     "date": "2026-12-06",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Julian Schuster"
+     ],
+     "resume": "Julian Schuster du SC Fribourg est furieux d'avoir fini en infériorité numérique face à Hoffenheim à cause d'une règle contournée.",
+     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1273,9 +1287,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 75,
-       "weight": 17
+       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1305,7 +1319,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 58
+     "value": 53
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1564,5 +1578,5 @@
  "opponent": "1. FSV Mainz 05",
  "opponent_fd_id": 15,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T16:09:59Z"
 }
