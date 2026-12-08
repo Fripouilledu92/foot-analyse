@@ -765,7 +765,7 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.21 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.44 but par match sur la saison",
+     "raw": "2.21 but de performance par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 2.44 but par match sur la saison",
      "value": 80,
      "weight": 7
     },
@@ -773,7 +773,7 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.84 but de performance encaissé par match sur les 3 derniers, 2.01 attendu contre ces adversaires ; 1.28 encaissé par match sur la saison",
+     "raw": "1.84 but de performance encaissé par match sur les 3 derniers, 2.02 attendu contre ces adversaires ; 1.28 encaissé par match sur la saison",
      "value": 63,
      "weight": 7
     },
@@ -789,7 +789,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
      "value": 0,
      "weight": 5
     },
@@ -875,14 +875,14 @@
   ],
   "minor_announcements": 22,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Pro League (Belgique)",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 37 % de chances en cas de victoire, 2 % en cas de défaite, soit 35 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Titre ; 0 % de chances en cas de victoire, 0 % en cas de défaite, soit 0 points d'écart",
+     "value": 10,
      "weight": 35
     },
     {
@@ -913,8 +913,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "9.1 jours depuis le match précédent connu",
-     "value": 100,
+     "raw": "4.8 jours depuis le match précédent connu",
+     "value": 65,
      "weight": 10
     },
     {
@@ -928,11 +928,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 87,
-   "home": false,
-   "kickoff": "2026-12-08T20:00:00Z",
+   "home": true,
+   "kickoff": "2026-12-13T15:00:00Z",
    "kind": "estimation",
-   "opponent": "SSC Napoli",
-   "value": 86
+   "opponent": "Westerlo",
+   "value": 44
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -963,28 +963,28 @@
     "assists": null,
     "competition": "CL",
     "goals": 5,
-    "played": 5,
+    "played": 6,
     "player": "Nicolo Tresoldi"
    },
    {
     "assists": 2,
     "competition": "CL",
     "goals": 2,
-    "played": 5,
+    "played": 6,
     "player": "Carlos Forbs"
    },
    {
     "assists": 1,
     "competition": "CL",
     "goals": 1,
-    "played": 5,
+    "played": 6,
     "player": "Hugo Vetlesen"
    },
    {
     "assists": null,
     "competition": "CL",
     "goals": 1,
-    "played": 5,
+    "played": 6,
     "player": "Romeo Vermant"
    }
   ],
@@ -1020,12 +1020,12 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 18.9
+      "probability": 15.5
      },
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 95.2
+      "probability": 95.3
      }
     ]
    }
@@ -1238,18 +1238,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Malgré un positionnement solide en haut de tableau en championnat et des performances offensives honorables, la dynamique récente est marquée par des revers face à des adversaires directs.",
+  "conclusion_fr": "Le club évolue dans le haut du classement belge tout en alternant le bon et le moins bon dans ses derniers résultats européens et nationaux. Les estimations indiquent de bonnes chances de qualification pour l'Europe en fin de saison.",
   "confiance": "moyen",
-  "contexte_fr": "En Pro League, le club occupe la 2e place avec 31 points après 13 matchs joués. En Ligue des champions, l'équipe est 13e avec 9 points après 5 matchs, avec une estimation de 95.2 % de chances d'atteindre les barrages.",
-  "facts_hash": "f13136e40717",
-  "forme_fr": "Le Club Brugge KV affiche une forme globale estimée à 61 sur 100. Sur ses 3 derniers matchs, l'équipe a pris 3 points sur 9, avec une défaite 0-3 contre Liverpool FC et une défaite 1-3 contre Standard.",
-  "generated_at": "2026-12-07T16:32:50Z",
+  "contexte_fr": "Le Club Brugge occupe la 2e place du classement en Pro League avec 31 points et se positionne à la 13e place en Ligue des champions. Le prochain match de championnat se joue à domicile contre Westerlo.",
+  "facts_hash": "800728349b5a",
+  "forme_fr": "Le Club Brugge KV affiche un bilan de 13 victoires, 1 match nul et 4 défaites en 18 matchs de saison. Sur ses 3 derniers matchs, l'équipe a pris 3 points sur 9, avec des résultats récents marqués par des défaites contre Liverpool FC et le Standard.",
+  "generated_at": "2026-12-08T20:05:38Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "L'équipe rencontre de grandes difficultés lorsqu'elle est menée à la mi-temps, n'obtenant aucun point dans ce cas de figure. La défense montre des signes de fébrilité avec 1.84 but encaissé en moyenne sur les 3 derniers matchs.",
-  "points_forts_fr": "L'attaque reste performante avec une moyenne de 2.44 buts par match sur la saison et un indice d'efficacité offensive de 80. L'équipe montre également une forte solidité lorsqu'elle mène à la mi-temps, avec 2.83 points par match dans cette situation."
+  "points_faibles_fr": "L'équipe ne prend aucun point en moyenne lorsqu'elle est menée à la mi-temps. La défense encaisse 1,28 but par match sur la saison et montre des signes de fébrilité lors des derniers matchs.",
+  "points_forts_fr": "L'attaque performe bien avec une moyenne de 2,44 buts par match sur la saison et une efficacité offensive marquée face aux équipes de bas de classement. L'équipe montre également une forte solidité lorsqu'elle mène à la mi-temps."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Brugge KV",
- "updated_at": "2026-12-08T19:23:37Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }

@@ -250,7 +250,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 79,
+    "opponent": 80,
     "team": 55
    },
    "motivation": {
@@ -274,9 +274,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 12.0,
+    "away": 12.2,
     "draw": 1.1,
-    "home": -13.1
+    "home": -13.3
    },
    "implied": {
     "away": 16.3,
@@ -285,9 +285,9 @@
    },
    "margin_pct": 11.3,
    "model": {
-    "away": 28.3,
+    "away": 28.5,
     "draw": 21.1,
-    "home": 50.6
+    "home": 50.4
    },
    "odds": {
     "away": 5.5,
@@ -333,8 +333,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 14.8,
-   "away_win": 28.3,
+   "away_clean_sheet": 14.9,
+   "away_win": 28.5,
    "base": {
     "away_win": 24.5,
     "draw": 19.4,
@@ -345,17 +345,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 1,
-    "goal_shift_pct": 0.1,
-    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.68) : l'écart de forme brut de -24 devient +1 une fois chaque forme ramenée au niveau de son championnat",
+    "goal_shift_pct": -0.0,
+    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.68) : l'écart de forme brut de -25 devient +1 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -1
    },
    "draw": 21.1,
    "expected_goals": {
-    "away": 1.41,
-    "home": 1.91
+    "away": 1.42,
+    "home": 1.9
    },
    "home_clean_sheet": 24.3,
-   "home_win": 50.6,
+   "home_win": 50.4,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -416,8 +416,8 @@
      6.9,
      9.7,
      6.9,
-     3.2,
-     1.1
+     3.3,
+     1.2
     ],
     [
      6.6,
@@ -457,17 +457,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 28.6,
+     "away_win": 28.7,
      "detail": "forme : avantage Liverpool FC (1 pts) ; motivation et enjeu : avantage FC Porto (1 pts)",
      "draw": 22.3,
-     "home_win": 49.1,
+     "home_win": 49.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.3,
+     "away_win": 28.5,
      "detail": "Spectacle contre Équilibré : favori renforcé",
      "draw": 21.1,
-     "home_win": 50.6,
+     "home_win": 50.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -480,9 +480,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 28.6,
+     "away_win": 28.7,
      "draw": 22.3,
-     "home_win": 49.1
+     "home_win": 49.0
     },
     "effect": "favori renforcé",
     "home": {
@@ -494,7 +494,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 90,
+    "matches": 92,
     "with_xg": 0
    }
   },
@@ -771,7 +771,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 78/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
+       "raw": "performance 79/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
        "value": 53,
        "weight": 6
       },
@@ -779,15 +779,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.52 but de performance par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 2.11 but par match sur la saison",
-       "value": 68,
+       "raw": "1.52 but de performance par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 2.11 but par match sur la saison",
+       "value": 67,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.87 but de performance encaissé par match sur les 3 derniers, 2.05 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
+       "raw": "0.87 but de performance encaissé par match sur les 3 derniers, 2.06 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
        "value": 96,
        "weight": 7
       },
@@ -851,15 +851,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 79
+     "value": 80
     },
     "motivation": {
      "components": [
@@ -867,7 +867,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 93 % de chances en cas de victoire, 48 % en cas de défaite, soit 45 points d'écart",
+       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 90 % de chances en cas de victoire, 45 % en cas de défaite, soit 45 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -1713,7 +1713,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.32 but de performance par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 2.0 but par match sur la saison",
+       "raw": "1.32 but de performance par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 2.0 but par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -1721,8 +1721,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.53 but de performance encaissé par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.32 encaissé par match sur la saison",
-       "value": 55,
+       "raw": "1.53 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.32 encaissé par match sur la saison",
+       "value": 56,
        "weight": 7
       },
       {
@@ -1737,7 +1737,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1801,7 +1801,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 97 % de chances en cas de victoire, 61 % en cas de défaite, soit 36 points d'écart",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 98 % de chances en cas de victoire, 67 % en cas de défaite, soit 31 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -2119,30 +2119,29 @@
  "key": "fd-575295",
  "kickoff": "2026-12-09T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le FC Porto présente une défense solide avec des statistiques de buts encaissés faibles sur la saison et lors de ses derniers matchs. L'équipe reste sur une dynamique de sept matchs sans défaite, malgré un récent match nul concédé contre le CD Santa Clara.",
+  "adversaire_fr": "Le FC Porto se présente avec une défense solide sur ses derniers matchs et une dynamique intéressante en championnat. L'équipe portugaise reste cependant privée de Santiago Giménez pour ce déplacement. Son animation offensive repose notamment sur des joueurs comme Gabriel Veiga et Samu Aghehowa.",
   "available": true,
-  "conclusion_fr": "En raison de l'incertitude liée aux profils de forme et aux estimations statistiques, le niveau de confiance est faible. Cette estimation repose sur l'avantage du terrain de Liverpool FC et l'enjeu crucial de la qualification directe.",
+  "conclusion_fr": "Malgré les forfaits confirmés de Conor Bradley et Cody Gakpo, Liverpool FC part avec les faveurs des estimations face au FC Porto. Le niveau de confiance est faible en raison de l'écart entre la forme brute des visiteurs et le statut des Reds à domicile.",
   "confiance": "faible",
-  "enjeux_fr": "Liverpool FC vise la qualification directe pour les huitièmes de finale en occupant la cinquième place de la phase de ligue. Le FC Porto lutte pour sécuriser une place en barrages depuis sa vingt-deuxième position.",
-  "facts_hash": "43f07ac3c87d",
-  "generated_at": "2026-12-08T19:52:41Z",
+  "enjeux_fr": "Liverpool FC vise la qualification directe pour les huit premiers avec un objectif fort en Ligue des champions. De son côté, le FC Porto cherche à conforter sa place pour les barrages en s'appuyant sur un enjeu de taille. Les deux formations ont donc une pression importante pour s'imposer lors de cette phase de ligue.",
+  "facts_hash": "7545084181b1",
+  "generated_at": "2026-12-08T20:05:38Z",
   "joueurs_cles": [
    "Alexander Isak",
    "Alexis Mac Allister",
    "Bradley Barcola",
    "Florian Wirtz",
    "Gabriel Veiga",
-   "Samu Aghehowa",
-   "Victor Froholdt"
+   "Samu Aghehowa"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car les notes de motivation reposent sur des estimations partielles et les absences de joueurs majeurs chez Liverpool FC modifient l'équilibre de la rencontre.",
-  "rapport_de_force_fr": "Le modèle statistique accorde l'estimation d'une victoire à Liverpool FC à hauteur de 50.6 pour cent, contre 28.3 pour cent pour le FC Porto et 21.1 pour cent pour le match nul. La forme comparable montre un léger avantage pour le FC Porto, tandis que les notes de motivation des deux équipes sont proches.",
-  "scenario_fr": "Le modèle anticipe un match ouvert avec une moyenne de buts élevée et des scores probables serrés comme un nul un partout ou une courte victoire des locaux. Les absences de Cody Gakpo et Conor Bradley du côté de Liverpool FC pèsent dans l'estimation de l'attaque."
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les notes de forme et de motivation reposent en partie sur des estimations et la divergence entre les dynamiques de championnat et les absences de dernière minute compliquent la prévision.",
+  "rapport_de_force_fr": "Le modèle statistique accorde une estimation favorable à Liverpool FC avec 50,4 % de chances de victoire contre 28,5 % pour le FC Porto. Cependant, la forme récente est à l'avantage du FC Porto qui affiche une note de forme de 80 contre 57 pour Liverpool FC. Les dynamiques de motivation et d'enjeu restent très proches entre les deux équipes.",
+  "scenario_fr": "Le modèle anticipe une rencontre portée vers le spectacle avec des buts des deux côtés. Les scores probables mis en avant incluent un match nul ou une courte victoire de Liverpool FC à domicile. Les absences de joueurs comme Cody Gakpo et Conor Bradley pourraient peser sur l'animation des Reds."
  },
  "opponent": "FC Porto",
  "opponent_fd_id": 503,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T19:52:41Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }

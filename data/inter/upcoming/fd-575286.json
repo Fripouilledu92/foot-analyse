@@ -335,7 +335,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 60,
+    "opponent": 61,
     "team": 74
    },
    "motivation": {
@@ -359,9 +359,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.9,
+    "away": -2.0,
     "draw": 0.6,
-    "home": 1.4
+    "home": 1.5
    },
    "implied": {
     "away": 37.0,
@@ -370,9 +370,9 @@
    },
    "margin_pct": 12.5,
    "model": {
-    "away": 35.1,
+    "away": 35.0,
     "draw": 24.9,
-    "home": 40.0
+    "home": 40.1
    },
    "odds": {
     "away": 2.4,
@@ -418,8 +418,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 19.6,
-   "away_win": 35.1,
+   "away_clean_sheet": 19.5,
+   "away_win": 35.0,
    "base": {
     "away_win": 33.1,
     "draw": 24.3,
@@ -429,9 +429,9 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 14,
-    "goal_shift_pct": 2.9,
-    "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.9) : l'écart de forme brut de +14 devient +14 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 13,
+    "goal_shift_pct": 2.7,
+    "level_note": "championnats de niveaux différents (coefficients 0.92 et 0.9) : l'écart de forme brut de +13 devient +13 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 0
    },
    "draw": 24.9,
@@ -440,7 +440,7 @@
     "home": 1.63
    },
    "home_clean_sheet": 22.3,
-   "home_win": 40.0,
+   "home_win": 40.1,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -478,8 +478,8 @@
      "probability": 7.1
     },
     {
-     "away": 1,
-     "home": 0,
+     "away": 2,
+     "home": 2,
      "probability": 6.5
     }
    ],
@@ -494,7 +494,7 @@
      4.4,
      6.5,
      4.9,
-     2.5,
+     2.4,
      0.9
     ],
     [
@@ -513,7 +513,7 @@
     ],
     [
      3.2,
-     4.7,
+     4.8,
      3.6,
      1.8,
      0.7
@@ -521,7 +521,7 @@
     [
      1.3,
      1.9,
-     1.4,
+     1.5,
      0.7,
      0.3
     ]
@@ -542,17 +542,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 35.4,
-     "detail": "forme : avantage FC Internazionale Milano (14 pts) ; motivation et enjeu : égalité",
+     "away_win": 35.3,
+     "detail": "forme : avantage FC Internazionale Milano (13 pts) ; motivation et enjeu : égalité",
      "draw": 23.7,
-     "home_win": 41.0,
+     "home_win": 41.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.1,
+     "away_win": 35.0,
      "detail": "Verrou contre Spectacle : résultat plus incertain",
      "draw": 24.9,
-     "home_win": 40.0,
+     "home_win": 40.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -565,9 +565,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 35.4,
+     "away_win": 35.3,
      "draw": 23.7,
-     "home_win": 41.0
+     "home_win": 41.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -579,7 +579,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 90,
+    "matches": 92,
     "with_xg": 0
    }
   },
@@ -702,7 +702,7 @@
      "before_last": {
       "date": "2026-12-06T14:30:00Z",
       "match": "1-0 contre FC Schalke 04",
-      "value": 60
+      "value": 61
      },
      "components": [
       {
@@ -749,8 +749,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.39 but de performance encaissé par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 0.88 encaissé par match sur la saison",
-       "value": 78,
+       "raw": "1.39 but de performance encaissé par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 0.88 encaissé par match sur la saison",
+       "value": 79,
        "weight": 7
       },
       {
@@ -765,7 +765,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -813,15 +813,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 60
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -829,7 +829,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 64 % de chances en cas de victoire, 11 % en cas de défaite, soit 53 points d'écart",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 68 % de chances en cas de victoire, 10 % en cas de défaite, soit 57 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -1158,6 +1158,21 @@
   },
   "team": {
    "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-marotta-scudetto-chivu",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Cristian Chivu",
+      "Marotta"
+     ],
+     "resume": "Marotta adopre la prudence sur le mercato hivernal pour le leader de Serie A.",
+     "ton": "neutre"
+    },
     {
      "categorie": "contrat_transfert",
      "cle": "interet-mercato-defenseur-janvier",
@@ -1631,7 +1646,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.85 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.63 but par match sur la saison",
+       "raw": "2.85 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.63 but par match sur la saison",
        "value": 88,
        "weight": 7
       },
@@ -1639,7 +1654,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
+       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
        "value": 63,
        "weight": 7
       },
@@ -1655,7 +1670,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -1735,8 +1750,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "12 déclaration(s) : 6 positive(s), 1 négative(s)",
-       "value": 71,
+       "raw": "12 déclaration(s) : 5 positive(s), 1 négative(s)",
+       "value": 67,
        "weight": 25
       },
       {
@@ -1767,7 +1782,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 78
+     "value": 77
     },
     "rest_days": 4.1,
     "win_stats": {
@@ -2068,5 +2083,5 @@
  "opponent": "Borussia Dortmund",
  "opponent_fd_id": 4,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T19:23:37Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }

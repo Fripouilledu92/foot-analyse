@@ -654,7 +654,7 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.41 but de performance par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 2.06 but par match sur la saison",
+     "raw": "1.41 but de performance par match sur les 3 derniers, 1.62 attendu contre ces adversaires ; 2.06 but par match sur la saison",
      "value": 53,
      "weight": 7
     },
@@ -662,8 +662,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.67 but de performance encaissé par match sur les 3 derniers, 1.97 attendu contre ces adversaires ; 1.17 encaissé par match sur la saison",
-     "value": 66,
+     "raw": "1.67 but de performance encaissé par match sur les 3 derniers, 1.98 attendu contre ces adversaires ; 1.17 encaissé par match sur la saison",
+     "value": 67,
      "weight": 7
     },
     {
@@ -678,7 +678,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+     "raw": "1.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
      "value": 100,
      "weight": 5
     },
@@ -734,7 +734,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 59
+   "value": 60
   },
   "internal_issues": [
    {
@@ -783,14 +783,14 @@
   ],
   "minor_announcements": 4,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Primeira Liga",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 50 % de chances en cas de victoire, 10 % en cas de défaite, soit 40 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 91 % de chances en cas de victoire, 78 % en cas de défaite, soit 13 points d'écart",
+     "value": 46,
      "weight": 35
     },
     {
@@ -821,8 +821,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "4.0 jours depuis le match précédent connu",
-     "value": 65,
+     "raw": "2.5 jours depuis le match précédent connu",
+     "value": 30,
      "weight": 10
     },
     {
@@ -837,10 +837,10 @@
    "confidence": "faible",
    "coverage_pct": 88,
    "home": false,
-   "kickoff": "2026-12-08T20:00:00Z",
+   "kickoff": "2026-12-12T20:30:00Z",
    "kind": "estimation",
-   "opponent": "AS Roma",
-   "value": 82
+   "opponent": "Gil Vicente FC",
+   "value": 58
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -878,7 +878,7 @@
     "assists": null,
     "competition": "CL",
     "goals": 6,
-    "played": 5,
+    "played": 6,
     "player": "Luis Suárez"
    },
    {
@@ -892,7 +892,7 @@
     "assists": null,
     "competition": "CL",
     "goals": 2,
-    "played": 5,
+    "played": 6,
     "player": "Issa Doumbia"
    },
    {
@@ -934,14 +934,14 @@
     "assists": null,
     "competition": "CL",
     "goals": 1,
-    "played": 5,
+    "played": 6,
     "player": "Geny Catamo"
    },
    {
     "assists": null,
     "competition": "CL",
     "goals": 1,
-    "played": 3,
+    "played": 4,
     "player": "Rodrigo Zalazar"
    },
    {
@@ -959,7 +959,7 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 25.4
+      "probability": 26.1
      },
      {
       "key": "top24",
@@ -1215,5 +1215,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sporting Clube de Portugal",
- "updated_at": "2026-12-08T19:52:41Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }

@@ -358,7 +358,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 74,
-    "team": 60
+    "team": 61
    },
    "motivation": {
     "confidence": "faible",
@@ -381,9 +381,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.3,
+    "away": -1.5,
     "draw": 0.7,
-    "home": 0.7
+    "home": 0.9
    },
    "implied": {
     "away": 37.0,
@@ -392,9 +392,9 @@
    },
    "margin_pct": 12.5,
    "model": {
-    "away": 35.7,
+    "away": 35.5,
     "draw": 25.0,
-    "home": 39.3
+    "home": 39.5
    },
    "odds": {
     "away": 2.4,
@@ -440,8 +440,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 20.0,
-   "away_win": 35.7,
+   "away_clean_sheet": 19.9,
+   "away_win": 35.5,
    "base": {
     "away_win": 33.1,
     "draw": 24.3,
@@ -451,9 +451,9 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -14,
-    "goal_shift_pct": -3.9,
-    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.92) : l'écart de forme brut de -14 devient -14 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": -13,
+    "goal_shift_pct": -3.8,
+    "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.92) : l'écart de forme brut de -13 devient -13 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -8
    },
    "draw": 25.0,
@@ -462,7 +462,7 @@
     "home": 1.61
    },
    "home_clean_sheet": 21.9,
-   "home_win": 39.3,
+   "home_win": 39.5,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -497,7 +497,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 7.0
+     "probability": 7.1
     },
     {
      "away": 1,
@@ -510,17 +510,17 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.5,
+   "over_2_5": 60.6,
    "score_grid": [
     [
      4.4,
      6.6,
      5.0,
-     2.6,
+     2.5,
      1.0
     ],
     [
-     7.0,
+     7.1,
      10.7,
      8.1,
      4.1,
@@ -534,7 +534,7 @@
      1.3
     ],
     [
-     3.0,
+     3.1,
      4.6,
      3.5,
      1.8,
@@ -564,17 +564,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 36.2,
-     "detail": "forme : avantage FC Internazionale Milano (14 pts) ; motivation et enjeu : avantage FC Internazionale Milano (8 pts)",
+     "away_win": 36.0,
+     "detail": "forme : avantage FC Internazionale Milano (13 pts) ; motivation et enjeu : avantage FC Internazionale Milano (8 pts)",
      "draw": 23.7,
-     "home_win": 40.1,
+     "home_win": 40.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.7,
+     "away_win": 35.5,
      "detail": "Verrou contre Spectacle : résultat plus incertain",
      "draw": 25.0,
-     "home_win": 39.3,
+     "home_win": 39.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -587,9 +587,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 36.2,
+     "away_win": 36.0,
      "draw": 23.7,
-     "home_win": 40.1
+     "home_win": 40.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -601,7 +601,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 90,
+    "matches": 92,
     "with_xg": 0
    }
   },
@@ -810,7 +810,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.85 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.63 but par match sur la saison",
+       "raw": "2.85 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.63 but par match sur la saison",
        "value": 88,
        "weight": 7
       },
@@ -818,7 +818,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
+       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
        "value": 63,
        "weight": 7
       },
@@ -834,7 +834,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -2133,7 +2133,7 @@
      "before_last": {
       "date": "2026-12-06T14:30:00Z",
       "match": "1-0 contre FC Schalke 04",
-      "value": 58
+      "value": 59
      },
      "components": [
       {
@@ -2180,8 +2180,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.39 but de performance encaissé par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 0.88 encaissé par match sur la saison",
-       "value": 78,
+       "raw": "1.39 but de performance encaissé par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 0.88 encaissé par match sur la saison",
+       "value": 79,
        "weight": 7
       },
       {
@@ -2196,7 +2196,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "1.67 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -2244,15 +2244,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "motivation": {
      "components": [
@@ -2260,7 +2260,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 64 % de chances en cas de victoire, 11 % en cas de défaite, soit 53 points d'écart",
+       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 68 % de chances en cas de victoire, 10 % en cas de défaite, soit 57 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -2543,27 +2543,27 @@
  "key": "fd-575286",
  "kickoff": "2026-12-09T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le FC Internazionale Milano propose un jeu porté vers le spectacle avec une forte efficacité offensive, malgré des absences notables en défense et au milieu. L'équipe milanaise reste cependant solide sur ses bases de début de saison.",
+  "adversaire_fr": "Le FC Internazionale Milano présente une attaque prolifique mais doit composer avec des absences notables en défense. Son style de jeu orienté vers le spectacle contraste avec la solidité recherchée à domicile.",
   "available": true,
-  "conclusion_fr": "En raison des forfaits confirmés de Hakan Calhanoglu et Carlos Augusto du côté de l'Inter, ainsi que de Julian Ryerson et Waldemar Anton pour Dortmund, la rencontre s'annonce très indécise. Le niveau de confiance est faible en raison des incertitudes sur les compositions et de l'écart de forme.",
+  "conclusion_fr": "En raison des forfaits confirmés de Julian Ryerson et Waldemar Anton d'un côté, et de Hakan Calhanoglu et Carlos Augusto de l'autre, l'issue de la rencontre demeure incertaine. Le niveau de confiance est faible.",
   "confiance": "faible",
-  "enjeux_fr": "Le Borussia Dortmund et le FC Internazionale Milano visent tous deux la qualification directe dans le top 8 de la Ligue des champions. Une victoire est capitale pour maximiser leurs chances dans cette phase de ligue.",
-  "facts_hash": "21defd415588",
-  "generated_at": "2026-12-08T18:10:35Z",
+  "enjeux_fr": "Les deux formations luttent pour une place parmi les huit premiers afin d'obtenir la qualification directe en Ligue des champions. Une victoire est donc cruciale pour maximiser leurs chances dans cette phase de ligue.",
+  "facts_hash": "409ebadff971",
+  "generated_at": "2026-12-08T20:05:38Z",
   "joueurs_cles": [
    "Sehrou Guirassy",
    "Felix Kalu Nmecha",
    "Lautaro Martínez",
-   "Francesco Esposito"
+   "Marcus Thuram-Ulien"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car les notes de forme et de motivation reposent sur des estimations partielles et les absents modifient l'équilibre des forces.",
-  "rapport_de_force_fr": "Le FC Internazionale Milano affiche une meilleure forme récente avec une note de 74 contre 60 pour le Borussia Dortmund. La motivation est également légèrement en faveur du club italien avec 78 contre 70.",
-  "scenario_fr": "Le modèle statistique anticipe un match serré avec des buts des deux côtés, les scores les plus probables étant de un partout ou de deux buts à un. Le style verrou de Dortmund affrontera le style spectaculaire de l'Inter."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "Le modèle statistique s'appuie sur des estimations de forme et de motivation aux indices de confiance limités, et les nombreuses absences modifient significativement les équilibres de l'équipe.",
+  "rapport_de_force_fr": "Le FC Internazionale Milano dispose d'une meilleure forme récente et d'un score de motivation supérieur par rapport au Borussia Dortmund. Le modèle statistique indique une rencontre très équilibrée avec de légers avantages pour chaque camp.",
+  "scenario_fr": "Le match devrait offrir des opportunités de part et d'autre avec un score serré. Les deux équipes chercheront à exploiter les failles adverses tout en gérant les absences dans leurs effectifs respectifs."
  },
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T18:51:09Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }

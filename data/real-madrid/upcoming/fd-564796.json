@@ -2,7 +2,54 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Ibrahima Konaté fait son retour et Kylian Mbappé est présent dans le groupe du Real Madrid pour affronter Arsenal.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "convocation-real-madrid-arsenal",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260524/mbappe-entrena-grupo-apunta-emirates.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260582/convocatoria-real-madrid-viajar-londres-dos-fichajes-ultima-hora.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://rmcsport.bfmtv.com/football/kylian-mbappe/ligue-des-champions-fin-du-suspense-mbappe-present-dans-le-groupe-du-real-pour-arsenal_AV-202612080585.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Real Madrid CF",
+    "time": "2026-12-08T12:27:17Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "José Mourinho annonce que Kylian Mbappé se sent mieux avant d'affronter Arsenal en Ligue des champions.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "forme-mbappe-arsenal",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/Jose-mourinho-entraineur-du-real-madrid-avant-le-match-de-ligue-des-champions-sur-la-pelouse-d-arsenal-kylian-mbappe-se-sent-mieux/1749404",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Real Madrid CF",
+    "time": "2026-12-08T19:12:22Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 13,
    "matches": [
@@ -160,7 +207,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 45,
-    "team": 70
+    "team": 71
    },
    "motivation": {
     "confidence": "faible",
@@ -191,29 +238,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 40.9,
-   "away_win": 62.9,
+   "away_clean_sheet": 41.0,
+   "away_win": 63.0,
    "base": {
     "away_win": 60.1,
     "draw": 22.1,
     "home_win": 17.8
    },
-   "both_score": 51.6,
+   "both_score": 51.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 25,
-    "goal_shift_pct": 4.5,
+    "form_gap": 26,
+    "goal_shift_pct": 4.7,
     "level_note": null,
     "motivation_gap": -4
    },
    "draw": 21.1,
    "expected_goals": {
-    "away": 2.06,
+    "away": 2.07,
     "home": 0.89
    },
    "home_clean_sheet": 12.7,
-   "home_win": 16.0,
+   "home_win": 15.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -258,7 +305,7 @@
      3.9
     ],
     [
-     4.7,
+     4.6,
      9.6,
      9.9,
      6.8,
@@ -295,17 +342,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 64.4,
-     "detail": "forme : avantage Real Madrid CF (25 pts) ; motivation et enjeu : avantage RC Deportivo La Coruña (4 pts)",
+     "away_win": 64.5,
+     "detail": "forme : avantage Real Madrid CF (26 pts) ; motivation et enjeu : avantage RC Deportivo La Coruña (4 pts)",
      "draw": 20.2,
-     "home_win": 15.4,
+     "home_win": 15.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 62.9,
+     "away_win": 63.0,
      "detail": "Équilibré contre Spectacle : résultat plus incertain",
      "draw": 21.1,
-     "home_win": 16.0,
+     "home_win": 15.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +365,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 64.4,
+     "away_win": 64.5,
      "draw": 20.2,
-     "home_win": 15.4
+     "home_win": 15.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -518,7 +565,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -829,6 +876,82 @@
    "events": [
     {
      "categorie": "declaration",
+     "cle": "declaration-mourinho-caso-negreira",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "José Mourinho"
+     ],
+     "resume": "José Mourinho évoque le « Cas Negreira » avant le déplacement du Real Madrid en Angleterre.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "forme-mbappe-arsenal",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "José Mourinho",
+      "Kylian Mbappé"
+     ],
+     "resume": "José Mourinho annonce que Kylian Mbappé se sent mieux avant d'affronter Arsenal en Ligue des champions.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "convocation-real-madrid-arsenal",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Aurélien Tchouaméni",
+      "Eduardo Camavinga",
+      "Ibrahima Konaté",
+      "Kylian Mbappé",
+      "Raúl Asencio",
+      "Rodrygo"
+     ],
+     "resume": "Ibrahima Konaté fait son retour et Kylian Mbappé est présent dans le groupe du Real Madrid pour affronter Arsenal.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-arsenal-real-madrid",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Ibrahima Konaté",
+      "José Mourinho",
+      "Kylian Mbappé"
+     ],
+     "resume": "Le Real Madrid s'apprête à affronter son bête noire, Arsenal, en Ligue des Champions.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-barca-arbitres-real-madrid",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Déclaration sur l'obsession du Real Madrid concernant les arbitres alors que les rivaux profitent de leur faux pas en Liga.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
      "cle": "declaration-mourinho-var",
      "confirme": true,
      "date": "2026-12-06",
@@ -871,7 +994,7 @@
      "nb_sources": 11,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Guler",
+      "Arda Güler",
       "José Mourinho",
       "Mesut Özil"
      ],
@@ -906,7 +1029,7 @@
      "impact": "fort",
      "nb_sources": 33,
      "personnes": [
-      "Arda Guler",
+      "Arda Güler",
       "Eduardo Camavinga",
       "Jose Mourinho",
       "Jude Bellingham",
@@ -970,7 +1093,7 @@
      "nb_sources": 46,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Guler",
+      "Arda Güler",
       "Eduardo Camavinga",
       "José Mourinho",
       "Kylian Mbappé",
@@ -1346,15 +1469,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.72 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 2.71 but par match sur la saison",
-       "value": 69,
+       "raw": "1.72 but de performance par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 2.71 but par match sur la saison",
+       "value": 68,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
        "value": 85,
        "weight": 7
       },
@@ -1370,7 +1493,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "2.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "2.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1418,8 +1541,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-       "value": 60,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
@@ -1450,8 +1573,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 2 négative(s)",
-       "value": 33,
+       "raw": "9 déclaration(s) : 2 positive(s), 3 négative(s)",
+       "value": 44,
        "weight": 25
       },
       {
@@ -1482,7 +1605,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 42
+     "value": 45
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1746,13 +1869,13 @@
  "key": "fd-564796",
  "kickoff": "2026-12-20T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le RC Deportivo La Coruña s'appuie sur une attaque correcte mais présente une défense en difficulté sur ses derniers matchs. L'équipe à domicile montre une certaine solidité pour réagir lorsqu'elle est menée à la mi-temps.",
+  "adversaire_fr": "Le RC Deportivo La Coruña présente une défense en difficulté sur ses derniers matchs avec 2.81 buts encaissés en moyenne. Offensivement, l'équipe s'appuie principalement sur Pierre-Emerick Aubameyang, auteur de 7 buts en championnat cette saison.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des indicateurs de forme disponibles. Le Real Madrid CF aborde cette rencontre avec un net avantage sur le plan de la forme récente.",
+  "conclusion_fr": "Ibrahima Konaté fait son retour et Kylian Mbappé est présent dans le groupe du Real Madrid pour affronter Arsenal. Le niveau de confiance est moyen, car le modèle statistique et les dynamiques de forme penchent nettement en faveur du Real Madrid malgré un déplacement à l'extérieur.",
   "confiance": "moyen",
-  "enjeux_fr": "Le Real Madrid CF vise le titre en Primera Division et cherche à conforter sa deuxième place au classement. RC Deportivo La Coruña lutte pour une place européenne en se positionnant dans la première moitié du tableau.",
-  "facts_hash": "d81529fc8633",
-  "generated_at": "2026-12-08T18:51:09Z",
+  "enjeux_fr": "Le Real Madrid cherche à conforter sa place sur le podium de la Primera Division et à rester au contact dans la course au titre. De son côté, le RC Deportivo La Coruña vise une place européenne dans les six premiers du classement.",
+  "facts_hash": "914e2a84e20d",
+  "generated_at": "2026-12-08T20:05:38Z",
   "joueurs_cles": [
    "Kylian Mbappé",
    "Jude Bellingham",
@@ -1762,12 +1885,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car elle repose sur des estimations statistiques et des écarts de forme clairs, bien que les données de composition officielle et d'absences soient absentes.",
-  "rapport_de_force_fr": "Le Real Madrid CF affiche une note de forme de 70 contre 45 pour RC Deportivo La Coruña, marquant un net avantage pour les visiteurs. Côté motivation, les deux équipes sont proches avec 37 pour le Real Madrid CF et 41 pour le RC Deportivo La Coruña.",
-  "scenario_fr": "Le modèle statistique estime une configuration de match favorable au Real Madrid CF avec des buts attendus de 2.06 contre 0.89 pour le RC Deportivo La Coruña. Les estimations donnent une probabilité de victoire de 62.9 % pour le Real Madrid CF et de 16.0 % pour le RC Deportivo La Coruña."
+  "pourquoi_confiance_fr": "L'écart de forme important et les statistiques de la saison justifient l'avantage donné au Real Madrid, mais la motivation des locaux et les incertitudes inhérentes aux matchs à l'extérieur limitent la confiance à un niveau moyen.",
+  "rapport_de_force_fr": "Le Real Madrid dispose d'une meilleure note de forme avec 71 contre 45 pour le RC Deportivo La Coruña, malgré un léger désavantage en matière de motivation globale (37 contre 41). Le modèle statistique estime une probabilité de victoire de l'équipe visiteuse de 63.0 %, pour 21.1 % de match nul et 15.9 % de succès à domicile.",
+  "scenario_fr": "Le Real Madrid devrait prendre le contrôle du jeu en s'appuyant sur ses attaquants et sa dynamique supérieure. Le RC Deportivo La Coruña tentera de résister à domicile et de piquer en contre, mais le profil offensif des visiteurs suggère un match avec plusieurs buts."
  },
  "opponent": "RC Deportivo La Coruña",
  "opponent_fd_id": 560,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T19:52:41Z"
+ "updated_at": "2026-12-08T20:05:38Z"
 }
