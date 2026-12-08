@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 45,
-    "team": 70
+    "team": 65
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.2,
-   "away_win": 45.9,
+   "away_clean_sheet": 27.9,
+   "away_win": 45.5,
    "base": {
     "away_win": 40.9,
     "draw": 25.7,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 22,
-    "goal_shift_pct": 8.5,
+    "goal_shift_pct": 7.7,
     "level_note": null,
-    "motivation_gap": 25
+    "motivation_gap": 20
    },
    "draw": 25.2,
    "expected_goals": {
-    "away": 1.7,
-    "home": 1.27
+    "away": 1.68,
+    "home": 1.28
    },
-   "home_clean_sheet": 18.3,
-   "home_win": 28.9,
+   "home_clean_sheet": 18.6,
+   "home_win": 29.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -230,17 +230,17 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 8.8
+     "probability": 8.7
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 7.4
+     "probability": 7.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.0
+     "probability": 7.1
     }
    ],
    "matches_used": {
@@ -248,25 +248,25 @@
     "home": 19
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.9,
+   "over_2_5": 56.8,
    "score_grid": [
     [
      5.2,
-     8.8,
-     7.4,
-     4.2,
-     1.8
+     8.7,
+     7.3,
+     4.1,
+     1.7
     ],
     [
-     6.5,
+     6.6,
      11.1,
      9.4,
      5.3,
-     2.3
+     2.2
     ],
     [
-     4.1,
-     7.0,
+     4.2,
+     7.1,
      6.0,
      3.4,
      1.4
@@ -280,7 +280,7 @@
     ],
     [
      0.6,
-     0.9,
+     1.0,
      0.8,
      0.5,
      0.2
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 47.5,
-     "detail": "forme : avantage Wolverhampton Wanderers FC (22 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (25 pts)",
+     "away_win": 47.0,
+     "detail": "forme : avantage Wolverhampton Wanderers FC (22 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (20 pts)",
      "draw": 23.9,
-     "home_win": 28.6,
+     "home_win": 29.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 45.9,
+     "away_win": 45.5,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 25.2,
-     "home_win": 28.9,
+     "home_win": 29.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 47.5,
+     "away_win": 47.0,
      "draw": 23.9,
-     "home_win": 28.6
+     "home_win": 29.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 232,
+    "matches": 236,
     "with_xg": 227
    }
   },
@@ -494,8 +494,8 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but de performance par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.95 but par match sur la saison",
-       "value": 66,
+       "raw": "1.6 but de performance par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.95 but par match sur la saison",
+       "value": 65,
        "weight": 7
       },
       {
@@ -526,7 +526,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.29 pt par match en menant à la mi-temps (7 matchs), moyenne 2.42",
+       "raw": "2.29 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 19 % de chances en cas de victoire, 9 % en cas de défaite, soit 10 points d'écart",
-       "value": 31,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 21 % de chances en cas de victoire, 12 % en cas de défaite, soit 9 points d'écart",
+       "value": 30,
        "weight": 35
       },
       {
@@ -1323,7 +1323,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.39 but de performance par match sur les 3 derniers, 1.3 attendu contre ces adversaires ; 1.8 but par match sur la saison",
+       "raw": "1.39 but de performance par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 1.8 but par match sur la saison",
        "value": 60,
        "weight": 7
       },
@@ -1355,7 +1355,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.42",
+       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1411,8 +1411,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 44 % de chances en cas de victoire, 28 % en cas de défaite, soit 17 points d'écart",
-       "value": 60,
+       "raw": "objectif le plus en jeu : Titre ; 43 % de chances en cas de victoire, 29 % en cas de défaite, soit 14 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -1459,7 +1459,7 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 77
+     "value": 74
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1674,17 +1674,19 @@
  "key": "fd-562015",
  "kickoff": "2026-12-19T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Norwich City FC affiche des résultats récents mitigés avec plusieurs matchs nuls et concède des buts régulièrement. Son attaque reste toutefois prolifique sur l'ensemble de la saison de Championship.",
+  "adversaire_fr": "Norwich City FC affiche une défense friable sur ses derniers matchs avec des difficultés à préserver ses avantages au score. L'équipe concède un nombre important de buts tout en montrant une attaque prolifique.",
   "available": true,
-  "conclusion_fr": "N/A. Le niveau de confiance est faible en raison des données partielles et des estimations statistiques.",
-  "confiance": "faible",
-  "enjeux_fr": "Wolverhampton Wanderers FC vise la Ligue des champions en occupant la première place du classement. Norwich City FC cherche à se rapprocher des places européennes en se positionnant à la douzième place.",
-  "facts_hash": "beaeb169c2a2",
-  "generated_at": "2026-12-08T19:52:41Z",
+  "conclusion_fr": "Aucune composition officielle ni alerte de dernière minute n'est confirmée. Le niveau de confiance est moyen en raison des estimations statistiques et des écarts de forme observés. La prudence reste de mise sur le résultat exact.",
+  "confiance": "moyen",
+  "enjeux_fr": "Wolverhampton Wanderers FC vise le titre dans ce championnat de Championship, tandis que Norwich City FC cherche à accrocher une place pour l'Europe parmi les six premiers. Les enjeux de fin de saison créent un écart important de motivation entre les deux formations.",
+  "facts_hash": "ef71d71a0d0c",
+  "generated_at": "2026-12-08T22:06:51Z",
   "joueurs_cles": [
    "Adam Armstrong",
    "Fer López",
    "Raúl Jiménez",
+   "Ladislav Krejčí",
+   "Marshall Munetsi",
    "Mathias Kvistgaarden",
    "Mohamed Toure",
    "Edmond-Paris Maghoma",
@@ -1693,13 +1695,13 @@
    "Jovon Makama"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Plusieurs critères importants comme les notes de jeu et les compositions officielles sont absents ou marqués comme N/A dans les données fournies.",
-  "rapport_de_force_fr": "Wolverhampton Wanderers FC possède une meilleure note de forme et une motivation supérieure par rapport à Norwich City FC. Le modèle statistique donne une estimation favorable à Wolverhampton Wanderers FC à l'extérieur.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec une probabilité importante de buts des deux côtés. Wolverhampton Wanderers FC part avec un avantage estimé dans le jeu."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations avec une couverture partielle, et les scores du modèle statistique indiquent des probabilités partagées entre le nul et la victoire extérieure.",
+  "rapport_de_force_fr": "Wolverhampton Wanderers FC possède une meilleure note de forme ainsi qu'un avantage en matière de motivation par rapport à Norwich City FC. Les statistiques historiques de la saison et la dynamique récente penchent en faveur des visiteurs.",
+  "scenario_fr": "Le modèle statistique anticipe un match équilibré dans le style mais avec un léger avantage pour Wolverhampton Wanderers FC. Des scores probables comme le match nul ou une victoire courte à l'extérieur sont envisagés."
  },
  "opponent": "Norwich City FC",
  "opponent_fd_id": 68,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T21:53:17Z"
+ "updated_at": "2026-12-08T22:06:51Z"
 }
