@@ -2,7 +2,26 @@
  "competition": "Ligue 1",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Olivier Giroud joue de moins en moins avec Lille en raison d'un simple choix technique de l'entraîneur malgré sa forme physique.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "choix-technique-giroud-lille",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Article/-c-est-juste-un-choix-technique-pourquoi-olivier-giroud-en-forme-physiquement-joue-de-moins-en-moins-avec-lille/1749155",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Lille OSC",
+    "time": "2026-12-08T05:20:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -862,6 +881,48 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-lille-stuttgart-ancelotti",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Davide Ancelotti"
+     ],
+     "resume": "Davide Ancelotti prévient avant le déplacement de Lille à Stuttgart en Ligue des champions qu'il faudra être prêt pour l'intensité.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "choix-technique-giroud-lille",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Olivier Giroud"
+     ],
+     "resume": "Olivier Giroud joue de moins en moins avec Lille en raison d'un simple choix technique de l'entraîneur malgré sa forme physique.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-stuttgart-lille",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Hakon Haraldsson"
+     ],
+     "resume": "Hakon Haraldsson pourrait jouer au milieu pour le match de Ligue des champions de Lille à Stuttgart.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-lille-auxerre",
      "confirme": true,
@@ -1037,18 +1098,6 @@
      ],
      "resume": "Le VfB Stuttgart affronte le LOSC en Ligue des champions avec le retour de Jaquez après une fracture.",
      "ton": "positif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "avant-match-stuttgart-lille",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "Compositions et actualités des équipes avant le match de Ligue des champions entre Stuttgart et Lille.",
-     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1349,8 +1398,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 0 positive(s), 1 négative(s)",
-       "value": 33,
+       "raw": "4 déclaration(s) : 0 positive(s), 1 négative(s)",
+       "value": 38,
        "weight": 25
       },
       {
@@ -1381,7 +1430,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 45
+     "value": 46
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1660,5 +1709,5 @@
  "opponent": "FC Lorient",
  "opponent_fd_id": 525,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T18:22:22Z"
 }
