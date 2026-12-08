@@ -197,6 +197,24 @@
     "team": "Liverpool FC",
     "time": "2026-12-08T18:09:19Z",
     "title": "Cody Gakpo forfait"
+   },
+   {
+    "confirmed": false,
+    "detail": "Une myalgie a écarté Otávio.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "mialgia-afastou-otavio",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR2c5a09UdndobE1VWjhBaEZKQ1NRemtES3FwMkNpRVhmUFNUbW12Qm5BUmJzeE5pcUVtVlRpXzFsQV9VbXY1WlVuejhjNDJfRXNXWnVQWE5RS1dVRG9wM3pzT3pEQnVJXzRTZlRJSzJ1cU10WnlpaG1EeWNNU1NCd3RNTEVzMmk0V0V5YzE4S1ptLU9mRU1pWF9BSE5aMV9weml3TnF5emZPTldVUEZkM29hYVVzY1F1T1BXWUtXUzhJcUdCcnJEcWp1Y9IBmwFBVV95cUxOY1Z5MDR2ZHhEa28wOVFPZTFCQ1NhcnZQUDBRVzFkRnFPNHNKVFNSVy1IUW15SGtDTmp2eHlpU0NsRjQ0a3cxN3ZtZ0UxM09HUmZOWDVyTWlnMUd3UWdvUzBtNzdtdFZiSWdaUnRzMm5OTW1xLUt1UFduZHBUckFFNmhYWlRDUkFuRjdnWGZIXzlWaWRwdFlDTVYxSQ?oc=5",
+      "media": "Record",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Porto",
+    "time": "2026-12-08T04:23:38Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": null,
@@ -1126,15 +1144,19 @@
     {
      "categorie": "contrat_transfert",
      "cle": "froholdt-clause-100-millions",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 7,
      "personnes": [
-      "Froholdt"
+      "Diogo Costa",
+      "Farioli",
+      "Froholdt",
+      "Kiwior",
+      "Rodrigo Mora"
      ],
-     "resume": "Le FC Porto protège Froholdt avec une clause de 100 millions et le joueur indique que la possibilité de partir n'a pas été sur la table.",
+     "resume": "FC Porto : Froholdt prolonge, primes et Liverpool en Ligue des champions.",
      "ton": "positif"
     },
     {
@@ -1162,6 +1184,35 @@
       "Welinton Torrão"
      ],
      "resume": "Santa Clara évite la défaite contre le FC Porto en fin de match.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "porto-parcours-invaincu",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 17,
+     "personnes": [
+      "Francesco Farioli",
+      "Vítor Pinto"
+     ],
+     "resume": "La série exceptionnelle de Francesco Farioli avec le FC Porto s'arrête net dans un final dramatique.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "mialgia-afastou-otavio",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Otávio"
+     ],
+     "resume": "Une myalgie a écarté Otávio.",
      "ton": "negatif"
     },
     {
@@ -1214,21 +1265,6 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "La pelouse du stade de Santa Clara a causé des dommages physiques aux joueurs du FC Porto en vue du déplacement à Anfield.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "porto-parcours-invaincu",
-     "confirme": true,
-     "date": "2026-12-05",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 13,
-     "personnes": [
-      "Francesco Farioli",
-      "Vítor Pinto"
-     ],
-     "resume": "La série exceptionnelle de Francesco Farioli avec le FC Porto s'arrête net dans un final dramatique.",
      "ton": "negatif"
     },
     {
@@ -1673,7 +1709,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "19 déclaration(s) : 9 positive(s), 1 négative(s)",
+       "raw": "21 déclaration(s) : 10 positive(s), 1 négative(s)",
        "value": 71,
        "weight": 25
       },
@@ -1999,5 +2035,5 @@
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T20:05:38Z"
+ "updated_at": "2026-12-08T20:34:39Z"
 }
