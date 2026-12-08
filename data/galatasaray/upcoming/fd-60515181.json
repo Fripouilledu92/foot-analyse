@@ -2,7 +2,26 @@
  "competition": "Süper Lig (Turquie)",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Choc à Galatasaray avec la prolongation du temps de récupération d'Osimhen.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-osimhen-prolongation-absence",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUNfZXpOQ2JPNGpFOWdJeDBHRlNSdU5jaGx4cjIzb3dQOWFaU3BZLTUxTVhGOFFIUjNOMW95Mnd1akpzT202cmlzYmV4VkhqY2I3SWlva1l5U2JpS0xDanlCZC1GSU1sMnNTWTEzTjlzc1VTOTdJdmFiLU54eUhBVw?oc=5",
+      "media": "Haberler.com",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Galatasaray SK",
+    "time": "2026-12-08T15:44:52Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -160,7 +179,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 32,
-    "team": 72
+    "team": 73
    },
    "motivation": {
     "confidence": "faible",
@@ -225,28 +244,28 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 6.9,
+   "away_clean_sheet": 6.8,
    "away_win": 10.5,
    "base": {
     "away_win": 11.8,
     "draw": 16.8,
     "home_win": 71.4
    },
-   "both_score": 54.5,
+   "both_score": 54.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 40,
-    "goal_shift_pct": 3.9,
+    "form_gap": 41,
+    "goal_shift_pct": 4.1,
     "level_note": null,
     "motivation_gap": -28
    },
    "draw": 15.8,
    "expected_goals": {
     "away": 0.88,
-    "home": 2.68
+    "home": 2.69
    },
-   "home_clean_sheet": 41.5,
+   "home_clean_sheet": 41.6,
    "home_win": 73.7,
    "kind": "estimation",
    "levels": null,
@@ -259,7 +278,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 9.1
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -294,26 +313,26 @@
     [
      7.6,
      6.7,
-     3.0,
+     2.9,
      0.9,
      0.2
     ],
     [
      10.2,
      9.0,
-     4.0,
+     3.9,
      1.2,
      0.3
     ],
     [
-     9.1,
+     9.2,
      8.0,
      3.5,
      1.0,
      0.2
     ],
     [
-     6.1,
+     6.2,
      5.4,
      2.4,
      0.7,
@@ -330,9 +349,9 @@
     },
     {
      "away_win": 9.8,
-     "detail": "forme : avantage Galatasaray SK (40 pts) ; motivation et enjeu : avantage Alanyaspor (28 pts)",
+     "detail": "forme : avantage Galatasaray SK (41 pts) ; motivation et enjeu : avantage Alanyaspor (28 pts)",
      "draw": 14.7,
-     "home_win": 75.4,
+     "home_win": 75.5,
      "label": "Forme et motivation"
     },
     {
@@ -354,7 +373,7 @@
     "before": {
      "away_win": 9.8,
      "draw": 14.7,
-     "home_win": 75.4
+     "home_win": 75.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -833,13 +852,81 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "pedri-preference-galatasaray",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Pedri"
+     ],
+     "resume": "La préférence de la star de Barcelone Pedri va à Galatasaray.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "aek-athenes-galatasaray-champions-league",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 10,
+     "personnes": [
+      "Nikolic"
+     ],
+     "resume": "AEK Athen - Galatasaray Istanbul",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "galatasaray-achete-star-nationale-fenerbahce",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Galatasaray achète la star nationale de Fenerbahçe.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "leroy-sane-galatasaray-mesure-drastique",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Leroy Sané"
+     ],
+     "resume": "Galatasaray envisage une mesure drastique concernant Leroy Sané.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-osimhen-prolongation-absence",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Osimhen"
+     ],
+     "resume": "Choc à Galatasaray avec la prolongation du temps de récupération d'Osimhen.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "trabzonspor-pression-galatasaray-classement",
      "confirme": true,
      "date": "2026-12-06",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 8,
      "personnes": [
       "Salah"
      ],
@@ -1099,15 +1186,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 72
+     "value": 73
     },
     "motivation": {
      "components": [
@@ -1363,5 +1450,5 @@
  "opponent": "Alanyaspor",
  "opponent_fd_id": 6075723,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T18:10:35Z"
 }
