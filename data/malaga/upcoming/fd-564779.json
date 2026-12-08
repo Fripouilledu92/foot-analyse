@@ -2,7 +2,26 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Juanfran Funes est sur le point d'être destitué de son poste d'entraîneur du Málaga après la lourde défaite contre le Séville (6-1).",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "menace-destitution-juanfran-funes",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.mundodeportivo.com/futbol/malaga/20261208/1004260567/punto-caer-entrenador-primera.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Málaga CF",
+    "time": "2026-12-08T14:36:25Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 13,
    "matches": [
@@ -174,8 +193,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 44,
-    "team": 36
+    "opponent": 49,
+    "team": 29
    }
   },
   "head_to_head": [],
@@ -246,7 +265,7 @@
     "form_gap": -70,
     "goal_shift_pct": -13.9,
     "level_note": null,
-    "motivation_gap": -8
+    "motivation_gap": -20
    },
    "draw": 4.4,
    "expected_goals": {
@@ -337,7 +356,7 @@
     },
     {
      "away_win": 91.2,
-     "detail": "forme : avantage FC Barcelona (70 pts) ; motivation et enjeu : avantage FC Barcelona (8 pts)",
+     "detail": "forme : avantage FC Barcelona (70 pts) ; motivation et enjeu : avantage FC Barcelona (20 pts)",
      "draw": 5.8,
      "home_win": 3.0,
      "label": "Forme et motivation"
@@ -1692,6 +1711,60 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "menace-destitution-juanfran-funes",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Juanfran Funes"
+     ],
+     "resume": "Juanfran Funes est sur le point d'être destitué de son poste d'entraîneur du Málaga après la lourde défaite contre le Séville (6-1).",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-funes-apres-sevilla",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Juanfran Funes"
+     ],
+     "resume": "Juanfran Funes a présenté ses excuses aux supporters après la lourde défaite encaissée contre le Séville et a concédé que la situation nécessite des changements.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-chupe-apres-sevilla",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Carlos Ruiz Chupe"
+     ],
+     "resume": "L'attaquant du Málaga Carlos Ruiz, 'Chupe', a exprimé sa déception après la lourde défaite contre le Séville et espère qu'aucune décision drastique ne sera prise concernant l'entraîneur.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-sevilla-malaga-6-1",
+     "confirme": true,
+     "date": "2026-12-07",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 9,
+     "personnes": [],
+     "resume": "Le Séville a écrasé le Malaga 6-1 lors du derby andalou en Liga.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-athletic-malaga-3-4",
      "confirme": false,
@@ -2081,9 +2154,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "3 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 33,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -2111,9 +2184,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 85,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 44
+     "value": 36
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -2320,5 +2393,5 @@
  "opponent": "FC Barcelona",
  "opponent_fd_id": 81,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T13:16:15Z"
+ "updated_at": "2026-12-08T14:41:36Z"
 }

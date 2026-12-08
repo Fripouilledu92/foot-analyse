@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Johan Manzambi a manqué le début de saison d'Aston Villa en raison d'une blessure au genou.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-manzambi-genou",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.footmercato.net/a1915143802578124978-aston-villa-que-valent-les-debuts-de-la-revelation-de-la-coupe-du-monde-2026-johan-manzambi",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Aston Villa FC",
+    "time": "2026-12-08T15:14:22Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -175,7 +194,7 @@
      "Fraîcheur"
     ],
     "opponent": 52,
-    "team": 38
+    "team": 42
    }
   },
   "head_to_head": [],
@@ -191,29 +210,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 12.0,
-   "away_win": 24.0,
+   "away_clean_sheet": 12.1,
+   "away_win": 24.4,
    "base": {
     "away_win": 26.0,
     "draw": 20.8,
     "home_win": 53.2
    },
-   "both_score": 65.4,
+   "both_score": 65.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -6,
-    "goal_shift_pct": -3.2,
+    "goal_shift_pct": -2.7,
     "level_note": null,
-    "motivation_gap": -14
+    "motivation_gap": -10
    },
-   "draw": 20.3,
+   "draw": 20.4,
    "expected_goals": {
-    "away": 1.36,
-    "home": 2.12
+    "away": 1.37,
+    "home": 2.11
    },
-   "home_clean_sheet": 25.7,
-   "home_win": 55.7,
+   "home_clean_sheet": 25.5,
+   "home_win": 55.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -235,7 +254,7 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 6.7
+     "probability": 6.6
     },
     {
      "away": 0,
@@ -248,21 +267,21 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 67.6,
+   "over_2_5": 67.5,
    "score_grid": [
     [
      3.1,
      4.2,
-     2.8,
+     2.9,
      1.3,
      0.4
     ],
     [
      6.5,
      8.9,
-     6.0,
-     2.7,
-     0.9
+     6.1,
+     2.8,
+     1.0
     ],
     [
      6.9,
@@ -272,8 +291,8 @@
      1.0
     ],
     [
-     4.9,
-     6.7,
+     4.8,
+     6.6,
      4.5,
      2.1,
      0.7
@@ -295,17 +314,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 24.2,
-     "detail": "forme : avantage Chelsea FC (6 pts) ; motivation et enjeu : avantage Chelsea FC (14 pts)",
-     "draw": 20.8,
-     "home_win": 55.0,
+     "away_win": 24.6,
+     "detail": "forme : avantage Chelsea FC (6 pts) ; motivation et enjeu : avantage Chelsea FC (10 pts)",
+     "draw": 20.9,
+     "home_win": 54.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 24.0,
+     "away_win": 24.4,
      "detail": "Spectacle contre Chaos : favori renforcé",
-     "draw": 20.3,
-     "home_win": 55.7,
+     "draw": 20.4,
+     "home_win": 55.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +337,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 24.2,
-     "draw": 20.8,
-     "home_win": 55.0
+     "away_win": 24.6,
+     "draw": 20.9,
+     "home_win": 54.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -951,13 +970,27 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-manzambi-genou",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Johan Manzambi"
+     ],
+     "resume": "Johan Manzambi a manqué le début de saison d'Aston Villa en raison d'une blessure au genou.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "aston-villa-psg-avant-match",
      "confirme": true,
-     "date": "2026-12-07",
+     "date": "2026-12-08",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 11,
      "personnes": [
       "Ibrahim Mbaye"
      ],
@@ -965,18 +998,35 @@
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "declaration-emery-psg-lch",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "categorie": "contrat_transfert",
+     "cle": "transfert-abraham-depart-janvier",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Tammy Abraham",
+      "Unai Emery"
+     ],
+     "resume": "La Juventus contacte Aston Villa concernant un prêt de Tammy Abraham en janvier.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "autre",
+     "cle": "bilan-mbaye-aston-villa",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
+      "Ibrahim Mbaye",
+      "Luis Enrique",
       "Unai Emery"
      ],
-     "resume": "Unai Emery évoque ses retrouvailles avec le PSG en qualifiant le match de crucial pour finir parmi les huit premiers.",
-     "ton": "positif"
+     "resume": "Ibrahim Mbaye répond partiellement aux attentes d'Unai Emery depuis son arrivée estivale en provenance du PSG.",
+     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -985,7 +1035,7 @@
      "date": "2026-12-07",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 6,
      "personnes": [
       "Ibrahim Mbaye",
       "Unai Emery"
@@ -1127,21 +1177,6 @@
       "Ibrahim Mbaye"
      ],
      "resume": "Résumé du match nul 3-3 entre Aston Villa et Crystal Palace.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "transfert-abraham-depart-janvier",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 13,
-     "personnes": [
-      "Tammy Abraham",
-      "Unai Emery"
-     ],
-     "resume": "La Juventus contacte Aston Villa concernant un prêt de Tammy Abraham en janvier.",
      "ton": "neutre"
     },
     {
@@ -1629,8 +1664,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 2 négative(s)",
-       "value": 38,
+       "raw": "6 déclaration(s) : 2 positive(s), 2 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1661,7 +1696,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 46
+     "value": 49
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -1931,5 +1966,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T14:41:36Z"
 }

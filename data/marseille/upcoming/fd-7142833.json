@@ -1,15 +1,148 @@
 {
  "competition": "Ligue Europa",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-08T14:40:41Z",
+   "link": "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-celta-vigo-prediction-team-news-lineups_610766.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 2,
+    "availability": 89,
+    "doubtful": 0,
+    "factor": 0.982,
+    "factor_defense": 1.024,
+    "goal_share_missing_pct": 5.6,
+    "list": [
+     {
+      "assists": 1,
+      "chance_matches": 20,
+      "chance_share_pct": 8.9,
+      "chances_created": 17,
+      "goals": 1,
+      "key": false,
+      "missed": 3,
+      "player": "Iago Aspas",
+      "reason": "ischio-jambiers",
+      "seen": {
+       "goals_against": 0.33,
+       "goals_against_season": 1.3,
+       "goals_for": 1.67,
+       "goals_for_season": 0.9,
+       "matches": 3,
+       "points_per_game": 1.33
+      },
+      "status": "absent",
+      "weight": "faible",
+      "why": "sans lui sur 3 match(s) : 1,67 but(s) marqué(s) par match contre 0,9 en moyenne, 0,33 encaissé(s) contre 1,3 ; a déjà manqué environ 3 des 20 matchs joués"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 20,
+      "chance_share_pct": 3.7,
+      "chances_created": 7,
+      "goals": 0,
+      "key": true,
+      "missed": 12,
+      "player": "Miguel Roman",
+      "reason": "genou",
+      "seen": {
+       "goals_against": 1.58,
+       "goals_against_season": 1.3,
+       "goals_for": 0.83,
+       "goals_for_season": 0.9,
+       "matches": 12,
+       "points_per_game": 0.75
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 12 match(s) : 0,83 but(s) marqué(s) par match contre 0,9 en moyenne, 1,58 encaissé(s) contre 1,3 ; déjà absent d'environ 12 des 20 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     }
+    ],
+    "raw_factor": 0.972
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 2,
+    "availability": 99,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 0.989,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 18,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 14,
+      "player": "Derek Cornelius",
+      "reason": "malade",
+      "seen": {
+       "goals_against": 1.07,
+       "goals_against_season": 1.28,
+       "goals_for": 1.64,
+       "goals_for_season": 1.67,
+       "matches": 14,
+       "points_per_game": 1.93
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 14 match(s) : 1,64 but(s) marqué(s) par match contre 1,67 en moyenne, 1,07 encaissé(s) contre 1,28 ; déjà absent d'environ 14 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 18,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 16,
+      "player": "Alexi Koum",
+      "reason": "malade",
+      "seen": {
+       "goals_against": 1.25,
+       "goals_against_season": 1.28,
+       "goals_for": 1.69,
+       "goals_for_season": 1.67,
+       "matches": 16,
+       "points_per_game": 1.69
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 16 match(s) : 1,69 but(s) marqué(s) par match contre 1,67 en moyenne, 1,25 encaissé(s) contre 1,28 ; déjà absent d'environ 16 des 18 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Miguel Roman (0 buts, 0 passes décisives) est annoncé absent : genou.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Celta Vigo",
+    "time": "2026-12-08T14:40:41Z",
+    "title": "Miguel Roman forfait"
+   }
+  ],
   "common_opponents": null,
   "comparable": {
    "form": {
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -23,10 +156,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 35,
-    "team": 65
+    "opponent": 39,
+    "team": 68
    },
    "motivation": {
     "confidence": "faible",
@@ -49,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -5.5,
+    "away": -5.8,
     "draw": 1.0,
-    "home": 4.5
+    "home": 4.8
    },
    "implied": {
     "away": 33.0,
@@ -60,9 +194,9 @@
    },
    "margin_pct": 10.1,
    "model": {
-    "away": 27.5,
+    "away": 27.2,
     "draw": 28.5,
-    "home": 44.0
+    "home": 44.3
    },
    "odds": {
     "away": 2.75,
@@ -97,30 +231,40 @@
    "round": "LEAGUE_STAGE"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 30.3,
+     "draw": 28.9,
+     "home_win": 40.8
+    },
+    "factor_away": 0.971,
+    "factor_home": 1.024,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
    "away_clean_sheet": 24.7,
-   "away_win": 27.5,
+   "away_win": 27.2,
    "base": {
     "away_win": 30.3,
     "draw": 28.9,
     "home_win": 40.8
    },
-   "both_score": 47.8,
+   "both_score": 47.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 24,
-    "goal_shift_pct": 6.3,
-    "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.92) : l'écart de forme brut de +30 devient +24 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 23,
+    "goal_shift_pct": 6.0,
+    "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.92) : l'écart de forme brut de +29 devient +23 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 9
    },
    "draw": 28.5,
    "expected_goals": {
-    "away": 1.01,
+    "away": 0.99,
     "home": 1.4
    },
-   "home_clean_sheet": 36.5,
-   "home_win": 44.0,
+   "home_clean_sheet": 37.1,
+   "home_win": 44.3,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -138,14 +282,19 @@
    },
    "likely_scores": [
     {
+     "away": 0,
+     "home": 1,
+     "probability": 12.8
+    },
+    {
      "away": 1,
      "home": 1,
      "probability": 12.7
     },
     {
      "away": 0,
-     "home": 1,
-     "probability": 12.6
+     "home": 0,
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -154,13 +303,8 @@
     },
     {
      "away": 0,
-     "home": 0,
-     "probability": 9.0
-    },
-    {
-     "away": 1,
      "home": 2,
-     "probability": 8.9
+     "probability": 9.0
     }
    ],
    "matches_used": {
@@ -168,39 +312,39 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.2,
+   "over_2_5": 42.7,
    "score_grid": [
     [
-     9.0,
+     9.2,
      9.1,
-     4.6,
-     1.5,
-     0.4
-    ],
-    [
-     12.6,
-     12.7,
-     6.4,
-     2.1,
-     0.5
-    ],
-    [
-     8.8,
-     8.9,
      4.5,
      1.5,
      0.4
     ],
     [
-     4.1,
-     4.1,
+     12.8,
+     12.7,
+     6.3,
      2.1,
+     0.5
+    ],
+    [
+     9.0,
+     8.9,
+     4.4,
+     1.5,
+     0.4
+    ],
+    [
+     4.2,
+     4.1,
+     2.0,
      0.7,
      0.2
     ],
     [
-     1.4,
      1.5,
+     1.4,
      0.7,
      0.2,
      0.1
@@ -215,17 +359,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 27.1,
-     "detail": "forme : avantage Olympique de Marseille (24 pts) ; motivation et enjeu : avantage Olympique de Marseille (9 pts)",
+     "away_win": 28.8,
+     "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 27.3,
+     "home_win": 43.8,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 26.7,
+     "detail": "forme : avantage Olympique de Marseille (23 pts) ; motivation et enjeu : avantage Olympique de Marseille (9 pts)",
      "draw": 27.0,
-     "home_win": 46.0,
+     "home_win": 46.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 27.5,
+     "away_win": 27.2,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 28.5,
-     "home_win": 44.0,
+     "home_win": 44.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -238,9 +389,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 27.1,
+     "away_win": 26.7,
      "draw": 27.0,
-     "home_win": 46.0
+     "home_win": 46.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -375,7 +526,7 @@
      "before_last": {
       "date": "2026-12-05T20:00:00Z",
       "match": "1-4 contre FC Barcelona",
-      "value": 35
+      "value": 39
      },
      "components": [
       {
@@ -470,8 +621,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 5.6 % des buts de l'équipe manquants",
+       "value": 89,
        "weight": 7
       },
       {
@@ -492,9 +643,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 35
+     "value": 39
     },
     "motivation": {
      "components": [
@@ -750,7 +901,57 @@
     "won": 1
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-08T14:40:41Z",
+   "link": "https://www.sportsmole.co.uk/football/marseille/preview/marseille-vs-celta-vigo-prediction-team-news-lineups_610766.html",
+   "opponent": {
+    "lines": [
+     1,
+     3,
+     4,
+     3
+    ],
+    "name": "Celta Vigo",
+    "xi": [
+     "Radu",
+     "Rodriguez",
+     "Lago",
+     "Alonso",
+     "Rueda",
+     "Febas",
+     "Burcio",
+     "Carreira",
+     "Swedberg",
+     "Duran",
+     "Driouech"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Marseille",
+    "xi": [
+     "De Lange",
+     "Bezahaf",
+     "Egan-Riley",
+     "Aguerd",
+     "Garcia",
+     "Hojbjerg",
+     "Abdelli",
+     "Abdallah",
+     "Gomes",
+     "Paixao",
+     "Gouri"
+    ]
+   },
+   "updated": "08 Dec 2026 13:16"
+  },
   "team": {
    "events": [
     {
@@ -919,7 +1120,7 @@
      "impact": "moyen",
      "nb_sources": 9,
      "personnes": [
-      "Igor Paixão"
+      "Igor Paixao"
      ],
      "resume": "Igor Paixao se confie sur un possible départ de l'OM cet hiver en indiquant que c'est le club qui décidera.",
      "ton": "neutre"
@@ -1264,7 +1465,7 @@
      "before_last": {
       "date": "2026-12-06T19:45:00Z",
       "match": "1-0 contre OGC Nice",
-      "value": 48
+      "value": 53
      },
      "components": [
       {
@@ -1359,8 +1560,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 99,
        "weight": 7
       },
       {
@@ -1381,9 +1582,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 65
+     "value": 68
     },
     "motivation": {
      "components": [
@@ -1701,5 +1902,5 @@
  "opponent": "Celta Vigo",
  "opponent_fd_id": 558,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T14:41:36Z"
 }
