@@ -190,6 +190,23 @@
     "title": "Blessure, forfait ou retour"
    },
    {
+    "confirmed": true,
+    "detail": "Club Brugge KV : pas titulaire : Hugo Vetlesen (1 buts, 1 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Club Brugge KV",
+    "time": "2026-12-08T19:07:15Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
     "confirmed": false,
     "detail": "Igor Tudor et Thiago Motta sont en pole position pour devenir le prochain entraîneur de Naples selon les cotes.",
     "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
@@ -250,13 +267,114 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-08T19:07:15Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 6,
+      "name": "Scott McTominay",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 4,
+      "name": "Kevin De Bruyne",
+      "status": "titulaire"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Matteo Politano",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Rasmus Højlund",
+      "status": "titulaire"
+     }
+    ],
+    "level": null,
+    "missing_key": [],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Leonardo Spinazzola",
+     "Giovanni Di Lorenzo",
+     "Matteo Politano",
+     "Vanja Milinković-Savić",
+     "Scott McTominay",
+     "Noa Lang",
+     "Billy Gilmour",
+     "Sam Beukema",
+     "Benoît Badiashile",
+     "Rasmus Højlund",
+     "Kevin De Bruyne"
+    ],
+    "summary_fr": "Napoli : tous les joueurs décisifs sont titulaires",
+    "team": "Napoli",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-08T19:07:15Z",
+    "coach": null,
+    "factor": 0.989,
+    "formation": null,
+    "goal_share_missing_pct": 2.3,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 5,
+      "name": "Nicolo Tresoldi",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Carlos Forbs",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 1,
+      "name": "Hugo Vetlesen",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Hugo Vetlesen"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Yann Sommer",
+     "Hans Vanaken",
+     "Brandon Mechele",
+     "Freddie Potts",
+     "Han-Beom Lee",
+     "Nicolò Tresoldi",
+     "Carlos Forbs",
+     "Kyriani Sabbe",
+     "Félix Lemaréchal",
+     "Joaquin Seys",
+     "Cheveyo Tsawa"
+    ],
+    "summary_fr": "Club Brugge KV : pas titulaire : Hugo Vetlesen (1 buts, 1 passes, remplaçant)",
+    "team": "Club Brugge KV",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 7.9,
-    "draw": -0.1,
-    "home": -7.8
+    "away": 4.4,
+    "draw": -0.9,
+    "home": -3.5
    },
    "implied": {
     "away": 27.4,
@@ -265,9 +383,9 @@
    },
    "margin_pct": 10.7,
    "model": {
-    "away": 35.3,
-    "draw": 20.9,
-    "home": 43.8
+    "away": 31.8,
+    "draw": 20.1,
+    "home": 48.1
    },
    "odds": {
     "away": 3.3,
@@ -308,19 +426,19 @@
      "draw": 19.8,
      "home_win": 50.6
     },
-    "factor_away": 0.98,
-    "factor_home": 0.919,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.989,
+    "factor_home": 1.0,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 16.9,
-   "away_win": 35.3,
+   "away_clean_sheet": 14.4,
+   "away_win": 31.8,
    "base": {
     "away_win": 29.6,
     "draw": 19.8,
     "home_win": 50.6
    },
-   "both_score": 66.3,
+   "both_score": 68.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -329,13 +447,13 @@
     "level_note": "championnats de niveaux différents (coefficients 0.66 et 0.92) : l'écart de forme brut de +19 devient +1 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 21
    },
-   "draw": 20.9,
+   "draw": 20.1,
    "expected_goals": {
-    "away": 1.6,
-    "home": 1.78
+    "away": 1.58,
+    "home": 1.94
    },
-   "home_clean_sheet": 20.2,
-   "home_win": 43.8,
+   "home_clean_sheet": 20.5,
+   "home_win": 48.1,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -355,27 +473,27 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.7
+     "probability": 9.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.6
+     "probability": 8.8
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 7.8
+     "probability": 7.2
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.9
+     "probability": 7.0
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 6.1
+     "probability": 5.7
     }
    ],
    "matches_used": {
@@ -383,42 +501,42 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.6,
+   "over_2_5": 68.3,
    "score_grid": [
     [
-     3.4,
-     5.5,
-     4.4,
-     2.3,
-     0.9
+     3.0,
+     4.7,
+     3.7,
+     2.0,
+     0.8
     ],
     [
-     6.1,
-     9.7,
-     7.8,
-     4.1,
-     1.7
+     5.7,
+     9.1,
+     7.2,
+     3.8,
+     1.5
     ],
     [
-     5.4,
-     8.6,
-     6.9,
+     5.6,
+     8.8,
+     7.0,
      3.7,
      1.5
     ],
     [
-     3.2,
-     5.1,
-     4.1,
-     2.2,
+     3.6,
+     5.7,
+     4.5,
+     2.4,
      0.9
     ],
     [
-     1.4,
-     2.3,
-     1.8,
-     1.0,
-     0.4
+     1.7,
+     2.7,
+     2.2,
+     1.1,
+     0.5
     ]
    ],
    "steps": [
@@ -430,24 +548,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 32.0,
-     "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 22.5,
-     "home_win": 45.4,
+     "away_win": 29.7,
+     "detail": "composition officielle",
+     "draw": 21.6,
+     "home_win": 48.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 35.0,
+     "away_win": 31.9,
      "detail": "forme : avantage Club Brugge KV (1 pts) ; motivation et enjeu : avantage Club Brugge KV (21 pts)",
-     "draw": 22.6,
-     "home_win": 42.4,
+     "draw": 21.9,
+     "home_win": 46.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.3,
+     "away_win": 31.8,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 20.9,
-     "home_win": 43.8,
+     "draw": 20.1,
+     "home_win": 48.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -460,9 +578,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 35.0,
-     "draw": 22.6,
-     "home_win": 42.4
+     "away_win": 31.9,
+     "draw": 21.9,
+     "home_win": 46.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -545,7 +663,7 @@
      "date": "2026-12-08",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 10,
+     "nb_sources": 11,
      "personnes": [
       "Allegri",
       "Di Lorenzo",
@@ -672,7 +790,7 @@
      "date": "2026-12-05",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 7,
+     "nb_sources": 8,
      "personnes": [
       "Allegri",
       "Di Francesco",
@@ -1219,56 +1337,7 @@
     "won": 1
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-08T13:14:22Z",
-   "link": "https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html",
-   "opponent": {
-    "lines": [
-     1,
-     4,
-     3,
-     3
-    ],
-    "name": "Napoli",
-    "xi": [
-     "Milinkovic-Savic",
-     "Di Lorenzo",
-     "Rrahmani",
-     "Marin",
-     "Spinazzola",
-     "Anguissa",
-     "Gilmour",
-     "McTominay",
-     "Neres",
-     "Hojlund",
-     "Lang"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     3,
-     3
-    ],
-    "name": "Club Brugge",
-    "xi": [
-     "Sommer",
-     "Sabbe",
-     "Spileers",
-     "Mechele",
-     "Seys",
-     "Vanaken",
-     "Potts",
-     "Vetlesen",
-     "Forbs",
-     "Tresoldi",
-     "Lemarechal"
-    ]
-   },
-   "updated": "08 Dec 2026 10:40"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1280,7 +1349,7 @@
      "impact": "moyen",
      "nb_sources": 30,
      "personnes": [
-      "Nicolò Tresoldi",
+      "Nicolo Tresoldi",
       "Vanhaezebrouck"
      ],
      "resume": "Le nom de Nicolo Tresoldi revient partout au Bayern Munich, mais pourquoi partirait-il cet hiver ?",
@@ -2001,5 +2070,5 @@
  "opponent": "SSC Napoli",
  "opponent_fd_id": 113,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-08T18:51:09Z"
+ "updated_at": "2026-12-08T19:07:23Z"
 }
