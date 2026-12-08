@@ -473,11 +473,11 @@
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "0-1 contre CA Osasuna, buts attendus 0.64 à 1.23 ; 3-4 contre Athletic Club, buts attendus 1.92 à 3.41 ; 1-6 contre Sevilla FC, buts attendus inconnus",
-     "value": 14,
+     "raw": "0-1 contre CA Osasuna, buts attendus 0.64 à 1.23 ; 3-4 contre Athletic Club, buts attendus 1.92 à 3.41 ; 1-6 contre Sevilla FC, buts attendus 0.38 à 2.34",
+     "value": 18,
      "weight": 10
     },
     {
@@ -492,24 +492,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 8/100 sur les 3 derniers matchs, 22/100 sur les 3 d'avant",
-     "value": 30,
+     "raw": "performance 10/100 sur les 3 derniers matchs, 22/100 sur les 3 d'avant",
+     "value": 32,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.26 but de performance par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 0.87 but par match sur la saison",
-     "value": 38,
+     "raw": "1.16 but de performance par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 0.87 but par match sur la saison",
+     "value": 36,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "3.61 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.27 encaissé par match sur la saison",
-     "value": 0,
+     "raw": "3.0 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.27 encaissé par match sur la saison",
+     "value": 10,
      "weight": 7
     },
     {
@@ -580,7 +580,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 18
+   "value": 19
   },
   "internal_issues": [],
   "minor_announcements": 3,
@@ -655,18 +655,18 @@
     "top3_pct": 100,
     "top_scorer": "Adrián"
    },
-   "finishing": -2.3,
-   "goals_against": 2.0,
-   "goals_for": 0.86,
-   "goals_prevented": -2.4,
-   "matches": 14,
-   "on_target_against": 5.7,
-   "on_target_for": 3.4,
-   "save_pct": 65.0,
-   "shots_against": 15.9,
-   "shots_for": 11.3,
-   "xg_against": 1.83,
-   "xg_for": 1.02
+   "finishing": -1.7,
+   "goals_against": 2.27,
+   "goals_for": 0.87,
+   "goals_prevented": -6.0,
+   "matches": 15,
+   "on_target_against": 5.9,
+   "on_target_for": 3.3,
+   "save_pct": 61.8,
+   "shots_against": 16.0,
+   "shots_for": 11.1,
+   "xg_against": 1.86,
+   "xg_for": 0.98
   },
   "scorers": [
    {
@@ -897,5 +897,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Málaga CF",
- "updated_at": "2026-12-07T22:21:14Z"
+ "updated_at": "2026-12-08T05:22:16Z"
 }

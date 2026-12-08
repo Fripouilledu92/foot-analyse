@@ -189,7 +189,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 57,
-    "team": 78
+    "team": 77
    },
    "motivation": {
     "confidence": "faible",
@@ -220,56 +220,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 43.5,
-   "away_win": 71.6,
+   "away_clean_sheet": 45.5,
+   "away_win": 72.2,
    "base": {
-    "away_win": 67.0,
-    "draw": 18.7,
-    "home_win": 14.3
+    "away_win": 67.9,
+    "draw": 18.6,
+    "home_win": 13.5
    },
-   "both_score": 50.4,
+   "both_score": 48.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 21,
-    "goal_shift_pct": 7.5,
+    "form_gap": 20,
+    "goal_shift_pct": 7.3,
     "level_note": null,
     "motivation_gap": 20
    },
    "draw": 16.8,
    "expected_goals": {
-    "away": 2.22,
-    "home": 0.83
+    "away": 2.2,
+    "home": 0.79
    },
-   "home_clean_sheet": 10.8,
-   "home_win": 11.6,
+   "home_clean_sheet": 11.1,
+   "home_win": 11.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 0,
-     "probability": 11.6
+     "probability": 12.2
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 10.5
+     "probability": 11.1
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.7
+     "probability": 9.6
+    },
+    {
+     "away": 3,
+     "home": 0,
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 1,
      "probability": 8.7
-    },
-    {
-     "away": 3,
-     "home": 0,
-     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -277,64 +277,64 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.9,
+   "over_2_5": 57.4,
    "score_grid": [
     [
-     4.7,
-     10.5,
-     11.6,
-     8.6,
-     4.8
+     5.0,
+     11.1,
+     12.2,
+     9.0,
+     4.9
     ],
     [
-     3.9,
+     4.0,
      8.7,
-     9.7,
-     7.2,
-     4.0
+     9.6,
+     7.1,
+     3.9
     ],
     [
      1.6,
-     3.6,
-     4.0,
-     3.0,
-     1.7
+     3.4,
+     3.8,
+     2.8,
+     1.5
     ],
     [
-     0.5,
+     0.4,
+     0.9,
      1.0,
-     1.1,
-     0.8,
-     0.5
+     0.7,
+     0.4
     ],
     [
      0.1,
      0.2,
      0.2,
-     0.2,
+     0.1,
      0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 64.5,
+     "away_win": 65.4,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 20.2,
-     "home_win": 15.3,
+     "draw": 20.1,
+     "home_win": 14.5,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 69.0,
-     "detail": "forme : avantage FC Porto (21 pts) ; motivation et enjeu : avantage FC Porto (20 pts)",
+     "away_win": 69.7,
+     "detail": "forme : avantage FC Porto (20 pts) ; motivation et enjeu : avantage FC Porto (20 pts)",
      "draw": 18.4,
-     "home_win": 12.6,
+     "home_win": 12.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 71.6,
+     "away_win": 72.2,
      "detail": "Contrôle contre Équilibré : favori renforcé",
      "draw": 16.8,
-     "home_win": 11.6,
+     "home_win": 11.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -347,9 +347,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 69.0,
+     "away_win": 69.7,
      "draw": 18.4,
-     "home_win": 12.6
+     "home_win": 12.0
     },
     "effect": "favori renforcé",
     "home": {
@@ -362,7 +362,7 @@
    },
    "xg_coverage": {
     "matches": 116,
-    "with_xg": 107
+    "with_xg": 116
    }
   },
   "opponent": {
@@ -499,7 +499,7 @@
        "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-0 contre FC Arouca, buts attendus 0.78 à 0.21 ; 0-4 contre Sport Lisboa e Benfica, buts attendus 0.85 à 3.91 ; 3-1 contre Académico de Viseu FC, buts attendus 1.96 à 0.81 (estimés d’après les tirs)",
+       "raw": "1-0 contre FC Arouca, buts attendus 0.78 à 0.21 ; 0-4 contre Sport Lisboa e Benfica, buts attendus 0.85 à 3.91 ; 3-1 contre Académico de Viseu FC, buts attendus 2.46 à 1.24",
        "value": 53,
        "weight": 10
       },
@@ -523,16 +523,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.26 but de performance par match sur les 3 derniers, 1.13 attendu contre ces adversaires ; 1.38 but par match sur la saison",
-       "value": 55,
+       "raw": "1.35 but de performance par match sur les 3 derniers, 1.13 attendu contre ces adversaires ; 1.38 but par match sur la saison",
+       "value": 58,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.66 but de performance encaissé par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 1.46 encaissé par match sur la saison",
-       "value": 49,
+       "raw": "1.73 but de performance encaissé par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 1.46 encaissé par match sur la saison",
+       "value": 47,
        "weight": 7
       },
       {
@@ -796,18 +796,18 @@
      "top3_pct": 92,
      "top_scorer": "Georgios Koutsias"
     },
-    "finishing": 4.2,
-    "goals_against": 1.5,
-    "goals_for": 1.25,
-    "goals_prevented": -0.4,
-    "matches": 12,
-    "on_target_against": 3.7,
-    "on_target_for": 3.2,
-    "save_pct": 59.1,
+    "finishing": 4.8,
+    "goals_against": 1.46,
+    "goals_for": 1.38,
+    "goals_prevented": -0.1,
+    "matches": 13,
+    "on_target_against": 3.6,
+    "on_target_for": 3.5,
+    "save_pct": 59.6,
     "shots_against": 12.6,
-    "shots_for": 9.7,
-    "xg_against": 1.47,
-    "xg_for": 0.9
+    "shots_for": 10.0,
+    "xg_against": 1.45,
+    "xg_for": 1.02
    },
    "scorers": [
     {
@@ -1285,8 +1285,8 @@
        "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-0 contre Feyenoord Rotterdam, buts attendus 1.23 à 1.96 (estimés d’après les tirs) ; 2-0 contre Sporting Clube de Portugal, buts attendus 1.86 à 0.59 ; 2-2 contre CD Santa Clara, buts attendus 1.89 à 1.13 (estimés d’après les tirs)",
-       "value": 81,
+       "raw": "1-0 contre Feyenoord Rotterdam, buts attendus 1.23 à 1.96 (estimés d’après les tirs) ; 2-0 contre Sporting Clube de Portugal, buts attendus 1.86 à 0.59 ; 2-2 contre CD Santa Clara, buts attendus 1.01 à 0.68",
+       "value": 77,
        "weight": 10
       },
       {
@@ -1301,24 +1301,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 80/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
-       "value": 54,
+       "raw": "performance 78/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
+       "value": 53,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.66 but de performance par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 2.11 but par match sur la saison",
-       "value": 72,
+       "raw": "1.52 but de performance par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 2.11 but par match sur la saison",
+       "value": 68,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.95 but de performance encaissé par match sur les 3 derniers, 2.05 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
-       "value": 94,
+       "raw": "0.87 but de performance encaissé par match sur les 3 derniers, 2.05 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
+       "value": 96,
        "weight": 7
       },
       {
@@ -1389,7 +1389,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 78
+     "value": 77
     },
     "motivation": {
      "components": [
@@ -1596,18 +1596,18 @@
      "top3_pct": 65,
      "top_scorer": "Gabriel Veiga"
     },
-    "finishing": 3.4,
-    "goals_against": 0.42,
-    "goals_for": 2.42,
-    "goals_prevented": 4.3,
-    "matches": 12,
+    "finishing": 4.4,
+    "goals_against": 0.54,
+    "goals_for": 2.38,
+    "goals_prevented": 3.0,
+    "matches": 13,
     "on_target_against": 2.8,
-    "on_target_for": 6.6,
-    "save_pct": 84.8,
-    "shots_against": 10.2,
+    "on_target_for": 6.4,
+    "save_pct": 80.6,
+    "shots_against": 10.5,
     "shots_for": 16.2,
-    "xg_against": 0.78,
-    "xg_for": 2.14
+    "xg_against": 0.77,
+    "xg_for": 2.05
    },
    "scorers": [
     {
@@ -1722,5 +1722,5 @@
  "opponent": "FC Famalicão",
  "opponent_fd_id": 5531,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T22:32:09Z"
+ "updated_at": "2026-12-08T05:22:16Z"
 }

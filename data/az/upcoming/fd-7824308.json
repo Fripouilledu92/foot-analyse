@@ -26,7 +26,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 41,
-    "team": 60
+    "team": 61
    },
    "motivation": {
     "confidence": "faible",
@@ -49,9 +49,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 5.5,
+    "away": 5.4,
     "draw": 2.6,
-    "home": -8.1
+    "home": -8.0
    },
    "implied": {
     "away": 15.2,
@@ -60,9 +60,9 @@
    },
    "margin_pct": 11.4,
    "model": {
-    "away": 20.7,
+    "away": 20.6,
     "draw": 20.9,
-    "home": 58.4
+    "home": 58.5
    },
    "odds": {
     "away": 5.9,
@@ -99,7 +99,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 13.3,
-   "away_win": 20.7,
+   "away_win": 20.6,
    "base": {
     "away_win": 22.5,
     "draw": 21.5,
@@ -109,9 +109,9 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 15,
-    "goal_shift_pct": 3.3,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +19 devient +15 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 16,
+    "goal_shift_pct": 3.5,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +20 devient +16 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 2
    },
    "draw": 20.9,
@@ -120,7 +120,7 @@
     "home": 2.02
    },
    "home_clean_sheet": 32.1,
-   "home_win": 58.4,
+   "home_win": 58.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -159,7 +159,7 @@
    "score_grid": [
     [
      4.3,
-     4.9,
+     4.8,
      2.8,
      1.0,
      0.3
@@ -186,8 +186,8 @@
      0.4
     ],
     [
-     2.9,
-     3.3,
+     3.0,
+     3.4,
      1.9,
      0.7,
      0.2
@@ -202,17 +202,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.0,
-     "detail": "forme : avantage AZ (15 pts) ; motivation et enjeu : avantage AZ (2 pts)",
+     "away_win": 20.9,
+     "detail": "forme : avantage AZ (16 pts) ; motivation et enjeu : avantage AZ (2 pts)",
      "draw": 21.3,
-     "home_win": 57.7,
+     "home_win": 57.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.7,
+     "away_win": 20.6,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 20.9,
-     "home_win": 58.4,
+     "home_win": 58.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -225,9 +225,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 21.0,
+     "away_win": 20.9,
      "draw": 21.3,
-     "home_win": 57.7
+     "home_win": 57.8
     },
     "effect": "presque neutre",
     "home": {
@@ -1011,7 +1011,7 @@
        "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "4-2 contre Sparta Prague, buts attendus 1.83 à 1.59 (estimés d’après les tirs) ; 1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.06 à 1.02 (estimés d’après les tirs)",
+       "raw": "4-2 contre Sparta Prague, buts attendus 1.83 à 1.59 (estimés d’après les tirs) ; 1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.27 à 0.49",
        "value": 68,
        "weight": 10
       },
@@ -1035,16 +1035,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.87 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 2.1 but par match sur la saison",
-       "value": 65,
+       "raw": "1.91 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 2.1 but par match sur la saison",
+       "value": 66,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.46 but de performance encaissé par match sur les 3 derniers, 1.86 attendu contre ces adversaires ; 1.3 encaissé par match sur la saison",
-       "value": 69,
+       "raw": "1.37 but de performance encaissé par match sur les 3 derniers, 1.86 attendu contre ces adversaires ; 1.3 encaissé par match sur la saison",
+       "value": 71,
        "weight": 7
       },
       {
@@ -1322,17 +1322,17 @@
      "top3_pct": 59,
      "top_scorer": "Mexx Meerdink"
     },
-    "finishing": 0.1,
-    "goals_against": 1.29,
-    "goals_for": 2.14,
-    "goals_prevented": -1.0,
-    "matches": 14,
-    "on_target_against": 3.1,
-    "on_target_for": 6.2,
-    "save_pct": 58.1,
-    "shots_against": 9.9,
-    "shots_for": 17.4,
-    "xg_against": 1.21,
+    "finishing": -1.2,
+    "goals_against": 1.33,
+    "goals_for": 2.07,
+    "goals_prevented": -2.5,
+    "matches": 15,
+    "on_target_against": 3.0,
+    "on_target_for": 6.3,
+    "save_pct": 55.6,
+    "shots_against": 9.7,
+    "shots_for": 17.2,
+    "xg_against": 1.16,
     "xg_for": 2.14
    },
    "scorers": [
@@ -1426,5 +1426,5 @@
  "opponent": "Sturm Graz",
  "opponent_fd_id": 722396,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T22:32:09Z"
+ "updated_at": "2026-12-08T05:22:16Z"
 }

@@ -188,8 +188,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 45,
-    "team": 61
+    "opponent": 44,
+    "team": 60
    },
    "motivation": {
     "confidence": "faible",
@@ -221,13 +221,13 @@
   "model": {
    "available": true,
    "away_clean_sheet": 8.1,
-   "away_win": 11.6,
+   "away_win": 11.5,
    "base": {
-    "away_win": 12.8,
-    "draw": 17.3,
-    "home_win": 69.9
+    "away_win": 12.6,
+    "draw": 17.2,
+    "home_win": 70.2
    },
-   "both_score": 54.6,
+   "both_score": 54.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -236,20 +236,20 @@
     "level_note": null,
     "motivation_gap": 1
    },
-   "draw": 16.5,
+   "draw": 16.4,
    "expected_goals": {
-    "away": 0.9,
+    "away": 0.89,
     "home": 2.51
    },
-   "home_clean_sheet": 40.6,
-   "home_win": 71.9,
+   "home_clean_sheet": 40.9,
+   "home_win": 72.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 1,
@@ -259,12 +259,12 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 8.7
+     "probability": 8.8
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.3
+     "probability": 8.4
     },
     {
      "away": 1,
@@ -277,7 +277,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.2,
+   "over_2_5": 66.1,
    "score_grid": [
     [
      3.3,
@@ -287,24 +287,24 @@
      0.1
     ],
     [
-     8.3,
+     8.4,
      7.5,
-     3.4,
+     3.3,
      1.0,
      0.2
     ],
     [
-     10.4,
+     10.5,
      9.4,
      4.2,
-     1.3,
+     1.2,
      0.3
     ],
     [
-     8.7,
+     8.8,
      7.8,
      3.5,
-     1.1,
+     1.0,
      0.2
     ],
     [
@@ -312,29 +312,29 @@
      4.9,
      2.2,
      0.7,
-     0.2
+     0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 12.6,
+     "away_win": 12.5,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 17.1,
-     "home_win": 70.2,
+     "draw": 17.0,
+     "home_win": 70.5,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.5,
+     "away_win": 11.3,
      "detail": "forme : avantage Arsenal FC (16 pts) ; motivation et enjeu : avantage Arsenal FC (1 pts)",
-     "draw": 16.3,
-     "home_win": 72.3,
+     "draw": 16.2,
+     "home_win": 72.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 11.6,
+     "away_win": 11.5,
      "detail": "Équilibré contre Spectacle : presque neutre",
-     "draw": 16.5,
-     "home_win": 71.9,
+     "draw": 16.4,
+     "home_win": 72.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -347,9 +347,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 11.5,
-     "draw": 16.3,
-     "home_win": 72.3
+     "away_win": 11.3,
+     "draw": 16.2,
+     "home_win": 72.5
     },
     "effect": "presque neutre",
     "home": {
@@ -362,7 +362,7 @@
    },
    "xg_coverage": {
     "matches": 140,
-    "with_xg": 130
+    "with_xg": 140
    }
   },
   "opponent": {
@@ -496,11 +496,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "0-4 contre Brentford FC, buts attendus 2.39 à 2.43 ; 1-2 contre Newcastle United FC, buts attendus 1.40 à 1.97 ; 3-1 contre Coventry City FC, buts attendus inconnus",
-       "value": 60,
+       "raw": "0-4 contre Brentford FC, buts attendus 2.39 à 2.43 ; 1-2 contre Newcastle United FC, buts attendus 1.40 à 1.97 ; 3-1 contre Coventry City FC, buts attendus 2.21 à 1.18",
+       "value": 52,
        "weight": 10
       },
       {
@@ -515,24 +515,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 47/100 sur les 3 derniers matchs, 24/100 sur les 3 d'avant",
-       "value": 60,
+       "raw": "performance 43/100 sur les 3 derniers matchs, 24/100 sur les 3 d'avant",
+       "value": 57,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.8 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.47 but par match sur la saison",
-       "value": 52,
+       "raw": "1.67 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.47 but par match sur la saison",
+       "value": 49,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.07 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 2.11 encaissé par match sur la saison",
-       "value": 34,
+       "raw": "2.1 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 2.11 encaissé par match sur la saison",
+       "value": 33,
        "weight": 7
       },
       {
@@ -603,7 +603,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 45
+     "value": 44
     },
     "motivation": {
      "components": [
@@ -810,18 +810,18 @@
      "top3_pct": 90,
      "top_scorer": "Bruno Fernandes"
     },
-    "finishing": -6.8,
-    "goals_against": 2.23,
-    "goals_for": 1.15,
-    "goals_prevented": -2.4,
-    "matches": 13,
+    "finishing": -6.0,
+    "goals_against": 2.14,
+    "goals_for": 1.29,
+    "goals_prevented": -2.3,
+    "matches": 14,
     "on_target_against": 5.5,
-    "on_target_for": 5.2,
-    "save_pct": 59.2,
-    "shots_against": 13.1,
-    "shots_for": 18.5,
-    "xg_against": 2.04,
-    "xg_for": 1.68
+    "on_target_for": 5.6,
+    "save_pct": 61.0,
+    "shots_against": 12.9,
+    "shots_for": 19.0,
+    "xg_against": 1.98,
+    "xg_for": 1.71
    },
    "scorers": [
     {
@@ -1043,7 +1043,7 @@
       "Eberechi Eze",
       "Ezri Konsa",
       "Gabriel Magalhães",
-      "Jurrien Timber",
+      "Jurriën Timber",
       "Kai Havertz",
       "Martin Odegaard",
       "Martin Ødegaard",
@@ -1083,7 +1083,7 @@
       "Bukayo Saka",
       "Declan Rice",
       "James Maddison",
-      "Martin Zubimendi"
+      "Martín Zubimendi"
      ],
      "resume": "Declan Rice fait son retour pour le match de Tottenham contre Arsenal.",
      "ton": "positif"
@@ -1402,11 +1402,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-2 contre Manchester City FC, buts attendus 1.92 à 1.10 ; 1-1 contre Brentford FC, buts attendus 2.90 à 1.41 ; 1-1 contre Tottenham Hotspur FC, buts attendus inconnus",
-       "value": 80,
+       "raw": "2-2 contre Manchester City FC, buts attendus 1.92 à 1.10 ; 1-1 contre Brentford FC, buts attendus 2.90 à 1.41 ; 1-1 contre Tottenham Hotspur FC, buts attendus 0.92 à 1.51",
+       "value": 75,
        "weight": 10
       },
       {
@@ -1421,15 +1421,15 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 59/100 sur les 3 derniers matchs, 57/100 sur les 3 d'avant",
-       "value": 53,
+       "raw": "performance 56/100 sur les 3 derniers matchs, 57/100 sur les 3 d'avant",
+       "value": 51,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.64 but de performance par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.58 but par match sur la saison",
+       "raw": "1.62 but de performance par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.58 but par match sur la saison",
        "value": 62,
        "weight": 7
       },
@@ -1437,8 +1437,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.25 but de performance encaissé par match sur les 3 derniers, 1.83 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
-       "value": 82,
+       "raw": "1.34 but de performance encaissé par match sur les 3 derniers, 1.83 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
+       "value": 80,
        "weight": 7
       },
       {
@@ -1509,7 +1509,7 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 59
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -1717,17 +1717,17 @@
      "top_scorer": "Kai Havertz"
     },
     "finishing": -2.4,
-    "goals_against": 0.77,
-    "goals_for": 1.54,
-    "goals_prevented": 1.8,
-    "matches": 13,
-    "on_target_against": 2.9,
+    "goals_against": 0.79,
+    "goals_for": 1.5,
+    "goals_prevented": 2.3,
+    "matches": 14,
+    "on_target_against": 3.0,
     "on_target_for": 4.8,
-    "save_pct": 73.7,
-    "shots_against": 11.5,
-    "shots_for": 13.9,
-    "xg_against": 0.91,
-    "xg_for": 1.73
+    "save_pct": 73.8,
+    "shots_against": 11.6,
+    "shots_for": 13.6,
+    "xg_against": 0.95,
+    "xg_for": 1.67
    },
    "scorers": [
     {
@@ -1835,5 +1835,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-07T22:32:09Z"
+ "updated_at": "2026-12-08T05:22:16Z"
 }

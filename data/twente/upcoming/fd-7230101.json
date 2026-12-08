@@ -26,7 +26,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 43,
-    "team": 55
+    "team": 57
    },
    "motivation": {
     "confidence": "faible",
@@ -58,35 +58,35 @@
   "model": {
    "available": true,
    "away_clean_sheet": 9.0,
-   "away_win": 16.0,
+   "away_win": 15.9,
    "base": {
-    "away_win": 16.6,
+    "away_win": 16.7,
     "draw": 18.4,
-    "home_win": 65.0
+    "home_win": 64.9
    },
-   "both_score": 61.1,
+   "both_score": 61.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 10,
-    "goal_shift_pct": 1.4,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +12 devient +10 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": 12,
+    "goal_shift_pct": 1.7,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +14 devient +12 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -4
    },
-   "draw": 18.1,
+   "draw": 18.0,
    "expected_goals": {
     "away": 1.11,
     "home": 2.41
    },
-   "home_clean_sheet": 32.9,
-   "home_win": 65.9,
+   "home_clean_sheet": 33.0,
+   "home_win": 66.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 9.6
+     "probability": 9.5
     },
     {
      "away": 0,
@@ -128,11 +128,11 @@
      7.9,
      4.4,
      1.6,
-     0.5
+     0.4
     ],
     [
      8.6,
-     9.6,
+     9.5,
      5.3,
      2.0,
      0.5
@@ -145,26 +145,26 @@
      0.4
     ],
     [
-     4.1,
+     4.2,
      4.6,
      2.6,
-     1.0,
+     0.9,
      0.3
     ]
    ],
    "steps": [
     {
-     "away_win": 16.6,
+     "away_win": 16.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 18.4,
-     "home_win": 65.0,
+     "home_win": 64.9,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 16.0,
-     "detail": "forme : avantage FC Twente '65 (10 pts) ; motivation et enjeu : avantage Kairat (4 pts)",
-     "draw": 18.1,
-     "home_win": 65.9,
+     "away_win": 15.9,
+     "detail": "forme : avantage FC Twente '65 (12 pts) ; motivation et enjeu : avantage Kairat (4 pts)",
+     "draw": 18.0,
+     "home_win": 66.1,
      "label": "Forme et motivation"
     }
    ],
@@ -938,8 +938,8 @@
        "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-2 contre SC Freiburg, buts attendus 1.17 à 1.89 (estimés d’après les tirs) ; 1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.49 à 1.28 (estimés d’après les tirs)",
-       "value": 56,
+       "raw": "1-2 contre SC Freiburg, buts attendus 1.17 à 1.89 (estimés d’après les tirs) ; 1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.90 à 0.96",
+       "value": 62,
        "weight": 10
       },
       {
@@ -954,24 +954,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 46/100 sur les 3 derniers matchs, 85/100 sur les 3 d'avant",
-       "value": 30,
+       "raw": "performance 49/100 sur les 3 derniers matchs, 85/100 sur les 3 d'avant",
+       "value": 32,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.3 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 2.39 but par match sur la saison",
-       "value": 55,
+       "raw": "1.37 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 2.39 but par match sur la saison",
+       "value": 57,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.64 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
-       "value": 72,
+       "raw": "1.59 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+       "value": 73,
        "weight": 7
       },
       {
@@ -1042,7 +1042,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 60
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -1249,18 +1249,18 @@
      "top3_pct": 55,
      "top_scorer": "Wout Weghorst"
     },
-    "finishing": 0.1,
-    "goals_against": 0.93,
-    "goals_for": 2.36,
-    "goals_prevented": -1.6,
-    "matches": 14,
-    "on_target_against": 3.3,
-    "on_target_for": 7.3,
-    "save_pct": 71.7,
-    "shots_against": 9.6,
-    "shots_for": 21.0,
+    "finishing": 0.2,
+    "goals_against": 1.07,
+    "goals_for": 2.33,
+    "goals_prevented": -3.6,
+    "matches": 15,
+    "on_target_against": 3.4,
+    "on_target_for": 7.1,
+    "save_pct": 68.6,
+    "shots_against": 9.9,
+    "shots_for": 20.8,
     "xg_against": 0.82,
-    "xg_for": 2.35
+    "xg_for": 2.32
    },
    "scorers": [
     {
@@ -1353,5 +1353,5 @@
  "opponent": "Kairat",
  "opponent_fd_id": 701893,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-07T22:21:14Z"
+ "updated_at": "2026-12-08T05:22:16Z"
 }
