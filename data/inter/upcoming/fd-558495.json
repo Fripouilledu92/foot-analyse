@@ -5,7 +5,7 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Carlos Augusto souffre d'une légère gêne au soléaire, créant une urgence en défense pour le déplacement à Dortmund.",
+    "detail": "Carlos Augusto est forfait pour l'Inter suite à un problème physique survenu en début de semaine.",
     "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-carlos-augusto-dortmund",
     "kind": "presse",
@@ -898,6 +898,72 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "problemes-defense-chivu",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 8,
+     "personnes": [
+      "Akanji",
+      "Capello",
+      "Carlos Augusto",
+      "Cristian Chivu",
+      "Pio Esposito",
+      "Spence"
+     ],
+     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "problemes-physiques-stones-inter",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Cristian Chivu",
+      "John Stones"
+     ],
+     "resume": "Les problèmes physiques continus de John Stones poussent l'Inter à s'interroger sur le mercato de janvier.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "statut-titulaire-pio-esposito",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Cristian Chivu",
+      "Lautaro Martinez",
+      "Marcus Thuram",
+      "Pio Esposito"
+     ],
+     "resume": "Des analyses de chiffres expliquent pourquoi Pio Esposito doit être titulaire à l'Inter.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-carlos-augusto-dortmund",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Carlos Augusto",
+      "Chivu"
+     ],
+     "resume": "Carlos Augusto est forfait pour l'Inter suite à un problème physique survenu en début de semaine.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "negociation-contrat-thuram",
      "confirme": false,
@@ -926,40 +992,6 @@
      ],
      "resume": "Le Borussia Dortmund, prochain adversaire des nerazzurri de Chivu en Ligue des champions, remporte le derby de la Ruhr.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-carlos-augusto-dortmund",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 4,
-     "personnes": [
-      "Carlos Augusto",
-      "Chivu"
-     ],
-     "resume": "Carlos Augusto souffre d'une légère gêne au soléaire, créant une urgence en défense pour le déplacement à Dortmund.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "problemes-defense-chivu",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 5,
-     "personnes": [
-      "Akanji",
-      "Capello",
-      "Carlos Augusto",
-      "Cristian Chivu",
-      "Pio Esposito",
-      "Spence"
-     ],
-     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1056,35 +1088,6 @@
      ],
      "resume": "Luis Henrique exprime sa joie d'être de retour sur les terrains et sa grande motivation.",
      "ton": "positif"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "statut-titulaire-pio-esposito",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Cristian Chivu",
-      "Pio Esposito"
-     ],
-     "resume": "Des analyses de chiffres expliquent pourquoi Pio Esposito doit être titulaire à l'Inter.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "problemes-physiques-stones-inter",
-     "confirme": true,
-     "date": "2026-12-05",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "John Stones"
-     ],
-     "resume": "Stones estime que la rencontre s'est jouée sur deux visages et se dit prêt à jouer.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1452,8 +1455,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "9 déclaration(s) : 3 positive(s), 1 négative(s)",
-       "value": 61,
+       "raw": "8 déclaration(s) : 3 positive(s), 1 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1788,5 +1791,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T05:22:16Z"
+ "updated_at": "2026-12-08T13:16:15Z"
 }
