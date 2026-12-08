@@ -51,6 +51,49 @@
   "announcements": [
    {
     "categorie": "declaration",
+    "cle": "declaration-chivu-avant-dortmund",
+    "confirme": true,
+    "date": "2026-12-08",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "moyen",
+    "nb_sources": 5,
+    "personnes": [
+     "Chivu",
+     "Pio Esposito"
+    ],
+    "pourquoi": "L'analyse de l'entraîneur sur la concentration et les erreurs individuelles peut influencer directement la rigueur de l'équipe sur le terrain.",
+    "resume": "Chivu attend la meilleure Inter et demande de limiter les erreurs individuelles, en conférence de presse aux côtés de Pio Esposito.",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/08-12-2026/chivu-pio-esposito-borussia-dortmund-inter-conferenza.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-08T18:24:43Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/08-12-2026/chivu-pio-esposito-borussia-dortmund-inter-conferenza.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-08T18:24:43Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/08-153147273/chivu_limitare_gli_errori_individuali_mi_aspetto_la_migliore_inter/",
+      "media": "Corriere dello Sport",
+      "published_at": "2026-12-08T18:30:17Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-7-clean-sheet-ultime-11-milan-atalanta-frosinone-male-2301784",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-08T19:08:00Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "declaration",
     "cle": "declaration-esposito-avant-dortmund",
     "confirme": false,
     "date": "2026-12-08",
@@ -1159,8 +1202,8 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "11 déclaration(s) : 6 positive(s), 1 négative(s)",
-     "value": 73,
+     "raw": "12 déclaration(s) : 6 positive(s), 1 négative(s)",
+     "value": 71,
      "weight": 25
     },
     {
@@ -1431,8 +1474,13 @@
    "coach": "Cristian Chivu",
    "coach_source": "effectif officiel",
    "criterion_14_coach_motivation": {
-    "reason": "moins de 3 déclarations confirmées de Cristian Chivu sur 14 jours",
-    "value": null
+    "confidence": "faible",
+    "declarations": 3,
+    "definition": "ton des déclarations publiques confirmées sur 14 jours (50 = neutre), jugé par IA sur les titres",
+    "kind": "estimation",
+    "negatives": 0,
+    "positives": 1,
+    "value": 67
    },
    "criterion_15_assistant_motivation": {
     "reason": "aucune déclaration publique de l'adjoint dans la presse suivie",
@@ -1642,5 +1690,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Internazionale Milano",
- "updated_at": "2026-12-08T18:10:35Z"
+ "updated_at": "2026-12-08T18:37:32Z"
 }
