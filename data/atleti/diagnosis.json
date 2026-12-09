@@ -163,7 +163,7 @@
      "Jan Oblak",
      "Jonathan David",
      "José Mourinho",
-     "Julián Álvarez",
+     "Julian Alvarez",
      "Kang-in Lee",
      "Lamine Yamal",
      "Lee Kang-in",
@@ -559,7 +559,7 @@
     "impact": "moyen",
     "nb_sources": 20,
     "personnes": [
-     "Dodo",
+     "Dodô",
      "Giay",
      "Moretto"
     ],
@@ -1818,7 +1818,7 @@
     "impact": "moyen",
     "nb_sources": 20,
     "personnes": [
-     "Dodo",
+     "Dodô",
      "Giay",
      "Moretto"
     ],
@@ -1960,15 +1960,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "CL",
-     "date": "2026-10-20T19:00:00Z",
-     "goals_against": 1,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "VfB Stuttgart",
-     "result": "N"
-    },
-    {
      "competition": "PD",
      "date": "2026-10-31T13:00:00Z",
      "goals_against": 0,
@@ -2003,13 +1994,22 @@
      "home": false,
      "opponent": "FC Barcelona",
      "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-12-09T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "PSV",
+     "result": "N"
     }
    ],
    "goals_against": 5,
    "goals_for": 10,
    "matches": 5,
    "points": 10,
-   "sequence": "NVVVD"
+   "sequence": "VVVDN"
   },
   "form_home_last5": {
    "detail": [
@@ -2068,15 +2068,6 @@
   "form_last5": {
    "detail": [
     {
-     "competition": "PD",
-     "date": "2026-11-22T20:00:00Z",
-     "goals_against": 0,
-     "goals_for": 3,
-     "home": false,
-     "opponent": "Getafe CF",
-     "result": "V"
-    },
-    {
      "competition": "CL",
      "date": "2026-11-25T20:00:00Z",
      "goals_against": 0,
@@ -2111,67 +2102,76 @@
      "home": true,
      "opponent": "Real Betis Balompié",
      "result": "D"
+    },
+    {
+     "competition": "CL",
+     "date": "2026-12-09T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "PSV",
+     "result": "N"
     }
    ],
-   "goals_against": 10,
-   "goals_for": 14,
+   "goals_against": 11,
+   "goals_for": 12,
    "matches": 5,
-   "points": 9,
-   "sequence": "VVVDD"
+   "points": 7,
+   "sequence": "VVDDN"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-06T20:00:00Z",
-    "match": "5-6 contre Real Betis Balompié",
-    "value": 64
+    "date": "2026-12-09T20:00:00Z",
+    "match": "1-1 contre PSV",
+    "value": 57
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "3 pts sur 9 ; adversaires : Elche CF (moyen), FC Barcelona (très fort), Real Betis Balompié (moyen)",
-     "value": 37,
+     "raw": "1 pts sur 9 ; adversaires : FC Barcelona (très fort), Real Betis Balompié (moyen), PSV (fort)",
+     "value": 17,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "3-2 contre Elche CF, buts attendus 2.32 à 0.81 ; 1-2 contre FC Barcelona, buts attendus 0.57 à 2.56 ; 5-6 contre Real Betis Balompié, buts attendus 3.35 à 1.84",
-     "value": 78,
+     "raw": "1-2 contre FC Barcelona, buts attendus 0.57 à 2.56 ; 5-6 contre Real Betis Balompié, buts attendus 3.35 à 1.84 ; 1-1 contre PSV, buts attendus inconnus",
+     "value": 74,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.95 pt par match sur 21 matchs",
-     "value": 65,
+     "raw": "1.91 pt par match sur 22 matchs",
+     "value": 64,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 57/100 sur les 3 derniers matchs, 75/100 sur les 3 d'avant",
-     "value": 43,
+     "raw": "performance 45/100 sur les 3 derniers matchs, 86/100 sur les 3 d'avant",
+     "value": 28,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.54 but de performance par match sur les 3 derniers, 1.57 attendu contre ces adversaires ; 1.95 but par match sur la saison",
-     "value": 80,
+     "raw": "1.99 but de performance par match sur les 3 derniers, 1.47 attendu contre ces adversaires ; 1.91 but par match sur la saison",
+     "value": 68,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.54 but de performance encaissé par match sur les 3 derniers, 2.35 attendu contre ces adversaires ; 1.19 encaissé par match sur la saison",
-     "value": 55,
+     "raw": "2.4 but de performance encaissé par match sur les 3 derniers, 2.57 attendu contre ces adversaires ; 1.18 encaissé par match sur la saison",
+     "value": 63,
      "weight": 7
     },
     {
@@ -2186,7 +2186,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+     "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
      "value": 60,
      "weight": 5
     },
@@ -2194,24 +2194,24 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.62 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-     "value": 68,
+     "raw": "2.44 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
+     "value": 53,
      "weight": 5
     },
     {
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "1.2 pt par match au match suivant une défaite (5 fois)",
-     "value": 40,
+     "raw": "1.17 pt par match au match suivant une défaite (6 fois)",
+     "value": 39,
      "weight": 5
     },
     {
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.24 but d'écart par match en seconde période",
-     "value": 57,
+     "raw": "0.18 but d'écart par match en seconde période",
+     "value": 55,
      "weight": 6
     },
     {
@@ -2234,15 +2234,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 57
+   "value": 51
   },
   "internal_issues": [
    {
@@ -2336,8 +2336,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "2 défaite(s) de suite",
-     "value": 35,
+     "raw": "dernier match nul",
+     "value": 50,
      "weight": 12
     },
     {
@@ -2363,7 +2363,7 @@
    "kickoff": "2026-12-13T13:00:00Z",
    "kind": "estimation",
    "opponent": "Valencia CF",
-   "value": 43
+   "value": 44
   },
   "players_in_form": [
    {
@@ -2534,12 +2534,12 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 11.9
+      "probability": 2.9
      },
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 87.2
+      "probability": 83.4
      }
     ]
    },
@@ -2570,10 +2570,10 @@
    }
   },
   "season_record": {
-   "goals_against": 25,
-   "goals_for": 41,
-   "played": 21,
-   "sequence": "VNVDDVVVVVVNVVDDVVVDD"
+   "goals_against": 26,
+   "goals_for": 42,
+   "played": 22,
+   "sequence": "VNVDDVVVVVVNVVDDVVVDDN"
   },
   "staff": {
    "coach": "D. Simeone",
@@ -2590,20 +2590,20 @@
   "standings": {
    "CL": {
     "competition": "UEFA Champions League",
-    "draw": 1,
+    "draw": 2,
     "goal_difference": 1,
-    "goals_against": 5,
-    "goals_for": 6,
+    "goals_against": 6,
+    "goals_for": 7,
     "lost": 2,
     "matchday": 6,
-    "played": 5,
-    "points": 7,
+    "played": 6,
+    "points": 8,
     "points_gap": {
-     "24e (dernier barragiste)": 0,
+     "24e (dernier barragiste)": 1,
      "25e (premier éliminé)": 1,
-     "8e (qualification directe)": -4
+     "8e (qualification directe)": -3
     },
-    "position": 20,
+    "position": 19,
     "teams": 36,
     "won": 2
    },
@@ -2629,7 +2629,7 @@
    }
   },
   "style": {
-   "close_pct": 58,
+   "close_pct": 67,
    "goals_per_match": 3.08,
    "label": "Équilibré",
    "matches": 12,
@@ -2638,32 +2638,32 @@
   "team": "Club Atlético de Madrid",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 36.4,
-    "draw": 1,
-    "failed_to_score_pct": 9.1,
-    "goals_against_per_game": 1.09,
-    "goals_for_per_game": 1.82,
+    "clean_sheet_pct": 33.3,
+    "draw": 2,
+    "failed_to_score_pct": 8.3,
+    "goals_against_per_game": 1.08,
+    "goals_for_per_game": 1.75,
     "lost": 3,
-    "played": 11,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 54.5,
-    "unbeaten_pct": 72.7,
-    "win_pct": 63.6,
+    "played": 12,
+    "points_per_game": 1.92,
+    "scored_2_plus_pct": 50.0,
+    "unbeaten_pct": 75.0,
+    "win_pct": 58.3,
     "won": 7
    },
    "by_competition": {
     "CL": {
-     "clean_sheet_pct": 40.0,
-     "draw": 1,
-     "failed_to_score_pct": 20.0,
+     "clean_sheet_pct": 33.3,
+     "draw": 2,
+     "failed_to_score_pct": 16.7,
      "goals_against_per_game": 1.0,
-     "goals_for_per_game": 1.2,
+     "goals_for_per_game": 1.17,
      "lost": 2,
-     "played": 5,
-     "points_per_game": 1.4,
-     "scored_2_plus_pct": 40.0,
-     "unbeaten_pct": 60.0,
-     "win_pct": 40.0,
+     "played": 6,
+     "points_per_game": 1.33,
+     "scored_2_plus_pct": 33.3,
+     "unbeaten_pct": 66.7,
+     "win_pct": 33.3,
      "won": 2
     },
     "PD": {
@@ -2710,37 +2710,37 @@
     "won": 5
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
-    "draw": 0,
+    "clean_sheet_pct": 20.0,
+    "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 2.0,
-    "goals_for_per_game": 2.8,
+    "goals_against_per_game": 2.2,
+    "goals_for_per_game": 2.4,
     "lost": 2,
     "played": 5,
-    "points_per_game": 1.8,
-    "scored_2_plus_pct": 80.0,
+    "points_per_game": 1.4,
+    "scored_2_plus_pct": 60.0,
     "unbeaten_pct": 60.0,
-    "win_pct": 60.0,
-    "won": 3
+    "win_pct": 40.0,
+    "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 42.9,
-    "draw": 2,
-    "failed_to_score_pct": 9.5,
-    "goals_against_per_game": 1.19,
-    "goals_for_per_game": 1.95,
+    "clean_sheet_pct": 40.9,
+    "draw": 3,
+    "failed_to_score_pct": 9.1,
+    "goals_against_per_game": 1.18,
+    "goals_for_per_game": 1.91,
     "lost": 6,
-    "played": 21,
-    "points_per_game": 1.95,
-    "scored_2_plus_pct": 61.9,
-    "unbeaten_pct": 71.4,
-    "win_pct": 61.9,
+    "played": 22,
+    "points_per_game": 1.91,
+    "scored_2_plus_pct": 59.1,
+    "unbeaten_pct": 72.7,
+    "win_pct": 59.1,
     "won": 13
    },
    "streaks": {
-    "current_losses": 2,
-    "current_unbeaten": 0,
-    "current_winless": 2,
+    "current_losses": 0,
+    "current_unbeaten": 1,
+    "current_winless": 3,
     "current_wins": 0,
     "longest_unbeaten": 9,
     "longest_wins": 6
@@ -2790,5 +2790,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Atlético de Madrid",
- "updated_at": "2026-12-09T22:04:13Z"
+ "updated_at": "2026-12-09T22:23:13Z"
 }
