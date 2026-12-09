@@ -884,6 +884,41 @@
    "events": [
     {
      "categorie": "avant_match",
+     "cle": "betis-como-champions",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 23,
+     "personnes": [
+      "Dani Ceballos",
+      "Ezzalzouli",
+      "Isco",
+      "Manuel Pellegrini",
+      "Natan"
+     ],
+     "resume": "Direct du match Real Betis - Como.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "offre-colossale-ezzalzouli",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 20,
+     "personnes": [
+      "Abde Ezzalzouli",
+      "Abdessamad Ezzalzouli",
+      "Angel Haro",
+      "Ez Abde"
+     ],
+     "resume": "Le président du Betis fixe un prix pour Ezzalzouli, suggérant un possible départ.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
      "cle": "atletico-madrid-betis-compositions",
      "confirme": true,
      "date": "2026-12-08",
@@ -915,23 +950,6 @@
      ],
      "resume": "Morante fait son retour dans le groupe face au Como, tandis que Bellerín et Lo Celso sont absents.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "offre-colossale-ezzalzouli",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [
-      "Abde Ezzalzouli",
-      "Abdessamad Ezzalzouli",
-      "Angel Haro",
-      "Ez Abde"
-     ],
-     "resume": "Le président du Betis fixe le prix d'Ezzalzouli, soulevant la question d'un départ en vue.",
-     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1684,15 +1702,15 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Como 1907 (UEFA Champions League)",
-       "value": 43,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
        "value": 50,
        "weight": 25
       },
@@ -1724,7 +1742,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 48
+     "value": 54
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -2013,5 +2031,5 @@
  "opponent": "Real Racing Club de Santander",
  "opponent_fd_id": 5335,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T17:57:00Z"
+ "updated_at": "2026-12-09T18:08:37Z"
 }

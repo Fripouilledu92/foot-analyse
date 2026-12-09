@@ -958,6 +958,41 @@
    "events": [
     {
      "categorie": "avant_match",
+     "cle": "betis-como-champions",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 23,
+     "personnes": [
+      "Dani Ceballos",
+      "Ezzalzouli",
+      "Isco",
+      "Manuel Pellegrini",
+      "Natan"
+     ],
+     "resume": "Direct du match Real Betis - Como.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "offre-colossale-ezzalzouli",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 20,
+     "personnes": [
+      "Abde Ezzalzouli",
+      "Abdessamad Ezzalzouli",
+      "Angel Haro",
+      "Ez Abde"
+     ],
+     "resume": "Le président du Betis fixe un prix pour Ezzalzouli, suggérant un possible départ.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
      "cle": "atletico-madrid-betis-compositions",
      "confirme": true,
      "date": "2026-12-08",
@@ -989,23 +1024,6 @@
      ],
      "resume": "Morante fait son retour dans le groupe face au Como, tandis que Bellerín et Lo Celso sont absents.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "offre-colossale-ezzalzouli",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [
-      "Abde Ezzalzouli",
-      "Abdessamad Ezzalzouli",
-      "Angel Haro",
-      "Ez Abde"
-     ],
-     "resume": "Le président du Betis fixe le prix d'Ezzalzouli, soulevant la question d'un départ en vue.",
-     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1766,7 +1784,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
        "value": 50,
        "weight": 25
       },
@@ -2062,29 +2080,35 @@
  "key": "fd-564788",
  "kickoff": "2026-12-21T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "L'Athletic Club montre une solide efficacité défensive sur ses derniers matchs. L'équipe peine toutefois à réagir lorsqu'elle est menée à la mi-temps.",
+  "adversaire_fr": "L'Athletic Club affiche une solidité quand l'équipe mène avec une note de 100 sur cette composante mentale. En revanche, sa réaction quand l'équipe est menée est plus difficile avec une note de 0.",
   "available": true,
-  "conclusion_fr": "L'estimation statistique donne l'Athletic Club vainqueur avec une probabilité de 49 %. Le niveau de confiance est faible en raison des données partielles.",
-  "confiance": "faible",
-  "enjeux_fr": "Le Real Betis Balompié vise une place en Ligue des champions en occupant la 4e place. L'Athletic Club cherche quant à lui à intégrer le top 6 qualificatif pour l'Europe.",
-  "facts_hash": "384ee6b603be",
-  "generated_at": "2026-12-08T19:52:41Z",
+  "conclusion_fr": "N/A. Le modèle statistique donne l'Athletic Club vainqueur à 49 % contre 27.2 % pour le Real Betis Balompié et 23.8 % de match nul.",
+  "confiance": "moyen",
+  "enjeux_fr": "Le Real Betis Balompié vise une place en Ligue des champions en occupant la quatrième position du classement. L'Athletic Club cherche quant à lui à intégrer les places européennes en se positionnant au huitième rang.",
+  "facts_hash": "8be1233b1f78",
+  "generated_at": "2026-12-09T18:08:37Z",
   "joueurs_cles": [
    "Abdessamad Ezzalzouli",
    "Cucho Hernández",
+   "Rodrigo Riquelme",
+   "Bartra",
    "Isco",
+   "Troy Parrott",
    "Álex Berenguer",
    "Nico Williams",
-   "Iñaki Williams"
+   "Iñaki Williams",
+   "Aitor Paredes Casamichana",
+   "Roberto Navarro",
+   "Oihan Sancet"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes comme le jeu et les joueurs disponibles sont absentes ou évaluées avec une couverture limitée.",
-  "rapport_de_force_fr": "Le Real Betis Balompié possède un léger avantage sur la forme et la motivation selon le modèle. Le modèle statistique estime l'Athletic Club favori à domicile avec environ 49 % de chances de victoire.",
-  "scenario_fr": "Le modèle statistique anticipe un match équilibré avec des buts des deux côtés. Les scores les plus probables incluent un match nul ou une courte victoire de l'Athletic Club."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur des modèles statistiques avec des données de forme et de motivation disponibles mais partielles.",
+  "rapport_de_force_fr": "Le Real Betis dispose d'un léger avantage en termes de forme avec une note de 64 contre 56 pour l'Athletic Club. La motivation des deux équipes est très proche avec 64 pour le Betis et 61 pour l'Athletic.",
+  "scenario_fr": "Le modèle statistique estime une rencontre équilibrée avec des buts attendus de 1.81 pour l'Athletic Club et 1.27 pour le Real Betis Balompié. Les scores les plus probables incluent un match nul 1-1 ou une victoire de l'Athletic Club 2-1."
  },
  "opponent": "Athletic Club",
  "opponent_fd_id": 77,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T02:11:09Z"
+ "updated_at": "2026-12-09T18:08:37Z"
 }
