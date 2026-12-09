@@ -220,7 +220,7 @@
     }
    },
    "seen_at": "2026-12-08T23:33:57Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "Torino FC",
@@ -239,7 +239,7 @@
     "draw": 15.1,
     "home_win": 71.9
    },
-   "both_score": 60.2,
+   "both_score": 60.0,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -250,10 +250,10 @@
    },
    "draw": 13.2,
    "expected_goals": {
-    "away": 1.03,
-    "home": 2.79
+    "away": 1.02,
+    "home": 2.78
    },
-   "home_clean_sheet": 35.9,
+   "home_clean_sheet": 36.1,
    "home_win": 76.5,
    "kind": "estimation",
    "levels": null,
@@ -266,7 +266,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.6
+     "probability": 8.7
     },
     {
      "away": 1,
@@ -289,7 +289,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 73.3,
+   "over_2_5": 73.1,
    "score_grid": [
     [
      2.2,
@@ -306,7 +306,7 @@
      0.3
     ],
     [
-     8.6,
+     8.7,
      8.8,
      4.5,
      1.5,
@@ -329,7 +329,7 @@
    ],
    "steps": [
     {
-     "away_win": 14.0,
+     "away_win": 13.9,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 16.6,
      "home_win": 69.5,
@@ -869,6 +869,38 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-borussia-dortmund-inter",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Bisseck",
+      "Chivu",
+      "Marcus Thuram",
+      "Pio Esposito"
+     ],
+     "resume": "Dortmund-Inter, Chivu affronte le mur jaune pour les huitièmes : le pronostic.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-chivu-avant-dortmund",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Cristian Chivu",
+      "Pio Esposito"
+     ],
+     "resume": "Chivu attend la meilleure Inter et demande de limiter les erreurs individuelles, en conférence de presse aux côtés de Pio Esposito.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-marotta-scudetto-chivu",
      "confirme": true,
@@ -981,22 +1013,6 @@
      ],
      "resume": "Carlos Augusto est forfait pour l'Inter suite à un problème physique survenu en début de semaine.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-borussia-dortmund-inter",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Chivu",
-      "Marcus Thuram",
-      "Pio Esposito"
-     ],
-     "resume": "Le Borussia Dortmund, prochain adversaire des nerazzurri de Chivu en Ligue des champions, remporte le derby de la Ruhr.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1356,7 +1372,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.85 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.63 but par match sur la saison",
+       "raw": "2.85 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.63 but par match sur la saison",
        "value": 88,
        "weight": 7
       },
@@ -1364,7 +1380,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
+       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
        "value": 63,
        "weight": 7
       },
@@ -1789,5 +1805,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T23:33:59Z"
+ "updated_at": "2026-12-09T02:11:09Z"
 }

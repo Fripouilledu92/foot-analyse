@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 3.5,
+    "away": 3.6,
     "draw": -2.9,
-    "home": -0.6
+    "home": -0.7
    },
    "implied": {
     "away": 68.6,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 72.1,
+    "away": 72.2,
     "draw": 14.2,
-    "home": 13.7
+    "home": 13.6
    },
    "odds": {
     "away": 1.25,
@@ -220,7 +220,7 @@
     }
    },
    "seen_at": "2026-12-08T23:33:57Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "FC Internazionale Milano",
@@ -232,14 +232,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.4,
-   "away_win": 72.1,
+   "away_clean_sheet": 29.6,
+   "away_win": 72.2,
    "base": {
-    "away_win": 69.6,
+    "away_win": 69.7,
     "draw": 15.0,
-    "home_win": 15.4
+    "home_win": 15.3
    },
-   "both_score": 65.7,
+   "both_score": 65.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -254,7 +254,7 @@
     "home": 1.22
    },
    "home_clean_sheet": 6.9,
-   "home_win": 13.7,
+   "home_win": 13.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -289,11 +289,11 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.6,
+   "over_2_5": 74.4,
    "score_grid": [
     [
-     2.0,
-     5.4,
+     2.1,
+     5.5,
      7.3,
      6.5,
      4.3
@@ -314,7 +314,7 @@
     ],
     [
      0.6,
-     1.7,
+     1.6,
      2.2,
      2.0,
      1.3
@@ -329,24 +329,24 @@
    ],
    "steps": [
     {
-     "away_win": 65.7,
+     "away_win": 65.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 17.4,
-     "home_win": 16.9,
+     "home_win": 16.8,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 68.1,
+     "away_win": 68.2,
      "detail": "forme : avantage FC Internazionale Milano (32 pts) ; motivation et enjeu : avantage US Lecce (20 pts)",
      "draw": 16.6,
-     "home_win": 15.3,
+     "home_win": 15.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 72.1,
+     "away_win": 72.2,
      "detail": "Équilibré contre Spectacle : favori renforcé",
      "draw": 14.2,
-     "home_win": 13.7,
+     "home_win": 13.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 68.1,
+     "away_win": 68.2,
      "draw": 16.6,
-     "home_win": 15.3
+     "home_win": 15.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -862,6 +862,38 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-borussia-dortmund-inter",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Bisseck",
+      "Chivu",
+      "Marcus Thuram",
+      "Pio Esposito"
+     ],
+     "resume": "Dortmund-Inter, Chivu affronte le mur jaune pour les huitièmes : le pronostic.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-chivu-avant-dortmund",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Cristian Chivu",
+      "Pio Esposito"
+     ],
+     "resume": "Chivu attend la meilleure Inter et demande de limiter les erreurs individuelles, en conférence de presse aux côtés de Pio Esposito.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-marotta-scudetto-chivu",
      "confirme": true,
@@ -974,22 +1006,6 @@
      ],
      "resume": "Carlos Augusto est forfait pour l'Inter suite à un problème physique survenu en début de semaine.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-borussia-dortmund-inter",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Chivu",
-      "Marcus Thuram",
-      "Pio Esposito"
-     ],
-     "resume": "Le Borussia Dortmund, prochain adversaire des nerazzurri de Chivu en Ligue des champions, remporte le derby de la Ruhr.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1349,7 +1365,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.85 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.63 but par match sur la saison",
+       "raw": "2.85 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.63 but par match sur la saison",
        "value": 88,
        "weight": 7
       },
@@ -1357,7 +1373,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
+       "raw": "1.44 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.42 encaissé par match sur la saison",
        "value": 63,
        "weight": 7
       },
@@ -1778,5 +1794,5 @@
  "opponent": "US Lecce",
  "opponent_fd_id": 5890,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T23:33:59Z"
+ "updated_at": "2026-12-09T02:11:09Z"
 }

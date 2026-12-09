@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 5.9,
+    "away": 5.8,
     "draw": -4.8,
-    "home": -1.1
+    "home": -1.0
    },
    "implied": {
     "away": 40.7,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 17.0,
    "model": {
-    "away": 46.6,
+    "away": 46.5,
     "draw": 19.6,
-    "home": 33.8
+    "home": 33.9
    },
    "odds": {
     "away": 2.1,
@@ -220,7 +220,7 @@
     }
    },
    "seen_at": "2026-12-08T23:33:57Z",
-   "stale": null
+   "stale": true
   },
   "match": {
    "away_team": "SS Lazio",
@@ -232,14 +232,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 17.9,
-   "away_win": 46.6,
+   "away_clean_sheet": 18.1,
+   "away_win": 46.5,
    "base": {
-    "away_win": 44.2,
+    "away_win": 44.1,
     "draw": 19.7,
-    "home_win": 36.1
+    "home_win": 36.2
    },
-   "both_score": 71.0,
+   "both_score": 70.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -250,31 +250,31 @@
    },
    "draw": 19.6,
    "expected_goals": {
-    "away": 2.0,
-    "home": 1.72
+    "away": 1.99,
+    "home": 1.71
    },
-   "home_clean_sheet": 13.5,
-   "home_win": 33.8,
+   "home_clean_sheet": 13.7,
+   "home_win": 33.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
+     "away": 1,
+     "home": 1,
+     "probability": 8.4
+    },
+    {
      "away": 2,
      "home": 1,
-     "probability": 8.3
+     "probability": 8.4
     },
     {
      "away": 1,
-     "home": 1,
-     "probability": 8.3
-    },
-    {
-     "away": 2,
      "home": 2,
      "probability": 7.2
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 2,
      "probability": 7.2
     },
@@ -289,10 +289,10 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 71.8,
+   "over_2_5": 71.5,
    "score_grid": [
     [
-     2.4,
+     2.5,
      4.9,
      4.9,
      3.2,
@@ -300,8 +300,8 @@
     ],
     [
      4.2,
-     8.3,
-     8.3,
+     8.4,
+     8.4,
      5.6,
      2.8
     ],
@@ -317,36 +317,36 @@
      4.1,
      4.1,
      2.7,
-     1.4
+     1.3
     ],
     [
      0.9,
      1.8,
-     1.8,
+     1.7,
      1.2,
      0.6
     ]
    ],
    "steps": [
     {
-     "away_win": 42.8,
+     "away_win": 42.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 21.5,
-     "home_win": 35.7,
+     "home_win": 35.8,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 44.9,
+     "away_win": 44.8,
      "detail": "forme : avantage SS Lazio (15 pts) ; motivation et enjeu : avantage Frosinone Calcio (1 pts)",
      "draw": 21.4,
      "home_win": 33.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 46.6,
+     "away_win": 46.5,
      "detail": "Spectacle contre Équilibré : favori renforcé",
      "draw": 19.6,
-     "home_win": 33.8,
+     "home_win": 33.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,7 +359,7 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 44.9,
+     "away_win": 44.8,
      "draw": 21.4,
      "home_win": 33.7
     },
@@ -1335,7 +1335,7 @@
      "before_last": {
       "date": "2026-12-06T14:00:00Z",
       "match": "2-2 contre Atalanta BC",
-      "value": 68
+      "value": 69
      },
      "components": [
       {
@@ -1407,7 +1407,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 57,
+       "value": 58,
        "weight": 5
       },
       {
@@ -1752,5 +1752,5 @@
  "opponent": "Frosinone Calcio",
  "opponent_fd_id": 470,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-08T23:33:59Z"
+ "updated_at": "2026-12-09T02:11:09Z"
 }
