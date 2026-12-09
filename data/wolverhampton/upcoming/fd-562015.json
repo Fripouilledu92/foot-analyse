@@ -849,6 +849,40 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "avis-remontee-immediate-premier-league",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "César Peixoto",
+      "Jay Bothroyd"
+     ],
+     "resume": "L'entraîneur Peixoto affirme que les Wolves, leaders du classement, y croient.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "qpr-wolves-2026",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 27,
+     "personnes": [
+      "Armstrong",
+      "César Peixoto",
+      "Fer Lopez",
+      "Ladislav Krejci",
+      "Tchatchoua",
+      "Tommy Doyle"
+     ],
+     "resume": "Résumé du match QPR 0-1 Wolves en Championship.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "wolves-southampton-4-1-victoire",
      "confirme": false,
@@ -863,24 +897,6 @@
      ],
      "resume": "L'équipe de Wolverhampton Wanderers entraînée par Cesar Peixoto écrase Southampton 4-1 pour prendre la première place.",
      "ton": "positif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "qpr-wolves-2026",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 18,
-     "personnes": [
-      "Armstrong",
-      "Cesar Peixoto",
-      "Fer Lopez",
-      "Tchatchoua",
-      "Tommy Doyle"
-     ],
-     "resume": "Les compositions pour le match Queens Park Rangers contre Wolverhampton Wanderers.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -907,21 +923,6 @@
      ],
      "resume": "Mike Taylor analyse pourquoi les Wolves sont dans le top deux mais que tout le monde n'est pas heureux.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "avis-remontee-immediate-premier-league",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Cesar Peixoto",
-      "Jay Bothroyd"
-     ],
-     "resume": "Cesar Peixoto espère avoir gagné le cœur des supporters des Wolves après avoir atteint le sommet du classement.",
-     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -1427,9 +1428,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "raw": "2 déclaration(s) : 2 positive(s), 0 négative(s)",
        "value": 100,
-       "weight": 8
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1457,9 +1458,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 85,
+     "coverage_pct": 87,
      "kind": "estimation",
-     "value": 74
+     "value": 76
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1703,5 +1704,5 @@
  "opponent": "Norwich City FC",
  "opponent_fd_id": 68,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T02:11:09Z"
+ "updated_at": "2026-12-09T14:39:26Z"
 }
