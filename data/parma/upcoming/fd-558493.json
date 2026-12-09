@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Fabbian du Parma est suspendu pour deux matches par le juge sportif.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "suspension-fabbian",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/09-153170737/il_giudice_sportivo_ferma_dele-bashiru_squalificati_fino_a_natale_fabbian_e_mendy/",
+      "media": "Corriere dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Parma Calcio 1913",
+    "time": "2026-12-09T12:53:24Z",
+    "title": "Suspension"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -876,6 +895,20 @@
   "team": {
    "events": [
     {
+     "categorie": "suspension",
+     "cle": "suspension-fabbian",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Fabbian"
+     ],
+     "resume": "Fabbian du Parma est suspendu pour deux matches par le juge sportif.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-milan-parma",
      "confirme": true,
@@ -1643,5 +1676,5 @@
  "opponent": "ACF Fiorentina",
  "opponent_fd_id": 99,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T02:11:09Z"
+ "updated_at": "2026-12-09T16:14:01Z"
 }
