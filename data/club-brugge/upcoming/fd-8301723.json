@@ -838,6 +838,48 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-lang-apres-napoli-bruges",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Noa Lang"
+     ],
+     "resume": "Noa Lang déclare qu'il pense que le Club Bruges a mieux joué après la victoire de Naples.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-tresoldi-valeur-ete",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Nicolò Tresoldi"
+     ],
+     "resume": "Une valorisation de 50 millions pourrait suffire, mais seulement en été, selon la position claire de Tresoldi.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-napoli-club-brugge-2-1",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "fort",
+     "nb_sources": 11,
+     "personnes": [
+      "Nicolò Tresoldi"
+     ],
+     "resume": "Naples bat le Club Bruges 2-1 en deux minutes.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "transfert-tresoldi-milan-brugge",
      "confirme": false,
@@ -1290,9 +1332,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 75,
-       "weight": 17
+       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 67,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1320,9 +1362,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 87,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 44
+     "value": 45
     },
     "rest_days": 4.8,
     "win_stats": {
@@ -1558,5 +1600,5 @@
  "opponent": "Westerlo",
  "opponent_fd_id": 812969,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T16:53:53Z"
+ "updated_at": "2026-12-09T17:07:08Z"
 }
