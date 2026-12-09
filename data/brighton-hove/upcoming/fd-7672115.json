@@ -2,7 +2,7 @@
  "competition": "Ligue Conférence",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-08T20:20:36Z",
+   "fetched_at": "2026-12-09T13:11:28Z",
    "link": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/europa-conference-league/preview/brighton-vs-monaco-prediction-team-news-lineups_610727.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -38,6 +38,21 @@
      {
       "assists": 0,
       "chance_matches": 19,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Philipp Kohn",
+      "reason": "blessure musculaire",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 19,
       "chance_share_pct": 1.2,
       "chances_created": 2,
       "goals": 0,
@@ -56,21 +71,6 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "sans lui sur 12 match(s) : 1,75 but(s) marqué(s) par match contre 1,71 en moyenne, 1,0 encaissé(s) contre 1,0 ; déjà absent d'environ 12 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
-     },
-     {
-      "assists": 0,
-      "chance_matches": 19,
-      "chance_share_pct": 0.0,
-      "chances_created": 0,
-      "goals": 0,
-      "key": false,
-      "missed": 0,
-      "player": "Philipp Kohn",
-      "reason": "blessure musculaire",
-      "seen": null,
-      "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "joue très peu d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -98,13 +98,13 @@
     "raw_factor": 0.931
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 6,
-    "availability": 51,
+    "absent": 7,
+    "availability": 35,
     "doubtful": 1,
-    "factor": 0.827,
-    "factor_defense": 1.049,
+    "factor": 0.803,
+    "factor_defense": 1.113,
     "goal_share_missing_pct": 6.5,
     "list": [
      {
@@ -116,7 +116,7 @@
       "key": true,
       "missed": 4,
       "player": "Malick Yalcouye",
-      "reason": "genou",
+      "reason": "ischio-jambiers",
       "seen": {
        "goals_against": 0.75,
        "goals_against_season": 0.59,
@@ -250,9 +250,31 @@
        "matches": 5,
        "points_per_game": 1.6
       },
-      "status": "incertain",
+      "status": "absent",
       "weight": "fort",
       "why": "sans lui sur 5 match(s) : 1,0 but(s) marqué(s) par match contre 1,82 en moyenne, 0,2 encaissé(s) contre 0,59 ; a déjà manqué environ 5 des 17 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 3.5,
+      "chances_created": 6,
+      "goals": 0,
+      "key": true,
+      "missed": 3,
+      "player": "Georginio Rutter",
+      "reason": "malade",
+      "seen": {
+       "goals_against": 1.67,
+       "goals_against_season": 0.59,
+       "goals_for": 3.0,
+       "goals_for_season": 1.82,
+       "matches": 3,
+       "points_per_game": 1.33
+      },
+      "status": "incertain",
+      "weight": "fort",
+      "why": "sans lui sur 3 match(s) : 3,0 but(s) marqué(s) par match contre 1,82 en moyenne, 1,67 encaissé(s) contre 0,59 ; a déjà manqué environ 3 des 17 matchs joués"
      }
     ],
     "raw_factor": 0.968
@@ -273,8 +295,25 @@
      }
     ],
     "team": "Monaco",
-    "time": "2026-12-08T20:20:36Z",
+    "time": "2026-12-09T13:11:28Z",
     "title": "Paris Brunner forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Lewis Dunk (0 buts, 0 passes décisives) est annoncé absent : hanche.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Brighton & Hove Albion FC",
+    "time": "2026-12-09T13:11:28Z",
+    "title": "Lewis Dunk forfait"
    },
    {
     "confirmed": true,
@@ -290,7 +329,7 @@
      }
     ],
     "team": "Brighton & Hove Albion FC",
-    "time": "2026-12-08T20:20:36Z",
+    "time": "2026-12-09T13:11:28Z",
     "title": "Matt O'Riley forfait"
    },
    {
@@ -307,12 +346,12 @@
      }
     ],
     "team": "Brighton & Hove Albion FC",
-    "time": "2026-12-08T20:20:36Z",
+    "time": "2026-12-09T13:11:28Z",
     "title": "Zadok Yohanna forfait"
    },
    {
     "confirmed": true,
-    "detail": "Malick Yalcouye (2 buts, 0 passes décisives) est annoncé absent : genou.",
+    "detail": "Malick Yalcouye (2 buts, 0 passes décisives) est annoncé absent : ischio-jambiers.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -324,7 +363,7 @@
      }
     ],
     "team": "Brighton & Hove Albion FC",
-    "time": "2026-12-08T20:20:36Z",
+    "time": "2026-12-09T13:11:28Z",
     "title": "Malick Yalcouye forfait"
    }
   ],
@@ -351,7 +390,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 73,
-    "team": 52
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
@@ -374,9 +413,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.5,
-    "draw": 3.0,
-    "home": -3.5
+    "away": 1.3,
+    "draw": 3.6,
+    "home": -4.9
    },
    "implied": {
     "away": 17.4,
@@ -385,9 +424,9 @@
    },
    "margin_pct": 10.4,
    "model": {
-    "away": 17.9,
-    "draw": 23.1,
-    "home": 59.0
+    "away": 18.7,
+    "draw": 23.7,
+    "home": 57.6
    },
    "odds": {
     "away": 5.2,
@@ -428,34 +467,34 @@
      "draw": 20.4,
      "home_win": 63.5
     },
-    "factor_away": 1.032,
-    "factor_home": 0.88,
+    "factor_away": 1.095,
+    "factor_home": 0.854,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 17.8,
-   "away_win": 17.9,
+   "away_clean_sheet": 18.8,
+   "away_win": 18.7,
    "base": {
     "away_win": 16.1,
     "draw": 20.4,
     "home_win": 63.5
    },
-   "both_score": 47.0,
+   "both_score": 46.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -11,
-    "goal_shift_pct": 5.0,
-    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.86) : l'écart de forme brut de -21 devient -11 une fois chaque forme ramenée au niveau de son championnat",
+    "form_gap": -13,
+    "goal_shift_pct": 4.6,
+    "level_note": "championnats de niveaux différents (coefficients 1.0 et 0.86) : l'écart de forme brut de -23 devient -13 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 47
    },
-   "draw": 23.1,
+   "draw": 23.7,
    "expected_goals": {
     "away": 0.85,
-    "home": 1.73
+    "home": 1.67
    },
-   "home_clean_sheet": 42.8,
-   "home_win": 59.0,
+   "home_clean_sheet": 42.7,
+   "home_win": 57.6,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -475,27 +514,27 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 13.1
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 11.4
+     "probability": 13.4
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 11.4
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 11.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.6
+     "probability": 9.5
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 7.6
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -503,40 +542,40 @@
     "home": 3
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.6,
+   "over_2_5": 46.2,
    "score_grid": [
     [
-     7.6,
-     6.5,
-     2.7,
+     8.0,
+     6.8,
+     2.9,
      0.8,
      0.2
     ],
     [
-     13.1,
-     11.1,
-     4.7,
-     1.3,
+     13.4,
+     11.4,
+     4.9,
+     1.4,
      0.3
     ],
     [
-     11.4,
-     9.6,
+     11.2,
+     9.5,
      4.1,
      1.2,
      0.2
     ],
     [
-     6.5,
-     5.5,
-     2.4,
-     0.7,
+     6.2,
+     5.3,
+     2.3,
+     0.6,
      0.1
     ],
     [
-     2.8,
-     2.4,
-     1.0,
+     2.6,
+     2.2,
+     0.9,
      0.3,
      0.1
     ]
@@ -550,24 +589,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 19.9,
-     "detail": "9 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 23.5,
-     "home_win": 56.6,
+     "away_win": 22.0,
+     "detail": "10 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 24.0,
+     "home_win": 54.0,
      "label": "Absents et composition"
     },
     {
-     "away_win": 18.2,
-     "detail": "forme : avantage Monaco (11 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (47 pts)",
-     "draw": 23.6,
-     "home_win": 58.2,
+     "away_win": 19.0,
+     "detail": "forme : avantage Monaco (13 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (47 pts)",
+     "draw": 24.2,
+     "home_win": 56.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 17.9,
+     "away_win": 18.7,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 23.1,
-     "home_win": 59.0,
+     "draw": 23.7,
+     "home_win": 57.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -580,9 +619,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 18.2,
-     "draw": 23.6,
-     "home_win": 58.2
+     "away_win": 19.0,
+     "draw": 24.2,
+     "home_win": 56.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -600,6 +639,30 @@
   },
   "opponent": {
    "events": [
+    {
+     "categorie": "contrat_transfert",
+     "cle": "monaco-sortie-tutelle-dncg",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "L'AS Monaco n'est plus sous la tutelle de la DNCG.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "monaco-retention-angleterre",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Monaco bloqué en Angleterre : après Brighton, les Monégasques y resteront en stage.",
+     "ton": "neutre"
+    },
     {
      "categorie": "resultat_match",
      "cle": "monaco-angers-debrief",
@@ -1168,7 +1231,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-08T20:20:36Z",
+   "fetched_at": "2026-12-09T13:11:28Z",
    "link": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/europa-conference-league/preview/brighton-vs-monaco-prediction-team-news-lineups_610727.html",
    "opponent": {
     "lines": [
@@ -1257,7 +1320,7 @@
       "Jack Hinshelwood",
       "Justin Kluivert",
       "Lewis Dunk",
-      "Luka Vuskovic",
+      "Luka Vušković",
       "Marco Rose",
       "Pascal Gross",
       "Pascal Groß"
@@ -1788,7 +1851,7 @@
      "before_last": {
       "date": "2026-12-05T17:30:00Z",
       "match": "0-0 contre Nottingham Forest FC",
-      "value": 61
+      "value": 60
      },
      "components": [
       {
@@ -1883,8 +1946,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "6 absent(s) et 1 incertain(s) annoncés ; 6.5 % des buts de l'équipe manquants",
-       "value": 51,
+       "raw": "7 absent(s) et 1 incertain(s) annoncés ; 6.5 % des buts de l'équipe manquants",
+       "value": 35,
        "weight": 7
       },
       {
@@ -1907,7 +1970,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 53
+     "value": 51
     },
     "motivation": {
      "components": [
@@ -2205,26 +2268,30 @@
  "key": "fd-7672115",
  "kickoff": "2026-12-10T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Monaco est invaincu en Ligue Conférence avec un bilan parfait de 4 victoires en 4 matchs et 2,5 buts inscrits par rencontre. En déplacement, le club de la Principauté ne réalise toutefois que 11,1 % de clean sheets sur l'ensemble de sa saison. Son style est décrit comme équilibré dans ses performances récentes.",
+  "adversaire_fr": "Monaco se présente avec une dynamique solide en Ligue Conférence et une série de victoires récentes, malgré l'absence notable de joueurs importants. L'équipe française adopte un style de jeu équilibré.",
   "available": true,
-  "conclusion_fr": "Des alertes importantes confirment les forfaits de Paris Brunner pour Monaco, ainsi que ceux de Malick Yalcouye, Matt O'Riley et Zadok Yohanna pour Brighton. Malgré une forme globale supérieure de Monaco, la motivation bien plus forte de Brighton et son avantage sur sa pelouse font pencher la balance vers le club anglais.",
+  "conclusion_fr": "En raison de la liste officielle des absents majeurs des deux côtés, notamment Lewis Dunk et Malick Yalcouyé pour Brighton ainsi que Paris Brunner pour Monaco, et de l'incertitude inhérente aux modèles, le niveau de confiance est faible. La prudence reste de mise pour cette rencontre de Ligue Conférence.",
   "confiance": "faible",
-  "enjeux_fr": "Brighton & Hove Albion FC vise une place dans les huit premiers pour se qualifier directement, son enjeu réel étant évalué au maximum (100). Pour Monaco, l'enjeu réel est très bas (10) car l'équipe compte déjà 12 points en 4 rencontres et est assurée d'atteindre ses objectifs européens. L'écart de motivation comparable penche nettement en faveur des Anglais (86 contre 39).",
-  "facts_hash": "9d6d01ab238d",
-  "generated_at": "2026-12-09T02:11:09Z",
+  "enjeux_fr": "Brighton & Hove Albion FC vise une qualification directe dans le top 8 de la Ligue Conférence, un objectif majeur qui motive fortement l'équipe. De son côté, Monaco occupe la première place du classement et aborde cette rencontre avec un enjeu plus mesuré.",
+  "facts_hash": "977ff3e79fd1",
+  "generated_at": "2026-12-09T13:13:07Z",
   "joueurs_cles": [
    "Pascal Groß",
+   "Jack Hinshelwood",
+   "Charalampos Kostoulas",
+   "Maxim De Cuyper",
    "Matthis Abline",
-   "Folarin Balogun"
+   "Folarin Balogun",
+   "Eric Dier"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-latest",
-  "pourquoi_confiance_fr": "Le modèle statistique affiche un niveau de confiance faible en raison des données manquantes sur les compositions officielles (N/A), les adversaires communs (N/A) et la motivation incomplète de Monaco.",
-  "rapport_de_force_fr": "Sur les composantes comparables, la forme récente donne l'avantage à Monaco (73 contre 52), qui reste sur 3 victoires consécutives toutes compétitions confondues. Toutefois, Brighton affiche une excellente assise à domicile avec 71,4 % de victoires et seulement 0,29 but concédé par match sur son terrain. Les confrontations directes et les adversaires communs sont N/A.",
-  "scenario_fr": "Brighton devrait s'appuyer sur sa défense solide à domicile pour contenir l'attaque monégasque. Le modèle statistique simple estime à 59,0 % la probabilité d'une victoire des locaux, contre 23,1 % pour un nul et 17,9 % pour un succès visiteur. Les scores estimés les plus probables restent un succès 1-0 (13,1 %) ou 2-0 (11,4 %) pour l'équipe anglaise."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est faible en raison des nombreux absents dans les deux effectifs et de l'incertitude liée aux confrontations entre championnats de niveaux différents.",
+  "rapport_de_force_fr": "Le modèle statistique accorde l'avantage à Brighton avec une estimation de 57,6 % de chances de victoire, contre 18,7 % pour Monaco et 23,7 % de match nul. Monaco affiche une meilleure note de forme récente (73 contre 51), tandis que Brighton bénéficie d'une motivation supérieure (82 contre 39).",
+  "scenario_fr": "Le match devrait voir Brighton chercher à imposer le contrôle du jeu à domicile pour capitaliser sur sa motivation et sa solidité. Monaco tentera de s'appuyer sur son efficacité offensive récente pour surprendre la défense adverse malgré les forfaits."
  },
  "opponent": "Monaco",
  "opponent_fd_id": 548,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-09T02:11:09Z"
+ "updated_at": "2026-12-09T13:13:07Z"
 }
