@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "La Roma montre des signes de fatigue avant le derby, avec des difficultés offensives pour Mora, Soulé et Dybala.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "roma-fatigue-avant-derby",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/roma-fiato-corto-derby-mora-soule-dybala-inventano-2301885",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-08T23:49:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -904,6 +923,64 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "preparation-derby-de-la-capitale",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Balerdi",
+      "Fonseca",
+      "Gasperini"
+     ],
+     "resume": "La Lazio arrache le nul contre l'Atalanta à dix avant de croiser la Roma.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "roma-sporting-0-0",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Gasperini"
+     ],
+     "resume": "La Roma et le Sporting font match nul 0-0.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "roma-fatigue-avant-derby",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Dybala",
+      "Mora",
+      "Soulé"
+     ],
+     "resume": "La Roma montre des signes de fatigue avant le derby, avec des difficultés offensives pour Mora, Soulé et Dybala.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "classement-champions-league",
+     "confirme": false,
+     "date": "2026-12-08",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Mise à jour du classement de la Ligue des Champions : la Roma reste hors des places qualificatives.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "declaration",
      "cle": "gasperini-declaration-avant-match-sporting",
      "confirme": true,
@@ -915,24 +992,6 @@
       "Gian Piero Gasperini"
      ],
      "resume": "Gian Piero Gasperini prévient que le Sporting n'a pas de points faibles et que la Roma doit réaliser une grande performance.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "compo-roma-sporting",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Donyell Malen",
-      "Gian Piero Gasperini",
-      "Matias Soule",
-      "Paulo Dybala",
-      "Rodrigo Mora"
-     ],
-     "resume": "Pour le match Roma-Sporting, Dybala est remplaçant et Gasperini titularise Mora.",
      "ton": "neutre"
     },
     {
@@ -1087,21 +1146,6 @@
      ],
      "resume": "L'Inter et la Roma remercient l'Atalanta après le match nul de la Lazio.",
      "ton": "positif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "preparation-derby-de-la-capitale",
-     "confirme": true,
-     "date": "2026-12-06",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Balerdi",
-      "Gasperini"
-     ],
-     "resume": "La Lazio arrache le nul contre l'Atalanta à dix avant de croiser la Roma.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1473,18 +1517,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "resultat_match",
-     "cle": "bilan-13e-journee-serie-a",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Lors de la 13e journée de Serie A, la Roma et l'Inter ont gagné par de grands écarts, la Lazio est restée leader et Côme a battu la Juve.",
-     "ton": "positif"
-    },
-    {
      "categorie": "vie_du_groupe",
      "cle": "reunion-friedkin-gasperini",
      "confirme": false,
@@ -1789,8 +1821,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "9 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 67,
+       "raw": "13 déclaration(s) : 4 positive(s), 3 négative(s)",
+       "value": 54,
        "weight": 25
       },
       {
@@ -1821,7 +1853,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 71
+     "value": 67
     },
     "rest_days": 4.6,
     "win_stats": {
@@ -2099,28 +2131,30 @@
  "key": "fd-558498",
  "kickoff": "2026-12-13T11:30:00Z",
  "narrative": {
-  "adversaire_fr": "La SS Lazio affiche une moyenne de 2.29 buts marqués par match et 0.86 encaissé cette saison en Serie A. L'équipe reste sur une dynamique solide avec des résultats récents incluant un match nul contre l'Atalanta BC et une victoire face au Torino FC.",
+  "adversaire_fr": "La Lazio se montre solide à domicile et affiche une série impressionnante d'invincibilité en championnat. L'équipe possède une attaque prolifique menée par ses meilleurs buteurs.",
   "available": true,
-  "conclusion_fr": "Il n'y a pas d'alertes de dernière minute ni de composition officielle disponible pour ce match. Le niveau de confiance est faible en raison de données d'absences et de compositions non disponibles au moment de l'analyse.",
-  "confiance": "faible",
-  "enjeux_fr": "La SS Lazio occupe la première place du classement avec 36 points, tandis que l'AS Roma se positionne juste derrière à la deuxième place avec 33 points. Les deux formations ont pour objectif le titre en Serie A, ce qui confère un enjeu majeur à cette rencontre pour le sommet du championnat.",
-  "facts_hash": "215595a5b376",
-  "generated_at": "2026-12-09T16:14:01Z",
+  "conclusion_fr": "Le niveau de confiance est moyen en raison des incertitudes sur la forme physique et de l'intensité inhérente à un derby. Les estimations statistiques restent des indications simples.",
+  "confiance": "moyen",
+  "enjeux_fr": "La Lazio occupe la première place de Serie A tandis que la Roma est deuxième. Ce derby de Rome représente un enjeu majeur pour le titre avec une différence de points importante selon l'issue de la rencontre.",
+  "facts_hash": "4a234b7bb19c",
+  "generated_at": "2026-12-09T17:21:57Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
+   "Rodrigo Mora",
    "Tijjani Noslin",
    "Davide Frattesi",
-   "Gustav Isaksen"
+   "Gustav Isaksen",
+   "Mattia Zaccagni"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car plusieurs listes d'absents officiels et de compositions de départ valent N/A, et les notes de couverture des profils restent partielles.",
-  "rapport_de_force_fr": "La SS Lazio présente une note de forme de 68 et une motivation de 70, contre 61 de forme et 71 de motivation pour l'AS Roma. Le modèle statistique estime les probabilités de victoire à 43.8% pour l'AS Roma et 35.2% pour la SS Lazio, avec un match nul évalué à 21.0%.",
-  "scenario_fr": "Le modèle statistique prévoit une rencontre ouverte avec des buts attendus de 1.6 pour la SS Lazio et 1.77 pour l'AS Roma. Les scores les plus probables incluent le match nul 1-1 ou des victoires serrées de part et d'autre dans un style de match équilibré à spectacle."
+  "pourquoi_confiance_fr": "La confiance est modérée car les confrontations de haut de tableau et les derbys comportent toujours une forte part d'imprévisibilité malgré les signaux des modèles.",
+  "rapport_de_force_fr": "La Lazio présente une meilleure note de forme et de motivation que la Roma. Le modèle statistique donne un léger avantage à l'équipe visiteuse pour ce match.",
+  "scenario_fr": "Le modèle anticipe une rencontre ouverte avec de potentiels buts des deux côtés. Les scores les plus probables incluent le match nul ou une courte victoire extérieure."
  },
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T16:41:50Z"
+ "updated_at": "2026-12-09T17:21:57Z"
 }
