@@ -923,6 +923,41 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "remplacants-dybala-mancini-molina",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Dybala",
+      "Gasperini",
+      "Mancini",
+      "Molina",
+      "Paulo",
+      "Soulé"
+     ],
+     "resume": "Dybala, Mancini et Molina vont sur le banc pour Roma-Monza.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-mora-psg",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Dybala",
+      "Rodrigo Mora",
+      "Soulé"
+     ],
+     "resume": "Ciblé par le PSG, Rodrigo Mora s'amuse des rumeurs de transfert alors que Luis Enrique cherche des renforts cet hiver.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "preparation-derby-de-la-capitale",
      "confirme": true,
@@ -939,13 +974,31 @@
      "ton": "neutre"
     },
     {
+     "categorie": "avant_match",
+     "cle": "compo-roma-sporting",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 10,
+     "personnes": [
+      "Donyell Malen",
+      "Gian Piero Gasperini",
+      "Matias Soule",
+      "Paulo Dybala",
+      "Rodrigo Mora"
+     ],
+     "resume": "Pour le match Roma-Sporting, Dybala est remplaçant et Gasperini titularise Mora.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "roma-sporting-0-0",
      "confirme": true,
      "date": "2026-12-09",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 9,
      "personnes": [
       "Gasperini"
      ],
@@ -981,6 +1034,18 @@
      "ton": "negatif"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "bilan-financier-depart-potentiel-janvier",
+     "confirme": true,
+     "date": "2026-12-08",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Face à son bilan financier en déficit, la Roma s'interroge sur les événements à venir en janvier et le possible départ d'un joueur cadre.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "declaration",
      "cle": "gasperini-declaration-avant-match-sporting",
      "confirme": true,
@@ -993,20 +1058,6 @@
      ],
      "resume": "Gian Piero Gasperini prévient que le Sporting n'a pas de points faibles et que la Roma doit réaliser une grande performance.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-mora-psg",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Rodrigo Mora"
-     ],
-     "resume": "Rodrigo Mora écarte les rumeurs de transfert vers le PSG en affirmant qu'il en plaisante avec ses amis et qu'il est heureux à la Roma.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -1025,18 +1076,6 @@
      ],
      "resume": "La Roma de Gian Piero Gasperini reçoit le Sporting Portugal pour un match de Ligue des champions.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "bilan-financier-depart-potentiel-janvier",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Face à son bilan financier en déficit, la Roma s'interroge sur les événements à venir en janvier et le possible départ d'un joueur cadre.",
-     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1167,23 +1206,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "vie_du_groupe",
-     "cle": "remplacants-dybala-mancini-molina",
-     "confirme": true,
-     "date": "2026-12-06",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Dybala",
-      "Mancini",
-      "Molina",
-      "Paulo"
-     ],
-     "resume": "Dybala, Mancini et Molina vont sur le banc pour Roma-Monza.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "depart-potentiel-manu-kone-janvier",
      "confirme": false,
@@ -1192,7 +1214,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Koné"
+      "Manu Kone"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -1821,8 +1843,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "13 déclaration(s) : 4 positive(s), 3 négative(s)",
-       "value": 54,
+       "raw": "13 déclaration(s) : 5 positive(s), 3 négative(s)",
+       "value": 58,
        "weight": 25
       },
       {
@@ -1853,7 +1875,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 67
+     "value": 68
     },
     "rest_days": 4.6,
     "win_stats": {
@@ -2131,30 +2153,30 @@
  "key": "fd-558498",
  "kickoff": "2026-12-13T11:30:00Z",
  "narrative": {
-  "adversaire_fr": "La Lazio se montre solide à domicile et affiche une série impressionnante d'invincibilité en championnat. L'équipe possède une attaque prolifique menée par ses meilleurs buteurs.",
+  "adversaire_fr": "La SS Lazio affiche une solide invincibilité en championnat avec onze victoires et trois matchs nuls en quatorze rencontres. L'équipe s'appuie sur une attaque prolifique et une défense hermétique qui concède peu de buts.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des incertitudes sur la forme physique et de l'intensité inhérente à un derby. Les estimations statistiques restent des indications simples.",
+  "conclusion_fr": "N/A. La rencontre s'annonce très équilibrée entre le leader et son dauphin, avec un léger avantage statistique pour l'AS Roma à l'extérieur malgré une forme récente favorable à la SS Lazio.",
   "confiance": "moyen",
-  "enjeux_fr": "La Lazio occupe la première place de Serie A tandis que la Roma est deuxième. Ce derby de Rome représente un enjeu majeur pour le titre avec une différence de points importante selon l'issue de la rencontre.",
-  "facts_hash": "4a234b7bb19c",
-  "generated_at": "2026-12-09T17:21:57Z",
+  "enjeux_fr": "La SS Lazio occupe la première place de Serie A avec trente-six points, tandis que l'AS Roma se positionne juste derrière au deuxième rang avec trente-trois points. Les deux formations visent le titre et ce derby de la capitale représente un tournant majeur dans la course en tête du classement.",
+  "facts_hash": "2ae3076a17cf",
+  "generated_at": "2026-12-09T18:51:05Z",
   "joueurs_cles": [
-   "Donyell Malen",
-   "Matias Soule",
-   "Rodrigo Mora",
    "Tijjani Noslin",
    "Davide Frattesi",
    "Gustav Isaksen",
-   "Mattia Zaccagni"
+   "Mattia Zaccagni",
+   "Donyell Malen",
+   "Matias Soule",
+   "Rodrigo Mora"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est modérée car les confrontations de haut de tableau et les derbys comportent toujours une forte part d'imprévisibilité malgré les signaux des modèles.",
-  "rapport_de_force_fr": "La Lazio présente une meilleure note de forme et de motivation que la Roma. Le modèle statistique donne un léger avantage à l'équipe visiteuse pour ce match.",
-  "scenario_fr": "Le modèle anticipe une rencontre ouverte avec de potentiels buts des deux côtés. Les scores les plus probables incluent le match nul ou une courte victoire extérieure."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "Le niveau de confiance est moyen en raison des dynamiques proches entre les deux équipes de tête, des notes de forme et de motivation assez proches, et du caractère imprévisible d'un derby de haut de tableau.",
+  "rapport_de_force_fr": "La SS Lazio dispose d'une forme légèrement supérieure avec une note de soixante-huit contre soixante et un pour l'AS Roma, ainsi qu'une motivation de soixante-dix contre soixante-huit. Les estimations statistiques placent la SS Lazio à trente-cinq virgule deux pour cent de chances de l'emporter, le match nul à vingt-et-un pour cent et l'AS Roma à quarante-trois virgule huit pour cent.",
+  "scenario_fr": "Le modèle statistique anticipe une rencontre ouverte avec des buts des deux côtés et une probabilité élevée de voir plus de deux virgule cinq buts inscrits. Les scores les plus probables incluent un match nul un partout ou un avantage serré pour l'une des deux équipes dans ce duel au sommet."
  },
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T18:20:42Z"
+ "updated_at": "2026-12-09T18:51:05Z"
 }
