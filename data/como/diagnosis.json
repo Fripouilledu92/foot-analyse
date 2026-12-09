@@ -1211,22 +1211,22 @@
   ],
   "minor_announcements": 10,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Serie A",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 98 % de chances en cas de victoire, 59 % en cas de défaite, soit 39 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 34 % de chances en cas de victoire, 21 % en cas de défaite, soit 13 points d'écart",
+     "value": 45,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Real Betis Balompié (UEFA Champions League)",
+     "value": 45,
      "weight": 10
     },
     {
@@ -1249,8 +1249,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "4.2 jours depuis le match précédent connu",
-     "value": 65,
+     "raw": "1.6 jours depuis le match précédent connu",
+     "value": 15,
      "weight": 10
     },
     {
@@ -1264,11 +1264,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 100,
-   "home": false,
-   "kickoff": "2026-12-09T17:45:00Z",
+   "home": true,
+   "kickoff": "2026-12-12T19:45:00Z",
    "kind": "estimation",
-   "opponent": "Real Betis Balompié",
-   "value": 74
+   "opponent": "Bologna FC 1909",
+   "value": 46
   },
   "players_in_form": [
    {
@@ -1694,18 +1694,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Les estimations statistiques indiquent des chances notables de qualification en Ligue des champions, mais l'approche des prochains matchs reste à confirmer sur le terrain.",
+  "conclusion_fr": "Les modeles statistiques estiment des chances interessantes pour la fin de saison de Como 1907 en Serie A et en Ligue des champions. La gestion de l'effectif et la forme des joueurs cles seront determinantes pour la suite.",
   "confiance": "moyen",
-  "contexte_fr": "L'équipe est entraînée par Cesc Fàbregas et évolue à la fois en Serie A et en UEFA Champions League. Le prochain match oppose Como 1907 au Real Betis Balompié avec un enjeu important pour la qualification directe.",
-  "facts_hash": "2f4edba742f7",
-  "forme_fr": "Como 1907 affiche un bilan de 6 points pris sur les 3 derniers matchs avec des adversaires de niveaux variés. L'équipe a battu PAE AEK et la Juventus FC mais s'est inclinée face à l'AC Monza. Sur la saison, l'équipe totalise 2.16 points par match en 19 rencontres.",
-  "generated_at": "2026-12-09T13:13:07Z",
+  "contexte_fr": "L'equipe est entrainee par Cesc Fabregas et occupe une place importante dans les competitions avec des estimations de classement encourageantes. Le prochain match oppose Como 1907 a Bologna FC 1909 en Serie A.",
+  "facts_hash": "27ce2a830f13",
+  "forme_fr": "Como 1907 affiche un bilan de 13 victoires, 2 nuls et 4 defaites en 19 matchs cette saison. Sur ses 3 derniers matchs, l'equipe a pris 6 points sur 9 avec des performances variables selon les adversaires.",
+  "generated_at": "2026-12-09T17:57:00Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "L'efficacité offensive récente est en deçà des attentes par rapport aux occasions créées. L'équipe a également connu une défaite récente en Coupe d'Italie contre la Cremonese.",
-  "points_forts_fr": "L'équipe montre une excellente solidité lorsqu'elle mène au score et une capacité de réaction intéressante après une défaite ou lorsqu'elle est menée. La défense se montre performante avec des buts encaissés limités par match."
+  "points_faibles_fr": "La dynamique recente montre une legere baisse de regime entre les derniers matchs et les precedents. L'equipe a egalement connu une defaite recente en Coppa Italia contre la Cremonese.",
+  "points_forts_fr": "La solidite defensive se demarque avec une bonne moyenne de buts encaisses et une reaction mentale marquee lorsque l'equipe est menee. L'attaque de la saison montre aussi une efficacite notable avec plusieurs buts marques par match."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Como 1907",
- "updated_at": "2026-12-09T16:53:53Z"
+ "updated_at": "2026-12-09T17:57:00Z"
 }
