@@ -980,7 +980,7 @@
    "before_last": {
     "date": "2026-12-05T16:15:00Z",
     "match": "1-1 contre AJ Auxerre",
-    "value": 54
+    "value": 55
    },
    "components": [
     {
@@ -1019,7 +1019,7 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.83 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 1.22 but par match sur la saison",
+     "raw": "1.83 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.22 but par match sur la saison",
      "value": 47,
      "weight": 7
     },
@@ -1091,15 +1091,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 59
+   "value": 60
   },
   "internal_issues": [
    {
@@ -1159,22 +1159,22 @@
   ],
   "minor_announcements": 11,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Ligue 1",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 66 % de chances en cas de victoire, 11 % en cas de défaite, soit 55 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 35 % de chances en cas de victoire, 19 % en cas de défaite, soit 16 points d'écart",
+     "value": 53,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : VfB Stuttgart (UEFA Champions League)",
+     "value": 53,
      "weight": 10
     },
     {
@@ -1197,8 +1197,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "4.2 jours depuis le match précédent connu",
-     "value": 65,
+     "raw": "2.3 jours depuis le match précédent connu",
+     "value": 30,
      "weight": 10
     },
     {
@@ -1213,10 +1213,10 @@
    "confidence": "faible",
    "coverage_pct": 88,
    "home": false,
-   "kickoff": "2026-12-09T20:00:00Z",
+   "kickoff": "2026-12-13T14:00:00Z",
    "kind": "estimation",
-   "opponent": "VfB Stuttgart",
-   "value": 69
+   "opponent": "FC Lorient",
+   "value": 42
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1319,7 +1319,7 @@
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 23.6
+      "probability": 23.7
      }
     ]
    },
@@ -1380,7 +1380,7 @@
     "points": 4,
     "points_gap": {
      "24e (dernier barragiste)": -3,
-     "25e (premier éliminé)": -2,
+     "25e (premier éliminé)": -3,
      "8e (qualification directe)": -7
     },
     "position": 30,
@@ -1570,5 +1570,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Lille OSC",
- "updated_at": "2026-12-09T19:51:21Z"
+ "updated_at": "2026-12-09T20:05:10Z"
 }

@@ -29,7 +29,7 @@
      "Bradley",
      "Gakpo",
      "Gravenberch",
-     "Hugo Ekitiké",
+     "Hugo Ekitike",
      "Leoni",
      "Meunier"
     ],
@@ -684,7 +684,7 @@
      "Bradley",
      "Gakpo",
      "Gravenberch",
-     "Hugo Ekitiké",
+     "Hugo Ekitike",
      "Leoni",
      "Meunier"
     ],
@@ -1299,7 +1299,7 @@
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
      "raw": "1-1 contre Everton FC, buts attendus 1.59 à 0.71 ; 2-1 contre Sunderland AFC, buts attendus 2.68 à 0.72 ; 0-3 contre Chelsea FC, buts attendus 0.65 à 2.76",
-     "value": 52,
+     "value": 53,
      "weight": 10
     },
     {
@@ -1322,7 +1322,7 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.32 but de performance par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 2.0 but par match sur la saison",
+     "raw": "1.32 but de performance par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 2.0 but par match sur la saison",
      "value": 49,
      "weight": 7
     },
@@ -1330,8 +1330,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.53 but de performance encaissé par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 1.32 encaissé par match sur la saison",
-     "value": 56,
+     "raw": "1.53 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.32 encaissé par match sur la saison",
+     "value": 55,
      "weight": 7
     },
     {
@@ -1394,8 +1394,8 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-     "value": 60,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
@@ -1407,22 +1407,22 @@
   "internal_issues": [],
   "minor_announcements": 21,
   "motivation_next": {
-   "competition": "UEFA Champions League",
+   "competition": "Premier League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 99 % de chances en cas de victoire, 76 % en cas de défaite, soit 23 points d'écart",
-     "value": 78,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 41 % de chances en cas de victoire, 25 % en cas de défaite, soit 17 points d'écart",
+     "value": 55,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : FC Porto (UEFA Champions League)",
+     "value": 69,
      "weight": 10
     },
     {
@@ -1445,8 +1445,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "4.3 jours depuis le match précédent connu",
-     "value": 65,
+     "raw": "2.8 jours depuis le match précédent connu",
+     "value": 30,
      "weight": 10
     },
     {
@@ -1461,10 +1461,10 @@
    "confidence": "faible",
    "coverage_pct": 100,
    "home": true,
-   "kickoff": "2026-12-09T20:00:00Z",
+   "kickoff": "2026-12-12T15:00:00Z",
    "kind": "estimation",
-   "opponent": "FC Porto",
-   "value": 68
+   "opponent": "Leeds United FC",
+   "value": 54
   },
   "players_in_form": [
    {
@@ -1715,10 +1715,10 @@
     "points": 12,
     "points_gap": {
      "24e (dernier barragiste)": 5,
-     "25e (premier éliminé)": 6,
+     "25e (premier éliminé)": 5,
      "8e (qualification directe)": 1
     },
-    "position": 5,
+    "position": 6,
     "teams": 36,
     "won": 4
    },
@@ -1905,5 +1905,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Liverpool FC",
- "updated_at": "2026-12-09T19:51:21Z"
+ "updated_at": "2026-12-09T20:05:10Z"
 }
