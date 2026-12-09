@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "La baisse d'efficacité offensive de Manchester City s'avère coûteuse avec seulement deux victoires sur les onze derniers matches toutes compétitions confondues.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "baisse-offensive-manchester-city",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.skysports.com/football/news/12040/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+      "media": "Sky Sports",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Manchester City FC",
+    "time": "2026-12-09T09:33:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -175,7 +194,7 @@
      "Fraîcheur"
     ],
     "opponent": 52,
-    "team": 43
+    "team": 44
    }
   },
   "head_to_head": [],
@@ -183,9 +202,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 3.2,
+    "away": 3.1,
     "draw": -0.2,
-    "home": -3.0
+    "home": -2.9
    },
    "implied": {
     "away": 19.4,
@@ -194,9 +213,9 @@
    },
    "margin_pct": 12.0,
    "model": {
-    "away": 22.6,
+    "away": 22.5,
     "draw": 20.1,
-    "home": 57.3
+    "home": 57.4
    },
    "odds": {
     "away": 4.6,
@@ -233,7 +252,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 11.7,
-   "away_win": 22.6,
+   "away_win": 22.5,
    "base": {
     "away_win": 22.3,
     "draw": 20.0,
@@ -244,17 +263,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 4,
-    "goal_shift_pct": -0.5,
+    "goal_shift_pct": -0.4,
     "level_note": null,
-    "motivation_gap": -9
+    "motivation_gap": -8
    },
    "draw": 20.1,
    "expected_goals": {
     "away": 1.31,
-    "home": 2.14
+    "home": 2.15
    },
-   "home_clean_sheet": 27.0,
-   "home_win": 57.3,
+   "home_clean_sheet": 27.1,
+   "home_win": 57.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -321,7 +340,7 @@
     ],
     [
      2.8,
-     3.6,
+     3.7,
      2.4,
      1.0,
      0.3
@@ -336,17 +355,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 22.9,
-     "detail": "forme : avantage Manchester City FC (4 pts) ; motivation et enjeu : avantage Chelsea FC (9 pts)",
+     "away_win": 22.8,
+     "detail": "forme : avantage Manchester City FC (4 pts) ; motivation et enjeu : avantage Chelsea FC (8 pts)",
      "draw": 20.6,
-     "home_win": 56.5,
+     "home_win": 56.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 22.6,
+     "away_win": 22.5,
      "detail": "Chaos contre Spectacle : favori renforcé",
      "draw": 20.1,
-     "home_win": 57.3,
+     "home_win": 57.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +378,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 22.9,
+     "away_win": 22.8,
      "draw": 20.6,
-     "home_win": 56.5
+     "home_win": 56.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -992,6 +1011,48 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "barcelone-manchester-city-2026",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 12,
+     "personnes": [
+      "Enzo Fernandez",
+      "Erling Haaland",
+      "Rodri"
+     ],
+     "resume": "Le FC Barcelone s'est imposé 2-1 face au Manchester City.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "donnarumma-critiques-manchester-city",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Gianluigi Donnarumma"
+     ],
+     "resume": "Gianluigi Donnarumma est critiqué à Manchester City après sa prestation contre le FC Barcelone.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "baisse-offensive-manchester-city",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "La baisse d'efficacité offensive de Manchester City s'avère coûteuse avec seulement deux victoires sur les onze derniers matches toutes compétitions confondues.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "avant-match-barcelone-manchester-city",
      "confirme": true,
@@ -1596,8 +1657,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 2 positive(s), 3 négative(s)",
-       "value": 42,
+       "raw": "10 déclaration(s) : 3 positive(s), 4 négative(s)",
+       "value": 45,
        "weight": 25
       },
       {
@@ -1628,7 +1689,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 50
+     "value": 51
     },
     "rest_days": 3.9,
     "win_stats": {
@@ -1913,5 +1974,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T17:07:08Z"
+ "updated_at": "2026-12-09T17:36:40Z"
 }
