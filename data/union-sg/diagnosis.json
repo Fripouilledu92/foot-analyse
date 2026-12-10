@@ -2,6 +2,20 @@
  "facts": {
   "absences": [
    {
+    "categorie": "suspension",
+    "cle": "suspension-louis-jean-quatre-matchs",
+    "confirme": false,
+    "date": "2026-12-09",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 3,
+    "personnes": [
+     "Louis-Jean"
+    ],
+    "resume": "Louis-Jean est suspendu pour quatre matchs après des accusations envers l'arbitre.",
+    "ton": "negatif"
+   },
+   {
     "categorie": "blessure",
     "cle": "union-voyage-lyon-chibani-sykes-incertain",
     "confirme": false,
@@ -22,13 +36,14 @@
     "categorie": "avant_match",
     "cle": "ol-union-saint-gilloise-europa-league",
     "confirme": true,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 24,
+    "nb_sources": 28,
     "personnes": [
-     "Carlos Vicens"
+     "Carlos Vicens",
+     "Nohim Chibani"
     ],
     "pourquoi": "Un match de Ligue Europa en déplacement face à un adversaire de premier plan est un enjeu majeur pour le classement et la dynamique européenne de l'équipe.",
     "resume": "L'Union Saint-Gilloise se déplace sur la pelouse de l'OL avec l'ambition de viser le top 8 en Ligue Europa.",
@@ -59,6 +74,42 @@
      }
     ],
     "ton": "positif"
+   },
+   {
+    "categorie": "suspension",
+    "cle": "suspension-louis-jean-quatre-matchs",
+    "confirme": false,
+    "date": "2026-12-09",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 3,
+    "personnes": [
+     "Louis-Jean"
+    ],
+    "pourquoi": "La suspension d'un joueur pour plusieurs matchs prive l'équipe d'une option dans l'effectif pour les prochaines rencontres.",
+    "resume": "Louis-Jean est suspendu pour quatre matchs après des accusations envers l'arbitre.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY0g4ZU1waDJQVWR1bXVtM29jakIydDJoNGl3LWVGY1Z3Y3V3VlpmN3BMUVhCck4zWVB0c1BUM1F0UDE2cElkVGJQVUVxRnp5YUNkU2xpd1lGNERScGRrOGsteEt6NHJQby0yMXJLazZFNThjc3lUVm4wVERIZ2FUT2VqS0FleDdoZmZIU3Q5SnJVSmJrTFpGMDk5R2t5MUVtZ3c?oc=5",
+      "media": "Tu Futbolero",
+      "published_at": "2026-12-09T21:14:41Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYU1NMGdBOHVSYzhtN0xkZWRQVDZkVy1XM3M1aWo4WU9qVllJVThIWHZjODZHekNZRGpaTmJtSEs1Z0JBeGRGaGxIMGJFXzR3ZHhaWVdxeWpIOXhMT2pLWW5yWTN4THZGZVVCTEJBYjAwX1lJVkhXY3hfc1dVVjMySHFFcDJtaGtLeGNqcXoxX0Y2eVY1MzEzVFFYdUZaS25RYWFaWjZ2Qlc?oc=5",
+      "media": "Tu Futbolero",
+      "published_at": "2026-12-09T21:16:35Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTNJWlpQVHNpckh5UWo3UV9tU202SnNKU0xzQmZVSGlVTVBRVG14WnZDd1labjhZU1RuZEZGV1R1ZGktVlh2YXRsakFKQ0RFOGhyeHEzN0I1ZGd1S2NGRGJDNllzUDJpZ0xoakVYOE9uVHZ4eG42dHFFaWp1bko1NTV2Vkhfdk5uSW5KZ0h2VmwtUU5PdksxOW1VUlNuSGRxQ2FnVg?oc=5",
+      "media": "Tu Futbolero",
+      "published_at": "2026-12-09T21:16:45Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "negatif"
    },
    {
     "categorie": "blessure",
@@ -494,7 +545,7 @@
    "value": 84
   },
   "internal_issues": [],
-  "minor_announcements": 2,
+  "minor_announcements": 3,
   "motivation_next": {
    "competition": "Ligue Europa",
    "components": [
@@ -518,9 +569,9 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "aucune déclaration relayée par une source reconnue",
-     "value": null,
-     "weight": 25
+     "raw": "1 déclaration(s) : 0 positive(s), 0 négative(s)",
+     "value": 50,
+     "weight": 8
     },
     {
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -548,12 +599,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 54,
+   "coverage_pct": 74,
    "home": false,
    "kickoff": "2026-12-10T20:00:00Z",
    "kind": "estimation",
    "opponent": "Lyon",
-   "value": 92
+   "value": 87
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -827,5 +878,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Union Saint-Gilloise",
- "updated_at": "2026-12-09T22:23:13Z"
+ "updated_at": "2026-12-10T13:11:36Z"
 }

@@ -2,7 +2,72 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "L'Inter est en urgence avec les blessures de Zielinski et Thuram.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-thuram-zielinski-dortmund",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://football-italia.net/inter-problems-new-zielinski-thuram-injuries/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/10-12-2026/inter-infortuni-thuram-e-zielinski-il-punto-e-i-tempi-di-recupero.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-domani-esami-thuram-teme-stop-fastidio-zielinski-2302352",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-09T23:04:09Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Piotr Zielinski subit une nouvelle blessure lors du match de Ligue des champions de l'Inter.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-zielinski-thuram-dortmund",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://football-italia.net/zielinski-suffers-new-inter-injury/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-09T20:48:24Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Problème au pied pour Zielinski qui va rater le Torino, et Thuram est à évaluer avec une crainte d'élongation.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-zielinski-thuram-torino",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/10-12-2026/zielinski-thuram-infortuni-le-condizioni-dei-giocatori-dell-inter.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-10T10:01:19Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -568,7 +633,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -851,7 +916,7 @@
     "goals_against": 22,
     "goals_for": 18,
     "lost": 7,
-    "matchday": 14,
+    "matchday": 15,
     "played": 14,
     "points": 15,
     "points_gap": {
@@ -868,6 +933,114 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "blessure",
+     "cle": "blessure-thuram-zielinski-dortmund",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Marcus Thuram",
+      "Piotr Zielinski"
+     ],
+     "resume": "L'Inter est en urgence avec les blessures de Zielinski et Thuram.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-zielinski-thuram-torino",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Marcus Thuram",
+      "Piotr Zielinski"
+     ],
+     "resume": "Problème au pied pour Zielinski qui va rater le Torino, et Thuram est à évaluer avec une crainte d'élongation.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-dortmund-inter-2-1",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 12,
+     "personnes": [
+      "Cristian Chivu",
+      "Federico Dimarco",
+      "Lautaro",
+      "Spence"
+     ],
+     "resume": "En Ligue des champions, le Borussia Dortmund bat l'Inter 2-1 avec un nouveau effondrement des Nerazzurri.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "problemes-defense-chivu",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 12,
+     "personnes": [
+      "Akanji",
+      "Capello",
+      "Carlos Augusto",
+      "Cristian Chivu",
+      "Pio Esposito",
+      "Spence"
+     ],
+     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-chivu-apres-dortmund-inter",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Cristian Chivu"
+     ],
+     "resume": "Chivu déclare après le match que l'Inter méritait plus et doit sortir d'un moment défavorable.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-dimarco-apres-dortmund-inter",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Federico Dimarco"
+     ],
+     "resume": "Federico Dimarco déclare que l'équipe est forte mais doit le prouver sur le terrain et non en paroles.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-zielinski-thuram-dortmund",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Piotr Zielinski"
+     ],
+     "resume": "Piotr Zielinski subit une nouvelle blessure lors du match de Ligue des champions de l'Inter.",
+     "ton": "negatif"
+    },
     {
      "categorie": "contrat_transfert",
      "cle": "interet-mercato-defenseur-janvier",
@@ -1001,25 +1174,6 @@
      ],
      "resume": "Marotta adopre la prudence sur le mercato hivernal pour le leader de Serie A.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "problemes-defense-chivu",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 11,
-     "personnes": [
-      "Akanji",
-      "Capello",
-      "Carlos Augusto",
-      "Cristian Chivu",
-      "Pio Esposito",
-      "Spence"
-     ],
-     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
-     "ton": "negatif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1506,8 +1660,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "15 déclaration(s) : 5 positive(s), 1 négative(s)",
-       "value": 63,
+       "raw": "22 déclaration(s) : 5 positive(s), 5 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1538,7 +1692,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 48
+     "value": 45
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1788,7 +1942,7 @@
     "goals_against": 21,
     "goals_for": 40,
     "lost": 1,
-    "matchday": 14,
+    "matchday": 15,
     "played": 14,
     "points": 33,
     "points_gap": {
@@ -1835,5 +1989,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T06:33:18Z"
+ "updated_at": "2026-12-10T13:11:36Z"
 }
