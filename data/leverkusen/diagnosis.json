@@ -1117,15 +1117,6 @@
    "detail": [
     {
      "competition": "BL1",
-     "date": "2026-10-18T13:30:00Z",
-     "goals_against": 1,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "SC Freiburg",
-     "result": "V"
-    },
-    {
-     "competition": "BL1",
      "date": "2026-10-31T14:30:00Z",
      "goals_against": 4,
      "goals_for": 2,
@@ -1159,25 +1150,25 @@
      "home": true,
      "opponent": "Borussia Mönchengladbach",
      "result": "V"
+    },
+    {
+     "competition": "EL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 0,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "Beşiktaş",
+     "result": "V"
     }
    ],
-   "goals_against": 7,
-   "goals_for": 11,
+   "goals_against": 6,
+   "goals_for": 13,
    "matches": 5,
    "points": 9,
-   "sequence": "VDDVV"
+   "sequence": "DDVVV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "BL1",
-     "date": "2026-11-08T14:30:00Z",
-     "goals_against": 1,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "1. FC Köln",
-     "result": "V"
-    },
     {
      "competition": "BL1",
      "date": "2026-11-21T14:30:00Z",
@@ -1213,67 +1204,76 @@
      "home": true,
      "opponent": "Borussia Mönchengladbach",
      "result": "V"
+    },
+    {
+     "competition": "EL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 0,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "Beşiktaş",
+     "result": "V"
     }
    ],
-   "goals_against": 3,
-   "goals_for": 13,
+   "goals_against": 2,
+   "goals_for": 15,
    "matches": 5,
    "points": 15,
    "sequence": "VVVVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-05T14:30:00Z",
-    "match": "3-1 contre Borussia Mönchengladbach",
-    "value": 78
+    "date": "2026-12-10T20:00:00Z",
+    "match": "4-0 contre Beşiktaş",
+    "value": 75
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "9 pts sur 9 ; adversaires : Dinamo Zagreb (faible), Borussia Dortmund (fort), Borussia Mönchengladbach (faible)",
-     "value": 95,
+     "raw": "9 pts sur 9 ; adversaires : Borussia Dortmund (fort), Borussia Mönchengladbach (faible), Beşiktaş (moyen)",
+     "value": 98,
      "weight": 14
     },
     {
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-0 contre Dinamo Zagreb, buts attendus inconnus ; 2-1 contre Borussia Dortmund, buts attendus 2.89 à 1.02 ; 3-1 contre Borussia Mönchengladbach, buts attendus 4.58 à 1.09",
-     "value": 93,
+     "raw": "2-1 contre Borussia Dortmund, buts attendus 2.89 à 1.02 ; 3-1 contre Borussia Mönchengladbach, buts attendus 4.58 à 1.09 ; 4-0 contre Beşiktaş, buts attendus inconnus",
+     "value": 100,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.18 pt par match sur 17 matchs",
-     "value": 73,
+     "raw": "2.22 pt par match sur 18 matchs",
+     "value": 74,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 94/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
-     "value": 74,
+     "raw": "performance 99/100 sur les 3 derniers matchs, 88/100 sur les 3 d'avant",
+     "value": 70,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.74 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.29 but par match sur la saison",
-     "value": 82,
+     "raw": "3.41 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.39 but par match sur la saison",
+     "value": 98,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.68 but de performance encaissé par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.18 encaissé par match sur la saison",
-     "value": 85,
+     "raw": "0.68 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+     "value": 89,
      "weight": 7
     },
     {
@@ -1336,15 +1336,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 76
+   "value": 78
   },
   "internal_issues": [
    {
@@ -1378,8 +1378,8 @@
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Beşiktaş (Ligue Europa)",
-     "value": 83,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -1394,7 +1394,7 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "5 victoire(s) de suite",
+     "raw": "6 victoire(s) de suite",
      "value": 100,
      "weight": 12
     },
@@ -1421,7 +1421,7 @@
    "kickoff": "2026-12-13T18:30:00Z",
    "kind": "estimation",
    "opponent": "SV Werder Bremen",
-   "value": 59
+   "value": 61
   },
   "players_in_form": [
    {
@@ -1596,7 +1596,7 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 92.1
+      "probability": 99.9
      },
      {
       "key": "top24",
@@ -1608,9 +1608,9 @@
   },
   "season_record": {
    "goals_against": 20,
-   "goals_for": 39,
-   "played": 17,
-   "sequence": "DVNVVVVVVDDDVVVVV"
+   "goals_for": 43,
+   "played": 18,
+   "sequence": "DVNVVVVVVDDDVVVVVV"
   },
   "staff": {
    "coach": "Carles Martínez",
@@ -1648,26 +1648,26 @@
    "EL": {
     "competition": "Ligue Europa",
     "draw": 0,
-    "goal_difference": 9,
+    "goal_difference": 13,
     "goals_against": 1,
-    "goals_for": 10,
+    "goals_for": 14,
     "lost": 1,
     "matchday": null,
-    "played": 5,
-    "points": 12,
+    "played": 6,
+    "points": 15,
     "points_gap": {
-     "24e (dernier barragiste)": 6,
-     "25e (premier éliminé)": 6,
-     "8e (qualification directe)": 1
+     "24e (dernier barragiste)": 8,
+     "25e (premier éliminé)": 9,
+     "8e (qualification directe)": 3
     },
-    "position": 5,
+    "position": 2,
     "teams": 36,
-    "won": 4
+    "won": 5
    }
   },
   "style": {
-   "close_pct": 42,
-   "goals_per_match": 3.5,
+   "close_pct": 33,
+   "goals_per_match": 3.25,
    "label": "Spectacle",
    "matches": 12,
    "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -1704,40 +1704,40 @@
      "won": 8
     },
     "EL": {
-     "clean_sheet_pct": 80.0,
+     "clean_sheet_pct": 83.3,
      "draw": 0,
-     "failed_to_score_pct": 20.0,
-     "goals_against_per_game": 0.2,
-     "goals_for_per_game": 2.0,
+     "failed_to_score_pct": 16.7,
+     "goals_against_per_game": 0.17,
+     "goals_for_per_game": 2.33,
      "lost": 1,
-     "played": 5,
-     "points_per_game": 2.4,
-     "scored_2_plus_pct": 80.0,
-     "unbeaten_pct": 80.0,
-     "win_pct": 80.0,
-     "won": 4
+     "played": 6,
+     "points_per_game": 2.5,
+     "scored_2_plus_pct": 83.3,
+     "unbeaten_pct": 83.3,
+     "win_pct": 83.3,
+     "won": 5
     }
    },
    "home": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 55.6,
     "draw": 0,
-    "failed_to_score_pct": 12.5,
-    "goals_against_per_game": 0.88,
-    "goals_for_per_game": 2.38,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 0.78,
+    "goals_for_per_game": 2.56,
     "lost": 2,
-    "played": 8,
-    "points_per_game": 2.25,
-    "scored_2_plus_pct": 87.5,
-    "unbeaten_pct": 75.0,
-    "win_pct": 75.0,
-    "won": 6
+    "played": 9,
+    "points_per_game": 2.33,
+    "scored_2_plus_pct": 88.9,
+    "unbeaten_pct": 77.8,
+    "win_pct": 77.8,
+    "won": 7
    },
    "last10": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 40.0,
     "draw": 0,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 1.9,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.1,
     "lost": 3,
     "played": 10,
     "points_per_game": 2.1,
@@ -1747,11 +1747,11 @@
     "won": 7
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 60.0,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.6,
-    "goals_for_per_game": 2.6,
+    "goals_against_per_game": 0.4,
+    "goals_for_per_game": 3.0,
     "lost": 0,
     "played": 5,
     "points_per_game": 3.0,
@@ -1761,24 +1761,24 @@
     "won": 5
    },
    "overall": {
-    "clean_sheet_pct": 41.2,
+    "clean_sheet_pct": 44.4,
     "draw": 1,
-    "failed_to_score_pct": 11.8,
-    "goals_against_per_game": 1.18,
-    "goals_for_per_game": 2.29,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 1.11,
+    "goals_for_per_game": 2.39,
     "lost": 4,
-    "played": 17,
-    "points_per_game": 2.18,
-    "scored_2_plus_pct": 88.2,
-    "unbeaten_pct": 76.5,
-    "win_pct": 70.6,
-    "won": 12
+    "played": 18,
+    "points_per_game": 2.22,
+    "scored_2_plus_pct": 88.9,
+    "unbeaten_pct": 77.8,
+    "win_pct": 72.2,
+    "won": 13
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 5,
+    "current_unbeaten": 6,
     "current_winless": 0,
-    "current_wins": 5,
+    "current_wins": 6,
     "longest_unbeaten": 8,
     "longest_wins": 6
    },
@@ -1827,5 +1827,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Bayer 04 Leverkusen",
- "updated_at": "2026-12-10T22:20:25Z"
+ "updated_at": "2026-12-10T22:34:04Z"
 }

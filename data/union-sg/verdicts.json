@@ -1,12 +1,51 @@
 {
- "matches": [],
+ "matches": [
+  {
+   "actual": "draw",
+   "base_brier": 0.857,
+   "base_favorite_correct": false,
+   "base_predicted": {
+    "away_win": 47.3,
+    "draw": 25.3,
+    "home_win": 27.4
+   },
+   "brier": 0.882,
+   "competition": "Ligue Europa",
+   "favorite": "away_win",
+   "favorite_correct": false,
+   "frozen_at": "2026-12-10T19:30:00Z",
+   "had_analysis": true,
+   "home": false,
+   "key": "fd-7551611",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "market_brier": 0.8,
+   "market_favorite_correct": false,
+   "market_predicted": {
+    "away_win": 32.5,
+    "draw": 27.1,
+    "home_win": 40.4
+   },
+   "opponent": "Lyon",
+   "opponent_fd_id": 523,
+   "predicted": {
+    "away_win": 51.7,
+    "draw": 25.1,
+    "home_win": 23.2
+   },
+   "score": {
+    "away": 2,
+    "home": 2
+   },
+   "score_in_top5": false
+  }
+ ],
  "note": "Comparaison des pronostics figés avec les résultats à 90 minutes. Brier : 0 = parfait, 0,667 = pronostic au hasard, 2 = pire possible.",
  "summary": {
   "favorite_correct": 0,
-  "judged": 0,
-  "mean_base_brier": null,
-  "mean_brier": null,
-  "mean_brier_same_matches": null,
-  "with_base": 0
+  "judged": 1,
+  "mean_base_brier": 0.857,
+  "mean_brier": 0.882,
+  "mean_brier_same_matches": 0.882,
+  "with_base": 1
  }
 }

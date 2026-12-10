@@ -669,15 +669,6 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "EL",
-     "date": "2026-10-15T16:45:00Z",
-     "goals_against": 2,
-     "goals_for": 3,
-     "home": true,
-     "opponent": "Crystal Palace",
-     "result": "V"
-    },
-    {
      "competition": "FL1",
      "date": "2026-10-18T18:45:00Z",
      "goals_against": 1,
@@ -712,25 +703,25 @@
      "home": true,
      "opponent": "AS Monaco FC",
      "result": "D"
+    },
+    {
+     "competition": "EL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Union Saint-Gilloise",
+     "result": "N"
     }
    ],
    "goals_against": 6,
-   "goals_for": 8,
+   "goals_for": 7,
    "matches": 5,
-   "points": 10,
-   "sequence": "VVVND"
+   "points": 8,
+   "sequence": "VVNDN"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "FL1",
-     "date": "2026-11-08T16:15:00Z",
-     "goals_against": 2,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Stade Brestois 29",
-     "result": "D"
-    },
     {
      "competition": "FL1",
      "date": "2026-11-21T19:45:00Z",
@@ -766,50 +757,59 @@
      "home": false,
      "opponent": "ES Troyes AC",
      "result": "V"
+    },
+    {
+     "competition": "EL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Union Saint-Gilloise",
+     "result": "N"
     }
    ],
    "goals_against": 6,
-   "goals_for": 4,
+   "goals_for": 6,
    "matches": 5,
-   "points": 7,
-   "sequence": "DVNDV"
+   "points": 8,
+   "sequence": "VNDVN"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-06T14:00:00Z",
-    "match": "2-1 contre ES Troyes AC",
-    "value": 53
+    "date": "2026-12-10T20:00:00Z",
+    "match": "2-2 contre Union Saint-Gilloise",
+    "value": 50
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "4 pts sur 9 ; adversaires : Lillestrøm (faible), AS Monaco FC (moyen), ES Troyes AC (faible)",
-     "value": 41,
+     "raw": "4 pts sur 9 ; adversaires : AS Monaco FC (moyen), ES Troyes AC (faible), Union Saint-Gilloise (fort)",
+     "value": 45,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "0-0 contre Lillestrøm, buts attendus 2.38 à 0.76 (estimés d’après les tirs) ; 1-3 contre AS Monaco FC, buts attendus 1.15 à 2.07 ; 2-1 contre ES Troyes AC, buts attendus 1.55 à 1.57",
-     "value": 44,
+     "raw": "1-3 contre AS Monaco FC, buts attendus 1.15 à 2.07 ; 2-1 contre ES Troyes AC, buts attendus 1.55 à 1.57 ; 2-2 contre Union Saint-Gilloise, buts attendus inconnus",
+     "value": 43,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.72 pt par match sur 18 matchs",
-     "value": 57,
+     "raw": "1.68 pt par match sur 19 matchs",
+     "value": 56,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 43/100 sur les 3 derniers matchs, 46/100 sur les 3 d'avant",
+     "raw": "performance 44/100 sur les 3 derniers matchs, 48/100 sur les 3 d'avant",
      "value": 46,
      "weight": 6
     },
@@ -817,16 +817,16 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.35 but de performance par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.39 but par match sur la saison",
-     "value": 43,
+     "raw": "1.62 but de performance par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.42 but par match sur la saison",
+     "value": 55,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.4 but de performance encaissé par match sur les 3 derniers, 1.22 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
-     "value": 51,
+     "raw": "1.94 but de performance encaissé par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.16 encaissé par match sur la saison",
+     "value": 44,
      "weight": 7
     },
     {
@@ -889,8 +889,8 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
@@ -943,8 +943,8 @@
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Union Saint-Gilloise (Ligue Europa)",
-     "value": 73,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -959,8 +959,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 victoire(s) de suite",
-     "value": 62,
+     "raw": "dernier match nul",
+     "value": 50,
      "weight": 12
     },
     {
@@ -986,7 +986,7 @@
    "kickoff": "2026-12-13T19:45:00Z",
    "kind": "estimation",
    "opponent": "Olympique de Marseille",
-   "value": 69
+   "value": 70
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1070,12 +1070,12 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 2.2
+      "probability": 1.2
      },
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 75.5
+      "probability": 81.3
      }
     ]
    },
@@ -1106,10 +1106,10 @@
    }
   },
   "season_record": {
-   "goals_against": 20,
-   "goals_for": 25,
-   "played": 18,
-   "sequence": "VNVNVVDVVDDVNDVNDV"
+   "goals_against": 22,
+   "goals_for": 27,
+   "played": 19,
+   "sequence": "VNVNVVDVVDDVNDVNDVN"
   },
   "staff": {
    "coach": "Paulo Fonseca",
@@ -1126,20 +1126,20 @@
   "standings": {
    "EL": {
     "competition": "Ligue Europa",
-    "draw": 2,
+    "draw": 3,
     "goal_difference": -1,
-    "goals_against": 7,
-    "goals_for": 6,
+    "goals_against": 9,
+    "goals_for": 8,
     "lost": 1,
     "matchday": null,
-    "played": 5,
-    "points": 8,
+    "played": 6,
+    "points": 9,
     "points_gap": {
      "24e (dernier barragiste)": 2,
-     "25e (premier éliminé)": 2,
+     "25e (premier éliminé)": 3,
      "8e (qualification directe)": -3
     },
-    "position": 17,
+    "position": 18,
     "teams": 36,
     "won": 2
    },
@@ -1166,7 +1166,7 @@
   },
   "style": {
    "close_pct": 58,
-   "goals_per_match": 2.5,
+   "goals_per_match": 2.58,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1189,17 +1189,17 @@
    },
    "by_competition": {
     "EL": {
-     "clean_sheet_pct": 20.0,
-     "draw": 2,
-     "failed_to_score_pct": 40.0,
-     "goals_against_per_game": 1.4,
-     "goals_for_per_game": 1.2,
+     "clean_sheet_pct": 16.7,
+     "draw": 3,
+     "failed_to_score_pct": 33.3,
+     "goals_against_per_game": 1.5,
+     "goals_for_per_game": 1.33,
      "lost": 1,
-     "played": 5,
-     "points_per_game": 1.6,
-     "scored_2_plus_pct": 40.0,
-     "unbeaten_pct": 80.0,
-     "win_pct": 40.0,
+     "played": 6,
+     "points_per_game": 1.5,
+     "scored_2_plus_pct": 50.0,
+     "unbeaten_pct": 83.3,
+     "win_pct": 33.3,
      "won": 2
     },
     "FL1": {
@@ -1218,66 +1218,66 @@
     }
    },
    "home": {
-    "clean_sheet_pct": 37.5,
-    "draw": 2,
-    "failed_to_score_pct": 12.5,
-    "goals_against_per_game": 1.0,
+    "clean_sheet_pct": 33.3,
+    "draw": 3,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 1.11,
     "goals_for_per_game": 2.0,
     "lost": 1,
-    "played": 8,
-    "points_per_game": 2.12,
-    "scored_2_plus_pct": 62.5,
-    "unbeaten_pct": 87.5,
-    "win_pct": 62.5,
+    "played": 9,
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 88.9,
+    "win_pct": 55.6,
     "won": 5
    },
    "last10": {
     "clean_sheet_pct": 30.0,
-    "draw": 2,
+    "draw": 3,
     "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 1.3,
+    "goals_against_per_game": 1.4,
     "goals_for_per_game": 0.9,
     "lost": 4,
     "played": 10,
-    "points_per_game": 1.4,
+    "points_per_game": 1.2,
     "scored_2_plus_pct": 30.0,
     "unbeaten_pct": 60.0,
-    "win_pct": 40.0,
-    "won": 4
+    "win_pct": 30.0,
+    "won": 3
    },
    "last5": {
     "clean_sheet_pct": 40.0,
-    "draw": 1,
-    "failed_to_score_pct": 40.0,
+    "draw": 2,
+    "failed_to_score_pct": 20.0,
     "goals_against_per_game": 1.2,
-    "goals_for_per_game": 0.8,
-    "lost": 2,
+    "goals_for_per_game": 1.2,
+    "lost": 1,
     "played": 5,
-    "points_per_game": 1.4,
-    "scored_2_plus_pct": 20.0,
-    "unbeaten_pct": 60.0,
+    "points_per_game": 1.6,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 80.0,
     "win_pct": 40.0,
     "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 33.3,
-    "draw": 4,
-    "failed_to_score_pct": 27.8,
-    "goals_against_per_game": 1.11,
-    "goals_for_per_game": 1.39,
+    "clean_sheet_pct": 31.6,
+    "draw": 5,
+    "failed_to_score_pct": 26.3,
+    "goals_against_per_game": 1.16,
+    "goals_for_per_game": 1.42,
     "lost": 5,
-    "played": 18,
-    "points_per_game": 1.72,
-    "scored_2_plus_pct": 44.4,
-    "unbeaten_pct": 72.2,
-    "win_pct": 50.0,
+    "played": 19,
+    "points_per_game": 1.68,
+    "scored_2_plus_pct": 47.4,
+    "unbeaten_pct": 73.7,
+    "win_pct": 47.4,
     "won": 9
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 1,
-    "current_winless": 0,
-    "current_wins": 1,
+    "current_unbeaten": 2,
+    "current_winless": 1,
+    "current_wins": 0,
     "longest_unbeaten": 6,
     "longest_wins": 2
    },
@@ -1317,5 +1317,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Olympique Lyonnais",
- "updated_at": "2026-12-10T21:50:03Z"
+ "updated_at": "2026-12-10T22:34:04Z"
 }
