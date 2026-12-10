@@ -1194,11 +1194,11 @@
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-0 contre Sporting Clube de Portugal, buts attendus 1.86 à 0.59 ; 2-2 contre CD Santa Clara, buts attendus 1.01 à 0.68 ; 2-1 contre Liverpool FC, buts attendus inconnus",
-     "value": 92,
+     "raw": "2-0 contre Sporting Clube de Portugal, buts attendus 1.86 à 0.59 ; 2-2 contre CD Santa Clara, buts attendus 1.01 à 0.68 ; 2-1 contre Liverpool FC, buts attendus 1.44 à 2.49 (estimés d’après les tirs)",
+     "value": 81,
      "weight": 10
     },
     {
@@ -1213,24 +1213,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 86/100 sur les 3 derniers matchs, 88/100 sur les 3 d'avant",
-     "value": 60,
+     "raw": "performance 80/100 sur les 3 derniers matchs, 88/100 sur les 3 d'avant",
+     "value": 55,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.81 but de performance par match sur les 3 derniers, 1.13 attendu contre ces adversaires ; 2.11 but par match sur la saison",
-     "value": 83,
+     "raw": "1.72 but de performance par match sur les 3 derniers, 1.13 attendu contre ces adversaires ; 2.11 but par match sur la saison",
+     "value": 79,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.88 but de performance encaissé par match sur les 3 derniers, 2.19 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
-     "value": 97,
+     "raw": "1.13 but de performance encaissé par match sur les 3 derniers, 2.19 attendu contre ces adversaires ; 0.79 encaissé par match sur la saison",
+     "value": 91,
      "weight": 7
     },
     {
@@ -1301,7 +1301,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 82
+   "value": 79
   },
   "internal_issues": [
    {
@@ -1797,5 +1797,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Porto",
- "updated_at": "2026-12-09T22:23:13Z"
+ "updated_at": "2026-12-10T06:33:18Z"
 }

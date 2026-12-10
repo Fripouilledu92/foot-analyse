@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 42,
-    "team": 63
+    "team": 64
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.7,
-    "draw": -2.3,
-    "home": 0.6
+    "away": 1.9,
+    "draw": -2.4,
+    "home": 0.5
    },
    "implied": {
     "away": 68.6,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 70.3,
-    "draw": 14.8,
-    "home": 14.9
+    "away": 70.5,
+    "draw": 14.7,
+    "home": 14.8
    },
    "odds": {
     "away": 1.25,
@@ -232,8 +232,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.7,
-   "away_win": 70.3,
+   "away_clean_sheet": 28.8,
+   "away_win": 70.5,
    "base": {
     "away_win": 69.7,
     "draw": 15.0,
@@ -243,18 +243,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 21,
-    "goal_shift_pct": 0.9,
+    "form_gap": 22,
+    "goal_shift_pct": 1.1,
     "level_note": null,
     "motivation_gap": -22
    },
-   "draw": 14.8,
+   "draw": 14.7,
    "expected_goals": {
-    "away": 2.6,
+    "away": 2.61,
     "home": 1.25
    },
    "home_clean_sheet": 7.4,
-   "home_win": 14.9,
+   "home_win": 14.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -299,14 +299,14 @@
      4.1
     ],
     [
-     2.7,
+     2.6,
      6.9,
      9.0,
      7.8,
      5.1
     ],
     [
-     1.7,
+     1.6,
      4.3,
      5.6,
      4.9,
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 66.4,
-     "detail": "forme : avantage FC Internazionale Milano (21 pts) ; motivation et enjeu : avantage US Lecce (22 pts)",
-     "draw": 17.2,
-     "home_win": 16.4,
+     "away_win": 66.6,
+     "detail": "forme : avantage FC Internazionale Milano (22 pts) ; motivation et enjeu : avantage US Lecce (22 pts)",
+     "draw": 17.1,
+     "home_win": 16.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 70.3,
+     "away_win": 70.5,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 14.8,
-     "home_win": 14.9,
+     "draw": 14.7,
+     "home_win": 14.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 66.4,
-     "draw": 17.2,
-     "home_win": 16.4
+     "away_win": 66.6,
+     "draw": 17.1,
+     "home_win": 16.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -1368,11 +1368,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "4-0 contre Genoa CFC, buts attendus 2.35 à 0.90 ; 4-4 contre Frosinone Calcio, buts attendus 2.51 à 2.41 ; 1-2 contre Borussia Dortmund, buts attendus inconnus",
-       "value": 61,
+       "raw": "4-0 contre Genoa CFC, buts attendus 2.35 à 0.90 ; 4-4 contre Frosinone Calcio, buts attendus 2.51 à 2.41 ; 1-2 contre Borussia Dortmund, buts attendus 1.25 à 1.28 (estimés d’après les tirs)",
+       "value": 69,
        "weight": 10
       },
       {
@@ -1387,24 +1387,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 54/100 sur les 3 derniers matchs, 76/100 sur les 3 d'avant",
-       "value": 40,
+       "raw": "performance 58/100 sur les 3 derniers matchs, 76/100 sur les 3 d'avant",
+       "value": 43,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.48 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.55 but par match sur la saison",
-       "value": 90,
+       "raw": "2.52 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.55 but par match sur la saison",
+       "value": 91,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.89 but de performance encaissé par match sur les 3 derniers, 1.76 attendu contre ces adversaires ; 1.45 encaissé par match sur la saison",
-       "value": 51,
+       "raw": "1.76 but de performance encaissé par match sur les 3 derniers, 1.76 attendu contre ces adversaires ; 1.45 encaissé par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
@@ -1475,7 +1475,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 61
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -1824,5 +1824,5 @@
  "opponent": "US Lecce",
  "opponent_fd_id": 5890,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-09T22:23:13Z"
+ "updated_at": "2026-12-10T06:33:18Z"
 }
