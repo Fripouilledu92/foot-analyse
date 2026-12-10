@@ -178,6 +178,24 @@
     "team": "Paris FC",
     "time": "2026-12-10T19:39:56Z",
     "title": "Samir Chergui forfait"
+   },
+   {
+    "confirmed": false,
+    "detail": "Blessé, le défenseur du Paris FC Samir Chergui est forfait pour le derby face au PSG.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-samir-chergui",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3VKX1J3aWtlMnlyUUlWc0F6NUE5UDhhd2UwbHp1QlBOUU1wRmptc2hzbTRsRjFsOEdsVmNDS3UwTkxWaGp4YzdQWW9LZ3dEVEx5MFhNYm5rcVJhakhBMjIxbXNYV1pQdWNLSEFWWVBlOVIydllDc2s3Q2h6WDJHZ1ZMOEJaZXZIdUdOZ25aV2JkRlV5bUkyWXV0R2Jrc2h1TkxtN2pmZGVWcGhwUG1fdExCR0pxdXZMYUR5M3NhY0hRd1U?oc=5",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Paris FC",
+    "time": "2026-12-10T09:39:34Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -1205,6 +1223,46 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "derby-paris-psg-paris-fc",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Le Paris FC affronte le PSG au Parc des Princes pour un match à guichets fermés.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-samir-chergui",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Samir Chergui"
+     ],
+     "resume": "Blessé, le défenseur du Paris FC Samir Chergui est forfait pour le derby face au PSG.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-ilan-kebbal-derby",
+     "confirme": false,
+     "date": "2026-12-09",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Ilan Kebbal"
+     ],
+     "resume": "Ilan Kebbal lance un défi au PSG en affirmant que le Paris FC n'est pas le petit frère et veut le démontrer dans le derby.",
+     "ton": "positif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "interet-napoli-talent-paris-fc",
      "confirme": false,
@@ -1232,20 +1290,6 @@
       "Pierre Lees-Melou"
      ],
      "resume": "En fin de contrat en juin 2027, Pierre Lees-Melou devrait rapidement se voir proposer une prolongation par le Paris FC.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "projet-paris-fc-arnault-psg",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 7,
-     "personnes": [
-      "Bernard Arnault"
-     ],
-     "resume": "Comment le projet Paris FC de Bernard Arnault menace déjà la domination nationale du PSG.",
      "ton": "positif"
     },
     {
@@ -1665,9 +1709,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "3 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 83,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1695,9 +1739,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 85,
+     "coverage_pct": 88,
      "kind": "estimation",
-     "value": 69
+     "value": 70
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1953,5 +1997,5 @@
  "opponent": "Paris Saint-Germain FC",
  "opponent_fd_id": 524,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T19:40:11Z"
+ "updated_at": "2026-12-10T20:35:22Z"
 }
