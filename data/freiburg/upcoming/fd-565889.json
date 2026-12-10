@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 60,
-    "team": 61
+    "team": 59
    },
    "motivation": {
     "confidence": "faible",
@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 47,
-    "team": 52
+    "team": 55
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 5.7,
-    "draw": -2.1,
-    "home": -3.6
+    "away": 5.3,
+    "draw": -1.5,
+    "home": -3.8
    },
    "implied": {
     "away": 34.1,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 10.8,
    "model": {
-    "away": 39.8,
-    "draw": 23.7,
-    "home": 36.5
+    "away": 39.4,
+    "draw": 24.3,
+    "home": 36.3
    },
    "odds": {
     "away": 2.65,
@@ -233,28 +233,28 @@
   "model": {
    "available": true,
    "away_clean_sheet": 21.5,
-   "away_win": 39.8,
+   "away_win": 39.4,
    "base": {
-    "away_win": 39.1,
-    "draw": 23.8,
-    "home_win": 37.1
+    "away_win": 38.8,
+    "draw": 24.3,
+    "home_win": 36.9
    },
    "both_score": 62.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 1,
+    "form_gap": -1,
     "goal_shift_pct": 1.0,
     "level_note": null,
-    "motivation_gap": 5
+    "motivation_gap": 8
    },
-   "draw": 23.7,
+   "draw": 24.3,
    "expected_goals": {
-    "away": 1.61,
+    "away": 1.62,
     "home": 1.54
    },
    "home_clean_sheet": 19.9,
-   "home_win": 36.5,
+   "home_win": 36.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -306,7 +306,7 @@
      1.9
     ],
     [
-     5.1,
+     5.0,
      8.2,
      6.6,
      3.5,
@@ -337,23 +337,23 @@
     },
     {
      "away_win": 39.9,
-     "detail": "forme : avantage SC Freiburg (1 pts) ; motivation et enjeu : avantage SC Freiburg (5 pts)",
+     "detail": "forme : avantage 1. FSV Mainz 05 (1 pts) ; motivation et enjeu : avantage SC Freiburg (8 pts)",
      "draw": 23.6,
      "home_win": 36.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 39.8,
-     "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 23.7,
-     "home_win": 36.5,
+     "away_win": 39.4,
+     "detail": "Équilibré contre Équilibré : résultat plus incertain",
+     "draw": 24.3,
+     "home_win": 36.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
    "style": {
     "away": {
-     "close_pct": 67,
-     "goals_per_match": 3.08,
+     "close_pct": 75,
+     "goals_per_match": 2.92,
      "label": "Équilibré",
      "matches": 12,
      "text": "ni fermé ni débridé"
@@ -363,7 +363,7 @@
      "draw": 23.6,
      "home_win": 36.5
     },
-    "effect": "presque neutre",
+    "effect": "résultat plus incertain",
     "home": {
      "close_pct": 58,
      "goals_per_match": 4.0,
@@ -898,12 +898,36 @@
    "events": [
     {
      "categorie": "avant_match",
+     "cle": "mainz-freiburg-13-journee",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 10,
+     "personnes": [],
+     "resume": "Mainz 05 contre Freiburg.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "freiburg-hoffenheim-12-journee",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 25,
+     "personnes": [],
+     "resume": "Fribourg et Hoffenheim se quittent sur un score de un partout en Bundesliga.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
      "cle": "fribourg-panathinaikos-avant-match",
      "confirme": true,
      "date": "2026-12-10",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 31,
+     "nb_sources": 32,
      "personnes": [
       "Schuster"
      ],
@@ -922,18 +946,6 @@
       "Igor Matanović"
      ],
      "resume": "Le SC Freiburg fixe le prix pour Igor Matanović.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "mainz-freiburg-13-journee",
-     "confirme": false,
-     "date": "2026-12-10",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 9,
-     "personnes": [],
-     "resume": "Mainz 05 contre Freiburg.",
      "ton": "neutre"
     },
     {
@@ -989,18 +1001,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "resultat_match",
-     "cle": "freiburg-hoffenheim-12-journee",
-     "confirme": true,
-     "date": "2026-12-09",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 24,
-     "personnes": [],
-     "resume": "Fribourg et Hoffenheim se quittent sur un score de un partout en Bundesliga.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "hamburg-sv-sc-freiburg",
      "confirme": false,
@@ -1019,7 +1019,7 @@
      "date": "2026-12-09",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 41,
+     "nb_sources": 42,
      "personnes": [
       "Baumgartner",
       "Martín Demichelis",
@@ -1111,15 +1111,6 @@
     "detail": [
      {
       "competition": "BL1",
-      "date": "2026-11-08T16:30:00Z",
-      "goals_against": 0,
-      "goals_for": 2,
-      "home": true,
-      "opponent": "1. FC Union Berlin",
-      "result": "V"
-     },
-     {
-      "competition": "BL1",
       "date": "2026-11-21T14:30:00Z",
       "goals_against": 0,
       "goals_for": 1,
@@ -1153,13 +1144,22 @@
       "home": true,
       "opponent": "TSG 1899 Hoffenheim",
       "result": "N"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-12-10T17:45:00Z",
+      "goals_against": 1,
+      "goals_for": 2,
+      "home": true,
+      "opponent": "Panathinaikos",
+      "result": "V"
      }
     ],
-    "goals_against": 4,
+    "goals_against": 5,
     "goals_for": 8,
     "matches": 5,
     "points": 11,
-    "sequence": "VVVNN"
+    "sequence": "VVNNV"
    },
    "form_venue_last5": {
     "detail": [
@@ -1220,57 +1220,57 @@
     "european_trip": false,
     "form_score": {
      "before_last": {
-      "date": "2026-12-05T14:30:00Z",
-      "match": "1-1 contre TSG 1899 Hoffenheim",
-      "value": 64
+      "date": "2026-12-10T17:45:00Z",
+      "match": "2-1 contre Panathinaikos",
+      "value": 59
      },
      "components": [
       {
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "5 pts sur 9 ; adversaires : Twente (moyen), RB Leipzig (fort), TSG 1899 Hoffenheim (moyen)",
-       "value": 57,
+       "raw": "5 pts sur 9 ; adversaires : RB Leipzig (fort), TSG 1899 Hoffenheim (moyen), Panathinaikos (faible)",
+       "value": 54,
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-1 contre Twente, buts attendus 1.89 à 1.17 (estimés d’après les tirs) ; 2-2 contre RB Leipzig, buts attendus 1.99 à 1.77 ; 1-1 contre TSG 1899 Hoffenheim, buts attendus 1.98 à 1.49",
-       "value": 63,
+       "raw": "2-2 contre RB Leipzig, buts attendus 1.99 à 1.77 ; 1-1 contre TSG 1899 Hoffenheim, buts attendus 1.98 à 1.49 ; 2-1 contre Panathinaikos, buts attendus inconnus",
+       "value": 55,
        "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "1.93 pt par match sur 14 matchs",
-       "value": 64,
+       "raw": "2.0 pt par match sur 15 matchs",
+       "value": 67,
        "weight": 8
       },
       {
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 60/100 sur les 3 derniers matchs, 79/100 sur les 3 d'avant",
-       "value": 43,
+       "raw": "performance 55/100 sur les 3 derniers matchs, 79/100 sur les 3 d'avant",
+       "value": 39,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.81 but de performance par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 1.86 but par match sur la saison",
-       "value": 57,
+       "raw": "1.83 but de performance par match sur les 3 derniers, 1.93 attendu contre ces adversaires ; 1.87 but par match sur la saison",
+       "value": 52,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.41 but de performance encaissé par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 1.21 encaissé par match sur la saison",
-       "value": 67,
+       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.2 encaissé par match sur la saison",
+       "value": 65,
        "weight": 7
       },
       {
@@ -1333,15 +1333,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+       "value": 60,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 59
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -1357,8 +1357,8 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Panathinaikos (Ligue Conférence)",
-       "value": 59,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -1373,8 +1373,8 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "dernier match nul",
-       "value": 50,
+       "raw": "1 victoire(s) de suite",
+       "value": 62,
        "weight": 12
       },
       {
@@ -1397,7 +1397,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 53
+     "value": 58
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1433,31 +1433,31 @@
       "ECL": {
        "clean_sheet_pct": 0.0,
        "draw": 0,
-       "failed_to_score_pct": 50.0,
-       "goals_against_per_game": 2.0,
-       "goals_for_per_game": 1.0,
+       "failed_to_score_pct": 33.3,
+       "goals_against_per_game": 1.67,
+       "goals_for_per_game": 1.33,
        "lost": 1,
-       "played": 2,
-       "points_per_game": 1.5,
-       "scored_2_plus_pct": 50.0,
-       "unbeaten_pct": 50.0,
-       "win_pct": 50.0,
-       "won": 1
+       "played": 3,
+       "points_per_game": 2.0,
+       "scored_2_plus_pct": 66.7,
+       "unbeaten_pct": 66.7,
+       "win_pct": 66.7,
+       "won": 2
       }
      },
      "home": {
-      "clean_sheet_pct": 25.0,
+      "clean_sheet_pct": 22.2,
       "draw": 2,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.12,
-      "goals_for_per_game": 2.38,
+      "goals_against_per_game": 1.11,
+      "goals_for_per_game": 2.33,
       "lost": 1,
-      "played": 8,
-      "points_per_game": 2.12,
-      "scored_2_plus_pct": 75.0,
-      "unbeaten_pct": 87.5,
-      "win_pct": 62.5,
-      "won": 5
+      "played": 9,
+      "points_per_game": 2.22,
+      "scored_2_plus_pct": 77.8,
+      "unbeaten_pct": 88.9,
+      "win_pct": 66.7,
+      "won": 6
      },
      "last10": {
       "clean_sheet_pct": 20.0,
@@ -1474,10 +1474,10 @@
       "won": 5
      },
      "last5": {
-      "clean_sheet_pct": 40.0,
+      "clean_sheet_pct": 20.0,
       "draw": 2,
       "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 0.8,
+      "goals_against_per_game": 1.0,
       "goals_for_per_game": 1.6,
       "lost": 0,
       "played": 5,
@@ -1488,25 +1488,25 @@
       "won": 3
      },
      "overall": {
-      "clean_sheet_pct": 28.6,
+      "clean_sheet_pct": 26.7,
       "draw": 3,
-      "failed_to_score_pct": 7.1,
-      "goals_against_per_game": 1.21,
-      "goals_for_per_game": 1.86,
+      "failed_to_score_pct": 6.7,
+      "goals_against_per_game": 1.2,
+      "goals_for_per_game": 1.87,
       "lost": 3,
-      "played": 14,
-      "points_per_game": 1.93,
-      "scored_2_plus_pct": 57.1,
-      "unbeaten_pct": 78.6,
-      "win_pct": 57.1,
-      "won": 8
+      "played": 15,
+      "points_per_game": 2.0,
+      "scored_2_plus_pct": 60.0,
+      "unbeaten_pct": 80.0,
+      "win_pct": 60.0,
+      "won": 9
      },
      "streaks": {
       "current_losses": 0,
-      "current_unbeaten": 6,
-      "current_winless": 2,
-      "current_wins": 0,
-      "longest_unbeaten": 6,
+      "current_unbeaten": 7,
+      "current_winless": 0,
+      "current_wins": 1,
+      "longest_unbeaten": 7,
       "longest_wins": 4
      },
      "vs_bottom_half": {
@@ -1656,5 +1656,5 @@
  "opponent": "1. FSV Mainz 05",
  "opponent_fd_id": 15,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T19:40:11Z"
+ "updated_at": "2026-12-10T19:50:58Z"
 }
