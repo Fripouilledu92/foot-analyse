@@ -3,12 +3,26 @@
   "absences": [
    {
     "categorie": "blessure",
+    "cle": "blessure-belghali-spalla",
+    "confirme": false,
+    "date": "2026-12-10",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "faible",
+    "nb_sources": 1,
+    "personnes": [
+     "Belghali"
+    ],
+    "resume": "Torino confirme l'arrêt de Belghali : luxation de l'épaule pour le défenseur qui manquera le match contre l'Inter.",
+    "ton": "negatif"
+   },
+   {
+    "categorie": "blessure",
     "cle": "blessure-thuram-zielinski-dortmund",
     "confirme": true,
     "date": "2026-12-10",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 3,
+    "nb_sources": 5,
     "personnes": [
      "Marcus Thuram",
      "Piotr Zielinski"
@@ -34,15 +48,16 @@
    {
     "categorie": "blessure",
     "cle": "blessure-zielinski-thuram-dortmund",
-    "confirme": false,
+    "confirme": true,
     "date": "2026-12-09",
-    "fiabilite": "moyenne (un seul média reconnu)",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 1,
+    "nb_sources": 3,
     "personnes": [
-     "Piotr Zielinski"
+     "Piotr Zielinski",
+     "Stankovic"
     ],
-    "resume": "Piotr Zielinski subit une nouvelle blessure lors du match de Ligue des champions de l'Inter.",
+    "resume": "Pendant le match Borussia Dortmund-Inter, Zielinski se blesse et est remplacé par Stankovic.",
     "ton": "negatif"
    },
    {
@@ -94,6 +109,145 @@
   ],
   "announcements": [
    {
+    "categorie": "declaration",
+    "cle": "declaration-chivu-apres-dortmund-inter",
+    "confirme": true,
+    "date": "2026-12-10",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "moyen",
+    "nb_sources": 6,
+    "personnes": [
+     "Cristian Chivu",
+     "Pio Esposito"
+    ],
+    "pourquoi": "La critique sur la gestion et le besoin d'ajustements sur le marché ou de la part du technicien pèse sur le climat du club.",
+    "resume": "Pour l'Inter, c'est un désastre et l'entraîneur Chivu doit démontrer qu'il est un top entraîneur.",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153183931/chivu_mastica_amaro_meritavamo_di_pi_gli_episodi_ci_girano_contro/",
+      "media": "Corriere dello Sport",
+      "published_at": "2026-12-09T22:48:19Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://football-italia.net/chivu-inter-deserved-more-dortmund-injustice/",
+      "media": "Football Italia",
+      "published_at": "2026-12-09T22:55:04Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-meritavamo-piu-partita-seria-possiamo-prendere-gol-cosi-2302229",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-09T23:50:00Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-meritavamo-piu-dobbiamo-uscire-favorevole-2302139",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-10T00:21:23Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "negatif"
+   },
+   {
+    "categorie": "contrat_transfert",
+    "cle": "interet-mercato-defenseur-janvier",
+    "confirme": true,
+    "date": "2026-12-10",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "moyen",
+    "nb_sources": 11,
+    "personnes": [
+     "Caprile",
+     "Chevalier",
+     "Chivu",
+     "Giuseppe Marotta",
+     "Kostov",
+     "Maghlout"
+    ],
+    "pourquoi": "Le recrutement d'un defenseur en janvier vise a ameliorer la solidite de l'equipe et reduire le nombre de buts encaisses.",
+    "resume": "L'Inter cherchera un defenseur au mercato de janvier pour corriger ses problemes defensifs.",
+    "sources": [
+     {
+      "link": "https://football-italia.net/inter-shift-january-transfer-defence-10-low/",
+      "media": "Football Italia",
+      "published_at": "2026-12-06T11:04:11Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/2009-inter-piace-big-bundesliga-dortmund-leverkusen-maghlout-2301045",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-06T18:26:34Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-porta-strada-nomi-caprile-chevalier-2301135",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-06T21:52:14Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2026/inter-presi-troppi-gol-in-difesa-serve-un-rinforzo-il-club-si-muove.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-07T07:10:34Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "vie_du_groupe",
+    "cle": "problemes-defense-chivu",
+    "confirme": true,
+    "date": "2026-12-10",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "fort",
+    "nb_sources": 14,
+    "personnes": [
+     "Akanji",
+     "Capello",
+     "Carlos Augusto",
+     "Cristian Chivu",
+     "Martinez",
+     "Pio Esposito",
+     "Provedel",
+     "Spence"
+    ],
+    "pourquoi": "Les difficultés défensives récurrentes mettent en lumière des failles que l'entraîneur doit corriger pour les prochains matchs.",
+    "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/troppi-errori-regali-anticipo-difesa-inter-va-2300856",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-05T22:15:00Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/06-12-2026/inter-difesa-problemi-chivu-frosinone-analisi.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-06T10:03:18Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/storie/06-12-2026/inter-cosa-non-va-chivu-difesa-mercato/tutti-i-punti-deboli.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-06T15:30:18Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2026/fabio-capello-intervista-la-rosa-dell-inter-ha-dei-difetti-akanji-che-crollo.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-07T08:37:55Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "negatif"
+   },
+   {
     "categorie": "blessure",
     "cle": "blessure-thuram-zielinski-dortmund",
     "confirme": true,
@@ -101,7 +255,7 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 3,
+    "nb_sources": 5,
     "personnes": [
      "Marcus Thuram",
      "Piotr Zielinski"
@@ -109,6 +263,18 @@
     "pourquoi": "L'absence simultanée de plusieurs joueurs majeurs affaiblit fortement l'effectif pour les prochains matchs.",
     "resume": "L'Inter est en urgence avec les blessures de Zielinski et Thuram.",
     "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-thuram-infortunio-problema-flessore-francese-2302196",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-09T22:40:00Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/09-12-2026/thuram-infortunio-le-condizioni-dell-attaccante-dell-inter.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-09T22:51:35Z",
+      "reliability": "reconnu"
+     },
      {
       "link": "https://football-italia.net/inter-problems-new-zielinski-thuram-injuries/",
       "media": "Football Italia",
@@ -119,12 +285,6 @@
       "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/10-12-2026/inter-infortuni-thuram-e-zielinski-il-punto-e-i-tempi-di-recupero.shtml",
       "media": "La Gazzetta dello Sport",
       "published_at": "2026-12-10T00:05:57Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.tuttomercatoweb.com/serie-a/inter-domani-esami-thuram-teme-stop-fastidio-zielinski-2302352",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-10T13:46:20Z",
       "reliability": "reconnu"
      }
     ],
@@ -163,127 +323,42 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 12,
+    "nb_sources": 20,
     "personnes": [
+     "Beier",
+     "Bisseck",
      "Cristian Chivu",
      "Federico Dimarco",
+     "Kobel",
      "Lautaro",
+     "Martinez",
      "Spence"
     ],
-    "pourquoi": "La défaite dans les derniers instants perturbe la position de l'équipe dans la compétition.",
-    "resume": "En Ligue des champions, le Borussia Dortmund bat l'Inter 2-1 avec un nouveau effondrement des Nerazzurri.",
+    "pourquoi": "Une défaite dans les derniers instants en Coupe d'Europe compromet directement les objectifs de qualification directe.",
+    "resume": "FINALE Borussia Dortmund-Inter 2-1 : Chivu surpris par Beier à la 94e minute, le Top 8 s'éloigne.",
     "sources": [
      {
-      "link": "https://football-italia.net/ucl-borussia-dortmund-2-1-inter-new-collapse/",
-      "media": "Football Italia",
-      "published_at": "2026-12-09T22:01:01Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153177758/inter_la_situazione_si_complica_como_sogno_ancora_possibile/",
+      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153176556/borussia_dortmund-inter_diretta_champions_league_segui_la_sfida_tra_kovac_e_chivu_live/",
       "media": "Corriere dello Sport",
-      "published_at": "2026-12-09T22:29:12Z",
+      "published_at": "2026-12-09T18:45:13Z",
       "reliability": "reconnu"
      },
      {
-      "link": "https://www.tuttomercatoweb.com/serie-a/beier-95-beffa-inter-vittoria-dortmund-2-1-germania-tanti-dubbi-rigore-tedesci-2302206",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-09T23:00:45Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.theguardian.com/football/2026/dec/09/champions-league-roundup-dortmund-come-from-goal-down-to-beat-inter-at-the-death",
-      "media": "The Guardian",
-      "published_at": "2026-12-09T23:06:36Z",
-      "reliability": "reconnu"
-     }
-    ],
-    "ton": "negatif"
-   },
-   {
-    "categorie": "vie_du_groupe",
-    "cle": "problemes-defense-chivu",
-    "confirme": true,
-    "date": "2026-12-10",
-    "decision": "prise en compte dans l'analyse",
-    "fiabilite": "bonne (plusieurs médias reconnus)",
-    "impact": "fort",
-    "nb_sources": 12,
-    "personnes": [
-     "Akanji",
-     "Capello",
-     "Carlos Augusto",
-     "Cristian Chivu",
-     "Pio Esposito",
-     "Spence"
-    ],
-    "pourquoi": "Les difficultés défensives récurrentes mettent en lumière des failles que l'entraîneur doit corriger pour les prochains matchs.",
-    "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
-    "sources": [
-     {
-      "link": "https://www.tuttomercatoweb.com/serie-a/troppi-errori-regali-anticipo-difesa-inter-va-2300856",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-05T22:15:00Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/06-12-2026/inter-difesa-problemi-chivu-frosinone-analisi.shtml",
-      "media": "La Gazzetta dello Sport",
-      "published_at": "2026-12-06T10:03:18Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/storie/06-12-2026/inter-cosa-non-va-chivu-difesa-mercato/tutti-i-punti-deboli.shtml",
-      "media": "La Gazzetta dello Sport",
-      "published_at": "2026-12-06T15:30:18Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2026/fabio-capello-intervista-la-rosa-dell-inter-ha-dei-difetti-akanji-che-crollo.shtml",
-      "media": "La Gazzetta dello Sport",
-      "published_at": "2026-12-07T08:37:55Z",
-      "reliability": "reconnu"
-     }
-    ],
-    "ton": "negatif"
-   },
-   {
-    "categorie": "declaration",
-    "cle": "declaration-chivu-apres-dortmund-inter",
-    "confirme": true,
-    "date": "2026-12-10",
-    "decision": "prise en compte dans l'analyse",
-    "fiabilite": "bonne (plusieurs médias reconnus)",
-    "impact": "moyen",
-    "nb_sources": 5,
-    "personnes": [
-     "Cristian Chivu"
-    ],
-    "pourquoi": "La prise de parole de l'entraîneur souligne une période délicate et la nécessité de réagir sur le plan sportif.",
-    "resume": "Chivu déclare après le match que l'Inter méritait plus et doit sortir d'un moment défavorable.",
-    "sources": [
-     {
-      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153183931/chivu_mastica_amaro_meritavamo_di_pi_gli_episodi_ci_girano_contro/",
+      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153176556/borussia_dortmund-inter_diretta_champions_league_segui_la_sfida_tra_kovac_e_chivu_live/",
       "media": "Corriere dello Sport",
-      "published_at": "2026-12-09T22:48:19Z",
+      "published_at": "2026-12-09T18:45:13Z",
       "reliability": "reconnu"
      },
      {
-      "link": "https://football-italia.net/chivu-inter-deserved-more-dortmund-injustice/",
-      "media": "Football Italia",
-      "published_at": "2026-12-09T22:55:04Z",
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/09-12-2026/borussia-dortmund-inter-live-risultato-e-gol-in-diretta-champions-league.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-09T19:59:31Z",
       "reliability": "reconnu"
      },
      {
-      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-meritavamo-piu-partita-seria-possiamo-prendere-gol-cosi-2302229",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-09T23:50:00Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-meritavamo-piu-dobbiamo-uscire-favorevole-2302139",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-10T00:21:23Z",
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/09-12-2026/borussia-dortmund-inter-live-risultato-e-gol-in-diretta-champions-league.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-09T19:59:31Z",
       "reliability": "reconnu"
      }
     ],
@@ -320,75 +395,63 @@
     "ton": "neutre"
    },
    {
-    "categorie": "blessure",
-    "cle": "blessure-zielinski-thuram-dortmund",
+    "categorie": "autre",
+    "cle": "contexte-resultats-genoa-inter",
     "confirme": false,
     "date": "2026-12-09",
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "moyenne (un seul média reconnu)",
-    "impact": "fort",
+    "impact": "moyen",
     "nb_sources": 1,
-    "personnes": [
-     "Piotr Zielinski"
-    ],
-    "pourquoi": "La blessure d'un joueur important réduit les options de l'équipe pour les prochaines rencontres.",
-    "resume": "Piotr Zielinski subit une nouvelle blessure lors du match de Ligue des champions de l'Inter.",
+    "personnes": [],
+    "pourquoi": "La dégradation de la situation sportive globale met de la pression sur le groupe.",
+    "resume": "La situation se complique pour l'Inter tandis que le rêve reste possible pour Como.",
     "sources": [
      {
-      "link": "https://football-italia.net/zielinski-suffers-new-inter-injury/",
-      "media": "Football Italia",
-      "published_at": "2026-12-09T20:48:24Z",
+      "link": "https://www.corrieredellosport.it/news/calcio/champions-league/2026/12/09-153177758/inter_la_situazione_si_complica_como_sogno_ancora_possibile/",
+      "media": "Corriere dello Sport",
+      "published_at": "2026-12-09T22:29:12Z",
       "reliability": "reconnu"
      }
     ],
     "ton": "negatif"
    },
    {
-    "categorie": "contrat_transfert",
-    "cle": "interet-mercato-defenseur-janvier",
+    "categorie": "blessure",
+    "cle": "blessure-zielinski-thuram-dortmund",
     "confirme": true,
     "date": "2026-12-09",
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
-    "impact": "moyen",
-    "nb_sources": 10,
+    "impact": "fort",
+    "nb_sources": 3,
     "personnes": [
-     "Caprile",
-     "Chevalier",
-     "Chivu",
-     "Giuseppe Marotta",
-     "Kostov",
-     "Maghlout"
+     "Piotr Zielinski",
+     "Stankovic"
     ],
-    "pourquoi": "Le recrutement d'un defenseur en janvier vise a ameliorer la solidite de l'equipe et reduire le nombre de buts encaisses.",
-    "resume": "L'Inter cherchera un defenseur au mercato de janvier pour corriger ses problemes defensifs.",
+    "pourquoi": "La blessure d'un joueur en cours de match force un changement tactique et prive l'équipe d'une option importante.",
+    "resume": "Pendant le match Borussia Dortmund-Inter, Zielinski se blesse et est remplacé par Stankovic.",
     "sources": [
      {
-      "link": "https://football-italia.net/inter-shift-january-transfer-defence-10-low/",
-      "media": "Football Italia",
-      "published_at": "2026-12-06T11:04:11Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.tuttomercatoweb.com/serie-a/2009-inter-piace-big-bundesliga-dortmund-leverkusen-maghlout-2301045",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-06T18:26:34Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.tuttomercatoweb.com/serie-a/inter-porta-strada-nomi-caprile-chevalier-2301135",
-      "media": "TuttoMercatoWeb",
-      "published_at": "2026-12-06T21:52:14Z",
-      "reliability": "reconnu"
-     },
-     {
-      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/07-12-2026/inter-presi-troppi-gol-in-difesa-serve-un-rinforzo-il-club-si-muove.shtml",
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/09-12-2026/borussia-dortmund-inter-live-risultato-e-gol-in-diretta-champions-league.shtml",
       "media": "La Gazzetta dello Sport",
-      "published_at": "2026-12-07T07:10:34Z",
+      "published_at": "2026-12-09T19:59:31Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://football-italia.net/zielinski-suffers-new-inter-injury/",
+      "media": "Football Italia",
+      "published_at": "2026-12-09T20:48:24Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/09-12-2026/zielinski-infortunio-le-condizioni-del-centrocampista-dell-inter.shtml",
+      "media": "La Gazzetta dello Sport",
+      "published_at": "2026-12-09T21:38:02Z",
       "reliability": "reconnu"
      }
     ],
-    "ton": "neutre"
+    "ton": "negatif"
    },
    {
     "categorie": "vie_du_groupe",
@@ -1131,6 +1194,34 @@
   "breaking": [
    {
     "confirmed": true,
+    "detail": "Pendant le match Borussia Dortmund-Inter, Zielinski se blesse et est remplacé par Stankovic.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-zielinski-thuram-dortmund",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/09-12-2026/borussia-dortmund-inter-live-risultato-e-gol-in-diretta-champions-league.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://football-italia.net/zielinski-suffers-new-inter-injury/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/09-12-2026/zielinski-infortunio-le-condizioni-del-centrocampista-dell-inter.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-09T19:59:31Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": true,
     "detail": "L'Inter est en urgence avec les blessures de Zielinski et Thuram.",
     "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-thuram-zielinski-dortmund",
@@ -1138,41 +1229,23 @@
     "level": "fort",
     "sources": [
      {
-      "link": "https://football-italia.net/inter-problems-new-zielinski-thuram-injuries/",
-      "media": "Football Italia",
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-thuram-infortunio-problema-flessore-francese-2302196",
+      "media": "TuttoMercatoWeb",
       "reliability": "reconnu"
      },
      {
-      "link": "https://www.gazzetta.it/Calcio/Serie-A/Inter/10-12-2026/inter-infortuni-thuram-e-zielinski-il-punto-e-i-tempi-di-recupero.shtml",
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/09-12-2026/thuram-infortunio-le-condizioni-dell-attaccante-dell-inter.shtml",
       "media": "La Gazzetta dello Sport",
       "reliability": "reconnu"
      },
      {
-      "link": "https://www.tuttomercatoweb.com/serie-a/inter-domani-esami-thuram-teme-stop-fastidio-zielinski-2302352",
-      "media": "TuttoMercatoWeb",
-      "reliability": "reconnu"
-     }
-    ],
-    "team": "FC Internazionale Milano",
-    "time": "2026-12-09T23:04:09Z",
-    "title": "Blessure, forfait ou retour"
-   },
-   {
-    "confirmed": false,
-    "detail": "Piotr Zielinski subit une nouvelle blessure lors du match de Ligue des champions de l'Inter.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "blessure-zielinski-thuram-dortmund",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://football-italia.net/zielinski-suffers-new-inter-injury/",
+      "link": "https://football-italia.net/inter-problems-new-zielinski-thuram-injuries/",
       "media": "Football Italia",
       "reliability": "reconnu"
      }
     ],
     "team": "FC Internazionale Milano",
-    "time": "2026-12-09T20:48:24Z",
+    "time": "2026-12-09T22:40:00Z",
     "title": "Blessure, forfait ou retour"
    },
    {
@@ -1199,10 +1272,10 @@
     "categorie": "contrat_transfert",
     "cle": "interet-mercato-defenseur-janvier",
     "confirme": true,
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 10,
+    "nb_sources": 11,
     "personnes": [
      "Caprile",
      "Chevalier",
@@ -1597,13 +1670,15 @@
     "date": "2026-12-10",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 12,
+    "nb_sources": 14,
     "personnes": [
      "Akanji",
      "Capello",
      "Carlos Augusto",
      "Cristian Chivu",
+     "Martinez",
      "Pio Esposito",
+     "Provedel",
      "Spence"
     ],
     "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
@@ -1627,7 +1702,7 @@
     "ton": "neutre"
    }
   ],
-  "minor_announcements": 22,
+  "minor_announcements": 23,
   "motivation_next": {
    "competition": "Serie A",
    "components": [
@@ -2132,5 +2207,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Internazionale Milano",
- "updated_at": "2026-12-10T13:11:36Z"
+ "updated_at": "2026-12-10T17:07:45Z"
 }
