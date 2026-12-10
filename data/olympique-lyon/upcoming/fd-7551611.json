@@ -457,6 +457,23 @@
     "team": "Olympique Lyonnais",
     "time": "2026-12-10T18:20:41Z",
     "title": "Lois Openda forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Lyon : pas titulaires : Ernest Nuamah (4 buts, 1 passes, remplaçant), Loïs Openda (1 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Lyon",
+    "time": "2026-12-10T19:06:33Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -523,13 +540,96 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-10T19:06:33Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [],
+    "level": null,
+    "missing_key": [],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Hervé Koffi",
+     "Adem Zorgane",
+     "Kamiel Van de Perre",
+     "Besfort Zeneli",
+     "Louis Patris",
+     "Guilherme Smith",
+     "Kevin Rodriguez",
+     "Ondrej Kricfalusi",
+     "Nohim Chibani",
+     "Relebohile Mofokeng",
+     "Massire Sylla"
+    ],
+    "summary_fr": "Royale Union SG : tous les joueurs décisifs sont titulaires",
+    "team": "Royale Union SG",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-10T19:06:33Z",
+    "coach": null,
+    "factor": 0.9,
+    "formation": null,
+    "goal_share_missing_pct": 20.0,
+    "key_players": [
+     {
+      "assists": 4,
+      "goals": 2,
+      "name": "Corentin Tolisso",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 4,
+      "name": "Ernest Nuamah",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Zachary Athekame",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 1,
+      "name": "Loïs Openda",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Ernest Nuamah",
+     "Loïs Openda"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Nicolás Tagliafico",
+     "Corentin Tolisso",
+     "Rémy Descamps",
+     "Moussa Niakhaté",
+     "Tanner Tessmann",
+     "Ruben Kluivert",
+     "Abner Vinícius",
+     "Noah Nartey",
+     "Zachary Athekame",
+     "Kaïl Boudache",
+     "Rémi Himbert"
+    ],
+    "summary_fr": "Lyon : pas titulaires : Ernest Nuamah (4 buts, 1 passes, remplaçant), Loïs Openda (1 buts, 1 passes, absent du groupe)",
+    "team": "Lyon",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 19.9,
-    "draw": -2.1,
-    "home": -17.8
+    "away": 19.2,
+    "draw": -2.0,
+    "home": -17.2
    },
    "implied": {
     "away": 32.5,
@@ -538,9 +638,9 @@
    },
    "margin_pct": 10.0,
    "model": {
-    "away": 52.4,
-    "draw": 25.0,
-    "home": 22.6
+    "away": 51.7,
+    "draw": 25.1,
+    "home": 23.2
    },
    "odds": {
     "away": 2.8,
@@ -581,19 +681,19 @@
      "draw": 25.3,
      "home_win": 27.4
     },
-    "factor_away": 1.101,
-    "factor_home": 1.023,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 1.0,
+    "factor_home": 0.9,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 39.0,
-   "away_win": 52.4,
+   "away_clean_sheet": 38.2,
+   "away_win": 51.7,
    "base": {
     "away_win": 47.3,
     "draw": 25.3,
     "home_win": 27.4
    },
-   "both_score": 48.1,
+   "both_score": 48.6,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -602,13 +702,13 @@
     "level_note": "championnats de niveaux différents (coefficients 0.86 et 0.66) : l'écart de forme brut de -33 devient -12 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": 0
    },
-   "draw": 25.0,
+   "draw": 25.1,
    "expected_goals": {
     "away": 1.55,
-    "home": 0.94
+    "home": 0.96
    },
-   "home_clean_sheet": 21.2,
-   "home_win": 22.6,
+   "home_clean_sheet": 21.3,
+   "home_win": 23.2,
    "kind": "estimation",
    "levels": {
     "away": {
@@ -628,7 +728,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 12.8
+     "probability": 12.6
     },
     {
      "away": 1,
@@ -638,7 +738,7 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 10.0
+     "probability": 9.7
     },
     {
      "away": 2,
@@ -648,7 +748,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 8.3
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -656,39 +756,39 @@
     "home": 5
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.5,
+   "over_2_5": 45.8,
    "score_grid": [
     [
-     8.3,
-     12.8,
-     10.0,
-     5.2,
-     2.0
+     8.1,
+     12.6,
+     9.7,
+     5.0,
+     1.9
     ],
     [
      7.8,
      12.1,
      9.4,
-     4.9,
+     4.8,
      1.9
     ],
     [
-     3.7,
-     5.7,
-     4.4,
+     3.8,
+     5.8,
+     4.5,
      2.3,
      0.9
     ],
     [
-     1.1,
-     1.8,
+     1.2,
+     1.9,
      1.4,
      0.7,
      0.3
     ],
     [
      0.3,
-     0.4,
+     0.5,
      0.3,
      0.2,
      0.1
@@ -703,24 +803,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 50.0,
-     "detail": "11 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 24.3,
-     "home_win": 25.7,
+     "away_win": 49.4,
+     "detail": "composition officielle",
+     "draw": 25.9,
+     "home_win": 24.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 51.6,
+     "away_win": 50.9,
      "detail": "forme : avantage Union Saint-Gilloise (12 pts) ; motivation et enjeu : égalité",
-     "draw": 25.5,
-     "home_win": 22.9,
+     "draw": 25.6,
+     "home_win": 23.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 52.4,
+     "away_win": 51.7,
      "detail": "Équilibré contre Équilibré : favori renforcé",
-     "draw": 25.0,
-     "home_win": 22.6,
+     "draw": 25.1,
+     "home_win": 23.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -733,9 +833,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 51.6,
-     "draw": 25.5,
-     "home_win": 22.9
+     "away_win": 50.9,
+     "draw": 25.6,
+     "home_win": 23.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -1221,114 +1321,41 @@
     "won": 3
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-10T18:20:41Z",
-   "link": "https://www.sportsmole.co.uk/football/lyon/europa-league/preview/lyon-vs-union-sg-prediction-team-news-lineups_610807.html",
-   "opponent": {
-    "lines": [
-     1,
-     3,
-     5,
-     2
-    ],
-    "name": "Union SG",
-    "xi": [
-     "Koffi",
-     "Smith",
-     "Sylla",
-     "Sykes",
-     "Patris",
-     "Van de Perre",
-     "Zorgane",
-     "Zeneli",
-     "Guilherme",
-     "Mofokeng",
-     "Florucz"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     3,
-     3
-    ],
-    "name": "Lyon",
-    "xi": [
-     "Greif",
-     "Athekame",
-     "Niakhate",
-     "Bacher",
-     "Abner",
-     "Merah",
-     "Tessmann",
-     "Tolisso",
-     "Nuamah",
-     "Himbert",
-     "Nakamura"
-    ]
-   },
-   "updated": "08 Dec 2026 23:58"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
-     "categorie": "discipline",
-     "cle": "suspension-matthieu-louis-jean",
+     "categorie": "avant_match",
+     "cle": "avant-match-ol-union-saint-gilloise",
      "confirme": true,
      "date": "2026-12-10",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 2,
      "personnes": [
-      "Matthieu Louis-Jean"
+      "Abner Vinicius",
+      "Corentin Tolisso",
+      "Kaïl Boudache",
+      "Moussa Niakhaté",
+      "Nicolas Tagliafico",
+      "Noah Nartey",
+      "Ruben Kluivert",
+      "Rémi Himbert",
+      "Rémy Descamps",
+      "Tanner Tessmann",
+      "Zachary Athekame"
      ],
-     "resume": "La LFP modifie à nouveau sa décision concernant la sanction de Matthieu Louis-Jean.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "autre",
-     "cle": "decision-justice-aulas-eagle-football",
-     "confirme": false,
-     "date": "2026-12-10",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Jean-Michel Aulas"
-     ],
-     "resume": "Jean-Michel Aulas obtient une victoire judiciaire obligeant Eagle Football à lui verser 12,7 millions d'euros.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "infirmerie-sept-joueurs-absents",
-     "confirme": false,
-     "date": "2026-12-09",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 8,
-     "personnes": [
-      "Clinton Mata",
-      "Julien Duranville",
-      "Loïs Openda",
-      "Mads Bidstrup",
-      "Mohamed Ouédraogo",
-      "Pavel Sulc",
-      "Tyler Morton"
-     ],
-     "resume": "L'infirmerie de l'OL ne désemplit pas : Lyon toujours privé de sept joueurs pour le déplacement à Troyes en Ligue 1.",
-     "ton": "negatif"
+     "resume": "OL - Union Saint-Gilloise : les compositions officielles",
+     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
      "cle": "recherche-renfort-offensif-hiver",
      "confirme": false,
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 3,
      "personnes": [
       "Alejandro Gomes Rodriguez",
       "Carlos Vicens",
@@ -1340,6 +1367,41 @@
      ],
      "resume": "Carlos Vicens confirme que l'OL veut des recrues hivernales.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "autre",
+     "cle": "decision-justice-aulas-eagle-football",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Jean-Michel Aulas"
+     ],
+     "resume": "Jean-Michel Aulas obtient une victoire judiciaire obligeant Eagle Football à lui verser 12,7 millions d'euros.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "infirmerie-sept-joueurs-absents",
+     "confirme": true,
+     "date": "2026-12-09",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 9,
+     "personnes": [
+      "Carlos Vicens",
+      "Clinton Mata",
+      "Julien Duranville",
+      "Loïs Openda",
+      "Mads Bidstrup",
+      "Mohamed Ouédraogo",
+      "Pavel Sulc",
+      "Tyler Morton"
+     ],
+     "resume": "L'infirmerie de l'OL ne désemplit pas : Lyon toujours privé de sept joueurs pour le déplacement à Troyes en Ligue 1.",
+     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1370,20 +1432,6 @@
       "Rémi Himbert"
      ],
      "resume": "Rémi Himbert exprime sa joie d'avoir marqué de nouveau contre Troyes.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-carlos-vicens-mentalite-crises",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 8,
-     "personnes": [
-      "Carlos Vicens"
-     ],
-     "resume": "Carlos Vicens déclare que les difficultés doivent forger le mental de l'OL.",
      "ton": "positif"
     },
     {
@@ -1775,8 +1823,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "5 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 60,
+       "raw": "7 déclaration(s) : 3 positive(s), 0 négative(s)",
+       "value": 71,
        "weight": 25
       },
       {
@@ -1807,7 +1855,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 80
+     "value": 83
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -2055,5 +2103,5 @@
  "opponent": "Union Saint-Gilloise",
  "opponent_fd_id": 866773,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-10T18:35:18Z"
+ "updated_at": "2026-12-10T19:07:00Z"
 }
