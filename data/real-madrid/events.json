@@ -1,21 +1,792 @@
 {
  "events": [
   {
+   "category": "discipline",
+   "confirmed": false,
+   "first_date": "2026-12-10T17:49:23Z",
+   "impact": "faible",
+   "key": "chants-injurieux-san-mames",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T17:49:23Z",
+   "persons": [
+    "Vinicius"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261489/laliga-denuncia-vinicius-malo-san-mames.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T17:49:23Z",
+     "reliability": "reconnu",
+     "title": "LaLiga denuncia \"Vinicius, que malo eres\" en San Mamés"
+    }
+   ],
+   "summary_fr": "La Liga dénonce des cris hostiles contre Vinicius à San Mamés lors du match entre l'Athletic et le Real Madrid.",
+   "tone": "negatif",
+   "why_fr": "Cela concerne l'environnement extrasportif du joueur sans perturber directement sa présence sur le terrain."
+  },
+  {
+   "category": "contrat_transfert",
+   "confirmed": true,
+   "first_date": "2026-11-27T04:00:00Z",
+   "impact": "moyen",
+   "key": "volonte-depart-endrick-milan",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T17:00:37Z",
+   "persons": [
+    "Ancelotti",
+    "Endrick",
+    "Florentino Perez",
+    "Jose Mourinho",
+    "Nico Paz",
+    "Ruben Amorim",
+    "Vinicius"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 23,
+   "sources": [
+    {
+     "domain": "lastampa.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeW1XeDJITHVzLWJ3eGVEeU9HRnFET0hmR3oxQkxRSVc0Ymh5aDNaTnVPWFl5WEVONW82WUZ6WnBJM0lkV2tJYTQ1Z19tNjRidXk4VXAyZ0xkU0F1ZUZuUjY3QW12M2pEWFByZHYwZTE0NWR4X1h4UlFueW5rZmRUTmlEZmJlZXhJcldtaHlTcHN5Xzh2ZDBfUlNjOUhrVm9oSmRHUkRYVjBMdWgzekJXT2VuTTVvdDZqNE4tTlVzT2pkaEMzcFJQcUJqT0FPZFdzVlNGQXp2dkhtQ0hwMk44ZE4yR0NSenBmTjJuZTcyTjlTdHBNc3JFSFE0VDlpTjdOUTMyTjIySDJLMXNp?oc=5",
+     "media": "La Stampa",
+     "published_at": "2026-11-27T04:00:00Z",
+     "reliability": "reconnu",
+     "title": "Sognando Endrick: Roma e Milan allo scoperto, il Real fissa il prezzo e impone la “recompra”"
+    },
+    {
+     "domain": "nytimes.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkRJNktMS2lfMDNGZVNNdi01M3BSU1BvcmVpZHlqVFRtNTZ3bG9JeFUxN3ZDaDRYTVVFVFFFRUpnWDExWUk2aHFNZjlnWDVTS0xWekwybTlWdmU0NXlfZExrbVpDN2picXhneV9pUWRObmJneFVPWGw1VFVJaG9hWXJBM1pxeDFEZ25PWGNjaE5fc042U0E?oc=5",
+     "media": "The New York Times",
+     "published_at": "2026-11-27T07:47:27Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid 2027 Transfer DealSheet – An Endrick exit? Is Nico Paz still an option? - The Athletic"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUmhUcTk3OXJmWTUzakNMYXBmZnV4RjgwNklyV29aVlhZU1ZLOVI0V25JUmxaYXNHMFhzbUJidFpXS0g3bE5DSktNZFVhbWxqb3JrQ0RwNjgzRzllelQ3Vmt0MWktREhnN1NXX3h0bHBFczJ5MXl5QkhiLTNyVHVSZGdXdFdMRzdaUXd5TnJISVN4R3p4VlB6SEtRZmRqU3JOUkRtS21vQmFWMDJ1MUFwbEF4dDI1a0xyN01zNWM1TWk1bWN0MG13UjBGTVpuUkQ4WGhGNllrbEo2b1dodDJGczdlMHZxdENYRFgwQllyUW5tMWJKbU1XWUllVE16dnd1cTZBRi1xVzFWWTFMZUs0SFV6VVRDZjBWNmfSAZwCQVVfeXFMTXRlR243Q0ozVlozSFpCMHlpN2lJTl9JY2lRbVRXZnNYSUprY3VQTEkzX1FZWmY5NWIxSGhfNVdxMXh0OGNPNjJHMVc2UVRrcXJ1SFJmY24zRXRNWF9zUVpGX0Fnc25QU2xxbW80cC1Md2s2SDgxaW1zamFRb2JuQ05DeTJUWVZHVTBYUzBqampleXFvWHlqUjFsT1oxTzZYSEZTNlRYUzktNlFibmlvSC1rMWh1S3JSZUpwYlNmdGFUOGlqMW42cHRXeGxIU01LUVJ5QmFkS3NydUxVM09Db2tpWlg2R2E4NVdld1pjSENUN3pyRDBtSEhKaTNaWjlxb0NDZG5SYmZvbS1qLXo2WVZ0NFVqV0xaSl8yb2g?oc=5",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-11-27T15:00:00Z",
+     "reliability": "reconnu",
+     "title": "Mourinho avvisa tutti per Endrick: \"Mercato aperto? No, chiuso. Per gennaio né arrivi e né partenze\""
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXdzaU51Vk5lYUR3U1JnZ1VDazRfMHNhdXNxS3hsNGhkUDFQRHV2NllkNC16Qk5GanhUR2p6Qkl4TGR4Q1NlcVNoZDdUTjh1WmpZM25vWmU0ZTdUbjMzb2RSVTEyVVFlaEh2VTBYMUZiMkZNdXY0a0F0aEhxdFMzYTVGQTM5MVFfOE5jTHJYUnJWWTFYOVcybjNOemc4R0ZfejdkWjB5eUNwSmplcThVT3V3NW1UbGpK0gG-AUFVX3lxTE1oc1Z2TVRvYXRpOGNsaTBOQnEyNFNKX2tvZW93TzBxRUFBc3RJdXNEWm5SckVOX2U0MktIUEY5SGFtSGd3aF8tVjY2OE5panVGbUt6TVVFS0pwak9YWVRZUHpYTWVYRGZHWFlMaFdTWmdXTWJYaDZPcS0yRGZJZ3FDajlMV0VsSXNnVHJ5b2pUQURGUXJLVmVULTQ3OGZMVmJHMkNVYnpWQUI4dzN6VUdtME5EbHhLNGsyYmhWM0E?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-11-28T06:53:38Z",
+     "reliability": "reconnu",
+     "title": "Endrick al Milan? Assalto a gennaio, dipende da Vinicius... L'intreccio di mercato"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1JpZTRhd3NMWUc5dFQzaFdjUnJFTk1FS1dXRE1YeGgxRXQ0OFlzOTlZRG8yVHNGMnZKRlNHaWFVNDlWLUE2NXFmNTdQaTBPZ1NJYWJ2eE5YY0FKQlVSOFhiVTM4dmNiWUVGV2wzaktwZHRDa0p3RXczeVI3RGhYM0gxNVppdkcxb1ZTVlBLSmwyRnpGOVNHcHlXQXl3VmthamFXRnNFU0MyWWVuMWZF0gG0AUFVX3lxTE92bUlHbDV6TkRzRFM0MjVPRTJnclRXS3MwQUxteldxci1jSEVQTDhDeU4wVzlxMHlPWGFkZmJQX2NHb0s2S194QUpCajZXYkFxVi15bDVPWGk5TE85RGVqN05BY2U0dWhTU0Y2VjM2WDVSQnRwbGJXaVBGWVdjWVExUmFadEJoWmxlT1UzQl9rSnBHM2RvOHlZd2hOazNZRmk0V2JFSEFMSFdZRHpyZTJUa0tRbg?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-03T06:48:47Z",
+     "reliability": "reconnu",
+     "title": "Endrick chiede la cessione al Real: vuole solo il Milan. A gennaio l'assalto, ecco le cifre"
+    },
+    {
+     "domain": "amp.sportmediaset.mediaset.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJaG5fVFJXN2lMREdfQVlZbWlwUnBVaWRsZVRCR1NtYTB5SkJuRU1tbl9iRW5raDVZQVlvNkhvSktWc2tpaDNpQlc4WEVUdFZOOGUxSjJaeXMwWEVwVzVpNHNJVllUSFFRNC1vQzU0RnJadTd6T0d5NdIBeEFVX3lxTFBJaG5fVFJXN2lMREdfQVlZbWlwUnBVaWRsZVRCR1NtYTB5SkJuRU1tbl9iRW5raDVZQVlvNkhvSktWc2tpaDNpQlc4WEVUdFZOOGUxSjJaeXMwWEVwVzVpNHNJVllUSFFRNC1vQzU0RnJadTd6T0d5NQ?oc=5",
+     "media": "Mediaset Infinity",
+     "published_at": "2026-12-03T07:27:00Z",
+     "reliability": "reconnu",
+     "title": "Endrick, chiesta la cessione a Mourinho per andare al Milan: il Real accetta i 60 milioni o va allo scontro?"
+    },
+    {
+     "domain": "sportmediaset.mediaset.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0pKWUFPY1BLVFdoLUduUXRNeVdpczhnWWl4RWdVOUQtZFRYVlRZcFB4d21XWUZ6bUNLa2pnQVNKSWQ0d3A0cTNIMEJUWnNIZlROaHREdHlYSTZyZnkyMkRmbGZKQU5sNHBCMjBOT1FLQU5hdVEwdDctSGRuNnFfRlRLTjdHTWxQTkwwMFo1My1iQ1UyRmlhUEdrdjlBdWZVb1dGbzJYemVtMTJNanhZXzhSWEJWWDlEM2dsTGNDaktGV0JXTU1lRFBzbXjSAXhBVV95cUxQSWhuX1RSVzdpTERHX0FZWW1pcFJwVWlkbGVUQkdTbWEweUpCbkVNbW5fYkVua2g1WUFZbzZIb0pLVnNraWgzaUJXOFhFVHRWTjhlMUoyWnlzMFhFcFc1aTRzSVZZVEhRUTQtb0M1NEZyWnU3ek9HeTU?oc=5",
+     "media": "Sportmediaset",
+     "published_at": "2026-12-03T07:38:04Z",
+     "reliability": "reconnu",
+     "title": "Endrick, chiesta la cessione a Mourinho per andare al Milan: il Real accetta i 60 milioni o va allo scontro?"
+    },
+    {
+     "domain": "eurosport.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWEN3N19BU3ZLdjRianA0N2d2SlFVaUlwNHRsanI4cUNQdnBDQ1pNdlVLWVpGeUlSSXRudlBadTRId19BMEJlSDR4akplREdNMERUUVV2aDZRYkVYa2Q0M3FmR0FrOWNpU2VPNF9GV2g1Zl9vOGwxeGlYWjM1eUNjRDY1eVlaMFpXc01tUWw2NGdwZmxiT0piVGtwdXowdTREWFBTZHNvd1RTMzU4TGJnR19qRC1mV2ZLSlcxdzlKZDZ6Nnk1MUdud2txWE9ubml3bjAtcXBVNkFEeklra2RfVmN4LXRhUmhzNFE0RlZWYi1QeW1YRmgw?oc=5",
+     "media": "Eurosport.it",
+     "published_at": "2026-12-03T08:17:38Z",
+     "reliability": "reconnu",
+     "title": "Endrick avvisa Mourinho e il Real Madrid: vuole andare al Milan. La Roma blinda Soulé"
+    },
+    {
+     "domain": "abola.pt",
+     "lang": "pt",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVpUTFl3d2pwbGhXRm41TTRtTWhFM2E3Vi1TbDdKUDQ3aVQ3S0RfVFFtdTF1c3VmOUxlRFlCWVkzUUJzSS1OSXhkM2R1SFpQUzNVWVVkc3NabkVaZHdoRDl4QmZBLVZrSWVoVzQ4ZVFfRVBQY3hFdjI3Uk5mM09wcGYtZGtFVklrbE96VHIzZVBvYkliaWoxUXg0a0VYVDlpS0J4VzRaQ3BkQk81c05JN2xGMk1udVk?oc=5",
+     "media": "A Bola",
+     "published_at": "2026-12-03T13:44:00Z",
+     "reliability": "reconnu",
+     "title": "Brilhou com Paulo Fonseca, não conta para Mourinho e só quer... Amorim"
+    },
+    {
+     "domain": "nytimes.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2lGOGFHQTFxRnEyVUpBel80TDhLWkNHMzhuTk5GbEloT1RHT21TbWNLWmZISGN6R1Q3ZVVZNnFUWmVXY0gtMHhwTmVhVTI1U1l1eDFRWDhJQzFhTjhJZ01ZNG9CVkZ3YXZuNmVqc3QzbVRId3JoTTVDOWpka0U3RF9fTEJTZjh1R2FUN3RzdGhUZw?oc=5",
+     "media": "The New York Times",
+     "published_at": "2026-12-03T15:02:47Z",
+     "reliability": "reconnu",
+     "title": "Endrick informs Jose Mourinho of desire to leave Real Madrid in January"
+    },
+    {
+     "domain": "record.pt",
+     "lang": "pt",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjNDYkwzbHFCVmpzSWhHbmVGSmxMS0tjQnNjc21wUUtkOVRiNG43MzlXb3ZhcmlNU0JCaUFGR3U5SjJXV0pGNkhsR0tGY1NVUDgzT3NJd2RzNVNudlZWZUJiOUZ6S214X1lvSzYxMTRJVmhnSU9YRFBmSlRSUmtQNFVGYmVKQVYxcVJmbXpGakQwNEVOQ0twQWpCRGQyajJ3cDNxZ0VWaDRYY3YxWXk0enZvOUQ3TmY4RU9wTWRnY3ozcmJpX1VVSDhYX252Qzhib2Q1NkdmVzBDUC10T0dLYWFCeUlkQU0xZzRBctIB5wFBVV95cUxPQ0VLemRodWV6QU13RFYzSUFkZ3l6M3djV3p0Qm81MlhRQUdvdU1jemkxbGJxT1BqbGZhZ3B6dVhDREJhYkRURGFCN2FRV0pkY3ExdVNnLVhBR3puclNHRlBkejZjdjRPdkc4TWE1ZFVyeXYzanVGLVlPQ2hYRWlBV1dpVUltSVFPQXExZmtnckVxZnh1a0dmVGhMeVBLcUxMSnJUSXRBR2lkUkpyeWUzQmFxU0ZMSGN6X0lIcVBmNk1VbjlIMTV3NkdiMWJXb2IxUGVPNloxNlotSlRLbWRCOTFPZWc0OWs?oc=5",
+     "media": "Record",
+     "published_at": "2026-12-03T15:05:57Z",
+     "reliability": "reconnu",
+     "title": "Endrick pede para sair do Real Madrid de Mourinho para se juntar ao Milan de Ruben Amorim"
+    },
+    {
+     "domain": "eurosport.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOejhNWWdfNGNvUjJsQ0Nra0RTVGxuTjlxbVRHaVdjUGFCeUQ4SDcxMG5vbVZLa20tLV9ISlpIRGZodVNlZDZNMk0xV0VCUVVBa080dDVaWG01RGJ2T0ludnlkS0JkQWJBSWFvSFIwVlpYUXZ5UmFvbW5LMUs2YnZNZC1pazZWZG9FUi1zQ2lMSDBCdGRUNnMwOGdWVVR0V2lFanNTdHdET3F3aFFMZ3JqYjI0R0o2QTh2OUxTSmV4bzlGTXE2Y1BPdDQyTDhueGVYYTlKbFhjZFJpMnBWbVhEZWg0NUNsSjJ4UjV0Tm1SMWZkbnlkdWRNQlFLdWFHdVRSSXZkM2JoX0xMd3hUNmxSemxMSWtuNXFrU2RUcl96Mms3NzJySnBTVVplUjRtamNfXzRJR0Q3ZDY4WTI3Z2k3YmEyUGM?oc=5",
+     "media": "Eurosport.it",
+     "published_at": "2026-12-03T15:42:41Z",
+     "reliability": "reconnu",
+     "title": "Endrick ha deciso, vuole il Milan: rossoneri pronti a trattare col Real"
+    }
+   ],
+   "summary_fr": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
+   "tone": "negatif",
+   "why_fr": "La persistance des rumeurs de départ de l'attaquant peut peser sur l'ambiance du club."
+  },
+  {
+   "category": "declaration",
+   "confirmed": true,
+   "first_date": "2026-12-08T10:25:43Z",
+   "impact": "fort",
+   "key": "avant-match-arsenal-real-madrid",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T15:35:36Z",
+   "persons": [
+    "Ibrahima Konaté",
+    "José Mourinho",
+    "Kylian Mbappe",
+    "Mikel Arteta",
+    "Valverde"
+   ],
+   "reliability": "élevée (source officielle)",
+   "source_count": 21,
+   "sources": [
+    {
+     "domain": "uefa.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkp5cDBJTHBZZnEySHZXVmo2MDlOQ2JQckw2VEIzWF9HUFRDT2V3R29CSHdGS19TT1FqZl9HbzlkUVNDQkRmbXV3QlM1a0g4dlZFaUJnNXFya0c2OFliUXpPcjhPUUZFdGg4MXg5NHJ3YXplOEd6cTQzMlhyelFqZE1MY05fSURRZEtFZVJIVk9ObmhFcWx2cjc2ZnNEOFY3cHlZR1FVRkw0dkdHRVV5V3Fla0g2REM3UVJDeTlzYkR1TXhCUGg3UGtkNUh5Zw?oc=5",
+     "media": "UEFA.com",
+     "published_at": "2026-12-08T21:05:57Z",
+     "reliability": "officiel",
+     "title": "José Mourinho on Real Madrid's Arsenal challenge"
+    },
+    {
+     "domain": "fr.uefa.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa2NCRW83cTA2T1hnZzVjbGVVZ2RoaXdVX3hRd053QWZGVkJxbkt4ZTBtMFJ0Qi0yeTRUTFlueUxRODZZczd3ZzQzdHpzTXp5SkkxRnozcDNWLWtTbFlvYWM5cHZ5bGQtREFNOGgtQ0RXT2MyUGcwenJGbnBHRy1hSENaaV81NGFTRFNTdkI5QXBxLWhvSE9FbkdrYzREcEpJeXpMYWtGLUdpaXVvRGhVTEN1LURaYmtLemZEaXpNWFlUTVdYc0ZBY0NxaU9sNXBBdndGbmtn?oc=5",
+     "media": "UEFA.com",
+     "published_at": "2026-12-08T21:44:04Z",
+     "reliability": "officiel",
+     "title": "José Mourinho (Real Madrid, avant Arsenal) : « Ce sera décisif »"
+    },
+    {
+     "domain": "es.uefa.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV0FpYjNIQ3ZvM1MyaDZXaEI5S0RjbGR1OUhOelRuZVRtM3hzZnNmN2c4eGlrTkxtZjA4YnEtakM4a3lqZnRHOTlCeE1uMmNOUTd3TXhFWTBGdzRhZXNualRWUVFyUy1Ha0tJZWJPcnRvOGFmSEU2M0dxQUF2LTRuSWs5c0ZPNkVxdTRqNFF0V3lhX1E2ampmb1B2QVR2Z1NJNHFFQkc0S204MnFiRFFxdHp1Rk1NOTZheDd3SUY4R204aHlIcW51dHFMRnNTUUE1SzhYX0hzcnFIZEE?oc=5",
+     "media": "UEFA.com",
+     "published_at": "2026-12-09T06:29:42Z",
+     "reliability": "officiel",
+     "title": "José Mourinho sobre el partido del Real Madrid contra el Arsenal"
+    },
+    {
+     "domain": "theguardian.com",
+     "lang": "en",
+     "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+     "media": "The Guardian",
+     "published_at": "2026-12-08T10:25:43Z",
+     "reliability": "reconnu",
+     "title": "Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260527/real-madrid-moderna-bestia-negra.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-08T14:00:00Z",
+     "reliability": "reconnu",
+     "title": "El Real Madrid, ante su moderna bestia negra"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a7035321034950332871-real-madrid-le-groupe-contre-arsenal-avec-mbappe-et-konate",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-08T15:22:26Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid : le groupe contre Arsenal avec Mbappé et Konaté"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-09T06:00:00Z",
+     "reliability": "reconnu",
+     "title": "Arsenal - Real Madrid: Prueba de nivel en el Emirates"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260622/once-probable-real-madrid-arsenal.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-09T09:06:01Z",
+     "reliability": "reconnu",
+     "title": "Este es el once probable del Real Madrid ante el Arsenal"
+    },
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/ligue-des-champions/direct-arsenal-real-madrid-suivez-le-match-de-la-6e-journee-de-ligue-des-champions-en-live_LS-202612090446.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-09T11:28:40Z",
+     "reliability": "reconnu",
+     "title": "DIRECT. Arsenal-Real Madrid: suivez le match de la 6e journée de Ligue des champions en live"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a9040191308919208336-le-real-madrid-se-paie-arsenal",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-09T11:30:00Z",
+     "reliability": "reconnu",
+     "title": "Le Real Madrid se paie Arsenal"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261035/2-2-real-madrid-asegura-cuatro-primeros-empatar-arsenal.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-09T15:38:40Z",
+     "reliability": "reconnu",
+     "title": "2-2: El Real Madrid se asegura estar entre los cuatro primeros tras empatar ante el Arsenal"
+    },
+    {
+     "domain": "en.as.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzBCY1pZTFVWYVBpWWZJNHJHakNlLXFncW1ZVWFBQXJMTk41Rng2a0VrRk1wMUNwaXVmczZlaUJEa1g3R0NBbHBVWGtmcVJXWExyR1d0RGZ4N1VlZ2FfYXhpeXd3T3YybWtwRk14aFNFX2VVbWxtREJwRDNVNklSRkhUdFhzTGhaYUVpOTVCbWJuRjh1Y19JVlhGcmZLVDNNeUxDdzM5eTnSAbwBQVVfeXFMTUhRZjBGZENkMFhXTkVwRDBhelB5cGpaV19qTE4xRnRlSy1HOW0yVWNzdUl4Q3c1Q3RiTVZuV3F5VWttM2MyOWlEQlB5TjRxRlFXZmxyZE5DN05JREQ4NTNKQ0w4b2dQMWhobk9idXJCaERZUFZZUW5aZkcyMENzcDNxN0xqMzFGczF4NV90Z3V5R1pjNTB6WGx3b1ZnVFBqQnEyTjhQSkRVdFhQQ2ctOXV3bEZ3TEdWNjZGTEU?oc=5",
+     "media": "Diario AS",
+     "published_at": "2026-12-09T15:53:59Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid starting XI to face Arsenal in the Champions League today"
+    }
+   ],
+   "summary_fr": "José Mourinho s'exprime sur le défi d'Arsenal face au Real Madrid.",
+   "tone": "neutre",
+   "why_fr": "L'analyse de l'entraîneur sur la difficulté du match à venir reflète la concentration et l'enjeu sportif de la confrontation."
+  },
+  {
+   "category": "vie_du_groupe",
+   "confirmed": false,
+   "first_date": "2026-12-10T10:10:34Z",
+   "impact": "moyen",
+   "key": "b96063e1822457ab",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T14:00:00Z",
+   "persons": [
+    "Jose Mourinho",
+    "Valdano",
+    "Vinicius"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 3,
+   "sources": [
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261309/ojo-reaccion-vinicius-aficionado-arsenal.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T10:10:34Z",
+     "reliability": "reconnu",
+     "title": "Ojo a la reacción de Vinicius con un aficionado del Arsenal"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261343/gesta-real-madrid-emirates-no-favorece-vinicius.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T12:00:00Z",
+     "reliability": "reconnu",
+     "title": "La gesta del Real Madrid en el Emirates no favorece a Vinicius"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261369/consejo-valdano-vinicius.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T14:00:00Z",
+     "reliability": "reconnu",
+     "title": "El consejo de Valdano a Vinicius"
+    }
+   ],
+   "summary_fr": "La victoire historique du Real Madrid sur la pelouse d'Arsenal avec Vinícius sur le banc n'arrange pas la situation du Brésilien.",
+   "tone": "neutre",
+   "why_fr": "Le succès de l'équipe sans son ailier titulaire fragilise sa place indiscutable dans le onze."
+  },
+  {
+   "category": "blessure",
+   "confirmed": true,
+   "first_date": "2026-12-10T10:03:24Z",
+   "impact": "faible",
+   "key": "camavinga-milieu-real-madrid",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T12:52:36Z",
+   "persons": [
+    "Aurelien Tchouameni",
+    "Eduardo Camavinga",
+    "Jose Mourinho"
+   ],
+   "reliability": "élevée (source officielle)",
+   "source_count": 3,
+   "sources": [
+    {
+     "domain": "it.uefa.com",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVdJcnk4eDh4YlhiZ3pRcC16VTViUGFzbV9aaW1Pa2VoVG1BbHpZVlpQQ05lMDhrdmhMMl9WUmhRdFhBTnRmdkdWZm5CZG43d2t3SlVvMmp4MVpWNkJlakpxTjNORTNCOGZKWnRYOXMxTUtCdUNVZjZNY0x6TVljdm9POFRPSC1yZE9wLW96dzJzSDFnVGhyb2V2OGEzZEVXTF9PQ2VVaTk0TEhYenRsTnVFWU4zSjZubWVzNmh1bmpma21u?oc=5",
+     "media": "UEFA.com",
+     "published_at": "2026-12-10T12:52:36Z",
+     "reliability": "officiel",
+     "title": "In the Zone: Camavinga scatta in profondità"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a27730065644058536-real-madrid-le-rescape-camavinga-est-en-train-de-choquer-tout-le-monde",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-10T10:03:24Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid : le rescapé Camavinga est en train de choquer tout le monde"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261332/camavinga-sale-tunel.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T12:00:00Z",
+     "reliability": "reconnu",
+     "title": "Camavinga sale del túnel"
+    }
+   ],
+   "summary_fr": "Analyse vidéo montrant les appels en profondeur d'Eduardo Camavinga.",
+   "tone": "positif",
+   "why_fr": "L'analyse individuelle met en lumière la contribution tactique d'un joueur en forme."
+  },
+  {
+   "category": "vie_du_groupe",
+   "confirmed": false,
+   "first_date": "2026-12-10T12:12:48Z",
+   "impact": "faible",
+   "key": "bus-real-madrid-oublie-huijsen-londres",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T12:12:48Z",
+   "persons": [
+    "Dean Huijsen"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/ligue-des-champions/arsenal-real-madrid-huijsen-oublie-par-le-bus-du-club-apres-le-match-la-video-qui-fait-parler_AV-202612100495.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-10T12:12:48Z",
+     "reliability": "reconnu",
+     "title": "Arsenal-Real Madrid: Huijsen oublié par le bus du club après le match? La vidéo qui fait parler"
+    }
+   ],
+   "summary_fr": "Dean Huijsen a été aperçu seul après le départ du bus madrilène à Londres, mais disposait d'une autorisation du club pour y séjourner.",
+   "tone": "neutre",
+   "why_fr": "Il s'agit d'un simple quiproquo logistique sans conséquence sur l'état de forme ou l'effectif."
+  },
+  {
+   "category": "declaration",
+   "confirmed": false,
+   "first_date": "2026-12-10T11:49:36Z",
+   "impact": "faible",
+   "key": "reaction-bellingham-thierry-henry",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T11:49:36Z",
+   "persons": [
+    "Jude Bellingham",
+    "Vinicius"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a1271908836299814802-real-madrid-la-drole-de-reaction-de-jude-bellingham-apres-une-remarque-de-thierry-henry-sur-vinicius-jr",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-10T11:49:36Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid : la drôle de réaction de Jude Bellingham après une remarque de Thierry Henry sur Vinicius Jr"
+    }
+   ],
+   "summary_fr": "Jude Bellingham a eu une réaction surprenante suite à une remarque de Thierry Henry concernant Vinícius Jr après le match contre Arsenal.",
+   "tone": "neutre",
+   "why_fr": "C'est une simple interaction médiatique sans impact direct sur la condition physique ou sportive."
+  },
+  {
+   "category": "declaration",
+   "confirmed": true,
+   "first_date": "2026-12-10T08:43:31Z",
+   "impact": "moyen",
+   "key": "declaration-mbappe-ballon-dor-2026",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T11:19:42Z",
+   "persons": [
+    "Kylian Mbappé"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 3,
+   "sources": [
+    {
+     "domain": "lequipe.fr",
+     "lang": "fr",
+     "link": "https://www.lequipe.fr/Football/Actualites/Kylian-mbappe-repond-aux-critiques-auxquelles-il-fait-face-en-france-ils-veulent-t-atteindre-personnellement-et-te-blesser/1749778",
+     "media": "L'Équipe",
+     "published_at": "2026-12-10T08:43:31Z",
+     "reliability": "reconnu",
+     "title": "Kylian Mbappé répond aux critiques auxquelles il fait face en France : « Ils veulent t'atteindre personnellement et te blesser »"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261294/quieren-ti-personalmente-quieren-hacerte-dano.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T08:45:23Z",
+     "reliability": "reconnu",
+     "title": "\"Quieren ir a por ti personalmente, quieren hacerte daño\""
+    },
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/kylian-mbappe/harry-kane-le-merite-je-l-aurais-merite-aussi-mbappe-revient-sur-le-ballon-d-or-2026-et-annonce-viser-le-prochain_AV-202612100462.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-10T11:19:42Z",
+     "reliability": "reconnu",
+     "title": "\"Harry Kane le mérite, je l'aurais mérité aussi\": Mbappé revient sur le Ballon d’or 2026 et annonce \"viser le prochain\""
+    }
+   ],
+   "summary_fr": "Kylian Mbappé répond aux critiques en France lors d'une interview télévisée après la victoire à Arsenal.",
+   "tone": "neutre",
+   "why_fr": "Cette prise de parole publique maintient le joueur au centre de l'attention médiatique extra-sportive."
+  },
+  {
+   "category": "autre",
+   "confirmed": false,
+   "first_date": "2026-12-10T10:30:00Z",
+   "impact": "faible",
+   "key": "mourinho-200-matchs-real-madrid",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T10:30:00Z",
+   "persons": [
+    "Jose Mourinho"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261328/mourinho-pone-200-real-madrid.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T10:30:00Z",
+     "reliability": "reconnu",
+     "title": "Mourinho se pone a 200 con el Real Madrid"
+    }
+   ],
+   "summary_fr": "José Mourinho a dirigé son 200e match sur le banc du Real Madrid lors de la victoire face à Arsenal en Ligue des champions.",
+   "tone": "positif",
+   "why_fr": "C'est une étape symbolique dans la carrière de l'entraîneur au club, sans influence directe immédiate sur le terrain."
+  },
+  {
+   "category": "declaration",
+   "confirmed": true,
+   "first_date": "2026-12-01T14:55:28Z",
+   "impact": "moyen",
+   "key": "declaration-mourinho-var",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T09:38:54Z",
+   "persons": [
+    "José Mourinho",
+    "Thibaut Courtois"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 8,
+   "sources": [
+    {
+     "domain": "record.pt",
+     "lang": "pt",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1RkcWVXT2UzVDJuWFdrZEdnVTZsUG5fajNEYVliLUx1SUlvZk9fcmZzaU9PR1BGbWxsOGFudm1nLWtEd1M5emwyZFE0RWJ1UzZlQjlDZTZGM2xudk1mTWcxbUJHZFE5VzlpZ0R5RTh6OUJweTM2M2xTMUJCZUhmejVsVmh0aDlNMEViZjk4NkVDOWNyRFFvWDVWOURoQTZCYU9jYkxaQmphbXpvSVlfbFpvbGdYWVk5TjRGcExZX2x4S0FlXzRicFBtempCcVNVOWxBTDFRVG1UaktYTXp3ZFhR0gHiAUFVX3lxTFBTVGRxZVdPZTNUMm5YV2tkR2dVNmxQbl9qM0RhWWItTHVJSW9mT19yZnNpT09HUEZtbGw4YW52bWcta0R3Uzl6bDJkUTRFYnVTNmVCOUNlNkYzbG52TWZNZzFtQkdkUTlXOWlnRHlFOHo5QnB5MzYzbFMxQkJlSGZ6NWxWaHRoOU0wRWJmOTg2RUM5Y3JEUW9YNVY5RGhBNkJhT2NiTFpCamFtem9JWV9sWm9sZ1hZWTlONEZwTFlfbHhLQWVfNGJwUG16akJxU1U5bEFMMVFUbVRqS1hNendkWFE?oc=5",
+     "media": "Record",
+     "published_at": "2026-12-01T14:55:28Z",
+     "reliability": "reconnu",
+     "title": "Mourinho e a 'dica' ao VAR: «Está calado, amigo. Fica aí tranquilo, bebe o teu cafezinho...»"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259942/mourinho-encuentra-gatos-pierde-puntos.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-06T18:18:54Z",
+     "reliability": "reconnu",
+     "title": "Mourinho encuentra los gatos pero pierde los puntos"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261284/iturralde-manda-callar-courtois-recordarselo.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T07:55:44Z",
+     "reliability": "reconnu",
+     "title": "Iturralde manda callar a Courtois: \"Solo por recordárselo\""
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261300/courtois-arbitros-espanoles-champions-cumplen-normas-rajatabla-espana-no-pasa.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T09:38:54Z",
+     "reliability": "reconnu",
+     "title": "Courtois: \"En la Champions se cumplen las normas a rajatabla, en España no pasa eso\""
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1JrY2EzVl9aZldTTGZIZS0zaVZwZ0NzbjhtU1J6WEE5ODF6M1VqSnlnNXpUaUVZSkx4MkZoOUp6NHBYS3FwclFGQ014SDhRcGFSeWlSSG9mNkkzZm53c0ZpaDktUXZkWkRCcF9BMjBFSklIUGJMTXIwbDVhTWt0dnhIdFg0RExKODFNcVlvNXZtTFc4bU1vQ3E0VGxHU3ZXTDc5cm9n?oc=5",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-02T22:54:51Z",
+     "reliability": "non classé",
+     "title": "Real Madrid : José Mourinho a encore clashé les arbitres"
+    },
+    {
+     "domain": "vietnam.vn",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUF94ckFoZzI5YWdtOTBTVkJBMy1QMWlaT05YY19SaHZ4eW1OYmdfOUhsR2YyMDZfckhndGR2SlRqRGJLY0NOdG9DZF94d1hBcHJxdFlJdHBBWWJrYUZ0bWVsTERqMjNXUDRBUXVmSnBWaGlTLXNaSllxNm5WdkJVWnI5YzI3bm05bEVMLWRB?oc=5",
+     "media": "Vietnam.vn",
+     "published_at": "2026-12-03T05:22:54Z",
+     "reliability": "non classé",
+     "title": "Mister Mourinho: Oggi il Real Madrid ha finalmente avuto un arbitro degno di questo nome."
+    },
+    {
+     "domain": "ge.globo.com",
+     "lang": "pt",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeDlfOVp3UmFCSHhNdHFnNkJxMVlWVkR5OGFoQnVSdThVV2ZtMFRzMlFYMTFoLURoLXBZTDJYbjZkZWFiRVdMZDBENmNWQ3ZZMFREc3QzU1ctLVdUS2dxVmwyX0h4MmdKUFFVd2w3RTJfYmNwT3R2ZjFNSi1vc3I2ZktuNXhZeVptRnE0a0VLczlkdzZYTTJHUWdXb2VsdTg5Y2F1VV9XQTNaTWsyUk41Ym1SalZveGxkdGFEMFFQSWtieHYwbnpVR190MlVKak10ZkNsTGZ4aTRWU0NJMTdEQXRQNUkxOWczdmNnRnhCcXhMazNKVWFUN0dsVGxkRnZMcmlUQ0tnaTROOGVvSnBNY05R0gGgAkFVX3lxTE5lRm0yM29hcjV4R1F4Z1pFSFc0ZXBab2JOeXRPVTVOYzRaci02a0dvSmlpZEdlQlpnczBXQjVyNGJzTXhGdlZjRTNZS2NpTnZoa0FIT2M3X0llMGJURG11WUxiVnBtQzFkYjV5UWFRQ094cmpCR0xMYXlzMFk4c0J3WDQ4Q1Q2eS1FTUpZcG1mcXY0YlIwamRPTkhndHNpd1AyRWhKQVVDX3dLTFdJTUZ3SnFZcFpjY2k0ZVNjOTJmdnRWTjRKWnl2a0szMnh2Q053OUNickIxUHJXbWZGcFBZem5PbGIwWEpQRUY2dXdnd2pEWXlwY191eS1pWllrbEl4QkZkaVFLaTFuY2I0VTNKWUpPamZWZWlOWGY0aDNtVA?oc=5",
+     "media": "ge",
+     "published_at": "2026-12-03T07:00:01Z",
+     "reliability": "non classé",
+     "title": "Mourinho critica arbitragem da LaLiga e insinua perseguição ao Real Madrid: \"Gatos escondidos\""
+    },
+    {
+     "domain": "sport.fr",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTdYWHhMNDJlMFRBQklFNGFnRFVPS0tJRnRYelRoZHFUZXhUcDVNRnpfM1FKeDBkSGFYX2xpUGRDYzdLS3ljV00wODQyMDVmZ2VKWTZXbUI1OUN6S1JYaGEzVE1oVktyQlplVlFrWFV4TUNreHk2RGRRVlZYcEhwTlAtMnhIdFRsRmF5ZzJFdndWSFhJUG1GeA?oc=5",
+     "media": "Sport.fr",
+     "published_at": "2026-12-03T14:02:00Z",
+     "reliability": "non classé",
+     "title": "Real Madrid : Mourinho dénonce un mystérieux complot"
+    }
+   ],
+   "summary_fr": "José Mourinho estime que le Real Madrid est le seul lésé par les arbitres.",
+   "tone": "neutre",
+   "why_fr": "Les déclarations de l'entraîneur sur l'arbitrage influencent la pression médiatique autour de l'équipe."
+  },
+  {
+   "category": "vie_du_groupe",
+   "confirmed": true,
+   "first_date": "2026-11-27T09:37:28Z",
+   "impact": "fort",
+   "key": "declaration-mourinho-vinicius-banc",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T08:42:24Z",
+   "persons": [
+    "Mourinho",
+    "Vinicius Jr"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 3,
+   "sources": [
+    {
+     "domain": "as.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHE5TzFtRXNsQUVsSkM4Yzl6elBjV2dkdGhhN1JPYnhfR0U2U3FxSWFZVGtxT1g2amp6dW1RTTRuQm83enVSeWxHTGNORGZ3R1hqQzVEenJWZ2VpdXJ3YzRGbWwzVTV0SVdOM09HZE9lR0JQNzZzaFRQOVhBM2pYT3BYdE1QMGhoZklRNTFNWXBUX2FPNGdXcE4xQTZkWkkxY3ZGQlQ3M0xiMjZzYmVkQU13VdIBxwFBVV95cUxPV2ExcVJvYkJzTVc1Qjc3VEZNdmVHUlh0RDlUMVlvX0ZaV2cySVE0Mi1teGpycjZqMXc3cXVqYkh1MUdyeEluTEc5WEJBVkI5MmZJSEVlT3IyazhBeDhSSmdYd0I1cm95N2dfRkdXRHRHMFNpOUhpTHpiOWs5RDNHdTFaazBKUlhWLWlSOExqLXQ1cUxlV1RFbEpTZk50NUlna2RkaFNEbHFtWHJ4ZmVKYnZrdmNnLTRBTFBFSVNJNk5DRDFQY0hj?oc=5",
+     "media": "Diario AS",
+     "published_at": "2026-11-27T09:37:28Z",
+     "reliability": "reconnu",
+     "title": "Mourinho: “Si Vini se molesta porque está en el banquillo, es su problema”"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a1045614109630836433-real-madrid-la-situation-de-vinicius-jr-se-degrade-fortement",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-10T07:46:55Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid : la situation de Vinicius Jr se dégrade fortement !"
+    },
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/ligue-des-champions/arsenal-real-madrid-pourquoi-mourinho-n-a-pas-fait-jouer-vinicius-jr-et-lui-presente-ses-excuses_AV-202612100319.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-10T08:42:24Z",
+     "reliability": "reconnu",
+     "title": "Arsenal-Real Madrid: pourquoi Mourinho n’a pas fait jouer Vinicius Jr et lui \"présente ses excuses\""
+    }
+   ],
+   "summary_fr": "José Mourinho a justifié le fait d'avoir laissé Vinicius Jr sur le banc durant toute la rencontre face à Arsenal.",
+   "tone": "neutre",
+   "why_fr": "La gestion d'un joueur cadre et son absence sur le terrain touche directement la dynamique du groupe et les choix sportifs."
+  },
+  {
+   "category": "discipline",
+   "confirmed": true,
+   "first_date": "2026-11-29T09:55:01Z",
+   "impact": "faible",
+   "key": "polemique-fran-soto",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T08:00:00Z",
+   "persons": [
+    "Fran Soto"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 4,
+   "sources": [
+    {
+     "domain": "sport.es",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkRreDZBa3pYZUVsbU5jbTdnTHNHYUFJTC1zQjJWbi1BMl9ZSHdzc3pING4tbndKcjAwUkVnaTNjVXFuVW9vT09ZOFpIRk8ydVMzaDh4bGZPTVVtS0dITW1Zb3p0bmRsVmkyT3hhMXp6ckhEUk02OWhYRjctakU1dlgtVGppX1JYY2VjLTFFVEPSAZABQVVfeXFMTUZJQlF3bFFBaEtfT1h4M1pLVEJGSXlDYzNZRkFCa0QyUTNUWk5fZkxGUlI1bVAyb0V6aVZON2tzSHFjYnFSZmpZMHAtMlIweGx5eWRGVk9ITHNCQUZMenhuVUJYVGdWeVdBRjRKdHdWX0FuVTEzTHl1NkY2cHdtZ1RadVBvejhMYlpuLVZTN3M3?oc=5",
+     "media": "SPORT",
+     "published_at": "2026-11-29T09:55:01Z",
+     "reliability": "reconnu",
+     "title": "Soto Grado favoreció al Real Madrid"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGtEU1RVTUh2Mno1eTRpUzBBX2wxdVk5eG8tN29GN1NaOFppNGxRWkZaYVdXSVZxM3RxdXBUMjVTd3RoOGpyakNJNFRsdmdMRkRhQ1pObFBvdENiWV9XS25tLWU5eDRXd2dvNE5KcWxES3JxdklCdFBBVUMwRTBsNGZBdTh3OEZoRDN4d0VUQUtReG1BOWVFRnZUcFVhem1aZzgyNDdERk1hVlNEc3F5OTYzMWFmVGlCcFdPX9IBygFBVV95cUxPYlVJOXVZTVFod2tlOHVjNlJjSEVNQmIwcEZZT0JNQk1QdEVSdDlVZ29QLUFlWmdBN2swVGNYVGJvTW0wdWRvWi1oTGNHRllVVGlrUWJ4V0ZWTE11YWFhNDRQZzB1VjltcmRWRXNKTjVNWU5TTlBiOHpHdnlSREdSa0RRRmhIQUxTcWc1ZENUV3YySGtCXzVCN3g5OGZYOGllbU90SWt4a2tDNVc3ZDIwaXRkeTA3VUxqa3ZWUG9Ud1VVQVpFYnZ5dVJn?oc=5",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-11-29T09:59:10Z",
+     "reliability": "reconnu",
+     "title": "El acta de Soto Grado perdonó a los jugadores del Real Madrid"
+    },
+    {
+     "domain": "as.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkhyME1Oa3B3ckVHcElSdXV1NUhoV2I5Uk5fUXRrOFdOVUR4QVVLSzV5NDZEb1JWWjNsaHJoRFBGRzd5b2YzdS1KaGd6TXdTNEtNd25NU3ZjWTY0VHNlNllubHZlQ0FsTUZ6SkhXVndzVTlONUtBN2RhaWliUUxmX2Q3LXRybDdSaUxIeGxodkVhaHAwZDNzT3lvamZBOWc5UGJISWcyeFYxY00ycDRZQ2dpSjNyUUkzWU5ieEx6dEXSAdQBQVVfeXFMTU53Wi1lVWtvLWZQcHBMTDBRbmUtVEdXcDJ2WnFsdEtEV0lxZ1pidlJ6SXRHQmJzRkJlQ3V6Tnd3b1g3cDloaTRVaVhxQWtlczB4dGVmU0wyRU9kMG5qUDZSN2cyeWQ2eTRrRW5GSnVWTnkzbjB2RDFrWDFtcXV6bDViRW5UVXRMWkIyVnhUMnJvbGdOb2laSWJ3X0FaMEo5aEZDU2pfaEg3WnM4ZmxQUGV2d1FuSDN3bWlnOXptcXRpX2xHMkdqZWRUU0JPd2d2R1FNZFM?oc=5",
+     "media": "Diario AS",
+     "published_at": "2026-11-30T19:43:55Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid TV contesta con dureza a Fran Soto tras sus declaraciones"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261210/1004261225/respuesta-atleti-video-athletic-protestando-real-madrid-television.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T08:00:00Z",
+     "reliability": "reconnu",
+     "title": "La respuesta del Atleti al vídeo del Athletic protestando por Real Madrid Televisión"
+    }
+   ],
+   "summary_fr": "Soto Grado a favorisé le Real Madrid.",
+   "tone": "neutre",
+   "why_fr": "La polémique arbitrale entoure les décisions concernant l'équipe mais n'a pas d'impact direct mesurable sur le terrain."
+  },
+  {
+   "category": "contrat_transfert",
+   "confirmed": true,
+   "first_date": "2026-11-27T07:20:19Z",
+   "impact": "fort",
+   "key": "transfert-haaland-real-madrid",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T07:29:40Z",
+   "persons": [
+    "Haaland",
+    "Kylian Mbappé"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 4,
+   "sources": [
+    {
+     "domain": "sport.es",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVZFemM0WWVxMDNWYXBXT2VxdTZMUEpaangycU0zTmczaUJHdVE3ZTl1QmZTaXEyVm1EMFJWSGZKVWlXUkx2MGlkQ1BRYzJqY2JPYUF2UGE5RmIwS3Nkb1RCRUVlLTBqQTVMTWplVDVrektTV2U5Vjl1TXpxcEdVRjBvTmRtUF9mOVluMzhJWHnSAZABQVVfeXFMT2VOUW5ZblVOeGRzM19Md3VfVmlBYlRJYXhOT0hhNHEtRjh6RnlWRkpWUExGN3ZlV1FtZzFmRVVDVnl5ZnN1dVM5U05wZlFkU2JCUUZuZmd3dlNBXzhIYk16SUhvMUpBTk1QaTdrckd3RjJSMjVuWGNHaG9aOUlQRGpraGtHaEdXYnhkRjZ6YWQ3?oc=5",
+     "media": "SPORT",
+     "published_at": "2026-11-27T07:20:19Z",
+     "reliability": "reconnu",
+     "title": "“Haaland será jugador del Real Madrid en un plazo máximo de 18 meses”"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSHpzbmRtWkNoc3NkaE5GcHctSkNIUGRFTS13QUprRVhJVlZ0T1hvcWFGeG0wSXk5Y052Q2w1WEtUX0hlaG1JYmZxSEFoZExIaU15Tnk4SkxpZVdRWUNGUTBlWXc4TlJQb1d0R1Z2NmZqWE8tdFgzVEhlbHBpc3ctTDlIR1NHTGYyRk1yVUZwYU03c3NtaUdjSWgzWXRJNkdwNnZwN2prbTlQWTBlTEtBcnhfTEU1Nmc0X1JjSEVGS0w4QlhHX0JkbdIB1gFBVV95cUxOQmRlckdLUTRHTnBjQjBsSGVfX0VmZUdKcEhFN3ZIa25uRmtRODJEZUdRY2N5SDlQY3NjWk1HM1VMeHhURHBhcmlSMVhpM3RtSld0UmV1S2kzWDlHQmZLSkh2MzBHUXFubTlzR3EzVmp6RE5WbUJ1UHR0VnFuOUZBRVhuREhSNG1zdFhmODZVOVpmZV9UNGZNVGNxbklHNWpaa3lyelhHNVo1eEpEX1ZsVUk3MS1LblZwNnp4SUJSZDNnRTB5aHlYUEJMNnk0VnlKTVVTZHVB?oc=5",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-11-27T07:44:11Z",
+     "reliability": "reconnu",
+     "title": "\"Haaland será jugador del Real Madrid en un plazo máximo de 18 meses\""
+    },
+    {
+     "domain": "marca.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1VPc0tReVFIZEhRTGVDZmNzYlhzMG5mNmZhMDRrTkFHdm8zZHllSS1RTWwzTVF4azcxRHBJTkJ4bkhJWTFYVjlRX3F2WWZaeDc2LTMzVFRLeFNGbkxJWkdxZS1hbFNySnczR0gyYjFaZ2IxYW1EODBORXlHaGJENVBlSU1uSVNSTmNBMUFWUUdRcmtKSTk5QUo0VW5ZSy0zX2wxRTdpeUl5RzFlbFpBT2NoWWttdHFaZUpRbnlpLUZ6TXNGZGgw0gHHAUFVX3lxTFBReGhmc2EteVhBOE81Zi0wTkFNYnIwMEpJR1ozczdjR0g1NXRkSDJYX0V4Y1ZhUjZDNWRkYUw3bE9rUy01OE90c2NTZndubHpGUnpYdWVCd3JjM1dHMnBrVkJmWllBSjdaelNHdGU2SzZiY2NvbG9YeUd3b2ZMdWlPWV9tTXhkWDE1X3BqSTh6SlJudUhBY3dOd0ROMnNtUFl2ODl0UzZRckI1Vy0zWlRyX25wbFZoX2I2RFRTUkpxNUhTck9JMDg?oc=5",
+     "media": "MARCA",
+     "published_at": "2026-11-27T09:18:59Z",
+     "reliability": "reconnu",
+     "title": "\"Haaland will be a Madrid player within a maximum of 18 months\""
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a2015512465732132903-real-madrid-erling-haaland-hallucine-devant-kylian-mbappe",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-10T07:29:40Z",
+     "reliability": "reconnu",
+     "title": "Real Madrid : Erling Haaland hallucine devant Kylian Mbappé"
+    }
+   ],
+   "summary_fr": "Haaland sera un joueur du Real Madrid d'ici un maximum de 18 mois.",
+   "tone": "positif",
+   "why_fr": "L'arrivée future d'un attaquant de classe mondiale modifierait profondément la structure offensive et les performances de l'équipe."
+  },
+  {
    "category": "contrat_transfert",
    "confirmed": true,
    "first_date": "2026-11-27T09:54:46Z",
    "impact": "moyen",
    "key": "transfert-janvier-real-madrid",
    "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-09T17:42:11Z",
+   "last_date": "2026-12-10T07:24:29Z",
    "persons": [
+    "Florentino Pérez",
     "Jose Mourinho",
     "Michael Olise",
     "Sergio Ramos",
-    "Trent Alexander-Arnold"
+    "Trent Alexander-Arnold",
+    "Vinicius Jr"
    ],
    "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 8,
+   "source_count": 9,
    "sources": [
     {
      "domain": "nytimes.com",
@@ -52,6 +823,15 @@
      "published_at": "2026-12-09T17:15:37Z",
      "reliability": "reconnu",
      "title": "Will Alexander-Arnold wear a Chelsea shirt in January? Real Madrid make decisive call"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261210/1004261276/florentino-dicho-palabra-viene-oferta-enero-vende.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-10T07:24:29Z",
+     "reliability": "reconnu",
+     "title": "\"Florentino ha dicho, de palabra, que si viene una oferta por él en enero lo vende\""
     },
     {
      "domain": "fussballeuropa.com",
@@ -261,135 +1041,6 @@
    "summary_fr": "Matteo Moretto analyse sur DAZN l'intérêt persistant de l'Arabie saoudite pour la situation de Vinicius Jr au Real Madrid.",
    "tone": "neutre",
    "why_fr": "Les spéculations sur le départ d'une star majeure peuvent perturber la vie du groupe."
-  },
-  {
-   "category": "declaration",
-   "confirmed": true,
-   "first_date": "2026-12-08T10:25:43Z",
-   "impact": "fort",
-   "key": "avant-match-arsenal-real-madrid",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-09T15:53:59Z",
-   "persons": [
-    "Ibrahima Konaté",
-    "José Mourinho",
-    "Kylian Mbappé"
-   ],
-   "reliability": "élevée (source officielle)",
-   "source_count": 12,
-   "sources": [
-    {
-     "domain": "uefa.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkp5cDBJTHBZZnEySHZXVmo2MDlOQ2JQckw2VEIzWF9HUFRDT2V3R29CSHdGS19TT1FqZl9HbzlkUVNDQkRmbXV3QlM1a0g4dlZFaUJnNXFya0c2OFliUXpPcjhPUUZFdGg4MXg5NHJ3YXplOEd6cTQzMlhyelFqZE1MY05fSURRZEtFZVJIVk9ObmhFcWx2cjc2ZnNEOFY3cHlZR1FVRkw0dkdHRVV5V3Fla0g2REM3UVJDeTlzYkR1TXhCUGg3UGtkNUh5Zw?oc=5",
-     "media": "UEFA.com",
-     "published_at": "2026-12-08T21:05:57Z",
-     "reliability": "officiel",
-     "title": "José Mourinho on Real Madrid's Arsenal challenge"
-    },
-    {
-     "domain": "fr.uefa.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa2NCRW83cTA2T1hnZzVjbGVVZ2RoaXdVX3hRd053QWZGVkJxbkt4ZTBtMFJ0Qi0yeTRUTFlueUxRODZZczd3ZzQzdHpzTXp5SkkxRnozcDNWLWtTbFlvYWM5cHZ5bGQtREFNOGgtQ0RXT2MyUGcwenJGbnBHRy1hSENaaV81NGFTRFNTdkI5QXBxLWhvSE9FbkdrYzREcEpJeXpMYWtGLUdpaXVvRGhVTEN1LURaYmtLemZEaXpNWFlUTVdYc0ZBY0NxaU9sNXBBdndGbmtn?oc=5",
-     "media": "UEFA.com",
-     "published_at": "2026-12-08T21:44:04Z",
-     "reliability": "officiel",
-     "title": "José Mourinho (Real Madrid, avant Arsenal) : « Ce sera décisif »"
-    },
-    {
-     "domain": "es.uefa.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV0FpYjNIQ3ZvM1MyaDZXaEI5S0RjbGR1OUhOelRuZVRtM3hzZnNmN2c4eGlrTkxtZjA4YnEtakM4a3lqZnRHOTlCeE1uMmNOUTd3TXhFWTBGdzRhZXNualRWUVFyUy1Ha0tJZWJPcnRvOGFmSEU2M0dxQUF2LTRuSWs5c0ZPNkVxdTRqNFF0V3lhX1E2ampmb1B2QVR2Z1NJNHFFQkc0S204MnFiRFFxdHp1Rk1NOTZheDd3SUY4R204aHlIcW51dHFMRnNTUUE1SzhYX0hzcnFIZEE?oc=5",
-     "media": "UEFA.com",
-     "published_at": "2026-12-09T06:29:42Z",
-     "reliability": "officiel",
-     "title": "José Mourinho sobre el partido del Real Madrid contra el Arsenal"
-    },
-    {
-     "domain": "theguardian.com",
-     "lang": "en",
-     "link": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
-     "media": "The Guardian",
-     "published_at": "2026-12-08T10:25:43Z",
-     "reliability": "reconnu",
-     "title": "Arteta concedes Declan Rice’s workload needs care as midfielder commits to 2031"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260527/real-madrid-moderna-bestia-negra.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-08T14:00:00Z",
-     "reliability": "reconnu",
-     "title": "El Real Madrid, ante su moderna bestia negra"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a7035321034950332871-real-madrid-le-groupe-contre-arsenal-avec-mbappe-et-konate",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-08T15:22:26Z",
-     "reliability": "reconnu",
-     "title": "Real Madrid : le groupe contre Arsenal avec Mbappé et Konaté"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260621/arsenal-real-madrid-prueba-nivel-emirates.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-09T06:00:00Z",
-     "reliability": "reconnu",
-     "title": "Arsenal - Real Madrid: Prueba de nivel en el Emirates"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004260622/once-probable-real-madrid-arsenal.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-09T09:06:01Z",
-     "reliability": "reconnu",
-     "title": "Este es el once probable del Real Madrid ante el Arsenal"
-    },
-    {
-     "domain": "rmcsport.bfmtv.com",
-     "lang": "fr",
-     "link": "https://rmcsport.bfmtv.com/football/ligue-des-champions/direct-arsenal-real-madrid-suivez-le-match-de-la-6e-journee-de-ligue-des-champions-en-live_LS-202612090446.html",
-     "media": "RMC Sport",
-     "published_at": "2026-12-09T11:28:40Z",
-     "reliability": "reconnu",
-     "title": "DIRECT. Arsenal-Real Madrid: suivez le match de la 6e journée de Ligue des champions en live"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a9040191308919208336-le-real-madrid-se-paie-arsenal",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-09T11:30:00Z",
-     "reliability": "reconnu",
-     "title": "Le Real Madrid se paie Arsenal"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261035/2-2-real-madrid-asegura-cuatro-primeros-empatar-arsenal.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-09T15:38:40Z",
-     "reliability": "reconnu",
-     "title": "2-2: El Real Madrid se asegura estar entre los cuatro primeros tras empatar ante el Arsenal"
-    },
-    {
-     "domain": "en.as.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzBCY1pZTFVWYVBpWWZJNHJHakNlLXFncW1ZVWFBQXJMTk41Rng2a0VrRk1wMUNwaXVmczZlaUJEa1g3R0NBbHBVWGtmcVJXWExyR1d0RGZ4N1VlZ2FfYXhpeXd3T3YybWtwRk14aFNFX2VVbWxtREJwRDNVNklSRkhUdFhzTGhaYUVpOTVCbWJuRjh1Y19JVlhGcmZLVDNNeUxDdzM5eTnSAbwBQVVfeXFMTUhRZjBGZENkMFhXTkVwRDBhelB5cGpaV19qTE4xRnRlSy1HOW0yVWNzdUl4Q3c1Q3RiTVZuV3F5VWttM2MyOWlEQlB5TjRxRlFXZmxyZE5DN05JREQ4NTNKQ0w4b2dQMWhobk9idXJCaERZUFZZUW5aZkcyMENzcDNxN0xqMzFGczF4NV90Z3V5R1pjNTB6WGx3b1ZnVFBqQnEyTjhQSkRVdFhQQ2ctOXV3bEZ3TEdWNjZGTEU?oc=5",
-     "media": "Diario AS",
-     "published_at": "2026-12-09T15:53:59Z",
-     "reliability": "reconnu",
-     "title": "Real Madrid starting XI to face Arsenal in the Champions League today"
-    }
-   ],
-   "summary_fr": "José Mourinho s'exprime sur le défi d'Arsenal face au Real Madrid.",
-   "tone": "neutre",
-   "why_fr": "L'analyse de l'entraîneur sur la difficulté du match à venir reflète la concentration et l'enjeu sportif de la confrontation."
   },
   {
    "category": "declaration",
@@ -924,79 +1575,6 @@
    "why_fr": "Perdre des points en championnat complique la course au titre pour le Real Madrid."
   },
   {
-   "category": "declaration",
-   "confirmed": true,
-   "first_date": "2026-12-01T14:55:28Z",
-   "impact": "moyen",
-   "key": "declaration-mourinho-var",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-06T18:18:54Z",
-   "persons": [
-    "José Mourinho"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 6,
-   "sources": [
-    {
-     "domain": "record.pt",
-     "lang": "pt",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU1RkcWVXT2UzVDJuWFdrZEdnVTZsUG5fajNEYVliLUx1SUlvZk9fcmZzaU9PR1BGbWxsOGFudm1nLWtEd1M5emwyZFE0RWJ1UzZlQjlDZTZGM2xudk1mTWcxbUJHZFE5VzlpZ0R5RTh6OUJweTM2M2xTMUJCZUhmejVsVmh0aDlNMEViZjk4NkVDOWNyRFFvWDVWOURoQTZCYU9jYkxaQmphbXpvSVlfbFpvbGdYWVk5TjRGcExZX2x4S0FlXzRicFBtempCcVNVOWxBTDFRVG1UaktYTXp3ZFhR0gHiAUFVX3lxTFBTVGRxZVdPZTNUMm5YV2tkR2dVNmxQbl9qM0RhWWItTHVJSW9mT19yZnNpT09HUEZtbGw4YW52bWcta0R3Uzl6bDJkUTRFYnVTNmVCOUNlNkYzbG52TWZNZzFtQkdkUTlXOWlnRHlFOHo5QnB5MzYzbFMxQkJlSGZ6NWxWaHRoOU0wRWJmOTg2RUM5Y3JEUW9YNVY5RGhBNkJhT2NiTFpCamFtem9JWV9sWm9sZ1hZWTlONEZwTFlfbHhLQWVfNGJwUG16akJxU1U5bEFMMVFUbVRqS1hNendkWFE?oc=5",
-     "media": "Record",
-     "published_at": "2026-12-01T14:55:28Z",
-     "reliability": "reconnu",
-     "title": "Mourinho e a 'dica' ao VAR: «Está calado, amigo. Fica aí tranquilo, bebe o teu cafezinho...»"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259942/mourinho-encuentra-gatos-pierde-puntos.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-06T18:18:54Z",
-     "reliability": "reconnu",
-     "title": "Mourinho encuentra los gatos pero pierde los puntos"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1JrY2EzVl9aZldTTGZIZS0zaVZwZ0NzbjhtU1J6WEE5ODF6M1VqSnlnNXpUaUVZSkx4MkZoOUp6NHBYS3FwclFGQ014SDhRcGFSeWlSSG9mNkkzZm53c0ZpaDktUXZkWkRCcF9BMjBFSklIUGJMTXIwbDVhTWt0dnhIdFg0RExKODFNcVlvNXZtTFc4bU1vQ3E0VGxHU3ZXTDc5cm9n?oc=5",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-02T22:54:51Z",
-     "reliability": "non classé",
-     "title": "Real Madrid : José Mourinho a encore clashé les arbitres"
-    },
-    {
-     "domain": "vietnam.vn",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUF94ckFoZzI5YWdtOTBTVkJBMy1QMWlaT05YY19SaHZ4eW1OYmdfOUhsR2YyMDZfckhndGR2SlRqRGJLY0NOdG9DZF94d1hBcHJxdFlJdHBBWWJrYUZ0bWVsTERqMjNXUDRBUXVmSnBWaGlTLXNaSllxNm5WdkJVWnI5YzI3bm05bEVMLWRB?oc=5",
-     "media": "Vietnam.vn",
-     "published_at": "2026-12-03T05:22:54Z",
-     "reliability": "non classé",
-     "title": "Mister Mourinho: Oggi il Real Madrid ha finalmente avuto un arbitro degno di questo nome."
-    },
-    {
-     "domain": "ge.globo.com",
-     "lang": "pt",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeDlfOVp3UmFCSHhNdHFnNkJxMVlWVkR5OGFoQnVSdThVV2ZtMFRzMlFYMTFoLURoLXBZTDJYbjZkZWFiRVdMZDBENmNWQ3ZZMFREc3QzU1ctLVdUS2dxVmwyX0h4MmdKUFFVd2w3RTJfYmNwT3R2ZjFNSi1vc3I2ZktuNXhZeVptRnE0a0VLczlkdzZYTTJHUWdXb2VsdTg5Y2F1VV9XQTNaTWsyUk41Ym1SalZveGxkdGFEMFFQSWtieHYwbnpVR190MlVKak10ZkNsTGZ4aTRWU0NJMTdEQXRQNUkxOWczdmNnRnhCcXhMazNKVWFUN0dsVGxkRnZMcmlUQ0tnaTROOGVvSnBNY05R0gGgAkFVX3lxTE5lRm0yM29hcjV4R1F4Z1pFSFc0ZXBab2JOeXRPVTVOYzRaci02a0dvSmlpZEdlQlpnczBXQjVyNGJzTXhGdlZjRTNZS2NpTnZoa0FIT2M3X0llMGJURG11WUxiVnBtQzFkYjV5UWFRQ094cmpCR0xMYXlzMFk4c0J3WDQ4Q1Q2eS1FTUpZcG1mcXY0YlIwamRPTkhndHNpd1AyRWhKQVVDX3dLTFdJTUZ3SnFZcFpjY2k0ZVNjOTJmdnRWTjRKWnl2a0szMnh2Q053OUNickIxUHJXbWZGcFBZem5PbGIwWEpQRUY2dXdnd2pEWXlwY191eS1pWllrbEl4QkZkaVFLaTFuY2I0VTNKWUpPamZWZWlOWGY0aDNtVA?oc=5",
-     "media": "ge",
-     "published_at": "2026-12-03T07:00:01Z",
-     "reliability": "non classé",
-     "title": "Mourinho critica arbitragem da LaLiga e insinua perseguição ao Real Madrid: \"Gatos escondidos\""
-    },
-    {
-     "domain": "sport.fr",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZTdYWHhMNDJlMFRBQklFNGFnRFVPS0tJRnRYelRoZHFUZXhUcDVNRnpfM1FKeDBkSGFYX2xpUGRDYzdLS3ljV00wODQyMDVmZ2VKWTZXbUI1OUN6S1JYaGEzVE1oVktyQlplVlFrWFV4TUNreHk2RGRRVlZYcEhwTlAtMnhIdFRsRmF5ZzJFdndWSFhJUG1GeA?oc=5",
-     "media": "Sport.fr",
-     "published_at": "2026-12-03T14:02:00Z",
-     "reliability": "non classé",
-     "title": "Real Madrid : Mourinho dénonce un mystérieux complot"
-    }
-   ],
-   "summary_fr": "Mourinho et la 'pique' au VAR : « Tu es calme, mon ami. Reste tranquille, bois ton petit café... »",
-   "tone": "negatif",
-   "why_fr": "Les déclarations provocatrices de l'entraîneur envers le corps arbitral peuvent accentuer la pression sur le club et les officiels."
-  },
-  {
    "category": "resultat_match",
    "confirmed": true,
    "first_date": "2026-12-06T07:00:00Z",
@@ -1249,138 +1827,6 @@
    "summary_fr": "Un Arda Güler étincelant ramène le Real à Saint-Sébastien sur le chemin de la victoire.",
    "tone": "positif",
    "why_fr": "L'excellente forme du jeune joueur offre de nouvelles options offensives de qualité."
-  },
-  {
-   "category": "contrat_transfert",
-   "confirmed": true,
-   "first_date": "2026-11-27T04:00:00Z",
-   "impact": "moyen",
-   "key": "volonte-depart-endrick-milan",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-03T16:10:05Z",
-   "persons": [
-    "Ancelotti",
-    "Endrick",
-    "Jose Mourinho",
-    "Nico Paz",
-    "Ruben Amorim",
-    "Vinicius"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 22,
-   "sources": [
-    {
-     "domain": "lastampa.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeW1XeDJITHVzLWJ3eGVEeU9HRnFET0hmR3oxQkxRSVc0Ymh5aDNaTnVPWFl5WEVONW82WUZ6WnBJM0lkV2tJYTQ1Z19tNjRidXk4VXAyZ0xkU0F1ZUZuUjY3QW12M2pEWFByZHYwZTE0NWR4X1h4UlFueW5rZmRUTmlEZmJlZXhJcldtaHlTcHN5Xzh2ZDBfUlNjOUhrVm9oSmRHUkRYVjBMdWgzekJXT2VuTTVvdDZqNE4tTlVzT2pkaEMzcFJQcUJqT0FPZFdzVlNGQXp2dkhtQ0hwMk44ZE4yR0NSenBmTjJuZTcyTjlTdHBNc3JFSFE0VDlpTjdOUTMyTjIySDJLMXNp?oc=5",
-     "media": "La Stampa",
-     "published_at": "2026-11-27T04:00:00Z",
-     "reliability": "reconnu",
-     "title": "Sognando Endrick: Roma e Milan allo scoperto, il Real fissa il prezzo e impone la “recompra”"
-    },
-    {
-     "domain": "nytimes.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMkRJNktMS2lfMDNGZVNNdi01M3BSU1BvcmVpZHlqVFRtNTZ3bG9JeFUxN3ZDaDRYTVVFVFFFRUpnWDExWUk2aHFNZjlnWDVTS0xWekwybTlWdmU0NXlfZExrbVpDN2picXhneV9pUWRObmJneFVPWGw1VFVJaG9hWXJBM1pxeDFEZ25PWGNjaE5fc042U0E?oc=5",
-     "media": "The New York Times",
-     "published_at": "2026-11-27T07:47:27Z",
-     "reliability": "reconnu",
-     "title": "Real Madrid 2027 Transfer DealSheet – An Endrick exit? Is Nico Paz still an option? - The Athletic"
-    },
-    {
-     "domain": "corrieredellosport.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUmhUcTk3OXJmWTUzakNMYXBmZnV4RjgwNklyV29aVlhZU1ZLOVI0V25JUmxaYXNHMFhzbUJidFpXS0g3bE5DSktNZFVhbWxqb3JrQ0RwNjgzRzllelQ3Vmt0MWktREhnN1NXX3h0bHBFczJ5MXl5QkhiLTNyVHVSZGdXdFdMRzdaUXd5TnJISVN4R3p4VlB6SEtRZmRqU3JOUkRtS21vQmFWMDJ1MUFwbEF4dDI1a0xyN01zNWM1TWk1bWN0MG13UjBGTVpuUkQ4WGhGNllrbEo2b1dodDJGczdlMHZxdENYRFgwQllyUW5tMWJKbU1XWUllVE16dnd1cTZBRi1xVzFWWTFMZUs0SFV6VVRDZjBWNmfSAZwCQVVfeXFMTXRlR243Q0ozVlozSFpCMHlpN2lJTl9JY2lRbVRXZnNYSUprY3VQTEkzX1FZWmY5NWIxSGhfNVdxMXh0OGNPNjJHMVc2UVRrcXJ1SFJmY24zRXRNWF9zUVpGX0Fnc25QU2xxbW80cC1Md2s2SDgxaW1zamFRb2JuQ05DeTJUWVZHVTBYUzBqampleXFvWHlqUjFsT1oxTzZYSEZTNlRYUzktNlFibmlvSC1rMWh1S3JSZUpwYlNmdGFUOGlqMW42cHRXeGxIU01LUVJ5QmFkS3NydUxVM09Db2tpWlg2R2E4NVdld1pjSENUN3pyRDBtSEhKaTNaWjlxb0NDZG5SYmZvbS1qLXo2WVZ0NFVqV0xaSl8yb2g?oc=5",
-     "media": "Corriere dello Sport",
-     "published_at": "2026-11-27T15:00:00Z",
-     "reliability": "reconnu",
-     "title": "Mourinho avvisa tutti per Endrick: \"Mercato aperto? No, chiuso. Per gennaio né arrivi e né partenze\""
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXdzaU51Vk5lYUR3U1JnZ1VDazRfMHNhdXNxS3hsNGhkUDFQRHV2NllkNC16Qk5GanhUR2p6Qkl4TGR4Q1NlcVNoZDdUTjh1WmpZM25vWmU0ZTdUbjMzb2RSVTEyVVFlaEh2VTBYMUZiMkZNdXY0a0F0aEhxdFMzYTVGQTM5MVFfOE5jTHJYUnJWWTFYOVcybjNOemc4R0ZfejdkWjB5eUNwSmplcThVT3V3NW1UbGpK0gG-AUFVX3lxTE1oc1Z2TVRvYXRpOGNsaTBOQnEyNFNKX2tvZW93TzBxRUFBc3RJdXNEWm5SckVOX2U0MktIUEY5SGFtSGd3aF8tVjY2OE5panVGbUt6TVVFS0pwak9YWVRZUHpYTWVYRGZHWFlMaFdTWmdXTWJYaDZPcS0yRGZJZ3FDajlMV0VsSXNnVHJ5b2pUQURGUXJLVmVULTQ3OGZMVmJHMkNVYnpWQUI4dzN6VUdtME5EbHhLNGsyYmhWM0E?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-11-28T06:53:38Z",
-     "reliability": "reconnu",
-     "title": "Endrick al Milan? Assalto a gennaio, dipende da Vinicius... L'intreccio di mercato"
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ1JpZTRhd3NMWUc5dFQzaFdjUnJFTk1FS1dXRE1YeGgxRXQ0OFlzOTlZRG8yVHNGMnZKRlNHaWFVNDlWLUE2NXFmNTdQaTBPZ1NJYWJ2eE5YY0FKQlVSOFhiVTM4dmNiWUVGV2wzaktwZHRDa0p3RXczeVI3RGhYM0gxNVppdkcxb1ZTVlBLSmwyRnpGOVNHcHlXQXl3VmthamFXRnNFU0MyWWVuMWZF0gG0AUFVX3lxTE92bUlHbDV6TkRzRFM0MjVPRTJnclRXS3MwQUxteldxci1jSEVQTDhDeU4wVzlxMHlPWGFkZmJQX2NHb0s2S194QUpCajZXYkFxVi15bDVPWGk5TE85RGVqN05BY2U0dWhTU0Y2VjM2WDVSQnRwbGJXaVBGWVdjWVExUmFadEJoWmxlT1UzQl9rSnBHM2RvOHlZd2hOazNZRmk0V2JFSEFMSFdZRHpyZTJUa0tRbg?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-03T06:48:47Z",
-     "reliability": "reconnu",
-     "title": "Endrick chiede la cessione al Real: vuole solo il Milan. A gennaio l'assalto, ecco le cifre"
-    },
-    {
-     "domain": "amp.sportmediaset.mediaset.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJaG5fVFJXN2lMREdfQVlZbWlwUnBVaWRsZVRCR1NtYTB5SkJuRU1tbl9iRW5raDVZQVlvNkhvSktWc2tpaDNpQlc4WEVUdFZOOGUxSjJaeXMwWEVwVzVpNHNJVllUSFFRNC1vQzU0RnJadTd6T0d5NdIBeEFVX3lxTFBJaG5fVFJXN2lMREdfQVlZbWlwUnBVaWRsZVRCR1NtYTB5SkJuRU1tbl9iRW5raDVZQVlvNkhvSktWc2tpaDNpQlc4WEVUdFZOOGUxSjJaeXMwWEVwVzVpNHNJVllUSFFRNC1vQzU0RnJadTd6T0d5NQ?oc=5",
-     "media": "Mediaset Infinity",
-     "published_at": "2026-12-03T07:27:00Z",
-     "reliability": "reconnu",
-     "title": "Endrick, chiesta la cessione a Mourinho per andare al Milan: il Real accetta i 60 milioni o va allo scontro?"
-    },
-    {
-     "domain": "sportmediaset.mediaset.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0pKWUFPY1BLVFdoLUduUXRNeVdpczhnWWl4RWdVOUQtZFRYVlRZcFB4d21XWUZ6bUNLa2pnQVNKSWQ0d3A0cTNIMEJUWnNIZlROaHREdHlYSTZyZnkyMkRmbGZKQU5sNHBCMjBOT1FLQU5hdVEwdDctSGRuNnFfRlRLTjdHTWxQTkwwMFo1My1iQ1UyRmlhUEdrdjlBdWZVb1dGbzJYemVtMTJNanhZXzhSWEJWWDlEM2dsTGNDaktGV0JXTU1lRFBzbXjSAXhBVV95cUxQSWhuX1RSVzdpTERHX0FZWW1pcFJwVWlkbGVUQkdTbWEweUpCbkVNbW5fYkVua2g1WUFZbzZIb0pLVnNraWgzaUJXOFhFVHRWTjhlMUoyWnlzMFhFcFc1aTRzSVZZVEhRUTQtb0M1NEZyWnU3ek9HeTU?oc=5",
-     "media": "Sportmediaset",
-     "published_at": "2026-12-03T07:38:04Z",
-     "reliability": "reconnu",
-     "title": "Endrick, chiesta la cessione a Mourinho per andare al Milan: il Real accetta i 60 milioni o va allo scontro?"
-    },
-    {
-     "domain": "eurosport.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWEN3N19BU3ZLdjRianA0N2d2SlFVaUlwNHRsanI4cUNQdnBDQ1pNdlVLWVpGeUlSSXRudlBadTRId19BMEJlSDR4akplREdNMERUUVV2aDZRYkVYa2Q0M3FmR0FrOWNpU2VPNF9GV2g1Zl9vOGwxeGlYWjM1eUNjRDY1eVlaMFpXc01tUWw2NGdwZmxiT0piVGtwdXowdTREWFBTZHNvd1RTMzU4TGJnR19qRC1mV2ZLSlcxdzlKZDZ6Nnk1MUdud2txWE9ubml3bjAtcXBVNkFEeklra2RfVmN4LXRhUmhzNFE0RlZWYi1QeW1YRmgw?oc=5",
-     "media": "Eurosport.it",
-     "published_at": "2026-12-03T08:17:38Z",
-     "reliability": "reconnu",
-     "title": "Endrick avvisa Mourinho e il Real Madrid: vuole andare al Milan. La Roma blinda Soulé"
-    },
-    {
-     "domain": "abola.pt",
-     "lang": "pt",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVpUTFl3d2pwbGhXRm41TTRtTWhFM2E3Vi1TbDdKUDQ3aVQ3S0RfVFFtdTF1c3VmOUxlRFlCWVkzUUJzSS1OSXhkM2R1SFpQUzNVWVVkc3NabkVaZHdoRDl4QmZBLVZrSWVoVzQ4ZVFfRVBQY3hFdjI3Uk5mM09wcGYtZGtFVklrbE96VHIzZVBvYkliaWoxUXg0a0VYVDlpS0J4VzRaQ3BkQk81c05JN2xGMk1udVk?oc=5",
-     "media": "A Bola",
-     "published_at": "2026-12-03T13:44:00Z",
-     "reliability": "reconnu",
-     "title": "Brilhou com Paulo Fonseca, não conta para Mourinho e só quer... Amorim"
-    },
-    {
-     "domain": "nytimes.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2lGOGFHQTFxRnEyVUpBel80TDhLWkNHMzhuTk5GbEloT1RHT21TbWNLWmZISGN6R1Q3ZVVZNnFUWmVXY0gtMHhwTmVhVTI1U1l1eDFRWDhJQzFhTjhJZ01ZNG9CVkZ3YXZuNmVqc3QzbVRId3JoTTVDOWpka0U3RF9fTEJTZjh1R2FUN3RzdGhUZw?oc=5",
-     "media": "The New York Times",
-     "published_at": "2026-12-03T15:02:47Z",
-     "reliability": "reconnu",
-     "title": "Endrick informs Jose Mourinho of desire to leave Real Madrid in January"
-    },
-    {
-     "domain": "record.pt",
-     "lang": "pt",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZjNDYkwzbHFCVmpzSWhHbmVGSmxMS0tjQnNjc21wUUtkOVRiNG43MzlXb3ZhcmlNU0JCaUFGR3U5SjJXV0pGNkhsR0tGY1NVUDgzT3NJd2RzNVNudlZWZUJiOUZ6S214X1lvSzYxMTRJVmhnSU9YRFBmSlRSUmtQNFVGYmVKQVYxcVJmbXpGakQwNEVOQ0twQWpCRGQyajJ3cDNxZ0VWaDRYY3YxWXk0enZvOUQ3TmY4RU9wTWRnY3ozcmJpX1VVSDhYX252Qzhib2Q1NkdmVzBDUC10T0dLYWFCeUlkQU0xZzRBctIB5wFBVV95cUxPQ0VLemRodWV6QU13RFYzSUFkZ3l6M3djV3p0Qm81MlhRQUdvdU1jemkxbGJxT1BqbGZhZ3B6dVhDREJhYkRURGFCN2FRV0pkY3ExdVNnLVhBR3puclNHRlBkejZjdjRPdkc4TWE1ZFVyeXYzanVGLVlPQ2hYRWlBV1dpVUltSVFPQXExZmtnckVxZnh1a0dmVGhMeVBLcUxMSnJUSXRBR2lkUkpyeWUzQmFxU0ZMSGN6X0lIcVBmNk1VbjlIMTV3NkdiMWJXb2IxUGVPNloxNlotSlRLbWRCOTFPZWc0OWs?oc=5",
-     "media": "Record",
-     "published_at": "2026-12-03T15:05:57Z",
-     "reliability": "reconnu",
-     "title": "Endrick pede para sair do Real Madrid de Mourinho para se juntar ao Milan de Ruben Amorim"
-    },
-    {
-     "domain": "eurosport.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOejhNWWdfNGNvUjJsQ0Nra0RTVGxuTjlxbVRHaVdjUGFCeUQ4SDcxMG5vbVZLa20tLV9ISlpIRGZodVNlZDZNMk0xV0VCUVVBa080dDVaWG01RGJ2T0ludnlkS0JkQWJBSWFvSFIwVlpYUXZ5UmFvbW5LMUs2YnZNZC1pazZWZG9FUi1zQ2lMSDBCdGRUNnMwOGdWVVR0V2lFanNTdHdET3F3aFFMZ3JqYjI0R0o2QTh2OUxTSmV4bzlGTXE2Y1BPdDQyTDhueGVYYTlKbFhjZFJpMnBWbVhEZWg0NUNsSjJ4UjV0Tm1SMWZkbnlkdWRNQlFLdWFHdVRSSXZkM2JoX0xMd3hUNmxSemxMSWtuNXFrU2RUcl96Mms3NzJySnBTVVplUjRtamNfXzRJR0Q3ZDY4WTI3Z2k3YmEyUGM?oc=5",
-     "media": "Eurosport.it",
-     "published_at": "2026-12-03T15:42:41Z",
-     "reliability": "reconnu",
-     "title": "Endrick ha deciso, vuole il Milan: rossoneri pronti a trattare col Real"
-    }
-   ],
-   "summary_fr": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
-   "tone": "negatif",
-   "why_fr": "La persistance des rumeurs de départ de l'attaquant peut peser sur l'ambiance du club."
   },
   {
    "category": "resultat_match",
@@ -1689,7 +2135,7 @@
    "kind": "interprétation IA d'après les titres",
    "last_date": "2026-12-03T09:43:00Z",
    "persons": [
-    "Jose Mourinho",
+    "José Mourinho",
     "Jude Bellingham",
     "Kylian Mbappé",
     "Mesut Özil"
@@ -3108,52 +3554,6 @@
    "why_fr": "La liste des joueurs convoqués détermine directement les forces disponibles pour le match."
   },
   {
-   "category": "discipline",
-   "confirmed": true,
-   "first_date": "2026-11-29T09:55:01Z",
-   "impact": "faible",
-   "key": "polemique-fran-soto",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-11-30T19:43:55Z",
-   "persons": [
-    "Fran Soto"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 3,
-   "sources": [
-    {
-     "domain": "sport.es",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkRreDZBa3pYZUVsbU5jbTdnTHNHYUFJTC1zQjJWbi1BMl9ZSHdzc3pING4tbndKcjAwUkVnaTNjVXFuVW9vT09ZOFpIRk8ydVMzaDh4bGZPTVVtS0dITW1Zb3p0bmRsVmkyT3hhMXp6ckhEUk02OWhYRjctakU1dlgtVGppX1JYY2VjLTFFVEPSAZABQVVfeXFMTUZJQlF3bFFBaEtfT1h4M1pLVEJGSXlDYzNZRkFCa0QyUTNUWk5fZkxGUlI1bVAyb0V6aVZON2tzSHFjYnFSZmpZMHAtMlIweGx5eWRGVk9ITHNCQUZMenhuVUJYVGdWeVdBRjRKdHdWX0FuVTEzTHl1NkY2cHdtZ1RadVBvejhMYlpuLVZTN3M3?oc=5",
-     "media": "SPORT",
-     "published_at": "2026-11-29T09:55:01Z",
-     "reliability": "reconnu",
-     "title": "Soto Grado favoreció al Real Madrid"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGtEU1RVTUh2Mno1eTRpUzBBX2wxdVk5eG8tN29GN1NaOFppNGxRWkZaYVdXSVZxM3RxdXBUMjVTd3RoOGpyakNJNFRsdmdMRkRhQ1pObFBvdENiWV9XS25tLWU5eDRXd2dvNE5KcWxES3JxdklCdFBBVUMwRTBsNGZBdTh3OEZoRDN4d0VUQUtReG1BOWVFRnZUcFVhem1aZzgyNDdERk1hVlNEc3F5OTYzMWFmVGlCcFdPX9IBygFBVV95cUxPYlVJOXVZTVFod2tlOHVjNlJjSEVNQmIwcEZZT0JNQk1QdEVSdDlVZ29QLUFlWmdBN2swVGNYVGJvTW0wdWRvWi1oTGNHRllVVGlrUWJ4V0ZWTE11YWFhNDRQZzB1VjltcmRWRXNKTjVNWU5TTlBiOHpHdnlSREdSa0RRRmhIQUxTcWc1ZENUV3YySGtCXzVCN3g5OGZYOGllbU90SWt4a2tDNVc3ZDIwaXRkeTA3VUxqa3ZWUG9Ud1VVQVpFYnZ5dVJn?oc=5",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-11-29T09:59:10Z",
-     "reliability": "reconnu",
-     "title": "El acta de Soto Grado perdonó a los jugadores del Real Madrid"
-    },
-    {
-     "domain": "as.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkhyME1Oa3B3ckVHcElSdXV1NUhoV2I5Uk5fUXRrOFdOVUR4QVVLSzV5NDZEb1JWWjNsaHJoRFBGRzd5b2YzdS1KaGd6TXdTNEtNd25NU3ZjWTY0VHNlNllubHZlQ0FsTUZ6SkhXVndzVTlONUtBN2RhaWliUUxmX2Q3LXRybDdSaUxIeGxodkVhaHAwZDNzT3lvamZBOWc5UGJISWcyeFYxY00ycDRZQ2dpSjNyUUkzWU5ieEx6dEXSAdQBQVVfeXFMTU53Wi1lVWtvLWZQcHBMTDBRbmUtVEdXcDJ2WnFsdEtEV0lxZ1pidlJ6SXRHQmJzRkJlQ3V6Tnd3b1g3cDloaTRVaVhxQWtlczB4dGVmU0wyRU9kMG5qUDZSN2cyeWQ2eTRrRW5GSnVWTnkzbjB2RDFrWDFtcXV6bDViRW5UVXRMWkIyVnhUMnJvbGdOb2laSWJ3X0FaMEo5aEZDU2pfaEg3WnM4ZmxQUGV2d1FuSDN3bWlnOXptcXRpX2xHMkdqZWRUU0JPd2d2R1FNZFM?oc=5",
-     "media": "Diario AS",
-     "published_at": "2026-11-30T19:43:55Z",
-     "reliability": "reconnu",
-     "title": "Real Madrid TV contesta con dureza a Fran Soto tras sus declaraciones"
-    }
-   ],
-   "summary_fr": "Soto Grado a favorisé le Real Madrid.",
-   "tone": "neutre",
-   "why_fr": "La polémique arbitrale entoure les décisions concernant l'équipe mais n'a pas d'impact direct mesurable sur le terrain."
-  },
-  {
    "category": "vie_du_groupe",
    "confirmed": false,
    "first_date": "2026-11-30T09:57:07Z",
@@ -3218,81 +3618,6 @@
    "summary_fr": "Le plan JJ Gabriel du Real Madrid.",
    "tone": "neutre",
    "why_fr": "Le projet concernant un jeune joueur prépare l'avenir mais n'a pas d'incidence immédiate sur l'équipe première."
-  },
-  {
-   "category": "declaration",
-   "confirmed": false,
-   "first_date": "2026-11-27T09:37:28Z",
-   "impact": "moyen",
-   "key": "declaration-mourinho-vinicius-banc",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-11-27T09:37:28Z",
-   "persons": [
-    "Mourinho",
-    "Vinicius Jr"
-   ],
-   "reliability": "moyenne (un seul média reconnu)",
-   "source_count": 1,
-   "sources": [
-    {
-     "domain": "as.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHE5TzFtRXNsQUVsSkM4Yzl6elBjV2dkdGhhN1JPYnhfR0U2U3FxSWFZVGtxT1g2amp6dW1RTTRuQm83enVSeWxHTGNORGZ3R1hqQzVEenJWZ2VpdXJ3YzRGbWwzVTV0SVdOM09HZE9lR0JQNzZzaFRQOVhBM2pYT3BYdE1QMGhoZklRNTFNWXBUX2FPNGdXcE4xQTZkWkkxY3ZGQlQ3M0xiMjZzYmVkQU13VdIBxwFBVV95cUxPV2ExcVJvYkJzTVc1Qjc3VEZNdmVHUlh0RDlUMVlvX0ZaV2cySVE0Mi1teGpycjZqMXc3cXVqYkh1MUdyeEluTEc5WEJBVkI5MmZJSEVlT3IyazhBeDhSSmdYd0I1cm95N2dfRkdXRHRHMFNpOUhpTHpiOWs5RDNHdTFaazBKUlhWLWlSOExqLXQ1cUxlV1RFbEpTZk50NUlna2RkaFNEbHFtWHJ4ZmVKYnZrdmNnLTRBTFBFSVNJNk5DRDFQY0hj?oc=5",
-     "media": "Diario AS",
-     "published_at": "2026-11-27T09:37:28Z",
-     "reliability": "reconnu",
-     "title": "Mourinho: “Si Vini se molesta porque está en el banquillo, es su problema”"
-    }
-   ],
-   "summary_fr": "Mourinho déclare que si Vini est contrarié d'être sur le banc, c'est son problème.",
-   "tone": "negatif",
-   "why_fr": "Des tensions publiques entre l'entraîneur et une star de l'équipe peuvent nuire à l'harmonie du groupe."
-  },
-  {
-   "category": "contrat_transfert",
-   "confirmed": true,
-   "first_date": "2026-11-27T07:20:19Z",
-   "impact": "fort",
-   "key": "transfert-haaland-real-madrid",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-11-27T09:18:59Z",
-   "persons": [
-    "Haaland"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 3,
-   "sources": [
-    {
-     "domain": "sport.es",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVZFemM0WWVxMDNWYXBXT2VxdTZMUEpaangycU0zTmczaUJHdVE3ZTl1QmZTaXEyVm1EMFJWSGZKVWlXUkx2MGlkQ1BRYzJqY2JPYUF2UGE5RmIwS3Nkb1RCRUVlLTBqQTVMTWplVDVrektTV2U5Vjl1TXpxcEdVRjBvTmRtUF9mOVluMzhJWHnSAZABQVVfeXFMT2VOUW5ZblVOeGRzM19Md3VfVmlBYlRJYXhOT0hhNHEtRjh6RnlWRkpWUExGN3ZlV1FtZzFmRVVDVnl5ZnN1dVM5U05wZlFkU2JCUUZuZmd3dlNBXzhIYk16SUhvMUpBTk1QaTdrckd3RjJSMjVuWGNHaG9aOUlQRGpraGtHaEdXYnhkRjZ6YWQ3?oc=5",
-     "media": "SPORT",
-     "published_at": "2026-11-27T07:20:19Z",
-     "reliability": "reconnu",
-     "title": "“Haaland será jugador del Real Madrid en un plazo máximo de 18 meses”"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSHpzbmRtWkNoc3NkaE5GcHctSkNIUGRFTS13QUprRVhJVlZ0T1hvcWFGeG0wSXk5Y052Q2w1WEtUX0hlaG1JYmZxSEFoZExIaU15Tnk4SkxpZVdRWUNGUTBlWXc4TlJQb1d0R1Z2NmZqWE8tdFgzVEhlbHBpc3ctTDlIR1NHTGYyRk1yVUZwYU03c3NtaUdjSWgzWXRJNkdwNnZwN2prbTlQWTBlTEtBcnhfTEU1Nmc0X1JjSEVGS0w4QlhHX0JkbdIB1gFBVV95cUxOQmRlckdLUTRHTnBjQjBsSGVfX0VmZUdKcEhFN3ZIa25uRmtRODJEZUdRY2N5SDlQY3NjWk1HM1VMeHhURHBhcmlSMVhpM3RtSld0UmV1S2kzWDlHQmZLSkh2MzBHUXFubTlzR3EzVmp6RE5WbUJ1UHR0VnFuOUZBRVhuREhSNG1zdFhmODZVOVpmZV9UNGZNVGNxbklHNWpaa3lyelhHNVo1eEpEX1ZsVUk3MS1LblZwNnp4SUJSZDNnRTB5aHlYUEJMNnk0VnlKTVVTZHVB?oc=5",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-11-27T07:44:11Z",
-     "reliability": "reconnu",
-     "title": "\"Haaland será jugador del Real Madrid en un plazo máximo de 18 meses\""
-    },
-    {
-     "domain": "marca.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM1VPc0tReVFIZEhRTGVDZmNzYlhzMG5mNmZhMDRrTkFHdm8zZHllSS1RTWwzTVF4azcxRHBJTkJ4bkhJWTFYVjlRX3F2WWZaeDc2LTMzVFRLeFNGbkxJWkdxZS1hbFNySnczR0gyYjFaZ2IxYW1EODBORXlHaGJENVBlSU1uSVNSTmNBMUFWUUdRcmtKSTk5QUo0VW5ZSy0zX2wxRTdpeUl5RzFlbFpBT2NoWWttdHFaZUpRbnlpLUZ6TXNGZGgw0gHHAUFVX3lxTFBReGhmc2EteVhBOE81Zi0wTkFNYnIwMEpJR1ozczdjR0g1NXRkSDJYX0V4Y1ZhUjZDNWRkYUw3bE9rUy01OE90c2NTZndubHpGUnpYdWVCd3JjM1dHMnBrVkJmWllBSjdaelNHdGU2SzZiY2NvbG9YeUd3b2ZMdWlPWV9tTXhkWDE1X3BqSTh6SlJudUhBY3dOd0ROMnNtUFl2ODl0UzZRckI1Vy0zWlRyX25wbFZoX2I2RFRTUkpxNUhTck9JMDg?oc=5",
-     "media": "MARCA",
-     "published_at": "2026-11-27T09:18:59Z",
-     "reliability": "reconnu",
-     "title": "\"Haaland will be a Madrid player within a maximum of 18 months\""
-    }
-   ],
-   "summary_fr": "Haaland sera un joueur du Real Madrid d'ici un maximum de 18 mois.",
-   "tone": "positif",
-   "why_fr": "L'arrivée future d'un attaquant de classe mondiale modifierait profondément la structure offensive et les performances de l'équipe."
   }
  ],
  "note": "Confirmé = une source officielle, ou au moins deux médias reconnus différents. Un événement non confirmé ne doit modifier aucune analyse à lui seul."
