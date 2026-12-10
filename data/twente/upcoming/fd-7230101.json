@@ -26,7 +26,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 29,
-    "team": 58
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
@@ -41,7 +41,7 @@
      "Fraîcheur"
     ],
     "opponent": 88,
-    "team": 88
+    "team": 36
    }
   },
   "head_to_head": [],
@@ -57,55 +57,55 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 8.4,
-   "away_win": 14.8,
+   "away_clean_sheet": 10.4,
+   "away_win": 18.9,
    "base": {
     "away_win": 16.7,
     "draw": 18.4,
     "home_win": 64.9
    },
-   "both_score": 60.5,
+   "both_score": 62.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 21,
-    "goal_shift_pct": 4.4,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +29 devient +21 une fois chaque forme ramenée au niveau de son championnat",
-    "motivation_gap": 0
+    "form_gap": 16,
+    "goal_shift_pct": -4.5,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +21 devient +16 une fois chaque forme ramenée au niveau de son championnat",
+    "motivation_gap": -52
    },
-   "draw": 17.4,
+   "draw": 19.4,
    "expected_goals": {
-    "away": 1.08,
-    "home": 2.47
+    "away": 1.18,
+    "home": 2.26
    },
-   "home_clean_sheet": 33.9,
-   "home_win": 67.8,
+   "home_clean_sheet": 30.7,
+   "home_win": 61.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 8.8
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.8
+     "probability": 9.7
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 7.6
+     "probability": 8.5
     },
     {
      "away": 0,
+     "home": 2,
+     "probability": 8.2
+    },
+    {
+     "away": 1,
      "home": 3,
+     "probability": 7.3
+    },
+    {
+     "away": 0,
+     "home": 1,
      "probability": 7.2
     }
    ],
@@ -114,41 +114,41 @@
     "home": 3
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 68.9,
+   "over_2_5": 66.9,
    "score_grid": [
     [
-     2.9,
-     3.1,
-     1.7,
-     0.6,
-     0.2
-    ],
-    [
-     7.1,
-     7.6,
-     4.1,
-     1.5,
-     0.4
-    ],
-    [
-     8.8,
-     9.5,
-     5.1,
-     1.8,
-     0.5
+     3.2,
+     3.8,
+     2.2,
+     0.9,
+     0.3
     ],
     [
      7.2,
-     7.8,
-     4.2,
-     1.5,
-     0.4
+     8.5,
+     5.0,
+     2.0,
+     0.6
     ],
     [
-     4.5,
-     4.8,
-     2.6,
-     0.9,
+     8.2,
+     9.7,
+     5.7,
+     2.2,
+     0.7
+    ],
+    [
+     6.2,
+     7.3,
+     4.3,
+     1.7,
+     0.5
+    ],
+    [
+     3.5,
+     4.1,
+     2.4,
+     1.0,
      0.3
     ]
    ],
@@ -161,16 +161,16 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 14.8,
-     "detail": "forme : avantage FC Twente '65 (21 pts) ; motivation et enjeu : égalité",
-     "draw": 17.4,
-     "home_win": 67.8,
+     "away_win": 18.9,
+     "detail": "forme : avantage FC Twente '65 (16 pts) ; motivation et enjeu : avantage Kairat (52 pts)",
+     "draw": 19.4,
+     "home_win": 61.7,
      "label": "Forme et motivation"
     }
    ],
    "style": null,
    "xg_coverage": {
-    "matches": 65,
+    "matches": 73,
     "with_xg": 0
    }
   },
@@ -287,7 +287,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.67 but de performance par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 0.75 but par match sur la saison",
+       "raw": "0.67 but de performance par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 0.75 but par match sur la saison",
        "value": 23,
        "weight": 7
       },
@@ -296,7 +296,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.67 but de performance encaissé par match sur les 3 derniers, 1.37 attendu contre ces adversaires ; 2.25 encaissé par match sur la saison",
-       "value": 11,
+       "value": 10,
        "weight": 7
       },
       {
@@ -536,9 +536,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 0,
      "25e (premier éliminé)": 0,
-     "8e (qualification directe)": -3
+     "8e (qualification directe)": -4
     },
-    "position": 27,
+    "position": 28,
     "teams": 36,
     "won": 1
    }
@@ -939,15 +939,6 @@
     "detail": [
      {
       "competition": "DED",
-      "date": "2026-11-08T13:30:00Z",
-      "goals_against": 2,
-      "goals_for": 2,
-      "home": true,
-      "opponent": "AFC Ajax",
-      "result": "N"
-     },
-     {
-      "competition": "DED",
       "date": "2026-11-22T11:15:00Z",
       "goals_against": 1,
       "goals_for": 2,
@@ -981,13 +972,22 @@
       "home": false,
       "opponent": "Go Ahead Eagles",
       "result": "D"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-12-10T20:00:00Z",
+      "goals_against": 1,
+      "goals_for": 0,
+      "home": false,
+      "opponent": "AGF",
+      "result": "D"
      }
     ],
-    "goals_against": 8,
-    "goals_for": 8,
+    "goals_against": 7,
+    "goals_for": 6,
     "matches": 5,
-    "points": 7,
-    "sequence": "NVDVD"
+    "points": 6,
+    "sequence": "VDVDD"
    },
    "form_venue_last5": {
     "detail": [
@@ -1048,57 +1048,57 @@
     "european_trip": false,
     "form_score": {
      "before_last": {
-      "date": "2026-12-06T13:30:00Z",
-      "match": "2-3 contre Go Ahead Eagles",
-      "value": 70
+      "date": "2026-12-10T20:00:00Z",
+      "match": "0-1 contre AGF",
+      "value": 62
      },
      "components": [
       {
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : SC Freiburg (très fort), NEC (moyen), Go Ahead Eagles (moyen)",
-       "value": 37,
+       "raw": "3 pts sur 9 ; adversaires : NEC (moyen), Go Ahead Eagles (moyen), AGF (moyen)",
+       "value": 33,
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-2 contre SC Freiburg, buts attendus 1.17 à 1.89 (estimés d’après les tirs) ; 1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.90 à 0.96",
-       "value": 62,
+       "raw": "1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.90 à 0.96 ; 0-1 contre AGF, buts attendus inconnus",
+       "value": 45,
        "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "2.0 pt par match sur 18 matchs",
-       "value": 67,
+       "raw": "1.89 pt par match sur 19 matchs",
+       "value": 63,
        "weight": 8
       },
       {
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 49/100 sur les 3 derniers matchs, 85/100 sur les 3 d'avant",
-       "value": 32,
+       "raw": "performance 39/100 sur les 3 derniers matchs, 66/100 sur les 3 d'avant",
+       "value": 33,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.37 but de performance par match sur les 3 derniers, 1.46 attendu contre ces adversaires ; 2.39 but par match sur la saison",
-       "value": 57,
+       "raw": "1.01 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 2.26 but par match sur la saison",
+       "value": 44,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.59 but de performance encaissé par match sur les 3 derniers, 2.02 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
-       "value": 73,
+       "raw": "1.27 but de performance encaissé par match sur les 3 derniers, 1.7 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+       "value": 75,
        "weight": 7
       },
       {
@@ -1129,8 +1129,8 @@
        "definition": "points pris au match qui suit une défaite, rapportés à 3",
        "key": "bounce",
        "label": "Mental · rebond après une défaite",
-       "raw": "3.0 pt par match au match suivant une défaite (3 fois)",
-       "value": 100,
+       "raw": "2.25 pt par match au match suivant une défaite (4 fois)",
+       "value": 75,
        "weight": 5
       },
       {
@@ -1161,15 +1161,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-       "value": 100,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 62
+     "value": 56
     },
     "motivation": {
      "components": [
@@ -1177,16 +1177,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 63 % de chances en cas de victoire, 3 % en cas de défaite, soit 60 points d'écart",
-       "value": 100,
+       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 100 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
+       "value": 18,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Feyenoord Rotterdam (Eredivisie)",
+       "value": 56,
        "weight": 10
       },
       {
@@ -1201,8 +1201,8 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "1 défaite(s) de suite",
-       "value": 42,
+       "raw": "2 défaite(s) de suite",
+       "value": 35,
        "weight": 12
       },
       {
@@ -1225,22 +1225,22 @@
      "confidence": "faible",
      "coverage_pct": 85,
      "kind": "estimation",
-     "value": 80
+     "value": 35
     },
     "rest_days": 7.0,
     "win_stats": {
      "away": {
-      "clean_sheet_pct": 30.0,
+      "clean_sheet_pct": 27.3,
       "draw": 2,
-      "failed_to_score_pct": 10.0,
-      "goals_against_per_game": 1.1,
-      "goals_for_per_game": 2.6,
-      "lost": 3,
-      "played": 10,
-      "points_per_game": 1.7,
-      "scored_2_plus_pct": 60.0,
-      "unbeaten_pct": 70.0,
-      "win_pct": 50.0,
+      "failed_to_score_pct": 18.2,
+      "goals_against_per_game": 1.09,
+      "goals_for_per_game": 2.36,
+      "lost": 4,
+      "played": 11,
+      "points_per_game": 1.55,
+      "scored_2_plus_pct": 54.5,
+      "unbeaten_pct": 63.6,
+      "win_pct": 45.5,
       "won": 5
      },
      "by_competition": {
@@ -1261,15 +1261,15 @@
       "ECL": {
        "clean_sheet_pct": 0.0,
        "draw": 0,
-       "failed_to_score_pct": 0.0,
-       "goals_against_per_game": 1.33,
-       "goals_for_per_game": 2.67,
-       "lost": 1,
-       "played": 3,
-       "points_per_game": 2.0,
-       "scored_2_plus_pct": 66.7,
-       "unbeaten_pct": 66.7,
-       "win_pct": 66.7,
+       "failed_to_score_pct": 25.0,
+       "goals_against_per_game": 1.25,
+       "goals_for_per_game": 2.0,
+       "lost": 2,
+       "played": 4,
+       "points_per_game": 1.5,
+       "scored_2_plus_pct": 50.0,
+       "unbeaten_pct": 50.0,
+       "win_pct": 50.0,
        "won": 2
       }
      },
@@ -1290,9 +1290,9 @@
      "last10": {
       "clean_sheet_pct": 30.0,
       "draw": 1,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.2,
-      "goals_for_per_game": 2.7,
+      "failed_to_score_pct": 10.0,
+      "goals_against_per_game": 1.1,
+      "goals_for_per_game": 2.6,
       "lost": 3,
       "played": 10,
       "points_per_game": 1.9,
@@ -1303,36 +1303,36 @@
      },
      "last5": {
       "clean_sheet_pct": 20.0,
-      "draw": 1,
-      "failed_to_score_pct": 0.0,
-      "goals_against_per_game": 1.6,
-      "goals_for_per_game": 1.6,
-      "lost": 2,
+      "draw": 0,
+      "failed_to_score_pct": 20.0,
+      "goals_against_per_game": 1.4,
+      "goals_for_per_game": 1.2,
+      "lost": 3,
       "played": 5,
-      "points_per_game": 1.4,
-      "scored_2_plus_pct": 60.0,
-      "unbeaten_pct": 60.0,
+      "points_per_game": 1.2,
+      "scored_2_plus_pct": 40.0,
+      "unbeaten_pct": 40.0,
       "win_pct": 40.0,
       "won": 2
      },
      "overall": {
-      "clean_sheet_pct": 27.8,
+      "clean_sheet_pct": 26.3,
       "draw": 3,
-      "failed_to_score_pct": 5.6,
+      "failed_to_score_pct": 10.5,
       "goals_against_per_game": 1.11,
-      "goals_for_per_game": 2.39,
-      "lost": 4,
-      "played": 18,
-      "points_per_game": 2.0,
-      "scored_2_plus_pct": 66.7,
-      "unbeaten_pct": 77.8,
-      "win_pct": 61.1,
+      "goals_for_per_game": 2.26,
+      "lost": 5,
+      "played": 19,
+      "points_per_game": 1.89,
+      "scored_2_plus_pct": 63.2,
+      "unbeaten_pct": 73.7,
+      "win_pct": 57.9,
       "won": 11
      },
      "streaks": {
-      "current_losses": 1,
+      "current_losses": 2,
       "current_unbeaten": 0,
-      "current_winless": 1,
+      "current_winless": 2,
       "current_wins": 0,
       "longest_unbeaten": 7,
       "longest_wins": 4
@@ -1450,19 +1450,19 @@
    "standing": {
     "competition": "Ligue Conférence",
     "draw": 0,
-    "goal_difference": 4,
-    "goals_against": 4,
+    "goal_difference": 3,
+    "goals_against": 5,
     "goals_for": 8,
-    "lost": 1,
+    "lost": 2,
     "matchday": null,
-    "played": 3,
+    "played": 4,
     "points": 6,
     "points_gap": {
      "24e (dernier barragiste)": 2,
      "25e (premier éliminé)": 2,
-     "8e (qualification directe)": -1
+     "8e (qualification directe)": -2
     },
-    "position": 13,
+    "position": 16,
     "teams": 36,
     "won": 2
    }
@@ -1480,5 +1480,5 @@
  "opponent": "Kairat",
  "opponent_fd_id": 701893,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-10T20:05:54Z"
+ "updated_at": "2026-12-10T22:03:42Z"
 }

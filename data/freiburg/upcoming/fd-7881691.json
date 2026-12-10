@@ -40,8 +40,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 92,
-    "team": 64
+    "opponent": 88,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -57,8 +57,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.8,
-   "away_win": 37.2,
+   "away_clean_sheet": 23.7,
+   "away_win": 37.0,
    "base": {
     "away_win": 36.4,
     "draw": 25.0,
@@ -69,17 +69,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 27,
-    "goal_shift_pct": 1.3,
+    "goal_shift_pct": 1.0,
     "level_note": "championnats de niveaux différents (coefficients 0.9 et 0.66) : l'écart de forme brut de +21 devient +27 une fois chaque forme ramenée au niveau de son championnat",
-    "motivation_gap": -28
+    "motivation_gap": -30
    },
    "draw": 25.0,
    "expected_goals": {
     "away": 1.42,
     "home": 1.44
    },
-   "home_clean_sheet": 24.1,
-   "home_win": 37.8,
+   "home_clean_sheet": 24.2,
+   "home_win": 38.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -101,12 +101,12 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.3
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.2
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -118,27 +118,27 @@
    "score_grid": [
     [
      5.7,
-     8.2,
+     8.1,
      5.8,
-     2.8,
+     2.7,
      1.0
     ],
     [
-     8.2,
+     8.3,
      11.7,
      8.3,
      3.9,
      1.4
     ],
     [
-     5.9,
+     6.0,
      8.4,
      6.0,
      2.8,
      1.0
     ],
     [
-     2.8,
+     2.9,
      4.0,
      2.9,
      1.4,
@@ -146,7 +146,7 @@
     ],
     [
      1.0,
-     1.4,
+     1.5,
      1.0,
      0.5,
      0.2
@@ -161,16 +161,16 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 37.2,
-     "detail": "forme : avantage SC Freiburg (27 pts) ; motivation et enjeu : avantage Kauno Žalgiris (28 pts)",
+     "away_win": 37.0,
+     "detail": "forme : avantage SC Freiburg (27 pts) ; motivation et enjeu : avantage Kauno Žalgiris (30 pts)",
      "draw": 25.0,
-     "home_win": 37.8,
+     "home_win": 38.0,
      "label": "Forme et motivation"
     }
    ],
    "style": null,
    "xg_coverage": {
-    "matches": 65,
+    "matches": 73,
     "with_xg": 0
    }
   },
@@ -206,13 +206,22 @@
       "home": true,
       "opponent": "Riga",
       "result": "V"
+     },
+     {
+      "competition": "ECL",
+      "date": "2026-12-10T20:00:00Z",
+      "goals_against": 3,
+      "goals_for": 1,
+      "home": false,
+      "opponent": "Egnatia",
+      "result": "D"
      }
     ],
-    "goals_against": 7,
-    "goals_for": 3,
-    "matches": 3,
+    "goals_against": 10,
+    "goals_for": 4,
+    "matches": 4,
     "points": 3,
-    "sequence": "DDV"
+    "sequence": "DDVD"
    },
    "form_venue_last5": {
     "detail": [
@@ -245,12 +254,17 @@
    "profile": {
     "european_trip": false,
     "form_score": {
+     "before_last": {
+      "date": "2026-12-10T20:00:00Z",
+      "match": "1-3 contre Egnatia",
+      "value": 35
+     },
      "components": [
       {
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : Brann (moyen), Lugano (moyen), Riga (moyen)",
+       "raw": "3 pts sur 9 ; adversaires : Lugano (moyen), Riga (moyen), Egnatia (moyen)",
        "value": 33,
        "weight": 14
       },
@@ -258,16 +272,16 @@
        "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (3 match(s) concerné(s))",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-4 contre Brann, buts attendus inconnus ; 0-3 contre Lugano, buts attendus inconnus ; 2-0 contre Riga, buts attendus inconnus",
-       "value": 32,
+       "raw": "0-3 contre Lugano, buts attendus inconnus ; 2-0 contre Riga, buts attendus inconnus ; 1-3 contre Egnatia, buts attendus inconnus",
+       "value": 33,
        "weight": 10
       },
       {
        "definition": "points par match depuis le début de la saison, rapportés à 3",
        "key": "season",
        "label": "Résultats · saison (historique)",
-       "raw": "1.0 pt par match sur 3 matchs",
-       "value": 33,
+       "raw": "0.75 pt par match sur 4 matchs",
+       "value": 25,
        "weight": 8
       },
       {
@@ -282,16 +296,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.0 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 1.0 but par match sur la saison",
-       "value": 34,
+       "raw": "1.0 but de performance par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "value": 35,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.33 but de performance encaissé par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 2.33 encaissé par match sur la saison",
-       "value": 19,
+       "raw": "2.0 but de performance encaissé par match sur les 3 derniers, 1.47 attendu contre ces adversaires ; 2.5 encaissé par match sur la saison",
+       "value": 25,
        "weight": 7
       },
       {
@@ -354,7 +368,7 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "0 match(s) joué(s) sur les 14 derniers jours",
+       "raw": "1 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
        "weight": 2
       }
@@ -370,7 +384,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 85 % de chances en cas de victoire, 21 % en cas de défaite, soit 65 points d'écart",
+       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 65 % de chances en cas de victoire, 0 % en cas de défaite, soit 65 points d'écart",
        "value": 100,
        "weight": 35
       },
@@ -394,8 +408,8 @@
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
        "key": "momentum",
        "label": "Confiance",
-       "raw": "1 victoire(s) de suite",
-       "value": 62,
+       "raw": "1 défaite(s) de suite",
+       "value": 42,
        "weight": 12
       },
       {
@@ -418,18 +432,18 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 92
+     "value": 88
     },
     "rest_days": 7.0,
     "win_stats": {
      "away": {
       "clean_sheet_pct": 0.0,
       "draw": 0,
-      "failed_to_score_pct": 100.0,
+      "failed_to_score_pct": 50.0,
       "goals_against_per_game": 3.0,
-      "goals_for_per_game": 0.0,
-      "lost": 1,
-      "played": 1,
+      "goals_for_per_game": 0.5,
+      "lost": 2,
+      "played": 2,
       "points_per_game": 0.0,
       "scored_2_plus_pct": 0.0,
       "unbeaten_pct": 0.0,
@@ -438,17 +452,17 @@
      },
      "by_competition": {
       "ECL": {
-       "clean_sheet_pct": 33.3,
+       "clean_sheet_pct": 25.0,
        "draw": 0,
-       "failed_to_score_pct": 33.3,
-       "goals_against_per_game": 2.33,
+       "failed_to_score_pct": 25.0,
+       "goals_against_per_game": 2.5,
        "goals_for_per_game": 1.0,
-       "lost": 2,
-       "played": 3,
-       "points_per_game": 1.0,
-       "scored_2_plus_pct": 33.3,
-       "unbeaten_pct": 33.3,
-       "win_pct": 33.3,
+       "lost": 3,
+       "played": 4,
+       "points_per_game": 0.75,
+       "scored_2_plus_pct": 25.0,
+       "unbeaten_pct": 25.0,
+       "win_pct": 25.0,
        "won": 1
       }
      },
@@ -467,52 +481,52 @@
       "won": 1
      },
      "last10": {
-      "clean_sheet_pct": 33.3,
+      "clean_sheet_pct": 25.0,
       "draw": 0,
-      "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 2.33,
+      "failed_to_score_pct": 25.0,
+      "goals_against_per_game": 2.5,
       "goals_for_per_game": 1.0,
-      "lost": 2,
-      "played": 3,
-      "points_per_game": 1.0,
-      "scored_2_plus_pct": 33.3,
-      "unbeaten_pct": 33.3,
-      "win_pct": 33.3,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.75,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 25.0,
       "won": 1
      },
      "last5": {
-      "clean_sheet_pct": 33.3,
+      "clean_sheet_pct": 25.0,
       "draw": 0,
-      "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 2.33,
+      "failed_to_score_pct": 25.0,
+      "goals_against_per_game": 2.5,
       "goals_for_per_game": 1.0,
-      "lost": 2,
-      "played": 3,
-      "points_per_game": 1.0,
-      "scored_2_plus_pct": 33.3,
-      "unbeaten_pct": 33.3,
-      "win_pct": 33.3,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.75,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 25.0,
       "won": 1
      },
      "overall": {
-      "clean_sheet_pct": 33.3,
+      "clean_sheet_pct": 25.0,
       "draw": 0,
-      "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 2.33,
+      "failed_to_score_pct": 25.0,
+      "goals_against_per_game": 2.5,
       "goals_for_per_game": 1.0,
-      "lost": 2,
-      "played": 3,
-      "points_per_game": 1.0,
-      "scored_2_plus_pct": 33.3,
-      "unbeaten_pct": 33.3,
-      "win_pct": 33.3,
+      "lost": 3,
+      "played": 4,
+      "points_per_game": 0.75,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
+      "win_pct": 25.0,
       "won": 1
      },
      "streaks": {
-      "current_losses": 0,
-      "current_unbeaten": 1,
-      "current_winless": 0,
-      "current_wins": 1,
+      "current_losses": 1,
+      "current_unbeaten": 0,
+      "current_winless": 1,
+      "current_wins": 0,
       "longest_unbeaten": 1,
       "longest_wins": 1
      }
@@ -523,19 +537,19 @@
    "standing": {
     "competition": "Ligue Conférence",
     "draw": 0,
-    "goal_difference": -4,
-    "goals_against": 7,
-    "goals_for": 3,
-    "lost": 2,
+    "goal_difference": -6,
+    "goals_against": 10,
+    "goals_for": 4,
+    "lost": 3,
     "matchday": null,
-    "played": 3,
+    "played": 4,
     "points": 3,
     "points_gap": {
      "24e (dernier barragiste)": -1,
      "25e (premier éliminé)": -1,
-     "8e (qualification directe)": -4
+     "8e (qualification directe)": -5
     },
-    "position": 29,
+    "position": 32,
     "teams": 36,
     "won": 1
    }
@@ -908,7 +922,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.83 but de performance par match sur les 3 derniers, 1.93 attendu contre ces adversaires ; 1.87 but par match sur la saison",
+       "raw": "1.83 but de performance par match sur les 3 derniers, 1.92 attendu contre ces adversaires ; 1.87 but par match sur la saison",
        "value": 52,
        "weight": 7
       },
@@ -916,7 +930,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.2 encaissé par match sur la saison",
+       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.57 attendu contre ces adversaires ; 1.2 encaissé par match sur la saison",
        "value": 65,
        "weight": 7
       },
@@ -996,8 +1010,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 100 % de chances en cas de victoire, 82 % en cas de défaite, soit 18 points d'écart",
-       "value": 64,
+       "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 100 % de chances en cas de victoire, 85 % en cas de défaite, soit 15 points d'écart",
+       "value": 55,
        "weight": 35
       },
       {
@@ -1005,7 +1019,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : VfB Stuttgart (Bundesliga)",
-       "value": 91,
+       "value": 82,
        "weight": 10
       },
       {
@@ -1044,7 +1058,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 63
+     "value": 59
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1258,9 +1272,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 2,
      "25e (premier éliminé)": 2,
-     "8e (qualification directe)": -1
+     "8e (qualification directe)": -2
     },
-    "position": 15,
+    "position": 18,
     "teams": 36,
     "won": 2
    }
@@ -1295,5 +1309,5 @@
  "opponent": "Kauno Žalgiris",
  "opponent_fd_id": 765655,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-10T21:50:03Z"
+ "updated_at": "2026-12-10T22:03:42Z"
 }

@@ -550,8 +550,8 @@
     "impact": "moyen",
     "nb_sources": 12,
     "personnes": [
+     "Michel",
      "Mohamed Abdalla",
-     "Míchel",
      "Sheddy Barglan"
     ],
     "pourquoi": "La performance de l'équipe insuffle de la confiance pour les prochaines échéances.",
@@ -1479,15 +1479,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "ECL",
-     "date": "2026-10-15T16:45:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Hajduk Split",
-     "result": "D"
-    },
-    {
      "competition": "DED",
      "date": "2026-10-18T14:45:00Z",
      "goals_against": 2,
@@ -1522,13 +1513,22 @@
      "home": false,
      "opponent": "Feyenoord Rotterdam",
      "result": "N"
+    },
+    {
+     "competition": "ECL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Sint-Truiden",
+     "result": "D"
     }
    ],
    "goals_against": 8,
-   "goals_for": 11,
+   "goals_for": 10,
    "matches": 5,
    "points": 8,
-   "sequence": "DVVNN"
+   "sequence": "VVNND"
   },
   "form_home_last5": {
    "detail": [
@@ -1588,15 +1588,6 @@
    "detail": [
     {
      "competition": "DED",
-     "date": "2026-11-08T13:30:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "FC Twente '65",
-     "result": "N"
-    },
-    {
-     "competition": "DED",
      "date": "2026-11-22T13:30:00Z",
      "goals_against": 0,
      "goals_for": 3,
@@ -1630,67 +1621,76 @@
      "home": true,
      "opponent": "FC Utrecht",
      "result": "V"
+    },
+    {
+     "competition": "ECL",
+     "date": "2026-12-10T20:00:00Z",
+     "goals_against": 2,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Sint-Truiden",
+     "result": "D"
     }
    ],
    "goals_against": 3,
-   "goals_for": 14,
+   "goals_for": 12,
    "matches": 5,
-   "points": 11,
-   "sequence": "NVVNV"
+   "points": 10,
+   "sequence": "VVNVD"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-06T13:30:00Z",
-    "match": "4-0 contre FC Utrecht",
-    "value": 69
+    "date": "2026-12-10T20:00:00Z",
+    "match": "0-2 contre Sint-Truiden",
+    "value": 71
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "7 pts sur 9 ; adversaires : Thun (moyen), Feyenoord Rotterdam (fort), FC Utrecht (moyen)",
-     "value": 77,
+     "raw": "4 pts sur 9 ; adversaires : Feyenoord Rotterdam (fort), FC Utrecht (moyen), Sint-Truiden (moyen)",
+     "value": 45,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "4-0 contre Thun, buts attendus 2.85 à 1.57 (estimés d’après les tirs) ; 1-1 contre Feyenoord Rotterdam, buts attendus 0.57 à 1.78 ; 4-0 contre FC Utrecht, buts attendus 2.58 à 0.18",
-     "value": 67,
+     "raw": "1-1 contre Feyenoord Rotterdam, buts attendus 0.57 à 1.78 ; 4-0 contre FC Utrecht, buts attendus 2.58 à 0.18 ; 0-2 contre Sint-Truiden, buts attendus inconnus",
+     "value": 43,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.11 pt par match sur 18 matchs",
-     "value": 70,
+     "raw": "2.0 pt par match sur 19 matchs",
+     "value": 67,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 72/100 sur les 3 derniers matchs, 61/100 sur les 3 d'avant",
-     "value": 62,
+     "raw": "performance 44/100 sur les 3 derniers matchs, 65/100 sur les 3 d'avant",
+     "value": 37,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.5 but de performance par match sur les 3 derniers, 1.98 attendu contre ces adversaires ; 2.61 but par match sur la saison",
-     "value": 74,
+     "raw": "1.36 but de performance par match sur les 3 derniers, 1.9 attendu contre ces adversaires ; 2.47 but par match sur la saison",
+     "value": 50,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.76 but de performance encaissé par match sur les 3 derniers, 1.84 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
-     "value": 94,
+     "raw": "1.16 but de performance encaissé par match sur les 3 derniers, 1.88 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+     "value": 82,
      "weight": 7
     },
     {
@@ -1753,15 +1753,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 85,
    "kind": "estimation",
-   "value": 72
+   "value": 59
   },
   "internal_issues": [
    {
@@ -1813,8 +1813,8 @@
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Sint-Truiden (Ligue Conférence)",
-     "value": 40,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -1829,8 +1829,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 victoire(s) de suite",
-     "value": 62,
+     "raw": "1 défaite(s) de suite",
+     "value": 42,
      "weight": 12
     },
     {
@@ -1856,7 +1856,7 @@
    "kickoff": "2026-12-13T19:00:00Z",
    "kind": "estimation",
    "opponent": "SC Cambuur-Leeuwarden",
-   "value": 46
+   "value": 50
   },
   "players_in_form": [
    {
@@ -2031,21 +2031,21 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 48.5
+      "probability": 1.0
      },
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 99.9
+      "probability": 99.0
      }
     ]
    }
   },
   "season_record": {
-   "goals_against": 18,
+   "goals_against": 20,
    "goals_for": 47,
-   "played": 18,
-   "sequence": "VNVDVVNNDVVVVNVVNV"
+   "played": 19,
+   "sequence": "VNVDVVNNDVVVVNVVNVD"
   },
   "staff": {
    "coach": "Michel",
@@ -2083,44 +2083,44 @@
    "ECL": {
     "competition": "Ligue Conférence",
     "draw": 0,
-    "goal_difference": 5,
-    "goals_against": 2,
+    "goal_difference": 3,
+    "goals_against": 4,
     "goals_for": 7,
-    "lost": 1,
+    "lost": 2,
     "matchday": null,
-    "played": 3,
+    "played": 4,
     "points": 6,
     "points_gap": {
      "24e (dernier barragiste)": 2,
      "25e (premier éliminé)": 2,
-     "8e (qualification directe)": -1
+     "8e (qualification directe)": -2
     },
-    "position": 10,
+    "position": 17,
     "teams": 36,
     "won": 2
    }
   },
   "style": {
-   "close_pct": 58,
-   "goals_per_match": 3.25,
-   "label": "Équilibré",
+   "close_pct": 50,
+   "goals_per_match": 3.08,
+   "label": "Contrôle",
    "matches": 12,
-   "text": "ni fermé ni débridé"
+   "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
   },
   "team": "AFC Ajax",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 25.0,
+    "clean_sheet_pct": 22.2,
     "draw": 2,
-    "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.12,
-    "goals_for_per_game": 2.75,
-    "lost": 1,
-    "played": 8,
-    "points_per_game": 2.12,
-    "scored_2_plus_pct": 75.0,
-    "unbeaten_pct": 87.5,
-    "win_pct": 62.5,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 1.22,
+    "goals_for_per_game": 2.44,
+    "lost": 2,
+    "played": 9,
+    "points_per_game": 1.89,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 77.8,
+    "win_pct": 55.6,
     "won": 5
    },
    "by_competition": {
@@ -2139,17 +2139,17 @@
      "won": 9
     },
     "ECL": {
-     "clean_sheet_pct": 66.7,
+     "clean_sheet_pct": 50.0,
      "draw": 0,
-     "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 0.67,
-     "goals_for_per_game": 2.33,
-     "lost": 1,
-     "played": 3,
-     "points_per_game": 2.0,
-     "scored_2_plus_pct": 66.7,
-     "unbeaten_pct": 66.7,
-     "win_pct": 66.7,
+     "failed_to_score_pct": 25.0,
+     "goals_against_per_game": 1.0,
+     "goals_for_per_game": 1.75,
+     "lost": 2,
+     "played": 4,
+     "points_per_game": 1.5,
+     "scored_2_plus_pct": 50.0,
+     "unbeaten_pct": 50.0,
+     "win_pct": 50.0,
      "won": 2
     }
    },
@@ -2170,9 +2170,9 @@
    "last10": {
     "clean_sheet_pct": 50.0,
     "draw": 2,
-    "failed_to_score_pct": 0.0,
+    "failed_to_score_pct": 10.0,
     "goals_against_per_game": 0.8,
-    "goals_for_per_game": 2.5,
+    "goals_for_per_game": 2.4,
     "lost": 1,
     "played": 10,
     "points_per_game": 2.3,
@@ -2183,37 +2183,37 @@
    },
    "last5": {
     "clean_sheet_pct": 60.0,
-    "draw": 2,
-    "failed_to_score_pct": 0.0,
+    "draw": 1,
+    "failed_to_score_pct": 20.0,
     "goals_against_per_game": 0.6,
-    "goals_for_per_game": 2.8,
-    "lost": 0,
+    "goals_for_per_game": 2.4,
+    "lost": 1,
     "played": 5,
-    "points_per_game": 2.2,
-    "scored_2_plus_pct": 80.0,
-    "unbeaten_pct": 100.0,
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 60.0,
+    "unbeaten_pct": 80.0,
     "win_pct": 60.0,
     "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 38.9,
+    "clean_sheet_pct": 36.8,
     "draw": 5,
-    "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.61,
-    "lost": 2,
-    "played": 18,
-    "points_per_game": 2.11,
-    "scored_2_plus_pct": 72.2,
-    "unbeaten_pct": 88.9,
-    "win_pct": 61.1,
+    "failed_to_score_pct": 5.3,
+    "goals_against_per_game": 1.05,
+    "goals_for_per_game": 2.47,
+    "lost": 3,
+    "played": 19,
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 68.4,
+    "unbeaten_pct": 84.2,
+    "win_pct": 57.9,
     "won": 11
    },
    "streaks": {
-    "current_losses": 0,
-    "current_unbeaten": 9,
-    "current_winless": 0,
-    "current_wins": 1,
+    "current_losses": 1,
+    "current_unbeaten": 0,
+    "current_winless": 1,
+    "current_wins": 0,
     "longest_unbeaten": 9,
     "longest_wins": 4
    },
@@ -2262,5 +2262,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Ajax",
- "updated_at": "2026-12-10T20:35:22Z"
+ "updated_at": "2026-12-10T22:03:42Z"
 }
