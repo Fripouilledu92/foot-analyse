@@ -1264,7 +1264,7 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.74 but de performance par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.29 but par match sur la saison",
+     "raw": "2.74 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.29 but par match sur la saison",
      "value": 82,
      "weight": 7
     },
@@ -1272,8 +1272,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.68 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.18 encaissé par match sur la saison",
-     "value": 84,
+     "raw": "0.68 but de performance encaissé par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.18 encaissé par match sur la saison",
+     "value": 85,
      "weight": 7
     },
     {
@@ -1364,22 +1364,22 @@
   ],
   "minor_announcements": 14,
   "motivation_next": {
-   "competition": "Ligue Europa",
+   "competition": "Bundesliga",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 99 % de chances en cas de victoire, 78 % en cas de défaite, soit 22 points d'écart",
-     "value": 75,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 76 % de chances en cas de victoire, 60 % en cas de défaite, soit 17 points d'écart",
+     "value": 55,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Beşiktaş (Ligue Europa)",
+     "value": 83,
      "weight": 10
     },
     {
@@ -1402,8 +1402,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "5.2 jours depuis le match précédent connu",
-     "value": 80,
+     "raw": "2.9 jours depuis le match précédent connu",
+     "value": 30,
      "weight": 10
     },
     {
@@ -1417,11 +1417,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 100,
-   "home": true,
-   "kickoff": "2026-12-10T20:00:00Z",
+   "home": false,
+   "kickoff": "2026-12-13T18:30:00Z",
    "kind": "estimation",
-   "opponent": "Beşiktaş",
-   "value": 73
+   "opponent": "SV Werder Bremen",
+   "value": 59
   },
   "players_in_form": [
    {
@@ -1658,9 +1658,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 6,
      "25e (premier éliminé)": 6,
-     "8e (qualification directe)": 2
+     "8e (qualification directe)": 1
     },
-    "position": 4,
+    "position": 5,
     "teams": 36,
     "won": 4
    }
@@ -1827,5 +1827,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Bayer 04 Leverkusen",
- "updated_at": "2026-12-10T19:50:58Z"
+ "updated_at": "2026-12-10T20:05:54Z"
 }

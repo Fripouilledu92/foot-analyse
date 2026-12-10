@@ -96,8 +96,8 @@
     "nb_sources": 15,
     "personnes": [
      "Barcherini",
-     "Roefs",
-     "Régis Le Bris"
+     "Regis Le Bris",
+     "Roefs"
     ],
     "pourquoi": "Confirme le respect et la vigilance de l'adversaire envers le style de jeu de Sunderland.",
     "resume": "Ruben Amorim met en garde l'AC Milan avant d'affronter Sunderland en Ligue Europa.",
@@ -952,7 +952,7 @@
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
      "raw": "0-2 contre Tottenham Hotspur FC, buts attendus 0.71 à 1.40 ; 1-2 contre Liverpool FC, buts attendus 0.72 à 2.68 ; 1-0 contre Newcastle United FC, buts attendus 1.02 à 1.28",
-     "value": 30,
+     "value": 31,
      "weight": 10
     },
     {
@@ -968,14 +968,14 @@
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
      "raw": "performance 33/100 sur les 3 derniers matchs, 49/100 sur les 3 d'avant",
-     "value": 36,
+     "value": 37,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "0.74 but de performance par match sur les 3 derniers, 1.22 attendu contre ces adversaires ; 0.79 but par match sur la saison",
+     "raw": "0.74 but de performance par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 0.79 but par match sur la saison",
      "value": 29,
      "weight": 7
     },
@@ -983,8 +983,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.56 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.37 encaissé par match sur la saison",
-     "value": 47,
+     "raw": "1.56 but de performance encaissé par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.37 encaissé par match sur la saison",
+     "value": 48,
      "weight": 7
     },
     {
@@ -1047,8 +1047,8 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-     "value": 60,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
@@ -1133,22 +1133,22 @@
   ],
   "minor_announcements": 5,
   "motivation_next": {
-   "competition": "Ligue Europa",
+   "competition": "Premier League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Barrages (24 premiers) ; 100 % de chances en cas de victoire, 72 % en cas de défaite, soit 28 points d'écart",
-     "value": 94,
+     "raw": "objectif le plus en jeu : Maintien ; 65 % de chances en cas de victoire, 43 % en cas de défaite, soit 22 points d'écart",
+     "value": 77,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Milan (Ligue Europa)",
+     "value": 93,
      "weight": 10
     },
     {
@@ -1171,8 +1171,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "4.2 jours depuis le match précédent connu",
-     "value": 65,
+     "raw": "1.2999999999999998 jours depuis le match précédent connu",
+     "value": 15,
      "weight": 10
     },
     {
@@ -1186,11 +1186,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 100,
-   "home": false,
-   "kickoff": "2026-12-10T20:00:00Z",
+   "home": true,
+   "kickoff": "2026-12-13T14:00:00Z",
    "kind": "estimation",
-   "opponent": "Milan",
-   "value": 75
+   "opponent": "Nottingham Forest FC",
+   "value": 64
   },
   "players_in_form": [
    {
@@ -1326,12 +1326,12 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 6.7
+      "probability": 7.9
      },
      {
       "key": "top24",
       "label": "Barrages (24 premiers)",
-      "probability": 88.9
+      "probability": 90.2
      }
     ]
    },
@@ -1393,9 +1393,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 2,
      "25e (premier éliminé)": 2,
-     "8e (qualification directe)": -2
+     "8e (qualification directe)": -3
     },
-    "position": 13,
+    "position": 16,
     "teams": 36,
     "won": 2
    },
@@ -1573,5 +1573,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sunderland AFC",
- "updated_at": "2026-12-10T19:50:58Z"
+ "updated_at": "2026-12-10T20:05:54Z"
 }

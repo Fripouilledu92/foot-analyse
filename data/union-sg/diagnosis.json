@@ -561,15 +561,15 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.1 but de performance par match sur les 3 derniers, 1.47 attendu contre ces adversaires ; 2.56 but par match sur la saison",
-     "value": 85,
+     "raw": "2.1 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 2.56 but par match sur la saison",
+     "value": 84,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.85 but de performance encaissé par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 0.67 encaissé par match sur la saison",
+     "raw": "0.85 but de performance encaissé par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 0.67 encaissé par match sur la saison",
      "value": 85,
      "weight": 7
     },
@@ -641,7 +641,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 84
+   "value": 83
   },
   "internal_issues": [
    {
@@ -659,22 +659,22 @@
   ],
   "minor_announcements": 7,
   "motivation_next": {
-   "competition": "Ligue Europa",
+   "competition": "Pro League (Belgique)",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 94 % de chances en cas de victoire, 53 % en cas de défaite, soit 41 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Titre ; 100 % de chances en cas de victoire, 100 % en cas de défaite, soit 0 points d'écart",
+     "value": 10,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Lyon (Ligue Europa)",
+     "value": 30,
      "weight": 10
     },
     {
@@ -697,8 +697,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
-     "value": null,
+     "raw": "1.4 jours depuis le match précédent connu",
+     "value": 15,
      "weight": 10
     },
     {
@@ -711,12 +711,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 76,
+   "coverage_pct": 87,
    "home": false,
-   "kickoff": "2026-12-10T20:00:00Z",
+   "kickoff": "2026-12-13T17:30:00Z",
    "kind": "estimation",
-   "opponent": "Lyon",
-   "value": 88
+   "opponent": "Mechelen",
+   "value": 34
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -768,7 +768,7 @@
      {
       "key": "top8",
       "label": "Qualification directe (8 premiers)",
-      "probability": 80.4
+      "probability": 81.8
      },
      {
       "key": "top24",
@@ -830,9 +830,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 5,
      "25e (premier éliminé)": 5,
-     "8e (qualification directe)": 1
+     "8e (qualification directe)": 0
     },
-    "position": 6,
+    "position": 8,
     "teams": 36,
     "won": 3
    }
@@ -990,5 +990,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Union Saint-Gilloise",
- "updated_at": "2026-12-10T19:40:11Z"
+ "updated_at": "2026-12-10T20:05:54Z"
 }

@@ -654,7 +654,7 @@
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
      "raw": "2-1 contre Fulham FC, buts attendus 1.85 à 1.60 ; 0-0 contre Brighton & Hove Albion FC, buts attendus 1.46 à 1.20 ; 0-2 contre Hull City AFC, buts attendus 1.46 à 0.82",
-     "value": 66,
+     "value": 67,
      "weight": 10
     },
     {
@@ -677,16 +677,16 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.13 but de performance par match sur les 3 derniers, 1.15 attendu contre ces adversaires ; 1.74 but par match sur la saison",
-     "value": 55,
+     "raw": "1.13 but de performance par match sur les 3 derniers, 1.17 attendu contre ces adversaires ; 1.74 but par match sur la saison",
+     "value": 54,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.1 but de performance encaissé par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
-     "value": 70,
+     "raw": "1.1 but de performance encaissé par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+     "value": 71,
      "weight": 7
     },
     {
@@ -762,22 +762,22 @@
   "internal_issues": [],
   "minor_announcements": 18,
   "motivation_next": {
-   "competition": "Ligue Europa",
+   "competition": "Premier League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 100 % de chances en cas de victoire, 100 % en cas de défaite, soit 0 points d'écart",
-     "value": 10,
+     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 40 % de chances en cas de victoire, 23 % en cas de défaite, soit 17 points d'écart",
+     "value": 45,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Arsenal FC (Premier League)",
-     "value": 65,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -800,8 +800,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "5.2 jours depuis le match précédent connu",
-     "value": 80,
+     "raw": "2.8 jours depuis le match précédent connu",
+     "value": 30,
      "weight": 10
     },
     {
@@ -815,11 +815,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 100,
-   "home": true,
-   "kickoff": "2026-12-10T20:00:00Z",
+   "home": false,
+   "kickoff": "2026-12-13T14:00:00Z",
    "kind": "estimation",
-   "opponent": "Viktoria Plzeň",
-   "value": 49
+   "opponent": "Arsenal FC",
+   "value": 59
   },
   "players_in_form": [
    {
@@ -1022,9 +1022,9 @@
     "points_gap": {
      "24e (dernier barragiste)": 9,
      "25e (premier éliminé)": 9,
-     "8e (qualification directe)": 5
+     "8e (qualification directe)": 4
     },
-    "position": 1,
+    "position": 2,
     "teams": 36,
     "won": 5
    },
@@ -1211,5 +1211,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Bournemouth",
- "updated_at": "2026-12-10T17:50:52Z"
+ "updated_at": "2026-12-10T20:05:54Z"
 }
