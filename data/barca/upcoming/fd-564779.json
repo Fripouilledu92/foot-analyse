@@ -378,8 +378,35 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "depart-entraineur",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Juanfran Funes"
+     ],
+     "resume": "Málaga licencie l'entraîneur Juanfran Funes après une série de 15 matchs sans victoire en Liga.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "sevilla-malaga-liga-2026",
+     "confirme": false,
+     "date": "2026-12-07",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Score final du match de Liga 2026 entre le Séville FC et le Málaga CF : 6-1.",
+     "ton": "negatif"
+    }
+   ],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -639,7 +666,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -2019,14 +2046,14 @@
  "key": "fd-564779",
  "kickoff": "2026-12-12T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Málaga CF encaisse un nombre élevé de buts par match et présente des difficultés majeures sur le plan défensif. Leur solidité en fin de match et leur capacité à réagir en étant menés sont très limitées.",
+  "adversaire_fr": "Le Málaga CF encaisse un nombre élevé de buts par match et peine à se montrer dangereux offensivement. L'équipe reste sur une série de cinq défaites consécutives en Liga.",
   "available": true,
-  "conclusion_fr": "N/A. La victoire du FC Barcelona est estimée comme très probable par le modèle statistique du match.",
+  "conclusion_fr": "Le modèle statistique estime une nette supériorité du FC Barcelona pour cette rencontre. Le niveau de confiance est élevé en raison de l'écart important de forme et de classement entre les deux équipes.",
   "confiance": "moyen",
   "confiance_note": "L'IA proposait « élevé » ; ramené à « moyen » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le FC Barcelona vise la première place du classement de la Primera Division pour accentuer son avance en tête. Málaga CF lutte pour son maintien à la dernière position du championnat.",
-  "facts_hash": "b4426c291372",
-  "generated_at": "2026-12-09T18:37:24Z",
+  "enjeux_fr": "Le FC Barcelona vise la première place du classement et le titre en Primera Division. De son côté, le Málaga CF lutte pour son maintien à la dernière position du championnat.",
+  "facts_hash": "714efbba41df",
+  "generated_at": "2026-12-10T17:36:49Z",
   "joueurs_cles": [
    "Raphinha",
    "Lamine Yamal",
@@ -2037,12 +2064,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "L'écart très important entre la forme des deux équipes et leurs dynamiques de résultats justifie un niveau de confiance élevé.",
-  "rapport_de_force_fr": "Le FC Barcelona affiche une excellente forme et une supériorité nette dans toutes les statistiques de la saison. En comparaison, Málaga CF traverse une période très difficile avec cinq défaites consécutives.",
-  "scenario_fr": "Le FC Barcelona devrait dominer la possession et multiplier les occasions de but face à une défense fragile. Le modèle statistique indique une forte probabilité de victoire pour les visiteurs avec un score large."
+  "pourquoi_confiance_fr": "La confiance est élevée car l'écart de forme et de résultats entre le leader et la lanterne rouge est extrêmement prononcé.",
+  "rapport_de_force_fr": "Le FC Barcelona affiche une excellente forme et une nette supériorité statistique avec 2,73 points par match. À l'inverse, le Málaga CF traverse une période très délicate avec une série de défaites et une défense en grande difficulté.",
+  "scenario_fr": "Le FC Barcelona devrait dominer les phases de jeu et imposer un rythme offensif soutenu. Le Málaga CF tentera de résister mais pourrait rapidement céder face à la puissance offensive adverse."
  },
  "opponent": "Málaga CF",
  "opponent_fd_id": 84,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T16:38:49Z"
+ "updated_at": "2026-12-10T17:36:49Z"
 }
