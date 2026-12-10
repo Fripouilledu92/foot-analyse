@@ -300,6 +300,11 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnZoOS0yLUlPVUtjODNSZFh1UXdGanNybWtLeVN0VFRRcmE1dHZDVFpHTktQNVlabkEwTUNlWDk3TGg0NTExZlA3S0l3MVJnNTdXVW5UZ0FTTU84RmIyYV9XamJ5Vkk4N1dFcGhxTkptUDA0YjY0dnJ2T2p4WUNOcHBHWXI5ZHF6SXpZbmxDNFhTaFdxVXRSZ3JBenNLdE50Vkg5TU1qaFZSSG51c3c?oc=5",
       "media": "Tu Futbolero",
       "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5bUk3VjEtWk5fZ2FmamVCNzBHVHRpai1QVU9kQktKV1hyNjNSUElJdHp2UGdZaU9KUmM2bW9GbUFMU2t4a3poRHgyLW5MX1psbVhpclp0UGdjM3ZaaTJiUmxycmNuaWZCNTBaOU5uQVVyREYxMDRpYUJHTQ?oc=5",
+      "media": "Bulinews",
+      "reliability": "non classé"
      }
     ],
     "team": "TSG 1899 Hoffenheim",
@@ -391,25 +396,25 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.5,
-    "draw": 2.3,
-    "home": 6.2
+    "away": -7.3,
+    "draw": 2.4,
+    "home": 5.0
    },
    "implied": {
-    "away": 38.0,
-    "draw": 24.8,
-    "home": 37.2
+    "away": 36.8,
+    "draw": 24.7,
+    "home": 38.4
    },
-   "margin_pct": 12.0,
+   "margin_pct": 10.8,
    "model": {
     "away": 29.5,
     "draw": 27.1,
     "home": 43.4
    },
    "odds": {
-    "away": 2.35,
-    "draw": 3.6,
-    "home": 2.4
+    "away": 2.45,
+    "draw": 3.65,
+    "home": 2.35
    },
    "open": {
     "at": "2026-12-04T18:20:33Z",
@@ -419,9 +424,16 @@
      "home": 2.4
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-09T20:05:09Z",
-   "stale": true
+   "previous": {
+    "at": "2026-12-09T20:05:09Z",
+    "odds": {
+     "away": 2.35,
+     "draw": 3.6,
+     "home": 2.4
+    }
+   },
+   "seen_at": "2026-12-10T16:25:16Z",
+   "stale": null
   },
   "match": {
    "away_team": "TSG 1899 Hoffenheim",
@@ -1133,12 +1145,26 @@
    "events": [
     {
      "categorie": "blessure",
+     "cle": "blessure-olise-bayern",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Michael Olise"
+     ],
+     "resume": "Peur au Bayern : Michael Olise boite après la défaite contre le Slavia.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
      "cle": "anderlecht-hoffenheim-match",
      "confirme": true,
      "date": "2026-12-10",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 13,
+     "nb_sources": 15,
      "personnes": [
       "Conté",
       "Vítor Bruno"
@@ -1159,18 +1185,16 @@
      "ton": "neutre"
     },
     {
-     "categorie": "blessure",
-     "cle": "blessure-olise-bayern",
+     "categorie": "resultat_match",
+     "cle": "hoffenheim-hertha-resultat",
      "confirme": false,
      "date": "2026-12-10",
      "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
+     "impact": "moyen",
      "nb_sources": 2,
-     "personnes": [
-      "Michael Olise"
-     ],
-     "resume": "Peur au Bayern : Michael Olise boite après la défaite contre le Slavia.",
-     "ton": "negatif"
+     "personnes": [],
+     "resume": "Hoffenheim s'impose 2-0 contre le Hertha.",
+     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -1445,18 +1469,6 @@
      "personnes": [],
      "resume": "Résumé du match Cologne contre Hoffenheim se soldant par une défaite 2-1.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "hoffenheim-hertha-resultat",
-     "confirme": false,
-     "date": "2026-12-02",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Résumé du match Hoffenheim contre le Hertha se soldant par une victoire 1-0.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -2024,5 +2036,5 @@
  "opponent": "Anderlecht",
  "opponent_fd_id": 823977,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-10T14:38:12Z"
+ "updated_at": "2026-12-10T16:25:18Z"
 }
