@@ -1,6 +1,553 @@
 {
  "events": [
   {
+   "category": "autre",
+   "confirmed": true,
+   "first_date": "2026-12-04T09:04:49Z",
+   "impact": "faible",
+   "key": "audience-pape-leone-lazio-roma",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T15:33:23Z",
+   "persons": [
+    "Lotito"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 15,
+   "sources": [
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://www.gazzetta.it/Calcio/Serie-A/Roma/04-12-2026/lazio-e-roma-insieme-da-papa-leone-prima-del-derby.shtml",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-04T09:04:49Z",
+     "reliability": "reconnu",
+     "title": "Lazio e Roma insieme da Papa Leone: \"Noi uniti per dare l’esempio\""
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153186170/roma_e_lazio_dal_papa_cosa_succeder_durante_lappuntamento_con_leone_xiv/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T07:15:31Z",
+     "reliability": "reconnu",
+     "title": "Roma e Lazio dal Papa: cosa succederà durante l’appuntamento con Leone XIV"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153190019/papa_leone_incontra_lazio_e_roma_siate_ambasciatori_dello_sport_che_unisce/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T11:55:31Z",
+     "reliability": "reconnu",
+     "title": "Papa Leone incontra Lazio e Roma: \"Siate ambasciatori dello sport che unisce\""
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVFEzc1ZXQ3VrbXI3NDU4ZVluYUJtUUN6N0NfbUs5WkJWYkJpZXpGbHM2LXNmR29oYVlRT2NGcVFGeC1VcDBPMUFyVWNWc3h6b19mSWZSREVfYThyNVJwVGlGaDI4cjRiOEduT0pzckZDUWVqZldRTzNrZ29wRTdUdEg0bjBiNUczTG02aFZ0bnFYWlZNWDdncGptay1DLXpiM05IWkJZN0tYQ0k2V0Z4ZFl2VmxHWmZsSklyc0J5UUVmMnV2MUViZEdTTWtFT1BzQ1BTNjdDZUFjcEZiUHB6UkVYQmVxRU9jTmlEeWUyWGJUZC0wamfSAfsBQVVfeXFMTmFxam03T1R1czgteDZPWnVVdjBnV2dySE1ucWV1U0V3TDI0dEs5UFFFZ1Y4eEtLd2tfV0JhdG5yVEZWbmlLVGU4NkFWQ2JBUHAzVkRFY0FYSDFMY2IzdEhoWWlmWjlpYnJJUFU4WERxaGJVRXB6Y2h2S21NRVROV08wcXlKczVuUmRuZUJzLWxHY05wenI1R1ZVeVRBM09SMVloRFZOZGRpLTVfSFBfVjhTQnQtdnR0eUdiWXNrQnlaN2NyQ0NSNWVqN3pIQ2xmLXR4Nm5fVFBSY3FyellpWmdBbHlub3VlWEJ5UTdfdjlyU1Q1RWV2SmlkUjA?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T12:31:41Z",
+     "reliability": "reconnu",
+     "title": "Papst Leo empfängt Lazio und Roma: „Wetteifert darin, einander zu achten“"
+    },
+    {
+     "domain": "reuters.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUsxZkU4VDVBS0RZUmFKUXJDUTJ4V1ViaTRzdzVYQ1BPUVpXSUVuWnZFN2xmV3Y5RWRBdHkxTVlHTnA0YVNQVldBai1jbjVTZy1fUFZVTWNjZUtPQS1vcnB3OG9zTHRfRWVicWF5MVpIVUs1X0ZES2Izd2dJWWFzWkl3MTZSc3ZhQmpxZGhPLWduQjZLM3NFMVdvamJPNjJXXzlMei1Lc3R5RmE0UFhObEJtcXVqWkE?oc=5",
+     "media": "Reuters",
+     "published_at": "2026-12-10T12:39:43Z",
+     "reliability": "reconnu",
+     "title": "Pope Leo plays peacemaker as Lazio, Roma prepare for fierce football derby"
+    },
+    {
+     "domain": "repubblica.it",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNT3AyZ3ZMWVQ3WjRjSHJub2swRGRSRURkNzBJUzBWNkJrWmVZOWRUQzYyWmg1aVN4LXg0Rk54dkJqZ3lDMjRNNjNHYVBad2EyR0l3Y2FyZ0FyU3dPOVR0SnFRaXpKZG1NVDYyaW4xcTVwaGxsVlhPbDRhYzRkUzdXZWdyXzc0N0NmZWlOVmQ0TUtGdEk4bHhfNlFsNEVIRlVJaTM5UWNWLUQ1OFktU0xNc3hUa2hXY3M2WjJZdjVNWFJQMF90MmhYMzZHam5hdXpLUml1bHpDT2xja0o0TzA0WHM1dTFqM25kMTdWUENFT0w?oc=5",
+     "media": "la Repubblica",
+     "published_at": "2026-12-10T12:41:00Z",
+     "reliability": "reconnu",
+     "title": "Pope receives Roma and Lazio ahead of derby: 'Play with passion; there is no victory without respect'"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/10-12-2026/papa-leone-riceve-lazio-e-roma-e-benedice-il-derby-maglie-autografate-in-dono.shtml",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T13:27:29Z",
+     "reliability": "reconnu",
+     "title": "Papa Leone riceve Lazio e Roma: \"Gareggiate nello stimarvi a vicenda\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/papa-leone-xiv-riceve-lazio-roma-vaticano-bello-vedervi-pace-derby-speciale-2302328",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-10T13:37:41Z",
+     "reliability": "reconnu",
+     "title": "Papa Leone XIV riceve Lazio e Roma in Vaticano: \"Bello vedervi in pace, il derby è sempre speciale\""
+    },
+    {
+     "domain": "sofoot.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGhLbk9lTzJxYmNibmtoa1J6MmlIb1JrUTI1MU02V2lVMFdoWkRCRjZQYnBTU0NHXzRKeWYwVUhnUXkxWXU4UTFWREg5Y3VveU9pYkN5ZVhIRG5UenRKSGl1UFF6SV9WLWpjbWlpV1lhMkpFYWZhRjdpNjhuVFg3eWkta1pOeXBROHUyLV9SZDhVZWJTSEZ2SU5qdjFuS29QTEhfcEhqX05NZHYwamRHdjZ6WnY?oc=5",
+     "media": "SO FOOT.com",
+     "published_at": "2026-12-10T13:38:11Z",
+     "reliability": "reconnu",
+     "title": "Le Pape a reçu les joueurs de la Lazio et de la Roma"
+    },
+    {
+     "domain": "bbc.co.uk",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qRlJRVjV3dzJvUklMLXltdHhVQlIxQld0SUtucG9SZDQxVFBlQ25Jd2YyWERuNGlDOHMwdUs0OXdkZGZIektDc3RGWlVFQXhvcjlHNHVwb3QtcFQ5ODBWRUljTDllSEUz?oc=5",
+     "media": "BBC",
+     "published_at": "2026-12-10T14:56:53Z",
+     "reliability": "reconnu",
+     "title": "Pope Leo hosts Lazio and Roma squads ahead of derby"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-lotito-visita-santo-padre-abbiamo-chiesto-umilmente-benedizione-2302366",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-10T15:00:00Z",
+     "reliability": "reconnu",
+     "title": "Lazio, Lotito dopo la visita al Santo Padre: \"Abbiamo chiesto umilmente la benedizione\""
+    },
+    {
+     "domain": "nytimes.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXhUWENYN1ozVWExNi1tbWRnaHNtczdQdTNuMzcwUHNuUFBWTjhBX2RjMkV1aDd6SEZHNE9MeGpsMlNaLWtUeDBDNHFrTERPTlpobDNpYk9HSi1lUUF1TUcyUVFxLWhRa2hpRzFqUDZ6UkN3VHI0WEdrS19fem5xQXMyb25kZ1k2V2NOS3pLcw?oc=5",
+     "media": "The New York Times",
+     "published_at": "2026-12-10T15:19:45Z",
+     "reliability": "reconnu",
+     "title": "Pope Leo XIV urges Lazio and Roma to come together ahead of crunch derby game"
+    }
+   ],
+   "summary_fr": "Le pape Léon reçoit la Lazio et la Roma.",
+   "tone": "positif",
+   "why_fr": "Cette rencontre institutionnelle renforce l'image des clubs mais n'a pas d'impact sportif direct sur le terrain."
+  },
+  {
+   "category": "autre",
+   "confirmed": true,
+   "first_date": "2026-12-07T13:26:27Z",
+   "impact": "moyen",
+   "key": "avant-match-lazio-derby-serie-a",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T14:45:08Z",
+   "persons": [
+    "Gattuso"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 9,
+   "sources": [
+    {
+     "domain": "gazzetta.it",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcjNrcmUxd2VjamFYYTloSWF4Q3VQLWVTY0wyNUw1VDBmWV9RVDI3cUROZnBKUnhwZUdrOVFxM3doNWduSEI0X2VPRDZZLXRkeG8wcTRDeXYxeG83bHFjUDZseG83bzBjcHlEcnA5UWo0NUt2eXdwOFRFX0dodDdmb0t0a2pxOHZ4N1VpUk5sVFYzUWdvb1BnWlNmTlRnVlNubG4wSVJyMTJscU9pVG5JdDN0VzdRRXVxRWlrMEdNaG15NTJlOFVJRy1vVFhTSlFLalo1c0l6T0ptdEdTek80ZTdPazEwVVVLVXBWWtIB8gFBVV95cUxQMVVBdHBvY2R1eHBrQlM2QTVvdE9hR2hSc21ZLUxGc3U4LTk2TWlvcDZyN0IwZ1d0ZjRoaXVZdS1pX3c3VjRqOHF2QkFPY19iZGctd0dtZ3E0bG1maHpTQWtDMXRFQTU1bU5vWUlJaDFfS2FVdmtXYjhVUzFqMU5BazdqVjVwVlpmZFJPWi1nb3FKLXU4S3UtcHZHc1diamxkenlSbVptdmwybzkwM2VpWDVDRnMzaE40cGpRSG4zVmdKa2ZKZkl6TDdGV1FIdzZOT1BqWTh6TGcxNG41b3NWWHBOYlVEdFBTQm9KTmxyVVQ5dw?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-07T13:26:27Z",
+     "reliability": "reconnu",
+     "title": "Eine Lazio wie noch nie: Erste 14 Spieltage ohne Niederlage. Und jetzt das Derby. Gattuso: „Es ist verboten, darüber zu sprechen“"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153185470/larbitro_del_derby_lazio-roma_le_indiscrezioni_chi_pu_essere_il_direttore_di_gara_di_domenica/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T06:46:27Z",
+     "reliability": "reconnu",
+     "title": "L’arbitro del derby Lazio-Roma, le indiscrezioni: chi può essere il direttore di gara di domenica"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/10-153186153/olimpico_da_60mila_e_nuovo_show_della_curva_nord_lazio-roma_sar_uno_spettacolo/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T07:25:44Z",
+     "reliability": "reconnu",
+     "title": "Olimpico da 60mila e nuovo show della Curva Nord: Lazio-Roma sarà uno spettacolo"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/10-153189394/l_arbitro_del_derby_lazio-roma_maresca_marcenaro_per_napoli-milan/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T11:29:38Z",
+     "reliability": "reconnu",
+     "title": "L'arbitro del derby Lazio-Roma è Maresca. Marcenaro per Napoli-Milan"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-roma-orsato-sceglie-maresca-arbitro-derby-rossi-polemica-2302337",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-10T13:06:40Z",
+     "reliability": "reconnu",
+     "title": "Lazio-Roma, Orsato sceglie ancora Maresca: arbitrò l'ultimo derby. Due rossi e qualche polemica"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRjVrbmk0bEpNQzZ3WjMzTVlQNEM0S0d6ZHVvb0lrSlJlZWhJQ3VsSDBzcUgzZEF2LVFHdzczU0c2MVhnYUZRQ3FxNXBmb05lS3Z3RllBSlhUNXl2eUxBSTV6dmQ1elpfZUstNV9JY2tPR3FaS0U4UDdxb2lRX1k2SG9mN0JzclRyejFaLWI2MWdaUTVkYlBCZE8yMTdZTklKZUNldUFJQ1JGTzh5RFpaUjZtNnlTTEs2VHIzaU9tSHUyZThfb3dGQUpEV29EcmdjRUs5LdIB2gFBVV95cUxNTVVydVlMNXp5VnF2d0Y3aGpJeDA2R080anNzbHdIZHNpZWFEcnJqZTE3MFU3SF9QN2RHYzhxWEp0dHlTc1g4LV9qeWxlYjREMXNZcU5ZWnlVeTdGMHlWSjFETjhDMWxSaVBRcFlDR0Z4NnlabDYwTzdSNlFKN2FFU1ZwM3lGTkRzN3MxV0wzS0hjdGNJSF9pNWZtbXEwZEpEcWdURDl1UnVUdkxyQVZGZkhHWU9fZVZKQ3YyMVJVTFZKelhwbE9Dd0N0S1lJampETlN3R2pRYjFWQQ?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T13:49:53Z",
+     "reliability": "reconnu",
+     "title": "A Capital clash never seen before: Lazio and Roma first and second ahead of the derby, it has never happened"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTFRuNkJ5YUoyNC1fcy1mNnFEOG5WR1dpS3l3LWFybzQwNk55Z01MclRFUFJNXzBhMGpxWl9McXVoYmd1aUZHeXhrRmJKSHRJN3hPajdmeTZCUm9iMzhXQ285VjRJcy1STG5oMTd1NThFYVJWSS1wdXVOZmJia0hoSXNJSEVmYkdfUTQ2X3E4VFJGNG5kT1pXNXFvd0tpcXdlY2FkUnlNd1lCYXBSOHRCNzZ0Tkw0MzluN2h2UjctcUhFUU51RDVLZXVrUEs4NlVMOXhGdkJqdWtjSWvSAeABQVVfeXFMTXdnSmlIek1iajc1dTlLOTVLeXZGblFXR3d3NXdodUdlQk5xeXlUcjlaNVduN09LWURjMC10SjdtQUxkMjNoMUVGTWpmdVN6QU5LNDhRRmdueEREYVFxTUMwYjJOTXVJRzlHeWg2UzE4a0t6V0RhWEdQZGgxSW0wZkxIckpteUVQVEsweDBMaEE5SHFjZ0ROU2N5b3BfbnBBaU5JVzdTLTFIX2Y0NnF2T3I4ZUxOUUlEbG94aEdiak9jX1VTdHpyc1YwcnZ2SnhLVW0xQThhbS1QczlXVTlSUUg?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T13:49:53Z",
+     "reliability": "reconnu",
+     "title": "Noch nie dagewesenes Hauptstadt-Duell: Lazio und Roma als Erster und Zweiter im Derby"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/pisilli-avvicinarsi-derby-roma-incredibile-dybala-mette-soggezione-2302359",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-10T14:38:50Z",
+     "reliability": "reconnu",
+     "title": "Pisilli: \"Avvicinarsi al derby di Roma è incredibile. Dybala ti mette un po' in soggezione\""
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/10-12-2026/lazio-e-roma-prima-e-seconda-al-derby-non-era-mai-successo.shtml",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T14:45:08Z",
+     "reliability": "reconnu",
+     "title": "Una sfida Capitale mai vista: Lazio e Roma prima e seconda al derby, non era mai successo"
+    }
+   ],
+   "summary_fr": "L'arbitre désigné pour officier lors du derby Lazio-Roma est Maresca.",
+   "tone": "neutre",
+   "why_fr": "Le choix de l'arbitre est un élément déterminant pour la gestion disciplinaire et le déroulement du match."
+  },
+  {
+   "category": "blessure",
+   "confirmed": true,
+   "first_date": "2026-12-03T08:39:31Z",
+   "impact": "moyen",
+   "key": "incertitude-taylor-tavares-atalanta",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T13:39:17Z",
+   "persons": [
+    "Adam Marusic",
+    "Gennaro Gattuso",
+    "Josip Sutalo",
+    "Nuno Tavares",
+    "Taylor",
+    "de Boer"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 15,
+   "sources": [
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1duakp1WDNjU1Y1V3ZhUVVUQktueFpNRkpCWm5UUTFOeVdLTEVTTE5ubmtySW9yYmZSM0lNbDVFWmw5TlJlZ0hOMDJNVk9MVFd0bl93MWREVnh4dHN0MTdfRWN5dHFfZ09wYUJGSVpYbWwxZHRYcmFpa2hTVXpadDJRYmM2YUZVbDVEbDlyQm5KN3NGa09qWks5bUJLNC13VENfZ0VLaThlenhkVTVjNHRVVDI0bWRoYk9ITF9QaFhSVDhLR2RtVG9IUkFVQdIBzgFBVV95cUxNc1duakp1WDNjU1Y1V3ZhUVVUQktueFpNRkpCWm5UUTFOeVdLTEVTTE5ubmtySW9yYmZSM0lNbDVFWmw5TlJlZ0hOMDJNVk9MVFd0bl93MWREVnh4dHN0MTdfRWN5dHFfZ09wYUJGSVpYbWwxZHRYcmFpa2hTVXpadDJRYmM2YUZVbDVEbDlyQm5KN3NGa09qWks5bUJLNC13VENfZ0VLaThlenhkVTVjNHRVVDI0bWRoYk9ITF9QaFhSVDhLR2RtVG9IUkFVQQ?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-03T08:39:31Z",
+     "reliability": "reconnu",
+     "title": "Lazio, Taylor and Tavares still doubtful for Sunday"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWNwenVWV0ZJMm5WWlkybG5vWUFkc0tYME96SkdoRkRRUmNNRUtrUnB2Z2VCT0ZMOV9JTDQ1Z1A1TmFaeHUydXB4cXhGN19VZ1BfRkIxaU00WTZyYm9ncnF5b3d5MWhjM3VrM2pBR0ZtSmRwUUZyX0ZDZXQteVZKb0o2a0RNMFBtOGc3b3liVEJGa2l0UGtqc0N1ZmV2RzdKWlZ3eXZNUm1zbXY2dVlETHVid3hiSXJKUi1wZjVwS0FlSklXeUZwNHVDdjQtdlJmM0lCSjRCa3gwQUx5NkV1X3ZIaEJPcDdE0gHoAUFVX3lxTFAxY3B6dVZXRkkyblZaWTJsbm9ZQWRzS1gwT3pKR2hGRFFSY01FS2tScHZnZUJPRkw5X0lMNDVnUDVOYVp4dTJ1cHhxeEY3X1VnUF9GQjFpTTRZNnJib2dycXlvd3kxaGMzdWszakFHRm1KZHBRRnJfRkNldC15VkpvSjZrRE0wUG04ZzdveWJUQkZraXRQa2pzQ3VmZXZHN0paVnd5dk1SbXNtdjZ1WURMdWJ3eGJJckpSLXBmNXBLQWVKSVd5RnA0dUN2NC12UmYzSUJKNEJreDBBTHk2RXVfdkhoQk9wN0Q?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-03T08:39:45Z",
+     "reliability": "reconnu",
+     "title": "Lazio: Taylor und Tavares für Sonntag weiter fraglich"
+    },
+    {
+     "domain": "sport.sky.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTYxRTh4MTk0N2M4NE94ZHdONnZ4SFJsaWlVZFozRXBlTFJHb2lEcktXSU1XVW9iQXplNGRORFFDV0hRdDRMTzFjNFMwRXBqUm9IZ1dBcjAzX0l6Tng1NW92UmNfMWlYcGRjU0RHZURncDR4SHh4a3BwcVlrZEVoTTBIdlUwU3oxdmYzMXFXbWR3SUctRjk5eldDWDRqWEdfc29rSw?oc=5",
+     "media": "Sky Sport",
+     "published_at": "2026-12-04T11:53:06Z",
+     "reliability": "reconnu",
+     "title": "Lazio, le news su Tavares e Taylor in vista dell'Atalanta"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-taylor-tavares-parzialmente-gruppo-gestione-atalanta-derby-2300513",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-04T23:59:00Z",
+     "reliability": "reconnu",
+     "title": "Lazio, Taylor e Tavares ancora parzialmente con il gruppo: la gestione fra Atalanta e derby"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/taylor-top-lazio-de-boer-sono-mentore-giocatore-2300526",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-05T00:08:15Z",
+     "reliability": "reconnu",
+     "title": "Taylor al top alla Lazio, de Boer: \"Sono stato il suo mentore, è un grande giocatore\""
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRGdzNzZsX0dYV3lXaURzV3hmS1lpNVVRYTNoS1pnRUxUTFkxS194SDdkdkFDM09QeUVPTDZzMklqS0RmWW5RWVJublhYSlFaTFJhejZLb3hCR2ttLVRWc3NqRC1JazdrWnZDS21BalZjeUxZdVpqNGpzU2RMUjRIMV9HZGQ4dzdjcnpVR3ZtbFA5Nm5Calo3bFctOEFSU0NRUldidFdjVDJVd29yNzZ6dllWT1lfSDhHdTlLSTBuY3ZrNWdkd2pYTEVRWUxBRmhMcjZqTE9aSW5TUTFzQnNwYdIB4AFBVV95cUxQRGdzNzZsX0dYV3lXaURzV3hmS1lpNVVRYTNoS1pnRUxUTFkxS194SDdkdkFDM09QeUVPTDZzMklqS0RmWW5RWVJublhYSlFaTFJhejZLb3hCR2ttLVRWc3NqRC1JazdrWnZDS21BalZjeUxZdVpqNGpzU2RMUjRIMV9HZGQ4dzdjcnpVR3ZtbFA5Nm5Calo3bFctOEFSU0NRUldidFdjVDJVd29yNzZ6dllWT1lfSDhHdTlLSTBuY3ZrNWdkd2pYTEVRWUxBRmhMcjZqTE9aSW5TUTFzQnNwYQ?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-05T15:01:14Z",
+     "reliability": "reconnu",
+     "title": "Lazio, latest on Taylor, Tavares, Marusic and Sutalo ahead of Atalanta"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ2ZVZldYc2NHZm1TQy1xRWd0VFlkWmVnYUVncUs1dW4zVGtTNnNMcU9yTVBIajB0VU1maEpJMkktUDBZRm42REY4Q1dpODZjdmpEYU9PdmxFQzJqQXBRWFBwVGlMb2JxR0EycElhUE5kSFJGeXlHak5rTU9xOTk2UXUtNDNVMVNqall4VWdBMzh2T2hTd2JXeHFlZlItNllqVzhRc0dJWGFWMWdXRUgxZ3U3czIyQ095ejBiRlpWTXkydXJzVXFUc3A0MFh6TGtnbW95ZEFCdm1tT1M5cmNSczdFTUVRdi1JNExFOE1xMmNkNFNfamU1MUtFYUJOYnlGVks2SEtKQdIBhwJBVV95cUxOZ2ZVZldYc2NHZm1TQy1xRWd0VFlkWmVnYUVncUs1dW4zVGtTNnNMcU9yTVBIajB0VU1maEpJMkktUDBZRm42REY4Q1dpODZjdmpEYU9PdmxFQzJqQXBRWFBwVGlMb2JxR0EycElhUE5kSFJGeXlHak5rTU9xOTk2UXUtNDNVMVNqall4VWdBMzh2T2hTd2JXeHFlZlItNllqVzhRc0dJWGFWMWdXRUgxZ3U3czIyQ095ejBiRlpWTXkydXJzVXFUc3A0MFh6TGtnbW95ZEFCdm1tT1M5cmNSczdFTUVRdi1JNExFOE1xMmNkNFNfamU1MUtFYUJOYnlGVks2SEtKQQ?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-05T15:01:46Z",
+     "reliability": "reconnu",
+     "title": "Lazio: Das Neueste zu Taylor, Tavares, Marusic und Sutalo vor Atalanta"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://www.gazzetta.it/calcio/fantanews/05-12-2026/lazio-le-ultime-da-gattuso-su-taylor-tavares-marusic-sutalo-in-vista-atalanta.shtml",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-05T16:00:52Z",
+     "reliability": "reconnu",
+     "title": "Lazio, le ultime su Taylor, Tavares, Marusic e Sutalo in vista dell'Atalanta"
+    },
+    {
+     "domain": "sport.sky.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazdrTkhfMW1ZNTBJLUVJeHZ2MnhkanpOU29Fc1Q4ajV4ZG95UHV3Zk9mcENES0gzY2pQSHBfYXExM2Q4N1JLMFFUREYzN2Q1amNiX1k5Vl9VamtQSl8wWDhZNVFkM01kWHkxLUQ2SE5CR1lRMXMycFNQcE16dGxiOVhQUkdKQ1NOeUZCaWc2eXRfcl9fYV9BYw?oc=5",
+     "media": "Sky Sport",
+     "published_at": "2026-12-07T11:29:53Z",
+     "reliability": "reconnu",
+     "title": "Lazio, nel derby tornano Taylor e Tavares"
+    },
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153135853/taylor_si_scalda_per_il_derby_e_la_lazio_sorride_per_tavares_si_aspettano_garanzie/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-08T08:58:44Z",
+     "reliability": "reconnu",
+     "title": "Taylor si scalda per il derby e la Lazio sorride. Per Tavares si aspettano garanzie"
+    },
+    {
+     "domain": "sport.sky.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmNieTJFZ29oTDc1ZFJSR2lRZ1J6eUhxUWkycU5POXBBTW5Yc0lhXy1ZckliaHA4YjBVOTBDUmdnM3MxM01FSng1d1RvZUZVSnA5WTdIbU5EVF9OVHI0dlZDZEhGUGhsOTREMkdhWVdOdHVNcXNnZE9DTmVTcGtoMHhtS0N1SEdCWTY2d09wOA?oc=5",
+     "media": "Sky Sport",
+     "published_at": "2026-12-08T14:26:43Z",
+     "reliability": "reconnu",
+     "title": "Lazio, valutare le condizioni di Tavares e Taylor"
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://www.gazzetta.it/calcio/fantanews/10-12-2026/lazio-le-ultime-di-formazione-in-vista-del-derby.shtml",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T10:03:07Z",
+     "reliability": "reconnu",
+     "title": "Lazio, le ultime verso il derby: idea Taylor da titolare. Tavares ancora in dubbio"
+    }
+   ],
+   "summary_fr": "Lazio donne des nouvelles de Tavares et de Taylor en vue du match contre l'Atalanta.",
+   "tone": "neutre",
+   "why_fr": "L'incertitude autour de la condition physique de ces joueurs peut perturber la préparation tactique pour la rencontre."
+  },
+  {
+   "category": "autre",
+   "confirmed": false,
+   "first_date": "2026-12-10T13:10:18Z",
+   "impact": "faible",
+   "key": "c6b88794cb07c839",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T13:10:18Z",
+   "persons": [],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/svolta-lazio-capolista-svincolati-potevano-2302339",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-10T13:10:18Z",
+     "reliability": "reconnu",
+     "title": "La svolta della Lazio capolista pure grazie a tre svincolati. Potevano essere anche quattro"
+    }
+   ],
+   "summary_fr": "Analyse du parcours de la Lazio leader, en partie grâce au recrutement de joueurs libres.",
+   "tone": "positif",
+   "why_fr": "Cet article analyse la stratégie de recrutement du club sans influencer le prochain match."
+  },
+  {
+   "category": "declaration",
+   "confirmed": true,
+   "first_date": "2026-12-02T05:57:27Z",
+   "impact": "moyen",
+   "key": "declaration-scudetto-lazio",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T10:22:16Z",
+   "persons": [
+    "Hernanes",
+    "Viviano"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 6,
+   "sources": [
+    {
+     "domain": "marca.com",
+     "lang": "es",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXBuT3IxUDlVcDg4ZVZLREpReEpsUVk0ZFBPV2x0c0ZaRHVULWI4X09tUjVfMVVPdVE4QVhxRlBRM0s3c0tXd2FwbVo2NnJhbjhxYkhIQmR4NTdKWWRYbFNpVlpORTNWYjBUdTRzVXFFSGQzMDRzR1oweHl6NTZjdmVzWnd2MDVteDRldjBYdV9kUWpaX003NUdsVUhTS2N1LVByRnhGZEtNOVVPOXRjVlRlZ0NGRUhzUUZWSVBsNVJKa0pGcWRWV3B2NFlnZ9IBzgFBVV95cUxNVk1IaGlQUW9hZFkyclFBdnZRUmtyYzlVZEk3YjBhY05YdHpXdE9hMXVuUjFQNVRkVm5YNVZHQ2pDRExua19ZTFpQd2QwRkk2Z190QTdWTzI0NEhUeDFqNFJiTE0xSjV0emJEbnY1c1N6VXpGVVhPekFmS0F2VkhhOFY2Rk5CTDZFN0RSbmdRNmlpTkdIempSSV90aTFrUWhDX3JwM2EwaEdvNkhBMEJIemVGdjM3MzNFYk9ORUtnOXZkVTh0NHdEdURnRTN3Zw?oc=5",
+     "media": "MARCA",
+     "published_at": "2026-12-02T05:57:27Z",
+     "reliability": "reconnu",
+     "title": "La Lazio sobrevuela el Scudetto 27 años después: “No olvido lo que se decía a principio de temporada”"
+    },
+    {
+     "domain": "video.gazzetta.it",
+     "lang": "it",
+     "link": "https://video.gazzetta.it/fd7795f4-24bd-4920-9492-586092dd7xlk/fd7795f4-24bd-4920-9492-586092dd7xlk",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-04T18:28:40Z",
+     "reliability": "reconnu",
+     "title": "Viviano: \"La Lazio non lotterà per lo scudetto, il Como chiuderà avanti alla Juve\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/scalvini-sicuro-roma-lazio-contenderanno-scudetto-inter-fine-2301112",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-06T23:53:00Z",
+     "reliability": "reconnu",
+     "title": "Scalvini sicuro: \"Roma e Lazio si contenderanno lo scudetto con l'Inter fino alla fine\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlhubjJZdmxIcnFKcDFNLXV6SGJPYlZKWjlESlZmZEd4ZGtxaV9FRE9PNTR4MG9xQ3l6aEFzTXlYSGhnMWZic3N6RFAtVVQ0OFc5c3VwT2pET08tUFcwRmJiaGpjRk1ibHFTaDdnWkd4MVgyWko3RTZIYXAwVkdUSXlNTExOMGxLTWlFUi1Xd2F5RWI3bHpOelJWWTV2ZGU0aFBPSlF3UEpKekk?oc=5",
+     "media": "TUTTOmercatoWEB",
+     "published_at": "2026-12-08T07:50:08Z",
+     "reliability": "reconnu",
+     "title": "Hernanes incorona la Lazio: \"Può vincere lo Scudetto, ha superato l'ultimo esame\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1djZkdrS2hlbGdjWVZXM21tVmVZbDczU1E5M2dveFdXbFgwNTBySjg3Q3E0Zl9SS0hRMF9RNWwycTg2U2swTExZcG5RdDh4MU56YXZuOGluRGdISGs5OUhadkRKa1ljcTRBUzNqUWJ1dFhYRXBlQmktSlRiek9SZWJ4OEFDOXcxa3ZHU25xRnpIZ18zZ3BDSFR3TWhVaWlxWGtIRGJR?oc=5",
+     "media": "TUTTOmercatoWEB",
+     "published_at": "2026-12-10T10:22:16Z",
+     "reliability": "reconnu",
+     "title": "Arthur: \"La Lazio vincerà lo scudetto. Il più forte affrontato in Serie A? Barella, ti scappa sempre\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT1djZkdrS2hlbGdjWVZXM21tVmVZbDczU1E5M2dveFdXbFgwNTBySjg3Q3E0Zl9SS0hRMF9RNWwycTg2U2swTExZcG5RdDh4MU56YXZuOGluRGdISGs5OUhadkRKa1ljcTRBUzNqUWJ1dFhYRXBlQmktSlRiek9SZWJ4OEFDOXcxa3ZHU25xRnpIZ18zZ3BDSFR3TWhVaWlxWGtIRGJR?oc=5",
+     "media": "TUTTOmercatoWEB",
+     "published_at": "2026-12-10T10:22:16Z",
+     "reliability": "reconnu",
+     "title": "Arthur: \"La Lazio vincerà lo scudetto. Il più forte affrontato in Italia? Barella, ti scappa sempre\""
+    }
+   ],
+   "summary_fr": "Arthur déclare que la Lazio va remporter le Scudetto.",
+   "tone": "positif",
+   "why_fr": "Ces déclarations élogieuses d'un joueur extérieur témoignent de la forme et du statut de la Lazio dans la course au titre."
+  },
+  {
+   "category": "resultat_match",
+   "confirmed": true,
+   "first_date": "2026-12-05T16:11:41Z",
+   "impact": "fort",
+   "key": "autre",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T07:51:37Z",
+   "persons": [
+    "Gattuso",
+    "Hysaj",
+    "Lotito",
+    "Provedel",
+    "Zaccagni"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 4,
+   "sources": [
+    {
+     "domain": "eurosport.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPeHlDWWY3ZjlJNjVqVW5PNDhYT3c2SWpILU52TWx3LWJKUzBzeV9URkp0TGZhdUkyM09ORmt0cDRyMUF3WTI3QzU1RWFWREtiT0FCS1hwMTVtVUNKMHZscUU4RlpDcGVLTVZXdERpYXgxd3NpbVNUWllKQzBaRTZNSkFyOFZkektSX0FaeUJsU29qTlJSNDhYbkJzZkhDMElNVEJEQkhrOWFya3F1aDg2NzZycmwySzFKRndSaXhpY3hTNTlpaENhU0tCZHVRaS10TnliSEl1WENsR2xlYnZZX2xZaVJhSkV3dVp3NUl2ZWpVcmJSZExPWV84ZC1DXzVYSHRHUFhYelRlUW9JNWlZcThaTlZwQmdWWDZfZm0ya0lFcnRsbzlv?oc=5",
+     "media": "Eurosport.it",
+     "published_at": "2026-12-05T16:11:41Z",
+     "reliability": "reconnu",
+     "title": "Gattuso: \"Arriviamo a 40 punti e festeggiamo in un posto costoso, pago io\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/hysaj-quando-andato-via-stretto-mano-lotito-gattuso-giusto-lazio-2301664",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-08T13:08:00Z",
+     "reliability": "reconnu",
+     "title": "Hysaj: \"Quando sono andato via ho stretto la mano a Lotito. Gattuso uomo giusto per la Lazio\""
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/serie-a/hysaj-legame-lazio-zaccagni-chiama-spesso-sentito-provedel-2301766",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-08T18:52:58Z",
+     "reliability": "reconnu",
+     "title": "Hysaj e il legame con la Lazio: \"Zaccagni mi chiama spesso. E ho sentito Provedel\""
+    },
+    {
+     "domain": "gazzetta.it",
+     "lang": "it",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEpjZVNaSWswS2VWbEh2QmY0UzFBSVBNdFUxT0c2WTlqQUp6S1VLc3VoUW92cy1sVXNmSUtzMXpUcFFGUVJTX2FpZ3FXcTVSNlRwU1ItS1BVZ2kweVFfT3I1YmdwVm1KaUR1MlR6eHVvRjBRUGdyb1BTaDYxRlBOVg?oc=5",
+     "media": "La Gazzetta dello Sport",
+     "published_at": "2026-12-10T07:51:37Z",
+     "reliability": "reconnu",
+     "title": "Lazio - Lecce: 3-0 | Serie A - Risultati"
+    }
+   ],
+   "summary_fr": "Victoire de la Lazio 3-0 contre Lecce en Serie A.",
+   "tone": "positif",
+   "why_fr": "Le résultat final d'un match officiel confirme la dynamique sportive et le classement de l'équipe."
+  },
+  {
+   "category": "declaration",
+   "confirmed": false,
+   "first_date": "2026-12-10T07:36:10Z",
+   "impact": "fort",
+   "key": "frattesi-renaissance-lazio-gattuso",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-10T07:36:10Z",
+   "persons": [
+    "Frattesi",
+    "Gattuso"
+   ],
+   "reliability": "moyenne (un seul média reconnu)",
+   "source_count": 1,
+   "sources": [
+    {
+     "domain": "corrieredellosport.it",
+     "lang": "it",
+     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/10-153186383/frattesi_da_grande_ha_vissuto_il_derby_lazio-roma_a_tutte_le_et/",
+     "media": "Corriere dello Sport",
+     "published_at": "2026-12-10T07:36:10Z",
+     "reliability": "reconnu",
+     "title": "Frattesi da grande: ha vissuto il derby Lazio-Roma a tutte le età"
+    }
+   ],
+   "summary_fr": "Frattesi s'apprête à guider l'équipe de Gattuso en tant que leader pour défendre la première place lors du derby.",
+   "tone": "positif",
+   "why_fr": "Le rôle de leader endossé par Frattesi est crucial pour galvaniser l'équipe dans sa quête de maintien au sommet."
+  },
+  {
    "category": "avant_match",
    "confirmed": true,
    "first_date": "2026-12-02T16:23:09Z",
@@ -322,188 +869,6 @@
    "summary_fr": "Le Milan est le seul grand club qui dépensera en janvier, contrairement à l'Inter, la Lazio, la Roma et Como.",
    "tone": "neutre",
    "why_fr": "L'absence de transferts prévus en janvier ne perturbe pas immédiatement le groupe actuel."
-  },
-  {
-   "category": "vie_du_groupe",
-   "confirmed": true,
-   "first_date": "2026-12-05T16:11:41Z",
-   "impact": "faible",
-   "key": "autre",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-08T18:52:58Z",
-   "persons": [
-    "Gattuso",
-    "Hysaj",
-    "Lotito",
-    "Provedel",
-    "Zaccagni"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 3,
-   "sources": [
-    {
-     "domain": "eurosport.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPeHlDWWY3ZjlJNjVqVW5PNDhYT3c2SWpILU52TWx3LWJKUzBzeV9URkp0TGZhdUkyM09ORmt0cDRyMUF3WTI3QzU1RWFWREtiT0FCS1hwMTVtVUNKMHZscUU4RlpDcGVLTVZXdERpYXgxd3NpbVNUWllKQzBaRTZNSkFyOFZkektSX0FaeUJsU29qTlJSNDhYbkJzZkhDMElNVEJEQkhrOWFya3F1aDg2NzZycmwySzFKRndSaXhpY3hTNTlpaENhU0tCZHVRaS10TnliSEl1WENsR2xlYnZZX2xZaVJhSkV3dVp3NUl2ZWpVcmJSZExPWV84ZC1DXzVYSHRHUFhYelRlUW9JNWlZcThaTlZwQmdWWDZfZm0ya0lFcnRsbzlv?oc=5",
-     "media": "Eurosport.it",
-     "published_at": "2026-12-05T16:11:41Z",
-     "reliability": "reconnu",
-     "title": "Gattuso: \"Arriviamo a 40 punti e festeggiamo in un posto costoso, pago io\""
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/serie-a/hysaj-quando-andato-via-stretto-mano-lotito-gattuso-giusto-lazio-2301664",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-08T13:08:00Z",
-     "reliability": "reconnu",
-     "title": "Hysaj: \"Quando sono andato via ho stretto la mano a Lotito. Gattuso uomo giusto per la Lazio\""
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/serie-a/hysaj-legame-lazio-zaccagni-chiama-spesso-sentito-provedel-2301766",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-08T18:52:58Z",
-     "reliability": "reconnu",
-     "title": "Hysaj e il legame con la Lazio: \"Zaccagni mi chiama spesso. E ho sentito Provedel\""
-    }
-   ],
-   "summary_fr": "Hysaj évoque son lien avec la Lazio en mentionnant ses contacts réguliers avec Zaccagni et Provedel.",
-   "tone": "neutre",
-   "why_fr": "Ces déclarations témoignent de l'ambiance et des relations entre anciens et actuels membres du club."
-  },
-  {
-   "category": "blessure",
-   "confirmed": true,
-   "first_date": "2026-12-03T08:39:31Z",
-   "impact": "moyen",
-   "key": "incertitude-taylor-tavares-atalanta",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-08T17:27:15Z",
-   "persons": [
-    "Adam Marusic",
-    "Gennaro Gattuso",
-    "Josip Sutalo",
-    "Nuno Tavares",
-    "Taylor",
-    "de Boer"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 12,
-   "sources": [
-    {
-     "domain": "gazzetta.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1duakp1WDNjU1Y1V3ZhUVVUQktueFpNRkpCWm5UUTFOeVdLTEVTTE5ubmtySW9yYmZSM0lNbDVFWmw5TlJlZ0hOMDJNVk9MVFd0bl93MWREVnh4dHN0MTdfRWN5dHFfZ09wYUJGSVpYbWwxZHRYcmFpa2hTVXpadDJRYmM2YUZVbDVEbDlyQm5KN3NGa09qWks5bUJLNC13VENfZ0VLaThlenhkVTVjNHRVVDI0bWRoYk9ITF9QaFhSVDhLR2RtVG9IUkFVQdIBzgFBVV95cUxNc1duakp1WDNjU1Y1V3ZhUVVUQktueFpNRkpCWm5UUTFOeVdLTEVTTE5ubmtySW9yYmZSM0lNbDVFWmw5TlJlZ0hOMDJNVk9MVFd0bl93MWREVnh4dHN0MTdfRWN5dHFfZ09wYUJGSVpYbWwxZHRYcmFpa2hTVXpadDJRYmM2YUZVbDVEbDlyQm5KN3NGa09qWks5bUJLNC13VENfZ0VLaThlenhkVTVjNHRVVDI0bWRoYk9ITF9QaFhSVDhLR2RtVG9IUkFVQQ?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-03T08:39:31Z",
-     "reliability": "reconnu",
-     "title": "Lazio, Taylor and Tavares still doubtful for Sunday"
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWNwenVWV0ZJMm5WWlkybG5vWUFkc0tYME96SkdoRkRRUmNNRUtrUnB2Z2VCT0ZMOV9JTDQ1Z1A1TmFaeHUydXB4cXhGN19VZ1BfRkIxaU00WTZyYm9ncnF5b3d5MWhjM3VrM2pBR0ZtSmRwUUZyX0ZDZXQteVZKb0o2a0RNMFBtOGc3b3liVEJGa2l0UGtqc0N1ZmV2RzdKWlZ3eXZNUm1zbXY2dVlETHVid3hiSXJKUi1wZjVwS0FlSklXeUZwNHVDdjQtdlJmM0lCSjRCa3gwQUx5NkV1X3ZIaEJPcDdE0gHoAUFVX3lxTFAxY3B6dVZXRkkyblZaWTJsbm9ZQWRzS1gwT3pKR2hGRFFSY01FS2tScHZnZUJPRkw5X0lMNDVnUDVOYVp4dTJ1cHhxeEY3X1VnUF9GQjFpTTRZNnJib2dycXlvd3kxaGMzdWszakFHRm1KZHBRRnJfRkNldC15VkpvSjZrRE0wUG04ZzdveWJUQkZraXRQa2pzQ3VmZXZHN0paVnd5dk1SbXNtdjZ1WURMdWJ3eGJJckpSLXBmNXBLQWVKSVd5RnA0dUN2NC12UmYzSUJKNEJreDBBTHk2RXVfdkhoQk9wN0Q?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-03T08:39:45Z",
-     "reliability": "reconnu",
-     "title": "Lazio: Taylor und Tavares für Sonntag weiter fraglich"
-    },
-    {
-     "domain": "sport.sky.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeTYxRTh4MTk0N2M4NE94ZHdONnZ4SFJsaWlVZFozRXBlTFJHb2lEcktXSU1XVW9iQXplNGRORFFDV0hRdDRMTzFjNFMwRXBqUm9IZ1dBcjAzX0l6Tng1NW92UmNfMWlYcGRjU0RHZURncDR4SHh4a3BwcVlrZEVoTTBIdlUwU3oxdmYzMXFXbWR3SUctRjk5eldDWDRqWEdfc29rSw?oc=5",
-     "media": "Sky Sport",
-     "published_at": "2026-12-04T11:53:06Z",
-     "reliability": "reconnu",
-     "title": "Lazio, le news su Tavares e Taylor in vista dell'Atalanta"
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/serie-a/lazio-taylor-tavares-parzialmente-gruppo-gestione-atalanta-derby-2300513",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-04T23:59:00Z",
-     "reliability": "reconnu",
-     "title": "Lazio, Taylor e Tavares ancora parzialmente con il gruppo: la gestione fra Atalanta e derby"
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/serie-a/taylor-top-lazio-de-boer-sono-mentore-giocatore-2300526",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-05T00:08:15Z",
-     "reliability": "reconnu",
-     "title": "Taylor al top alla Lazio, de Boer: \"Sono stato il suo mentore, è un grande giocatore\""
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRGdzNzZsX0dYV3lXaURzV3hmS1lpNVVRYTNoS1pnRUxUTFkxS194SDdkdkFDM09QeUVPTDZzMklqS0RmWW5RWVJublhYSlFaTFJhejZLb3hCR2ttLVRWc3NqRC1JazdrWnZDS21BalZjeUxZdVpqNGpzU2RMUjRIMV9HZGQ4dzdjcnpVR3ZtbFA5Nm5Calo3bFctOEFSU0NRUldidFdjVDJVd29yNzZ6dllWT1lfSDhHdTlLSTBuY3ZrNWdkd2pYTEVRWUxBRmhMcjZqTE9aSW5TUTFzQnNwYdIB4AFBVV95cUxQRGdzNzZsX0dYV3lXaURzV3hmS1lpNVVRYTNoS1pnRUxUTFkxS194SDdkdkFDM09QeUVPTDZzMklqS0RmWW5RWVJublhYSlFaTFJhejZLb3hCR2ttLVRWc3NqRC1JazdrWnZDS21BalZjeUxZdVpqNGpzU2RMUjRIMV9HZGQ4dzdjcnpVR3ZtbFA5Nm5Calo3bFctOEFSU0NRUldidFdjVDJVd29yNzZ6dllWT1lfSDhHdTlLSTBuY3ZrNWdkd2pYTEVRWUxBRmhMcjZqTE9aSW5TUTFzQnNwYQ?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-05T15:01:14Z",
-     "reliability": "reconnu",
-     "title": "Lazio, latest on Taylor, Tavares, Marusic and Sutalo ahead of Atalanta"
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZ2ZVZldYc2NHZm1TQy1xRWd0VFlkWmVnYUVncUs1dW4zVGtTNnNMcU9yTVBIajB0VU1maEpJMkktUDBZRm42REY4Q1dpODZjdmpEYU9PdmxFQzJqQXBRWFBwVGlMb2JxR0EycElhUE5kSFJGeXlHak5rTU9xOTk2UXUtNDNVMVNqall4VWdBMzh2T2hTd2JXeHFlZlItNllqVzhRc0dJWGFWMWdXRUgxZ3U3czIyQ095ejBiRlpWTXkydXJzVXFUc3A0MFh6TGtnbW95ZEFCdm1tT1M5cmNSczdFTUVRdi1JNExFOE1xMmNkNFNfamU1MUtFYUJOYnlGVks2SEtKQdIBhwJBVV95cUxOZ2ZVZldYc2NHZm1TQy1xRWd0VFlkWmVnYUVncUs1dW4zVGtTNnNMcU9yTVBIajB0VU1maEpJMkktUDBZRm42REY4Q1dpODZjdmpEYU9PdmxFQzJqQXBRWFBwVGlMb2JxR0EycElhUE5kSFJGeXlHak5rTU9xOTk2UXUtNDNVMVNqall4VWdBMzh2T2hTd2JXeHFlZlItNllqVzhRc0dJWGFWMWdXRUgxZ3U3czIyQ095ejBiRlpWTXkydXJzVXFUc3A0MFh6TGtnbW95ZEFCdm1tT1M5cmNSczdFTUVRdi1JNExFOE1xMmNkNFNfamU1MUtFYUJOYnlGVks2SEtKQQ?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-05T15:01:46Z",
-     "reliability": "reconnu",
-     "title": "Lazio: Das Neueste zu Taylor, Tavares, Marusic und Sutalo vor Atalanta"
-    },
-    {
-     "domain": "gazzetta.it",
-     "lang": "it",
-     "link": "https://www.gazzetta.it/calcio/fantanews/05-12-2026/lazio-le-ultime-da-gattuso-su-taylor-tavares-marusic-sutalo-in-vista-atalanta.shtml",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-05T16:00:52Z",
-     "reliability": "reconnu",
-     "title": "Lazio, le ultime su Taylor, Tavares, Marusic e Sutalo in vista dell'Atalanta"
-    },
-    {
-     "domain": "sport.sky.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQazdrTkhfMW1ZNTBJLUVJeHZ2MnhkanpOU29Fc1Q4ajV4ZG95UHV3Zk9mcENES0gzY2pQSHBfYXExM2Q4N1JLMFFUREYzN2Q1amNiX1k5Vl9VamtQSl8wWDhZNVFkM01kWHkxLUQ2SE5CR1lRMXMycFNQcE16dGxiOVhQUkdKQ1NOeUZCaWc2eXRfcl9fYV9BYw?oc=5",
-     "media": "Sky Sport",
-     "published_at": "2026-12-07T11:29:53Z",
-     "reliability": "reconnu",
-     "title": "Lazio, nel derby tornano Taylor e Tavares"
-    },
-    {
-     "domain": "corrieredellosport.it",
-     "lang": "it",
-     "link": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/08-153135853/taylor_si_scalda_per_il_derby_e_la_lazio_sorride_per_tavares_si_aspettano_garanzie/",
-     "media": "Corriere dello Sport",
-     "published_at": "2026-12-08T08:58:44Z",
-     "reliability": "reconnu",
-     "title": "Taylor si scalda per il derby e la Lazio sorride. Per Tavares si aspettano garanzie"
-    },
-    {
-     "domain": "sport.sky.it",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmNieTJFZ29oTDc1ZFJSR2lRZ1J6eUhxUWkycU5POXBBTW5Yc0lhXy1ZckliaHA4YjBVOTBDUmdnM3MxM01FSng1d1RvZUZVSnA5WTdIbU5EVF9OVHI0dlZDZEhGUGhsOTREMkdhWVdOdHVNcXNnZE9DTmVTcGtoMHhtS0N1SEdCWTY2d09wOA?oc=5",
-     "media": "Sky Sport",
-     "published_at": "2026-12-08T14:26:43Z",
-     "reliability": "reconnu",
-     "title": "Lazio, valutare le condizioni di Tavares e Taylor"
-    },
-    {
-     "domain": "cittaceleste.it",
-     "lang": "it",
-     "link": "https://www.cittaceleste.it/news/lazio-buone-notizie-dallinfermeria-taylor-e-tavares-verso-il-rientro-per-il-derby/",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-08T17:27:15Z",
-     "reliability": "non classé",
-     "title": "Lazio, buone notizie dall'infermeria: Taylor e Tavares verso il rientro per il derby"
-    }
-   ],
-   "summary_fr": "Lazio donne des nouvelles de Tavares et de Taylor en vue du match contre l'Atalanta.",
-   "tone": "neutre",
-   "why_fr": "L'incertitude autour de la condition physique de ces joueurs peut perturber la préparation tactique pour la rencontre."
   },
   {
    "category": "vie_du_groupe",
@@ -884,62 +1249,6 @@
    "why_fr": "Une mise au point médiatique sur une célébration n'impacte pas directement la tactique sur le terrain."
   },
   {
-   "category": "declaration",
-   "confirmed": true,
-   "first_date": "2026-12-02T05:57:27Z",
-   "impact": "faible",
-   "key": "declaration-scudetto-lazio",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-08T07:50:08Z",
-   "persons": [
-    "Hernanes",
-    "Viviano"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 4,
-   "sources": [
-    {
-     "domain": "marca.com",
-     "lang": "es",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWXBuT3IxUDlVcDg4ZVZLREpReEpsUVk0ZFBPV2x0c0ZaRHVULWI4X09tUjVfMVVPdVE4QVhxRlBRM0s3c0tXd2FwbVo2NnJhbjhxYkhIQmR4NTdKWWRYbFNpVlpORTNWYjBUdTRzVXFFSGQzMDRzR1oweHl6NTZjdmVzWnd2MDVteDRldjBYdV9kUWpaX003NUdsVUhTS2N1LVByRnhGZEtNOVVPOXRjVlRlZ0NGRUhzUUZWSVBsNVJKa0pGcWRWV3B2NFlnZ9IBzgFBVV95cUxNVk1IaGlQUW9hZFkyclFBdnZRUmtyYzlVZEk3YjBhY05YdHpXdE9hMXVuUjFQNVRkVm5YNVZHQ2pDRExua19ZTFpQd2QwRkk2Z190QTdWTzI0NEhUeDFqNFJiTE0xSjV0emJEbnY1c1N6VXpGVVhPekFmS0F2VkhhOFY2Rk5CTDZFN0RSbmdRNmlpTkdIempSSV90aTFrUWhDX3JwM2EwaEdvNkhBMEJIemVGdjM3MzNFYk9ORUtnOXZkVTh0NHdEdURnRTN3Zw?oc=5",
-     "media": "MARCA",
-     "published_at": "2026-12-02T05:57:27Z",
-     "reliability": "reconnu",
-     "title": "La Lazio sobrevuela el Scudetto 27 años después: “No olvido lo que se decía a principio de temporada”"
-    },
-    {
-     "domain": "video.gazzetta.it",
-     "lang": "it",
-     "link": "https://video.gazzetta.it/fd7795f4-24bd-4920-9492-586092dd7xlk/fd7795f4-24bd-4920-9492-586092dd7xlk",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-04T18:28:40Z",
-     "reliability": "reconnu",
-     "title": "Viviano: \"La Lazio non lotterà per lo scudetto, il Como chiuderà avanti alla Juve\""
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/serie-a/scalvini-sicuro-roma-lazio-contenderanno-scudetto-inter-fine-2301112",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-06T23:53:00Z",
-     "reliability": "reconnu",
-     "title": "Scalvini sicuro: \"Roma e Lazio si contenderanno lo scudetto con l'Inter fino alla fine\""
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlhubjJZdmxIcnFKcDFNLXV6SGJPYlZKWjlESlZmZEd4ZGtxaV9FRE9PNTR4MG9xQ3l6aEFzTXlYSGhnMWZic3N6RFAtVVQ0OFc5c3VwT2pET08tUFcwRmJiaGpjRk1ibHFTaDdnWkd4MVgyWko3RTZIYXAwVkdUSXlNTExOMGxLTWlFUi1Xd2F5RWI3bHpOelJWWTV2ZGU0aFBPSlF3UEpKekk?oc=5",
-     "media": "TUTTOmercatoWEB",
-     "published_at": "2026-12-08T07:50:08Z",
-     "reliability": "reconnu",
-     "title": "Hernanes incorona la Lazio: \"Può vincere lo Scudetto, ha superato l'ultimo esame\""
-    }
-   ],
-   "summary_fr": "Viviano estime que la Lazio ne ltera pas pour le scudetto.",
-   "tone": "negatif",
-   "why_fr": "Les déclarations d'observateurs extérieurs n'ont pas d'impact direct sur le terrain mais reflètent la perception de l'équipe."
-  },
-  {
    "category": "resultat_match",
    "confirmed": true,
    "first_date": "2026-12-06T05:00:00Z",
@@ -1195,34 +1504,6 @@
    "summary_fr": "Zaccagni, quelle forme : super but contre l'Atalanta qui l'amène à un total de points à deux chiffres.",
    "tone": "positif",
    "why_fr": "Confirme la régularité et l'impact positif du joueur dans les derniers résultats."
-  },
-  {
-   "category": "avant_match",
-   "confirmed": false,
-   "first_date": "2026-12-07T13:26:27Z",
-   "impact": "fort",
-   "key": "avant-match-lazio-derby-serie-a",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-07T13:26:27Z",
-   "persons": [
-    "Gattuso"
-   ],
-   "reliability": "moyenne (un seul média reconnu)",
-   "source_count": 1,
-   "sources": [
-    {
-     "domain": "gazzetta.it",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcjNrcmUxd2VjamFYYTloSWF4Q3VQLWVTY0wyNUw1VDBmWV9RVDI3cUROZnBKUnhwZUdrOVFxM3doNWduSEI0X2VPRDZZLXRkeG8wcTRDeXYxeG83bHFjUDZseG83bzBjcHlEcnA5UWo0NUt2eXdwOFRFX0dodDdmb0t0a2pxOHZ4N1VpUk5sVFYzUWdvb1BnWlNmTlRnVlNubG4wSVJyMTJscU9pVG5JdDN0VzdRRXVxRWlrMEdNaG15NTJlOFVJRy1vVFhTSlFLalo1c0l6T0ptdEdTek80ZTdPazEwVVVLVXBWWtIB8gFBVV95cUxQMVVBdHBvY2R1eHBrQlM2QTVvdE9hR2hSc21ZLUxGc3U4LTk2TWlvcDZyN0IwZ1d0ZjRoaXVZdS1pX3c3VjRqOHF2QkFPY19iZGctd0dtZ3E0bG1maHpTQWtDMXRFQTU1bU5vWUlJaDFfS2FVdmtXYjhVUzFqMU5BazdqVjVwVlpmZFJPWi1nb3FKLXU4S3UtcHZHc1diamxkenlSbVptdmwybzkwM2VpWDVDRnMzaE40cGpRSG4zVmdKa2ZKZkl6TDdGV1FIdzZOT1BqWTh6TGcxNG41b3NWWHBOYlVEdFBTQm9KTmxyVVQ5dw?oc=5",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-07T13:26:27Z",
-     "reliability": "reconnu",
-     "title": "Eine Lazio wie noch nie: Erste 14 Spieltage ohne Niederlage. Und jetzt das Derby. Gattuso: „Es ist verboten, darüber zu sprechen“"
-    }
-   ],
-   "summary_fr": "La Lazio réalise une série record de 14 matchs sans défaite avant d'aborder le derby, et Gattuso interdit d'en parler.",
-   "tone": "positif",
-   "why_fr": "La dynamique d'invincibilité et les consignes strictes de l'entraîneur avant un derby influent fortement sur la concentration."
   },
   {
    "category": "declaration",
@@ -2693,32 +2974,6 @@
    "summary_fr": "Mario Gila évoque son parcours depuis son arrivée à la Lazio et l'intérêt qu'il y avait de la part de l'Inter.",
    "tone": "neutre",
    "why_fr": "Il s'agit d'une simple rétrospective historique sur le parcours du joueur sans impact direct sur le prochain match."
-  },
-  {
-   "category": "vie_du_groupe",
-   "confirmed": false,
-   "first_date": "2026-12-04T09:04:49Z",
-   "impact": "faible",
-   "key": "audience-pape-leone-lazio-roma",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-04T09:04:49Z",
-   "persons": [],
-   "reliability": "moyenne (un seul média reconnu)",
-   "source_count": 1,
-   "sources": [
-    {
-     "domain": "gazzetta.it",
-     "lang": "it",
-     "link": "https://www.gazzetta.it/Calcio/Serie-A/Roma/04-12-2026/lazio-e-roma-insieme-da-papa-leone-prima-del-derby.shtml",
-     "media": "La Gazzetta dello Sport",
-     "published_at": "2026-12-04T09:04:49Z",
-     "reliability": "reconnu",
-     "title": "Lazio e Roma insieme da Papa Leone: \"Noi uniti per dare l’esempio\""
-    }
-   ],
-   "summary_fr": "Les joueurs et dirigeants de la Lazio et de la Roma seront reçus en audience par le Pape à l'approche du derby.",
-   "tone": "neutre",
-   "why_fr": "Il s'agit d'un événement institutionnel et pacificateur avant le derby, sans incidence sur la préparation physique ou tactique."
   },
   {
    "category": "declaration",

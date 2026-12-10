@@ -984,22 +984,22 @@
   ],
   "minor_announcements": 6,
   "motivation_next": {
-   "competition": "Ligue Europa",
+   "competition": "Premier League",
    "components": [
     {
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Qualification directe (8 premiers) ; 45 % de chances en cas de victoire, 3 % en cas de défaite, soit 42 points d'écart",
-     "value": 100,
+     "raw": "objectif le plus en jeu : Maintien ; 18 % de chances en cas de victoire, 7 % en cas de défaite, soit 11 points d'écart",
+     "value": 43,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Jagiellonia Białystok (Ligue Europa)",
+     "value": 43,
      "weight": 10
     },
     {
@@ -1022,8 +1022,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "5.1 jours depuis le match précédent connu",
-     "value": 80,
+     "raw": "1.6 jours depuis le match précédent connu",
+     "value": 15,
      "weight": 10
     },
     {
@@ -1037,11 +1037,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 100,
-   "home": false,
-   "kickoff": "2026-12-10T17:45:00Z",
+   "home": true,
+   "kickoff": "2026-12-13T19:00:00Z",
    "kind": "estimation",
-   "opponent": "Jagiellonia Białystok",
-   "value": 73
+   "opponent": "Manchester United FC",
+   "value": 42
   },
   "players_in_form": [
    {
@@ -1424,5 +1424,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Crystal Palace FC",
- "updated_at": "2026-12-10T17:22:38Z"
+ "updated_at": "2026-12-10T17:50:52Z"
 }
