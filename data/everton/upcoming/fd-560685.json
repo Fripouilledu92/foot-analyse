@@ -1,8 +1,144 @@
 {
  "competition": "Premier League",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-11T20:40:30Z",
+   "link": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-everton-prediction-team-news-lineups_611047.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 4,
+    "availability": 61,
+    "doubtful": 0,
+    "factor": 0.882,
+    "factor_defense": 1.071,
+    "goal_share_missing_pct": 6.1,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 3.5,
+      "chances_created": 6,
+      "goals": 2,
+      "key": true,
+      "missed": 4,
+      "player": "Malick Yalcouye",
+      "reason": "genou",
+      "seen": {
+       "goals_against": 0.75,
+       "goals_against_season": 0.67,
+       "goals_for": 0.0,
+       "goals_for_season": 1.83,
+       "matches": 4,
+       "points_per_game": 0.5
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 0,0 but(s) marqué(s) par match contre 1,83 en moyenne, 0,75 encaissé(s) contre 0,67 ; a déjà manqué environ 4 des 18 matchs joués"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 1.8,
+      "chances_created": 3,
+      "goals": 0,
+      "key": true,
+      "missed": 4,
+      "player": "Chema Andres",
+      "reason": "suspendu",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.67,
+       "goals_for": 3.5,
+       "goals_for_season": 1.83,
+       "matches": 4,
+       "points_per_game": 2.25
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 3,5 but(s) marqué(s) par match contre 1,83 en moyenne, 1,0 encaissé(s) contre 0,67 ; a déjà manqué environ 4 des 18 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Kaoru Mitoma",
+      "reason": "ischio-jambiers",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Stefanos Tzimas",
+      "reason": "genou",
+      "seen": null,
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 0.97
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Chema Andres (0 buts, 0 passes décisives) est annoncé absent : suspendu.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Brighton & Hove Albion FC",
+    "time": "2026-12-11T20:40:30Z",
+    "title": "Chema Andres forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Malick Yalcouye (2 buts, 0 passes décisives) est annoncé absent : genou.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Brighton & Hove Albion FC",
+    "time": "2026-12-11T20:40:30Z",
+    "title": "Malick Yalcouye forfait"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -143,7 +279,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,10 +292,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 56,
-    "team": 42
+    "opponent": 57,
+    "team": 47
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +319,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -6.5,
-    "draw": -4.1,
-    "home": 10.6
+    "away": -3.6,
+    "draw": -1.4,
+    "home": 5.0
    },
    "implied": {
     "away": 20.4,
@@ -194,9 +330,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 13.9,
-    "draw": 19.9,
-    "home": 66.2
+    "away": 16.8,
+    "draw": 22.6,
+    "home": 60.6
    },
    "odds": {
     "away": 4.6,
@@ -219,7 +355,7 @@
      "home": 1.6
     }
    },
-   "seen_at": "2026-12-11T19:08:30Z",
+   "seen_at": "2026-12-11T20:41:33Z",
    "stale": null
   },
   "match": {
@@ -231,57 +367,67 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 15.1,
+     "draw": 20.6,
+     "home_win": 64.3
+    },
+    "factor_away": 1.071,
+    "factor_home": 0.882,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 12.4,
-   "away_win": 13.9,
+   "away_clean_sheet": 16.1,
+   "away_win": 16.8,
    "base": {
     "away_win": 15.1,
     "draw": 20.6,
     "home_win": 64.3
    },
-   "both_score": 49.3,
-   "confidence": "moyen",
+   "both_score": 47.5,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -14,
-    "goal_shift_pct": -3.1,
+    "form_gap": -10,
+    "goal_shift_pct": -2.3,
     "level_note": null,
     "motivation_gap": -2
    },
-   "draw": 19.9,
+   "draw": 22.6,
    "expected_goals": {
     "away": 0.83,
-    "home": 2.09
+    "home": 1.83
    },
-   "home_clean_sheet": 43.7,
-   "home_win": 66.2,
+   "home_clean_sheet": 43.4,
+   "home_win": 60.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
-     "home": 2,
-     "probability": 11.8
+     "home": 1,
+     "probability": 12.8
     },
     {
      "away": 0,
+     "home": 2,
+     "probability": 11.7
+    },
+    {
+     "away": 1,
      "home": 1,
-     "probability": 11.3
+     "probability": 10.6
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.8
-    },
-    {
-     "away": 1,
-     "home": 1,
-     "probability": 9.4
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.2
+     "probability": 7.1
     }
    ],
    "matches_used": {
@@ -289,41 +435,41 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 55.8,
+   "over_2_5": 49.7,
    "score_grid": [
     [
-     5.4,
-     4.5,
-     1.9,
-     0.5,
+     7.0,
+     5.8,
+     2.4,
+     0.7,
      0.1
     ],
     [
-     11.3,
-     9.4,
-     3.9,
+     12.8,
+     10.6,
+     4.4,
+     1.2,
+     0.3
+    ],
+    [
+     11.7,
+     9.7,
+     4.1,
      1.1,
      0.2
     ],
     [
-     11.8,
-     9.8,
-     4.0,
+     7.1,
+     5.9,
+     2.5,
+     0.7,
+     0.1
+    ],
+    [
+     3.2,
+     2.7,
      1.1,
-     0.2
-    ],
-    [
-     8.2,
-     6.8,
-     2.8,
-     0.8,
-     0.2
-    ],
-    [
-     4.3,
-     3.6,
-     1.5,
-     0.4,
+     0.3,
      0.1
     ]
    ],
@@ -336,17 +482,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 13.8,
-     "detail": "forme : avantage Brighton & Hove Albion FC (14 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (2 pts)",
-     "draw": 19.7,
-     "home_win": 66.6,
+     "away_win": 19.0,
+     "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 23.1,
+     "home_win": 57.9,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 16.7,
+     "detail": "forme : avantage Brighton & Hove Albion FC (10 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (2 pts)",
+     "draw": 22.4,
+     "home_win": 60.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 13.9,
+     "away_win": 16.8,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 19.9,
-     "home_win": 66.2,
+     "draw": 22.6,
+     "home_win": 60.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +512,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 13.8,
-     "draw": 19.7,
-     "home_win": 66.6
+     "away_win": 16.7,
+     "draw": 22.4,
+     "home_win": 60.9
     },
     "effect": "presque neutre",
     "home": {
@@ -525,7 +678,7 @@
      "before_last": {
       "date": "2026-12-10T20:00:00Z",
       "match": "2-2 contre Monaco",
-      "value": 52
+      "value": 53
      },
      "components": [
       {
@@ -620,8 +773,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 6.1 % des buts de l'équipe manquants",
+       "value": 61,
        "weight": 7
       },
       {
@@ -642,9 +795,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 56
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -936,9 +1089,74 @@
     "won": 7
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-11T20:40:30Z",
+   "link": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-everton-prediction-team-news-lineups_611047.html",
+   "opponent": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Brighton & Hove Albion",
+    "xi": [
+     "Verbruggen",
+     "Costinha",
+     "Vuskovic",
+     "Struijk",
+     "Kadioglu",
+     "Gross",
+     "Boscagli",
+     "Gomez",
+     "Ayari",
+     "De Cuyper",
+     "Kostoulas"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Everton",
+    "xi": [
+     "Pickford",
+     "O’Brien",
+     "Tarkowski",
+     "Branthwaite",
+     "Mykolenko",
+     "Hackney",
+     "Garner",
+     "Rohl",
+     "Dewsbury-Hall",
+     "Grealish",
+     "Barry"
+    ]
+   },
+   "updated": "11 Dec 2026 20:05"
+  },
   "team": {
    "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "david-moyes-avenir-everton",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "David Moyes"
+     ],
+     "resume": "Pourquoi les supporters d'Everton ont hué David Moyes après le match nul contre Fulham, à l'approche du mercato de janvier.",
+     "ton": "negatif"
+    },
     {
      "categorie": "resultat_match",
      "cle": "everton-fulham-06-12-2026-resultat",
@@ -1111,7 +1329,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Ali Koc"
+      "Ali Koç"
      ],
      "resume": "Le groupe Friedkin étudie huit propositions d'intéressés pour les parts d'Everton.",
      "ton": "neutre"
@@ -1201,20 +1419,6 @@
       "Ricardo Pepi"
      ],
      "resume": "Begovic exhorte Balogun à rejoindre Everton en janvier après l'échec de son transfert à Monaco pour 40 millions de livres.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "david-moyes-avenir-everton",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "David Moyes"
-     ],
-     "resume": "David Moyes a-t-il juste confirmé son avenir à Everton avec sa réponse sur une question de transfert ?",
      "ton": "neutre"
     },
     {
@@ -1584,7 +1788,7 @@
      "before_last": {
       "date": "2026-12-06T14:00:00Z",
       "match": "2-2 contre Fulham FC",
-      "value": 37
+      "value": 42
      },
      "components": [
       {
@@ -1679,8 +1883,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -1701,9 +1905,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 43
+     "value": 47
     },
     "motivation": {
      "components": [
@@ -1988,5 +2192,5 @@
  "opponent": "Brighton & Hove Albion FC",
  "opponent_fd_id": 397,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T19:08:32Z"
+ "updated_at": "2026-12-11T20:41:48Z"
 }

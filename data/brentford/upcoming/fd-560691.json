@@ -2,17 +2,54 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-11T16:13:47Z",
+   "fetched_at": "2026-12-11T20:41:35Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 5,
-    "availability": 40,
+    "absent": 7,
+    "availability": 13,
     "doubtful": 0,
-    "factor": 0.889,
-    "factor_defense": 1.139,
-    "goal_share_missing_pct": 0.0,
+    "factor": 0.825,
+    "factor_defense": 1.127,
+    "goal_share_missing_pct": 13.3,
     "list": [
+     {
+      "assists": 1,
+      "chance_matches": 14,
+      "chance_share_pct": 8.9,
+      "chances_created": 12,
+      "goals": 2,
+      "key": true,
+      "missed": 0,
+      "player": "Josh King",
+      "reason": "blessure : cheville, retour prévu le 21/01/2027",
+      "seen": null,
+      "status": "absent",
+      "weight": "fort",
+      "why": "titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 1.5,
+      "chances_created": 2,
+      "goals": 0,
+      "key": false,
+      "missed": 8,
+      "player": "Emile Smith Rowe",
+      "reason": "blessure : hanche, retour prévu le 18/12/2026",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.29,
+       "goals_for": 1.12,
+       "goals_for_season": 1.07,
+       "matches": 8,
+       "points_per_game": 1.38
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 8 match(s) : 1,12 but(s) marqué(s) par match contre 1,07 en moyenne, 1,0 encaissé(s) contre 1,29 ; déjà absent d'environ 8 des 14 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
      {
       "assists": 0,
       "chance_matches": 14,
@@ -66,7 +103,7 @@
       "key": true,
       "missed": 3,
       "player": "Ryan Sessegnon",
-      "reason": "blessure : ischio-jambiers",
+      "reason": "blessure : ischio-jambiers, retour prévu le 05/02/2027",
       "seen": {
        "goals_against": 0.33,
        "goals_against_season": 1.29,
@@ -88,7 +125,7 @@
       "key": false,
       "missed": 3,
       "player": "Hugo Larsson",
-      "reason": "coup",
+      "reason": "coup, retour prévu le 25/12/2026",
       "seen": {
        "goals_against": 1.33,
        "goals_against_season": 1.29,
@@ -117,18 +154,40 @@
       "why": "titulaire habituel d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 1.0
+    "raw_factor": 0.933
    },
    "press": false,
    "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
-    "absent": 2,
-    "availability": 93,
+    "absent": 3,
+    "availability": 84,
     "doubtful": 0,
-    "factor": 1.02,
+    "factor": 1.018,
     "factor_defense": 0.992,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 7.7,
     "list": [
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 3.0,
+      "chances_created": 4,
+      "goals": 2,
+      "key": false,
+      "missed": 2,
+      "player": "Callum Wilson",
+      "reason": "blessure : cuisse, retour prévu le 26/12/2026",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.93,
+       "goals_for": 1.0,
+       "goals_for_season": 1.86,
+       "matches": 2,
+       "points_per_game": 1.0
+      },
+      "status": "absent",
+      "weight": "faible",
+      "why": "sans lui sur 2 match(s) : 1,0 but(s) marqué(s) par match contre 1,86 en moyenne, 1,0 encaissé(s) contre 0,93 (trop peu de matchs pour en tirer une conclusion : non compté) ; a déjà manqué environ 2 des 14 matchs joués ; joue très peu d'après les feuilles de match observées"
+     },
      {
       "assists": 0,
       "chance_matches": 14,
@@ -174,7 +233,7 @@
       "why": "sans lui sur 4 match(s) : 2,5 but(s) marqué(s) par match contre 1,86 en moyenne, 0,5 encaissé(s) contre 0,93 ; a déjà manqué environ 4 des 14 matchs joués ; importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
-    "raw_factor": 1.0
+    "raw_factor": 0.962
    }
   },
   "breaking": [
@@ -192,12 +251,12 @@
      }
     ],
     "team": "Fulham FC",
-    "time": "2026-12-11T16:13:47Z",
+    "time": "2026-12-11T20:41:35Z",
     "title": "Calvin Bassey forfait"
    },
    {
     "confirmed": true,
-    "detail": "Ryan Sessegnon (0 buts, 0 passes décisives) est annoncé absent : blessure : ischio-jambiers.",
+    "detail": "Ryan Sessegnon (0 buts, 0 passes décisives) est annoncé absent : blessure : ischio-jambiers, retour prévu le 05/02/2027.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -209,7 +268,7 @@
      }
     ],
     "team": "Fulham FC",
-    "time": "2026-12-11T16:13:47Z",
+    "time": "2026-12-11T20:41:35Z",
     "title": "Ryan Sessegnon forfait"
    },
    {
@@ -226,8 +285,25 @@
      }
     ],
     "team": "Fulham FC",
-    "time": "2026-12-11T16:13:47Z",
+    "time": "2026-12-11T20:41:35Z",
     "title": "Oscar Bobb forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Josh King (2 buts, 1 passes décisives) est annoncé absent : blessure : cheville, retour prévu le 21/01/2027.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Fulham FC",
+    "time": "2026-12-11T20:41:35Z",
+    "title": "Josh King forfait"
    },
    {
     "confirmed": true,
@@ -243,7 +319,24 @@
      }
     ],
     "team": "Brentford",
-    "time": "2026-12-11T16:13:47Z",
+    "time": "2026-12-11T20:41:35Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "Fulham : pas titulaire : Joshua King (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Fulham",
+    "time": "2026-12-11T20:41:35Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -403,7 +496,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 39,
+    "opponent": 37,
     "team": 61
    },
    "motivation": {
@@ -425,11 +518,11 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-11T16:13:47Z",
+    "captured_at": "2026-12-11T20:41:35Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.933,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 13.3,
     "key_players": [
      {
       "assists": 1,
@@ -441,31 +534,33 @@
       "assists": 1,
       "goals": 2,
       "name": "Joshua King",
-      "status": "titulaire"
+      "status": "absent du groupe"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Joshua King"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Bernd Leno",
+     "Kenny Tete",
      "Jorge Cuenca",
      "César Palacios",
      "Rodrigo Muniz",
      "Kevin",
      "Sander Berge",
+     "Alex Iwobi",
      "Shea Charles",
-     "Timothy Castagne",
      "David Affengruber",
-     "Josh King",
      "Antonee Robinson"
     ],
-    "summary_fr": "Fulham : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "Fulham : pas titulaire : Joshua King (2 buts, 1 passes, absent du groupe)",
     "team": "Fulham",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-11T16:13:47Z",
+    "captured_at": "2026-12-11T20:41:35Z",
     "coach": null,
     "factor": 0.923,
     "formation": null,
@@ -528,9 +623,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -1.3,
-    "draw": 1.0,
-    "home": 0.3
+    "away": 0.4,
+    "draw": 1.2,
+    "home": -1.6
    },
    "implied": {
     "away": 41.8,
@@ -539,9 +634,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 40.5,
-    "draw": 28.0,
-    "home": 31.5
+    "away": 42.2,
+    "draw": 28.2,
+    "home": 29.6
    },
    "odds": {
     "away": 2.25,
@@ -564,7 +659,7 @@
      "home": 2.85
     }
    },
-   "seen_at": "2026-12-11T19:08:30Z",
+   "seen_at": "2026-12-11T20:41:33Z",
    "stale": null
   },
   "match": {
@@ -583,60 +678,60 @@
      "home_win": 32.0
     },
     "factor_away": 0.923,
-    "factor_home": 1.0,
+    "factor_home": 0.933,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 30.1,
-   "away_win": 40.5,
+   "away_clean_sheet": 32.7,
+   "away_win": 42.2,
    "base": {
     "away_win": 40.5,
     "draw": 27.5,
     "home_win": 32.0
    },
-   "both_score": 53.2,
+   "both_score": 51.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 22,
-    "goal_shift_pct": 4.7,
+    "form_gap": 24,
+    "goal_shift_pct": 5.1,
     "level_note": null,
     "motivation_gap": 1
    },
-   "draw": 28.0,
+   "draw": 28.2,
    "expected_goals": {
-    "away": 1.43,
-    "home": 1.2
+    "away": 1.44,
+    "home": 1.12
    },
-   "home_clean_sheet": 23.9,
-   "home_win": 31.5,
+   "home_clean_sheet": 23.7,
+   "home_win": 29.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.4
+     "probability": 12.5
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 10.3
+     "probability": 11.2
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.6
+     "probability": 8.7
     },
     {
-     "away": 1,
-     "home": 2,
-     "probability": 7.4
+     "away": 2,
+     "home": 0,
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -644,41 +739,41 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.0,
+   "over_2_5": 47.0,
    "score_grid": [
     [
-     7.2,
-     10.3,
-     7.4,
-     3.5,
-     1.3
+     7.8,
+     11.2,
+     8.0,
+     3.9,
+     1.4
     ],
     [
-     8.6,
-     12.4,
-     8.9,
-     4.2,
+     8.7,
+     12.5,
+     9.0,
+     4.3,
      1.5
     ],
     [
-     5.2,
-     7.4,
-     5.3,
-     2.5,
+     4.8,
+     7.0,
+     5.0,
+     2.4,
      0.9
     ],
     [
-     2.1,
-     3.0,
-     2.1,
-     1.0,
-     0.4
+     1.8,
+     2.6,
+     1.9,
+     0.9,
+     0.3
     ],
     [
-     0.6,
-     0.9,
-     0.6,
-     0.3,
+     0.5,
+     0.7,
+     0.5,
+     0.2,
      0.1
     ]
    ],
@@ -691,24 +786,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 39.5,
+     "away_win": 41.3,
      "detail": "composition officielle",
-     "draw": 26.2,
-     "home_win": 34.3,
+     "draw": 26.6,
+     "home_win": 32.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 42.4,
-     "detail": "forme : avantage Brentford FC (22 pts) ; motivation et enjeu : avantage Brentford FC (1 pts)",
-     "draw": 26.0,
-     "home_win": 31.6,
+     "away_win": 44.4,
+     "detail": "forme : avantage Brentford FC (24 pts) ; motivation et enjeu : avantage Brentford FC (1 pts)",
+     "draw": 26.2,
+     "home_win": 29.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 40.5,
+     "away_win": 42.2,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 28.0,
-     "home_win": 31.5,
+     "draw": 28.2,
+     "home_win": 29.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -721,9 +816,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 42.4,
-     "draw": 26.0,
-     "home_win": 31.6
+     "away_win": 44.4,
+     "draw": 26.2,
+     "home_win": 29.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1055,7 +1150,7 @@
      "before_last": {
       "date": "2026-12-06T14:00:00Z",
       "match": "2-2 contre Everton FC",
-      "value": 40
+      "value": 38
      },
      "components": [
       {
@@ -1150,8 +1245,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "5 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 40,
+       "raw": "7 absent(s) et 0 incertain(s) annoncés ; 13.3 % des buts de l'équipe manquants",
+       "value": 13,
        "weight": 7
       },
       {
@@ -1174,7 +1269,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 39
+     "value": 37
     },
     "motivation": {
      "components": [
@@ -1997,8 +2092,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 93,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 7.7 % des buts de l'équipe manquants",
+       "value": 84,
        "weight": 7
       },
       {
@@ -2021,7 +2116,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 58
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -2344,5 +2439,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T19:08:32Z"
+ "updated_at": "2026-12-11T20:41:48Z"
 }
