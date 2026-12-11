@@ -2,17 +2,39 @@
  "competition": "Serie A",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-11T16:12:28Z",
+   "fetched_at": "2026-12-11T19:07:31Z",
    "link": "https://www.sportsmole.co.uk/football/lazio/rome-derby/preview/lazio-vs-roma-prediction-team-news-lineups_611019.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 2,
-    "availability": 98,
+    "absent": 3,
+    "availability": 92,
     "doubtful": 0,
-    "factor": 0.98,
-    "factor_defense": 0.982,
+    "factor": 0.955,
+    "factor_defense": 0.983,
     "goal_share_missing_pct": 0.0,
     "list": [
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 5.1,
+      "chances_created": 8,
+      "goals": 0,
+      "key": true,
+      "missed": 4,
+      "player": "Fisayo Dele-Bashiru",
+      "reason": "suspendu",
+      "seen": {
+       "goals_against": 0.75,
+       "goals_against_season": 0.86,
+       "goals_for": 1.75,
+       "goals_for_season": 2.29,
+       "matches": 4,
+       "points_per_game": 2.5
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 4 match(s) : 1,75 but(s) marqué(s) par match contre 2,29 en moyenne, 0,75 encaissé(s) contre 0,86 ; a déjà manqué environ 4 des 14 matchs joués"
+     },
      {
       "assists": 0,
       "chance_matches": 14,
@@ -22,7 +44,7 @@
       "key": false,
       "missed": 13,
       "player": "Adam Marusic",
-      "reason": "malade",
+      "reason": "blessé",
       "seen": {
        "goals_against": 0.92,
        "goals_against_season": 0.86,
@@ -44,7 +66,7 @@
       "key": false,
       "missed": 6,
       "player": "Josip Sutalo",
-      "reason": "malade",
+      "reason": "blessé",
       "seen": {
        "goals_against": 0.67,
        "goals_against_season": 0.86,
@@ -61,13 +83,13 @@
     "raw_factor": 1.0
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 3,
-    "availability": 94,
+    "absent": 4,
+    "availability": 87,
     "doubtful": 0,
-    "factor": 1.005,
-    "factor_defense": 0.986,
+    "factor": 0.989,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -79,7 +101,7 @@
       "key": false,
       "missed": 15,
       "player": "Lorenzo Pellegrini",
-      "reason": "cheville",
+      "reason": "blessé",
       "seen": {
        "goals_against": 1.13,
        "goals_against_season": 1.1,
@@ -101,7 +123,7 @@
       "key": false,
       "missed": 9,
       "player": "Devyne Rensch",
-      "reason": "cheville",
+      "reason": "raison non précisée",
       "seen": {
        "goals_against": 0.89,
        "goals_against_season": 1.1,
@@ -113,6 +135,28 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "sans lui sur 9 match(s) : 2,78 but(s) marqué(s) par match contre 2,6 en moyenne, 0,89 encaissé(s) contre 1,1 ; déjà absent d'environ 9 des 20 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 19,
+      "chance_share_pct": 8.7,
+      "chances_created": 22,
+      "goals": 0,
+      "key": true,
+      "missed": 2,
+      "player": "Wesley",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 1.1,
+       "goals_for": 1.0,
+       "goals_for_season": 2.6,
+       "matches": 2,
+       "points_per_game": 2.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 2 match(s) : 1,0 but(s) marqué(s) par match contre 2,6 en moyenne, 0,0 encaissé(s) contre 1,1 (trop peu de matchs pour en tirer une conclusion : non compté) ; a déjà manqué environ 2 des 20 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -140,7 +184,42 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Fisayo Dele-Bashiru (0 buts, 0 passes décisives) est annoncé absent : suspendu.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "SS Lazio",
+    "time": "2026-12-11T19:07:31Z",
+    "title": "Fisayo Dele-Bashiru forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Wesley (0 buts, 0 passes décisives) est annoncé absent : raison non précisée.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-11T19:07:31Z",
+    "title": "Wesley forfait"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -297,7 +376,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 71,
+    "opponent": 70,
     "team": 64
    },
    "motivation": {
@@ -321,9 +400,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -1.6,
-    "draw": -5.2,
-    "home": 6.8
+    "away": -1.2,
+    "draw": -5.0,
+    "home": 6.2
    },
    "implied": {
     "away": 46.5,
@@ -332,9 +411,9 @@
    },
    "margin_pct": 6.5,
    "model": {
-    "away": 44.9,
-    "draw": 21.0,
-    "home": 34.1
+    "away": 45.3,
+    "draw": 21.2,
+    "home": 33.5
    },
    "odds": {
     "away": 2.02,
@@ -357,7 +436,7 @@
      "home": 3.25
     }
    },
-   "seen_at": "2026-12-11T17:39:27Z",
+   "seen_at": "2026-12-11T19:08:30Z",
    "stale": null
   },
   "match": {
@@ -375,61 +454,61 @@
      "draw": 20.9,
      "home_win": 33.7
     },
-    "factor_away": 0.987,
-    "factor_home": 0.966,
+    "factor_away": 0.972,
+    "factor_home": 0.955,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 21.0,
-   "away_win": 44.9,
+   "away_clean_sheet": 21.9,
+   "away_win": 45.3,
    "base": {
     "away_win": 45.4,
     "draw": 20.9,
     "home_win": 33.7
    },
-   "both_score": 65.8,
+   "both_score": 64.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -7,
-    "goal_shift_pct": -1.8,
+    "form_gap": -6,
+    "goal_shift_pct": -1.6,
     "level_note": null,
     "motivation_gap": -3
    },
-   "draw": 21.0,
+   "draw": 21.2,
    "expected_goals": {
-    "away": 1.79,
-    "home": 1.56
+    "away": 1.76,
+    "home": 1.52
    },
-   "home_clean_sheet": 16.8,
-   "home_win": 34.1,
+   "home_clean_sheet": 17.2,
+   "home_win": 33.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 9.8
+     "probability": 10.1
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.8
+     "probability": 8.9
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.7
+     "probability": 7.6
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.8
+     "probability": 6.7
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 6.3
+     "probability": 6.6
     }
    ],
    "matches_used": {
@@ -437,42 +516,42 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.0,
+   "over_2_5": 63.6,
    "score_grid": [
     [
-     3.5,
-     6.3,
-     5.6,
-     3.3,
+     3.8,
+     6.6,
+     5.8,
+     3.4,
      1.5
     ],
     [
-     5.5,
-     9.8,
-     8.8,
+     5.7,
+     10.1,
+     8.9,
      5.2,
      2.3
     ],
     [
      4.3,
-     7.7,
-     6.8,
-     4.1,
-     1.8
+     7.6,
+     6.7,
+     4.0,
+     1.7
     ],
     [
      2.2,
-     4.0,
-     3.6,
-     2.1,
+     3.9,
+     3.4,
+     2.0,
      0.9
     ],
     [
-     0.9,
-     1.6,
-     1.4,
      0.8,
-     0.4
+     1.5,
+     1.3,
+     0.8,
+     0.3
     ]
    ],
    "steps": [
@@ -484,24 +563,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 44.4,
-     "detail": "5 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 22.8,
+     "away_win": 44.1,
+     "detail": "7 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 23.0,
      "home_win": 32.8,
      "label": "Absents et composition"
     },
     {
-     "away_win": 43.4,
-     "detail": "forme : avantage SS Lazio (7 pts) ; motivation et enjeu : avantage SS Lazio (3 pts)",
-     "draw": 22.7,
-     "home_win": 33.9,
+     "away_win": 43.7,
+     "detail": "forme : avantage SS Lazio (6 pts) ; motivation et enjeu : avantage SS Lazio (3 pts)",
+     "draw": 22.9,
+     "home_win": 33.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 44.9,
+     "away_win": 45.3,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 21.0,
-     "home_win": 34.1,
+     "draw": 21.2,
+     "home_win": 33.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -514,9 +593,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 43.4,
-     "draw": 22.7,
-     "home_win": 33.9
+     "away_win": 43.7,
+     "draw": 22.9,
+     "home_win": 33.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -746,8 +825,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 98,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 92,
        "weight": 7
       },
       {
@@ -770,7 +849,7 @@
      "confidence": "faible",
      "coverage_pct": 69,
      "kind": "estimation",
-     "value": 71
+     "value": 70
     },
     "motivation": {
      "components": [
@@ -1056,7 +1135,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-11T16:12:28Z",
+   "fetched_at": "2026-12-11T19:07:31Z",
    "link": "https://www.sportsmole.co.uk/football/lazio/rome-derby/preview/lazio-vs-roma-prediction-team-news-lineups_611019.html",
    "opponent": {
     "lines": [
@@ -1104,7 +1183,7 @@
      "Malen"
     ]
    },
-   "updated": "11 Dec 2026 16:10"
+   "updated": "11 Dec 2026 16:16"
   },
   "team": {
    "events": [
@@ -1432,7 +1511,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Kone"
+      "Manu Koné"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -2013,8 +2092,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 94,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 87,
        "weight": 7
       },
       {
@@ -2037,7 +2116,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 65
+     "value": 64
     },
     "motivation": {
      "components": [
@@ -2364,27 +2443,29 @@
  "key": "fd-558498",
  "kickoff": "2026-12-13T11:30:00Z",
  "narrative": {
-  "adversaire_fr": "L'adversaire presente une solide dynamique generale sans aucune defaite en championnat cette saison. Sa defense encaisse en moyenne 0,86 but par match.",
+  "adversaire_fr": "La SS Lazio possède une attaque performante avec 2,29 buts par match en moyenne et s'appuie sur une défense solide qui n'encaisse que 0,86 but par rencontre. L'équipe à domicile reste sur une série de quatorze matchs sans défaite en championnat et dispose d'une bonne fraîcheur physique avec près de sept jours de repos. Elle doit toutefois composer avec la suspension de Fisayo Dele-Bashiru au milieu de terrain.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est faible en raison de la nature imprevisible d'un derby romain et des donnees partielles. L'estimation statistique accorde un leger avantage a l'exterieur.",
+  "conclusion_fr": "Compte tenu des forfaits officiels de Wesley pour l'AS Roma et de Fisayo Dele-Bashiru pour la SS Lazio, l'incertitude demeure entière entre les deux premiers du classement. Le niveau de confiance est faible en raison de la nature imprévisible d'un derby romain au sommet de la Serie A. Les estimations statistiques suggèrent une rencontre ouverte où chaque équipe aura sa chance.",
   "confiance": "faible",
-  "enjeux_fr": "La SS Lazio occupe la premiere place de Serie A avec 36 points tandis que l'AS Roma est deuxieme avec 33 points. Ce derby de la capitale represente un enjeu majeur pour le titre avec un impact direct sur le classement.",
-  "facts_hash": "23e0902055f3",
-  "generated_at": "2026-12-11T16:13:54Z",
+  "enjeux_fr": "La SS Lazio occupe la première place de Serie A avec trente-six points, tandis que l'AS Roma est juste derrière à la deuxième place avec trente-cinq points. Ce derby de la capitale constitue un enjeu majeur pour le titre et le classement en tête du championnat. La victoire pourrait conforter le leader ou permettre à l'AS Roma de s'emparer de la première place.",
+  "facts_hash": "9ec783f11737",
+  "generated_at": "2026-12-11T19:08:32Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
    "Tijjani Noslin",
-   "Davide Frattesi"
+   "Davide Frattesi",
+   "Gustav Isaksen",
+   "Mattia Zaccagni"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car il s'agit d'un derby avec des dynamiques serrees et plusieurs composantes estimees par le modele statistique.",
-  "rapport_de_force_fr": "La SS Lazio affiche une note de forme de 71 contre 65 pour l'AS Roma. La motivation des deux formations est estimee a 67 pour l'equipe visiteuse et 70 pour l'equipe a domicile.",
-  "scenario_fr": "Le modele statistique estime les probabilites de victoire a 34.1 pour cent pour la SS Lazio, 21.0 pour cent pour le match nul et 44.9 pour cent pour l'AS Roma. Le match pourrait proposer des buts des deux cotes selon les tendances de style de jeu."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible car il s'agit d'un derby de haut de classement aux dynamiques très proches, où les absences de dernière minute et l'impact émotionnel de la rencontre rendent toute prédiction difficile.",
+  "rapport_de_force_fr": "La SS Lazio bénéficie d'une forme légèrement supérieure avec une note de soixante-dix contre soixante-quatre pour l'AS Roma, tout en affichant une motivation similaire évaluée à soixante-dix. Le modèle statistique donne un léger avantage à l'AS Roma à l'extérieur avec une estimation de quarante-cinq pour cent de chances de victoire contre trente-trois pour cent pour la SS Lazio. Les deux formations présentent des dynamiques solides et se neutralisent en grande partie sur le plan des statistiques globales.",
+  "scenario_fr": "Le match devrait offrir du spectacle avec des buts des deux côtés, comme le suggèrent les profils de jeu équilibré et de spectacle des deux équipes. La SS Lazio pourrait imposer un rythme soutenu à domicile, mais l'AS Roma possède les armes offensives pour répondre par l'intermédiaire de Donyell Malen et Matias Soule. Un score de parité ou un match serré basculant sur un détail reste une issue très probable dans ce contexte de derby."
  },
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T17:39:28Z"
+ "updated_at": "2026-12-11T19:08:32Z"
 }
