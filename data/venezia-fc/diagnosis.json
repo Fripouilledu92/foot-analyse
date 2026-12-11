@@ -3,6 +3,23 @@
   "absences": [
    {
     "categorie": "blessure",
+    "cle": "convoques-cagliari-venezia",
+    "confirme": false,
+    "date": "2026-12-11",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Franjic",
+     "Mazzocchi",
+     "Nicola",
+     "Sverko"
+    ],
+    "resume": "Le groupe convoqué par Nicola pour Cagliari-Venezia comprend Mazzocchi tandis que Sverko et Franjic sont forfaits.",
+    "ton": "neutre"
+   },
+   {
+    "categorie": "blessure",
     "cle": "retour-adorante",
     "confirme": true,
     "date": "2026-12-08",
@@ -36,14 +53,14 @@
   ],
   "announcements": [
    {
-    "categorie": "declaration",
+    "categorie": "avant_match",
     "cle": "cagliari-venezia-avant-match",
     "confirme": true,
     "date": "2026-12-11",
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 9,
+    "nb_sources": 12,
     "personnes": [
      "Adorante",
      "Akor Adams",
@@ -55,8 +72,8 @@
      "Sohm",
      "Yeboah"
     ],
-    "pourquoi": "Les choix tactiques et les déclarations de l'entraîneur sur ses attaquants influencent la préparation et la stratégie offensive de l'équipe pour le prochain match.",
-    "resume": "L'entraîneur du Venezia Davide Nicola s'est exprimé sur la situation d'Akor Adams et la possibilité d'associer les attaquants avant le match contre Cagliari.",
+    "pourquoi": "Ces informations d'avant-match permettent d'évaluer les forces en présence et la composition probable de l'équipe.",
+    "resume": "Compositions probables et statistiques avant la rencontre Cagliari-Venezia.",
     "sources": [
      {
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNG9LY1k0ZjRJanpjS1lnbGxlc09uNTZiRktfTXd1dy1lS0JsR3k1N0lwbEFENWR2MzhVWFVpYmxYRG10X2dqZTF1RzZrdzhPUXp2R2JLblNOckhnRWo1Rmt4aFp0UnNQVkpRMG9SZ0tCZ19LUHdIaVJvUmVqdW4xWXJBUmt3cGE3d3NwOEdYemtxcXJCUXFlaWJPUGxRR1FMVHljMC14TG5POHVUUVF5enZoc0k0dm5lVUloSzhzS2VPSTFBaG5uVjZZd2dzLTVheXhWZF9PRHJaMnRJQXc?oc=5",
@@ -81,6 +98,57 @@
       "media": "TuttoMercatoWeb",
       "published_at": "2026-12-11T15:22:51Z",
       "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "blessure",
+    "cle": "convoques-cagliari-venezia",
+    "confirme": false,
+    "date": "2026-12-11",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Franjic",
+     "Mazzocchi",
+     "Nicola",
+     "Sverko"
+    ],
+    "pourquoi": "L'absence de joueurs blessés et la présence de Mazzocchi modifient les options tactiques de l'entraîneur.",
+    "resume": "Le groupe convoqué par Nicola pour Cagliari-Venezia comprend Mazzocchi tandis que Sverko et Franjic sont forfaits.",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/domani-cagliari-venezia-convocati-nicola-mazzocchi-e-sverko-franjic-2302725",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-11T16:08:10Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "declaration",
+    "cle": "declaration-nicola-cagliari-venezia",
+    "confirme": false,
+    "date": "2026-12-11",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Nicola"
+    ],
+    "pourquoi": "Les propos de l'entraîneur témoignent de la préparation mentale et de l'approche tactique du match.",
+    "resume": "Nicola déclare que Cagliari a une identité claire et 16 points, et que Venezia jouera sa propre carte.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCOW9tV29BRzEtVGtENXdxRDRFREt2V3I1ZXpqWWp1d3dKMHBTTFFtTGVWWTA1NFl4VnJ2VFBxQlg3eTV1S2NlbGtHSWZSS2s?oc=5",
+      "media": "懂球帝",
+      "published_at": "2026-12-11T12:34:00Z",
+      "reliability": "non classé"
      }
     ],
     "ton": "neutre"
@@ -918,7 +986,7 @@
    "value": 46
   },
   "internal_issues": [],
-  "minor_announcements": 2,
+  "minor_announcements": 4,
   "motivation_next": {
    "competition": "Serie A",
    "components": [
@@ -942,9 +1010,9 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "3 déclaration(s) : 0 positive(s), 0 négative(s)",
+     "raw": "2 déclaration(s) : 0 positive(s), 0 négative(s)",
      "value": 50,
-     "weight": 25
+     "weight": 17
     },
     {
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -972,12 +1040,12 @@
     }
    ],
    "confidence": "faible",
-   "coverage_pct": 88,
+   "coverage_pct": 87,
    "home": false,
    "kickoff": "2026-12-12T14:00:00Z",
    "kind": "estimation",
    "opponent": "Cagliari Calcio",
-   "value": 64
+   "value": 65
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1225,5 +1293,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Venezia FC",
- "updated_at": "2026-12-11T14:40:20Z"
+ "updated_at": "2026-12-11T17:39:28Z"
 }
