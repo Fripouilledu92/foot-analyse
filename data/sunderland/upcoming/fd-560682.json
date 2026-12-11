@@ -1,8 +1,91 @@
 {
  "competition": "Premier League",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-11T22:07:35Z",
+   "link": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-nottm-forest-prediction-team-news-lineups_611037.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 0,
+    "availability": 99,
+    "doubtful": 1,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Black Cats",
+      "reason": "dos",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 1,
+    "availability": 89,
+    "doubtful": 0,
+    "factor": 0.949,
+    "factor_defense": 1.006,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 19.4,
+      "chances_created": 20,
+      "goals": 0,
+      "key": true,
+      "missed": 4,
+      "player": "Granit Xhaka",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.45,
+       "goals_for": 0.5,
+       "goals_for_season": 0.75,
+       "matches": 4,
+       "points_per_game": 1.0
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 0,5 but(s) marqué(s) par match contre 0,75 en moyenne, 1,0 encaissé(s) contre 1,45 ; a déjà manqué environ 4 des 20 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Granit Xhaka (0 buts, 0 passes décisives) est annoncé absent : raison non précisée.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Sunderland AFC",
+    "time": "2026-12-11T22:07:35Z",
+    "title": "Granit Xhaka forfait"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -143,7 +226,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,10 +239,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 48,
-    "team": 41
+    "opponent": 53,
+    "team": 45
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +266,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -8.6,
-    "draw": -2.5,
-    "home": 11.1
+    "away": -7.3,
+    "draw": -2.0,
+    "home": 9.3
    },
    "implied": {
     "away": 44.3,
@@ -194,9 +277,9 @@
    },
    "margin_pct": 6.5,
    "model": {
-    "away": 35.7,
-    "draw": 27.7,
-    "home": 36.6
+    "away": 37.0,
+    "draw": 28.2,
+    "home": 34.8
    },
    "odds": {
     "away": 2.12,
@@ -219,7 +302,7 @@
      "home": 2.95
     }
    },
-   "seen_at": "2026-12-11T20:41:33Z",
+   "seen_at": "2026-12-11T22:08:33Z",
    "stale": null
   },
   "match": {
@@ -231,37 +314,52 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 35.7,
+     "draw": 27.7,
+     "home_win": 36.6
+    },
+    "factor_away": 1.006,
+    "factor_home": 0.949,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 29.8,
-   "away_win": 35.7,
+   "away_clean_sheet": 31.7,
+   "away_win": 37.0,
    "base": {
     "away_win": 35.7,
     "draw": 27.7,
     "home_win": 36.6
    },
-   "both_score": 48.9,
-   "confidence": "moyen",
+   "both_score": 47.6,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -7,
-    "goal_shift_pct": 0.1,
+    "form_gap": -8,
+    "goal_shift_pct": -0.1,
     "level_note": null,
     "motivation_gap": 10
    },
-   "draw": 27.7,
+   "draw": 28.2,
    "expected_goals": {
     "away": 1.19,
-    "home": 1.21
+    "home": 1.15
    },
-   "home_clean_sheet": 30.4,
-   "home_win": 36.6,
+   "home_clean_sheet": 30.3,
+   "home_win": 34.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 13.1
+     "probability": 13.2
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 11.5
     },
     {
      "away": 0,
@@ -269,18 +367,13 @@
      "probability": 11.0
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 10.8
-    },
-    {
      "away": 0,
      "home": 0,
-     "probability": 9.0
+     "probability": 9.6
     },
     {
-     "away": 1,
-     "home": 2,
+     "away": 2,
+     "home": 1,
      "probability": 7.9
     }
    ],
@@ -289,40 +382,40 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.1,
+   "over_2_5": 41.5,
    "score_grid": [
     [
-     9.0,
-     10.8,
-     6.4,
-     2.5,
+     9.6,
+     11.5,
+     6.9,
+     2.7,
      0.8
     ],
     [
      11.0,
-     13.1,
-     7.8,
+     13.2,
+     7.9,
      3.1,
      0.9
     ],
     [
-     6.6,
-     7.9,
-     4.7,
-     1.9,
-     0.6
+     6.3,
+     7.6,
+     4.5,
+     1.8,
+     0.5
     ],
     [
-     2.7,
-     3.2,
-     1.9,
-     0.8,
+     2.4,
+     2.9,
+     1.7,
+     0.7,
      0.2
     ],
     [
+     0.7,
      0.8,
-     1.0,
-     0.6,
+     0.5,
      0.2,
      0.1
     ]
@@ -336,17 +429,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 35.7,
-     "detail": "forme : avantage Nottingham Forest FC (7 pts) ; motivation et enjeu : avantage Sunderland AFC (10 pts)",
-     "draw": 27.6,
-     "home_win": 36.7,
+     "away_win": 37.2,
+     "detail": "1 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 28.0,
+     "home_win": 34.8,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 37.1,
+     "detail": "forme : avantage Nottingham Forest FC (8 pts) ; motivation et enjeu : avantage Sunderland AFC (10 pts)",
+     "draw": 28.1,
+     "home_win": 34.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.7,
+     "away_win": 37.0,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 27.7,
-     "home_win": 36.6,
+     "draw": 28.2,
+     "home_win": 34.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +459,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 35.7,
-     "draw": 27.6,
-     "home_win": 36.7
+     "away_win": 37.1,
+     "draw": 28.1,
+     "home_win": 34.9
     },
     "effect": "presque neutre",
     "home": {
@@ -749,7 +849,7 @@
      "before_last": {
       "date": "2026-12-05T17:30:00Z",
       "match": "0-0 contre Brighton & Hove Albion FC",
-      "value": 41
+      "value": 46
      },
      "components": [
       {
@@ -844,8 +944,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 99,
        "weight": 7
       },
       {
@@ -866,9 +966,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 48
+     "value": 53
     },
     "motivation": {
      "components": [
@@ -1125,7 +1225,58 @@
     "won": 3
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-11T22:07:35Z",
+   "link": "https://www.sportsmole.co.uk/football/sunderland/relegation-battle/preview/sunderland-vs-nottm-forest-prediction-team-news-lineups_611037.html",
+   "opponent": {
+    "lines": [
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "name": "Nottingham Forest",
+    "xi": [
+     "Sels",
+     "Murillo",
+     "Cunha",
+     "Diomande",
+     "Munoz",
+     "Schlager",
+     "Yates",
+     "Williams",
+     "Gibbs-White",
+     "Ndoye",
+     "Delap"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Sunderland",
+    "xi": [
+     "Roefs",
+     "Mukiele",
+     "Danso",
+     "O'Nien",
+     "Reinildo",
+     "Ahoka",
+     "Diarra",
+     "Hume",
+     "Rigg",
+     "Talbi",
+     "Brobbey"
+    ]
+   },
+   "updated": "11 Dec 2026 20:47"
+  },
   "team": {
    "events": [
     {
@@ -1536,7 +1687,7 @@
      "before_last": {
       "date": "2026-12-10T20:00:00Z",
       "match": "0-3 contre Milan",
-      "value": 41
+      "value": 44
      },
      "components": [
       {
@@ -1631,8 +1782,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 89,
        "weight": 7
       },
       {
@@ -1653,9 +1804,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 42
+     "value": 45
     },
     "motivation": {
      "components": [
@@ -1939,5 +2090,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T20:41:48Z"
+ "updated_at": "2026-12-11T22:08:35Z"
 }

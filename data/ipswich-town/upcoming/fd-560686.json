@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-11T13:11:27Z",
+   "fetched_at": "2026-12-11T22:07:35Z",
    "link": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-newcastle-prediction-team-news-lineups_610880.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -100,9 +100,9 @@
    "press": true,
    "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 1,
-    "availability": 92,
-    "doubtful": 1,
+    "absent": 2,
+    "availability": 91,
+    "doubtful": 0,
     "factor": 0.985,
     "factor_defense": 1.013,
     "goal_share_missing_pct": 0.0,
@@ -147,7 +147,7 @@
        "matches": 3,
        "points_per_game": 1.0
       },
-      "status": "incertain",
+      "status": "absent",
       "weight": "sans effet mesurable",
       "why": "sans lui sur 3 match(s) : 1,33 but(s) marqué(s) par match contre 1,29 en moyenne, 2,0 encaissé(s) contre 2,0 ; a déjà manqué environ 3 des 14 matchs joués ; joue très peu d'après les feuilles de match observées"
      }
@@ -170,7 +170,7 @@
      }
     ],
     "team": "Newcastle United FC",
-    "time": "2026-12-11T13:11:27Z",
+    "time": "2026-12-11T22:07:35Z",
     "title": "Dedic forfait"
    },
    {
@@ -187,7 +187,7 @@
      }
     ],
     "team": "Ipswich Town FC",
-    "time": "2026-12-11T13:11:27Z",
+    "time": "2026-12-11T22:07:35Z",
     "title": "Exequiel Palacios forfait"
    },
    {
@@ -621,7 +621,7 @@
      "home": 3.3
     }
    },
-   "seen_at": "2026-12-11T20:41:33Z",
+   "seen_at": "2026-12-11T22:08:33Z",
    "stale": null
   },
   "match": {
@@ -1295,6 +1295,36 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-oneil-chaos-newcastle",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Gary O'Neil"
+     ],
+     "resume": "O'Neil s'attend à beaucoup de chaos.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-oneil-soutien-oshea",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Dara O’Shea",
+      "Gary O'Neil",
+      "Gary O’Neill"
+     ],
+     "resume": "Gary O'Neil déclare qu'O'Shea ne doit pas être cibler par les critiques et qu'il garde sa place dans l'équipe.",
+     "ton": "positif"
+    },
+    {
      "categorie": "blessure",
      "cle": "blessures-lateraux-droits-ipswich",
      "confirme": false,
@@ -1307,45 +1337,18 @@
      "ton": "negatif"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-entraineur-capitaine",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "L'entraîneur d'Ipswich soutient son capitaine et souligne son importance cruciale pour l'équipe.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-oneil-soutien-oshea",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Dara O'Shea",
-      "Gary O'Neil"
-     ],
-     "resume": "Gary O'Neil déclare qu'O'Shea ne doit pas être cibler par les critiques et qu'il garde sa place dans l'équipe.",
-     "ton": "positif"
-    },
-    {
      "categorie": "avant_match",
      "cle": "ipswich-newcastle-avant-match",
      "confirme": false,
      "date": "2026-12-11",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 5,
      "personnes": [
       "Dara O'Shea",
       "Gary O'Neil"
      ],
-     "resume": "O'Neil discute de son plan de jeu et de l'utilisation possible de pistons face à Newcastle.",
+     "resume": "Récapitulatif de la conférence de presse d'O'Neil concernant les blessures, Dara, les erreurs et le chaos face à Newcastle.",
      "ton": "neutre"
     },
     {
@@ -1792,8 +1795,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 91,
        "weight": 7
       },
       {
@@ -2100,5 +2103,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T20:41:48Z"
+ "updated_at": "2026-12-11T22:08:35Z"
 }
