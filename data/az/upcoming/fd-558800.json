@@ -217,7 +217,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 56,
-    "team": 64
+    "team": 63
    },
    "motivation": {
     "confidence": "faible",
@@ -240,9 +240,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 6.3,
-    "draw": -2.1,
-    "home": -4.2
+    "away": 6.1,
+    "draw": -2.0,
+    "home": -4.1
    },
    "implied": {
     "away": 57.1,
@@ -251,9 +251,9 @@
    },
    "margin_pct": 16.7,
    "model": {
-    "away": 63.4,
-    "draw": 19.9,
-    "home": 16.7
+    "away": 63.2,
+    "draw": 20.0,
+    "home": 16.8
    },
    "odds": {
     "away": 1.5,
@@ -282,29 +282,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 35.1,
-   "away_win": 63.4,
+   "away_clean_sheet": 35.0,
+   "away_win": 63.2,
    "base": {
     "away_win": 61.1,
     "draw": 20.6,
     "home_win": 18.3
    },
-   "both_score": 58.3,
+   "both_score": 58.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 8,
-    "goal_shift_pct": 3.6,
+    "form_gap": 7,
+    "goal_shift_pct": 3.4,
     "level_note": null,
     "motivation_gap": 13
    },
-   "draw": 19.9,
+   "draw": 20.0,
    "expected_goals": {
     "away": 2.28,
     "home": 1.05
    },
    "home_clean_sheet": 10.2,
-   "home_win": 16.7,
+   "home_win": 16.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -339,17 +339,17 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.7,
+   "over_2_5": 64.6,
    "score_grid": [
     [
      3.6,
      8.2,
      9.3,
      7.1,
-     4.1
+     4.0
     ],
     [
-     3.7,
+     3.8,
      8.6,
      9.8,
      7.4,
@@ -386,17 +386,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 65.1,
-     "detail": "forme : avantage AZ (8 pts) ; motivation et enjeu : avantage AZ (13 pts)",
-     "draw": 18.8,
-     "home_win": 16.0,
+     "away_win": 65.0,
+     "detail": "forme : avantage AZ (7 pts) ; motivation et enjeu : avantage AZ (13 pts)",
+     "draw": 18.9,
+     "home_win": 16.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 63.4,
+     "away_win": 63.2,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 19.9,
-     "home_win": 16.7,
+     "draw": 20.0,
+     "home_win": 16.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -409,9 +409,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 65.1,
-     "draw": 18.8,
-     "home_win": 16.0
+     "away_win": 65.0,
+     "draw": 18.9,
+     "home_win": 16.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1390,11 +1390,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.27 à 0.49 ; 1-0 contre Sturm Graz, buts attendus inconnus",
-       "value": 71,
+       "raw": "1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.27 à 0.49 ; 1-0 contre Sturm Graz, buts attendus 2.06 à 1.25 (estimés d’après les tirs)",
+       "value": 69,
        "weight": 10
       },
       {
@@ -1409,7 +1409,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 59/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
+       "raw": "performance 58/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
        "value": 40,
        "weight": 6
       },
@@ -1417,16 +1417,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.27 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 2.05 but par match sur la saison",
-       "value": 47,
+       "raw": "1.44 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 2.05 but par match sur la saison",
+       "value": 51,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.77 but de performance encaissé par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.24 encaissé par match sur la saison",
-       "value": 88,
+       "raw": "0.98 but de performance encaissé par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.24 encaissé par match sur la saison",
+       "value": 83,
        "weight": 7
       },
       {
@@ -1497,7 +1497,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 64
+     "value": 63
     },
     "motivation": {
      "components": [
@@ -1809,5 +1809,5 @@
  "opponent": "SBV Excelsior",
  "opponent_fd_id": 670,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T22:34:04Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }

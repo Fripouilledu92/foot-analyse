@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 60,
-    "team": 51
+    "team": 50
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -2.0,
+    "away": -1.9,
     "draw": -1.7,
-    "home": 3.6
+    "home": 3.5
    },
    "implied": {
     "away": 30.8,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 10.1,
    "model": {
-    "away": 28.8,
+    "away": 28.9,
     "draw": 24.3,
-    "home": 46.9
+    "home": 46.8
    },
    "odds": {
     "away": 2.95,
@@ -233,7 +233,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 17.7,
-   "away_win": 28.8,
+   "away_win": 28.9,
    "base": {
     "away_win": 28.7,
     "draw": 24.2,
@@ -243,8 +243,8 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -9,
-    "goal_shift_pct": -0.3,
+    "form_gap": -10,
+    "goal_shift_pct": -0.5,
     "level_note": null,
     "motivation_gap": 10
    },
@@ -253,8 +253,8 @@
     "away": 1.29,
     "home": 1.73
    },
-   "home_clean_sheet": 27.5,
-   "home_win": 46.9,
+   "home_clean_sheet": 27.4,
+   "home_win": 46.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -295,7 +295,7 @@
      4.9,
      6.3,
      4.1,
-     1.7,
+     1.8,
      0.6
     ],
     [
@@ -310,7 +310,7 @@
      9.4,
      6.1,
      2.6,
-     0.8
+     0.9
     ],
     [
      4.2,
@@ -321,7 +321,7 @@
     ],
     [
      1.8,
-     2.4,
+     2.3,
      1.5,
      0.7,
      0.2
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 28.6,
-     "detail": "forme : avantage Olympique de Marseille (9 pts) ; motivation et enjeu : avantage Olympique Lyonnais (10 pts)",
+     "away_win": 28.8,
+     "detail": "forme : avantage Olympique de Marseille (10 pts) ; motivation et enjeu : avantage Olympique Lyonnais (10 pts)",
      "draw": 23.6,
-     "home_win": 47.8,
+     "home_win": 47.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.8,
+     "away_win": 28.9,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 24.3,
-     "home_win": 46.9,
+     "home_win": 46.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 28.6,
+     "away_win": 28.8,
      "draw": 23.6,
-     "home_win": 47.8
+     "home_win": 47.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -508,10 +508,10 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-0 contre AJ Auxerre, buts attendus 2.59 à 0.94 ; 1-0 contre OGC Nice, buts attendus 1.89 à 0.82 ; 1-1 contre Celta Vigo, buts attendus inconnus",
+       "raw": "2-0 contre AJ Auxerre, buts attendus 2.59 à 0.94 ; 1-0 contre OGC Nice, buts attendus 1.89 à 0.82 ; 1-1 contre Celta Vigo, buts attendus 1.38 à 1.38 (estimés d’après les tirs)",
        "value": 67,
        "weight": 10
       },
@@ -535,16 +535,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.58 but de performance par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.63 but par match sur la saison",
-       "value": 52,
+       "raw": "1.64 but de performance par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.63 but par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.63 but de performance encaissé par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 1.26 encaissé par match sur la saison",
-       "value": 82,
+       "raw": "0.69 but de performance encaissé par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 1.26 encaissé par match sur la saison",
+       "value": 80,
        "weight": 7
       },
       {
@@ -1271,11 +1271,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-3 contre AS Monaco FC, buts attendus 1.15 à 2.07 ; 2-1 contre ES Troyes AC, buts attendus 1.55 à 1.57 ; 2-2 contre Union Saint-Gilloise, buts attendus inconnus",
-       "value": 43,
+       "raw": "1-3 contre AS Monaco FC, buts attendus 1.15 à 2.07 ; 2-1 contre ES Troyes AC, buts attendus 1.55 à 1.57 ; 2-2 contre Union Saint-Gilloise, buts attendus 1.70 à 2.11 (estimés d’après les tirs)",
+       "value": 39,
        "weight": 10
       },
       {
@@ -1290,24 +1290,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 44/100 sur les 3 derniers matchs, 48/100 sur les 3 d'avant",
-       "value": 46,
+       "raw": "performance 42/100 sur les 3 derniers matchs, 48/100 sur les 3 d'avant",
+       "value": 45,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.62 but de performance par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.42 but par match sur la saison",
-       "value": 55,
+       "raw": "1.57 but de performance par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.42 but par match sur la saison",
+       "value": 53,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.94 but de performance encaissé par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.16 encaissé par match sur la saison",
-       "value": 44,
+       "raw": "1.96 but de performance encaissé par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.16 encaissé par match sur la saison",
+       "value": 43,
        "weight": 7
       },
       {
@@ -1378,7 +1378,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 51
+     "value": 50
     },
     "motivation": {
      "components": [
@@ -1683,5 +1683,5 @@
  "opponent": "Olympique de Marseille",
  "opponent_fd_id": 516,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T23:39:05Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }

@@ -217,7 +217,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 63,
-    "team": 64
+    "team": 63
    },
    "motivation": {
     "confidence": "faible",
@@ -241,8 +241,8 @@
    "bookmaker": "Winamax",
    "gap": {
     "away": 2.8,
-    "draw": 0.9,
-    "home": -3.7
+    "draw": 1.0,
+    "home": -3.8
    },
    "implied": {
     "away": 22.1,
@@ -252,8 +252,8 @@
    "margin_pct": 15.8,
    "model": {
     "away": 24.9,
-    "draw": 22.0,
-    "home": 53.1
+    "draw": 22.1,
+    "home": 53.0
    },
    "odds": {
     "away": 3.9,
@@ -289,29 +289,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.9,
+   "away_clean_sheet": 14.0,
    "away_win": 24.9,
    "base": {
-    "away_win": 26.1,
-    "draw": 22.3,
+    "away_win": 26.0,
+    "draw": 22.4,
     "home_win": 51.6
    },
    "both_score": 62.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 1,
-    "goal_shift_pct": 2.2,
+    "form_gap": 0,
+    "goal_shift_pct": 2.0,
     "level_note": null,
     "motivation_gap": 13
    },
-   "draw": 22.0,
+   "draw": 22.1,
    "expected_goals": {
-    "away": 1.28,
+    "away": 1.29,
     "home": 1.97
    },
    "home_clean_sheet": 27.7,
-   "home_win": 53.1,
+   "home_win": 53.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -367,7 +367,7 @@
      9.6,
      6.2,
      2.6,
-     0.8
+     0.9
     ],
     [
      4.9,
@@ -389,21 +389,21 @@
      "away_win": 26.0,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 22.2,
-     "home_win": 51.9,
+     "home_win": 51.8,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 24.8,
-     "detail": "forme : avantage AZ (1 pts) ; motivation et enjeu : avantage AZ (13 pts)",
+     "away_win": 24.9,
+     "detail": "forme : égalité ; motivation et enjeu : avantage AZ (13 pts)",
      "draw": 21.9,
-     "home_win": 53.4,
+     "home_win": 53.2,
      "label": "Forme et motivation"
     },
     {
      "away_win": 24.9,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 22.0,
-     "home_win": 53.1,
+     "draw": 22.1,
+     "home_win": 53.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -416,9 +416,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 24.8,
+     "away_win": 24.9,
      "draw": 21.9,
-     "home_win": 53.4
+     "home_win": 53.2
     },
     "effect": "presque neutre",
     "home": {
@@ -565,11 +565,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "0-1 contre FC Twente '65, buts attendus 1.68 à 1.17 ; 3-0 contre Sparta Rotterdam, buts attendus 1.40 à 0.25 ; 3-2 contre Ararat-Armenia, buts attendus inconnus",
-       "value": 74,
+       "raw": "0-1 contre FC Twente '65, buts attendus 1.68 à 1.17 ; 3-0 contre Sparta Rotterdam, buts attendus 1.40 à 0.25 ; 3-2 contre Ararat-Armenia, buts attendus 1.96 à 1.30 (estimés d’après les tirs)",
+       "value": 71,
        "weight": 10
       },
       {
@@ -584,24 +584,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 70/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
-       "value": 62,
+       "raw": "performance 69/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
+       "value": 61,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.01 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.81 but par match sur la saison",
-       "value": 58,
+       "raw": "1.84 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.81 but par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.07 but de performance encaissé par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 1.81 encaissé par match sur la saison",
-       "value": 69,
+       "raw": "0.95 but de performance encaissé par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 1.81 encaissé par match sur la saison",
+       "value": 72,
        "weight": 7
       },
       {
@@ -1425,11 +1425,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.27 à 0.49 ; 1-0 contre Sturm Graz, buts attendus inconnus",
-       "value": 71,
+       "raw": "1-1 contre PEC Zwolle, buts attendus 1.33 à 1.15 ; 1-2 contre PSV, buts attendus 2.27 à 0.49 ; 1-0 contre Sturm Graz, buts attendus 2.06 à 1.25 (estimés d’après les tirs)",
+       "value": 69,
        "weight": 10
       },
       {
@@ -1444,7 +1444,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 59/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
+       "raw": "performance 58/100 sur les 3 derniers matchs, 83/100 sur les 3 d'avant",
        "value": 40,
        "weight": 6
       },
@@ -1452,16 +1452,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.27 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 2.05 but par match sur la saison",
-       "value": 47,
+       "raw": "1.44 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 2.05 but par match sur la saison",
+       "value": 51,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.77 but de performance encaissé par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.24 encaissé par match sur la saison",
-       "value": 88,
+       "raw": "0.98 but de performance encaissé par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.24 encaissé par match sur la saison",
+       "value": 83,
        "weight": 7
       },
       {
@@ -1532,7 +1532,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 64
+     "value": 63
     },
     "motivation": {
      "components": [
@@ -1844,5 +1844,5 @@
  "opponent": "NEC",
  "opponent_fd_id": 1915,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T22:34:04Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }

@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 68,
+    "opponent": 67,
     "team": 62
    },
    "motivation": {
@@ -184,8 +184,8 @@
    "bookmaker": "Winamax",
    "gap": {
     "away": -6.2,
-    "draw": -8.2,
-    "home": 14.4
+    "draw": -8.3,
+    "home": 14.5
    },
    "implied": {
     "away": 26.8,
@@ -195,8 +195,8 @@
    "margin_pct": 16.5,
    "model": {
     "away": 20.6,
-    "draw": 17.8,
-    "home": 61.6
+    "draw": 17.7,
+    "home": 61.7
    },
    "odds": {
     "away": 3.2,
@@ -236,18 +236,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -6,
-    "goal_shift_pct": -0.4,
+    "form_gap": -5,
+    "goal_shift_pct": -0.2,
     "level_note": null,
     "motivation_gap": 5
    },
-   "draw": 17.8,
+   "draw": 17.7,
    "expected_goals": {
-    "away": 1.15,
-    "home": 1.86
+    "away": 1.14,
+    "home": 1.87
    },
-   "home_clean_sheet": 31.8,
-   "home_win": 61.6,
+   "home_clean_sheet": 31.9,
+   "home_win": 61.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -286,7 +286,7 @@
    "score_grid": [
     [
      4.9,
-     5.7,
+     5.6,
      3.2,
      1.2,
      0.4
@@ -314,7 +314,7 @@
     ],
     [
      2.5,
-     2.8,
+     2.9,
      1.6,
      0.6,
      0.2
@@ -329,17 +329,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.3,
-     "detail": "forme : avantage Juventus FC (6 pts) ; motivation et enjeu : avantage AS Roma (5 pts)",
+     "away_win": 23.2,
+     "detail": "forme : avantage Juventus FC (5 pts) ; motivation et enjeu : avantage AS Roma (5 pts)",
      "draw": 22.6,
-     "home_win": 54.1,
+     "home_win": 54.3,
      "label": "Forme et motivation"
     },
     {
      "away_win": 20.6,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 17.8,
-     "home_win": 61.6,
+     "draw": 17.7,
+     "home_win": 61.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +352,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 23.3,
+     "away_win": 23.2,
      "draw": 22.6,
-     "home_win": 54.1
+     "home_win": 54.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -501,11 +501,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "0-3 contre Como 1907, buts attendus 0.77 à 1.35 ; 4-0 contre Udinese Calcio, buts attendus 1.24 à 0.56 ; 5-1 contre Hapoel Be'er Sheva, buts attendus inconnus",
-       "value": 65,
+       "raw": "0-3 contre Como 1907, buts attendus 0.77 à 1.35 ; 4-0 contre Udinese Calcio, buts attendus 1.24 à 0.56 ; 5-1 contre Hapoel Be'er Sheva, buts attendus 3.47 à 0.87 (estimés d’après les tirs)",
+       "value": 63,
        "weight": 10
       },
       {
@@ -520,24 +520,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 64/100 sur les 3 derniers matchs, 61/100 sur les 3 d'avant",
-       "value": 56,
+       "raw": "performance 63/100 sur les 3 derniers matchs, 61/100 sur les 3 d'avant",
+       "value": 55,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.67 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 2.15 but par match sur la saison",
-       "value": 82,
+       "raw": "2.41 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 2.15 but par match sur la saison",
+       "value": 76,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.15 but de performance encaissé par match sur les 3 derniers, 1.33 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
-       "value": 68,
+       "raw": "1.13 but de performance encaissé par match sur les 3 derniers, 1.33 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+       "value": 69,
        "weight": 7
       },
       {
@@ -608,7 +608,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 68
+     "value": 67
     },
     "motivation": {
      "components": [
@@ -2187,5 +2187,5 @@
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T23:39:05Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }

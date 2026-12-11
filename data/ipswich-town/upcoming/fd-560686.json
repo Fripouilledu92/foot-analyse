@@ -189,6 +189,40 @@
     "team": "Ipswich Town FC",
     "time": "2026-12-10T17:50:15Z",
     "title": "Exequiel Palacios forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Ipswich Town : pas titulaires : Jack Clarke (2 buts, 2 passes, absent du groupe), Zian Flemming (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Ipswich Town",
+    "time": "2026-12-11T08:24:44Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Newcastle United : pas titulaire : Yoane Wissa (1 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Newcastle United",
+    "time": "2026-12-11T08:24:44Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -367,13 +401,129 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-11T08:24:44Z",
+    "coach": null,
+    "factor": 0.972,
+    "formation": null,
+    "goal_share_missing_pct": 5.6,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 6,
+      "name": "Harvey Barnes",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Anthony Elanga",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Joe Willock",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 1,
+      "name": "Yoane Wissa",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Yoane Wissa"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Lewis Hall",
+     "Fabian Schär",
+     "William Osula",
+     "Harvey Barnes",
+     "Malick Thiaw",
+     "Anthony Elanga",
+     "Lukas Hornicek",
+     "Joe Willock",
+     "Dan Burn",
+     "Jacob Ramsey",
+     "Lewis Miley"
+    ],
+    "summary_fr": "Newcastle United : pas titulaire : Yoane Wissa (1 buts, 1 passes, absent du groupe)",
+    "team": "Newcastle United",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-11T08:24:44Z",
+    "coach": null,
+    "factor": 0.889,
+    "formation": null,
+    "goal_share_missing_pct": 22.2,
+    "key_players": [
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Julio Enciso",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Emersonn",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Leif Davis",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Jack Clarke",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Zian Flemming",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Jack Clarke",
+     "Zian Flemming"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Leif Davis",
+     "Issa Diop",
+     "Abdul Fatawu",
+     "Julio Enciso",
+     "Florentino",
+     "Emersonn",
+     "Saša Lukić",
+     "Jacob Greaves",
+     "Dara O'Shea",
+     "Christian Walton",
+     "Abdoul Ouattara"
+    ],
+    "summary_fr": "Ipswich Town : pas titulaires : Jack Clarke (2 buts, 2 passes, absent du groupe), Zian Flemming (2 buts, 0 passes, absent du groupe)",
+    "team": "Ipswich Town",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -10.6,
-    "draw": 0.4,
-    "home": 10.2
+    "away": -8.0,
+    "draw": 1.0,
+    "home": 7.0
    },
    "implied": {
     "away": 46.7,
@@ -382,9 +532,9 @@
    },
    "margin_pct": 10.4,
    "model": {
-    "away": 36.1,
-    "draw": 26.3,
-    "home": 37.6
+    "away": 38.7,
+    "draw": 26.9,
+    "home": 34.4
    },
    "odds": {
     "away": 1.94,
@@ -425,19 +575,19 @@
      "draw": 26.0,
      "home_win": 37.5
     },
-    "factor_away": 0.985,
-    "factor_home": 0.999,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.972,
+    "factor_home": 0.889,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 22.6,
-   "away_win": 36.1,
+   "away_clean_sheet": 26.2,
+   "away_win": 38.7,
    "base": {
     "away_win": 36.5,
     "draw": 26.0,
     "home_win": 37.5
    },
-   "both_score": 59.2,
+   "both_score": 56.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -446,40 +596,40 @@
     "level_note": null,
     "motivation_gap": 28
    },
-   "draw": 26.3,
+   "draw": 26.9,
    "expected_goals": {
     "away": 1.45,
-    "home": 1.49
+    "home": 1.34
    },
    "home_clean_sheet": 23.5,
-   "home_win": 37.6,
+   "home_win": 34.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.4
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 8.5
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 8.3
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 7.9
+     "probability": 11.9
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 7.7
+     "probability": 8.9
+    },
+    {
+     "away": 2,
+     "home": 1,
+     "probability": 8.6
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 8.3
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -487,41 +637,41 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.2,
+   "over_2_5": 52.8,
    "score_grid": [
     [
-     5.3,
-     7.7,
-     5.6,
-     2.7,
-     1.0
-    ],
-    [
-     7.9,
-     11.4,
-     8.3,
-     4.0,
-     1.4
-    ],
-    [
-     5.9,
-     8.5,
      6.2,
-     3.0,
+     8.9,
+     6.4,
+     3.1,
      1.1
     ],
     [
-     2.9,
+     8.3,
+     11.9,
+     8.6,
      4.2,
-     3.0,
-     1.5,
+     1.5
+    ],
+    [
+     5.5,
+     8.0,
+     5.8,
+     2.8,
+     1.0
+    ],
+    [
+     2.5,
+     3.6,
+     2.6,
+     1.2,
      0.5
     ],
     [
-     1.1,
-     1.6,
-     1.1,
-     0.5,
+     0.8,
+     1.2,
+     0.9,
+     0.4,
      0.2
     ]
    ],
@@ -534,24 +684,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 36.8,
-     "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 24.4,
-     "home_win": 38.8,
+     "away_win": 39.6,
+     "detail": "composition officielle",
+     "draw": 25.3,
+     "home_win": 35.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 36.8,
+     "away_win": 39.8,
      "detail": "forme : avantage Newcastle United FC (22 pts) ; motivation et enjeu : avantage Ipswich Town FC (28 pts)",
-     "draw": 24.6,
-     "home_win": 38.6,
+     "draw": 25.3,
+     "home_win": 34.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 36.1,
+     "away_win": 38.7,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 26.3,
-     "home_win": 37.6,
+     "draw": 26.9,
+     "home_win": 34.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -564,9 +714,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 36.8,
-     "draw": 24.6,
-     "home_win": 38.6
+     "away_win": 39.8,
+     "draw": 25.3,
+     "home_win": 34.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1077,57 +1227,7 @@
     "won": 5
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-10T17:50:15Z",
-   "link": "https://www.sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-newcastle-prediction-team-news-lineups_610880.html",
-   "opponent": {
-    "lines": [
-     1,
-     4,
-     3,
-     3
-    ],
-    "name": "Newcastle United",
-    "xi": [
-     "Hornicek",
-     "Miley",
-     "Thiaw",
-     "Botman",
-     "Hall",
-     "Joelinton",
-     "Ramsey",
-     "Willock",
-     "Elanga",
-     "Osula",
-     "Barnes"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     2,
-     3,
-     1
-    ],
-    "name": "Ipswich Town",
-    "xi": [
-     "Walton",
-     "Ouattara",
-     "O'Shea",
-     "Diop",
-     "Davis",
-     "Florentino",
-     "Lukic",
-     "Fatawu",
-     "Enciso",
-     "Clarke",
-     "Emersonn"
-    ]
-   },
-   "updated": "10 Dec 2026 17:39"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1824,5 +1924,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T17:50:52Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }

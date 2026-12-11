@@ -232,7 +232,7 @@
     "draw": 23.0,
     "home_win": 46.0
    },
-   "both_score": 63.3,
+   "both_score": 63.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -501,11 +501,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "0-1 contre FC Twente '65, buts attendus 1.68 à 1.17 ; 3-0 contre Sparta Rotterdam, buts attendus 1.40 à 0.25 ; 3-2 contre Ararat-Armenia, buts attendus inconnus",
-       "value": 74,
+       "raw": "0-1 contre FC Twente '65, buts attendus 1.68 à 1.17 ; 3-0 contre Sparta Rotterdam, buts attendus 1.40 à 0.25 ; 3-2 contre Ararat-Armenia, buts attendus 1.96 à 1.30 (estimés d’après les tirs)",
+       "value": 71,
        "weight": 10
       },
       {
@@ -520,24 +520,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 70/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
-       "value": 62,
+       "raw": "performance 69/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
+       "value": 61,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.01 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.81 but par match sur la saison",
-       "value": 58,
+       "raw": "1.84 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.81 but par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.07 but de performance encaissé par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 1.81 encaissé par match sur la saison",
-       "value": 69,
+       "raw": "0.95 but de performance encaissé par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 1.81 encaissé par match sur la saison",
+       "value": 72,
        "weight": 7
       },
       {
@@ -1549,5 +1549,5 @@
  "opponent": "NEC",
  "opponent_fd_id": 1915,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-10T22:34:04Z"
+ "updated_at": "2026-12-11T08:24:58Z"
 }
