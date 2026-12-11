@@ -2,7 +2,26 @@
  "competition": "Bundesliga",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Bayern Munich : nouveau coup dur pour Michael Olise.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-olise-prochaine-rencontre",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.footmercato.net/a4300951836193063530-bayern-munich-nouveau-coup-dur-pour-michael-olise",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Bayern München",
+    "time": "2026-12-11T15:30:20Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 9,
    "matches": [
@@ -890,13 +909,48 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-olise-prochaine-rencontre",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Michael Olise"
+     ],
+     "resume": "Bayern Munich : nouveau coup dur pour Michael Olise.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "mouvements-mercato-bayern",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 33,
+     "personnes": [
+      "Dayot Upamecano",
+      "Eric Maxim Choupo-Moting",
+      "Güther",
+      "Herbert Hainer",
+      "Max Eberl",
+      "Nicolo Tresoldi",
+      "Robert Lewandowski",
+      "Vincent Kompany"
+     ],
+     "resume": "Rebondissement dans le mercato du Bayern Munich.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "defaite-bayern-slavia-prague-3-5",
      "confirme": true,
-     "date": "2026-12-09",
+     "date": "2026-12-10",
      "fiabilite": "élevée (source officielle)",
      "impact": "moyen",
-     "nb_sources": 63,
+     "nb_sources": 65,
      "personnes": [
       "Aleksandar Pavlovic",
       "Harry Kane",
@@ -910,6 +964,20 @@
       "Vincent Kompany"
      ],
      "resume": "Match nul entre le Bayern Munich et le Slavia Prague.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "suspension",
+     "cle": "suspension-kimmich",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Joshua Kimmich"
+     ],
+     "resume": "Joshua Kimmich admet son erreur et espère une réduction de sa suspension après son carton rouge.",
      "ton": "neutre"
     },
     {
@@ -952,7 +1020,7 @@
      "impact": "moyen",
      "nb_sources": 14,
      "personnes": [
-      "Luis Díaz",
+      "Luis Diaz",
       "Sacha Boey"
      ],
      "resume": "Luis Diaz explique pourquoi il a rejoint le Bayern Munich.",
@@ -1003,20 +1071,6 @@
      ],
      "resume": "Joshua Kimmich aurait provoqué la colère du Bayern Munich.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "suspension",
-     "cle": "suspension-kimmich",
-     "confirme": false,
-     "date": "2026-12-09",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Joshua Kimmich"
-     ],
-     "resume": "Joshua Kimmich admet son erreur et espère une réduction de sa suspension après son carton rouge.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1500,8 +1554,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 1 positive(s), 5 négative(s)",
-       "value": 17,
+       "raw": "7 déclaration(s) : 1 positive(s), 5 négative(s)",
+       "value": 21,
        "weight": 25
       },
       {
@@ -1532,7 +1586,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 48
+     "value": 49
     },
     "rest_days": 5.1,
     "win_stats": {
@@ -1816,5 +1870,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-11T13:12:56Z"
+ "updated_at": "2026-12-11T14:40:20Z"
 }
