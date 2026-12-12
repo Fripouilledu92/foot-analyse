@@ -320,7 +320,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 49,
+    "opponent": 48,
     "team": 37
    },
    "motivation": {
@@ -446,9 +446,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.1,
-    "draw": -4.4,
-    "home": 4.2
+    "away": -0.1,
+    "draw": -4.3,
+    "home": 4.3
    },
    "implied": {
     "away": 44.5,
@@ -457,9 +457,9 @@
    },
    "margin_pct": 6.6,
    "model": {
-    "away": 44.6,
-    "draw": 20.7,
-    "home": 34.7
+    "away": 44.4,
+    "draw": 20.8,
+    "home": 34.8
    },
    "odds": {
     "away": 2.11,
@@ -482,7 +482,7 @@
      "home": 3
     }
    },
-   "seen_at": "2026-12-12T16:22:35Z",
+   "seen_at": "2026-12-12T16:43:20Z",
    "stale": null
   },
   "match": {
@@ -505,8 +505,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 17.1,
-   "away_win": 44.6,
+   "away_clean_sheet": 17.0,
+   "away_win": 44.4,
    "base": {
     "away_win": 36.6,
     "draw": 20.3,
@@ -516,18 +516,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -12,
-    "goal_shift_pct": -6.2,
+    "form_gap": -11,
+    "goal_shift_pct": -6.1,
     "level_note": null,
     "motivation_gap": -27
    },
-   "draw": 20.7,
+   "draw": 20.8,
    "expected_goals": {
     "away": 2.01,
     "home": 1.77
    },
    "home_clean_sheet": 13.4,
-   "home_win": 34.7,
+   "home_win": 34.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -569,14 +569,14 @@
      4.6,
      4.6,
      3.1,
-     1.6
+     1.5
     ],
     [
      4.0,
      8.1,
      8.2,
      5.5,
-     2.8
+     2.7
     ],
     [
      3.6,
@@ -587,7 +587,7 @@
     ],
     [
      2.1,
-     4.2,
+     4.3,
      4.3,
      2.9,
      1.4
@@ -616,17 +616,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 44.2,
-     "detail": "forme : avantage Manchester United FC (12 pts) ; motivation et enjeu : avantage Manchester United FC (27 pts)",
+     "away_win": 44.0,
+     "detail": "forme : avantage Manchester United FC (11 pts) ; motivation et enjeu : avantage Manchester United FC (27 pts)",
      "draw": 21.2,
-     "home_win": 34.6,
+     "home_win": 34.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 44.6,
+     "away_win": 44.4,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 20.7,
-     "home_win": 34.7,
+     "draw": 20.8,
+     "home_win": 34.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -639,9 +639,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 44.2,
+     "away_win": 44.0,
      "draw": 21.2,
-     "home_win": 34.6
+     "home_win": 34.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -783,8 +783,8 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "4 pts sur 9 ; adversaires : Newcastle United FC (moyen), Coventry City FC (moyen), RB Leipzig (fort)",
-       "value": 44,
+       "raw": "4 pts sur 9 ; adversaires : Newcastle United FC (moyen), Coventry City FC (moyen), RB Leipzig (moyen)",
+       "value": 43,
        "weight": 14
       },
       {
@@ -792,7 +792,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "1-2 contre Newcastle United FC, buts attendus 1.40 à 1.97 ; 3-1 contre Coventry City FC, buts attendus 2.21 à 1.18 ; 1-1 contre RB Leipzig, buts attendus inconnus",
-       "value": 49,
+       "value": 47,
        "weight": 10
       },
       {
@@ -807,23 +807,23 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 47/100 sur les 3 derniers matchs, 21/100 sur les 3 d'avant",
-       "value": 62,
+       "raw": "performance 45/100 sur les 3 derniers matchs, 21/100 sur les 3 d'avant",
+       "value": 61,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.6 but de performance par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.45 but par match sur la saison",
-       "value": 45,
+       "raw": "1.6 but de performance par match sur les 3 derniers, 1.87 attendu contre ces adversaires ; 1.45 but par match sur la saison",
+       "value": 44,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.36 but de performance encaissé par match sur les 3 derniers, 1.64 attendu contre ces adversaires ; 2.05 encaissé par match sur la saison",
+       "raw": "1.36 but de performance encaissé par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 2.05 encaissé par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -848,7 +848,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -895,7 +895,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 49
+     "value": 48
     },
     "motivation": {
      "components": [
@@ -1183,7 +1183,7 @@
      "date": "2026-12-11",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 30,
+     "nb_sources": 40,
      "personnes": [
       "Eddie Nketiah",
       "Marcus Rashford",
@@ -1273,7 +1273,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Darío Osorio"
+      "Dario Osorio"
      ],
      "resume": "La somme millionnaire que Crystal Palace devrait payer pour Osorio et l'objectif à atteindre.",
      "ton": "neutre"
@@ -1678,7 +1678,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -2009,5 +2009,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T16:22:38Z"
+ "updated_at": "2026-12-12T16:43:23Z"
 }

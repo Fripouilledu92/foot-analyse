@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 72,
-    "team": 72
+    "opponent": 73,
+    "team": 67
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -5.9,
-    "draw": -3.2,
-    "home": 9.2
+    "away": -6.3,
+    "draw": -3.4,
+    "home": 9.8
    },
    "implied": {
     "away": 28.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.8,
    "model": {
-    "away": 22.6,
-    "draw": 22.7,
-    "home": 54.7
+    "away": 22.2,
+    "draw": 22.5,
+    "home": 55.3
    },
    "odds": {
     "away": 3,
@@ -225,29 +225,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 12.7,
-   "away_win": 22.6,
+   "away_clean_sheet": 12.5,
+   "away_win": 22.2,
    "base": {
     "away_win": 23.2,
     "draw": 22.9,
     "home_win": 53.9
    },
-   "both_score": 61.0,
+   "both_score": 60.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -7,
-    "goal_shift_pct": -1.4,
+    "goal_shift_pct": -2.3,
     "level_note": null,
-    "motivation_gap": 0
+    "motivation_gap": -6
    },
-   "draw": 22.7,
+   "draw": 22.5,
    "expected_goals": {
-    "away": 1.2,
-    "home": 2.06
+    "away": 1.19,
+    "home": 2.08
    },
-   "home_clean_sheet": 30.0,
-   "home_win": 54.7,
+   "home_clean_sheet": 30.4,
+   "home_win": 55.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -259,12 +259,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.5
+     "probability": 9.4
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.1
+     "probability": 8.2
     },
     {
      "away": 0,
@@ -274,7 +274,7 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 6.7
+     "probability": 6.8
     }
    ],
    "matches_used": {
@@ -282,42 +282,42 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.3,
+   "over_2_5": 63.5,
    "score_grid": [
     [
      3.8,
-     4.6,
-     2.8,
+     4.5,
+     2.7,
      1.1,
      0.3
     ],
     [
      7.9,
-     9.5,
-     5.7,
+     9.4,
+     5.6,
+     2.2,
+     0.7
+    ],
+    [
+     8.2,
+     9.8,
+     5.8,
      2.3,
      0.7
     ],
     [
-     8.1,
-     9.8,
-     5.9,
-     2.4,
-     0.7
-    ],
-    [
-     5.6,
-     6.7,
+     5.7,
+     6.8,
      4.0,
      1.6,
      0.5
     ],
     [
-     2.9,
+     3.0,
      3.5,
      2.1,
      0.8,
-     0.3
+     0.2
     ]
    ],
    "steps": [
@@ -329,17 +329,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.8,
-     "detail": "forme : avantage Athletic Club (7 pts) ; motivation et enjeu : égalité",
-     "draw": 21.1,
-     "home_win": 57.2,
+     "away_win": 21.3,
+     "detail": "forme : avantage Athletic Club (7 pts) ; motivation et enjeu : avantage Athletic Club (6 pts)",
+     "draw": 20.9,
+     "home_win": 57.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 22.6,
+     "away_win": 22.2,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 22.7,
-     "home_win": 54.7,
+     "draw": 22.5,
+     "home_win": 55.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +352,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 21.8,
-     "draw": 21.1,
-     "home_win": 57.2
+     "away_win": 21.3,
+     "draw": 20.9,
+     "home_win": 57.8
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -366,7 +366,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 154,
+    "matches": 153,
     "with_xg": 151
    }
   },
@@ -644,7 +644,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.07 encaissé par match sur la saison",
+       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.07 encaissé par match sur la saison",
        "value": 64,
        "weight": 7
       },
@@ -724,8 +724,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 35 % de chances en cas de victoire, 13 % en cas de défaite, soit 22 points d'écart",
-       "value": 68,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 36 % de chances en cas de victoire, 15 % en cas de défaite, soit 22 points d'écart",
+       "value": 69,
        "weight": 35
       },
       {
@@ -772,7 +772,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 72
+     "value": 73
     },
     "rest_days": 8.2,
     "win_stats": {
@@ -987,9 +987,9 @@
      "18e (premier relégable)": 10,
      "1er": -22,
      "4e (dernière place en Ligue des champions)": -7,
-     "6e (Europe)": 0
+     "6e (Europe)": -1
     },
-    "position": 6,
+    "position": 7,
     "teams": 20,
     "won": 6
    }
@@ -1825,8 +1825,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 65 % de chances en cas de victoire, 43 % en cas de défaite, soit 23 points d'écart",
-       "value": 72,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 62 % de chances en cas de victoire, 42 % en cas de défaite, soit 20 points d'écart",
+       "value": 64,
        "weight": 35
       },
       {
@@ -1873,7 +1873,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 72
+     "value": 69
     },
     "rest_days": 9.0,
     "win_stats": {
@@ -2123,7 +2123,7 @@
      "18e (premier relégable)": 17,
      "1er": -15,
      "4e (dernière place en Ligue des champions)": 0,
-     "6e (Europe)": 7
+     "6e (Europe)": 6
     },
     "position": 4,
     "teams": 20,
@@ -2164,5 +2164,5 @@
  "opponent": "Athletic Club",
  "opponent_fd_id": 77,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T16:22:38Z"
+ "updated_at": "2026-12-12T16:43:23Z"
 }

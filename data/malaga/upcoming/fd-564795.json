@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 50,
+    "opponent": 46,
     "team": 34
    }
   },
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.0,
-    "draw": 0.0,
-    "home": -1.0
+    "away": 1.3,
+    "draw": 0.1,
+    "home": -1.4
    },
    "implied": {
     "away": 20.4,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.6,
    "model": {
-    "away": 21.4,
-    "draw": 23.2,
-    "home": 55.4
+    "away": 21.7,
+    "draw": 23.3,
+    "home": 55.0
    },
    "odds": {
     "away": 4.2,
@@ -232,29 +232,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.9,
-   "away_win": 21.4,
+   "away_clean_sheet": 14.1,
+   "away_win": 21.7,
    "base": {
     "away_win": 25.9,
     "draw": 24.6,
     "home_win": 49.5
    },
-   "both_score": 57.0,
+   "both_score": 57.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -35,
-    "goal_shift_pct": -9.0,
+    "goal_shift_pct": -8.4,
     "level_note": null,
-    "motivation_gap": -16
+    "motivation_gap": -12
    },
-   "draw": 23.2,
+   "draw": 23.3,
    "expected_goals": {
     "away": 1.09,
-    "home": 1.97
+    "home": 1.96
    },
-   "home_clean_sheet": 33.7,
-   "home_win": 55.4,
+   "home_clean_sheet": 33.5,
+   "home_win": 55.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -289,11 +289,11 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 59.0,
+   "over_2_5": 58.9,
    "score_grid": [
     [
      4.7,
-     5.1,
+     5.2,
      2.8,
      1.0,
      0.3
@@ -303,7 +303,7 @@
      10.1,
      5.5,
      2.0,
-     0.5
+     0.6
     ],
     [
      9.1,
@@ -313,14 +313,14 @@
      0.5
     ],
     [
-     6.0,
+     5.9,
      6.5,
      3.5,
      1.3,
-     0.3
+     0.4
     ],
     [
-     3.0,
+     2.9,
      3.2,
      1.7,
      0.6,
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 20.5,
-     "detail": "forme : avantage Rayo Vallecano de Madrid (35 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (16 pts)",
-     "draw": 21.6,
-     "home_win": 57.9,
+     "away_win": 20.8,
+     "detail": "forme : avantage Rayo Vallecano de Madrid (35 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (12 pts)",
+     "draw": 21.7,
+     "home_win": 57.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 21.4,
+     "away_win": 21.7,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 23.2,
-     "home_win": 55.4,
+     "draw": 23.3,
+     "home_win": 55.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 20.5,
-     "draw": 21.6,
-     "home_win": 57.9
+     "away_win": 20.8,
+     "draw": 21.7,
+     "home_win": 57.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -373,7 +373,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 154,
+    "matches": 153,
     "with_xg": 151
    }
   },
@@ -535,7 +535,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.41 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.2 but par match sur la saison",
+       "raw": "1.41 but de performance par match sur les 3 derniers, 1.49 attendu contre ces adversaires ; 1.2 but par match sur la saison",
        "value": 44,
        "weight": 7
       },
@@ -543,7 +543,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.52 but de performance encaissé par match sur les 3 derniers, 1.57 attendu contre ces adversaires ; 1.87 encaissé par match sur la saison",
+       "raw": "1.52 but de performance encaissé par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 1.87 encaissé par match sur la saison",
        "value": 46,
        "weight": 7
       },
@@ -568,7 +568,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -623,8 +623,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 83 % en cas de défaite, soit 10 points d'écart",
-       "value": 39,
+       "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 86 % en cas de défaite, soit 7 points d'écart",
+       "value": 32,
        "weight": 35
       },
       {
@@ -671,7 +671,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 50
+     "value": 46
     },
     "rest_days": 7.9,
     "win_stats": {
@@ -847,18 +847,18 @@
    "standing": {
     "competition": "Primera Division",
     "draw": 3,
-    "goal_difference": -10,
-    "goals_against": 28,
+    "goal_difference": -11,
+    "goals_against": 29,
     "goals_for": 18,
-    "lost": 7,
+    "lost": 8,
     "matchday": 23,
-    "played": 15,
+    "played": 16,
     "points": 18,
     "points_gap": {
      "18e (premier relégable)": 5,
      "1er": -27,
      "4e (dernière place en Ligue des champions)": -12,
-     "6e (Europe)": -5
+     "6e (Europe)": -6
     },
     "position": 13,
     "teams": 20,
@@ -875,12 +875,23 @@
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 18,
      "personnes": [
+      "Berrocal",
+      "Chupe",
+      "Cruz",
       "De Jong",
+      "Gonzalez",
       "Hansi Flick",
+      "Herrero",
       "Lamine Yamal",
-      "Pedri"
+      "Lorenzo",
+      "Martinez Andres",
+      "Nino",
+      "Pedri",
+      "Puga",
+      "Rafa Rodriguez",
+      "Recio"
      ],
      "resume": "Le FC Barcelone se déplace pour affronter Malaga sans ses joueurs blessés.",
      "ton": "neutre"
@@ -1386,7 +1397,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 3 % de chances en cas de victoire, 1 % en cas de défaite, soit 2 points d'écart",
+       "raw": "objectif le plus en jeu : Maintien ; 2 % de chances en cas de victoire, 1 % en cas de défaite, soit 2 points d'écart",
        "value": 15,
        "weight": 35
       },
@@ -1621,7 +1632,7 @@
      "18e (premier relégable)": -8,
      "1er": -40,
      "4e (dernière place en Ligue des champions)": -25,
-     "6e (Europe)": -18
+     "6e (Europe)": -19
     },
     "position": 20,
     "teams": 20,
@@ -1641,5 +1652,5 @@
  "opponent": "Rayo Vallecano de Madrid",
  "opponent_fd_id": 87,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T16:22:38Z"
+ "updated_at": "2026-12-12T16:43:23Z"
 }
