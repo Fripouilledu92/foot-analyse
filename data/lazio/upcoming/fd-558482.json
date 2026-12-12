@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 65,
+    "opponent": 64,
     "team": 68
    },
    "motivation": {
@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 58,
-    "team": 57
+    "opponent": 55,
+    "team": 60
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 3.9,
+    "away": 4.8,
     "draw": -4.5,
-    "home": 0.6
+    "home": -0.3
    },
    "implied": {
     "away": 40.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 17.5,
    "model": {
-    "away": 44.4,
+    "away": 45.3,
     "draw": 19.5,
-    "home": 36.1
+    "home": 35.2
    },
    "odds": {
     "away": 2.1,
@@ -232,29 +232,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.7,
-   "away_win": 44.4,
+   "away_clean_sheet": 17.0,
+   "away_win": 45.3,
    "base": {
     "away_win": 44.1,
     "draw": 19.5,
     "home_win": 36.4
    },
-   "both_score": 71.8,
+   "both_score": 71.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 3,
-    "goal_shift_pct": 0.5,
+    "form_gap": 4,
+    "goal_shift_pct": 1.6,
     "level_note": null,
-    "motivation_gap": -1
+    "motivation_gap": 5
    },
    "draw": 19.5,
    "expected_goals": {
-    "away": 1.98,
-    "home": 1.79
+    "away": 2.0,
+    "home": 1.77
    },
-   "home_clean_sheet": 13.9,
-   "home_win": 36.1,
+   "home_clean_sheet": 13.6,
+   "home_win": 35.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -266,12 +266,12 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 8.1
+     "probability": 8.2
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.3
+     "probability": 7.2
     },
     {
      "away": 2,
@@ -281,7 +281,7 @@
     {
      "away": 3,
      "home": 1,
-     "probability": 5.3
+     "probability": 5.4
     }
    ],
    "matches_used": {
@@ -294,34 +294,34 @@
     [
      2.3,
      4.6,
-     4.5,
-     3.0,
+     4.6,
+     3.1,
      1.5
     ],
     [
      4.1,
      8.2,
-     8.1,
-     5.3,
-     2.6
+     8.2,
+     5.4,
+     2.7
     ],
     [
-     3.7,
-     7.3,
+     3.6,
+     7.2,
      7.2,
      4.8,
      2.4
     ],
     [
-     2.2,
-     4.4,
+     2.1,
+     4.3,
      4.3,
      2.8,
      1.4
     ],
     [
-     1.0,
-     2.0,
+     0.9,
+     1.9,
      1.9,
      1.3,
      0.6
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 43.0,
-     "detail": "forme : avantage SS Lazio (3 pts) ; motivation et enjeu : avantage Frosinone Calcio (1 pts)",
+     "away_win": 43.8,
+     "detail": "forme : avantage SS Lazio (4 pts) ; motivation et enjeu : avantage SS Lazio (5 pts)",
      "draw": 21.3,
-     "home_win": 35.7,
+     "home_win": 34.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 44.4,
+     "away_win": 45.3,
      "detail": "Spectacle contre Équilibré : favori renforcé",
      "draw": 19.5,
-     "home_win": 36.1,
+     "home_win": 35.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 43.0,
+     "away_win": 43.8,
      "draw": 21.3,
-     "home_win": 35.7
+     "home_win": 34.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -373,7 +373,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 141,
+    "matches": 142,
     "with_xg": 140
    }
   },
@@ -556,7 +556,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.89 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.73 encaissé par match sur la saison",
+       "raw": "1.89 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.73 encaissé par match sur la saison",
        "value": 40,
        "weight": 7
       },
@@ -572,7 +572,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
+       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
        "value": 24,
        "weight": 5
       },
@@ -580,8 +580,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 57,
+       "raw": "2.43 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
+       "value": 51,
        "weight": 5
       },
       {
@@ -628,7 +628,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 63
+     "value": 62
     },
     "motivation": {
      "components": [
@@ -636,8 +636,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 57 % de chances en cas de victoire, 39 % en cas de défaite, soit 17 points d'écart",
-       "value": 47,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 56 % de chances en cas de victoire, 40 % en cas de défaite, soit 15 points d'écart",
+       "value": 42,
        "weight": 35
       },
       {
@@ -684,7 +684,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 58
+     "value": 55
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1561,7 +1561,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 61/100 sur les 3 derniers matchs, 63/100 sur les 3 d'avant",
+       "raw": "performance 61/100 sur les 3 derniers matchs, 64/100 sur les 3 d'avant",
        "value": 52,
        "weight": 6
       },
@@ -1570,7 +1570,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.95 but de performance par match sur les 3 derniers, 1.78 attendu contre ces adversaires ; 2.29 but par match sur la saison",
-       "value": 66,
+       "value": 67,
        "weight": 7
       },
       {
@@ -1578,7 +1578,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.14 but de performance encaissé par match sur les 3 derniers, 1.38 attendu contre ces adversaires ; 0.86 encaissé par match sur la saison",
-       "value": 74,
+       "value": 73,
        "weight": 7
       },
       {
@@ -1657,8 +1657,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 36 % de chances en cas de victoire, 22 % en cas de défaite, soit 14 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Titre ; 38 % de chances en cas de victoire, 22 % en cas de défaite, soit 16 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -1705,7 +1705,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 66
+     "value": 68
     },
     "rest_days": 5.2,
     "win_stats": {
@@ -1947,5 +1947,5 @@
  "opponent": "Frosinone Calcio",
  "opponent_fd_id": 470,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T18:07:47Z"
+ "updated_at": "2026-12-12T18:22:01Z"
 }
