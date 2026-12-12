@@ -524,7 +524,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 60,
+    "opponent": 56,
     "team": 64
    }
   },
@@ -655,9 +655,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -15.9,
+    "away": -15.4,
     "draw": -1.3,
-    "home": 17.2
+    "home": 16.7
    },
    "implied": {
     "away": 51.5,
@@ -666,9 +666,9 @@
    },
    "margin_pct": 6.7,
    "model": {
-    "away": 35.6,
+    "away": 36.1,
     "draw": 21.2,
-    "home": 43.2
+    "home": 42.7
    },
    "odds": {
     "away": 1.82,
@@ -691,7 +691,7 @@
      "home": 3.4
     }
    },
-   "seen_at": "2026-12-12T19:21:57Z",
+   "seen_at": "2026-12-12T19:37:02Z",
    "stale": null
   },
   "match": {
@@ -714,8 +714,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 17.6,
-   "away_win": 35.6,
+   "away_clean_sheet": 17.7,
+   "away_win": 36.1,
    "base": {
     "away_win": 38.4,
     "draw": 19.6,
@@ -726,24 +726,24 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 25,
-    "goal_shift_pct": 5.8,
+    "goal_shift_pct": 6.4,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": 8
    },
    "draw": 21.2,
    "expected_goals": {
-    "away": 1.58,
-    "home": 1.74
+    "away": 1.59,
+    "home": 1.73
    },
-   "home_clean_sheet": 20.6,
-   "home_win": 43.2,
+   "home_clean_sheet": 20.4,
+   "home_win": 42.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 9.9
+     "probability": 10.0
     },
     {
      "away": 1,
@@ -775,35 +775,35 @@
    "score_grid": [
     [
      3.6,
-     5.7,
-     4.5,
+     5.8,
+     4.6,
      2.4,
-     0.9
+     1.0
     ],
     [
      6.3,
-     9.9,
+     10.0,
      7.9,
-     4.1,
-     1.6
+     4.2,
+     1.7
     ],
     [
-     5.5,
+     5.4,
      8.6,
      6.8,
      3.6,
      1.4
     ],
     [
-     3.2,
+     3.1,
      5.0,
-     4.0,
+     3.9,
      2.1,
      0.8
     ],
     [
-     1.4,
-     2.2,
+     1.3,
+     2.1,
      1.7,
      0.9,
      0.4
@@ -825,17 +825,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 35.2,
-     "detail": "forme : avantage Bayer 04 Leverkusen (25 pts) ; motivation et enjeu : avantage Bayer 04 Leverkusen (4 pts)",
+     "away_win": 35.6,
+     "detail": "forme : avantage Bayer 04 Leverkusen (25 pts) ; motivation et enjeu : avantage Bayer 04 Leverkusen (8 pts)",
      "draw": 22.9,
-     "home_win": 41.9,
+     "home_win": 41.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.6,
+     "away_win": 36.1,
      "detail": "Équilibré contre Spectacle : favori renforcé",
      "draw": 21.2,
-     "home_win": 43.2,
+     "home_win": 42.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -848,9 +848,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 35.2,
+     "away_win": 35.6,
      "draw": 22.9,
-     "home_win": 41.9
+     "home_win": 41.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -862,7 +862,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 113,
+    "matches": 114,
     "with_xg": 108
    }
   },
@@ -1047,8 +1047,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.93 but de performance encaissé par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 1.67 encaissé par match sur la saison",
-       "value": 40,
+       "raw": "1.93 but de performance encaissé par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 1.67 encaissé par match sur la saison",
+       "value": 41,
        "weight": 7
       },
       {
@@ -1127,8 +1127,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 54 % de chances en cas de victoire, 32 % en cas de défaite, soit 21 points d'écart",
-       "value": 55,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 53 % de chances en cas de victoire, 36 % en cas de défaite, soit 18 points d'écart",
+       "value": 48,
        "weight": 35
       },
       {
@@ -1175,7 +1175,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 60
+     "value": 56
     },
     "rest_days": 8.0,
     "win_stats": {
@@ -1380,12 +1380,12 @@
     "played": 12,
     "points": 19,
     "points_gap": {
-     "18e (premier relégable)": 14,
+     "18e (premier relégable)": 13,
      "1er": -11,
      "4e (dernière place en Ligue des champions)": -5,
-     "6e (Europe)": 0
+     "6e (Europe)": -1
     },
-    "position": 6,
+    "position": 7,
     "teams": 18,
     "won": 5
    }
@@ -1874,7 +1874,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 95/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
+       "raw": "performance 96/100 sur les 3 derniers matchs, 89/100 sur les 3 d'avant",
        "value": 67,
        "weight": 6
       },
@@ -1882,7 +1882,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.23 but de performance par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 2.39 but par match sur la saison",
+       "raw": "3.23 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 2.39 but par match sur la saison",
        "value": 93,
        "weight": 7
       },
@@ -1890,7 +1890,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.9 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+       "raw": "0.9 but de performance encaissé par match sur les 3 derniers, 1.59 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
        "value": 83,
        "weight": 7
       },
@@ -1970,8 +1970,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 84 % de chances en cas de victoire, 65 % en cas de défaite, soit 19 points d'écart",
-       "value": 61,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 82 % de chances en cas de victoire, 63 % en cas de défaite, soit 19 points d'écart",
+       "value": 62,
        "weight": 35
       },
       {
@@ -2237,10 +2237,10 @@
     "played": 12,
     "points": 25,
     "points_gap": {
-     "18e (premier relégable)": 20,
+     "18e (premier relégable)": 19,
      "1er": -5,
      "4e (dernière place en Ligue des champions)": 1,
-     "6e (Europe)": 6
+     "6e (Europe)": 5
     },
     "position": 3,
     "teams": 18,
@@ -2279,5 +2279,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T19:21:59Z"
+ "updated_at": "2026-12-12T19:37:03Z"
 }
