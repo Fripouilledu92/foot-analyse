@@ -1676,15 +1676,6 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "CL",
-     "date": "2026-10-20T19:00:00Z",
-     "goals_against": 2,
-     "goals_for": 4,
-     "home": true,
-     "opponent": "FC Barcelona",
-     "result": "V"
-    },
-    {
      "competition": "FL1",
      "date": "2026-10-26T19:30:00Z",
      "goals_against": 0,
@@ -1719,25 +1710,25 @@
      "home": true,
      "opponent": "FC Lorient",
      "result": "V"
+    },
+    {
+     "competition": "FL1",
+     "date": "2026-12-12T16:15:00Z",
+     "goals_against": 0,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Paris FC",
+     "result": "V"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 11,
+   "goals_against": 2,
+   "goals_for": 9,
    "matches": 5,
    "points": 13,
-   "sequence": "VVVNV"
+   "sequence": "VVNVV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "FL1",
-     "date": "2026-11-21T16:15:00Z",
-     "goals_against": 2,
-     "goals_for": 3,
-     "home": false,
-     "opponent": "OGC Nice",
-     "result": "V"
-    },
     {
      "competition": "CL",
      "date": "2026-11-25T20:00:00Z",
@@ -1773,67 +1764,76 @@
      "home": false,
      "opponent": "Aston Villa FC",
      "result": "N"
+    },
+    {
+     "competition": "FL1",
+     "date": "2026-12-12T16:15:00Z",
+     "goals_against": 0,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Paris FC",
+     "result": "V"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 10,
+   "goals_against": 3,
+   "goals_for": 9,
    "matches": 5,
    "points": 11,
-   "sequence": "VNVVN"
+   "sequence": "NVVNV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-08T20:00:00Z",
-    "match": "1-1 contre Aston Villa FC",
-    "value": 82
+    "date": "2026-12-12T16:15:00Z",
+    "match": "2-0 contre Paris FC",
+    "value": 79
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "7 pts sur 9 ; adversaires : FC Lorient (moyen), Toulouse FC (moyen), Aston Villa FC (fort)",
+     "raw": "7 pts sur 9 ; adversaires : Toulouse FC (moyen), Aston Villa FC (fort), Paris FC (fort)",
      "value": 79,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-0 contre FC Lorient, buts attendus 2.79 à 1.28 ; 2-0 contre Toulouse FC, buts attendus 1.52 à 0.60 ; 1-1 contre Aston Villa FC, buts attendus inconnus",
-     "value": 76,
+     "raw": "2-0 contre Toulouse FC, buts attendus 1.52 à 0.60 ; 1-1 contre Aston Villa FC, buts attendus inconnus ; 2-0 contre Paris FC, buts attendus inconnus",
+     "value": 81,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.42 pt par match sur 19 matchs",
-     "value": 81,
+     "raw": "2.45 pt par match sur 20 matchs",
+     "value": 82,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 78/100 sur les 3 derniers matchs, 81/100 sur les 3 d'avant",
-     "value": 57,
+     "raw": "performance 80/100 sur les 3 derniers matchs, 86/100 sur les 3 d'avant",
+     "value": 56,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.72 but de performance par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 2.74 but par match sur la saison",
-     "value": 76,
+     "raw": "1.59 but de performance par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 2.7 but par match sur la saison",
+     "value": 71,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.65 but de performance encaissé par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
-     "value": 93,
+     "raw": "0.43 but de performance encaissé par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+     "value": 100,
      "weight": 7
     },
     {
@@ -1848,7 +1848,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+     "raw": "1.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
      "value": 100,
      "weight": 5
     },
@@ -1856,8 +1856,8 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.75 pt par match en menant à la mi-temps (12 matchs), moyenne 2.41",
-     "value": 79,
+     "raw": "2.77 pt par match en menant à la mi-temps (13 matchs), moyenne 2.41",
+     "value": 80,
      "weight": 5
     },
     {
@@ -1872,8 +1872,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.89 but d'écart par match en seconde période",
-     "value": 77,
+     "raw": "0.85 but d'écart par match en seconde période",
+     "value": 76,
      "weight": 6
     },
     {
@@ -1896,15 +1896,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 79
+   "value": 80
   },
   "internal_issues": [
    {
@@ -1931,8 +1931,8 @@
    "depth": {
     "note": "sur les buteurs connus du classement des buteurs",
     "scorers": 10,
-    "top1_pct": 22,
-    "top3_pct": 49,
+    "top1_pct": 21,
+    "top3_pct": 48,
     "top_scorer": "Ferrán Torres"
    },
    "finishing": -3.3,
@@ -1950,7 +1950,7 @@
   },
   "scorers": [
    {
-    "assists": 1,
+    "assists": 2,
     "competition": "FL1",
     "goals": 6,
     "played": 14,
@@ -2013,6 +2013,13 @@
     "player": "Vitinha"
    },
    {
+    "assists": 1,
+    "competition": "FL1",
+    "goals": 2,
+    "played": 14,
+    "player": "Vitinha"
+   },
+   {
     "assists": null,
     "competition": "FL1",
     "goals": 2,
@@ -2039,13 +2046,6 @@
     "goals": 2,
     "played": 14,
     "player": "Mika Godts"
-   },
-   {
-    "assists": 1,
-    "competition": "FL1",
-    "goals": 1,
-    "played": 14,
-    "player": "Vitinha"
    }
   ],
   "season_outlook": {
@@ -2070,12 +2070,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 90.3
+      "probability": 96.4
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 99.8
+      "probability": 99.9
      },
      {
       "key": "top6",
@@ -2092,9 +2092,9 @@
   },
   "season_record": {
    "goals_against": 20,
-   "goals_for": 52,
-   "played": 19,
-   "sequence": "NNDVVVVVVVVVVVVNVVN"
+   "goals_for": 54,
+   "played": 20,
+   "sequence": "NNDVVVVVVVVVVVVNVVNV"
   },
   "staff": {
    "coach": "Luis Enrique",
@@ -2136,27 +2136,27 @@
    "FL1": {
     "competition": "Ligue 1",
     "draw": 2,
-    "goal_difference": 17,
+    "goal_difference": 19,
     "goals_against": 12,
-    "goals_for": 29,
+    "goals_for": 31,
     "lost": 1,
     "matchday": 14,
-    "played": 13,
-    "points": 32,
+    "played": 14,
+    "points": 35,
     "points_gap": {
-     "18e (premier relégable)": 27,
+     "18e (premier relégable)": 30,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 9,
-     "6e (Europe)": 10
+     "4e (dernière place en Ligue des champions)": 12,
+     "6e (Europe)": 13
     },
     "position": 1,
     "teams": 18,
-    "won": 10
+    "won": 11
    }
   },
   "style": {
    "close_pct": 33,
-   "goals_per_match": 3.83,
+   "goals_per_match": 3.5,
    "label": "Spectacle",
    "matches": 12,
    "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -2193,40 +2193,40 @@
      "won": 4
     },
     "FL1": {
-     "clean_sheet_pct": 38.5,
+     "clean_sheet_pct": 42.9,
      "draw": 2,
      "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 0.92,
-     "goals_for_per_game": 2.23,
+     "goals_against_per_game": 0.86,
+     "goals_for_per_game": 2.21,
      "lost": 1,
-     "played": 13,
-     "points_per_game": 2.46,
-     "scored_2_plus_pct": 76.9,
-     "unbeaten_pct": 92.3,
-     "win_pct": 76.9,
-     "won": 10
+     "played": 14,
+     "points_per_game": 2.5,
+     "scored_2_plus_pct": 78.6,
+     "unbeaten_pct": 92.9,
+     "win_pct": 78.6,
+     "won": 11
     }
    },
    "home": {
-    "clean_sheet_pct": 37.5,
+    "clean_sheet_pct": 44.4,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.62,
+    "goals_against_per_game": 0.89,
+    "goals_for_per_game": 2.56,
     "lost": 1,
-    "played": 8,
-    "points_per_game": 2.38,
-    "scored_2_plus_pct": 75.0,
-    "unbeaten_pct": 87.5,
-    "win_pct": 75.0,
-    "won": 6
+    "played": 9,
+    "points_per_game": 2.44,
+    "scored_2_plus_pct": 77.8,
+    "unbeaten_pct": 88.9,
+    "win_pct": 77.8,
+    "won": 7
    },
    "last10": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 60.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.8,
-    "goals_for_per_game": 2.8,
+    "goals_against_per_game": 0.6,
+    "goals_for_per_game": 2.6,
     "lost": 0,
     "played": 10,
     "points_per_game": 2.6,
@@ -2236,11 +2236,11 @@
     "won": 8
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 60.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.0,
+    "goals_against_per_game": 0.6,
+    "goals_for_per_game": 1.8,
     "lost": 0,
     "played": 5,
     "points_per_game": 2.2,
@@ -2250,25 +2250,25 @@
     "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 31.6,
+    "clean_sheet_pct": 35.0,
     "draw": 4,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.05,
-    "goals_for_per_game": 2.74,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 2.7,
     "lost": 1,
-    "played": 19,
-    "points_per_game": 2.42,
-    "scored_2_plus_pct": 78.9,
-    "unbeaten_pct": 94.7,
-    "win_pct": 73.7,
-    "won": 14
+    "played": 20,
+    "points_per_game": 2.45,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 95.0,
+    "win_pct": 75.0,
+    "won": 15
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 16,
-    "current_winless": 1,
-    "current_wins": 0,
-    "longest_unbeaten": 16,
+    "current_unbeaten": 17,
+    "current_winless": 0,
+    "current_wins": 1,
+    "longest_unbeaten": 17,
     "longest_wins": 12
    },
    "vs_bottom_half": {
@@ -2286,18 +2286,18 @@
     "won": 6
    },
    "vs_top_half": {
-    "clean_sheet_pct": 28.6,
+    "clean_sheet_pct": 37.5,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.29,
-    "goals_for_per_game": 1.86,
+    "goals_against_per_game": 1.12,
+    "goals_for_per_game": 1.88,
     "lost": 1,
-    "played": 7,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 71.4,
-    "unbeaten_pct": 85.7,
-    "win_pct": 57.1,
-    "won": 4
+    "played": 8,
+    "points_per_game": 2.12,
+    "scored_2_plus_pct": 75.0,
+    "unbeaten_pct": 87.5,
+    "win_pct": 62.5,
+    "won": 5
    }
   }
  },
@@ -2316,5 +2316,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Paris Saint-Germain FC",
- "updated_at": "2026-12-12T18:22:01Z"
+ "updated_at": "2026-12-12T18:37:08Z"
 }

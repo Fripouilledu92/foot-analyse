@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 49,
-    "team": 60
+    "team": 62
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.5,
-    "draw": -2.6,
-    "home": 0.1
+    "away": 2.3,
+    "draw": -2.5,
+    "home": 0.2
    },
    "implied": {
     "away": 69.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.9,
    "model": {
-    "away": 72.0,
-    "draw": 14.2,
-    "home": 13.8
+    "away": 71.8,
+    "draw": 14.3,
+    "home": 13.9
    },
    "odds": {
     "away": 1.23,
@@ -232,8 +232,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.6,
-   "away_win": 72.0,
+   "away_clean_sheet": 29.5,
+   "away_win": 71.8,
    "base": {
     "away_win": 69.9,
     "draw": 14.9,
@@ -244,17 +244,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -23,
-    "goal_shift_pct": -2.9,
+    "goal_shift_pct": -2.6,
     "level_note": null,
-    "motivation_gap": 11
+    "motivation_gap": 13
    },
-   "draw": 14.2,
+   "draw": 14.3,
    "expected_goals": {
-    "away": 2.66,
+    "away": 2.65,
     "home": 1.22
    },
-   "home_clean_sheet": 7.0,
-   "home_win": 13.8,
+   "home_clean_sheet": 7.1,
+   "home_win": 13.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -289,7 +289,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.3,
+   "over_2_5": 74.2,
    "score_grid": [
     [
      2.1,
@@ -303,12 +303,12 @@
      6.7,
      8.9,
      7.9,
-     5.3
+     5.2
     ],
     [
-     1.5,
+     1.6,
      4.1,
-     5.4,
+     5.5,
      4.8,
      3.2
     ],
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 68.0,
-     "detail": "forme : avantage FC Internazionale Milano (23 pts) ; motivation et enjeu : avantage US Lecce (11 pts)",
-     "draw": 16.6,
-     "home_win": 15.3,
+     "away_win": 67.8,
+     "detail": "forme : avantage FC Internazionale Milano (23 pts) ; motivation et enjeu : avantage US Lecce (13 pts)",
+     "draw": 16.7,
+     "home_win": 15.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 72.0,
+     "away_win": 71.8,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 14.2,
-     "home_win": 13.8,
+     "draw": 14.3,
+     "home_win": 13.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 68.0,
-     "draw": 16.6,
-     "home_win": 15.3
+     "away_win": 67.8,
+     "draw": 16.7,
+     "home_win": 15.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -606,7 +606,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -987,6 +987,40 @@
    "events": [
     {
      "categorie": "avant_match",
+     "cle": "avant-match-lecce-sassuolo",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 19,
+     "personnes": [
+      "Berisha",
+      "D'Aversa",
+      "Di Francesco",
+      "Esposito",
+      "Geubbels",
+      "Ilic",
+      "Obrador"
+     ],
+     "resume": "Direct Lecce-Sassuolo 0-1 : but de Thorstvedt dans le but vide.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-trinchera-avant-sassuolo",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Trinchera"
+     ],
+     "resume": "Trinchera déclare que Lecce veut faire des points à domicile et se battre pour le maintien.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
      "cle": "compo-probabile-lecce-sassuolo",
      "confirme": true,
      "date": "2026-12-12",
@@ -1016,22 +1050,16 @@
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "avant-match-lecce-sassuolo",
-     "confirme": true,
+     "categorie": "resultat_match",
+     "cle": "resultat-lecce-sassuolo-2-2",
+     "confirme": false,
      "date": "2026-12-12",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Berisha",
-      "D'Aversa",
-      "Di Francesco",
-      "Esposito",
-      "Ilic"
-     ],
-     "resume": "Line up Lecce vs Sassuolo, Serie A 2026/2027",
-     "ton": "neutre"
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Lecce 0-1 Sassuolo en direct en Serie A.",
+     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1546,7 +1574,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
        "value": 0,
        "weight": 5
       },
@@ -1626,8 +1654,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "8 déclaration(s) : 4 positive(s), 0 négative(s)",
-       "value": 75,
+       "raw": "10 déclaration(s) : 6 positive(s), 0 négative(s)",
+       "value": 80,
        "weight": 25
       },
       {
@@ -1658,7 +1686,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 65
+     "value": 66
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1858,5 +1886,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T18:22:01Z"
+ "updated_at": "2026-12-12T18:37:08Z"
 }
