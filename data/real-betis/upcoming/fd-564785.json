@@ -2,7 +2,42 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Betis : pas titulaire : Troy Parrott (3 buts, 1 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Betis",
+    "time": "2026-12-12T19:07:48Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "Racing Santander : pas titulaire : Pablo García (4 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Racing Santander",
+    "time": "2026-12-12T19:07:48Z",
+    "title": "Cadre absent du onze de départ"
+   }
+  ],
   "common_opponents": {
    "count": 13,
    "matches": [
@@ -179,13 +214,122 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-12T19:07:48Z",
+    "coach": null,
+    "factor": 0.917,
+    "formation": null,
+    "goal_share_missing_pct": 16.7,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 12,
+      "name": "Yassir Zabiri",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 4,
+      "name": "Pablo García",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Canales",
+      "status": "titulaire"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Pablo García"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Iker Luque",
+     "Aarón Martín",
+     "Iñigo Vicente",
+     "André Almeida",
+     "Julen Agirrezabala",
+     "Sergio Canales",
+     "Facundo González",
+     "Matteo Prati",
+     "Pedro Felipe",
+     "Yassir Zabiri",
+     "Jorge Salinas"
+    ],
+    "summary_fr": "Racing Santander : pas titulaire : Pablo García (4 buts, 0 passes, absent du groupe)",
+    "team": "Racing Santander",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-12T19:07:48Z",
+    "coach": null,
+    "factor": 0.959,
+    "formation": null,
+    "goal_share_missing_pct": 8.1,
+    "key_players": [
+     {
+      "assists": 4,
+      "goals": 5,
+      "name": "Isco",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 6,
+      "name": "Cucho Hernández",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 5,
+      "name": "Abdessamad Ezzalzouli",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 5,
+      "name": "Bartra",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Troy Parrott",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Troy Parrott"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Isco",
+     "Marc Bartra",
+     "Diego Llorente",
+     "Marc Roca",
+     "Álvaro Valles",
+     "Cucho Hernández",
+     "Fran García",
+     "Rodrigo Riquelme",
+     "Abdessamad Ezzalzouli",
+     "Nelson Deossa",
+     "Angel Ortiz"
+    ],
+    "summary_fr": "Betis : pas titulaire : Troy Parrott (3 buts, 1 passes, remplaçant)",
+    "team": "Betis",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 8.2,
-    "draw": 1.5,
-    "home": -9.7
+    "away": 7.0,
+    "draw": 1.9,
+    "home": -8.9
    },
    "implied": {
     "away": 15.8,
@@ -194,9 +338,9 @@
    },
    "margin_pct": 6.7,
    "model": {
-    "away": 24.0,
-    "draw": 19.7,
-    "home": 56.3
+    "away": 22.8,
+    "draw": 20.1,
+    "home": 57.1
    },
    "odds": {
     "away": 5.94,
@@ -219,7 +363,7 @@
      "home": 1.35
     }
    },
-   "seen_at": "2026-12-12T18:52:36Z",
+   "seen_at": "2026-12-12T19:08:01Z",
    "stale": null
   },
   "match": {
@@ -231,16 +375,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 24.5,
+     "draw": 19.8,
+     "home_win": 55.7
+    },
+    "factor_away": 0.917,
+    "factor_home": 0.959,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
+   },
    "available": true,
-   "away_clean_sheet": 8.3,
-   "away_win": 24.0,
+   "away_clean_sheet": 9.2,
+   "away_win": 22.8,
    "base": {
     "away_win": 24.5,
     "draw": 19.8,
     "home_win": 55.7
    },
-   "both_score": 72.8,
-   "confidence": "moyen",
+   "both_score": 69.5,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -1,
@@ -248,40 +402,40 @@
     "level_note": null,
     "motivation_gap": 7
    },
-   "draw": 19.7,
+   "draw": 20.1,
    "expected_goals": {
-    "away": 1.58,
-    "home": 2.49
+    "away": 1.45,
+    "home": 2.39
    },
-   "home_clean_sheet": 20.6,
-   "home_win": 56.3,
+   "home_clean_sheet": 23.5,
+   "home_win": 57.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.0
+     "probability": 8.9
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.7
+     "probability": 7.5
+    },
+    {
+     "away": 1,
+     "home": 3,
+     "probability": 7.1
     },
     {
      "away": 2,
      "home": 2,
-     "probability": 6.6
+     "probability": 6.5
     },
     {
-     "away": 2,
-     "home": 3,
-     "probability": 5.5
+     "away": 0,
+     "home": 2,
+     "probability": 6.2
     }
    ],
    "matches_used": {
@@ -289,42 +443,42 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 77.2,
+   "over_2_5": 73.7,
    "score_grid": [
     [
-     1.7,
-     2.7,
-     2.1,
+     2.2,
+     3.1,
+     2.3,
      1.1,
      0.4
     ],
     [
-     4.3,
-     6.7,
-     5.3,
-     2.8,
+     5.2,
+     7.5,
+     5.4,
+     2.6,
+     0.9
+    ],
+    [
+     6.2,
+     8.9,
+     6.5,
+     3.1,
      1.1
     ],
     [
-     5.3,
-     8.4,
-     6.6,
-     3.5,
-     1.4
+     4.9,
+     7.1,
+     5.1,
+     2.5,
+     0.9
     ],
     [
-     4.4,
-     7.0,
-     5.5,
      2.9,
-     1.1
-    ],
-    [
-     2.7,
-     4.3,
-     3.4,
-     1.8,
-     0.7
+     4.2,
+     3.1,
+     1.5,
+     0.5
     ]
    ],
    "steps": [
@@ -336,17 +490,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.6,
+     "away_win": 22.9,
+     "detail": "composition officielle",
+     "draw": 19.3,
+     "home_win": 57.7,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 22.4,
      "detail": "forme : avantage Real Racing Club de Santander (1 pts) ; motivation et enjeu : avantage Real Betis Balompié (7 pts)",
-     "draw": 18.8,
-     "home_win": 57.6,
+     "draw": 19.2,
+     "home_win": 58.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 24.0,
+     "away_win": 22.8,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 19.7,
-     "home_win": 56.3,
+     "draw": 20.1,
+     "home_win": 57.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +520,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 23.6,
-     "draw": 18.8,
-     "home_win": 57.6
+     "away_win": 22.4,
+     "draw": 19.2,
+     "home_win": 58.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -559,7 +720,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -933,8 +1094,8 @@
      "personnes": [
       "Abde Ezzalzouli",
       "Abdessamad Ezzalzouli",
-      "Angel Haro",
-      "Ez Abde"
+      "Ez Abde",
+      "Ángel Haro"
      ],
      "resume": "Le Betis s'attend au départ d'Abde Ezzalzouli courtisé par le PSG.",
      "ton": "neutre"
@@ -1646,7 +1807,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "2.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "2.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -2051,5 +2212,5 @@
  "opponent": "Real Racing Club de Santander",
  "opponent_fd_id": 5335,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T18:52:41Z"
+ "updated_at": "2026-12-12T19:08:03Z"
 }

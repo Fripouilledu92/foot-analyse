@@ -5,7 +5,7 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "L'Inter sanctionne sévèrement Yann Bisseck par un communiqué suite à son accident de voiture.",
+    "detail": "L'Inter écarte Bisseck suite à son accident de voiture.",
     "effect": "Information prise en compte dans l'analyse.",
     "key": "incident-voiture-bisseck",
     "kind": "presse",
@@ -588,7 +588,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
        "value": 0,
        "weight": 5
       },
@@ -891,22 +891,55 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "interet-mercato-filip-stankovic",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Filip Stankovic",
+      "Ivan Provedel",
+      "Josep Martinez"
+     ],
+     "resume": "Filip Stankovic brille avec Venezia et l'Inter observe la possibilité de le rapatrier en payant la moitié.",
+     "ton": "positif"
+    },
+    {
      "categorie": "discipline",
      "cle": "incident-voiture-bisseck",
      "confirme": true,
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 16,
+     "nb_sources": 17,
      "personnes": [
       "Alessandro Bastoni",
       "Carlos Augusto",
       "Cristian Chivu",
       "Pepo Martinez",
+      "Yann Aurel Bisseck",
       "Yann Bisseck"
      ],
-     "resume": "L'Inter sanctionne sévèrement Yann Bisseck par un communiqué suite à son accident de voiture.",
+     "resume": "L'Inter écarte Bisseck suite à son accident de voiture.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-inter-torino",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Lautaro Martinez",
+      "Marcus Thuram",
+      "Pio Esposito"
+     ],
+     "resume": "L'Inter s'apprête à aligner la paire Pio Esposito et Lautaro Martinez titulaire face au Torino, affichant de meilleures statistiques que le duo ThuLa.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1008,22 +1041,6 @@
      ],
      "resume": "Le premier quadrimestre de l'Inter est marqué par les difficultés de plusieurs joueurs freinés par des problèmes physiques.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-inter-torino",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Lautaro",
-      "Pio Esposito",
-      "Thuram"
-     ],
-     "resume": "Pour le match contre le Torino, Thuram est forfait et la paire Lautaro-Pio Esposito est pressentie dès la première minute.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1645,7 +1662,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -2058,5 +2075,5 @@
  "opponent": "US Lecce",
  "opponent_fd_id": 5890,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T18:52:41Z"
+ "updated_at": "2026-12-12T19:08:03Z"
 }
