@@ -340,8 +340,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 58,
-    "team": 63
+    "opponent": 55,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -349,9 +349,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -13.4,
+    "away": -13.2,
     "draw": 1.4,
-    "home": 12.0
+    "home": 11.8
    },
    "implied": {
     "away": 60.2,
@@ -360,9 +360,9 @@
    },
    "margin_pct": 6.5,
    "model": {
-    "away": 46.8,
+    "away": 47.0,
     "draw": 24.0,
-    "home": 29.2
+    "home": 29.0
    },
    "odds": {
     "away": 1.56,
@@ -385,7 +385,7 @@
      "home": 5
     }
    },
-   "seen_at": "2026-12-12T16:57:43Z",
+   "seen_at": "2026-12-12T17:09:24Z",
    "stale": null
   },
   "match": {
@@ -408,29 +408,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 28.9,
-   "away_win": 46.8,
+   "away_clean_sheet": 29.0,
+   "away_win": 47.0,
    "base": {
     "away_win": 43.9,
     "draw": 23.9,
     "home_win": 32.2
    },
-   "both_score": 57.0,
+   "both_score": 56.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -11,
-    "goal_shift_pct": -1.4,
+    "goal_shift_pct": -1.7,
     "level_note": null,
-    "motivation_gap": 5
+    "motivation_gap": 3
    },
    "draw": 24.0,
    "expected_goals": {
     "away": 1.62,
     "home": 1.24
    },
-   "home_clean_sheet": 19.8,
-   "home_win": 29.2,
+   "home_clean_sheet": 19.7,
+   "home_win": 29.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -472,7 +472,7 @@
      9.3,
      7.5,
      4.1,
-     1.6
+     1.7
     ],
     [
      7.1,
@@ -490,7 +490,7 @@
     ],
     [
      1.8,
-     3.0,
+     2.9,
      2.4,
      1.3,
      0.5
@@ -519,17 +519,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 46.2,
-     "detail": "forme : avantage ACF Fiorentina (11 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (5 pts)",
+     "away_win": 46.4,
+     "detail": "forme : avantage ACF Fiorentina (11 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (3 pts)",
      "draw": 24.5,
-     "home_win": 29.3,
+     "home_win": 29.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 46.8,
+     "away_win": 47.0,
      "detail": "Équilibré contre Équilibré : favori renforcé",
      "draw": 24.0,
-     "home_win": 29.2,
+     "home_win": 29.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -542,9 +542,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 46.2,
+     "away_win": 46.4,
      "draw": 24.5,
-     "home_win": 29.3
+     "home_win": 29.1
     },
     "effect": "favori renforcé",
     "home": {
@@ -556,7 +556,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 141,
+    "matches": 142,
     "with_xg": 140
    }
   },
@@ -718,15 +718,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.42 but de performance par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 1.43 but par match sur la saison",
-       "value": 42,
+       "raw": "1.42 but de performance par match sur les 3 derniers, 1.76 attendu contre ces adversaires ; 1.43 but par match sur la saison",
+       "value": 43,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 2.14 encaissé par match sur la saison",
+       "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 2.14 encaissé par match sur la saison",
        "value": 42,
        "weight": 7
       },
@@ -806,8 +806,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 92 % de chances en cas de victoire, 79 % en cas de défaite, soit 14 points d'écart",
-       "value": 51,
+       "raw": "objectif le plus en jeu : Maintien ; 91 % de chances en cas de victoire, 79 % en cas de défaite, soit 12 points d'écart",
+       "value": 45,
        "weight": 35
       },
       {
@@ -854,7 +854,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 58
+     "value": 55
     },
     "rest_days": 5.9,
     "win_stats": {
@@ -1045,7 +1045,7 @@
     "played": 14,
     "points": 12,
     "points_gap": {
-     "18e (premier relégable)": 3,
+     "18e (premier relégable)": 2,
      "1er": -24,
      "4e (dernière place en Ligue des champions)": -21,
      "6e (Europe)": -15
@@ -1138,6 +1138,20 @@
      ],
      "resume": "Alberto Gilardino déclare en conférence de presse avant le match contre Milan qu'il faut avoir faim de buts.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "bernabe-prolongation-interet-serie-a",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bernabé"
+     ],
+     "resume": "La prolongation de contrat d'Adrián Bernabé à Parme semble compromise tandis qu'un club de Serie A tente de le recruter gratuitement.",
+     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1638,8 +1652,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.58 but de performance encaissé par match sur les 3 derniers, 2.25 attendu contre ces adversaires ; 1.86 encaissé par match sur la saison",
-       "value": 42,
+       "raw": "2.58 but de performance encaissé par match sur les 3 derniers, 2.24 attendu contre ces adversaires ; 1.86 encaissé par match sur la saison",
+       "value": 41,
        "weight": 7
       },
       {
@@ -1718,8 +1732,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 42 % de chances en cas de victoire, 24 % en cas de défaite, soit 18 points d'écart",
-       "value": 65,
+       "raw": "objectif le plus en jeu : Maintien ; 40 % de chances en cas de victoire, 25 % en cas de défaite, soit 15 points d'écart",
+       "value": 56,
        "weight": 35
       },
       {
@@ -1766,7 +1780,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 66
+     "value": 63
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1936,7 +1950,7 @@
     "played": 14,
     "points": 8,
     "points_gap": {
-     "18e (premier relégable)": -1,
+     "18e (premier relégable)": -2,
      "1er": -28,
      "4e (dernière place en Ligue des champions)": -25,
      "6e (Europe)": -19
@@ -1959,5 +1973,5 @@
  "opponent": "ACF Fiorentina",
  "opponent_fd_id": 99,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T16:57:45Z"
+ "updated_at": "2026-12-12T17:09:26Z"
 }
