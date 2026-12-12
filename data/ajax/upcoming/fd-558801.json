@@ -502,7 +502,7 @@
      "home": 1.3
     }
    },
-   "seen_at": "2026-12-12T13:22:04Z",
+   "seen_at": "2026-12-12T13:37:07Z",
    "stale": null
   },
   "match": {
@@ -678,8 +678,8 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -939,7 +939,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -1226,6 +1226,67 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "michel-hors-de-soi",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Míchel"
+     ],
+     "resume": "Míchel est hors de soi.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "declaration-jordi-cruyff-marche",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Bisiwu",
+      "Jordi Cruyff",
+      "Marc-Andre ter Stegen",
+      "Nijstad",
+      "Youri Baas"
+     ],
+     "resume": "Jordi Cruijff offre un nouveau contrat à l'Ajax à un joueur avec cinq buts dans la saison.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-ajax-europe",
+     "confirme": true,
+     "date": "2026-12-10",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Marc-Andre ter Stegen",
+      "Michel"
+     ],
+     "resume": "L'Ajax est piégé en Ligue Conférence.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "michel-explique-comportement-apres-defaite",
+     "confirme": false,
+     "date": "2026-12-10",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Míchel"
+     ],
+     "resume": "Míchel Sánchez explique son comportement après la défaite de l'Ajax.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "declaration-tolu-arokodare-rester-ajax",
      "confirme": false,
@@ -1325,24 +1386,9 @@
      "nb_sources": 15,
      "personnes": [
       "Jordi Cruyff",
-      "Marc-Andre ter Stegen"
+      "Marc-André ter Stegen"
      ],
      "resume": "L'Ajax envoie un message clair sur l'avenir de Marc-Andre ter Stegen en le qualifiant de bonne décision pour toutes les parties.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "resultat-ajax-europe",
-     "confirme": false,
-     "date": "2026-12-07",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Marc-Andre ter Stegen",
-      "Michel"
-     ],
-     "resume": "L'Ajax de Míchel et Ter Stegen s'impose 4-0 en Europe.",
      "ton": "positif"
     },
     {
@@ -2312,5 +2358,5 @@
  "opponent": "SC Cambuur-Leeuwarden",
  "opponent_fd_id": 1909,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T13:22:10Z"
+ "updated_at": "2026-12-12T13:37:13Z"
 }
