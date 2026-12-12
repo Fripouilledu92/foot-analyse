@@ -821,18 +821,105 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
-     "cle": "benfica-ofi-creta-preview",
+     "categorie": "declaration",
+     "cle": "declaration-antonio-silva-jose-mourinho",
      "confirme": true,
-     "date": "2026-12-10",
+     "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 6,
+     "personnes": [
+      "Antonio Silva",
+      "Jose Mourinho"
+     ],
+     "resume": "Antonio Silva exprime son ressentiment envers Jose Mourinho après son passage à Benfica.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "marco-silva-exige-davantage",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Marco Silva"
+     ],
+     "resume": "Marco Silva exige encore plus de son équipe.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "bah-en-doute-sc-braga",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bah"
+     ],
+     "resume": "Bah est incertain pour la réception du Sporting Braga par le Benfica.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "benfica-conteste-suspension-jhon-duran",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Deniz Gül",
+      "Jhon Durán",
+      "Vítor Pinto"
+     ],
+     "resume": "Le Benfica qualifie de décision insensée la sanction de Jhon Durán par le Conseil de Discipline de la FPF.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "autre",
+     "cle": "vitor-pinto-gestion-baliza-benfica",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Vítor Pinto"
+     ],
+     "resume": "Vítor Pinto qualifie la gestion de la cage du Benfica de désastre en puissance.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "premiere-echeverri-benfica-famalicao",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Claudio Echeverri"
+     ],
+     "resume": "La merveille de Claudio Echeverri avec le Benfica.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "benfica-ofi-creta-preview",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "fort",
+     "nb_sources": 16,
      "personnes": [
       "Pavlidis"
      ],
-     "resume": "Statistiques et face-à-face entre Benfica et l'OFI Crète en Ligue Europa.",
-     "ton": "neutre"
+     "resume": "Résumé de la Ligue Europa : Benfica 6-1 OFI Crète.",
+     "ton": "positif"
     },
     {
      "categorie": "vie_du_groupe",
@@ -1054,20 +1141,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "vie_du_groupe",
-     "cle": "depart-dodi-lukebakio-besiktas",
-     "confirme": false,
-     "date": "2026-12-09",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 11,
-     "personnes": [
-      "Dodi Lukebakio"
-     ],
-     "resume": "Lukebakio dans l'ombre : le Belge n'est pas sorti du banc lors des deux derniers matches.",
-     "ton": "negatif"
-    },
-    {
      "categorie": "avant_match",
      "cle": "sc-braga-difficulte-benfica",
      "confirme": false,
@@ -1160,20 +1233,6 @@
      ],
      "resume": "Lenglet suscite des inquiétudes à Benfica.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "premiere-echeverri-benfica-famalicao",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 7,
-     "personnes": [
-      "Claudio Echeverri"
-     ],
-     "resume": "Echeverri fait ses débuts lors de la large victoire de Benfica.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -1705,8 +1764,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "27 déclaration(s) : 15 positive(s), 2 négative(s)",
-       "value": 74,
+       "raw": "32 déclaration(s) : 17 positive(s), 4 négative(s)",
+       "value": 70,
        "weight": 25
       },
       {
@@ -1737,7 +1796,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 71
+     "value": 70
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -2010,5 +2069,5 @@
  "opponent": "Rio Ave FC",
  "opponent_fd_id": 496,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T14:39:25Z"
+ "updated_at": "2026-12-12T14:53:08Z"
 }
