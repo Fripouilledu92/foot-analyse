@@ -245,6 +245,23 @@
     "team": "Galatasaray SK",
     "time": "2026-12-12T12:25:13Z",
     "title": "Davinson Sanchez forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Galatasaray : pas titulaire : Baris Yilmaz (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Galatasaray",
+    "time": "2026-12-12T15:22:55Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -423,13 +440,83 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-12T15:22:55Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [],
+    "level": null,
+    "missing_key": [],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Yiğit Demir",
+     "Christ Sadia",
+     "Taşkın Ilter",
+     "Zak Jules",
+     "Mete Demir",
+     "Seyfettin Anıl Yaşar",
+     "Yusuf Barası",
+     "Emre Bilgin",
+     "Hamza Akman",
+     "Charles-Andre Raux Yao",
+     "David Costa"
+    ],
+    "summary_fr": "Eyupspor : tous les joueurs décisifs sont titulaires",
+    "team": "Eyupspor",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-12T15:22:55Z",
+    "coach": null,
+    "factor": 0.978,
+    "formation": null,
+    "goal_share_missing_pct": 4.4,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 4,
+      "name": "Aleksey Batrakov",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Baris Yilmaz",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Baris Yilmaz"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Mario Lemina",
+     "Roland Sallai",
+     "Lucas Torreira",
+     "Uğurcan Çakır",
+     "Ismail Jakobs",
+     "Yunus Akgün",
+     "Gabriel Sara",
+     "Barış Alper Yılmaz",
+     "Eren Elmalı",
+     "Deniz Gül",
+     "Aleksey Batrakov"
+    ],
+    "summary_fr": "Galatasaray : pas titulaire : Baris Yilmaz (2 buts, 1 passes, absent du groupe)",
+    "team": "Galatasaray",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -1.5,
-    "draw": 0.6,
-    "home": 0.9
+    "away": -0.7,
+    "draw": 0.1,
+    "home": 0.6
    },
    "implied": {
     "away": 81.9,
@@ -438,9 +525,9 @@
    },
    "margin_pct": 8.0,
    "model": {
-    "away": 80.4,
-    "draw": 12.2,
-    "home": 7.4
+    "away": 81.2,
+    "draw": 11.7,
+    "home": 7.1
    },
    "odds": {
     "away": 1.13,
@@ -463,7 +550,7 @@
      "home": 10
     }
    },
-   "seen_at": "2026-12-12T15:07:54Z",
+   "seen_at": "2026-12-12T15:23:08Z",
    "stale": null
   },
   "match": {
@@ -481,19 +568,19 @@
      "draw": 13.7,
      "home_win": 9.3
     },
-    "factor_away": 1.029,
-    "factor_home": 0.998,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.978,
+    "factor_home": 1.0,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 47.3,
-   "away_win": 80.4,
+   "away_clean_sheet": 46.6,
+   "away_win": 81.2,
    "base": {
     "away_win": 77.0,
     "draw": 13.7,
     "home_win": 9.3
    },
-   "both_score": 48.6,
+   "both_score": 49.5,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -502,20 +589,20 @@
     "level_note": null,
     "motivation_gap": 14
    },
-   "draw": 12.2,
+   "draw": 11.7,
    "expected_goals": {
-    "away": 2.55,
-    "home": 0.75
+    "away": 2.63,
+    "home": 0.76
    },
-   "home_clean_sheet": 7.8,
-   "home_win": 7.4,
+   "home_clean_sheet": 7.2,
+   "home_win": 7.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 0,
-     "probability": 12.0
+     "probability": 11.6
     },
     {
      "away": 3,
@@ -523,19 +610,19 @@
      "probability": 10.2
     },
     {
-     "away": 1,
-     "home": 0,
-     "probability": 9.4
-    },
-    {
      "away": 2,
      "home": 1,
-     "probability": 9.0
+     "probability": 8.9
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 8.9
     },
     {
      "away": 3,
      "home": 1,
-     "probability": 7.7
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -543,34 +630,34 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.0,
+   "over_2_5": 65.8,
    "score_grid": [
     [
-     3.7,
-     9.4,
-     12.0,
+     3.4,
+     8.9,
+     11.6,
      10.2,
-     6.5
+     6.7
     ],
     [
-     2.8,
-     7.1,
-     9.0,
-     7.7,
-     4.9
+     2.6,
+     6.8,
+     8.9,
+     7.8,
+     5.1
     ],
     [
      1.0,
      2.6,
      3.4,
-     2.9,
-     1.8
+     3.0,
+     2.0
     ],
     [
-     0.3,
+     0.2,
      0.7,
+     0.9,
      0.8,
-     0.7,
      0.5
     ],
     [
@@ -590,24 +677,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 74.1,
-     "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 15.7,
-     "home_win": 10.2,
+     "away_win": 72.0,
+     "detail": "composition officielle",
+     "draw": 16.8,
+     "home_win": 11.2,
      "label": "Absents et composition"
     },
     {
-     "away_win": 76.3,
+     "away_win": 77.1,
      "detail": "forme : avantage Galatasaray SK (35 pts) ; motivation et enjeu : avantage Galatasaray SK (14 pts)",
-     "draw": 14.9,
-     "home_win": 8.8,
+     "draw": 14.4,
+     "home_win": 8.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 80.4,
+     "away_win": 81.2,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 12.2,
-     "home_win": 7.4,
+     "draw": 11.7,
+     "home_win": 7.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -620,9 +707,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 76.3,
-     "draw": 14.9,
-     "home_win": 8.8
+     "away_win": 77.1,
+     "draw": 14.4,
+     "home_win": 8.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -1097,57 +1184,7 @@
     "won": 1
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-12T12:25:13Z",
-   "link": "https://www.sportsmole.co.uk/football/eyupspor/preview/eyupspor-vs-galatasaray-prediction-team-news-lineups_610930.html",
-   "opponent": {
-    "lines": [
-     1,
-     3,
-     5,
-     2
-    ],
-    "name": "Eyupspor",
-    "xi": [
-     "Bilgin",
-     "Giordano",
-     "Jules",
-     "Yasar",
-     "Costa",
-     "Raux-Yao",
-     "Ilter",
-     "Akman",
-     "M. Demir",
-     "Karakas",
-     "Sadia"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     2,
-     3,
-     1
-    ],
-    "name": "Galatasaray",
-    "xi": [
-     "Cakir",
-     "Singo",
-     "Bitshiabu",
-     "Bardakci",
-     "Jakobs",
-     "Torreira",
-     "Sara",
-     "Akgun",
-     "Batrakov",
-     "Yilmaz",
-     "Gul"
-    ]
-   },
-   "updated": "10 Dec 2026 17:59"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -2127,5 +2164,5 @@
  "opponent": "Eyupspor",
  "opponent_fd_id": 6087199,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T15:07:59Z"
+ "updated_at": "2026-12-12T15:23:09Z"
 }
