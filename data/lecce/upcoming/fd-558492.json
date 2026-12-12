@@ -2,7 +2,25 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Sassuolo : pas titulaires : Vasilije Adzic (3 buts, 1 passes, absent du groupe), Cas Odenthal (2 buts, 0 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Sassuolo",
+    "time": "2026-12-12T16:22:23Z",
+    "title": "Composition officielle remaniée"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -179,13 +197,121 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-12T16:22:23Z",
+    "coach": null,
+    "factor": 0.853,
+    "formation": null,
+    "goal_share_missing_pct": 29.4,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Vasilije Adzic",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Sebastiano Esposito",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Domenico Berardi",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Armand Lauriente",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Cas Odenthal",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Vasilije Adzic",
+     "Cas Odenthal"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Domenico Berardi",
+     "Duje Ćaleta-Car",
+     "Nemanja Matić",
+     "Armand Laurienté",
+     "Arijanet Murić",
+     "Kristian Thorstvedt",
+     "Jay Idzes",
+     "Sebastiano Esposito",
+     "Ignace Van der Brempt",
+     "Rafael Obrador",
+     "Ibrahim Sulemana"
+    ],
+    "summary_fr": "Sassuolo : pas titulaires : Vasilije Adzic (3 buts, 1 passes, absent du groupe), Cas Odenthal (2 buts, 0 passes, remplaçant)",
+    "team": "Sassuolo",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-12T16:22:23Z",
+    "coach": null,
+    "factor": 1.0,
+    "formation": null,
+    "goal_share_missing_pct": 0.0,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Lassana Coulibaly",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Tiago Gabriel",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Konan N'Dri",
+      "status": "titulaire"
+     }
+    ],
+    "level": null,
+    "missing_key": [],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Wladimiro Falcone",
+     "Lassana Coulibaly",
+     "Youssef Maleh",
+     "Willem Geubbels",
+     "Antonino Gallo",
+     "Jamil Siebert",
+     "Konan N'Dri",
+     "Danilo Veiga",
+     "Joël Monteiro",
+     "Oumar Ngom",
+     "Tiago Gabriel"
+    ],
+    "summary_fr": "Lecce : tous les joueurs décisifs sont titulaires",
+    "team": "Lecce",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -5.8,
-    "draw": -5.9,
-    "home": 11.7
+    "away": -10.8,
+    "draw": -5.8,
+    "home": 16.6
    },
    "implied": {
     "away": 35.6,
@@ -194,9 +320,9 @@
    },
    "margin_pct": 6.5,
    "model": {
-    "away": 29.8,
-    "draw": 21.7,
-    "home": 48.5
+    "away": 24.8,
+    "draw": 21.8,
+    "home": 53.4
    },
    "odds": {
     "away": 2.64,
@@ -219,7 +345,7 @@
      "home": 2.45
     }
    },
-   "seen_at": "2026-12-12T16:09:27Z",
+   "seen_at": "2026-12-12T16:22:35Z",
    "stale": null
   },
   "match": {
@@ -231,16 +357,26 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 32.4,
+     "draw": 22.0,
+     "home_win": 45.6
+    },
+    "factor_away": 0.853,
+    "factor_home": 1.0,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
+   },
    "available": true,
    "away_clean_sheet": 16.2,
-   "away_win": 29.8,
+   "away_win": 24.8,
    "base": {
     "away_win": 32.4,
     "draw": 22.0,
     "home_win": 45.6
    },
-   "both_score": 63.5,
-   "confidence": "moyen",
+   "both_score": 58.8,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 19,
@@ -248,40 +384,40 @@
     "level_note": null,
     "motivation_gap": -1
    },
-   "draw": 21.7,
+   "draw": 21.8,
    "expected_goals": {
-    "away": 1.42,
+    "away": 1.21,
     "home": 1.82
    },
-   "home_clean_sheet": 24.3,
-   "home_win": 48.5,
+   "home_clean_sheet": 29.9,
+   "home_win": 53.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.1
+     "probability": 10.6
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.2
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 7.2
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.2
+     "probability": 8.8
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 8.0
     },
     {
      "away": 2,
-     "home": 2,
-     "probability": 6.5
+     "home": 1,
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -289,42 +425,42 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.8,
+   "over_2_5": 58.3,
    "score_grid": [
     [
-     3.9,
-     5.6,
-     3.9,
-     1.9,
+     4.8,
+     5.8,
+     3.5,
+     1.4,
+     0.4
+    ],
+    [
+     8.8,
+     10.6,
+     6.4,
+     2.6,
+     0.8
+    ],
+    [
+     8.0,
+     9.7,
+     5.8,
+     2.4,
      0.7
     ],
     [
-     7.2,
-     10.1,
-     7.2,
-     3.4,
-     1.2
+     4.9,
+     5.9,
+     3.5,
+     1.4,
+     0.4
     ],
     [
-     6.5,
-     9.2,
-     6.5,
-     3.1,
-     1.1
-    ],
-    [
-     4.0,
-     5.6,
-     4.0,
-     1.9,
-     0.7
-    ],
-    [
-     1.8,
-     2.5,
-     1.8,
-     0.9,
-     0.3
+     2.2,
+     2.7,
+     1.6,
+     0.7,
+     0.2
     ]
    ],
    "steps": [
@@ -336,17 +472,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 30.0,
+     "away_win": 27.3,
+     "detail": "composition officielle",
+     "draw": 23.4,
+     "home_win": 49.2,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 25.3,
      "detail": "forme : avantage US Lecce (19 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (1 pts)",
-     "draw": 22.8,
-     "home_win": 47.2,
+     "draw": 23.0,
+     "home_win": 51.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.8,
+     "away_win": 24.8,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 21.7,
-     "home_win": 48.5,
+     "draw": 21.8,
+     "home_win": 53.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +502,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 30.0,
-     "draw": 22.8,
-     "home_win": 47.2
+     "away_win": 25.3,
+     "draw": 23.0,
+     "home_win": 51.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -902,25 +1045,28 @@
      "confirme": true,
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
+     "impact": "fort",
+     "nb_sources": 14,
      "personnes": [
+      "Antonino Gallo",
       "Coulibaly",
-      "Di Francesco",
+      "Danilo Veiga",
+      "Elbasan Rashani",
       "Esposito",
-      "Falcone",
-      "Gallo",
-      "Geubbels",
-      "Maleh",
+      "Eusebio Di Francesco",
+      "Mehdi Leris",
       "Monteiro",
       "N'Dri",
       "Ngom",
       "Obrador",
       "Siebert",
       "Tiago Gabriel",
-      "Veiga"
+      "Willem Geubbels",
+      "Wladimiro Falcone",
+      "Youssef Maleh",
+      "Youssouph Badji"
      ],
-     "resume": "L'entraîneur Di Francesco confirme Geubbels et titularise Obrador pour le match du Lecce contre Sassuolo.",
+     "resume": "Compositions officielles de la rencontre de Serie A entre Lecce et Sassuolo.",
      "ton": "neutre"
     },
     {
@@ -1766,5 +1912,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T16:09:29Z"
+ "updated_at": "2026-12-12T16:22:38Z"
 }
