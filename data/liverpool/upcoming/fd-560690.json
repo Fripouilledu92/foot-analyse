@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-12T13:37:08Z",
+   "fetched_at": "2026-12-12T13:53:00Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -34,35 +34,13 @@
    "press": false,
    "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
-    "absent": 5,
-    "availability": 51,
+    "absent": 4,
+    "availability": 82,
     "doubtful": 0,
-    "factor": 0.913,
-    "factor_defense": 1.027,
-    "goal_share_missing_pct": 2.6,
+    "factor": 1.0,
+    "factor_defense": 0.98,
+    "goal_share_missing_pct": 0.0,
     "list": [
-     {
-      "assists": 3,
-      "chance_matches": 14,
-      "chance_share_pct": 8.1,
-      "chances_created": 15,
-      "goals": 1,
-      "key": true,
-      "missed": 5,
-      "player": "Cody Gakpo",
-      "reason": "blessure musculaire",
-      "seen": {
-       "goals_against": 1.6,
-       "goals_against_season": 1.35,
-       "goals_for": 1.4,
-       "goals_for_season": 1.95,
-       "matches": 5,
-       "points_per_game": 1.4
-      },
-      "status": "absent",
-      "weight": "fort",
-      "why": "sans lui sur 5 match(s) : 1,4 but(s) marqué(s) par match contre 1,95 en moyenne, 1,6 encaissé(s) contre 1,35 ; a déjà manqué environ 5 des 20 matchs joués ; titulaire habituel d'après les feuilles de match observées"
-     },
      {
       "assists": 0,
       "chance_matches": 14,
@@ -138,27 +116,10 @@
       "why": "sans lui sur 6 match(s) : 2,0 but(s) marqué(s) par match contre 1,95 en moyenne, 1,17 encaissé(s) contre 1,35 ; a déjà manqué environ 6 des 20 matchs joués"
      }
     ],
-    "raw_factor": 0.987
+    "raw_factor": 1.0
    }
   },
   "breaking": [
-   {
-    "confirmed": true,
-    "detail": "Cody Gakpo (1 buts, 3 passes décisives) est annoncé absent : blessure musculaire.",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "absent",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Liverpool FC",
-    "time": "2026-12-12T13:37:08Z",
-    "title": "Cody Gakpo forfait"
-   },
    {
     "confirmed": true,
     "detail": "Liverpool : pas titulaire : Bradley Barcola (3 buts, 1 passes, absent du groupe)",
@@ -173,7 +134,7 @@
      }
     ],
     "team": "Liverpool",
-    "time": "2026-12-12T13:37:08Z",
+    "time": "2026-12-12T13:53:00Z",
     "title": "Cadre absent du onze de départ"
    },
    {
@@ -190,7 +151,7 @@
      }
     ],
     "team": "Leeds United",
-    "time": "2026-12-12T13:37:08Z",
+    "time": "2026-12-12T13:53:00Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -351,7 +312,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 66,
-    "team": 55
+    "team": 57
    },
    "motivation": {
     "confidence": "faible",
@@ -372,7 +333,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-12T13:37:08Z",
+    "captured_at": "2026-12-12T13:53:00Z",
     "coach": null,
     "factor": 0.895,
     "formation": null,
@@ -416,7 +377,7 @@
      "Tarik Muharemović",
      "Sean Longstaff",
      "Dominic Calvert-Lewin",
-     "Lukas Nmecha",
+     "Harry Wilson",
      "Ao Tanaka",
      "James Justin",
      "Nico Elvedi"
@@ -426,7 +387,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-12T13:37:08Z",
+    "captured_at": "2026-12-12T13:53:00Z",
     "coach": null,
     "factor": 0.962,
     "formation": null,
@@ -470,16 +431,16 @@
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Alisson",
-     "Virgil van Dijk",
+     "Joe Gomez",
      "Jérémy Jacquet",
      "Milos Kerkez",
      "Florian Wirtz",
      "Dominik Szoboszlai",
      "Alexander Isak",
+     "Cody Gakpo",
      "Víctor Muñoz",
      "Ronald Araujo",
-     "Trey Nyoni",
-     "Rio Ngumoha"
+     "Trey Nyoni"
     ],
     "summary_fr": "Liverpool : pas titulaire : Bradley Barcola (3 buts, 1 passes, absent du groupe)",
     "team": "Liverpool",
@@ -489,9 +450,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 5.9,
+    "away": 5.7,
     "draw": 3.5,
-    "home": -9.3
+    "home": -9.1
    },
    "implied": {
     "away": 23.6,
@@ -500,9 +461,9 @@
    },
    "margin_pct": 6.9,
    "model": {
-    "away": 29.5,
+    "away": 29.3,
     "draw": 28.7,
-    "home": 41.8
+    "home": 42.0
    },
    "odds": {
     "away": 3.96,
@@ -525,7 +486,7 @@
      "home": 1.72
     }
    },
-   "seen_at": "2026-12-12T13:37:07Z",
+   "seen_at": "2026-12-12T13:52:59Z",
    "stale": null
   },
   "match": {
@@ -548,8 +509,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 29.9,
-   "away_win": 29.5,
+   "away_clean_sheet": 29.7,
+   "away_win": 29.3,
    "base": {
     "away_win": 29.6,
     "draw": 27.2,
@@ -559,25 +520,25 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -11,
-    "goal_shift_pct": -4.4,
+    "form_gap": -9,
+    "goal_shift_pct": -4.0,
     "level_note": null,
     "motivation_gap": -15
    },
    "draw": 28.7,
    "expected_goals": {
-    "away": 0.98,
+    "away": 0.97,
     "home": 1.21
    },
-   "home_clean_sheet": 37.7,
-   "home_win": 41.8,
+   "home_clean_sheet": 37.9,
+   "home_win": 42.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 13.6
+     "probability": 13.7
     },
     {
      "away": 1,
@@ -587,17 +548,17 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 11.3
+     "probability": 11.2
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.0
+     "probability": 10.9
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.2
+     "probability": 8.3
     }
    ],
    "matches_used": {
@@ -608,29 +569,29 @@
    "over_2_5": 37.3,
    "score_grid": [
     [
-     11.3,
-     11.0,
-     5.4,
+     11.2,
+     10.9,
+     5.3,
      1.7,
      0.4
     ],
     [
-     13.6,
+     13.7,
      13.3,
-     6.5,
+     6.4,
      2.1,
      0.5
     ],
     [
-     8.2,
+     8.3,
      8.0,
      3.9,
      1.3,
      0.3
     ],
     [
+     3.4,
      3.3,
-     3.2,
      1.6,
      0.5,
      0.1
@@ -659,17 +620,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 29.6,
-     "detail": "forme : avantage Leeds United FC (11 pts) ; motivation et enjeu : avantage Leeds United FC (15 pts)",
+     "away_win": 29.4,
+     "detail": "forme : avantage Leeds United FC (9 pts) ; motivation et enjeu : avantage Leeds United FC (15 pts)",
      "draw": 29.0,
-     "home_win": 41.4,
+     "home_win": 41.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.5,
+     "away_win": 29.3,
      "detail": "Équilibré contre Équilibré : favori renforcé",
      "draw": 28.7,
-     "home_win": 41.8,
+     "home_win": 42.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -682,9 +643,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 29.6,
+     "away_win": 29.4,
      "draw": 29.0,
-     "home_win": 41.4
+     "home_win": 41.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -1491,7 +1452,7 @@
       "Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitike",
+      "Hugo Ekitiké",
       "Leoni",
       "Meunier"
      ],
@@ -1730,7 +1691,7 @@
      "before_last": {
       "date": "2026-12-09T20:00:00Z",
       "match": "1-2 contre FC Porto",
-      "value": 57
+      "value": 59
      },
      "components": [
       {
@@ -1825,8 +1786,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "5 absent(s) et 0 incertain(s) annoncés ; 2.6 % des buts de l'équipe manquants",
-       "value": 51,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 82,
        "weight": 7
       },
       {
@@ -1849,7 +1810,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 55
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -2176,27 +2137,27 @@
  "key": "fd-560690",
  "kickoff": "2026-12-12T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Leeds United FC s'appuie sur une défense solide et reste sur une dynamique positive avec quatre victoires lors de ses cinq derniers matchs. L'équipe dispose d'un effectif globalement préservé malgré l'absence de Noah Okafor.",
+  "adversaire_fr": "Leeds United FC affiche une défense solide sur ses dernières sorties et s'appuie sur une bonne dynamique de rebond après une défaite. L'équipe devra toutefois composer sans Noah Okafor, absent du groupe.",
   "available": true,
-  "conclusion_fr": "Liverpool : pas titulaire : Bradley Barcola (3 buts, 1 passes, absent du groupe). Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, absent du groupe). Le niveau de confiance est faible en raison de la complexité de la rencontre et des incertitudes sur les dynamiques des deux équipes.",
+  "conclusion_fr": "Liverpool : pas titulaire : Bradley Barcola (3 buts, 1 passes, absent du groupe). Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, absent du groupe). Avec un niveau de confiance faible, justifié par les incertitudes sur la forme et les données partielles, la rencontre s'annonce très ouverte.",
   "confiance": "faible",
-  "enjeux_fr": "Liverpool FC cherche à consolider sa place dans le top quatre et à réagir après ses récents revers. Leeds United FC vise également une place en Ligue des champions et espère conforter sa position au classement.",
-  "facts_hash": "d1a0301aed8f",
-  "generated_at": "2026-12-12T13:22:10Z",
+  "enjeux_fr": "Liverpool FC et Leeds United FC s'affrontent avec un objectif clair de conforter leur place dans le top quatre pour atteindre la Ligue des champions. Les deux équipes se tiennent de près au classement de Premier League et veulent prendre des points précieux.",
+  "facts_hash": "cd48202041fe",
+  "generated_at": "2026-12-12T13:53:07Z",
   "joueurs_cles": [
-   "Alexander Isak",
    "Florian Wirtz",
+   "Alexander Isak",
    "Dominic Calvert-Lewin",
    "Sean Longstaff"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car les estimations reposent sur des écarts serrés entre les deux équipes et sur l'impact d'absences notables dans les compositions officielles.",
-  "rapport_de_force_fr": "Sur les composantes comparables, Leeds United FC devance Liverpool FC avec une meilleure forme récente et un niveau de motivation supérieur. Le modèle statistique accorde une chance estimée de victoire de 41,8 % pour Liverpool FC, 28,7 % pour un match nul et 29,5 % pour Leeds United FC.",
-  "scenario_fr": "Le match devrait être équilibré, les deux formations cherchant à exploiter leurs opportunités offensives. Les absences de Cody Gakpo et Bradley Barcola pour Liverpool FC, ainsi que celle de Noah Okafor pour Leeds United FC, pourraient peser sur l'animation offensive des deux côtés."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible en raison des données partielles sur certains critères et des écarts serrés entre les deux équipes au classement.",
+  "rapport_de_force_fr": "Le rapport de forme donne un léger avantage à Leeds United FC sur les derniers matchs, tandis que la dynamique de motivation est également favorable aux visiteurs. Le modèle statistique estime les chances à 42,0 % pour Liverpool FC, 28,7 % pour le match nul et 29,3 % pour Leeds United FC.",
+  "scenario_fr": "Le match s'annonce équilibré entre deux formations aux styles similaires. Les scores les plus probables selon le modèle sont 1-0 ou 1-1."
  },
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T13:37:13Z"
+ "updated_at": "2026-12-12T13:53:07Z"
 }
