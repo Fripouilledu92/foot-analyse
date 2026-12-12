@@ -382,7 +382,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 43,
+    "opponent": 49,
     "team": 32
    }
   },
@@ -391,9 +391,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 1.0,
-    "draw": 0.5,
-    "home": -1.5
+    "away": 1.3,
+    "draw": 0.7,
+    "home": -2.0
    },
    "implied": {
     "away": 5.8,
@@ -402,9 +402,9 @@
    },
    "margin_pct": 6.5,
    "model": {
-    "away": 6.8,
-    "draw": 10.9,
-    "home": 82.3
+    "away": 7.1,
+    "draw": 11.1,
+    "home": 81.8
    },
    "odds": {
     "away": 16.13,
@@ -427,7 +427,7 @@
      "home": 1.1
     }
    },
-   "seen_at": "2026-12-12T17:24:55Z",
+   "seen_at": "2026-12-12T17:37:30Z",
    "stale": null
   },
   "match": {
@@ -450,29 +450,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.2,
-   "away_win": 6.8,
+   "away_clean_sheet": 8.4,
+   "away_win": 7.1,
    "base": {
     "away_win": 8.0,
     "draw": 11.8,
     "home_win": 80.2
    },
-   "both_score": 48.9,
+   "both_score": 49.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 26,
-    "goal_shift_pct": 3.6,
+    "goal_shift_pct": 2.7,
     "level_note": null,
-    "motivation_gap": -11
+    "motivation_gap": -17
    },
-   "draw": 10.9,
+   "draw": 11.1,
    "expected_goals": {
-    "away": 0.76,
-    "home": 2.51
+    "away": 0.77,
+    "home": 2.48
    },
-   "home_clean_sheet": 46.7,
-   "home_win": 82.3,
+   "home_clean_sheet": 46.4,
+   "home_win": 81.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -484,7 +484,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 10.0
+     "probability": 9.9
     },
     {
      "away": 0,
@@ -494,7 +494,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 9.1
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -507,39 +507,39 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.4,
+   "over_2_5": 63.0,
    "score_grid": [
     [
-     3.8,
-     2.9,
+     3.9,
+     3.0,
      1.1,
      0.3,
      0.1
     ],
     [
      9.6,
-     7.3,
+     7.4,
      2.8,
      0.7,
      0.1
     ],
     [
      12.0,
-     9.1,
+     9.2,
      3.5,
      0.9,
      0.2
     ],
     [
-     10.0,
+     9.9,
      7.6,
      2.9,
      0.7,
      0.1
     ],
     [
-     6.3,
-     4.8,
+     6.1,
+     4.7,
      1.8,
      0.5,
      0.1
@@ -561,17 +561,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 9.2,
-     "detail": "forme : avantage Real Madrid CF (26 pts) ; motivation et enjeu : avantage CA Osasuna (11 pts)",
-     "draw": 15.4,
-     "home_win": 75.4,
+     "away_win": 9.5,
+     "detail": "forme : avantage Real Madrid CF (26 pts) ; motivation et enjeu : avantage CA Osasuna (17 pts)",
+     "draw": 15.6,
+     "home_win": 74.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 6.8,
+     "away_win": 7.1,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 10.9,
-     "home_win": 82.3,
+     "draw": 11.1,
+     "home_win": 81.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -584,9 +584,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 9.2,
-     "draw": 15.4,
-     "home_win": 75.4
+     "away_win": 9.5,
+     "draw": 15.6,
+     "home_win": 74.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -598,7 +598,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 155,
+    "matches": 153,
     "with_xg": 151
    }
   },
@@ -863,8 +863,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 92 % en cas de défaite, soit 3 points d'écart",
-       "value": 18,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 91 % en cas de défaite, soit 7 points d'écart",
+       "value": 30,
        "weight": 35
       },
       {
@@ -911,7 +911,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 43
+     "value": 49
     },
     "rest_days": 7.3,
     "win_stats": {
@@ -1089,7 +1089,7 @@
     "points": 19,
     "points_gap": {
      "18e (premier relégable)": 6,
-     "1er": -26,
+     "1er": -27,
      "4e (dernière place en Ligue des champions)": -11,
      "6e (Europe)": -5
     },
@@ -1162,7 +1162,7 @@
      "nb_sources": 3,
      "personnes": [
       "José Mourinho",
-      "Vinicius Junior"
+      "Vinícius Júnior"
      ],
      "resume": "Mourinho confirme la titularisation de Vinicius.",
      "ton": "positif"
@@ -1300,7 +1300,7 @@
      "personnes": [
       "Ibrahima Konaté",
       "José Mourinho",
-      "Kylian Mbappe",
+      "Kylian Mbappé",
       "Mikel Arteta",
       "Valverde"
      ],
@@ -1332,7 +1332,7 @@
      "impact": "moyen",
      "nb_sources": 3,
      "personnes": [
-      "Kylian Mbappe"
+      "Kylian Mbappé"
      ],
      "resume": "Kylian Mbappé répond aux critiques en France lors d'une interview télévisée après la victoire à Arsenal.",
      "ton": "neutre"
@@ -1508,7 +1508,7 @@
      "nb_sources": 11,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "José Mourinho",
       "Mesut Özil"
      ],
@@ -1524,7 +1524,7 @@
      "impact": "fort",
      "nb_sources": 33,
      "personnes": [
-      "Arda Güler",
+      "Arda Guler",
       "Eduardo Camavinga",
       "José Mourinho",
       "Jude Bellingham",
@@ -1588,7 +1588,7 @@
      "nb_sources": 46,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "Eduardo Camavinga",
       "José Mourinho",
       "Kylian Mbappé",
@@ -2284,7 +2284,7 @@
     "points": 37,
     "points_gap": {
      "18e (premier relégable)": 24,
-     "1er": -8,
+     "1er": -9,
      "4e (dernière place en Ligue des champions)": 7,
      "6e (Europe)": 13
     },
@@ -2323,5 +2323,5 @@
  "opponent": "CA Osasuna",
  "opponent_fd_id": 79,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T17:24:57Z"
+ "updated_at": "2026-12-12T17:37:33Z"
 }
