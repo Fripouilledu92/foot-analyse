@@ -3,24 +3,6 @@
   "absences": [
    {
     "categorie": "blessure",
-    "cle": "incident-voiture-bisseck",
-    "confirme": true,
-    "date": "2026-12-12",
-    "fiabilite": "bonne (plusieurs médias reconnus)",
-    "impact": "moyen",
-    "nb_sources": 13,
-    "personnes": [
-     "Alessandro Bastoni",
-     "Carlos Augusto",
-     "Cristian Chivu",
-     "Pepo Martinez",
-     "Yann Bisseck"
-    ],
-    "resume": "Le défenseur de l'Inter Yann Bisseck a été impliqué dans un accident de voiture au volant d'une Lamborghini.",
-    "ton": "neutre"
-   },
-   {
-    "categorie": "blessure",
     "cle": "blessure-zielinski-thuram-torino",
     "confirme": true,
     "date": "2026-12-12",
@@ -204,14 +186,14 @@
     "ton": "negatif"
    },
    {
-    "categorie": "blessure",
+    "categorie": "discipline",
     "cle": "incident-voiture-bisseck",
     "confirme": true,
     "date": "2026-12-12",
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
-    "impact": "moyen",
-    "nb_sources": 13,
+    "impact": "fort",
+    "nb_sources": 14,
     "personnes": [
      "Alessandro Bastoni",
      "Carlos Augusto",
@@ -219,8 +201,8 @@
      "Pepo Martinez",
      "Yann Bisseck"
     ],
-    "pourquoi": "Un accident impliquant un joueur de l'effectif professionnel peut affecter la composition de l'équipe pour les matchs proches.",
-    "resume": "Le défenseur de l'Inter Yann Bisseck a été impliqué dans un accident de voiture au volant d'une Lamborghini.",
+    "pourquoi": "L'absence d'un joueur suite à une sanction disciplinaire prive l'équipe d'une option importante pour la rencontre.",
+    "resume": "Bisseck est sanctionné par l'Inter et écarté pour le match contre le Torino après son accident de la route nocturne.",
     "sources": [
      {
       "link": "https://football-italia.net/inter-defend-bisseck-car-accident-lamborghini/",
@@ -247,7 +229,7 @@
       "reliability": "reconnu"
      }
     ],
-    "ton": "neutre"
+    "ton": "negatif"
    },
    {
     "categorie": "vie_du_groupe",
@@ -517,7 +499,7 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 21,
+    "nb_sources": 23,
     "personnes": [
      "Beier",
      "Bisseck",
@@ -841,7 +823,7 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 17,
+    "nb_sources": 18,
     "personnes": [
      "Akanji",
      "Andy Diouf",
@@ -1435,7 +1417,36 @@
     "ton": "negatif"
    }
   ],
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Bisseck est sanctionné par l'Inter et écarté pour le match contre le Torino après son accident de la route nocturne.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "incident-voiture-bisseck",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://football-italia.net/inter-defend-bisseck-car-accident-lamborghini/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://rmcsport.bfmtv.com/football/serie-a/il-perd-le-controle-de-sa-lamborghini-et-percute-un-lampadaire-le-defenseur-de-l-inter-yann-bisseck-victime-d-un-accident-de-la-route_AV-202612120217.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/serie-a/20261212/1004262148/yan-bisseck-sufre-accidente-lamborghini-milan.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-12T08:53:54Z",
+    "title": "Problème de discipline"
+   }
+  ],
   "contracts": [
    {
     "categorie": "contrat_transfert",
@@ -1834,6 +1845,24 @@
    "value": 62
   },
   "internal_issues": [
+   {
+    "categorie": "discipline",
+    "cle": "incident-voiture-bisseck",
+    "confirme": true,
+    "date": "2026-12-12",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "fort",
+    "nb_sources": 14,
+    "personnes": [
+     "Alessandro Bastoni",
+     "Carlos Augusto",
+     "Cristian Chivu",
+     "Pepo Martinez",
+     "Yann Bisseck"
+    ],
+    "resume": "Bisseck est sanctionné par l'Inter et écarté pour le match contre le Torino après son accident de la route nocturne.",
+    "ton": "negatif"
+   },
    {
     "categorie": "vie_du_groupe",
     "cle": "statut-titulaire-pio-esposito",
@@ -2395,5 +2424,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Internazionale Milano",
- "updated_at": "2026-12-12T14:09:13Z"
+ "updated_at": "2026-12-12T14:22:42Z"
 }

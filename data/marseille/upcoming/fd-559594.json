@@ -257,6 +257,29 @@
     "team": "Olympique Lyonnais",
     "time": "2026-12-12T12:51:48Z",
     "title": "Pavel Sulc forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Bruno Genesio donne des nouvelles de Pierre-Emile Højbjerg, qui est incertain pour le choc contre l'OL.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-hojbjerg-sciatique",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://rmcsport.bfmtv.com/football/clubs/olympique-marseille/direct-om-suivez-la-conference-de-presse-de-bruno-genesio-avant-le-match-contre-l-ol_LN-202612120200.html",
+      "media": "RMC Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.footmercato.net/a3646713831005905206-om-nerf-sciatique-touche-pour-pierre-emile-hojbjerg",
+      "media": "Foot Mercato",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Olympique de Marseille",
+    "time": "2026-12-12T13:23:27Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -475,7 +498,7 @@
      "home": 2.1
     }
    },
-   "seen_at": "2026-12-12T14:09:07Z",
+   "seen_at": "2026-12-12T14:22:35Z",
    "stale": null
   },
   "match": {
@@ -1339,6 +1362,66 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-tolisso-genesio-om",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio",
+      "Corentin Tolisso"
+     ],
+     "resume": "Corentin Tolisso évoque l'affrontement à venir face à son ancien entraîneur Bruno Genesio, maintenant sur le banc de l'OM.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-genesio-lyon-om",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio s'est exprimé en conférence de presse sur sa relation difficile avec Lyon avant de retrouver son ancien club avec l'OM.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-hojbjerg-sciatique",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Bruno Genesio",
+      "Pierre-Emile Højbjerg"
+     ],
+     "resume": "Bruno Genesio donne des nouvelles de Pierre-Emile Højbjerg, qui est incertain pour le choc contre l'OL.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "autre",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 9,
+     "personnes": [
+      "Amine Gouiri",
+      "Bruno Genesio",
+      "Nayef Aguerd"
+     ],
+     "resume": "Aguerd et Egan-Riley forment un duo clé pour l'OM.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "om-celta-vigo-resultat",
      "confirme": true,
@@ -1407,20 +1490,6 @@
       "Stéphane Richard"
      ],
      "resume": "Le président Stéphane Richard tient un discours rassurant sur les finances de l'OM avant le mercato d'hiver.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "autre",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [
-      "Nayef Aguerd"
-     ],
-     "resume": "Aguerd et Egan-Riley forment un duo clé pour l'OM.",
      "ton": "positif"
     },
     {
@@ -1761,18 +1830,6 @@
     },
     {
      "categorie": "discipline",
-     "cle": "enquete-parquet-bulgare-incidents-levski",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 4,
-     "personnes": [],
-     "resume": "Le parquet bulgare ouvre une enquête pour tentatives d'homicide volontaire suite aux incidents lors du match Marseille-Levski Sofia.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "discipline",
      "cle": "carton-rouge-tuanzebe-auxerre",
      "confirme": false,
      "date": "2026-11-29",
@@ -2044,8 +2101,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "11 déclaration(s) : 7 positive(s), 2 négative(s)",
-       "value": 73,
+       "raw": "14 déclaration(s) : 8 positive(s), 2 négative(s)",
+       "value": 71,
        "weight": 25
       },
       {
@@ -2076,7 +2133,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 64
+     "value": 63
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -2312,29 +2369,29 @@
  "key": "fd-559594",
  "kickoff": "2026-12-13T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "L'Olympique Lyonnais fait face à plusieurs absences notables dans son effectif pour cette rencontre. L'équipe a enchaîné un troisième match nul de suite en Ligue Europa et traverse une période délicate dans le jeu.",
+  "adversaire_fr": "L'Olympique Lyonnais doit composer avec de nombreuses absences notables au milieu et en défense, ce qui pèse sur son effectif. L'équipe a enchaîné plusieurs matchs nuls récents et montre des difficultés défensives sur ses dernières sorties.",
   "available": true,
-  "conclusion_fr": "Mads Bidstrup, Tyler Morton et Pavel Sulc sont forfaits du côté de l'Olympique Lyonnais. L'indice de confiance est faible en raison des estimations du modèle et des incertitudes de l'effectif lyonnais.",
+  "conclusion_fr": "Compte tenu des forfaits officiels de Mads Bidstrup, Tyler Morton et Pavel Sulc du côté lyonnais et des incertitudes marseillaises, le modèle estime une rencontre incertaine avec une courte faveur pour l'OM à l'extérieur. Le niveau de confiance est faible en raison des incertitudes de compositions et de forme.",
   "confiance": "faible",
-  "enjeux_fr": "Ce match de Ligue 1 oppose deux équipes du haut de tableau qui luttent pour une place en Ligue des champions. L'Olympique Lyonnais occupe la 4e place tandis que l'Olympique de Marseille se positionne au 2e rang.",
-  "facts_hash": "1112fcbdb89d",
-  "generated_at": "2026-12-12T12:26:58Z",
+  "enjeux_fr": "L'Olympique Lyonnais et l'Olympique de Marseille s'affrontent pour une place dans le top 4 qualificatif pour la Ligue des champions. Les deux équipes se tiennent de près au classement de Ligue 1 avec un léger avantage comptable pour les Marseillais.",
+  "facts_hash": "5f0b02af8d7b",
+  "generated_at": "2026-12-12T14:22:42Z",
   "joueurs_cles": [
    "Amine Gouiri",
    "Igor Paixão",
-   "Pierre-Emile Højbjerg",
+   "Amine Harit",
    "Ernest Nuamah",
    "Corentin Tolisso",
    "Loïs Openda"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car le modèle statistique indique une forte indécision avec des probabilités serrées et de nombreuses absences dans l'équipe adverse.",
-  "rapport_de_force_fr": "L'Olympique de Marseille dispose d'un avantage en termes de forme (63 contre 52) et de motivation (64 contre 50). Le modèle statistique estime la probabilité de victoire de Lyon à 41.9 %, le match nul à 25.7 % et la victoire de Marseille à 32.4 %.",
-  "scenario_fr": "Le modèle statistique prévoit une rencontre équilibrée avec un score probable de 1-1 ou 1-0 en faveur de Lyon. Les deux équipes chercheront à s'imposer pour conforter leurs ambitions européennes."
+  "pourquoi_confiance_fr": "La confiance est faible car plusieurs joueurs cadres sont incertains ou forfaits des deux côtés et la couverture des données reste partielle.",
+  "rapport_de_force_fr": "L'Olympique de Marseille dispose d'un score de forme supérieur à celui de l'Olympique Lyonnais et d'une meilleure dynamique récente. Le modèle statistique accorde un léger avantage aux locaux lyonnais, mais l'OM compense par des statistiques honorables à l'extérieur.",
+  "scenario_fr": "Le match s'annonce équilibré entre deux formations aux profils de jeu similaires. L'OM cherchera à exploiter les largesses défensives récentes de Lyon, tandis que l'OL tentera de faire valoir son avantage à domicile malgré les forfaits."
  },
  "opponent": "Olympique Lyonnais",
  "opponent_fd_id": 523,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T14:09:13Z"
+ "updated_at": "2026-12-12T14:22:42Z"
 }
