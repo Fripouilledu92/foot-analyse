@@ -335,8 +335,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 67,
-    "team": 44
+    "opponent": 65,
+    "team": 41
    }
   },
   "head_to_head": [],
@@ -446,9 +446,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.4,
-    "draw": -4.3,
-    "home": 4.6
+    "away": -0.2,
+    "draw": -4.4,
+    "home": 4.5
    },
    "implied": {
     "away": 44.5,
@@ -457,9 +457,9 @@
    },
    "margin_pct": 6.6,
    "model": {
-    "away": 44.1,
-    "draw": 20.8,
-    "home": 35.1
+    "away": 44.3,
+    "draw": 20.7,
+    "home": 35.0
    },
    "odds": {
     "away": 2.11,
@@ -482,7 +482,7 @@
      "home": 3
     }
    },
-   "seen_at": "2026-12-12T19:37:02Z",
+   "seen_at": "2026-12-12T19:53:02Z",
    "stale": null
   },
   "match": {
@@ -506,7 +506,7 @@
    },
    "available": true,
    "away_clean_sheet": 16.9,
-   "away_win": 44.1,
+   "away_win": 44.3,
    "base": {
     "away_win": 36.6,
     "draw": 20.3,
@@ -517,37 +517,37 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -12,
-    "goal_shift_pct": -5.7,
+    "goal_shift_pct": -5.8,
     "level_note": null,
-    "motivation_gap": -23
+    "motivation_gap": -24
    },
-   "draw": 20.8,
+   "draw": 20.7,
    "expected_goals": {
     "away": 2.0,
     "home": 1.78
    },
    "home_clean_sheet": 13.5,
-   "home_win": 35.1,
+   "home_win": 35.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 1,
-     "home": 1,
-     "probability": 8.1
-    },
-    {
      "away": 2,
      "home": 1,
      "probability": 8.1
     },
     {
      "away": 1,
+     "home": 1,
+     "probability": 8.1
+    },
+    {
+     "away": 2,
      "home": 2,
      "probability": 7.2
     },
     {
-     "away": 2,
+     "away": 1,
      "home": 2,
      "probability": 7.2
     },
@@ -562,13 +562,13 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 72.7,
+   "over_2_5": 72.8,
    "score_grid": [
     [
      2.3,
      4.6,
      4.6,
-     3.0,
+     3.1,
      1.5
     ],
     [
@@ -593,7 +593,7 @@
      1.4
     ],
     [
-     1.0,
+     0.9,
      1.9,
      1.9,
      1.3,
@@ -616,17 +616,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 43.7,
-     "detail": "forme : avantage Manchester United FC (12 pts) ; motivation et enjeu : avantage Manchester United FC (23 pts)",
+     "away_win": 43.9,
+     "detail": "forme : avantage Manchester United FC (12 pts) ; motivation et enjeu : avantage Manchester United FC (24 pts)",
      "draw": 21.2,
-     "home_win": 35.0,
+     "home_win": 34.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 44.1,
+     "away_win": 44.3,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 20.8,
-     "home_win": 35.1,
+     "draw": 20.7,
+     "home_win": 35.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -639,9 +639,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 43.7,
+     "away_win": 43.9,
      "draw": 21.2,
-     "home_win": 35.0
+     "home_win": 34.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -653,7 +653,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 143,
+    "matches": 144,
     "with_xg": 140
    }
   },
@@ -839,7 +839,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.44 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
+       "raw": "0.44 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
        "value": 54,
        "weight": 5
       },
@@ -903,8 +903,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 63 % de chances en cas de victoire, 43 % en cas de défaite, soit 20 points d'écart",
-       "value": 69,
+       "raw": "objectif le plus en jeu : Maintien ; 61 % de chances en cas de victoire, 42 % en cas de défaite, soit 19 points d'écart",
+       "value": 66,
        "weight": 35
       },
       {
@@ -951,7 +951,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 67
+     "value": 65
     },
     "rest_days": 5.0,
     "win_stats": {
@@ -1645,7 +1645,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.63 but de performance par match sur les 3 derniers, 1.77 attendu contre ces adversaires ; 1.55 but par match sur la saison",
+       "raw": "1.63 but de performance par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 1.55 but par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -1653,8 +1653,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.13 but de performance encaissé par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 2.2 encaissé par match sur la saison",
-       "value": 29,
+       "raw": "2.13 but de performance encaissé par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 2.2 encaissé par match sur la saison",
+       "value": 30,
        "weight": 7
       },
       {
@@ -1669,7 +1669,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.41",
+       "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
        "value": 45,
        "weight": 5
       },
@@ -1733,8 +1733,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 23 % de chances en cas de victoire, 9 % en cas de défaite, soit 14 points d'écart",
-       "value": 51,
+       "raw": "objectif le plus en jeu : Maintien ; 21 % de chances en cas de victoire, 10 % en cas de défaite, soit 12 points d'écart",
+       "value": 45,
        "weight": 35
       },
       {
@@ -1781,7 +1781,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 51
+     "value": 49
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -2009,5 +2009,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T19:37:03Z"
+ "updated_at": "2026-12-12T19:53:03Z"
 }

@@ -821,7 +821,7 @@
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
      "raw": "1-0 contre RC Strasbourg Alsace, buts attendus 1.41 à 1.86 ; 1-0 contre Paris FC, buts attendus 2.31 à 1.96 ; 3-4 contre Stade Rennais FC 1901, buts attendus 1.45 à 1.86",
-     "value": 50,
+     "value": 49,
      "weight": 10
     },
     {
@@ -837,22 +837,22 @@
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
      "raw": "performance 58/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
-     "value": 46,
+     "value": 45,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.7 but de performance par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.77 but par match sur la saison",
-     "value": 59,
+     "raw": "1.7 but de performance par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.77 but par match sur la saison",
+     "value": 58,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.61 but de performance encaissé par match sur les 3 derniers, 1.75 attendu contre ces adversaires ; 1.23 encaissé par match sur la saison",
+     "raw": "1.61 but de performance encaissé par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 1.23 encaissé par match sur la saison",
      "value": 59,
      "weight": 7
     },
@@ -868,7 +868,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
      "value": 0,
      "weight": 5
     },
@@ -928,66 +928,7 @@
   },
   "internal_issues": [],
   "minor_announcements": 5,
-  "motivation_next": {
-   "competition": "Ligue 1",
-   "components": [
-    {
-     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
-     "key": "stake",
-     "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 64 % de chances en cas de victoire, 50 % en cas de défaite, soit 14 points d'écart",
-     "value": 39,
-     "weight": 35
-    },
-    {
-     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
-     "key": "priority",
-     "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
-     "weight": 10
-    },
-    {
-     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
-     "key": "tone",
-     "label": "Ton des déclarations",
-     "raw": "aucune déclaration relayée par une source reconnue",
-     "value": null,
-     "weight": 25
-    },
-    {
-     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
-     "key": "momentum",
-     "label": "Confiance",
-     "raw": "1 défaite(s) de suite",
-     "value": 42,
-     "weight": 12
-    },
-    {
-     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
-     "key": "freshness",
-     "label": "Fraîcheur",
-     "raw": "6.1 jours depuis le match précédent connu",
-     "value": 90,
-     "weight": 10
-    },
-    {
-     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
-     "key": "desire",
-     "label": "Envie montrée sur le terrain",
-     "raw": null,
-     "value": null,
-     "weight": 13
-    }
-   ],
-   "confidence": "faible",
-   "coverage_pct": 64,
-   "home": true,
-   "kickoff": "2026-12-12T19:45:00Z",
-   "kind": "estimation",
-   "opponent": "ES Troyes AC",
-   "value": 56
-  },
+  "motivation_next": null,
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
   "quality": {
@@ -1063,17 +1004,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 0.6
+      "probability": 0.4
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 33.4
+      "probability": 35.2
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 59.8
+      "probability": 59.3
      },
      {
       "key": "safe",
@@ -1272,5 +1213,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Stade Brestois 29",
- "updated_at": "2026-12-12T19:37:03Z"
+ "updated_at": "2026-12-12T19:53:03Z"
 }

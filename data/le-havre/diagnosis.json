@@ -996,7 +996,7 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 20/100 sur les 3 derniers matchs, 27/100 sur les 3 d'avant",
+     "raw": "performance 20/100 sur les 3 derniers matchs, 28/100 sur les 3 d'avant",
      "value": 37,
      "weight": 6
     },
@@ -1028,7 +1028,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.0 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.41",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
      "value": 0,
      "weight": 5
     },
@@ -1076,7 +1076,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -1118,66 +1118,7 @@
    }
   ],
   "minor_announcements": 6,
-  "motivation_next": {
-   "competition": "Ligue 1",
-   "components": [
-    {
-     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
-     "key": "stake",
-     "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Maintien ; 6 % de chances en cas de victoire, 3 % en cas de défaite, soit 2 points d'écart",
-     "value": 17,
-     "weight": 35
-    },
-    {
-     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
-     "key": "priority",
-     "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
-     "weight": 10
-    },
-    {
-     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
-     "key": "tone",
-     "label": "Ton des déclarations",
-     "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
-     "value": 50,
-     "weight": 25
-    },
-    {
-     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
-     "key": "momentum",
-     "label": "Confiance",
-     "raw": "1 victoire(s) de suite",
-     "value": 62,
-     "weight": 12
-    },
-    {
-     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
-     "key": "freshness",
-     "label": "Fraîcheur",
-     "raw": "7.0 jours depuis le match précédent connu",
-     "value": 100,
-     "weight": 10
-    },
-    {
-     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
-     "key": "desire",
-     "label": "Envie montrée sur le terrain",
-     "raw": null,
-     "value": null,
-     "weight": 13
-    }
-   ],
-   "confidence": "faible",
-   "coverage_pct": 88,
-   "home": true,
-   "kickoff": "2026-12-12T19:45:00Z",
-   "kind": "estimation",
-   "opponent": "Le Mans FC",
-   "value": 50
-  },
+  "motivation_next": null,
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
   "quality": {
@@ -1247,7 +1188,7 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 4.2
+      "probability": 3.9
      }
     ]
    }
@@ -1431,5 +1372,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Le Havre AC",
- "updated_at": "2026-12-12T19:37:03Z"
+ "updated_at": "2026-12-12T19:53:03Z"
 }

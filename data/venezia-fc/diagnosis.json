@@ -249,7 +249,7 @@
      "Adorante",
      "Akor Adams",
      "Basic",
-     "Bella-Kotchap",
+     "Bella Kotchap",
      "Busio",
      "Davide Nicola",
      "Fabio Pisacane",
@@ -863,6 +863,15 @@
    "detail": [
     {
      "competition": "SA",
+     "date": "2026-09-06T13:00:00Z",
+     "goals_against": 3,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Frosinone Calcio",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
      "date": "2026-10-12T16:30:00Z",
      "goals_against": 3,
      "goals_for": 1,
@@ -896,22 +905,13 @@
      "home": false,
      "opponent": "Juventus FC",
      "result": "D"
-    },
-    {
-     "competition": "SA",
-     "date": "2026-12-12T14:00:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Cagliari Calcio",
-     "result": "N"
     }
    ],
-   "goals_against": 9,
-   "goals_for": 1,
+   "goals_against": 12,
+   "goals_for": 3,
    "matches": 5,
-   "points": 1,
-   "sequence": "DDDDN"
+   "points": 0,
+   "sequence": "DDDDD"
   },
   "form_home_last5": {
    "detail": [
@@ -971,6 +971,15 @@
    "detail": [
     {
      "competition": "SA",
+     "date": "2026-11-01T11:30:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": false,
+     "opponent": "Como 1907",
+     "result": "D"
+    },
+    {
+     "competition": "SA",
      "date": "2026-11-06T19:45:00Z",
      "goals_against": 1,
      "goals_for": 2,
@@ -1004,43 +1013,34 @@
      "home": true,
      "opponent": "US Sassuolo Calcio",
      "result": "V"
-    },
-    {
-     "competition": "SA",
-     "date": "2026-12-12T14:00:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Cagliari Calcio",
-     "result": "N"
     }
    ],
-   "goals_against": 6,
+   "goals_against": 7,
    "goals_for": 4,
    "matches": 5,
-   "points": 8,
-   "sequence": "VDNVN"
+   "points": 7,
+   "sequence": "DVDNV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-12T14:00:00Z",
-    "match": "0-0 contre Cagliari Calcio",
-    "value": 46
+    "date": "2026-12-07T17:30:00Z",
+    "match": "2-1 contre US Sassuolo Calcio",
+    "value": 36
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "5 pts sur 9 ; adversaires : Bologna FC 1909 (moyen), US Sassuolo Calcio (faible), Cagliari Calcio (moyen)",
-     "value": 52,
+     "raw": "4 pts sur 9 ; adversaires : Juventus FC (fort), Bologna FC 1909 (moyen), US Sassuolo Calcio (faible)",
+     "value": 44,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "0-0 contre Bologna FC 1909, buts attendus 1.25 à 0.97 ; 2-1 contre US Sassuolo Calcio, buts attendus 3.73 à 0.70 ; 0-0 contre Cagliari Calcio, buts attendus inconnus",
+     "raw": "0-4 contre Juventus FC, buts attendus 0.88 à 1.84 ; 0-0 contre Bologna FC 1909, buts attendus 1.25 à 0.97 ; 2-1 contre US Sassuolo Calcio, buts attendus 3.73 à 0.70",
      "value": 66,
      "weight": 10
     },
@@ -1048,7 +1048,7 @@
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "0.73 pt par match sur 15 matchs",
+     "raw": "0.71 pt par match sur 14 matchs",
      "value": 24,
      "weight": 8
     },
@@ -1056,24 +1056,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 59/100 sur les 3 derniers matchs, 35/100 sur les 3 d'avant",
-     "value": 65,
+     "raw": "performance 55/100 sur les 3 derniers matchs, 37/100 sur les 3 d'avant",
+     "value": 60,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.16 but de performance par match sur les 3 derniers, 1.59 attendu contre ces adversaires ; 0.67 but par match sur la saison",
-     "value": 31,
+     "raw": "1.31 but de performance par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 0.71 but par match sur la saison",
+     "value": 34,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.45 but de performance encaissé par match sur les 3 derniers, 1.16 attendu contre ces adversaires ; 1.73 encaissé par match sur la saison",
-     "value": 77,
+     "raw": "1.42 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.86 encaissé par match sur la saison",
+     "value": 46,
      "weight": 7
     },
     {
@@ -1088,7 +1088,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.5 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.41",
+     "raw": "0.5 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.42",
      "value": 60,
      "weight": 5
     },
@@ -1112,8 +1112,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.53 but d'écart par match en seconde période",
-     "value": 34,
+     "raw": "-0.57 but d'écart par match en seconde période",
+     "value": 33,
      "weight": 6
     },
     {
@@ -1136,7 +1136,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -1144,7 +1144,7 @@
    "confidence": "faible",
    "coverage_pct": 67,
    "kind": "estimation",
-   "value": 51
+   "value": 46
   },
   "internal_issues": [],
   "minor_announcements": 6,
@@ -1155,8 +1155,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Maintien ; 44 % de chances en cas de victoire, 27 % en cas de défaite, soit 17 points d'écart",
-     "value": 60,
+     "raw": "objectif le plus en jeu : Maintien ; 47 % de chances en cas de victoire, 27 % en cas de défaite, soit 20 points d'écart",
+     "value": 71,
      "weight": 35
     },
     {
@@ -1179,8 +1179,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
      "weight": 12
     },
     {
@@ -1206,7 +1206,7 @@
    "kickoff": "2026-12-20T14:00:00Z",
    "kind": "estimation",
    "opponent": "AC Monza",
-   "value": 65
+   "value": 70
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1270,7 +1270,7 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 33.6
+      "probability": 35.2
      }
     ]
    }
@@ -1278,8 +1278,8 @@
   "season_record": {
    "goals_against": 26,
    "goals_for": 10,
-   "played": 15,
-   "sequence": "DDDDDDVDDDVDNVN"
+   "played": 14,
+   "sequence": "DDDDDDVDDDVDNV"
   },
   "staff": {
    "coach": "Davide  Nicola",
@@ -1317,7 +1317,7 @@
   },
   "style": {
    "close_pct": 58,
-   "goals_per_match": 2.25,
+   "goals_per_match": 2.67,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1325,32 +1325,32 @@
   "team": "Venezia FC",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 14.3,
-    "draw": 1,
-    "failed_to_score_pct": 71.4,
-    "goals_against_per_game": 2.0,
-    "goals_for_per_game": 0.43,
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 66.7,
+    "goals_against_per_game": 2.33,
+    "goals_for_per_game": 0.5,
     "lost": 6,
-    "played": 7,
-    "points_per_game": 0.14,
-    "scored_2_plus_pct": 14.3,
-    "unbeaten_pct": 14.3,
+    "played": 6,
+    "points_per_game": 0.0,
+    "scored_2_plus_pct": 16.7,
+    "unbeaten_pct": 0.0,
     "win_pct": 0.0,
     "won": 0
    },
    "by_competition": {
     "SA": {
-     "clean_sheet_pct": 20.0,
-     "draw": 2,
-     "failed_to_score_pct": 60.0,
-     "goals_against_per_game": 1.73,
-     "goals_for_per_game": 0.67,
+     "clean_sheet_pct": 14.3,
+     "draw": 1,
+     "failed_to_score_pct": 57.1,
+     "goals_against_per_game": 1.86,
+     "goals_for_per_game": 0.71,
      "lost": 10,
-     "played": 15,
-     "points_per_game": 0.73,
-     "scored_2_plus_pct": 26.7,
-     "unbeaten_pct": 33.3,
-     "win_pct": 20.0,
+     "played": 14,
+     "points_per_game": 0.71,
+     "scored_2_plus_pct": 28.6,
+     "unbeaten_pct": 28.6,
+     "win_pct": 21.4,
      "won": 3
     }
    },
@@ -1369,67 +1369,67 @@
     "won": 3
    },
    "last10": {
-    "clean_sheet_pct": 30.0,
-    "draw": 2,
+    "clean_sheet_pct": 20.0,
+    "draw": 1,
     "failed_to_score_pct": 60.0,
-    "goals_against_per_game": 1.3,
+    "goals_against_per_game": 1.5,
     "goals_for_per_game": 0.6,
-    "lost": 5,
+    "lost": 6,
     "played": 10,
-    "points_per_game": 1.1,
+    "points_per_game": 1.0,
     "scored_2_plus_pct": 20.0,
-    "unbeaten_pct": 50.0,
+    "unbeaten_pct": 40.0,
     "win_pct": 30.0,
     "won": 3
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
-    "draw": 2,
+    "clean_sheet_pct": 20.0,
+    "draw": 1,
     "failed_to_score_pct": 60.0,
-    "goals_against_per_game": 1.2,
+    "goals_against_per_game": 1.4,
     "goals_for_per_game": 0.8,
-    "lost": 1,
+    "lost": 2,
     "played": 5,
-    "points_per_game": 1.6,
+    "points_per_game": 1.4,
     "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 80.0,
+    "unbeaten_pct": 60.0,
     "win_pct": 40.0,
     "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 20.0,
-    "draw": 2,
-    "failed_to_score_pct": 60.0,
-    "goals_against_per_game": 1.73,
-    "goals_for_per_game": 0.67,
+    "clean_sheet_pct": 14.3,
+    "draw": 1,
+    "failed_to_score_pct": 57.1,
+    "goals_against_per_game": 1.86,
+    "goals_for_per_game": 0.71,
     "lost": 10,
-    "played": 15,
-    "points_per_game": 0.73,
-    "scored_2_plus_pct": 26.7,
-    "unbeaten_pct": 33.3,
-    "win_pct": 20.0,
+    "played": 14,
+    "points_per_game": 0.71,
+    "scored_2_plus_pct": 28.6,
+    "unbeaten_pct": 28.6,
+    "win_pct": 21.4,
     "won": 3
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 3,
-    "current_winless": 1,
-    "current_wins": 0,
-    "longest_unbeaten": 3,
+    "current_unbeaten": 2,
+    "current_winless": 0,
+    "current_wins": 1,
+    "longest_unbeaten": 2,
     "longest_wins": 1
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 16.7,
-    "draw": 1,
-    "failed_to_score_pct": 50.0,
-    "goals_against_per_game": 1.5,
-    "goals_for_per_game": 1.0,
+    "clean_sheet_pct": 0.0,
+    "draw": 0,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 1.8,
+    "goals_for_per_game": 1.2,
     "lost": 3,
-    "played": 6,
-    "points_per_game": 1.17,
-    "scored_2_plus_pct": 50.0,
-    "unbeaten_pct": 50.0,
-    "win_pct": 33.3,
+    "played": 5,
+    "points_per_game": 1.2,
+    "scored_2_plus_pct": 60.0,
+    "unbeaten_pct": 40.0,
+    "win_pct": 40.0,
     "won": 2
    },
    "vs_top_half": {
@@ -1454,5 +1454,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Venezia FC",
- "updated_at": "2026-12-12T19:21:59Z"
+ "updated_at": "2026-12-12T19:53:03Z"
 }

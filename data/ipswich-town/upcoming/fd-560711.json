@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 55,
-    "team": 56
+    "opponent": 58,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.5,
-   "away_win": 57.6,
+   "away_clean_sheet": 29.6,
+   "away_win": 57.8,
    "base": {
     "away_win": 52.2,
     "draw": 22.1,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -39,
-    "goal_shift_pct": -7.4,
+    "goal_shift_pct": -7.5,
     "level_note": null,
-    "motivation_gap": 1
+    "motivation_gap": 0
    },
-   "draw": 20.9,
+   "draw": 20.8,
    "expected_goals": {
     "away": 2.12,
     "home": 1.22
    },
    "home_clean_sheet": 12.0,
-   "home_win": 21.5,
+   "home_win": 21.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -248,7 +248,7 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.8,
+   "over_2_5": 64.9,
    "score_grid": [
     [
      3.5,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 58.0,
-     "detail": "forme : avantage Brentford FC (39 pts) ; motivation et enjeu : avantage Ipswich Town FC (1 pts)",
-     "draw": 20.7,
-     "home_win": 21.4,
+     "away_win": 58.1,
+     "detail": "forme : avantage Brentford FC (39 pts) ; motivation et enjeu : égalité",
+     "draw": 20.6,
+     "home_win": 21.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 57.6,
+     "away_win": 57.8,
      "detail": "Équilibré contre Contrôle : presque neutre",
-     "draw": 20.9,
-     "home_win": 21.5,
+     "draw": 20.8,
+     "home_win": 21.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 58.0,
-     "draw": 20.7,
-     "home_win": 21.4
+     "away_win": 58.1,
+     "draw": 20.6,
+     "home_win": 21.3
     },
     "effect": "presque neutre",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 143,
+    "matches": 144,
     "with_xg": 140
    }
   },
@@ -494,16 +494,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.61 but de performance par match sur les 3 derniers, 1.2 attendu contre ces adversaires ; 1.87 but par match sur la saison",
-       "value": 74,
+       "raw": "1.61 but de performance par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 1.87 but par match sur la saison",
+       "value": 72,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.21 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 0.87 encaissé par match sur la saison",
-       "value": 69,
+       "raw": "1.21 but de performance encaissé par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 0.87 encaissé par match sur la saison",
+       "value": 70,
        "weight": 7
       },
       {
@@ -518,7 +518,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 90,
        "weight": 5
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 79 % de chances en cas de victoire, 68 % en cas de défaite, soit 11 points d'écart",
-       "value": 40,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 81 % de chances en cas de victoire, 68 % en cas de défaite, soit 13 points d'écart",
+       "value": 45,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 55
+     "value": 58
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1359,7 +1359,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.21 but de performance encaissé par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 2.07 encaissé par match sur la saison",
-       "value": 19,
+       "value": 20,
        "weight": 7
       },
       {
@@ -1374,7 +1374,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.11 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
+       "raw": "0.11 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
        "value": 13,
        "weight": 5
       },
@@ -1438,8 +1438,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 45 % de chances en cas de victoire, 31 % en cas de défaite, soit 14 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Maintien ; 47 % de chances en cas de victoire, 31 % en cas de défaite, soit 16 points d'écart",
+       "value": 57,
        "weight": 35
       },
       {
@@ -1486,7 +1486,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 56
+     "value": 57
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1714,5 +1714,5 @@
  "opponent": "Brentford FC",
  "opponent_fd_id": 402,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T19:21:59Z"
+ "updated_at": "2026-12-12T19:53:03Z"
 }
