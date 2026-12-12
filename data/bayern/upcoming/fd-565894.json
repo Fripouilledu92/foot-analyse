@@ -4,21 +4,31 @@
   "absences": null,
   "breaking": [
    {
-    "confirmed": false,
-    "detail": "Bayern Munich : nouveau coup dur pour Michael Olise.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "confirmed": true,
+    "detail": "Michael Olise est forfait contre Hoffenheim.",
+    "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-olise-prochaine-rencontre",
     "kind": "presse",
     "level": "fort",
     "sources": [
      {
+      "link": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel",
+      "media": "Kicker",
+      "reliability": "reconnu"
+     },
+     {
       "link": "https://www.footmercato.net/a4300951836193063530-bayern-munich-nouveau-coup-dur-pour-michael-olise",
       "media": "Foot Mercato",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWFZrQWNlRDIxUnpyTUF4ZFNBR2FmX2w1SVczU052TGZvdktGblpEUFNOeFJLMzJsa1dGVWtOWEpIMUdMTkItcHdlYVhXQnlJM3JIUTc2TmhfaGV5eHV0OWNhQ3FLUDFpSjBldXRnejE4Z050VlptQjVqdS11Ym5zMkJBR3NveER6Mm1LSEQ5X3BWMDNGSXJVa25WNXZwZGlSV184Q3psVUMwRkpHVVVKOWVnVEU4NzFld3dxdzJmUVJXb215d0Z2SHRnU1hTYTBpT1YyNzdnYw?oc=5",
+      "media": "Goal.com",
       "reliability": "reconnu"
      }
     ],
     "team": "FC Bayern München",
-    "time": "2026-12-11T15:30:20Z",
+    "time": "2026-12-11T15:16:00Z",
     "title": "Blessure, forfait ou retour"
    }
   ],
@@ -926,15 +936,107 @@
     {
      "categorie": "blessure",
      "cle": "blessure-olise-prochaine-rencontre",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 12,
+     "personnes": [
+      "Michael Olise",
+      "Serge Gnabry",
+      "Vincent Kompany"
+     ],
+     "resume": "Michael Olise est forfait contre Hoffenheim.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "declaration-faillite-defensive-bayern",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Vincent Kompany"
+     ],
+     "resume": "Après la défaite contre Prague, la situation ne s'apaise pas au Bayern et Vincent Kompany s'est montré très direct en interne.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "trouble-neurologique-musiala",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Jamal Musiala",
+      "Jurgen Klopp",
+      "Max Eberl"
+     ],
+     "resume": "Que se passe-t-il vraiment avec Musiala au Bayern ?",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "retour-avance-kane",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Harry Kane",
+      "Thomas Tuchel"
+     ],
+     "resume": "Harry Kane est en avance sur son plan et pourrait revenir plus tôt au FC Bayern.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "convoitise-espoir-bayern",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 20,
+     "personnes": [
+      "Lennart Karl",
+      "Michael Olise"
+     ],
+     "resume": "Comment Michael Olise améliore le jeu du Bayern Munich.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-retour-lewandowski",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Andreas Herzog",
+      "Harry Kane",
+      "Max Eberl",
+      "Michael Olise",
+      "Robert Lewandowski"
+     ],
+     "resume": "Le Bayern Munich est fortement mis en garde contre un retour de Lewandowski.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-hoffenheim-bayern",
      "confirme": false,
      "date": "2026-12-11",
      "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
+     "impact": "moyen",
      "nb_sources": 1,
-     "personnes": [
-      "Michael Olise"
-     ],
-     "resume": "Bayern Munich : nouveau coup dur pour Michael Olise.",
+     "personnes": [],
+     "resume": "Les pronostics pour Hoffenheim contre Bayern Munich annoncent un Bayern affaibli en difficulté.",
      "ton": "negatif"
     },
     {
@@ -951,7 +1053,7 @@
       "Güther",
       "Herbert Hainer",
       "Max Eberl",
-      "Nicolo Tresoldi",
+      "Nicolò Tresoldi",
       "Robert Lewandowski",
       "Vincent Kompany"
      ],
@@ -1102,18 +1204,6 @@
      "ton": "negatif"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-faillite-defensive-bayern",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "L'effondrement défensif du Bayern Munich suscite l'incrédulité avec le commentaire : « Je ne m'attendais pas à cela ».",
-     "ton": "negatif"
-    },
-    {
      "categorie": "blessure",
      "cle": "blessures-neuer-urbig-ulreich",
      "confirme": true,
@@ -1168,22 +1258,6 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "rumeur-retour-lewandowski",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Andreas Herzog",
-      "Harry Kane",
-      "Robert Lewandowski"
-     ],
-     "resume": "Le Bayern Munich est fortement mis en garde contre un retour de Lewandowski.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-meneur-serie-a",
      "confirme": false,
      "date": "2026-12-08",
@@ -1193,21 +1267,6 @@
      "personnes": [],
      "resume": "Manchester United vise un successeur à Bruno Fernandes et le Bayern Munich a déjà pris contact pour le meneur de jeu de Serie A.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "trouble-neurologique-musiala",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 4,
-     "personnes": [
-      "Jamal Musiala",
-      "Jurgen Klopp"
-     ],
-     "resume": "Que se passe-t-il vraiment avec Musiala au Bayern ?",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1225,36 +1284,6 @@
      ],
      "resume": "Lothar Matthäus critique sévèrement Manuel Neuer ainsi que les dirigeants du Bayern Munich.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "retour-avance-kane",
-     "confirme": false,
-     "date": "2026-12-06",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 4,
-     "personnes": [
-      "Harry Kane",
-      "Thomas Tuchel"
-     ],
-     "resume": "Harry Kane est en avance sur son plan et pourrait revenir plus tôt au FC Bayern.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "convoitise-espoir-bayern",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 15,
-     "personnes": [
-      "Lennart Karl",
-      "Michael Olise"
-     ],
-     "resume": "Comment Michael Olise améliore le jeu du Bayern Munich.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -1569,8 +1598,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "7 déclaration(s) : 1 positive(s), 5 négative(s)",
-       "value": 21,
+       "raw": "6 déclaration(s) : 1 positive(s), 4 négative(s)",
+       "value": 25,
        "weight": 25
       },
       {
@@ -1601,7 +1630,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 50
+     "value": 51
     },
     "rest_days": 5.1,
     "win_stats": {
@@ -1885,5 +1914,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T14:53:08Z"
+ "updated_at": "2026-12-12T15:07:59Z"
 }
