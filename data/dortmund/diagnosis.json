@@ -2018,15 +2018,6 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "BL1",
-     "date": "2026-10-24T16:30:00Z",
-     "goals_against": 0,
-     "goals_for": 1,
-     "home": true,
-     "opponent": "Eintracht Frankfurt",
-     "result": "V"
-    },
-    {
      "competition": "CL",
      "date": "2026-11-04T20:00:00Z",
      "goals_against": 1,
@@ -2061,25 +2052,25 @@
      "home": true,
      "opponent": "FC Internazionale Milano",
      "result": "V"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-12T14:30:00Z",
+     "goals_against": 2,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "FC Augsburg",
+     "result": "V"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 8,
+   "goals_against": 7,
+   "goals_for": 11,
    "matches": 5,
    "points": 12,
-   "sequence": "VVVDV"
+   "sequence": "VVDVV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "BL1",
-     "date": "2026-11-21T14:30:00Z",
-     "goals_against": 0,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Borussia Mönchengladbach",
-     "result": "V"
-    },
     {
      "competition": "CL",
      "date": "2026-11-24T20:00:00Z",
@@ -2115,67 +2106,76 @@
      "home": true,
      "opponent": "FC Internazionale Milano",
      "result": "V"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-12T14:30:00Z",
+     "goals_against": 2,
+     "goals_for": 4,
+     "home": true,
+     "opponent": "FC Augsburg",
+     "result": "V"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 6,
+   "goals_against": 6,
+   "goals_for": 9,
    "matches": 5,
    "points": 10,
-   "sequence": "VNDVV"
+   "sequence": "NDVVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-09T20:00:00Z",
-    "match": "2-1 contre FC Internazionale Milano",
-    "value": 57
+    "date": "2026-12-12T14:30:00Z",
+    "match": "4-2 contre FC Augsburg",
+    "value": 60
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "6 pts sur 9 ; adversaires : Bayer 04 Leverkusen (fort), FC Schalke 04 (faible), FC Internazionale Milano (fort)",
-     "value": 66,
+     "raw": "9 pts sur 9 ; adversaires : FC Schalke 04 (faible), FC Internazionale Milano (fort), FC Augsburg (moyen)",
+     "value": 98,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "1-2 contre Bayer 04 Leverkusen, buts attendus 1.02 à 2.89 ; 1-0 contre FC Schalke 04, buts attendus 2.18 à 1.42 ; 2-1 contre FC Internazionale Milano, buts attendus 1.28 à 1.25 (estimés d’après les tirs)",
-     "value": 48,
+     "raw": "1-0 contre FC Schalke 04, buts attendus 2.18 à 1.42 ; 2-1 contre FC Internazionale Milano, buts attendus 1.28 à 1.25 (estimés d’après les tirs) ; 4-2 contre FC Augsburg, buts attendus inconnus",
+     "value": 77,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.22 pt par match sur 18 matchs",
-     "value": 74,
+     "raw": "2.26 pt par match sur 19 matchs",
+     "value": 75,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 57/100 sur les 3 derniers matchs, 70/100 sur les 3 d'avant",
-     "value": 45,
+     "raw": "performance 87/100 sur les 3 derniers matchs, 49/100 sur les 3 d'avant",
+     "value": 81,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.41 but de performance par match sur les 3 derniers, 1.73 attendu contre ces adversaires ; 1.61 but par match sur la saison",
-     "value": 42,
+     "raw": "2.41 but de performance par match sur les 3 derniers, 1.82 attendu contre ces adversaires ; 1.74 but par match sur la saison",
+     "value": 62,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.43 but de performance encaissé par match sur les 3 derniers, 2.01 attendu contre ces adversaires ; 0.89 encaissé par match sur la saison",
-     "value": 81,
+     "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 2.01 attendu contre ces adversaires ; 0.95 encaissé par match sur la saison",
+     "value": 84,
      "weight": 7
     },
     {
@@ -2198,8 +2198,8 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-     "value": 47,
+     "raw": "2.4 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
+     "value": 50,
      "weight": 5
     },
     {
@@ -2214,8 +2214,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.67 but d'écart par match en seconde période",
-     "value": 70,
+     "raw": "0.53 but d'écart par match en seconde période",
+     "value": 66,
      "weight": 6
     },
     {
@@ -2238,15 +2238,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 61
+   "value": 72
   },
   "internal_issues": [
    {
@@ -2323,8 +2323,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 89 % de chances en cas de victoire, 72 % en cas de défaite, soit 17 points d'écart",
-     "value": 55,
+     "raw": "objectif le plus en jeu : Titre ; 23 % de chances en cas de victoire, 11 % en cas de défaite, soit 12 points d'écart",
+     "value": 46,
      "weight": 35
     },
     {
@@ -2347,8 +2347,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "2 victoire(s) de suite",
-     "value": 75,
+     "raw": "3 victoire(s) de suite",
+     "value": 88,
      "weight": 12
     },
     {
@@ -2374,7 +2374,7 @@
    "kickoff": "2026-12-19T17:30:00Z",
    "kind": "estimation",
    "opponent": "RB Leipzig",
-   "value": 60
+   "value": 58
   },
   "players_in_form": [
    {
@@ -2531,17 +2531,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 10.6
+      "probability": 15.2
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 78.8
+      "probability": 85.9
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 96.2
+      "probability": 98.0
      },
      {
       "key": "safe",
@@ -2567,10 +2567,10 @@
    }
   },
   "season_record": {
-   "goals_against": 16,
-   "goals_for": 29,
-   "played": 18,
-   "sequence": "VVVVVNDNVVNVVVNDVV"
+   "goals_against": 18,
+   "goals_for": 33,
+   "played": 19,
+   "sequence": "VVVVVNDNVVNVVVNDVVV"
   },
   "staff": {
    "coach": "N. Kovač",
@@ -2626,11 +2626,11 @@
    }
   },
   "style": {
-   "close_pct": 100,
-   "goals_per_match": 2.08,
-   "label": "Verrou",
+   "close_pct": 92,
+   "goals_per_match": 2.5,
+   "label": "Équilibré",
    "matches": 12,
-   "text": "peu de buts, des matchs qui se jouent à un détail"
+   "text": "ni fermé ni débridé"
   },
   "team": "Borussia Dortmund",
   "win_stats": {
@@ -2650,18 +2650,18 @@
    },
    "by_competition": {
     "BL1": {
-     "clean_sheet_pct": 58.3,
+     "clean_sheet_pct": 53.8,
      "draw": 3,
-     "failed_to_score_pct": 8.3,
-     "goals_against_per_game": 0.75,
-     "goals_for_per_game": 1.58,
+     "failed_to_score_pct": 7.7,
+     "goals_against_per_game": 0.85,
+     "goals_for_per_game": 1.77,
      "lost": 1,
-     "played": 12,
-     "points_per_game": 2.25,
-     "scored_2_plus_pct": 50.0,
-     "unbeaten_pct": 91.7,
-     "win_pct": 66.7,
-     "won": 8
+     "played": 13,
+     "points_per_game": 2.31,
+     "scored_2_plus_pct": 53.8,
+     "unbeaten_pct": 92.3,
+     "win_pct": 69.2,
+     "won": 9
     },
     "CL": {
      "clean_sheet_pct": 0.0,
@@ -2679,25 +2679,25 @@
     }
    },
    "home": {
-    "clean_sheet_pct": 33.3,
+    "clean_sheet_pct": 30.0,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.0,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.2,
     "lost": 1,
-    "played": 9,
-    "points_per_game": 2.44,
-    "scored_2_plus_pct": 77.8,
-    "unbeaten_pct": 88.9,
-    "win_pct": 77.8,
-    "won": 7
+    "played": 10,
+    "points_per_game": 2.5,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 90.0,
+    "win_pct": 80.0,
+    "won": 8
    },
    "last10": {
     "clean_sheet_pct": 30.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.9,
-    "goals_for_per_game": 1.5,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 1.7,
     "lost": 1,
     "played": 10,
     "points_per_game": 2.3,
@@ -2707,38 +2707,38 @@
     "won": 7
    },
    "last5": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 20.0,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.8,
-    "goals_for_per_game": 1.2,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 1.8,
     "lost": 1,
     "played": 5,
     "points_per_game": 2.0,
-    "scored_2_plus_pct": 20.0,
+    "scored_2_plus_pct": 40.0,
     "unbeaten_pct": 80.0,
     "win_pct": 60.0,
     "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 38.9,
+    "clean_sheet_pct": 36.8,
     "draw": 4,
-    "failed_to_score_pct": 11.1,
-    "goals_against_per_game": 0.89,
-    "goals_for_per_game": 1.61,
+    "failed_to_score_pct": 10.5,
+    "goals_against_per_game": 0.95,
+    "goals_for_per_game": 1.74,
     "lost": 2,
-    "played": 18,
-    "points_per_game": 2.22,
-    "scored_2_plus_pct": 55.6,
-    "unbeaten_pct": 88.9,
-    "win_pct": 66.7,
-    "won": 12
+    "played": 19,
+    "points_per_game": 2.26,
+    "scored_2_plus_pct": 57.9,
+    "unbeaten_pct": 89.5,
+    "win_pct": 68.4,
+    "won": 13
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 2,
+    "current_unbeaten": 3,
     "current_winless": 0,
-    "current_wins": 2,
+    "current_wins": 3,
     "longest_unbeaten": 8,
     "longest_wins": 5
    },
@@ -2757,35 +2757,35 @@
     "won": 6
    },
    "vs_top_half": {
-    "clean_sheet_pct": 20.0,
+    "clean_sheet_pct": 16.7,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.4,
-    "goals_for_per_game": 1.6,
+    "goals_against_per_game": 1.5,
+    "goals_for_per_game": 2.0,
     "lost": 1,
-    "played": 5,
-    "points_per_game": 1.6,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 40.0,
-    "won": 2
+    "played": 6,
+    "points_per_game": 1.83,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 83.3,
+    "win_pct": 50.0,
+    "won": 3
    }
   }
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Le BVB dispose d'un effectif performant mais doit retrouver de la régularité offensive pour sécuriser ses objectifs de fin de saison. La confiance du modèle est estimée à un niveau moyen en raison de la volatilité de certains indicateurs de jeu.",
-  "confiance": "moyen",
-  "contexte_fr": "Dortmund occupe la première place de Bundesliga après 12 matchs et se positionne bien en Ligue des champions. L'équipe s'apprête à affronter le RB Leipzig en championnat avec un enjeu important pour le maintien dans le top 4.",
-  "facts_hash": "c31db9be8707",
-  "forme_fr": "Le Borussia Dortmund affiche une forme correcte avec une moyenne de 2.22 points par match sur 18 rencontres. L'équipe a pris 6 points sur 9 lors de ses trois derniers matchs de championnat et de coupe, malgré une défaite récente contre le Bayer 04 Leverkusen. Sa défense reste solide avec un indice d'efficacité défensive élevé.",
-  "generated_at": "2026-12-12T14:39:25Z",
+  "conclusion_fr": "Le club réalise un parcours globalement solide en championnat tout en maintenant sa présence en Ligue des champions. Les estimations statistiques placent les chances de qualification dans le top 4 à un niveau élevé.",
+  "confiance": "élevé",
+  "contexte_fr": "Le Borussia Dortmund occupe la première place de la Bundesliga après treize matchs joués. Le prochain adversaire en championnat est le RB Leipzig.",
+  "facts_hash": "e32f834642fc",
+  "forme_fr": "Sur les trois derniers matchs, le Borussia Dortmund a pris 9 points sur 9. La dynamique globale est bonne avec une note de performance récente élevée.",
+  "generated_at": "2026-12-12T16:57:45Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "L'efficacité offensive récente est en deçà des attentes par rapport aux occasions créées. Le ton des déclarations publiques récentes est majoritairement négatif, et l'équipe marque le pas sur ses derniers matchs comparé à la période précédente.",
-  "points_forts_fr": "L'équipe montre d'excellentes capacités de réaction lorsqu'elle est menée à la mi-temps, avec une moyenne de 2.0 points par match dans cette situation. La solidité physique en fin de match est également un atout majeur, tout comme le rendement offensif de joueurs clés comme Felix Kalu Nmecha et Sehrou Guirassy."
+  "model": "gemini-3.5-flash-lite",
+  "points_faibles_fr": "Le jeu collectif et les critères associés montrent un niveau médian. L'efficacité offensive et les occasions créées restent perfectibles par rapport aux adversaires.",
+  "points_forts_fr": "L'équipe affiche une forte réaction lorsqu'elle est menée à la mi-temps, ainsi qu'une bonne solidité défensive sur les derniers matchs. Les résultats globaux de la saison restent solides."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Borussia Dortmund",
- "updated_at": "2026-12-12T16:43:23Z"
+ "updated_at": "2026-12-12T16:57:45Z"
 }
