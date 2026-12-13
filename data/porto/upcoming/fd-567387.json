@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 47,
-    "team": 69
+    "opponent": 46,
+    "team": 62
    }
   },
   "head_to_head": [],
@@ -191,41 +191,41 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 46.9,
-   "away_win": 72.6,
+   "away_clean_sheet": 46.6,
+   "away_win": 72.1,
    "base": {
     "away_win": 66.9,
     "draw": 19.4,
     "home_win": 13.7
    },
-   "both_score": 47.6,
+   "both_score": 47.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 31,
-    "goal_shift_pct": 10.0,
+    "goal_shift_pct": 9.0,
     "level_note": null,
-    "motivation_gap": 22
+    "motivation_gap": 16
    },
-   "draw": 16.9,
+   "draw": 17.1,
    "expected_goals": {
-    "away": 2.27,
+    "away": 2.25,
     "home": 0.76
    },
-   "home_clean_sheet": 10.4,
-   "home_win": 10.5,
+   "home_clean_sheet": 10.6,
+   "home_win": 10.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 0,
-     "probability": 12.5
+     "probability": 12.4
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.0
+     "probability": 11.1
     },
     {
      "away": 2,
@@ -235,12 +235,12 @@
     {
      "away": 3,
      "home": 0,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.3
+     "probability": 8.5
     }
    ],
    "matches_used": {
@@ -248,21 +248,21 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.2,
+   "over_2_5": 57.9,
    "score_grid": [
     [
      4.9,
-     11.0,
-     12.5,
-     9.4,
-     5.4
+     11.1,
+     12.4,
+     9.3,
+     5.2
     ],
     [
-     3.7,
-     8.3,
+     3.8,
+     8.5,
      9.5,
-     7.2,
-     4.1
+     7.1,
+     4.0
     ],
     [
      1.4,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 71.5,
-     "detail": "forme : avantage FC Porto (31 pts) ; motivation et enjeu : avantage FC Porto (22 pts)",
-     "draw": 17.6,
-     "home_win": 10.9,
+     "away_win": 71.0,
+     "detail": "forme : avantage FC Porto (31 pts) ; motivation et enjeu : avantage FC Porto (16 pts)",
+     "draw": 17.8,
+     "home_win": 11.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 72.6,
+     "away_win": 72.1,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 16.9,
-     "home_win": 10.5,
+     "draw": 17.1,
+     "home_win": 10.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 71.5,
-     "draw": 17.6,
-     "home_win": 10.9
+     "away_win": 71.0,
+     "draw": 17.8,
+     "home_win": 11.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 123,
+    "matches": 122,
     "with_xg": 116
    }
   },
@@ -518,8 +518,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
-       "value": 40,
+       "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+       "value": 0,
        "weight": 5
       },
       {
@@ -542,8 +542,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.29 but d'écart par match en seconde période",
-       "value": 41,
+       "raw": "-0.38 but d'écart par match en seconde période",
+       "value": 38,
        "weight": 6
       },
       {
@@ -574,7 +574,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 48
+     "value": 45
     },
     "motivation": {
      "components": [
@@ -583,7 +583,7 @@
        "key": "stake",
        "label": "Enjeu réel du match",
        "raw": "objectif le plus en jeu : Europe (6 premiers) ; 17 % de chances en cas de victoire, 7 % en cas de défaite, soit 10 points d'écart",
-       "value": 31,
+       "value": 30,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 47
+     "value": 46
     },
     "rest_days": 8.2,
     "win_stats": {
@@ -829,7 +829,7 @@
     "points": 17,
     "points_gap": {
      "18e (premier relégable)": 11,
-     "1er": -20,
+     "1er": -21,
      "4e (dernière place en Ligue des champions)": -8,
      "6e (Europe)": -4
     },
@@ -1672,8 +1672,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 66 % de chances en cas de victoire, 48 % en cas de défaite, soit 17 points d'écart",
-       "value": 62,
+       "raw": "objectif le plus en jeu : Titre ; 66 % de chances en cas de victoire, 52 % en cas de défaite, soit 14 points d'écart",
+       "value": 51,
        "weight": 35
       },
       {
@@ -1720,7 +1720,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 74
+     "value": 70
     },
     "rest_days": 8.0,
     "win_stats": {
@@ -1965,19 +1965,19 @@
    ],
    "standing": {
     "competition": "Primeira Liga",
-    "draw": 1,
+    "draw": 2,
     "goal_difference": 24,
     "goals_against": 7,
     "goals_for": 31,
     "lost": 0,
     "matchday": 14,
-    "played": 13,
-    "points": 37,
+    "played": 14,
+    "points": 38,
     "points_gap": {
-     "18e (premier relégable)": 31,
+     "18e (premier relégable)": 32,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 12,
-     "6e (Europe)": 16
+     "4e (dernière place en Ligue des champions)": 13,
+     "6e (Europe)": 17
     },
     "position": 1,
     "teams": 18,
@@ -2012,5 +2012,5 @@
  "opponent": "FC Famalicão",
  "opponent_fd_id": 5531,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T20:49:29Z"
+ "updated_at": "2026-12-13T21:05:59Z"
 }
