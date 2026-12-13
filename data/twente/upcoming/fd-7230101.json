@@ -26,7 +26,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 29,
-    "team": 54
+    "team": 55
    },
    "motivation": {
     "confidence": "faible",
@@ -57,20 +57,20 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 11.8,
-   "away_win": 17.4,
+   "away_clean_sheet": 11.7,
+   "away_win": 17.3,
    "base": {
     "away_win": 15.6,
     "draw": 19.1,
     "home_win": 65.3
    },
-   "both_score": 56.9,
+   "both_score": 56.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 19,
-    "goal_shift_pct": -4.0,
-    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +25 devient +19 une fois chaque forme ramenée au niveau de son championnat",
+    "goal_shift_pct": -3.9,
+    "level_note": "championnats de niveaux différents (coefficients 0.7 et 0.66) : l'écart de forme brut de +26 devient +19 une fois chaque forme ramenée au niveau de son championnat",
     "motivation_gap": -52
    },
    "draw": 20.0,
@@ -78,8 +78,8 @@
     "away": 1.03,
     "home": 2.14
    },
-   "home_clean_sheet": 35.5,
-   "home_win": 62.6,
+   "home_clean_sheet": 35.6,
+   "home_win": 62.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -114,7 +114,7 @@
     "home": 4
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.4,
+   "over_2_5": 61.5,
    "score_grid": [
     [
      4.2,
@@ -127,7 +127,7 @@
      9.0,
      9.3,
      4.8,
-     1.7,
+     1.6,
      0.4
     ],
     [
@@ -161,10 +161,10 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 17.4,
+     "away_win": 17.3,
      "detail": "forme : avantage FC Twente '65 (19 pts) ; motivation et enjeu : avantage Kairat (52 pts)",
      "draw": 20.0,
-     "home_win": 62.6,
+     "home_win": 62.7,
      "label": "Forme et motivation"
     }
    ],
@@ -1066,7 +1066,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "1-0 contre NEC, buts attendus 1.17 à 1.68 ; 2-3 contre Go Ahead Eagles, buts attendus 1.90 à 0.96 ; 0-1 contre AGF, buts attendus 1.72 à 0.89 (estimés d’après les tirs)",
-       "value": 60,
+       "value": 59,
        "weight": 10
       },
       {
@@ -1081,7 +1081,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 46/100 sur les 3 derniers matchs, 67/100 sur les 3 d'avant",
+       "raw": "performance 46/100 sur les 3 derniers matchs, 66/100 sur les 3 d'avant",
        "value": 39,
        "weight": 6
       },
@@ -1089,7 +1089,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.3 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 2.26 but par match sur la saison",
+       "raw": "1.3 but de performance par match sur les 3 derniers, 1.73 attendu contre ces adversaires ; 2.26 but par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -1161,15 +1161,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "motivation": {
      "components": [
@@ -1186,7 +1186,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Feyenoord Rotterdam (Eredivisie)",
-       "value": 68,
+       "value": 60,
        "weight": 10
       },
       {
@@ -1225,7 +1225,7 @@
      "confidence": "faible",
      "coverage_pct": 87,
      "kind": "estimation",
-     "value": 43
+     "value": 42
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1500,5 +1500,5 @@
  "opponent": "Kairat",
  "opponent_fd_id": 701893,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-13T18:51:00Z"
+ "updated_at": "2026-12-13T19:06:07Z"
 }
