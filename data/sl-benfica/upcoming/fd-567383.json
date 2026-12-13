@@ -178,7 +178,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 35,
+    "opponent": 36,
     "team": 92
    },
    "motivation": {
@@ -193,8 +193,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 76,
-    "team": 59
+    "opponent": 59,
+    "team": 65
    }
   },
   "head_to_head": [],
@@ -210,56 +210,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 51.7,
-   "away_win": 88.0,
+   "away_clean_sheet": 52.8,
+   "away_win": 89.2,
    "base": {
     "away_win": 84.1,
     "draw": 10.1,
     "home_win": 5.8
    },
-   "both_score": 45.7,
+   "both_score": 44.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 57,
-    "goal_shift_pct": 9.3,
+    "form_gap": 56,
+    "goal_shift_pct": 12.9,
     "level_note": null,
-    "motivation_gap": -17
+    "motivation_gap": 6
    },
-   "draw": 7.9,
+   "draw": 7.1,
    "expected_goals": {
-    "away": 2.92,
-    "home": 0.66
+    "away": 3.02,
+    "home": 0.64
    },
-   "home_clean_sheet": 5.4,
-   "home_win": 4.1,
+   "home_clean_sheet": 4.9,
+   "home_win": 3.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 2,
+     "away": 3,
      "home": 0,
      "probability": 11.9
     },
     {
-     "away": 3,
+     "away": 2,
      "home": 0,
-     "probability": 11.6
+     "probability": 11.8
     },
     {
      "away": 4,
      "home": 0,
-     "probability": 8.5
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.2
+     "probability": 7.8
     },
     {
-     "away": 2,
+     "away": 3,
      "home": 1,
-     "probability": 7.9
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -267,34 +267,34 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.3,
+   "over_2_5": 70.6,
    "score_grid": [
     [
-     2.8,
-     8.2,
-     11.9,
-     11.6,
-     8.5
-    ],
-    [
-     1.8,
-     5.4,
-     7.9,
-     7.7,
-     5.6
-    ],
-    [
-     0.6,
-     1.8,
      2.6,
-     2.5,
+     7.8,
+     11.8,
+     11.9,
+     9.0
+    ],
+    [
+     1.7,
+     5.0,
+     7.5,
+     7.6,
+     5.7
+    ],
+    [
+     0.5,
+     1.6,
+     2.4,
+     2.4,
      1.8
     ],
     [
      0.1,
-     0.4,
-     0.6,
-     0.6,
+     0.3,
+     0.5,
+     0.5,
      0.4
     ],
     [
@@ -314,17 +314,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 83.0,
-     "detail": "forme : avantage Sport Lisboa e Benfica (57 pts) ; motivation et enjeu : avantage Rio Ave FC (17 pts)",
-     "draw": 11.4,
-     "home_win": 5.6,
+     "away_win": 84.4,
+     "detail": "forme : avantage Sport Lisboa e Benfica (56 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (6 pts)",
+     "draw": 10.6,
+     "home_win": 5.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 88.0,
+     "away_win": 89.2,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 7.9,
-     "home_win": 4.1,
+     "draw": 7.1,
+     "home_win": 3.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -337,9 +337,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 83.0,
-     "draw": 11.4,
-     "home_win": 5.6
+     "away_win": 84.4,
+     "draw": 10.6,
+     "home_win": 5.0
     },
     "effect": "favori renforcé",
     "home": {
@@ -351,7 +351,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 123,
+    "matches": 122,
     "with_xg": 116
    }
   },
@@ -545,8 +545,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.42",
-       "value": 28,
+       "raw": "1.75 pt par match en menant à la mi-temps (4 matchs), moyenne 2.42",
+       "value": 36,
        "weight": 5
       },
       {
@@ -561,8 +561,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.85 but d'écart par match en seconde période",
-       "value": 25,
+       "raw": "-0.79 but d'écart par match en seconde période",
+       "value": 26,
        "weight": 6
       },
       {
@@ -593,7 +593,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 35
+     "value": 36
     },
     "motivation": {
      "components": [
@@ -601,8 +601,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 72 % de chances en cas de victoire, 51 % en cas de défaite, soit 21 points d'écart",
-       "value": 74,
+       "raw": "objectif le plus en jeu : Maintien ; 65 % de chances en cas de victoire, 53 % en cas de défaite, soit 12 points d'écart",
+       "value": 47,
        "weight": 35
       },
       {
@@ -649,7 +649,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 76
+     "value": 59
     },
     "rest_days": 9.0,
     "win_stats": {
@@ -820,7 +820,7 @@
     "points": 12,
     "points_gap": {
      "18e (premier relégable)": 6,
-     "1er": -25,
+     "1er": -26,
      "4e (dernière place en Ligue des champions)": -13,
      "6e (Europe)": -9
     },
@@ -1599,7 +1599,7 @@
      "impact": "moyen",
      "nb_sources": 7,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Lukebakio malheureux : l'ailier veut quitter Benfica dès maintenant.",
      "ton": "negatif"
@@ -1969,8 +1969,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 40 % de chances en cas de victoire, 29 % en cas de défaite, soit 10 points d'écart",
-       "value": 41,
+       "raw": "objectif le plus en jeu : Titre ; 38 % de chances en cas de victoire, 25 % en cas de défaite, soit 13 points d'écart",
+       "value": 50,
        "weight": 35
       },
       {
@@ -2017,7 +2017,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 67
+     "value": 70
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -2251,7 +2251,7 @@
     "points": 34,
     "points_gap": {
      "18e (premier relégable)": 28,
-     "1er": -3,
+     "1er": -4,
      "4e (dernière place en Ligue des champions)": 9,
      "6e (Europe)": 13
     },
@@ -2290,5 +2290,5 @@
  "opponent": "Rio Ave FC",
  "opponent_fd_id": 496,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T22:04:11Z"
+ "updated_at": "2026-12-13T22:18:55Z"
 }
