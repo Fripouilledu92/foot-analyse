@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 58,
-    "team": 57
+    "team": 58
    },
    "motivation": {
     "confidence": "faible",
@@ -191,121 +191,121 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.4,
-   "away_win": 46.1,
+   "away_clean_sheet": 24.6,
+   "away_win": 43.6,
    "base": {
-    "away_win": 44.4,
-    "draw": 25.4,
-    "home_win": 30.2
+    "away_win": 41.6,
+    "draw": 25.0,
+    "home_win": 33.4
    },
-   "both_score": 58.5,
+   "both_score": 61.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -1,
-    "goal_shift_pct": 3.0,
+    "form_gap": 0,
+    "goal_shift_pct": 3.2,
     "level_note": null,
     "motivation_gap": 21
    },
-   "draw": 25.2,
+   "draw": 24.8,
    "expected_goals": {
-    "away": 1.7,
-    "home": 1.26
+    "away": 1.71,
+    "home": 1.4
    },
-   "home_clean_sheet": 18.3,
-   "home_win": 28.7,
+   "home_clean_sheet": 18.1,
+   "home_win": 31.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 10.7
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.4
+     "probability": 9.1
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.8
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 7.5
+     "probability": 7.6
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.0
+     "probability": 7.5
+    },
+    {
+     "away": 2,
+     "home": 0,
+     "probability": 6.5
     }
    ],
    "matches_used": {
-    "away": 14,
-    "home": 14
+    "away": 15,
+    "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.7,
+   "over_2_5": 60.1,
    "score_grid": [
     [
-     5.2,
-     8.8,
-     7.5,
-     4.3,
-     1.8
-    ],
-    [
+     4.5,
+     7.6,
      6.5,
-     11.1,
-     9.4,
-     5.3,
-     2.3
+     3.7,
+     1.6
     ],
     [
-     4.1,
-     7.0,
-     5.9,
-     3.4,
-     1.4
+     6.2,
+     10.7,
+     9.1,
+     5.2,
+     2.2
     ],
     [
+     4.4,
+     7.5,
+     6.4,
+     3.6,
+     1.6
+    ],
+    [
+     2.0,
+     3.5,
+     3.0,
      1.7,
-     2.9,
-     2.5,
-     1.4,
-     0.6
+     0.7
     ],
     [
-     0.5,
-     0.9,
-     0.8,
-     0.4,
-     0.2
+     0.7,
+     1.2,
+     1.0,
+     0.6,
+     0.3
     ]
    ],
    "steps": [
     {
-     "away_win": 45.8,
+     "away_win": 42.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 24.1,
-     "home_win": 30.1,
+     "draw": 23.7,
+     "home_win": 33.6,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 47.8,
-     "detail": "forme : avantage Newcastle United FC (1 pts) ; motivation et enjeu : avantage Manchester City FC (21 pts)",
-     "draw": 23.9,
-     "home_win": 28.4,
+     "away_win": 44.9,
+     "detail": "forme : égalité ; motivation et enjeu : avantage Manchester City FC (21 pts)",
+     "draw": 23.5,
+     "home_win": 31.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 46.1,
+     "away_win": 43.6,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 25.2,
-     "home_win": 28.7,
+     "draw": 24.8,
+     "home_win": 31.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 47.8,
-     "draw": 23.9,
-     "home_win": 28.4
+     "away_win": 44.9,
+     "draw": 23.5,
+     "home_win": 31.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -526,8 +526,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 57,
+       "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
+       "value": 66,
        "weight": 5
       },
       {
@@ -1463,8 +1463,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.57 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.42",
-       "value": 69,
+       "raw": "0.62 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
+       "value": 75,
        "weight": 5
       },
       {
@@ -1487,7 +1487,7 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.7 but d'écart par match en seconde période",
+       "raw": "0.71 but d'écart par match en seconde période",
        "value": 71,
        "weight": 6
       },
@@ -1838,5 +1838,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T23:06:09Z"
+ "updated_at": "2026-12-13T06:47:31Z"
 }

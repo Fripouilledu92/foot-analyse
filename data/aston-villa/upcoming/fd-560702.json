@@ -191,14 +191,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 30.9,
-   "away_win": 41.6,
+   "away_clean_sheet": 34.0,
+   "away_win": 42.6,
    "base": {
-    "away_win": 39.6,
-    "draw": 27.4,
-    "home_win": 33.0
+    "away_win": 40.6,
+    "draw": 28.1,
+    "home_win": 31.3
    },
-   "both_score": 52.3,
+   "both_score": 49.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -207,25 +207,30 @@
     "level_note": null,
     "motivation_gap": -22
    },
-   "draw": 27.2,
+   "draw": 27.9,
    "expected_goals": {
-    "away": 1.42,
-    "home": 1.17
+    "away": 1.38,
+    "home": 1.08
    },
-   "home_clean_sheet": 24.3,
-   "home_win": 31.2,
+   "home_clean_sheet": 25.2,
+   "home_win": 29.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.5
+     "probability": 12.7
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 10.6
+     "probability": 11.8
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 9.2
     },
     {
      "away": 2,
@@ -234,78 +239,73 @@
     },
     {
      "away": 0,
-     "home": 1,
-     "probability": 8.8
-    },
-    {
-     "away": 2,
      "home": 0,
-     "probability": 7.5
+     "probability": 8.6
     }
    ],
    "matches_used": {
-    "away": 14,
+    "away": 15,
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.9,
+   "over_2_5": 44.5,
    "score_grid": [
     [
-     7.5,
-     10.6,
-     7.5,
-     3.6,
+     8.6,
+     11.8,
+     8.1,
+     3.7,
      1.3
     ],
     [
+     9.2,
+     12.7,
      8.8,
-     12.5,
-     8.8,
-     4.2,
-     1.5
+     4.0,
+     1.4
     ],
     [
-     5.2,
-     7.3,
-     5.2,
-     2.4,
-     0.9
+     5.0,
+     6.9,
+     4.7,
+     2.2,
+     0.8
     ],
     [
-     2.0,
-     2.9,
-     2.0,
-     1.0,
+     1.8,
+     2.5,
+     1.7,
+     0.8,
      0.3
     ],
     [
-     0.6,
-     0.8,
-     0.6,
-     0.3,
+     0.5,
+     0.7,
+     0.5,
+     0.2,
      0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 40.4,
+     "away_win": 41.5,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 26.4,
-     "home_win": 33.2,
+     "draw": 27.1,
+     "home_win": 31.3,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 42.6,
+     "away_win": 43.7,
      "detail": "forme : avantage Leeds United FC (1 pts) ; motivation et enjeu : avantage Leeds United FC (22 pts)",
-     "draw": 26.2,
-     "home_win": 31.2,
+     "draw": 26.9,
+     "home_win": 29.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 41.6,
+     "away_win": 42.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 27.2,
-     "home_win": 31.2,
+     "draw": 27.9,
+     "home_win": 29.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 42.6,
-     "draw": 26.2,
-     "home_win": 31.2
+     "away_win": 43.7,
+     "draw": 26.9,
+     "home_win": 29.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -542,8 +542,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.36 but d'écart par match en seconde période",
-       "value": 61,
+       "raw": "0.33 but d'écart par match en seconde période",
+       "value": 60,
        "weight": 6
       },
       {
@@ -1765,7 +1765,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "2-1 contre Everton FC, buts attendus 1.77 à 2.18 ; 3-3 contre Crystal Palace FC, buts attendus 1.96 à 0.62 ; 1-1 contre Paris Saint-Germain FC, buts attendus inconnus",
-       "value": 47,
+       "value": 48,
        "weight": 10
       },
       {
@@ -1788,7 +1788,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.79 but de performance par match sur les 3 derniers, 1.92 attendu contre ces adversaires ; 1.7 but par match sur la saison",
+       "raw": "1.79 but de performance par match sur les 3 derniers, 1.89 attendu contre ces adversaires ; 1.7 but par match sur la saison",
        "value": 50,
        "weight": 7
       },
@@ -1796,8 +1796,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.47 but de performance encaissé par match sur les 3 derniers, 1.49 attendu contre ces adversaires ; 1.55 encaissé par match sur la saison",
-       "value": 51,
+       "raw": "1.47 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.55 encaissé par match sur la saison",
+       "value": 52,
        "weight": 7
       },
       {
@@ -2210,5 +2210,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-12T23:06:09Z"
+ "updated_at": "2026-12-13T06:47:31Z"
 }
