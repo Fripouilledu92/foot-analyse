@@ -905,6 +905,18 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-hoffenheim-bayern",
+     "confirme": true,
+     "date": "2026-12-13",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [],
+     "resume": "Les pronostics pour Hoffenheim contre Bayern Munich annoncent un Bayern affaibli en difficulté.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "blessure",
      "cle": "blessures-neuer-urbig-ulreich",
      "confirme": true,
@@ -924,18 +936,6 @@
       "Vincent Kompany"
      ],
      "resume": "Urbig manquera également au Bayern contre Hoffenheim.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-hoffenheim-bayern",
-     "confirme": true,
-     "date": "2026-12-13",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [],
-     "resume": "Les pronostics pour Hoffenheim contre Bayern Munich annoncent un Bayern affaibli en difficulté.",
      "ton": "negatif"
     },
     {
@@ -1012,13 +1012,13 @@
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 16,
+     "nb_sources": 22,
      "personnes": [
       "Michael Olise",
       "Serge Gnabry",
       "Vincent Kompany"
      ],
-     "resume": "Michael Olise est forfait contre Hoffenheim.",
+     "resume": "Bayern Munich : nouveau coup dur pour Michael Olise.",
      "ton": "negatif"
     },
     {
@@ -1042,7 +1042,7 @@
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 5,
+     "nb_sources": 7,
      "personnes": [
       "Jamal Musiala",
       "Jurgen Klopp",
@@ -1091,14 +1091,14 @@
      "date": "2026-12-11",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 33,
+     "nb_sources": 36,
      "personnes": [
       "Dayot Upamecano",
       "Eric Maxim Choupo-Moting",
       "Güther",
       "Herbert Hainer",
       "Max Eberl",
-      "Nicolò Tresoldi",
+      "Nicolo Tresoldi",
       "Robert Lewandowski",
       "Vincent Kompany"
      ],
@@ -1109,15 +1109,44 @@
      "categorie": "suspension",
      "cle": "suspension-kimmich",
      "confirme": true,
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 4,
+     "nb_sources": 5,
      "personnes": [
       "Joshua Kimmich"
      ],
      "resume": "Joshua Kimmich admet son erreur et espère une réduction de sa suspension après son carton rouge.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "colere-bayern-kimmich",
+     "confirme": true,
+     "date": "2026-12-11",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 19,
+     "personnes": [
+      "Jamal Musiala",
+      "Joshua Kimmich",
+      "Michael Olise",
+      "Vincent Kompany"
+     ],
+     "resume": "Joshua Kimmich aurait provoqué la colère du Bayern Munich.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-ancien-adjoint-flick-coutinho",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Didi Hamann critique Vincent Kompany suite à la débâcle du Bayern Munich tout en évoquant l'harmonie.",
+     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1151,21 +1180,6 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "rumeur-transfert-espoir-italien",
-     "confirme": true,
-     "date": "2026-12-09",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [
-      "Harry Kane",
-      "Nicolò Tresoldi"
-     ],
-     "resume": "Le Bayern Munich discute d'un montant de 60 millions pour signer le jeune talent italien.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
      "cle": "recherche-remplacant-kane",
      "confirme": true,
      "date": "2026-12-09",
@@ -1178,22 +1192,6 @@
      ],
      "resume": "Un transfert retentissant est-il préparé au Bayern Munich pour remplacer Harry Kane ?",
      "ton": "neutre"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "colere-bayern-kimmich",
-     "confirme": true,
-     "date": "2026-12-09",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [
-      "Jamal Musiala",
-      "Joshua Kimmich",
-      "Vincent Kompany"
-     ],
-     "resume": "Joshua Kimmich aurait provoqué la colère du Bayern Munich.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1582,8 +1580,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 1 positive(s), 4 négative(s)",
-       "value": 25,
+       "raw": "7 déclaration(s) : 1 positive(s), 5 négative(s)",
+       "value": 21,
        "weight": 25
       },
       {
@@ -1614,7 +1612,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 55
+     "value": 54
     },
     "rest_days": 5.1,
     "win_stats": {
@@ -1914,5 +1912,5 @@
  "opponent": "SV Werder Bremen",
  "opponent_fd_id": 12,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T12:37:02Z"
+ "updated_at": "2026-12-13T12:55:42Z"
 }
