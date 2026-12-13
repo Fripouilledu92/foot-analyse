@@ -208,7 +208,7 @@
     "impact": "moyen",
     "nb_sources": 5,
     "personnes": [
-     "Olivier Létang"
+     "Olivier Letang"
     ],
     "pourquoi": "Le mécontentement de la direction après une victoire peut maintenir une forte exigence et peser sur la gestion interne du groupe.",
     "resume": "Malgré la victoire du LOSC à Stuttgart en Ligue des champions, le président Olivier Létang ne cache pas son agacement.",
@@ -1021,6 +1021,15 @@
   "form_away_last5": {
    "detail": [
     {
+     "competition": "FL1",
+     "date": "2026-10-25T14:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "AS Monaco FC",
+     "result": "N"
+    },
+    {
      "competition": "CL",
      "date": "2026-11-03T20:00:00Z",
      "goals_against": 0,
@@ -1055,22 +1064,13 @@
      "home": false,
      "opponent": "VfB Stuttgart",
      "result": "V"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-12-13T14:00:00Z",
-     "goals_against": 2,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "FC Lorient",
-     "result": "D"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 4,
+   "goals_against": 4,
+   "goals_for": 5,
    "matches": 5,
-   "points": 7,
-   "sequence": "NVDVD"
+   "points": 8,
+   "sequence": "NNVDV"
   },
   "form_home_last5": {
    "detail": [
@@ -1129,6 +1129,15 @@
   "form_last5": {
    "detail": [
     {
+     "competition": "FL1",
+     "date": "2026-11-21T19:45:00Z",
+     "goals_against": 1,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Olympique Lyonnais",
+     "result": "D"
+    },
+    {
      "competition": "CL",
      "date": "2026-11-25T20:00:00Z",
      "goals_against": 1,
@@ -1163,76 +1172,67 @@
      "home": false,
      "opponent": "VfB Stuttgart",
      "result": "V"
-    },
-    {
-     "competition": "FL1",
-     "date": "2026-12-13T14:00:00Z",
-     "goals_against": 2,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "FC Lorient",
-     "result": "D"
     }
    ],
-   "goals_against": 6,
+   "goals_against": 5,
    "goals_for": 5,
    "matches": 5,
    "points": 7,
-   "sequence": "VDNVD"
+   "sequence": "DVDNV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-13T14:00:00Z",
-    "match": "0-2 contre FC Lorient",
-    "value": 58
+    "date": "2026-12-09T20:00:00Z",
+    "match": "1-0 contre VfB Stuttgart",
+    "value": 59
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "4 pts sur 9 ; adversaires : AJ Auxerre (moyen), VfB Stuttgart (moyen), FC Lorient (moyen)",
+     "raw": "4 pts sur 9 ; adversaires : Le Mans FC (moyen), AJ Auxerre (moyen), VfB Stuttgart (moyen)",
      "value": 43,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "1-1 contre AJ Auxerre, buts attendus 4.14 à 1.31 ; 1-0 contre VfB Stuttgart, buts attendus 1.70 à 1.06 (estimés d’après les tirs) ; 0-2 contre FC Lorient, buts attendus inconnus",
-     "value": 59,
+     "raw": "1-2 contre Le Mans FC, buts attendus 1.17 à 0.93 ; 1-1 contre AJ Auxerre, buts attendus 4.14 à 1.31 ; 1-0 contre VfB Stuttgart, buts attendus 1.70 à 1.06 (estimés d’après les tirs)",
+     "value": 73,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.45 pt par match sur 20 matchs",
-     "value": 48,
+     "raw": "1.53 pt par match sur 19 matchs",
+     "value": 51,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 51/100 sur les 3 derniers matchs, 49/100 sur les 3 d'avant",
-     "value": 51,
+     "raw": "performance 58/100 sur les 3 derniers matchs, 63/100 sur les 3 d'avant",
+     "value": 50,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.31 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.15 but par match sur la saison",
-     "value": 39,
+     "raw": "1.67 but de performance par match sur les 3 derniers, 1.84 attendu contre ces adversaires ; 1.21 but par match sur la saison",
+     "value": 42,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.23 but de performance encaissé par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 1.2 encaissé par match sur la saison",
-     "value": 67,
+     "raw": "1.05 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.16 encaissé par match sur la saison",
+     "value": 75,
      "weight": 7
     },
     {
@@ -1255,7 +1255,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.0 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
+     "raw": "2.0 pt par match en menant à la mi-temps (7 matchs), moyenne 2.42",
      "value": 41,
      "weight": 5
     },
@@ -1271,8 +1271,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.15 but d'écart par match en seconde période",
-     "value": 46,
+     "raw": "-0.05 but d'écart par match en seconde période",
+     "value": 48,
      "weight": 6
     },
     {
@@ -1295,15 +1295,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "value": 100,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 55
+   "value": 58
   },
   "internal_issues": [
    {
@@ -1330,7 +1330,7 @@
     "impact": "moyen",
     "nb_sources": 5,
     "personnes": [
-     "Olivier Létang"
+     "Olivier Letang"
     ],
     "resume": "Malgré la victoire du LOSC à Stuttgart en Ligue des champions, le président Olivier Létang ne cache pas son agacement.",
     "ton": "negatif"
@@ -1477,17 +1477,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 0.1
+      "probability": 0.3
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 15.4
+      "probability": 31.4
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 33.2
+      "probability": 54.1
      },
      {
       "key": "safe",
@@ -1498,10 +1498,10 @@
    }
   },
   "season_record": {
-   "goals_against": 24,
+   "goals_against": 22,
    "goals_for": 23,
-   "played": 20,
-   "sequence": "VNVDVDVDNDNVNVDVDNVD"
+   "played": 19,
+   "sequence": "VNVDVDVDNDNVNVDVDNV"
   },
   "staff": {
    "coach": "Davide Ancelotti",
@@ -1563,7 +1563,7 @@
   },
   "style": {
    "close_pct": 83,
-   "goals_per_match": 2.17,
+   "goals_per_match": 2.25,
    "label": "Verrou",
    "matches": 12,
    "text": "peu de buts, des matchs qui se jouent à un détail"
@@ -1571,17 +1571,17 @@
   "team": "Lille OSC",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 44.4,
     "draw": 2,
-    "failed_to_score_pct": 30.0,
-    "goals_against_per_game": 1.1,
-    "goals_for_per_game": 0.9,
-    "lost": 4,
-    "played": 10,
-    "points_per_game": 1.4,
-    "scored_2_plus_pct": 20.0,
-    "unbeaten_pct": 60.0,
-    "win_pct": 40.0,
+    "failed_to_score_pct": 22.2,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 1.0,
+    "lost": 3,
+    "played": 9,
+    "points_per_game": 1.56,
+    "scored_2_plus_pct": 22.2,
+    "unbeaten_pct": 66.7,
+    "win_pct": 44.4,
     "won": 4
    },
    "by_competition": {
@@ -1600,17 +1600,17 @@
      "won": 2
     },
     "FL1": {
-     "clean_sheet_pct": 35.7,
+     "clean_sheet_pct": 38.5,
      "draw": 4,
-     "failed_to_score_pct": 14.3,
-     "goals_against_per_game": 0.93,
-     "goals_for_per_game": 1.14,
-     "lost": 4,
-     "played": 14,
-     "points_per_game": 1.57,
-     "scored_2_plus_pct": 28.6,
-     "unbeaten_pct": 71.4,
-     "win_pct": 42.9,
+     "failed_to_score_pct": 7.7,
+     "goals_against_per_game": 0.85,
+     "goals_for_per_game": 1.23,
+     "lost": 3,
+     "played": 13,
+     "points_per_game": 1.69,
+     "scored_2_plus_pct": 30.8,
+     "unbeaten_pct": 76.9,
+     "win_pct": 46.2,
      "won": 6
     }
    },
@@ -1631,13 +1631,13 @@
    "last10": {
     "clean_sheet_pct": 30.0,
     "draw": 3,
-    "failed_to_score_pct": 30.0,
-    "goals_against_per_game": 0.9,
-    "goals_for_per_game": 0.9,
+    "failed_to_score_pct": 20.0,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 1.1,
     "lost": 3,
     "played": 10,
     "points_per_game": 1.5,
-    "scored_2_plus_pct": 20.0,
+    "scored_2_plus_pct": 30.0,
     "unbeaten_pct": 70.0,
     "win_pct": 40.0,
     "won": 4
@@ -1646,7 +1646,7 @@
     "clean_sheet_pct": 20.0,
     "draw": 1,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.2,
+    "goals_against_per_game": 1.0,
     "goals_for_per_game": 1.0,
     "lost": 2,
     "played": 5,
@@ -1657,24 +1657,24 @@
     "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 35.0,
+    "clean_sheet_pct": 36.8,
     "draw": 5,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 1.15,
-    "lost": 7,
-    "played": 20,
-    "points_per_game": 1.45,
-    "scored_2_plus_pct": 35.0,
-    "unbeaten_pct": 65.0,
-    "win_pct": 40.0,
+    "failed_to_score_pct": 15.8,
+    "goals_against_per_game": 1.16,
+    "goals_for_per_game": 1.21,
+    "lost": 6,
+    "played": 19,
+    "points_per_game": 1.53,
+    "scored_2_plus_pct": 36.8,
+    "unbeaten_pct": 68.4,
+    "win_pct": 42.1,
     "won": 8
    },
    "streaks": {
-    "current_losses": 1,
-    "current_unbeaten": 0,
-    "current_winless": 1,
-    "current_wins": 0,
+    "current_losses": 0,
+    "current_unbeaten": 2,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 4,
     "longest_wins": 1
    },
@@ -1695,15 +1695,15 @@
    "vs_top_half": {
     "clean_sheet_pct": 0.0,
     "draw": 3,
-    "failed_to_score_pct": 33.3,
-    "goals_against_per_game": 1.33,
-    "goals_for_per_game": 1.0,
-    "lost": 2,
-    "played": 6,
-    "points_per_game": 1.0,
-    "scored_2_plus_pct": 33.3,
-    "unbeaten_pct": 66.7,
-    "win_pct": 16.7,
+    "failed_to_score_pct": 20.0,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 1.2,
+    "lost": 1,
+    "played": 5,
+    "points_per_game": 1.2,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 80.0,
+    "win_pct": 20.0,
     "won": 1
    }
   }
@@ -1723,5 +1723,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Lille OSC",
- "updated_at": "2026-12-13T21:05:59Z"
+ "updated_at": "2026-12-13T21:22:11Z"
 }
