@@ -433,7 +433,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 63,
+    "opponent": 64,
     "team": 52
    },
    "motivation": {
@@ -457,9 +457,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.1,
+    "away": 0.2,
     "draw": -1.0,
-    "home": 0.9
+    "home": 0.8
    },
    "implied": {
     "away": 30.1,
@@ -468,9 +468,9 @@
    },
    "margin_pct": 7.0,
    "model": {
-    "away": 30.2,
+    "away": 30.3,
     "draw": 25.4,
-    "home": 44.4
+    "home": 44.3
    },
    "odds": {
     "away": 3.1,
@@ -493,7 +493,7 @@
      "home": 2.1
     }
    },
-   "seen_at": "2026-12-13T13:53:18Z",
+   "seen_at": "2026-12-13T14:09:47Z",
    "stale": null
   },
   "match": {
@@ -516,8 +516,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 20.4,
-   "away_win": 30.2,
+   "away_clean_sheet": 20.5,
+   "away_win": 30.3,
    "base": {
     "away_win": 28.2,
     "draw": 24.0,
@@ -527,8 +527,8 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -11,
-    "goal_shift_pct": -0.4,
+    "form_gap": -12,
+    "goal_shift_pct": -0.6,
     "level_note": null,
     "motivation_gap": 12
    },
@@ -537,8 +537,8 @@
     "away": 1.26,
     "home": 1.59
    },
-   "home_clean_sheet": 28.5,
-   "home_win": 44.4,
+   "home_clean_sheet": 28.4,
+   "home_win": 44.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -558,13 +558,13 @@
      "probability": 9.2
     },
     {
-     "away": 0,
-     "home": 2,
+     "away": 1,
+     "home": 0,
      "probability": 7.3
     },
     {
-     "away": 1,
-     "home": 0,
+     "away": 0,
+     "home": 2,
      "probability": 7.3
     }
    ],
@@ -586,7 +586,7 @@
      9.2,
      11.6,
      7.3,
-     3.0,
+     3.1,
      1.0
     ],
     [
@@ -627,17 +627,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 30.2,
-     "detail": "forme : avantage Olympique de Marseille (11 pts) ; motivation et enjeu : avantage Olympique Lyonnais (12 pts)",
+     "away_win": 30.3,
+     "detail": "forme : avantage Olympique de Marseille (12 pts) ; motivation et enjeu : avantage Olympique Lyonnais (12 pts)",
      "draw": 24.7,
-     "home_win": 45.1,
+     "home_win": 45.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 30.2,
+     "away_win": 30.3,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 25.4,
-     "home_win": 44.4,
+     "home_win": 44.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -650,9 +650,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 30.2,
+     "away_win": 30.3,
      "draw": 24.7,
-     "home_win": 45.1
+     "home_win": 45.0
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1084,15 +1084,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 63
+     "value": 64
     },
     "motivation": {
      "components": [
@@ -1493,7 +1493,7 @@
      "personnes": [
       "Carlos Vicens",
       "Julien Duranville",
-      "Loïs Openda",
+      "Lois Openda",
       "Mads Bidstrup"
      ],
      "resume": "L'OL est toujours privé de Loïs Openda, forfait pour l'Olympico contre l'OM.",
@@ -2238,5 +2238,5 @@
  "opponent": "Olympique de Marseille",
  "opponent_fd_id": 516,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T13:53:23Z"
+ "updated_at": "2026-12-13T14:09:52Z"
 }
