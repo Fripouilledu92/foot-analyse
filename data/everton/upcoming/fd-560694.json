@@ -755,7 +755,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 0,
        "weight": 5
       },
@@ -1072,6 +1072,18 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "brighton-everton-0-0-resultat",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Suivez le match nul 0-0 en direct entre Brighton et Everton.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "everton-discute-recrutement-attaquant-janvier",
      "confirme": false,
@@ -1104,6 +1116,20 @@
       "Tarkowski"
      ],
      "resume": "Tarkowski fait son retour pour Everton contre Brighton.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-everton-resultat",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Jordan Pickford"
+     ],
+     "resume": "Pickford prive Brighton d'un deuxième but contre Everton en direct.",
      "ton": "positif"
     },
     {
@@ -1477,6 +1503,18 @@
      "personnes": [],
      "resume": "Match de Premier League 2026/2027 entre Brighton et Everton prévu le 13 décembre 2026.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "everton-match-crucial-apres-sept-jours",
+     "confirme": false,
+     "date": "2026-12-11",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Everton fait face à un match qu'il ne peut tout simplement pas perdre après une période difficile de sept jours.",
+     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -2288,7 +2326,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -2623,5 +2661,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T14:53:24Z"
+ "updated_at": "2026-12-13T15:09:13Z"
 }

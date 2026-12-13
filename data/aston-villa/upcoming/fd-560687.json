@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-13T14:53:21Z",
+   "fetched_at": "2026-12-13T15:09:11Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -163,7 +163,7 @@
      }
     ],
     "team": "Aston Villa",
-    "time": "2026-12-13T14:53:21Z",
+    "time": "2026-12-13T15:09:11Z",
     "title": "Composition officielle remaniée"
    },
    {
@@ -180,7 +180,7 @@
      }
     ],
     "team": "Coventry City",
-    "time": "2026-12-13T14:53:21Z",
+    "time": "2026-12-13T15:09:11Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -362,7 +362,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-13T14:53:21Z",
+    "captured_at": "2026-12-13T15:09:11Z",
     "coach": null,
     "factor": 0.938,
     "formation": null,
@@ -416,7 +416,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-13T14:53:21Z",
+    "captured_at": "2026-12-13T15:09:11Z",
     "coach": null,
     "factor": 0.912,
     "formation": null,
@@ -516,7 +516,7 @@
      "home": 3.4
     }
    },
-   "seen_at": "2026-12-13T14:53:21Z",
+   "seen_at": "2026-12-13T15:09:10Z",
    "stale": null
   },
   "match": {
@@ -873,7 +873,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.42",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.41",
        "value": 0,
        "weight": 5
       },
@@ -1192,18 +1192,19 @@
     {
      "categorie": "avant_match",
      "cle": "coventry-city-aston-villa",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-13",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 14,
+     "nb_sources": 15,
      "personnes": [
+      "Frank Lampard",
       "Madjo",
       "Onana",
       "Ruggeri",
       "Unai Emery"
      ],
-     "resume": "Coventry City contre Aston Villa : avant-match, actualités de l'équipe, statistiques et confrontations directes en Premier League.",
+     "resume": "Le point sur l'équipe avant la rencontre entre Coventry et Aston Villa.",
      "ton": "neutre"
     },
     {
@@ -1236,6 +1237,20 @@
      ],
      "resume": "Aston Villa : Unai Emery prolonge jusqu’en 2031.",
      "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "declaration-emery-reaction-fulham",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Emery"
+     ],
+     "resume": "Résumé, buts et faits marquants de la rencontre entre Aston Villa et Fulham sur le score de 0 à 1.",
+     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -2071,20 +2086,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-emery-reaction-fulham",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Emery"
-     ],
-     "resume": "Emery déclare que l'Aston Villa a souffert en première mi-temps mais se montre satisfait de la réaction de ses joueurs.",
-     "ton": "positif"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "aston-villa-victoire-championnat",
      "confirme": false,
@@ -2228,7 +2229,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "2-1 contre Everton FC, buts attendus 1.77 à 2.18 ; 3-3 contre Crystal Palace FC, buts attendus 1.96 à 0.62 ; 1-1 contre Paris Saint-Germain FC, buts attendus inconnus",
-       "value": 47,
+       "value": 48,
        "weight": 10
       },
       {
@@ -2251,7 +2252,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.79 but de performance par match sur les 3 derniers, 1.92 attendu contre ces adversaires ; 1.7 but par match sur la saison",
+       "raw": "1.79 but de performance par match sur les 3 derniers, 1.89 attendu contre ces adversaires ; 1.7 but par match sur la saison",
        "value": 50,
        "weight": 7
       },
@@ -2275,7 +2276,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -2331,7 +2332,7 @@
      "confidence": "moyen",
      "coverage_pct": 96,
      "kind": "estimation",
-     "value": 56
+     "value": 57
     },
     "motivation": {
      "components": [
@@ -2675,5 +2676,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T14:53:24Z"
+ "updated_at": "2026-12-13T15:09:13Z"
 }
