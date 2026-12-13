@@ -2,26 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [
-   {
-    "confirmed": false,
-    "detail": "Leeds United informé de ce qu'il faut pour atteindre la Ligue des champions alors que Farke fait face à cinq absents contre Liverpool.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
-    "key": "blessures-cinq-absents-farke-liverpool",
-    "kind": "presse",
-    "level": "fort",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEtJSkkzR0lLWVZEeFVXQ1l6Q1Y3amVLNmpkdUpnU3FvNlJsUGQ4UTk4UzRaT3JkOWtsYmRqM2lvbmM1dUNoR2hQY3NEV3dHZzE1WXZ3NVVaUGxPY2xoenVyZXdaU2Y1SHhNLVpfVFhJa25rNTZleXdzV2phSy13TVcwYW9qX2llNUZPOFMtZHk1SUhpdkRpQnNJQXFGLVo4ZmZVVHlYcU54Z0FmTTJCWA?oc=5",
-      "media": "TEAMtalk",
-      "reliability": "non classé"
-     }
-    ],
-    "team": "Leeds United FC",
-    "time": "2026-12-12T09:44:08Z",
-    "title": "Blessure, forfait ou retour"
-   }
-  ],
+  "breaking": [],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -178,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 35,
+    "opponent": 36,
     "team": 55
    },
    "motivation": {
@@ -251,19 +232,19 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 22.2,
+   "away_clean_sheet": 22.3,
    "away_win": 18.7,
    "base": {
     "away_win": 20.3,
     "draw": 28.8,
     "home_win": 50.9
    },
-   "both_score": 39.0,
+   "both_score": 39.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 20,
-    "goal_shift_pct": 4.9,
+    "form_gap": 19,
+    "goal_shift_pct": 4.7,
     "level_note": null,
     "motivation_gap": 5
    },
@@ -272,7 +253,7 @@
     "away": 0.7,
     "home": 1.5
    },
-   "home_clean_sheet": 49.8,
+   "home_clean_sheet": 49.7,
    "home_win": 53.3,
    "kind": "estimation",
    "levels": null,
@@ -320,7 +301,7 @@
     [
      16.6,
      11.6,
-     4.0,
+     4.1,
      0.9,
      0.2
     ],
@@ -332,14 +313,14 @@
      0.1
     ],
     [
-     6.3,
+     6.2,
      4.4,
      1.5,
      0.4,
      0.1
     ],
     [
-     2.4,
+     2.3,
      1.6,
      0.6,
      0.1,
@@ -356,9 +337,9 @@
     },
     {
      "away_win": 17.3,
-     "detail": "forme : avantage Leeds United FC (20 pts) ; motivation et enjeu : avantage Leeds United FC (5 pts)",
+     "detail": "forme : avantage Leeds United FC (19 pts) ; motivation et enjeu : avantage Leeds United FC (5 pts)",
      "draw": 26.1,
-     "home_win": 56.6,
+     "home_win": 56.5,
      "label": "Forme et motivation"
     },
     {
@@ -380,7 +361,7 @@
     "before": {
      "away_win": 17.3,
      "draw": 26.1,
-     "home_win": 56.6
+     "home_win": 56.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -552,32 +533,6 @@
      "nb_sources": 10,
      "personnes": [],
      "resume": "Composition pour le match de Premier League entre Fulham et Bournemouth lors de la 12e journée.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "everton-fulham-direct",
-     "confirme": false,
-     "date": "2026-11-29",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Suivi en direct du match de Premier League entre Everton et Fulham pour la 14e journée.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "transfert-jorge-cuenca-seville-janvier",
-     "confirme": false,
-     "date": "2026-11-29",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Jorge Cuenca"
-     ],
-     "resume": "Jorge Cuenca est une option pour le Séville FC afin de renforcer sa défense en janvier.",
      "ton": "neutre"
     }
    ],
@@ -761,8 +716,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
-       "value": 40,
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+       "value": 60,
        "weight": 5
       },
       {
@@ -785,8 +740,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.33 but d'écart par match en seconde période",
-       "value": 40,
+       "raw": "-0.36 but d'écart par match en seconde période",
+       "value": 39,
        "weight": 6
       },
       {
@@ -817,7 +772,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 35
+     "value": 36
     },
     "motivation": {
      "components": [
@@ -1524,7 +1479,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 57,
+       "value": 58,
        "weight": 5
       },
       {
@@ -1539,8 +1494,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.33 but d'écart par match en seconde période",
-       "value": 60,
+       "raw": "0.36 but d'écart par match en seconde période",
+       "value": 61,
        "weight": 6
       },
       {
@@ -1571,7 +1526,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 53
+     "value": 54
     },
     "motivation": {
      "components": [
@@ -1848,5 +1803,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T06:47:31Z"
+ "updated_at": "2026-12-13T10:01:14Z"
 }
