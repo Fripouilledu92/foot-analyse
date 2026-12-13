@@ -2,7 +2,44 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Gasperini a été expulsé par l'arbitre Maresca après l'annulation d'un but de Soulé pour une main de Dybala.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "expulsion-gasperini-lazio-roma",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/Calcio/Serie-A/Roma/13-12-2026/gasperini-espulso-per-proteste-dopo-il-gol-annullato-a-soule-in-lazio-roma-cosa-e-successo.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-13T13:38:44Z",
+    "title": "Problème de discipline"
+   },
+   {
+    "confirmed": false,
+    "detail": "Molina est sorti sur blessure à la 45e minute lors du derby de la capitale.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-molina-derby",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/roma-ennesimo-infortunio-fasce-molina-45-motivo-gattuso-toglie-leite-2303325",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-13T13:45:00Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -904,22 +941,73 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-molina-derby",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Molina"
+     ],
+     "resume": "Molina est sorti sur blessure à la 45e minute lors du derby de la capitale.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "expulsion-gasperini-lazio-roma",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Dybala",
+      "Gasperini",
+      "Maresca",
+      "Soulé"
+     ],
+     "resume": "Gasperini a été expulsé par l'arbitre Maresca après l'annulation d'un but de Soulé pour une main de Dybala.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-damico-mercato",
+     "confirme": true,
+     "date": "2026-12-13",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "D'Amico",
+      "Gasperini"
+     ],
+     "resume": "Le directeur sportif de la Roma, Tony D’Amico, admet que le mois de janvier ne sera pas facile.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "lazio-roma-resultat",
      "confirme": true,
      "date": "2026-12-13",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 6,
+     "nb_sources": 12,
      "personnes": [
+      "Balerdi",
       "Cristante",
       "Dybala",
       "Frattesi",
+      "Gasperini",
       "Hermoso",
+      "Isaksen",
       "Kone",
       "Malen",
       "Molina",
       "Ndicka",
+      "Noslin",
+      "Soulé",
       "Svilar"
      ],
      "resume": "Suivi en direct du match nul 1-1 entre la Lazio et la Roma avec le but de Malen.",
@@ -1002,9 +1090,12 @@
      "date": "2026-12-12",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "personnes": [
-      "Gasperini"
+      "Gasperini",
+      "Koné",
+      "Pisilli",
+      "Soulé"
      ],
      "resume": "Gasperini déclare que le derby est spécial partout, mais à Rome un peu plus, et estime les chances à 50-50.",
      "ton": "neutre"
@@ -1023,6 +1114,22 @@
      ],
      "resume": "Pour la Roma, Gittens est le joueur préféré de Gasperini pour janvier, qui déclare qu'il faut attendre comme pour Endrick.",
      "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "prolongation-gasperini-malen",
+     "confirme": false,
+     "date": "2026-12-12",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Cabal",
+      "Gasp",
+      "Malen"
+     ],
+     "resume": "La Juventus s'active pour un latéral après la blessure de Cabal, tandis que la priorité de la Roma est de blinder Gasperini et Malen.",
+     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -2259,29 +2366,31 @@
  "key": "fd-558481",
  "kickoff": "2026-12-19T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "La Juventus FC obtient de bons résultats récents mais montre une fragilité en étant menée à la mi-temps. Son efficacité offensive récente est forte avec 2,41 buts de performance par match. Elle affiche également un bilan de 5 victoires et 3 défaites à l'extérieur en Serie A.",
+  "adversaire_fr": "La Juventus FC présente une attaque efficace sur les derniers matchs et une grande solidité lorsqu'elle mène à la mi-temps. Elle montre toutefois des difficultés pour réagir lorsqu'elle est menée au score.",
   "available": true,
-  "conclusion_fr": "Aucune composition officielle ni alerte de dernière minute n'est disponible. L'estimation statistique favorise l'AS Roma grâce à son avantage à domicile et sa motivation supérieure pour le titre.",
+  "conclusion_fr": "En l'absence de composition officielle confirmée, le niveau de confiance est moyen. Il s'appuie sur l'avantage du terrain et les estimations du modèle statistique.",
   "confiance": "moyen",
-  "enjeux_fr": "L'AS Roma joue pour le titre avec 55 pour cent de chances en cas de victoire contre 35 pour cent en cas de défaite. La Juventus FC vise une place dans les six premiers pour se qualifier en Europe avec 56 pour cent de chances en cas de victoire contre 39 pour cent en cas de défaite.",
-  "facts_hash": "5effc457c4b5",
-  "generated_at": "2026-12-13T12:37:02Z",
+  "enjeux_fr": "L'AS Roma vise le titre avec une place de deuxième au classement et un enjeu fort sur l'objectif de saison. La Juventus FC cherche à intégrer les six premiers pour se qualifier en Europe.",
+  "facts_hash": "2e44622e71c3",
+  "generated_at": "2026-12-13T13:08:26Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
    "Rodrigo Mora",
    "Bremer",
    "Nick Woltemade",
-   "Teun Koopmeiners"
+   "Teun Koopmeiners",
+   "Edon Zhegrova",
+   "Randal Kolo Muani"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car les compositions officielles sont absentes et les notes de forme et de motivation ont une couverture partielle avec une confiance faible.",
-  "rapport_de_force_fr": "La Juventus FC présente une meilleure forme récente avec une note de 67 contre 62 pour l'AS Roma. En revanche, l'AS Roma dispose d'un avantage en matière de motivation avec une note de 71 contre 59 pour la Juventus FC.",
-  "scenario_fr": "Le modèle statistique estime une victoire de l'AS Roma à 62,1 pour cent, un match nul à 17,6 pour cent et une victoire de la Juventus FC à 20,3 pour cent. Les buts attendus sont de 1,88 pour l'AS Roma et de 1,15 pour la Juventus FC. Les scores probables incluent un match nul 1-1 ou une victoire 2-1 pour l'AS Roma."
+  "pourquoi_confiance_fr": "La confiance est moyenne car elle repose sur un modèle statistique d'estimation et des indicateurs de forme et de motivation serrés, sans certitude sur les compositions.",
+  "rapport_de_force_fr": "La Juventus FC dispose d'une forme légèrement supérieure (67 contre 62) tandis que l'AS Roma domine sur la motivation (71 contre 59). Le modèle statistique donne l'AS Roma favorite avec une estimation de 62,1 pourcent de victoire à domicile.",
+  "scenario_fr": "Un match ouvert avec du spectacle est attendu entre deux équipes aux profils offensifs. Le modèle anticipe des scores probables comme un match nul 1-1 ou une victoire de l'AS Roma 2-1."
  },
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T12:55:42Z"
+ "updated_at": "2026-12-13T13:08:26Z"
 }
