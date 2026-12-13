@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-13T17:37:22Z",
+   "fetched_at": "2026-12-13T17:52:18Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -126,7 +126,7 @@
      }
     ],
     "team": "Manchester United FC",
-    "time": "2026-12-13T17:37:22Z",
+    "time": "2026-12-13T17:52:18Z",
     "title": "Benjamin Sesko forfait"
    },
    {
@@ -143,12 +143,12 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2026-12-13T17:37:22Z",
+    "time": "2026-12-13T17:52:18Z",
     "title": "Chadi Riad forfait"
    },
    {
     "confirmed": true,
-    "detail": "Crystal Palace : pas titulaires : Jørgen Strand Larsen (3 buts, 1 passes, absent du groupe), Tyrick Mitchell (2 buts, 0 passes, absent du groupe)",
+    "detail": "Crystal Palace : pas titulaires : Jørgen Strand Larsen (3 buts, 1 passes, remplaçant), Tyrick Mitchell (2 buts, 0 passes, absent du groupe)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
     "level": "fort",
@@ -160,8 +160,25 @@
      }
     ],
     "team": "Crystal Palace",
-    "time": "2026-12-13T17:37:22Z",
+    "time": "2026-12-13T17:52:18Z",
     "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Manchester United : pas titulaire : Matheus Cunha (6 buts, 2 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Manchester United",
+    "time": "2026-12-13T17:52:18Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -342,11 +359,11 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-13T17:37:22Z",
+    "captured_at": "2026-12-13T17:52:18Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.897,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 20.7,
     "key_players": [
      {
       "assists": 4,
@@ -358,7 +375,7 @@
       "assists": 2,
       "goals": 6,
       "name": "Matheus Cunha",
-      "status": "titulaire"
+      "status": "absent du groupe"
      },
      {
       "assists": 1,
@@ -367,28 +384,30 @@
       "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Matheus Cunha"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Senne Lammens",
      "Diogo Dalot",
-     "Matthijs de Ligt",
      "Harry Maguire",
      "Mason Mount",
      "Bruno Fernandes",
-     "Matheus Cunha",
+     "Joshua Zirkzee",
      "Andrey Santos",
      "Youri Tielemans",
      "Bryan Mbeumo",
-     "Luke Shaw"
+     "Luke Shaw",
+     "Ayden Heaven"
     ],
-    "summary_fr": "Manchester United : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "Manchester United : pas titulaire : Matheus Cunha (6 buts, 2 passes, absent du groupe)",
     "team": "Manchester United",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-13T17:37:22Z",
+    "captured_at": "2026-12-13T17:52:18Z",
     "coach": null,
     "factor": 0.919,
     "formation": null,
@@ -404,7 +423,7 @@
       "assists": 1,
       "goals": 3,
       "name": "Jørgen Strand Larsen",
-      "status": "absent du groupe"
+      "status": "remplaçant"
      },
      {
       "assists": 0,
@@ -430,15 +449,15 @@
      "Axel Disasi",
      "Jaydee Canvot",
      "Yéremy Pino",
-     "Dwight McNeil",
      "Jean-Philippe Mateta",
      "Daichi Kamada",
      "Adam Wharton",
      "Darío Osorio",
      "Chris Richards",
-     "Óscar Mingueza"
+     "Óscar Mingueza",
+     "Ben Chilwell"
     ],
-    "summary_fr": "Crystal Palace : pas titulaires : Jørgen Strand Larsen (3 buts, 1 passes, absent du groupe), Tyrick Mitchell (2 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Crystal Palace : pas titulaires : Jørgen Strand Larsen (3 buts, 1 passes, remplaçant), Tyrick Mitchell (2 buts, 0 passes, absent du groupe)",
     "team": "Crystal Palace",
     "usual_starters_in_xi": null
    }
@@ -446,9 +465,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.6,
-    "draw": -4.4,
-    "home": 3.7
+    "away": -4.1,
+    "draw": -3.5,
+    "home": 7.5
    },
    "implied": {
     "away": 44.5,
@@ -457,9 +476,9 @@
    },
    "margin_pct": 6.6,
    "model": {
-    "away": 45.1,
-    "draw": 20.7,
-    "home": 34.2
+    "away": 40.4,
+    "draw": 21.6,
+    "home": 38.0
    },
    "odds": {
     "away": 2.11,
@@ -482,7 +501,7 @@
      "home": 3
     }
    },
-   "seen_at": "2026-12-13T17:37:21Z",
+   "seen_at": "2026-12-13T17:52:18Z",
    "stale": null
   },
   "match": {
@@ -500,19 +519,19 @@
      "draw": 20.4,
      "home_win": 41.6
     },
-    "factor_away": 1.0,
+    "factor_away": 0.897,
     "factor_home": 0.919,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
    "away_clean_sheet": 17.2,
-   "away_win": 45.1,
+   "away_win": 40.4,
    "base": {
     "away_win": 38.0,
     "draw": 20.4,
     "home_win": 41.6
    },
-   "both_score": 71.9,
+   "both_score": 69.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -521,40 +540,40 @@
     "level_note": null,
     "motivation_gap": -20
    },
-   "draw": 20.7,
+   "draw": 21.6,
    "expected_goals": {
-    "away": 2.03,
+    "away": 1.82,
     "home": 1.76
    },
-   "home_clean_sheet": 13.2,
-   "home_win": 34.2,
+   "home_clean_sheet": 16.2,
+   "home_win": 38.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 2,
+     "away": 1,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.9
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 1,
      "probability": 8.1
     },
     {
-     "away": 2,
+     "away": 1,
      "home": 2,
-     "probability": 7.2
+     "probability": 7.9
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 2,
      "probability": 7.1
     },
     {
-     "away": 3,
-     "home": 1,
-     "probability": 5.5
+     "away": 1,
+     "home": 0,
+     "probability": 5.1
     }
    ],
    "matches_used": {
@@ -562,42 +581,42 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 72.9,
+   "over_2_5": 69.3,
    "score_grid": [
     [
-     2.3,
+     2.8,
+     5.1,
      4.6,
-     4.7,
-     3.2,
-     1.6
+     2.8,
+     1.3
     ],
     [
-     4.0,
-     8.1,
-     8.2,
-     5.5,
-     2.8
-    ],
-    [
-     3.5,
-     7.1,
-     7.2,
      4.9,
-     2.5
+     8.9,
+     8.1,
+     4.9,
+     2.2
     ],
     [
-     2.1,
-     4.2,
-     4.2,
-     2.9,
-     1.4
+     4.3,
+     7.9,
+     7.1,
+     4.3,
+     2.0
     ],
     [
-     0.9,
+     2.5,
+     4.6,
+     4.2,
+     2.5,
+     1.2
+    ],
+    [
+     1.1,
+     2.0,
      1.8,
-     1.9,
-     1.3,
-     0.6
+     1.1,
+     0.5
     ]
    ],
    "steps": [
@@ -609,24 +628,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 40.8,
+     "away_win": 36.5,
      "detail": "composition officielle",
-     "draw": 21.4,
-     "home_win": 37.9,
+     "draw": 22.0,
+     "home_win": 41.5,
      "label": "Absents et composition"
     },
     {
-     "away_win": 44.7,
+     "away_win": 40.2,
      "detail": "forme : avantage Manchester United FC (11 pts) ; motivation et enjeu : avantage Manchester United FC (20 pts)",
-     "draw": 21.2,
-     "home_win": 34.1,
+     "draw": 22.0,
+     "home_win": 37.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 45.1,
+     "away_win": 40.4,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 20.7,
-     "home_win": 34.2,
+     "draw": 21.6,
+     "home_win": 38.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -639,9 +658,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 44.7,
-     "draw": 21.2,
-     "home_win": 34.1
+     "away_win": 40.2,
+     "draw": 22.0,
+     "home_win": 37.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -840,7 +859,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.44 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
-       "value": 53,
+       "value": 54,
        "weight": 5
       },
       {
@@ -848,7 +867,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -1678,7 +1697,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -2009,5 +2028,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T17:37:23Z"
+ "updated_at": "2026-12-13T17:52:20Z"
 }
