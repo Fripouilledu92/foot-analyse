@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 63,
-    "team": 68
+    "opponent": 62,
+    "team": 59
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 15.1,
-    "draw": 11.7,
-    "home": -26.8
+    "away": 15.6,
+    "draw": 11.9,
+    "home": -27.5
    },
    "implied": {
     "away": 9.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 17.1,
    "model": {
-    "away": 24.6,
-    "draw": 25.9,
-    "home": 49.5
+    "away": 25.1,
+    "draw": 26.1,
+    "home": 48.8
    },
    "odds": {
     "away": 9,
@@ -232,56 +232,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 17.1,
-   "away_win": 24.6,
+   "away_clean_sheet": 17.5,
+   "away_win": 25.1,
    "base": {
     "away_win": 24.9,
     "draw": 26.1,
     "home_win": 49.0
    },
-   "both_score": 55.0,
+   "both_score": 55.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 0,
-    "goal_shift_pct": 0.8,
+    "goal_shift_pct": -0.4,
     "level_note": null,
-    "motivation_gap": 5
+    "motivation_gap": -3
    },
-   "draw": 25.9,
+   "draw": 26.1,
    "expected_goals": {
-    "away": 1.09,
-    "home": 1.76
+    "away": 1.1,
+    "home": 1.74
    },
-   "home_clean_sheet": 33.7,
-   "home_win": 49.5,
+   "home_clean_sheet": 33.2,
+   "home_win": 48.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 11.2
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.8
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 9.0
+     "probability": 8.8
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 6.3
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -289,38 +289,38 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.3,
+   "over_2_5": 54.1,
    "score_grid": [
     [
      5.8,
-     6.3,
-     3.4,
-     1.2,
-     0.3
+     6.4,
+     3.5,
+     1.3,
+     0.4
     ],
     [
-     10.2,
-     11.1,
-     6.0,
-     2.2,
+     10.1,
+     11.2,
+     6.1,
+     2.3,
      0.6
     ],
     [
-     9.0,
-     9.8,
-     5.3,
-     1.9,
+     8.8,
+     9.7,
+     5.4,
+     2.0,
      0.5
     ],
     [
-     5.3,
+     5.1,
      5.7,
      3.1,
      1.1,
      0.3
     ],
     [
-     2.3,
+     2.2,
      2.5,
      1.4,
      0.5,
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.3,
-     "detail": "forme : égalité ; motivation et enjeu : avantage Manchester City FC (5 pts)",
-     "draw": 23.4,
-     "home_win": 53.2,
+     "away_win": 24.0,
+     "detail": "forme : égalité ; motivation et enjeu : avantage Hull City AFC (3 pts)",
+     "draw": 23.6,
+     "home_win": 52.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 24.6,
+     "away_win": 25.1,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 25.9,
-     "home_win": 49.5,
+     "draw": 26.1,
+     "home_win": 48.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 23.3,
-     "draw": 23.4,
-     "home_win": 53.2
+     "away_win": 24.0,
+     "draw": 23.6,
+     "home_win": 52.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -373,7 +373,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 146,
+    "matches": 147,
     "with_xg": 140
    }
   },
@@ -576,15 +576,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.68 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.36 but par match sur la saison",
-       "value": 52,
+       "raw": "1.68 but de performance par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+       "value": 51,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.29 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.3 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
        "value": 66,
        "weight": 7
       },
@@ -664,8 +664,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 45 % de chances en cas de victoire, 24 % en cas de défaite, soit 21 points d'écart",
-       "value": 54,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 47 % de chances en cas de victoire, 27 % en cas de défaite, soit 20 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -712,7 +712,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 63
+     "value": 62
     },
     "rest_days": 4.8,
     "win_stats": {
@@ -1630,8 +1630,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 67 % de chances en cas de victoire, 44 % en cas de défaite, soit 23 points d'écart",
-       "value": 71,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 64 % de chances en cas de victoire, 48 % en cas de défaite, soit 16 points d'écart",
+       "value": 54,
        "weight": 35
       },
       {
@@ -1678,7 +1678,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 67
+     "value": 62
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1958,5 +1958,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T16:10:58Z"
+ "updated_at": "2026-12-13T16:23:21Z"
 }

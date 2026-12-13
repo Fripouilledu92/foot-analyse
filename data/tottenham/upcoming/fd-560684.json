@@ -365,7 +365,7 @@
      "Fraîcheur"
     ],
     "opponent": 62,
-    "team": 51
+    "team": 53
    }
   },
   "head_to_head": [],
@@ -461,8 +461,8 @@
    "bookmaker": "Moyenne du marché",
    "gap": {
     "away": -22.2,
-    "draw": 5.4,
-    "home": 16.8
+    "draw": 5.5,
+    "home": 16.7
    },
    "implied": {
     "away": 53.8,
@@ -472,8 +472,8 @@
    "margin_pct": 6.7,
    "model": {
     "away": 31.6,
-    "draw": 30.8,
-    "home": 37.6
+    "draw": 30.9,
+    "home": 37.5
    },
    "odds": {
     "away": 1.74,
@@ -496,7 +496,7 @@
      "home": 4.1
     }
    },
-   "seen_at": "2026-12-13T16:10:55Z",
+   "seen_at": "2026-12-13T16:23:19Z",
    "stale": null
   },
   "match": {
@@ -509,7 +509,7 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.3,
+   "away_clean_sheet": 33.4,
    "away_win": 31.6,
    "base": {
     "away_win": 32.5,
@@ -521,24 +521,24 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -2,
-    "goal_shift_pct": -2.0,
+    "goal_shift_pct": -1.7,
     "level_note": null,
-    "motivation_gap": -11
+    "motivation_gap": -9
    },
-   "draw": 30.8,
+   "draw": 30.9,
    "expected_goals": {
     "away": 0.97,
     "home": 1.1
    },
-   "home_clean_sheet": 37.9,
-   "home_win": 37.6,
+   "home_clean_sheet": 37.8,
+   "home_win": 37.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 13.9
+     "probability": 13.8
     },
     {
      "away": 1,
@@ -553,7 +553,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 12.2
+     "probability": 12.3
     },
     {
      "away": 0,
@@ -570,15 +570,15 @@
    "score_grid": [
     [
      12.6,
-     12.2,
-     5.9,
+     12.3,
+     6.0,
      1.9,
      0.5
     ],
     [
-     13.9,
+     13.8,
      13.5,
-     6.5,
+     6.6,
      2.1,
      0.5
     ],
@@ -613,17 +613,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 31.6,
-     "detail": "forme : avantage Hull City AFC (2 pts) ; motivation et enjeu : avantage Hull City AFC (11 pts)",
+     "away_win": 31.7,
+     "detail": "forme : avantage Hull City AFC (2 pts) ; motivation et enjeu : avantage Hull City AFC (9 pts)",
      "draw": 30.1,
-     "home_win": 38.3,
+     "home_win": 38.1,
      "label": "Forme et motivation"
     },
     {
      "away_win": 31.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 30.8,
-     "home_win": 37.6,
+     "draw": 30.9,
+     "home_win": 37.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -636,9 +636,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 31.6,
+     "away_win": 31.7,
      "draw": 30.1,
-     "home_win": 38.3
+     "home_win": 38.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -650,7 +650,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 146,
+    "matches": 147,
     "with_xg": 140
    }
   },
@@ -853,15 +853,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.68 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.36 but par match sur la saison",
-       "value": 52,
+       "raw": "1.68 but de performance par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+       "value": 51,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.29 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.3 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
        "value": 66,
        "weight": 7
       },
@@ -941,7 +941,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 39 % de chances en cas de victoire, 23 % en cas de défaite, soit 16 points d'écart",
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 42 % de chances en cas de victoire, 26 % en cas de défaite, soit 16 points d'écart",
        "value": 43,
        "weight": 35
       },
@@ -2010,15 +2010,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.23 but de performance par match sur les 3 derniers, 1.27 attendu contre ces adversaires ; 1.14 but par match sur la saison",
-       "value": 46,
+       "raw": "1.23 but de performance par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 1.14 but par match sur la saison",
+       "value": 45,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.75 but de performance encaissé par match sur les 3 derniers, 1.16 attendu contre ces adversaires ; 0.93 encaissé par match sur la saison",
+       "raw": "0.75 but de performance encaissé par match sur les 3 derniers, 1.18 attendu contre ces adversaires ; 0.93 encaissé par match sur la saison",
        "value": 79,
        "weight": 7
       },
@@ -2098,8 +2098,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 21 % de chances en cas de victoire, 10 % en cas de défaite, soit 11 points d'écart",
-       "value": 33,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 22 % de chances en cas de victoire, 9 % en cas de défaite, soit 13 points d'écart",
+       "value": 37,
        "weight": 35
       },
       {
@@ -2146,7 +2146,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 60
+     "value": 62
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -2340,13 +2340,13 @@
  "key": "fd-560684",
  "kickoff": "2026-12-14T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Hull City dispose d'une attaque efficace et s'appuie sur une bonne solidité à domicile. L'équipe concède toutefois un nombre important de tirs par match.",
+  "adversaire_fr": "Hull City AFC s'appuie sur une efficacité offensive intéressante et une défense solide. L'équipe reste sur de bons résultats récents en championnat.",
   "available": true,
-  "conclusion_fr": "Hull City et Tottenham affichent des profils proches et un partage des points est tout à fait envisageable. Le niveau de confiance est moyen en raison des incertitudes sur ce duel direct.",
+  "conclusion_fr": "Tottenham Hotspur : tous les joueurs décisifs sont titulaires. Hull City : tous les joueurs décisifs sont titulaires. Le niveau de confiance est moyen en raison des incertitudes sur les dynamiques de forme et les motivations estimées.",
   "confiance": "moyen",
-  "enjeux_fr": "Hull City AFC et Tottenham Hotspur FC visent tous deux une place en Europe. Les deux équipes se tiennent de près au classement de Premier League.",
-  "facts_hash": "1d8772b9dd52",
-  "generated_at": "2026-12-13T12:55:42Z",
+  "enjeux_fr": "Les deux équipes visent une place dans le top 6 européen en Premier League. Hull City AFC et Tottenham Hotspur FC cherchent à conforter leur position au classement lors de cette 15e journée.",
+  "facts_hash": "44596b98aed2",
+  "generated_at": "2026-12-13T16:23:21Z",
   "joueurs_cles": [
    "Oliver McBurnie",
    "Mohamed Belloumi",
@@ -2355,13 +2355,13 @@
    "Jan Paul van Hecke"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le modèle statistique indique un match très serré avec des probabilités de victoire et de nul proches, malgré un léger avantage théorique pour l'équipe à domicile.",
-  "rapport_de_force_fr": "Le rapport de force est très équilibré entre les deux formations. Hull City présente une note de forme légèrement supérieure de 60 contre 57 pour Tottenham.",
-  "scenario_fr": "Le match s'annonce fermé et incertain. Les estimations du modèle statistique donnent une courte avance aux locaux mais prévoient un score serré."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent en partie sur des estimations et les écarts entre les deux équipes sont minimes.",
+  "rapport_de_force_fr": "Le rapport de force est très serré entre les deux formations. Hull City AFC affiche une forme légèrement supérieure à 60 tandis que Tottenham Hotspur FC est à 58, et la motivation est estimée à 62 des deux côtés.",
+  "scenario_fr": "Le modèle statistique prévoit une rencontre équilibrée avec un score étriqué. Les probabilités indiquent une courte avance pour l'équipe à domicile mais le match demeure très incertain."
  },
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T16:10:58Z"
+ "updated_at": "2026-12-13T16:23:21Z"
 }
