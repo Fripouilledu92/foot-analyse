@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 47,
-    "team": 46
+    "opponent": 54,
+    "team": 43
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.9,
-    "draw": -0.4,
-    "home": -2.5
+    "away": 1.9,
+    "draw": -0.2,
+    "home": -1.7
    },
    "implied": {
     "away": 48.7,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.6,
    "model": {
-    "away": 51.6,
-    "draw": 26.0,
-    "home": 22.4
+    "away": 50.6,
+    "draw": 26.2,
+    "home": 23.2
    },
    "odds": {
     "away": 1.76,
@@ -225,46 +225,46 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 38.2,
-   "away_win": 51.6,
+   "away_clean_sheet": 37.7,
+   "away_win": 50.6,
    "base": {
     "away_win": 50.1,
     "draw": 26.4,
     "home_win": 23.5
    },
-   "both_score": 50.4,
+   "both_score": 50.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 13,
-    "goal_shift_pct": 2.5,
+    "goal_shift_pct": 1.0,
     "level_note": null,
-    "motivation_gap": -1
+    "motivation_gap": -11
    },
-   "draw": 26.0,
+   "draw": 26.2,
    "expected_goals": {
-    "away": 1.7,
-    "home": 0.96
+    "away": 1.67,
+    "home": 0.98
    },
-   "home_clean_sheet": 18.4,
-   "home_win": 22.4,
+   "home_clean_sheet": 18.8,
+   "home_win": 23.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 11.9
+     "probability": 11.8
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.4
+     "probability": 11.6
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 10.1
+     "probability": 9.9
     },
     {
      "away": 2,
@@ -274,7 +274,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 7.0
+     "probability": 7.1
     }
    ],
    "matches_used": {
@@ -282,34 +282,34 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.6,
+   "over_2_5": 49.3,
    "score_grid": [
     [
-     7.0,
-     11.9,
-     10.1,
-     5.7,
-     2.4
-    ],
-    [
-     6.7,
-     11.4,
-     9.7,
+     7.1,
+     11.8,
+     9.9,
      5.5,
      2.3
     ],
     [
-     3.2,
-     5.5,
+     6.9,
+     11.6,
+     9.7,
+     5.4,
+     2.2
+    ],
+    [
+     3.4,
+     5.6,
      4.7,
      2.6,
      1.1
     ],
     [
-     1.0,
+     1.1,
      1.8,
      1.5,
-     0.8,
+     0.9,
      0.4
     ],
     [
@@ -329,17 +329,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 54.6,
-     "detail": "forme : avantage Club Atlético de Madrid (13 pts) ; motivation et enjeu : avantage RC Celta de Vigo (1 pts)",
-     "draw": 24.1,
-     "home_win": 21.3,
+     "away_win": 53.6,
+     "detail": "forme : avantage Club Atlético de Madrid (13 pts) ; motivation et enjeu : avantage RC Celta de Vigo (11 pts)",
+     "draw": 24.3,
+     "home_win": 22.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 51.6,
+     "away_win": 50.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 26.0,
-     "home_win": 22.4,
+     "draw": 26.2,
+     "home_win": 23.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +352,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 54.6,
-     "draw": 24.1,
-     "home_win": 21.3
+     "away_win": 53.6,
+     "draw": 24.3,
+     "home_win": 22.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -366,7 +366,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 158,
+    "matches": 159,
     "with_xg": 151
    }
   },
@@ -605,7 +605,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 30,
        "weight": 5
       },
@@ -653,8 +653,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
@@ -669,8 +669,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 88 % de chances en cas de victoire, 80 % en cas de défaite, soit 8 points d'écart",
-       "value": 35,
+       "raw": "objectif le plus en jeu : Maintien ; 89 % de chances en cas de victoire, 76 % en cas de défaite, soit 13 points d'écart",
+       "value": 49,
        "weight": 35
       },
       {
@@ -717,7 +717,7 @@
      "confidence": "faible",
      "coverage_pct": 76,
      "kind": "estimation",
-     "value": 47
+     "value": 54
     },
     "rest_days": 5.8,
     "win_stats": {
@@ -913,7 +913,7 @@
      "4e (dernière place en Ligue des champions)": -18,
      "6e (Europe)": -11
     },
-    "position": 16,
+    "position": 17,
     "teams": 20,
     "won": 2
    }
@@ -1097,7 +1097,7 @@
      "impact": "moyen",
      "nb_sources": 20,
      "personnes": [
-      "Dodô",
+      "Dodò",
       "Giay",
       "Moretto"
      ],
@@ -1582,7 +1582,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "5-6 contre Real Betis Balompié, buts attendus 3.35 à 1.84 ; 1-1 contre PSV, buts attendus 1.49 à 1.10 (estimés d’après les tirs) ; 2-2 contre Valencia CF, buts attendus inconnus",
-       "value": 67,
+       "value": 68,
        "weight": 10
       },
       {
@@ -1605,7 +1605,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.47 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.91 but par match sur la saison",
+       "raw": "2.47 but de performance par match sur les 3 derniers, 1.59 attendu contre ces adversaires ; 1.91 but par match sur la saison",
        "value": 76,
        "weight": 7
       },
@@ -1629,7 +1629,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
        "value": 60,
        "weight": 5
       },
@@ -1693,8 +1693,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 97 % de chances en cas de victoire, 92 % en cas de défaite, soit 6 points d'écart",
-       "value": 26,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 98 % de chances en cas de victoire, 95 % en cas de défaite, soit 3 points d'écart",
+       "value": 19,
        "weight": 35
       },
       {
@@ -1741,7 +1741,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 53
+     "value": 51
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -2027,5 +2027,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T17:23:09Z"
+ "updated_at": "2026-12-13T17:37:23Z"
 }
