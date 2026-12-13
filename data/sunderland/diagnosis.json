@@ -986,6 +986,15 @@
   "form_home_last5": {
    "detail": [
     {
+     "competition": "PL",
+     "date": "2026-10-25T16:30:00Z",
+     "goals_against": 0,
+     "goals_for": 0,
+     "home": true,
+     "opponent": "Leeds United FC",
+     "result": "N"
+    },
+    {
      "competition": "EL",
      "date": "2026-11-05T20:00:00Z",
      "goals_against": 2,
@@ -1020,25 +1029,25 @@
      "home": true,
      "opponent": "Tottenham Hotspur FC",
      "result": "D"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-13T14:00:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "Nottingham Forest FC",
-     "result": "N"
     }
    ],
-   "goals_against": 7,
-   "goals_for": 4,
+   "goals_against": 5,
+   "goals_for": 2,
    "matches": 5,
    "points": 5,
-   "sequence": "DVNDN"
+   "sequence": "NDVND"
   },
   "form_last5": {
    "detail": [
+    {
+     "competition": "EL",
+     "date": "2026-11-26T20:00:00Z",
+     "goals_against": 1,
+     "goals_for": 1,
+     "home": true,
+     "opponent": "Jagiellonia Białystok",
+     "result": "N"
+    },
     {
      "competition": "PL",
      "date": "2026-11-29T14:05:00Z",
@@ -1074,27 +1083,18 @@
      "home": false,
      "opponent": "Milan",
      "result": "D"
-    },
-    {
-     "competition": "PL",
-     "date": "2026-12-13T14:00:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "Nottingham Forest FC",
-     "result": "N"
     }
    ],
-   "goals_against": 9,
-   "goals_for": 4,
+   "goals_against": 8,
+   "goals_for": 3,
    "matches": 5,
    "points": 4,
-   "sequence": "DDVDN"
+   "sequence": "NDDVD"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-13T14:00:00Z",
-    "match": "2-2 contre Nottingham Forest FC",
+    "date": "2026-12-10T20:00:00Z",
+    "match": "0-3 contre Milan",
     "value": 42
    },
    "components": [
@@ -1102,23 +1102,23 @@
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "4 pts sur 9 ; adversaires : Newcastle United FC (moyen), Milan (fort), Nottingham Forest FC (moyen)",
-     "value": 45,
+     "raw": "3 pts sur 9 ; adversaires : Liverpool FC (fort), Newcastle United FC (moyen), Milan (fort)",
+     "value": 36,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "1-0 contre Newcastle United FC, buts attendus 1.02 à 1.28 ; 0-3 contre Milan, buts attendus 0.94 à 2.08 (estimés d’après les tirs) ; 2-2 contre Nottingham Forest FC, buts attendus inconnus",
-     "value": 43,
+     "raw": "1-2 contre Liverpool FC, buts attendus 0.72 à 2.68 ; 1-0 contre Newcastle United FC, buts attendus 1.02 à 1.28 ; 0-3 contre Milan, buts attendus 0.94 à 2.08 (estimés d’après les tirs)",
+     "value": 34,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.0 pt par match sur 21 matchs",
+     "raw": "1.0 pt par match sur 20 matchs",
      "value": 33,
      "weight": 8
     },
@@ -1126,24 +1126,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 44/100 sur les 3 derniers matchs, 15/100 sur les 3 d'avant",
-     "value": 63,
+     "raw": "performance 35/100 sur les 3 derniers matchs, 23/100 sur les 3 d'avant",
+     "value": 51,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.16 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 0.81 but par match sur la saison",
-     "value": 37,
+     "raw": "0.78 but de performance par match sur les 3 derniers, 1.19 attendu contre ces adversaires ; 0.75 but par match sur la saison",
+     "value": 30,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.73 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.48 encaissé par match sur la saison",
-     "value": 45,
+     "raw": "1.84 but de performance encaissé par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 1.45 encaissé par match sur la saison",
+     "value": 47,
      "weight": 7
     },
     {
@@ -1174,16 +1174,16 @@
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "1.7 pt par match au match suivant une défaite (10 fois)",
-     "value": 57,
+     "raw": "1.78 pt par match au match suivant une défaite (9 fois)",
+     "value": 59,
      "weight": 5
     },
     {
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.53 but d'écart par match en seconde période",
-     "value": 34,
+     "raw": "-0.57 but d'écart par match en seconde période",
+     "value": 33,
      "weight": 6
     },
     {
@@ -1206,15 +1206,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-     "value": 60,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 46
+   "value": 43
   },
   "internal_issues": [
    {
@@ -1299,8 +1299,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Maintien ; 71 % de chances en cas de victoire, 48 % en cas de défaite, soit 23 points d'écart",
-     "value": 80,
+     "raw": "objectif le plus en jeu : Maintien ; 68 % de chances en cas de victoire, 48 % en cas de défaite, soit 20 points d'écart",
+     "value": 70,
      "weight": 35
     },
     {
@@ -1323,8 +1323,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "1 défaite(s) de suite",
+     "value": 42,
      "weight": 12
     },
     {
@@ -1350,7 +1350,7 @@
    "kickoff": "2026-12-20T14:00:00Z",
    "kind": "estimation",
    "opponent": "Crystal Palace FC",
-   "value": 73
+   "value": 69
   },
   "players_in_form": [
    {
@@ -1516,16 +1516,16 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 61.1
+      "probability": 59.1
      }
     ]
    }
   },
   "season_record": {
-   "goals_against": 31,
-   "goals_for": 17,
-   "played": 21,
-   "sequence": "DVNDVDDVDNNDDVNNDDVDN"
+   "goals_against": 29,
+   "goals_for": 15,
+   "played": 20,
+   "sequence": "DVNDVDDVDNNDDVNNDDVD"
   },
   "staff": {
    "coach": "Regis Le Bris",
@@ -1581,8 +1581,8 @@
    }
   },
   "style": {
-   "close_pct": 67,
-   "goals_per_match": 2.0,
+   "close_pct": 58,
+   "goals_per_match": 1.83,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1619,44 +1619,44 @@
      "won": 2
     },
     "PL": {
-     "clean_sheet_pct": 33.3,
-     "draw": 4,
-     "failed_to_score_pct": 40.0,
-     "goals_against_per_game": 1.53,
-     "goals_for_per_game": 0.8,
+     "clean_sheet_pct": 35.7,
+     "draw": 3,
+     "failed_to_score_pct": 42.9,
+     "goals_against_per_game": 1.5,
+     "goals_for_per_game": 0.71,
      "lost": 8,
-     "played": 15,
-     "points_per_game": 0.87,
-     "scored_2_plus_pct": 13.3,
-     "unbeaten_pct": 46.7,
-     "win_pct": 20.0,
+     "played": 14,
+     "points_per_game": 0.86,
+     "scored_2_plus_pct": 7.1,
+     "unbeaten_pct": 42.9,
+     "win_pct": 21.4,
      "won": 3
     }
    },
    "home": {
-    "clean_sheet_pct": 40.0,
-    "draw": 3,
-    "failed_to_score_pct": 50.0,
-    "goals_against_per_game": 1.1,
-    "goals_for_per_game": 0.6,
+    "clean_sheet_pct": 44.4,
+    "draw": 2,
+    "failed_to_score_pct": 55.6,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 0.44,
     "lost": 4,
-    "played": 10,
-    "points_per_game": 1.2,
-    "scored_2_plus_pct": 10.0,
-    "unbeaten_pct": 60.0,
-    "win_pct": 30.0,
+    "played": 9,
+    "points_per_game": 1.22,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 55.6,
+    "win_pct": 33.3,
     "won": 3
    },
    "last10": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 40.0,
     "draw": 3,
-    "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 1.5,
-    "goals_for_per_game": 0.7,
+    "failed_to_score_pct": 50.0,
+    "goals_against_per_game": 1.3,
+    "goals_for_per_game": 0.5,
     "lost": 5,
     "played": 10,
     "points_per_game": 0.9,
-    "scored_2_plus_pct": 10.0,
+    "scored_2_plus_pct": 0.0,
     "unbeaten_pct": 50.0,
     "win_pct": 20.0,
     "won": 2
@@ -1665,50 +1665,50 @@
     "clean_sheet_pct": 20.0,
     "draw": 1,
     "failed_to_score_pct": 40.0,
-    "goals_against_per_game": 1.8,
-    "goals_for_per_game": 0.8,
+    "goals_against_per_game": 1.6,
+    "goals_for_per_game": 0.6,
     "lost": 3,
     "played": 5,
     "points_per_game": 0.8,
-    "scored_2_plus_pct": 20.0,
+    "scored_2_plus_pct": 0.0,
     "unbeaten_pct": 40.0,
     "win_pct": 20.0,
     "won": 1
    },
    "overall": {
-    "clean_sheet_pct": 28.6,
-    "draw": 6,
-    "failed_to_score_pct": 38.1,
-    "goals_against_per_game": 1.48,
-    "goals_for_per_game": 0.81,
+    "clean_sheet_pct": 30.0,
+    "draw": 5,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 1.45,
+    "goals_for_per_game": 0.75,
     "lost": 10,
-    "played": 21,
+    "played": 20,
     "points_per_game": 1.0,
-    "scored_2_plus_pct": 14.3,
-    "unbeaten_pct": 52.4,
-    "win_pct": 23.8,
+    "scored_2_plus_pct": 10.0,
+    "unbeaten_pct": 50.0,
+    "win_pct": 25.0,
     "won": 5
    },
    "streaks": {
-    "current_losses": 0,
-    "current_unbeaten": 1,
-    "current_winless": 2,
+    "current_losses": 1,
+    "current_unbeaten": 0,
+    "current_winless": 1,
     "current_wins": 0,
     "longest_unbeaten": 3,
     "longest_wins": 1
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 33.3,
-    "draw": 2,
-    "failed_to_score_pct": 33.3,
-    "goals_against_per_game": 1.5,
-    "goals_for_per_game": 0.83,
+    "clean_sheet_pct": 40.0,
+    "draw": 1,
+    "failed_to_score_pct": 40.0,
+    "goals_against_per_game": 1.4,
+    "goals_for_per_game": 0.6,
     "lost": 3,
-    "played": 6,
-    "points_per_game": 0.83,
-    "scored_2_plus_pct": 16.7,
-    "unbeaten_pct": 50.0,
-    "win_pct": 16.7,
+    "played": 5,
+    "points_per_game": 0.8,
+    "scored_2_plus_pct": 0.0,
+    "unbeaten_pct": 40.0,
+    "win_pct": 20.0,
     "won": 1
    },
    "vs_top_half": {
@@ -1733,5 +1733,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sunderland AFC",
- "updated_at": "2026-12-13T16:23:21Z"
+ "updated_at": "2026-12-13T16:38:09Z"
 }
