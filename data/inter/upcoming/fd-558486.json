@@ -559,7 +559,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.42",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
        "value": 0,
        "weight": 5
       },
@@ -583,8 +583,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.33 but d'écart par match en seconde période",
-       "value": 40,
+       "raw": "-0.36 but d'écart par match en seconde période",
+       "value": 39,
        "weight": 6
       },
       {
@@ -862,6 +862,34 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "avant-match-inter-torino",
+     "confirme": true,
+     "date": "2026-12-13",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Aleksandar Stankovic",
+      "Ange-Yoan Bonny",
+      "Benjamin Pavard",
+      "Cristian Chivu",
+      "Federico Dimarco",
+      "Filip Stankovic",
+      "John Stones",
+      "Lautaro Martinez",
+      "Luka Sucic",
+      "Manuel Akanji",
+      "Marcus Thuram",
+      "Nicolo Barella",
+      "Pio Esposito",
+      "Provedel",
+      "Yann Bisseck"
+     ],
+     "resume": "Compositions officielles d'Inter-Torino avec Chivu qui titularise Pio Esposito et Lautaro Martinez.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "blessure",
      "cle": "bilanjanoueurs-physique-akanji-sucic",
      "confirme": false,
@@ -875,28 +903,6 @@
       "Petar Sucic"
      ],
      "resume": "Manuel Akanji et Petar Sucic sont les seuls joueurs de l'Inter à n'avoir jamais connu de blessure depuis leur arrivée, devenant indispensables pour l'entraîneur Cristian Chivu face aux nombreux pépins physiques de l'effectif.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-inter-torino",
-     "confirme": true,
-     "date": "2026-12-13",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 8,
-     "personnes": [
-      "Ange-Yoan Bonny",
-      "Cristian Chivu",
-      "Filip Stankovic",
-      "John Stones",
-      "Lautaro Martinez",
-      "Marcus Thuram",
-      "Pio Esposito",
-      "Provedel",
-      "Yann Bisseck"
-     ],
-     "resume": "L'Inter s'apprête à aligner la paire Pio Esposito et Lautaro Martinez titulaire face au Torino, affichant de meilleures statistiques que le duo ThuLa.",
      "ton": "positif"
     },
     {
@@ -1685,8 +1691,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
-       "value": 60,
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "value": 61,
        "weight": 5
       },
       {
@@ -2092,5 +2098,5 @@
  "opponent": "US Lecce",
  "opponent_fd_id": 5890,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T13:08:26Z"
+ "updated_at": "2026-12-13T13:23:11Z"
 }

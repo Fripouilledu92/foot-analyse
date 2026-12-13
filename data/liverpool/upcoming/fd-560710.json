@@ -4,9 +4,9 @@
   "absences": null,
   "breaking": [
    {
-    "confirmed": false,
-    "detail": "Mise à jour en direct : Liverpool accueille Leeds sans Virgil van Dijk.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "confirmed": true,
+    "detail": "Une blessure met fin à la série de Van Dijk.",
+    "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-van-dijk-genou",
     "kind": "presse",
     "level": "fort",
@@ -14,6 +14,11 @@
      {
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ2hILS14WGhnWG9Cd2M3Y1FPT3FocU5EcjZUV3duOUVyRTR3WjVTdDI2Q2ZqejE4S1hIR1IxZllyN0pkLVYxMklvUXA4M2FCWnk1WlF6RURBdU94UC15bkFZNkx5MVBabEJyVmxfa1hzUC0wckxKRHBnRWJsZVRfZXptdWdGRU5uZUg4Y0JSOXNsSEsyM2hFRmJYSHNwLXVFbVQ2bw?oc=5",
       "media": "ESPN",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/premier-league/20261212/1004262235/lesion-pone-racha-dijk.html",
+      "media": "Mundo Deportivo",
       "reliability": "reconnu"
      }
     ],
@@ -194,7 +199,7 @@
      "Fraîcheur"
     ],
     "opponent": 63,
-    "team": 57
+    "team": 56
    }
   },
   "head_to_head": [],
@@ -210,8 +215,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 31.9,
-   "away_win": 36.0,
+   "away_clean_sheet": 31.8,
+   "away_win": 35.9,
    "base": {
     "away_win": 37.4,
     "draw": 29.1,
@@ -222,17 +227,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -9,
-    "goal_shift_pct": -2.7,
+    "goal_shift_pct": -2.8,
     "level_note": null,
-    "motivation_gap": -6
+    "motivation_gap": -7
    },
    "draw": 29.2,
    "expected_goals": {
     "away": 1.17,
-    "home": 1.14
+    "home": 1.15
    },
    "home_clean_sheet": 31.1,
-   "home_win": 34.8,
+   "home_win": 34.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -272,7 +277,7 @@
     [
      9.9,
      11.6,
-     6.8,
+     6.7,
      2.6,
      0.8
     ],
@@ -314,17 +319,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 36.5,
-     "detail": "forme : avantage Hull City AFC (9 pts) ; motivation et enjeu : avantage Hull City AFC (6 pts)",
+     "away_win": 36.4,
+     "detail": "forme : avantage Hull City AFC (9 pts) ; motivation et enjeu : avantage Hull City AFC (7 pts)",
      "draw": 28.3,
-     "home_win": 35.2,
+     "home_win": 35.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 36.0,
+     "away_win": 35.9,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 29.2,
-     "home_win": 34.8,
+     "home_win": 34.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -337,9 +342,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 36.5,
+     "away_win": 36.4,
      "draw": 28.3,
-     "home_win": 35.2
+     "home_win": 35.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -578,7 +583,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -895,25 +900,28 @@
   "team": {
    "events": [
     {
-     "categorie": "vie_du_groupe",
+     "categorie": "resultat_match",
      "cle": "avant-match-liverpool-leeds",
      "confirme": true,
      "date": "2026-12-13",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 15,
+     "nb_sources": 49,
      "personnes": [
+      "Alexander Isak",
       "Andoni Iraola",
       "Araujo",
       "Conor Coady",
+      "Daniel Farke",
+      "Florian Wirtz",
       "Gakpo",
       "James Trafford",
+      "Paul Merson",
       "Thomas Hitzlsperger",
-      "Van Dijk",
-      "Wirtz"
+      "Van Dijk"
      ],
-     "resume": "Les problèmes de marquage de buts de Liverpool s'avèrent coûteux pour Iraola.",
-     "ton": "negatif"
+     "resume": "En Premier League, Liverpool est accroché par Leeds.",
+     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -937,11 +945,39 @@
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 8,
+     "nb_sources": 9,
      "personnes": [
       "Dominik Szoboszlai"
      ],
-     "resume": "« Deux points perdus ! » : Dominik Szoboszlai juge Liverpool « brouillon » après le nul face à Everton.",
+     "resume": "Dominik Szoboszlai estime que Liverpool mérite plus et demande des améliorations dans le dernier geste après le match nul contre Leeds.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "liverpool-durte-araujo-fest",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Araujo"
+     ],
+     "resume": "Araujo sauve Liverpool contre le Leeds.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-van-dijk-genou",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Virgil van Dijk"
+     ],
+     "resume": "Une blessure met fin à la série de Van Dijk.",
      "ton": "negatif"
     },
     {
@@ -973,34 +1009,6 @@
      ],
      "resume": "Hors des plans d'Iraola, Endo quittera Liverpool en janvier.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-van-dijk-genou",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Virgil van Dijk"
-     ],
-     "resume": "Mise à jour en direct : Liverpool accueille Leeds sans Virgil van Dijk.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "liverpool-durte-araujo-fest",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Araujo"
-     ],
-     "resume": "Araujo attise le bras de fer entre Liverpool et Barcelone pour son avenir.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1144,21 +1152,6 @@
      ],
      "resume": "Le gardien Alisson va-t-il rester à Liverpool ?",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-gakpo-retour",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Andoni Iraola",
-      "Cody Gakpo"
-     ],
-     "resume": "Andoni Iraola donne des nouvelles majeures sur la blessure de Cody Gakpo avant le match crucial contre Porto.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -1593,7 +1586,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1673,8 +1666,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "12 déclaration(s) : 2 positive(s), 4 négative(s)",
-       "value": 42,
+       "raw": "14 déclaration(s) : 2 positive(s), 5 négative(s)",
+       "value": 39,
        "weight": 25
       },
       {
@@ -1705,7 +1698,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 59
+     "value": 58
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1976,27 +1969,29 @@
  "key": "fd-560710",
  "kickoff": "2026-12-26T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Hull City est invaincu à domicile cette saison en Premier League, cumulant 2 victoires et 5 matchs nuls en 7 réceptions. L'équipe s'appuie sur une défense efficace qui n'encaisse que 0,86 but par rencontre à domicile. Son animation offensive dépend principalement d'Oliver McBurnie (6 buts, 3 passes) et de Mohamed Belloumi (4 buts, 3 passes).",
+  "adversaire_fr": "Hull City s'appuie sur une défense solide et une bonne série de résultats récents. L'équipe à domicile montre de la solidité mais affiche un bilan contrasté lorsqu'elle mène au score. Ses performances face aux équipes du haut de tableau restent mesurées.",
   "available": true,
-  "conclusion_fr": "Des alertes presse non confirmées font état de forfaits possibles côté Liverpool, notamment Virgil van Dijk, Ryan Gravenberch, Alexis Mac Allister et Bradley Barcola. Face à une équipe de Hull City invaincue dans son stade et en meilleure forme comparable, Liverpool devra surmonter ses difficultés offensives récentes. Le match s'annonce particulièrement serré entre deux blocs solides.",
-  "confiance": "faible",
-  "enjeux_fr": "Liverpool occupe la 3e place avec 26 points et lutte pour le top 4 qualificatif en Ligue des champions, voyant ses chances passer de 36 % à 21 % en cas de défaite. Hull City est 10e avec 21 points et dispute les places européennes, son objectif augmentant à 40 % de chances en cas de victoire contre 23 % en cas de revers. La confrontation est donc déterminante pour la trajectoire européenne des deux formations.",
-  "facts_hash": "63e0c9e3c411",
-  "generated_at": "2026-12-13T12:55:42Z",
+  "conclusion_fr": "La blessure de Virgil van Dijk pèse sur la défense de Liverpool, ce qui renforce l'incertitude du match. Le modèle statistique estime les chances de victoire de Hull City à 34.9 %, le match nul à 29.2 % et la victoire de Liverpool à 35.9 %. Ce pronostic comporte une part de risque.",
+  "confiance": "moyen",
+  "enjeux_fr": "Hull City vise une place européenne avec un enjeu fort sur son objectif de saison. Liverpool cherche à se maintenir dans le top quatre pour la Ligue des champions. Les deux équipes ont des points cruciaux à prendre pour conforter leur position.",
+  "facts_hash": "cf184e8cf284",
+  "generated_at": "2026-12-13T13:23:11Z",
   "joueurs_cles": [
    "Alexander Isak",
-   "Oliver McBurnie",
    "Florian Wirtz",
-   "Mohamed Belloumi"
+   "Bradley Barcola",
+   "Oliver McBurnie",
+   "Mohamed Belloumi",
+   "Dominik Szoboszlai"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison de plusieurs données clés à N/A (absences officielles et marché absents) et d'alertes médicales non confirmées. De plus, l'historique des confrontations directes est vide et la note de motivation repose sur une fiabilité réduite.",
-  "rapport_de_force_fr": "D'après les critères comparables, Hull City dispose d'une meilleure forme récente avec une note de 58 contre 49 pour Liverpool, ainsi que d'un léger ascendant mental (63 contre 57). Les Reds restent sur 3 matchs sans victoire toutes compétitions confondues, bien qu'ils performent mieux sur les adversaires communs (1,83 point par match contre 1,42 pour Hull). Les deux formations affichent des styles jugés équilibrés, ce qui resserre l'écart théorique.",
-  "scenario_fr": "Le modèle statistique estime une rencontre très disputée avec 1,14 but attendu pour Hull City et 1,17 pour Liverpool. Les probabilités calculées indiquent 36,0 % de chances de succès pour Liverpool, 34,8 % pour Hull City et 29,2 % pour un match nul. Les scores exacts les plus probables selon l'estimation restent un partage 1-1 (13,2 %) ou un court résultat comme 0-1 (11,6 %)."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations et les statistiques montrent un équilibre presque parfait entre les deux équipes. Les alertes sur l'effectif de Liverpool augmentent également l'imprévisibilité de la rencontre.",
+  "rapport_de_force_fr": "Le modèle statistique montre un rapport de force très équilibré entre les deux formations. Hull City dispose d'une meilleure note de forme récente et d'une motivation légèrement supérieure. Les estimations de buts attendus placent les deux équipes à un niveau comparable.",
+  "scenario_fr": "Le scénario probable s'oriente vers un match disputé et équilibré au milieu de terrain. Les probabilités du modèle penchent légèrement vers un score de parité ou des marges serrées. Les deux équipes devront faire preuve d'efficacité pour faire la différence."
  },
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T13:08:26Z"
+ "updated_at": "2026-12-13T13:23:11Z"
 }

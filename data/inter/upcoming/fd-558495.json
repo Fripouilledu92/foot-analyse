@@ -274,6 +274,40 @@
     "team": "FC Internazionale Milano",
     "time": "2026-12-13T09:59:46Z",
     "title": "Marcus Thuram forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Inter : pas titulaires : Marcus Thuram-Ulien (9 buts, 3 passes, absent du groupe), Carlos Augusto Lobaton (4 buts, 2 passes, absent du groupe), Piotr Zieliński (2 buts, 2 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Inter",
+    "time": "2026-12-13T13:22:53Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Torino : pas titulaires : Giovanni Simeone (2 buts, 1 passes, remplaçant), Sandro Kulenović (2 buts, 0 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Torino",
+    "time": "2026-12-13T13:22:53Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -433,7 +467,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 41,
-    "team": 64
+    "team": 65
    },
    "motivation": {
     "confidence": "faible",
@@ -452,13 +486,125 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-13T13:22:53Z",
+    "coach": null,
+    "factor": 0.889,
+    "formation": null,
+    "goal_share_missing_pct": 22.2,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 5,
+      "name": "Che Adams",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Giovanni Simeone",
+      "status": "remplaçant"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Sandro Kulenović",
+      "status": "remplaçant"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Giovanni Simeone",
+     "Sandro Kulenović"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Duván Zapata",
+     "Rolando Mandragora",
+     "Che Adams",
+     "Lucas Perri",
+     "Ardian Ismajli",
+     "Daniel Bragança",
+     "Nathan Patterson",
+     "Saúl Coco",
+     "Cesare Casadei",
+     "Gvidas Gineitis",
+     "Pietro Comuzzo"
+    ],
+    "summary_fr": "Torino : pas titulaires : Giovanni Simeone (2 buts, 1 passes, remplaçant), Sandro Kulenović (2 buts, 0 passes, remplaçant)",
+    "team": "Torino",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-13T13:22:53Z",
+    "coach": null,
+    "factor": 0.853,
+    "formation": null,
+    "goal_share_missing_pct": 29.4,
+    "key_players": [
+     {
+      "assists": 3,
+      "goals": 9,
+      "name": "Marcus Thuram-Ulien",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 4,
+      "goals": 8,
+      "name": "Lautaro Martínez",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 8,
+      "name": "Francesco Esposito",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 4,
+      "name": "Carlos Augusto Lobaton",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 2,
+      "goals": 2,
+      "name": "Piotr Zieliński",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Marcus Thuram-Ulien",
+     "Carlos Augusto Lobaton",
+     "Piotr Zieliński"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "John Stones",
+     "Federico Dimarco",
+     "Nicolò Barella",
+     "Manuel Akanji",
+     "Benjamin Pavard",
+     "Lautaro Martínez",
+     "Josep Martínez",
+     "Petar Sučić",
+     "Andy Diouf",
+     "Francesco Pio Esposito",
+     "Aleksandar Stanković"
+    ],
+    "summary_fr": "Inter : pas titulaires : Marcus Thuram-Ulien (9 buts, 3 passes, absent du groupe), Carlos Augusto Lobaton (4 buts, 2 passes, absent du groupe), Piotr Zieliński (2 buts, 2 passes, absent du groupe)",
+    "team": "Inter",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 3.1,
-    "draw": 1.1,
-    "home": -4.2
+    "away": 3.4,
+    "draw": 2.3,
+    "home": -5.7
    },
    "implied": {
     "away": 9.3,
@@ -467,9 +613,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 12.4,
-    "draw": 15.4,
-    "home": 72.2
+    "away": 12.7,
+    "draw": 16.6,
+    "home": 70.7
    },
    "odds": {
     "away": 10.11,
@@ -492,7 +638,7 @@
      "home": 1.17
     }
    },
-   "seen_at": "2026-12-13T13:08:18Z",
+   "seen_at": "2026-12-13T13:23:06Z",
    "stale": null
   },
   "match": {
@@ -510,61 +656,61 @@
      "draw": 15.2,
      "home_win": 71.6
     },
-    "factor_away": 1.058,
-    "factor_home": 0.959,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.889,
+    "factor_home": 0.853,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 8.2,
-   "away_win": 12.4,
+   "away_clean_sheet": 10.0,
+   "away_win": 12.7,
    "base": {
     "away_win": 13.2,
     "draw": 15.2,
     "home_win": 71.6
    },
-   "both_score": 58.3,
+   "both_score": 54.4,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 23,
-    "goal_shift_pct": 4.9,
+    "form_gap": 24,
+    "goal_shift_pct": 5.1,
     "level_note": null,
     "motivation_gap": 1
    },
-   "draw": 15.4,
+   "draw": 16.6,
    "expected_goals": {
-    "away": 1.01,
-    "home": 2.5
+    "away": 0.93,
+    "home": 2.31
    },
-   "home_clean_sheet": 36.4,
-   "home_win": 72.2,
+   "home_clean_sheet": 39.6,
+   "home_win": 70.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 1,
-     "home": 2,
-     "probability": 9.5
-    },
-    {
      "away": 0,
      "home": 2,
-     "probability": 9.4
+     "probability": 10.5
     },
     {
      "away": 1,
-     "home": 3,
-     "probability": 7.9
+     "home": 2,
+     "probability": 9.7
     },
     {
      "away": 0,
-     "home": 3,
-     "probability": 7.8
+     "home": 1,
+     "probability": 9.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 7.6
+     "probability": 8.4
+    },
+    {
+     "away": 0,
+     "home": 3,
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -572,42 +718,42 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 68.0,
+   "over_2_5": 62.7,
    "score_grid": [
     [
-     3.0,
-     3.0,
-     1.5,
+     3.9,
+     3.7,
+     1.7,
      0.5,
      0.1
     ],
     [
+     9.1,
+     8.4,
+     3.9,
+     1.2,
+     0.3
+    ],
+    [
+     10.5,
+     9.7,
+     4.5,
+     1.4,
+     0.3
+    ],
+    [
+     8.1,
      7.5,
-     7.6,
-     3.8,
-     1.3,
-     0.3
-    ],
-    [
-     9.4,
-     9.5,
-     4.8,
-     1.6,
-     0.4
-    ],
-    [
-     7.8,
-     7.9,
-     4.0,
-     1.3,
-     0.3
-    ],
-    [
-     4.9,
-     4.9,
-     2.5,
-     0.8,
+     3.5,
+     1.1,
      0.2
+    ],
+    [
+     4.7,
+     4.3,
+     2.0,
+     0.6,
+     0.1
     ]
    ],
    "steps": [
@@ -619,24 +765,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 16.2,
-     "detail": "7 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 17.8,
-     "home_win": 66.0,
+     "away_win": 15.6,
+     "detail": "composition officielle",
+     "draw": 19.3,
+     "home_win": 65.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 13.3,
-     "detail": "forme : avantage FC Internazionale Milano (23 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
-     "draw": 16.9,
-     "home_win": 69.7,
+     "away_win": 13.6,
+     "detail": "forme : avantage FC Internazionale Milano (24 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
+     "draw": 18.1,
+     "home_win": 68.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 12.4,
+     "away_win": 12.7,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 15.4,
-     "home_win": 72.2,
+     "draw": 16.6,
+     "home_win": 70.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -649,9 +795,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 13.3,
-     "draw": 16.9,
-     "home_win": 69.7
+     "away_win": 13.6,
+     "draw": 18.1,
+     "home_win": 68.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -894,7 +1040,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -1200,58 +1346,37 @@
     "won": 4
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-13T09:59:46Z",
-   "link": "https://www.sportsmole.co.uk/football/inter-milan/preview/inter-milan-vs-torino-prediction-team-news-lineups_610979.html",
-   "opponent": {
-    "lines": [
-     1,
-     3,
-     5,
-     2
-    ],
-    "name": "Torino",
-    "xi": [
-     "Perri",
-     "Coco",
-     "Ismajli",
-     "Comuzzo",
-     "Patterson",
-     "Vlasic",
-     "Mandragora",
-     "Casadei",
-     "Fortini",
-     "Adams",
-     "Simeone"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     3,
-     5,
-     2
-    ],
-    "name": "Inter Milan",
-    "xi": [
-     "J. Martinez",
-     "Akanji",
-     "Stones",
-     "Pavard",
-     "Diouf",
-     "Barella",
-     "Stankovic",
-     "Jones",
-     "Dimarco",
-     "Esposito",
-     "L. Martinez"
-    ]
-   },
-   "updated": "13 Dec 2026 09:30"
-  },
+  "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-inter-torino",
+     "confirme": true,
+     "date": "2026-12-13",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Aleksandar Stankovic",
+      "Ange-Yoan Bonny",
+      "Benjamin Pavard",
+      "Cristian Chivu",
+      "Federico Dimarco",
+      "Filip Stankovic",
+      "John Stones",
+      "Lautaro Martinez",
+      "Luka Sucic",
+      "Manuel Akanji",
+      "Marcus Thuram",
+      "Nicolo Barella",
+      "Pio Esposito",
+      "Provedel",
+      "Yann Bisseck"
+     ],
+     "resume": "Compositions officielles d'Inter-Torino avec Chivu qui titularise Pio Esposito et Lautaro Martinez.",
+     "ton": "neutre"
+    },
     {
      "categorie": "blessure",
      "cle": "bilanjanoueurs-physique-akanji-sucic",
@@ -1266,28 +1391,6 @@
       "Petar Sucic"
      ],
      "resume": "Manuel Akanji et Petar Sucic sont les seuls joueurs de l'Inter à n'avoir jamais connu de blessure depuis leur arrivée, devenant indispensables pour l'entraîneur Cristian Chivu face aux nombreux pépins physiques de l'effectif.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-inter-torino",
-     "confirme": true,
-     "date": "2026-12-13",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 8,
-     "personnes": [
-      "Ange-Yoan Bonny",
-      "Cristian Chivu",
-      "Filip Stankovic",
-      "John Stones",
-      "Lautaro Martinez",
-      "Marcus Thuram",
-      "Pio Esposito",
-      "Provedel",
-      "Yann Bisseck"
-     ],
-     "resume": "L'Inter s'apprête à aligner la paire Pio Esposito et Lautaro Martinez titulaire face au Torino, affichant de meilleures statistiques que le duo ThuLa.",
      "ton": "positif"
     },
     {
@@ -2076,8 +2179,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
-       "value": 60,
+       "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "value": 61,
        "weight": 5
       },
       {
@@ -2481,5 +2584,5 @@
  "opponent": "Torino FC",
  "opponent_fd_id": 586,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T13:08:26Z"
+ "updated_at": "2026-12-13T13:23:11Z"
 }

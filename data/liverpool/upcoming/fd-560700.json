@@ -4,9 +4,9 @@
   "absences": null,
   "breaking": [
    {
-    "confirmed": false,
-    "detail": "Mise à jour en direct : Liverpool accueille Leeds sans Virgil van Dijk.",
-    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "confirmed": true,
+    "detail": "Une blessure met fin à la série de Van Dijk.",
+    "effect": "Information prise en compte dans l'analyse.",
     "key": "blessure-van-dijk-genou",
     "kind": "presse",
     "level": "fort",
@@ -14,6 +14,11 @@
      {
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ2hILS14WGhnWG9Cd2M3Y1FPT3FocU5EcjZUV3duOUVyRTR3WjVTdDI2Q2ZqejE4S1hIR1IxZllyN0pkLVYxMklvUXA4M2FCWnk1WlF6RURBdU94UC15bkFZNkx5MVBabEJyVmxfa1hzUC0wckxKRHBnRWJsZVRfZXptdWdGRU5uZUg4Y0JSOXNsSEsyM2hFRmJYSHNwLXVFbVQ2bw?oc=5",
       "media": "ESPN",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.mundodeportivo.com/futbol/premier-league/20261212/1004262235/lesion-pone-racha-dijk.html",
+      "media": "Mundo Deportivo",
       "reliability": "reconnu"
      }
     ],
@@ -615,7 +620,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -918,25 +923,28 @@
   "team": {
    "events": [
     {
-     "categorie": "vie_du_groupe",
+     "categorie": "resultat_match",
      "cle": "avant-match-liverpool-leeds",
      "confirme": true,
      "date": "2026-12-13",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 15,
+     "nb_sources": 49,
      "personnes": [
+      "Alexander Isak",
       "Andoni Iraola",
       "Araujo",
       "Conor Coady",
+      "Daniel Farke",
+      "Florian Wirtz",
       "Gakpo",
       "James Trafford",
+      "Paul Merson",
       "Thomas Hitzlsperger",
-      "Van Dijk",
-      "Wirtz"
+      "Van Dijk"
      ],
-     "resume": "Les problèmes de marquage de buts de Liverpool s'avèrent coûteux pour Iraola.",
-     "ton": "negatif"
+     "resume": "En Premier League, Liverpool est accroché par Leeds.",
+     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -960,11 +968,39 @@
      "date": "2026-12-12",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 8,
+     "nb_sources": 9,
      "personnes": [
       "Dominik Szoboszlai"
      ],
-     "resume": "« Deux points perdus ! » : Dominik Szoboszlai juge Liverpool « brouillon » après le nul face à Everton.",
+     "resume": "Dominik Szoboszlai estime que Liverpool mérite plus et demande des améliorations dans le dernier geste après le match nul contre Leeds.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "liverpool-durte-araujo-fest",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Araujo"
+     ],
+     "resume": "Araujo sauve Liverpool contre le Leeds.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-van-dijk-genou",
+     "confirme": true,
+     "date": "2026-12-12",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Virgil van Dijk"
+     ],
+     "resume": "Une blessure met fin à la série de Van Dijk.",
      "ton": "negatif"
     },
     {
@@ -996,34 +1032,6 @@
      ],
      "resume": "Hors des plans d'Iraola, Endo quittera Liverpool en janvier.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-van-dijk-genou",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Virgil van Dijk"
-     ],
-     "resume": "Mise à jour en direct : Liverpool accueille Leeds sans Virgil van Dijk.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "liverpool-durte-araujo-fest",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Araujo"
-     ],
-     "resume": "Araujo attise le bras de fer entre Liverpool et Barcelone pour son avenir.",
-     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1167,21 +1175,6 @@
      ],
      "resume": "Le gardien Alisson va-t-il rester à Liverpool ?",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-gakpo-retour",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Andoni Iraola",
-      "Cody Gakpo"
-     ],
-     "resume": "Andoni Iraola donne des nouvelles majeures sur la blessure de Cody Gakpo avant le match crucial contre Porto.",
-     "ton": "positif"
     },
     {
      "categorie": "resultat_match",
@@ -1616,7 +1609,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1696,8 +1689,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "12 déclaration(s) : 2 positive(s), 4 négative(s)",
-       "value": 42,
+       "raw": "14 déclaration(s) : 2 positive(s), 5 négative(s)",
+       "value": 39,
        "weight": 25
       },
       {
@@ -1728,7 +1721,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 59
+     "value": 58
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1999,34 +1992,29 @@
  "key": "fd-560700",
  "kickoff": "2026-12-19T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC affiche une bonne solidité défensive avec des performances récentes solides contre des adversaires variés. L'équipe montre une capacité à préserver ses résultats lorsqu'elle mène au score.",
+  "adversaire_fr": "Tottenham Hotspur FC affiche une solide efficacité défensive sur ses derniers matchs. L'équipe concède peu de buts et s'appuie sur une défense performante pour obtenir des résultats.",
   "available": true,
-  "conclusion_fr": "Compte tenu des dynamiques et de l'avantage du terrain, Liverpool FC part favori dans cette estimation. Le niveau de confiance est moyen en raison des incertitudes de forme des deux formations.",
+  "conclusion_fr": "Une blessure met fin à la série de Van Dijk. Le niveau de confiance est moyen en raison de l'incertitude sur les compositions d'équipe et des absences notables. La justification repose sur l'avantage du terrain et la motivation supérieure de Liverpool FC malgré la forme récente de Tottenham Hotspur FC.",
   "confiance": "moyen",
-  "enjeux_fr": "Liverpool FC cherche à conforter sa place dans le top 6 qualificatif pour l'Europe, tandis que Tottenham Hotspur FC vise également cette zone européenne. Les deux équipes se battent pour se rapprocher du podium en Premier League.",
-  "facts_hash": "bb9a58a09e7f",
-  "generated_at": "2026-12-13T13:08:26Z",
+  "enjeux_fr": "Liverpool FC cherche à conforter sa place dans le top 6 et vise une qualification européenne. Tottenham Hotspur FC lutte également pour se rapprocher des places européennes au classement.",
+  "facts_hash": "cf1717398f9d",
+  "generated_at": "2026-12-13T13:23:11Z",
   "joueurs_cles": [
    "Alexander Isak",
-   "Alexis Mac Allister",
-   "Bradley Barcola",
    "Florian Wirtz",
+   "Bradley Barcola",
    "Dominik Szoboszlai",
-   "Víctor Muñoz",
-   "Ronald Araújo",
-   "Cody Gakpo",
    "James Maddison",
-   "Jan Paul van Hecke",
    "Dominic Solanke"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le modèle statistique s'appuie sur des données de forme et de buts cohérentes, mais l'écart de performance récent entre les deux équipes reste mesuré.",
-  "rapport_de_force_fr": "Sur le plan de la forme récente, Tottenham Hotspur FC devance légèrement Liverpool FC. Cependant, Liverpool FC bénéficie d'une meilleure motivation et joue à domicile.",
-  "scenario_fr": "Le modèle statistique anticipe un match équilibré avec un léger avantage pour Liverpool FC à domicile. Les scores les plus probables reflètent une rencontre serrée avec un total de buts modéré."
+  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car les notes de forme et de motivation ont une couverture partielle et plusieurs absences importantes pèsent sur l'analyse.",
+  "rapport_de_force_fr": "Le modèle statistique accorde un avantage à Liverpool FC avec une estimation de 47.3 pourcent de chances de victoire contre 24.9 pourcent pour Tottenham Hotspur FC. La dynamique de forme est légèrement favorable à Tottenham Hotspur FC avec une note de 54 contre 49 pour Liverpool FC, tandis que la motivation est nettement en faveur de Liverpool FC avec 58 contre 42.",
+  "scenario_fr": "Le match devrait être équilibré mais tactique, avec des buts attendus estimés à 1.32 pour Liverpool FC et 0.89 pour Tottenham Hotspur FC. Le modèle privilégie un score serré de type 1-0 ou 1-1."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T13:08:26Z"
+ "updated_at": "2026-12-13T13:23:11Z"
 }
