@@ -911,21 +911,24 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
+     "categorie": "resultat_match",
      "cle": "mainz-freiburg-13-journee",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-13",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 26,
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 40,
      "personnes": [
+      "Becker",
       "Dominik Kohr",
       "Höler",
-      "Igor Matanović",
-      "Vincenzo Grifo"
+      "Igor Matanovic",
+      "Suzuki",
+      "Vincenzo Grifo",
+      "Zentner"
      ],
-     "resume": "Compositions d'équipe pour la rencontre de la 13e journée de Bundesliga entre Mayence 05 et le SC Fribourg.",
-     "ton": "neutre"
+     "resume": "En direct, grâce à un doublé de Matanovic, Fribourg renverse le score à Mayence.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -967,34 +970,6 @@
       "Schuster"
      ],
      "resume": "Fribourg s'impose 2-1 face au Panathinaïkos en Ligue Conférence.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "matanovic-prix-depart-freiburg",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Igor Matanović"
-     ],
-     "resume": "Igor Matanovic intéresse la Juventus et Fribourg demande jusqu'à 60 millions.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "freiburg-statut-spitzenteam",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Julian Schuster"
-     ],
-     "resume": "Julian Schuster s'exprime sur le fait que Fribourg devient l'objet de toutes les envies en Bundesliga.",
      "ton": "positif"
     },
     {
@@ -1389,8 +1364,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
+       "raw": "4 déclaration(s) : 2 positive(s), 1 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1421,7 +1396,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 51
+     "value": 54
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1650,29 +1625,34 @@
  "key": "fd-565897",
  "kickoff": "2026-12-20T14:30:00Z",
  "narrative": {
-  "adversaire_fr": "VfB Stuttgart présente des difficultés défensives notables lors de ses derniers matchs et encaisse davantage de buts à l'extérieur. L'équipe montre toutefois une certaine capacité de rebond après une défaite.",
+  "adversaire_fr": "Le VfB Stuttgart montre des difficultés défensives récentes avec une note d'efficacité défensive de 35. L'équipe a connu plusieurs défaites lors de ses derniers matchs de championnat et de coupe d'Europe.",
   "available": true,
-  "conclusion_fr": "En l'absence de compositions officielles ou d'alertes de dernière minute, le niveau de confiance est moyen. Les estimations du modèle et la dynamique de forme confirment l'ascendant des locaux.",
+  "conclusion_fr": "Le SC Freiburg est favori de cette rencontre de Bundesliga face au VfB Stuttgart. Le modèle statistique donne l'équipe locale largement en tête des estimations pour ce match.",
   "confiance": "moyen",
-  "enjeux_fr": "SC Freiburg vise la Ligue des champions en occupant la quatrième place du classement. VfB Stuttgart cherche à se rapprocher des places européennes en se positionnant à la dixième place.",
-  "facts_hash": "486db17597a1",
-  "generated_at": "2026-12-13T11:06:47Z",
+  "enjeux_fr": "Le SC Freiburg vise une place en Ligue des champions en occupant la troisième position du classement. Le VfB Stuttgart cherche à se rapprocher des places européennes en se positionnant à la dixième place.",
+  "facts_hash": "063cfc666262",
+  "generated_at": "2026-12-14T17:39:57Z",
   "joueurs_cles": [
    "Igor Matanovic",
    "Yuito Suzuki",
    "Maximilian Eggestein",
+   "Yannik Engelhardt",
+   "Derry Scherhant",
    "Ermedin Demirovic",
    "Bilal El Khannouss",
-   "Grischa Prömel"
+   "Josha Vagnoman",
+   "Grischa Prömel",
+   "Maximilian Mittelstädt",
+   "Chris Führich"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car, malgré un net avantage de forme pour SC Freiburg, le football reste incertain et les cotes du modèle statistique demeurent des estimations.",
-  "rapport_de_force_fr": "SC Freiburg dispose d'une note de forme supérieure à celle de son adversaire, affichant une meilleure régularité récente. La motivation des deux équipes est proche, mais l'avantage du classement et le terrain jouent en faveur des locaux.",
-  "scenario_fr": "SC Freiburg devrait dominer les débats grâce à sa solidité à domicile et à ses occasions créées. Le modèle statistique estime une probabilité de victoire pour l'équipe locale, avec des scores probables comme 2-1 ou 2-0."
+  "pourquoi_confiance_fr": "Le niveau de confiance est moyen en raison des écarts marqués dans les notes de forme, bien que la motivation reste proche et que certaines données d'absences soient absentes.",
+  "rapport_de_force_fr": "Le SC Freiburg dispose d'une note de forme supérieure à celle de son adversaire, avec un score de 69 contre 40 pour le VfB Stuttgart. En revanche, la motivation est légèrement à l'avantage du VfB Stuttgart avec 48 contre 43.",
+  "scenario_fr": "Le SC Freiburg devrait dominer les débats grâce à sa meilleure dynamique et son avantage à domicile. Le modèle statistique estime la probabilité d'une victoire du SC Freiburg à environ 64.3 %, contre 16.8 % pour le VfB Stuttgart et 18.9 % pour le match nul."
  },
  "opponent": "VfB Stuttgart",
  "opponent_fd_id": 10,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T16:11:41Z"
+ "updated_at": "2026-12-14T17:39:57Z"
 }

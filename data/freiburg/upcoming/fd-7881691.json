@@ -558,21 +558,24 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
+     "categorie": "resultat_match",
      "cle": "mainz-freiburg-13-journee",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-13",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 26,
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 40,
      "personnes": [
+      "Becker",
       "Dominik Kohr",
       "Höler",
-      "Igor Matanović",
-      "Vincenzo Grifo"
+      "Igor Matanovic",
+      "Suzuki",
+      "Vincenzo Grifo",
+      "Zentner"
      ],
-     "resume": "Compositions d'équipe pour la rencontre de la 13e journée de Bundesliga entre Mayence 05 et le SC Fribourg.",
-     "ton": "neutre"
+     "resume": "En direct, grâce à un doublé de Matanovic, Fribourg renverse le score à Mayence.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -614,34 +617,6 @@
       "Schuster"
      ],
      "resume": "Fribourg s'impose 2-1 face au Panathinaïkos en Ligue Conférence.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "matanovic-prix-depart-freiburg",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Igor Matanović"
-     ],
-     "resume": "Igor Matanovic intéresse la Juventus et Fribourg demande jusqu'à 60 millions.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "freiburg-statut-spitzenteam",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Julian Schuster"
-     ],
-     "resume": "Julian Schuster s'exprime sur le fait que Fribourg devient l'objet de toutes les envies en Bundesliga.",
      "ton": "positif"
     },
     {
@@ -1036,8 +1011,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
+       "raw": "4 déclaration(s) : 2 positive(s), 1 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1068,7 +1043,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 65
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1296,27 +1271,29 @@
  "key": "fd-7881691",
  "kickoff": "2026-12-17T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Kauno Žalgiris affiche un bilan d'une victoire et trois défaites dans la compétition, avec une défense perméable encaissant 2,5 buts par match. L'équipe a toutefois remporté une victoire à domicile 2-0 contre Riga. Les informations détaillées sur l'effectif, la qualité de jeu et les buteurs de cette formation sont N/A.",
+  "adversaire_fr": "Kauno Žalgiris présente des difficultés défensives importantes avec une moyenne de 2.5 buts encaissés par match sur la saison en Ligue Conférence. L'équipe reste sur une défaite 3-1 contre Egnatia.",
   "available": true,
-  "conclusion_fr": "N/A pour la composition officielle et aucune alerte breaking à signaler. SC Freiburg part favori au regard de sa dynamique et de ses statistiques globales, malgré un enjeu supérieur côté lituanien. Une victoire ou un résultat positif des Allemands reste le dénouement le plus probable selon les estimations.",
+  "conclusion_fr": "SC Freiburg est estimé favori par le modèle statistique avec une probabilité de victoire de 50.4 pour cent contre 26.2 pour cent pour Kauno Žalgiris.",
   "confiance": "faible",
-  "enjeux_fr": "SC Freiburg occupe la 18e place avec 6 points et vise une qualification en barrages, estimée à 100 % en cas de victoire contre 85 % en cas de défaite. Pour Kauno Žalgiris, 32e avec 3 points, le match est décisif : une victoire offre 65 % de chances de barrages, tandis qu'une défaite réduit cette probabilité à 0 %. La pression comptable repose donc principalement sur le club lituanien.",
-  "facts_hash": "3ebfd23b4320",
-  "generated_at": "2026-12-13T14:09:52Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "SC Freiburg cherche à conforter sa position en Ligue Conférence pour atteindre les barrages. Kauno Žalgiris joue également sa survie dans cette course aux barrages avec un enjeu très fort.",
+  "facts_hash": "d6e3d1ebf0f0",
+  "generated_at": "2026-12-14T17:39:57Z",
   "joueurs_cles": [
    "Igor Matanovic",
    "Yuito Suzuki",
    "Maximilian Eggestein",
+   "Yannik Engelhardt",
    "Derry Scherhant"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison du manque important de données pour Kauno Žalgiris (buteurs, qualité de jeu et historique complet notés N/A). De plus, l'indice de confiance du modèle statistique ainsi que celui de la note de motivation sont tous deux indiqués comme faibles.",
-  "rapport_de_force_fr": "Sur les critères comparables, le SC Freiburg présente un net avantage de forme noté à 56 contre 35 pour son adversaire. En revanche, l'indice de motivation comparable favorise très largement Kauno Žalgiris avec 88 contre 58 pour Fribourg. Selon le modèle statistique, la victoire à l'extérieur de Fribourg est estimée à 48,8 % contre 27,5 % pour l'équipe à domicile.",
-  "scenario_fr": "Le modèle statistique estime à 56,7 % la probabilité d'un match à plus de 2,5 buts et à 58,2 % le fait que les deux formations marquent. Les scores les plus probables d'après ces estimations sont 1-1 (11,1 %) et 1-2 (9,5 %). Fribourg devrait faire valoir son efficacité offensive face aux largesses défensives lituaniennes."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car l'écart de forme est net en faveur de SC Freiburg, mais la motivation et l'enjeu sont très élevés pour Kauno Žalgiris à domicile.",
+  "rapport_de_force_fr": "SC Freiburg possède une note de forme supérieure à son adversaire. En revanche, Kauno Žalgiris bénéficie d'une motivation estimée plus élevée d'après le modèle.",
+  "scenario_fr": "SC Freiburg devrait confisquer le ballon et se créer des occasions grâce à sa supériorité de forme. Kauno Žalgiris tentera de résister en s'appuyant sur sa fraîcheur physique et sa forte motivation."
  },
  "opponent": "Kauno Žalgiris",
  "opponent_fd_id": 765655,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-14T16:11:41Z"
+ "updated_at": "2026-12-14T17:39:57Z"
 }
