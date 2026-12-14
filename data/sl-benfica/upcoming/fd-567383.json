@@ -526,7 +526,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.75 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
+       "raw": "1.75 pt par match en menant à la mi-temps (4 matchs), moyenne 2.42",
        "value": 36,
        "weight": 5
       },
@@ -814,21 +814,51 @@
   "team": {
    "events": [
     {
-     "categorie": "resultat_match",
+     "categorie": "avant_match",
      "cle": "sc-braga-difficulte-benfica",
      "confirme": true,
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 38,
+     "nb_sources": 49,
      "personnes": [
       "Andreas Schjelderup",
       "Claudio Echeverri",
-      "Joao Palhinha",
+      "João Palhinha",
       "Lenglet",
       "Marco Silva"
      ],
-     "resume": "Benfica bat Braga 3-2 en Liga Portugal Betclic.",
+     "resume": "Benfica contre le Sporting Braga en direct.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "premiere-echeverri-benfica-famalicao",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "élevée (source officielle)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Claudio Echeverri"
+     ],
+     "resume": "La merveille de Claudio Echeverri avec le Benfica.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "benfica-braga-match",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Diablito Echeverri",
+      "João Palhinha",
+      "Schjelderup"
+     ],
+     "resume": "But de Echeverri à la 58e minute lors de la rencontre SL Benfica contre SC Braga (2-1).",
      "ton": "positif"
     },
     {
@@ -872,20 +902,6 @@
      ],
      "resume": "Porto s'impose à la 85e minute et prend six points d'avance sur Benfica au classement de la Liga Portugal.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "premiere-echeverri-benfica-famalicao",
-     "confirme": true,
-     "date": "2026-12-14",
-     "fiabilite": "élevée (source officielle)",
-     "impact": "moyen",
-     "nb_sources": 9,
-     "personnes": [
-      "Claudio Echeverri"
-     ],
-     "resume": "La merveille de Claudio Echeverri avec le Benfica.",
-     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -1257,20 +1273,6 @@
      ],
      "resume": "Résumé de la Ligue Europa : Benfica 6-1 OFI Crète.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "marco-silva-bilan-mitige-benfica",
-     "confirme": false,
-     "date": "2026-12-11",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Marco Silva"
-     ],
-     "resume": "Marco Silva a été le meilleur et le pire qui pouvait arriver au Benfica.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1744,20 +1746,6 @@
      "personnes": [],
      "resume": "Benfica s'impose 2-1 face à Toulouse.",
      "ton": "positif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "compo-benfica-famalicao",
-     "confirme": true,
-     "date": "2026-11-30",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Anatoliy Trubin"
-     ],
-     "resume": "Onze de départ de Benfica Lissabon pour la rencontre face au FC Famalicao.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -1946,7 +1934,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.8 pt par match en menant à la mi-temps (10 matchs), moyenne 2.41",
+       "raw": "2.8 pt par match en menant à la mi-temps (10 matchs), moyenne 2.42",
        "value": 83,
        "weight": 5
       },
@@ -2329,5 +2317,5 @@
  "opponent": "Rio Ave FC",
  "opponent_fd_id": 496,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T22:37:40Z"
+ "updated_at": "2026-12-14T22:48:32Z"
 }
