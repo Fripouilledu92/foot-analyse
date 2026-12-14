@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 8.3,
-    "draw": 2.8,
-    "home": -11.0
+    "away": 6.0,
+    "draw": 3.5,
+    "home": -9.4
    },
    "implied": {
     "away": 19.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 27.8,
-    "draw": 23.2,
-    "home": 49.0
+    "away": 25.5,
+    "draw": 23.9,
+    "home": 50.6
    },
    "odds": {
     "away": 4.4,
@@ -225,14 +225,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 15.1,
-   "away_win": 27.8,
+   "away_clean_sheet": 16.6,
+   "away_win": 25.5,
    "base": {
-    "away_win": 30.6,
-    "draw": 23.6,
-    "home_win": 45.8
+    "away_win": 28.0,
+    "draw": 24.5,
+    "home_win": 47.5
    },
-   "both_score": 63.2,
+   "both_score": 57.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -241,105 +241,105 @@
     "level_note": null,
     "motivation_gap": 19
    },
-   "draw": 23.2,
+   "draw": 23.9,
    "expected_goals": {
-    "away": 1.36,
-    "home": 1.89
+    "away": 1.19,
+    "home": 1.79
    },
-   "home_clean_sheet": 25.6,
-   "home_win": 49.0,
+   "home_clean_sheet": 30.6,
+   "home_win": 50.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.0
+     "probability": 10.8
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 9.4
+     "probability": 9.7
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.3
+     "probability": 9.1
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 6.9
+     "probability": 8.2
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 6.8
+     "probability": 6.4
     }
    ],
    "matches_used": {
-    "away": 14,
-    "home": 15
+    "away": 15,
+    "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 63.1,
+   "over_2_5": 57.2,
    "score_grid": [
     [
-     3.9,
-     5.3,
+     5.1,
+     6.0,
      3.6,
-     1.6,
-     0.6
+     1.4,
+     0.4
     ],
     [
-     7.3,
-     10.0,
-     6.8,
-     3.1,
-     1.0
-    ],
-    [
-     6.9,
-     9.4,
+     9.1,
+     10.8,
      6.4,
-     2.9,
-     1.0
+     2.5,
+     0.7
     ],
     [
-     4.4,
-     5.9,
-     4.0,
-     1.8,
-     0.6
+     8.2,
+     9.7,
+     5.7,
+     2.3,
+     0.7
     ],
     [
-     2.1,
-     2.8,
-     1.9,
-     0.9,
-     0.3
+     4.9,
+     5.8,
+     3.4,
+     1.4,
+     0.4
+    ],
+    [
+     2.2,
+     2.6,
+     1.5,
+     0.6,
+     0.2
     ]
    ],
    "steps": [
     {
-     "away_win": 30.6,
+     "away_win": 27.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 22.9,
-     "home_win": 46.6,
+     "draw": 23.8,
+     "home_win": 48.4,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 27.6,
+     "away_win": 25.2,
      "detail": "forme : avantage NEC (38 pts) ; motivation et enjeu : avantage ADO Den Haag (19 pts)",
-     "draw": 22.4,
-     "home_win": 50.0,
+     "draw": 23.2,
+     "home_win": 51.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 27.8,
+     "away_win": 25.5,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 23.2,
-     "home_win": 49.0,
+     "draw": 23.9,
+     "home_win": 50.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +352,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 27.6,
-     "draw": 22.4,
-     "home_win": 50.0
+     "away_win": 25.2,
+     "draw": 23.2,
+     "home_win": 51.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -560,7 +560,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.42",
        "value": 100,
        "weight": 5
       },
@@ -1312,7 +1312,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+       "raw": "2.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.42",
        "value": 41,
        "weight": 5
       },
@@ -1623,5 +1623,5 @@
  "opponent": "NEC",
  "opponent_fd_id": 1915,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-13T23:33:10Z"
+ "updated_at": "2026-12-14T06:43:44Z"
 }
