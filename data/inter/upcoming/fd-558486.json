@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "L'Inter n'a aucun doute et Cristian Chivu n'est pas menacé, le club planifie l'avenir et le mercato avec lui.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "declaration-chivu-avenir",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-dubbi-chivu-discussione-club-programma-mercato-2303670",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-14T15:07:57Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -862,13 +881,27 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "declaration-chivu-avenir",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Cristian Chivu"
+     ],
+     "resume": "L'Inter n'a aucun doute et Cristian Chivu n'est pas menacé, le club planifie l'avenir et le mercato avec lui.",
+     "ton": "positif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "problemes-physiques-stones-inter",
      "confirme": true,
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 8,
+     "nb_sources": 9,
      "personnes": [
       "Cristian Chivu",
       "John Stones"
@@ -918,11 +951,11 @@
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 6,
      "personnes": [
       "Lautaro Martinez"
      ],
-     "resume": "Lautaro affirme qu'ils ne peuvent pas toujours marquer 3 à 4 buts pour gagner et critique l'état désastreux de la pelouse de San Siro.",
+     "resume": "Lautaro Martinez déclare qu'il vaut mieux qu'il se contienne face à une réponse à chaud.",
      "ton": "negatif"
     },
     {
@@ -932,13 +965,14 @@
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 22,
+     "nb_sources": 23,
      "personnes": [
       "Acerbi",
       "Akanji",
       "Capello",
       "Carlos Augusto",
       "Cristian Chivu",
+      "Filip Stankovic",
       "Lautaro Martinez",
       "Pio Esposito",
       "Provedel",
@@ -973,14 +1007,43 @@
      "confirme": true,
      "date": "2026-12-13",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
+     "impact": "moyen",
+     "nb_sources": 5,
      "personnes": [
       "Barella",
-      "Martinez",
+      "Lautaro Martinez",
       "Sucic"
      ],
-     "resume": "Le Torino repasse devant l'Inter 2-1 grâce à un but de Mandragora.",
+     "resume": "Inter-Torino 3-3.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-chivu-apres-torino",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Cristian Chivu",
+      "Lautaro Martinez"
+     ],
+     "resume": "Chivu déclare que ce moment n'est pas favorable et que l'équipe perçoit la difficulté défensive.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-barella-apres-torino",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Nicolo Barella"
+     ],
+     "resume": "Barella déclare que si l'on prend deux buts de loin et un sur corner, il faut se poser des questions.",
      "ton": "negatif"
     },
     {
@@ -1833,8 +1896,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "28 déclaration(s) : 8 positive(s), 6 négative(s)",
-       "value": 54,
+       "raw": "31 déclaration(s) : 8 positive(s), 8 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1865,7 +1928,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 56
+     "value": 55
     },
     "rest_days": 5.2,
     "win_stats": {
@@ -2160,5 +2223,5 @@
  "opponent": "US Lecce",
  "opponent_fd_id": 5890,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T13:09:52Z"
+ "updated_at": "2026-12-14T14:37:20Z"
 }
