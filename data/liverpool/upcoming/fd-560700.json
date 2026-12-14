@@ -900,6 +900,35 @@
    "events": [
     {
      "categorie": "declaration",
+     "cle": "declaration-gerrard-slot-titre-liverpool",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Arne Slot",
+      "Steven Gerrard"
+     ],
+     "resume": "Steven Gerrard répond aux propos d'Arne Slot affirmant que le titre de Liverpool lui a coûté son poste.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-gerrard-manque-efficacite-attaque-liverpool",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Steven Gerrard"
+     ],
+     "resume": "Steven Gerrard estime que Liverpool manque de puissance offensive dans sa course au titre en Premier League.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
      "cle": "iraola-solution-buteux",
      "confirme": false,
      "date": "2026-12-14",
@@ -910,6 +939,33 @@
       "Iraola"
      ],
      "resume": "L'analyse indique qu'Iraola doit trouver une solution pour marquer des buts.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-depasse-liverpool-classement",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Brighton s'empare de la troisième place aux dépens de Liverpool.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-gakpo-difficultes-tactiques-iraola",
+     "confirme": false,
+     "date": "2026-12-13",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Andoni Iraola",
+      "Cody Gakpo"
+     ],
+     "resume": "Cody Gakpo fait une déclaration honnête sur la tactique de Liverpool avant le match de Carabao Cup contre Bournemouth, l'équipe s'adaptant aux exigences d'Andoni Iraola.",
      "ton": "neutre"
     },
     {
@@ -1663,8 +1719,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "14 déclaration(s) : 2 positive(s), 5 négative(s)",
-       "value": 39,
+       "raw": "18 déclaration(s) : 3 positive(s), 6 négative(s)",
+       "value": 42,
        "weight": 25
       },
       {
@@ -1966,29 +2022,27 @@
  "key": "fd-560700",
  "kickoff": "2026-12-19T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC montre une défense solide sur ses derniers matchs, avec notamment de bonnes statistiques dans ce domaine. L'équipe a obtenu des résultats réguliers récemment et reste sur une dynamique d'invincibilité en championnat. Sa qualité offensive reste mesurée mais efficace.",
+  "adversaire_fr": "Tottenham Hotspur FC montre une défense solide avec une efficacité défensive de 80 sur les trois derniers matchs. L'équipe reste sur plusieurs matchs sans encaisser de but en championnat.",
   "available": true,
-  "conclusion_fr": "N/A. Le niveau de confiance est moyen en raison des estimations statistiques et des écarts serrés entre les notes de forme et de motivation des deux formations.",
+  "conclusion_fr": "Malgré une meilleure forme récente de Tottenham Hotspur FC, Liverpool FC bénéficie de l'avantage du terrain et d'une plus forte motivation. Le niveau de confiance est moyen en raison des incertitudes sur les dynamiques et les données partielles.",
   "confiance": "moyen",
-  "enjeux_fr": "Liverpool FC cherche à consolider sa place dans le top six pour viser l'Europe. Tottenham Hotspur FC vise également le même objectif européen et tente de se rapprocher du haut de tableau. Les deux équipes ont un enjeu important en termes de points pour le classement de Premier League.",
-  "facts_hash": "e2006d488e36",
-  "generated_at": "2026-12-14T17:39:57Z",
+  "enjeux_fr": "Liverpool FC lutte pour conserver sa place dans le top 6 européen en Premier League. Tottenham Hotspur FC cherche également à se rapprocher des places européennes au classement.",
+  "facts_hash": "2858ff7e746b",
+  "generated_at": "2026-12-14T19:48:43Z",
   "joueurs_cles": [
    "Alexander Isak",
    "Florian Wirtz",
-   "Bradley Barcola",
-   "Dominik Szoboszlai",
    "James Maddison",
    "Dominic Solanke"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car les indicateurs de forme et les probabilités du modèle montrent un match disputé sans certitude absolue sur l'issue.",
-  "rapport_de_force_fr": "Sur la forme récente, Tottenham Hotspur FC devance légèrement Liverpool FC avec une note de 55 contre 49. En revanche, Liverpool FC dispose d'un avantage en matière de motivation avec une note de 56 contre 41 pour son adversaire. Le modèle statistique donne Liverpool FC favori pour cette rencontre à domicile.",
-  "scenario_fr": "Le modèle statistique anticipe un match équilibré avec un total de buts modéré. Liverpool FC cherchera à imposer son jeu à domicile tandis que Tottenham Hotspur FC s'appuiera sur sa solidité défensive pour contrer. Les scores les plus probables incluent de petites victoires ou un match nul."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les cotes et le modèle statistique montrent un match serré avec des écarts de forme et de motivation modérés entre les deux équipes.",
+  "rapport_de_force_fr": "Le modèle statistique donne Liverpool FC favori à domicile avec une estimation de 46.4 % de chance de victoire. Sur les trois derniers matchs, Tottenham Hotspur FC affiche une meilleure forme, tandis que Liverpool FC dispose d'un avantage en motivation et enjeu.",
+  "scenario_fr": "Le match s'annonce équilibré avec un style de jeu ni fermé ni débridé des deux côtés. Le modèle statistique anticipe des scores probables serrés comme 1-0 ou 1-1."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T19:34:20Z"
+ "updated_at": "2026-12-14T19:48:43Z"
 }
