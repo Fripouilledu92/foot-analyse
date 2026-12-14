@@ -3,6 +3,20 @@
   "absences": [
    {
     "categorie": "blessure",
+    "cle": "blessure-diego-carlos-pectine",
+    "confirme": false,
+    "date": "2026-12-14",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "fort",
+    "nb_sources": 1,
+    "personnes": [
+     "Diego Carlos"
+    ],
+    "resume": "Diego Carlos souffre d'une lésion de bas grade du muscle pectiné à Parme.",
+    "ton": "negatif"
+   },
+   {
+    "categorie": "blessure",
     "cle": "valdepenas-incertain-fiorentina-parma",
     "confirme": true,
     "date": "2026-12-12",
@@ -11,7 +25,7 @@
     "nb_sources": 5,
     "personnes": [
      "Fagioli",
-     "Valdepeñas",
+     "Valdepenas",
      "Viery"
     ],
     "resume": "Fiorentina : des examens attendus pour Valdepenas, sa présence contre Parme est incertaine.",
@@ -122,6 +136,30 @@
    }
   ],
   "announcements": [
+   {
+    "categorie": "blessure",
+    "cle": "blessure-diego-carlos-pectine",
+    "confirme": false,
+    "date": "2026-12-14",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "fort",
+    "nb_sources": 1,
+    "personnes": [
+     "Diego Carlos"
+    ],
+    "pourquoi": "L'absence d'un joueur cadre ou titulaire sur blessure affaiblit l'équipe pour les prochaines rencontres.",
+    "resume": "Diego Carlos souffre d'une lésion de bas grade du muscle pectiné à Parme.",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/parma-lesione-basso-grado-muscolo-pettineo-diego-carlos-dettagli-2303802",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-14T19:15:22Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "negatif"
+   },
    {
     "categorie": "declaration",
     "cle": "declaration-gilardino-apres-parma-fiorentina",
@@ -1219,7 +1257,26 @@
     "ton": "neutre"
    }
   ],
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Diego Carlos souffre d'une lésion de bas grade du muscle pectiné à Parme.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-diego-carlos-pectine",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/parma-lesione-basso-grado-muscolo-pettineo-diego-carlos-dettagli-2303802",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Parma Calcio 1913",
+    "time": "2026-12-14T19:15:22Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "contracts": [
    {
     "categorie": "contrat_transfert",
@@ -1861,5 +1918,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Parma Calcio 1913",
- "updated_at": "2026-12-14T18:48:20Z"
+ "updated_at": "2026-12-14T19:27:06Z"
 }
