@@ -933,15 +933,6 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "BEL",
-     "date": "2026-09-20T16:30:00Z",
-     "goals_against": 0,
-     "goals_for": 3,
-     "home": true,
-     "opponent": "Genk",
-     "result": "V"
-    },
-    {
      "competition": "CL",
      "date": "2026-10-21T19:00:00Z",
      "goals_against": 0,
@@ -976,25 +967,25 @@
      "home": true,
      "opponent": "Liverpool FC",
      "result": "D"
+    },
+    {
+     "competition": "BEL",
+     "date": "2026-12-13T15:00:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Westerlo",
+     "result": "V"
     }
    ],
-   "goals_against": 6,
-   "goals_for": 10,
+   "goals_against": 7,
+   "goals_for": 9,
    "matches": 5,
    "points": 10,
-   "sequence": "VVVND"
+   "sequence": "VVNDV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "BEL",
-     "date": "2026-11-08T12:30:00Z",
-     "goals_against": 1,
-     "goals_for": 1,
-     "home": true,
-     "opponent": "Anderlecht",
-     "result": "N"
-    },
     {
      "competition": "BEL",
      "date": "2026-11-21T19:45:00Z",
@@ -1030,67 +1021,76 @@
      "home": false,
      "opponent": "SSC Napoli",
      "result": "D"
+    },
+    {
+     "competition": "BEL",
+     "date": "2026-12-13T15:00:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "Westerlo",
+     "result": "V"
     }
    ],
    "goals_against": 10,
-   "goals_for": 8,
+   "goals_for": 9,
    "matches": 5,
-   "points": 4,
-   "sequence": "NVDDD"
+   "points": 6,
+   "sequence": "VDDDV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-08T20:00:00Z",
-    "match": "1-2 contre SSC Napoli",
-    "value": 61
+    "date": "2026-12-13T15:00:00Z",
+    "match": "2-1 contre Westerlo",
+    "value": 53
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "0 pts sur 9 ; adversaires : Liverpool FC (très fort), Standard (moyen), SSC Napoli (très fort)",
-     "value": 9,
+     "raw": "3 pts sur 9 ; adversaires : Standard (moyen), SSC Napoli (très fort), Westerlo (moyen)",
+     "value": 36,
      "weight": 14
     },
     {
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "0-3 contre Liverpool FC, buts attendus 1.59 à 1.78 (estimés d’après les tirs) ; 1-3 contre Standard, buts attendus 3.24 à 1.11 ; 1-2 contre SSC Napoli, buts attendus 2.27 à 2.06 (estimés d’après les tirs)",
-     "value": 91,
+     "raw": "1-3 contre Standard, buts attendus 3.24 à 1.11 ; 1-2 contre SSC Napoli, buts attendus 2.27 à 2.06 (estimés d’après les tirs) ; 2-1 contre Westerlo, buts attendus 1.29 à 0.72",
+     "value": 79,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.11 pt par match sur 19 matchs",
-     "value": 70,
+     "raw": "2.15 pt par match sur 20 matchs",
+     "value": 72,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 50/100 sur les 3 derniers matchs, 69/100 sur les 3 d'avant",
-     "value": 40,
+     "raw": "performance 58/100 sur les 3 derniers matchs, 61/100 sur les 3 d'avant",
+     "value": 51,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.52 but de performance par match sur les 3 derniers, 1.1 attendu contre ces adversaires ; 2.37 but par match sur la saison",
-     "value": 76,
+     "raw": "1.8 but de performance par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 2.35 but par match sur la saison",
+     "value": 63,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.16 but de performance encaissé par match sur les 3 derniers, 2.22 attendu contre ces adversaires ; 1.32 encaissé par match sur la saison",
-     "value": 59,
+     "raw": "1.65 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 1.3 encaissé par match sur la saison",
+     "value": 67,
      "weight": 7
     },
     {
@@ -1113,24 +1113,24 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.83 pt par match en menant à la mi-temps (12 matchs), moyenne 2.42",
-     "value": 86,
+     "raw": "2.85 pt par match en menant à la mi-temps (13 matchs), moyenne 2.42",
+     "value": 87,
      "weight": 5
     },
     {
      "definition": "points pris au match qui suit une défaite, rapportés à 3",
      "key": "bounce",
      "label": "Mental · rebond après une défaite",
-     "raw": "1.5 pt par match au match suivant une défaite (4 fois)",
-     "value": 50,
+     "raw": "1.8 pt par match au match suivant une défaite (5 fois)",
+     "value": 60,
      "weight": 5
     },
     {
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.37 but d'écart par match en seconde période",
-     "value": 61,
+     "raw": "0.3 but d'écart par match en seconde période",
+     "value": 59,
      "weight": 6
     },
     {
@@ -1153,7 +1153,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -1161,7 +1161,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 54
+   "value": 58
   },
   "internal_issues": [
    {
@@ -1204,18 +1204,18 @@
     "top3_pct": 100,
     "top_scorer": "Nicolo Tresoldi"
    },
-   "finishing": 1.8,
+   "finishing": 2.5,
    "goals_against": 1.0,
-   "goals_for": 2.54,
-   "goals_prevented": 3.1,
-   "matches": 13,
-   "on_target_against": 3.5,
-   "on_target_for": 6.8,
-   "save_pct": 71.1,
-   "shots_against": 11.9,
-   "shots_for": 19.2,
-   "xg_against": 1.24,
-   "xg_for": 2.4
+   "goals_for": 2.5,
+   "goals_prevented": 2.9,
+   "matches": 14,
+   "on_target_against": 3.4,
+   "on_target_for": 6.6,
+   "save_pct": 70.8,
+   "shots_against": 12.1,
+   "shots_for": 18.9,
+   "xg_against": 1.2,
+   "xg_for": 2.32
   },
   "scorers": [
    {
@@ -1241,31 +1241,6 @@
    }
   ],
   "season_outlook": {
-   "BEL": {
-    "competition": "Pro League (Belgique)",
-    "goals": [
-     {
-      "key": "title",
-      "label": "Titre",
-      "probability": 0.0
-     },
-     {
-      "key": "top4",
-      "label": "Ligue des champions (4 premiers)",
-      "probability": 100.0
-     },
-     {
-      "key": "top6",
-      "label": "Europe (6 premiers)",
-      "probability": 100.0
-     },
-     {
-      "key": "safe",
-      "label": "Maintien",
-      "probability": 100.0
-     }
-    ]
-   },
    "CL": {
     "competition": "UEFA Champions League",
     "goals": [
@@ -1283,10 +1258,10 @@
    }
   },
   "season_record": {
-   "goals_against": 25,
-   "goals_for": 45,
-   "played": 19,
-   "sequence": "VVVDVDVVVVVVVVNVDDD"
+   "goals_against": 26,
+   "goals_for": 47,
+   "played": 20,
+   "sequence": "VVVDVDVVVVVVVVNVDDDV"
   },
   "staff": {
    "coach": "Ivan Leko",
@@ -1304,22 +1279,22 @@
    "BEL": {
     "competition": "Pro League (Belgique)",
     "draw": 1,
-    "goal_difference": 20,
-    "goals_against": 13,
-    "goals_for": 33,
+    "goal_difference": 21,
+    "goals_against": 14,
+    "goals_for": 35,
     "lost": 2,
     "matchday": null,
-    "played": 13,
-    "points": 31,
+    "played": 14,
+    "points": 34,
     "points_gap": {
-     "18e (premier relégable)": 26,
+     "18e (premier relégable)": 28,
      "1er": -4,
-     "4e (dernière place en Ligue des champions)": 3,
-     "6e (Europe)": 10
+     "4e (dernière place en Ligue des champions)": 5,
+     "6e (Europe)": 13
     },
     "position": 2,
     "teams": 18,
-    "won": 10
+    "won": 11
    },
    "CL": {
     "competition": "UEFA Champions League",
@@ -1342,7 +1317,7 @@
    }
   },
   "style": {
-   "close_pct": 42,
+   "close_pct": 50,
    "goals_per_match": 4.17,
    "label": "Spectacle",
    "matches": 12,
@@ -1366,18 +1341,18 @@
    },
    "by_competition": {
     "BEL": {
-     "clean_sheet_pct": 38.5,
+     "clean_sheet_pct": 35.7,
      "draw": 1,
      "failed_to_score_pct": 0.0,
      "goals_against_per_game": 1.0,
-     "goals_for_per_game": 2.54,
+     "goals_for_per_game": 2.5,
      "lost": 2,
-     "played": 13,
-     "points_per_game": 2.38,
-     "scored_2_plus_pct": 61.5,
-     "unbeaten_pct": 84.6,
-     "win_pct": 76.9,
-     "won": 10
+     "played": 14,
+     "points_per_game": 2.43,
+     "scored_2_plus_pct": 64.3,
+     "unbeaten_pct": 85.7,
+     "win_pct": 78.6,
+     "won": 11
     },
     "CL": {
      "clean_sheet_pct": 16.7,
@@ -1395,25 +1370,25 @@
     }
    },
    "home": {
-    "clean_sheet_pct": 44.4,
+    "clean_sheet_pct": 40.0,
     "draw": 1,
-    "failed_to_score_pct": 11.1,
-    "goals_against_per_game": 1.11,
-    "goals_for_per_game": 2.11,
+    "failed_to_score_pct": 10.0,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.1,
     "lost": 2,
-    "played": 9,
-    "points_per_game": 2.11,
-    "scored_2_plus_pct": 66.7,
-    "unbeaten_pct": 77.8,
-    "win_pct": 66.7,
-    "won": 6
+    "played": 10,
+    "points_per_game": 2.2,
+    "scored_2_plus_pct": 70.0,
+    "unbeaten_pct": 80.0,
+    "win_pct": 70.0,
+    "won": 7
    },
    "last10": {
     "clean_sheet_pct": 10.0,
     "draw": 1,
     "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 1.8,
-    "goals_for_per_game": 2.4,
+    "goals_against_per_game": 1.6,
+    "goals_for_per_game": 2.2,
     "lost": 3,
     "played": 10,
     "points_per_game": 1.9,
@@ -1424,64 +1399,64 @@
    },
    "last5": {
     "clean_sheet_pct": 0.0,
-    "draw": 1,
+    "draw": 0,
     "failed_to_score_pct": 20.0,
     "goals_against_per_game": 2.0,
-    "goals_for_per_game": 1.6,
+    "goals_for_per_game": 1.8,
     "lost": 3,
     "played": 5,
-    "points_per_game": 0.8,
-    "scored_2_plus_pct": 20.0,
+    "points_per_game": 1.2,
+    "scored_2_plus_pct": 40.0,
     "unbeaten_pct": 40.0,
-    "win_pct": 20.0,
-    "won": 1
+    "win_pct": 40.0,
+    "won": 2
    },
    "overall": {
-    "clean_sheet_pct": 31.6,
+    "clean_sheet_pct": 30.0,
     "draw": 1,
-    "failed_to_score_pct": 5.3,
-    "goals_against_per_game": 1.32,
-    "goals_for_per_game": 2.37,
+    "failed_to_score_pct": 5.0,
+    "goals_against_per_game": 1.3,
+    "goals_for_per_game": 2.35,
     "lost": 5,
-    "played": 19,
-    "points_per_game": 2.11,
-    "scored_2_plus_pct": 63.2,
-    "unbeaten_pct": 73.7,
-    "win_pct": 68.4,
-    "won": 13
+    "played": 20,
+    "points_per_game": 2.15,
+    "scored_2_plus_pct": 65.0,
+    "unbeaten_pct": 75.0,
+    "win_pct": 70.0,
+    "won": 14
    },
    "streaks": {
-    "current_losses": 3,
-    "current_unbeaten": 0,
-    "current_winless": 3,
-    "current_wins": 0,
+    "current_losses": 0,
+    "current_unbeaten": 1,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 10,
     "longest_wins": 8
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 28.6,
+    "clean_sheet_pct": 37.5,
     "draw": 0,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 3.57,
+    "goals_against_per_game": 0.75,
+    "goals_for_per_game": 3.0,
     "lost": 0,
-    "played": 7,
+    "played": 8,
     "points_per_game": 3.0,
-    "scored_2_plus_pct": 100.0,
+    "scored_2_plus_pct": 87.5,
     "unbeaten_pct": 100.0,
     "win_pct": 100.0,
-    "won": 7
+    "won": 8
    },
    "vs_top_half": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 33.3,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 1.33,
+    "goals_against_per_game": 1.33,
+    "goals_for_per_game": 1.83,
     "lost": 2,
     "played": 6,
     "points_per_game": 1.67,
-    "scored_2_plus_pct": 16.7,
+    "scored_2_plus_pct": 33.3,
     "unbeaten_pct": 66.7,
     "win_pct": 50.0,
     "won": 3
@@ -1503,5 +1478,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Club Brugge KV",
- "updated_at": "2026-12-14T22:48:32Z"
+ "updated_at": "2026-12-14T23:32:44Z"
 }
