@@ -193,8 +193,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 38,
-    "team": 44
+    "opponent": 40,
+    "team": 42
    }
   },
   "head_to_head": [],
@@ -202,9 +202,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.5,
-    "draw": 1.4,
-    "home": -1.9
+    "away": 0.1,
+    "draw": 1.5,
+    "home": -1.6
    },
    "implied": {
     "away": 68.4,
@@ -213,9 +213,9 @@
    },
    "margin_pct": 16.9,
    "model": {
-    "away": 68.9,
-    "draw": 18.5,
-    "home": 12.6
+    "away": 68.5,
+    "draw": 18.6,
+    "home": 12.9
    },
    "odds": {
     "away": 1.25,
@@ -251,29 +251,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 43.4,
-   "away_win": 68.9,
+   "away_clean_sheet": 43.2,
+   "away_win": 68.5,
    "base": {
     "away_win": 64.1,
     "draw": 20.4,
     "home_win": 15.5
    },
-   "both_score": 50.5,
+   "both_score": 50.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 34,
-    "goal_shift_pct": 8.0,
+    "goal_shift_pct": 7.4,
     "level_note": null,
-    "motivation_gap": 6
+    "motivation_gap": 2
    },
-   "draw": 18.5,
+   "draw": 18.6,
    "expected_goals": {
-    "away": 2.24,
-    "home": 0.83
+    "away": 2.22,
+    "home": 0.84
    },
-   "home_clean_sheet": 10.7,
-   "home_win": 12.6,
+   "home_clean_sheet": 10.8,
+   "home_win": 12.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -300,7 +300,7 @@
     {
      "away": 3,
      "home": 0,
-     "probability": 8.7
+     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -308,13 +308,13 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 59.2,
+   "over_2_5": 59.0,
    "score_grid": [
     [
-     4.6,
+     4.7,
      10.4,
      11.6,
-     8.7,
+     8.6,
      4.8
     ],
     [
@@ -326,13 +326,13 @@
     ],
     [
      1.6,
-     3.6,
-     4.0,
+     3.7,
+     4.1,
      3.0,
      1.7
     ],
     [
-     0.4,
+     0.5,
      1.0,
      1.1,
      0.8,
@@ -355,17 +355,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 69.2,
-     "detail": "forme : avantage Real Madrid CF (34 pts) ; motivation et enjeu : avantage Real Madrid CF (6 pts)",
-     "draw": 18.3,
-     "home_win": 12.5,
+     "away_win": 68.8,
+     "detail": "forme : avantage Real Madrid CF (34 pts) ; motivation et enjeu : avantage Real Madrid CF (2 pts)",
+     "draw": 18.4,
+     "home_win": 12.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 68.9,
+     "away_win": 68.5,
      "detail": "Équilibré contre Spectacle : presque neutre",
-     "draw": 18.5,
-     "home_win": 12.6,
+     "draw": 18.6,
+     "home_win": 12.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -378,9 +378,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 69.2,
-     "draw": 18.3,
-     "home_win": 12.5
+     "away_win": 68.8,
+     "draw": 18.4,
+     "home_win": 12.8
     },
     "effect": "presque neutre",
     "home": {
@@ -392,7 +392,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 161,
+    "matches": 162,
     "with_xg": 151
    }
   },
@@ -586,8 +586,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.67 pt par match en menant à la mi-temps (3 matchs), moyenne 2.42",
-       "value": 34,
+       "raw": "1.67 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "value": 35,
        "weight": 5
       },
       {
@@ -642,8 +642,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 2 points d'écart",
-       "value": 16,
+       "raw": "objectif le plus en jeu : Maintien ; 100 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
+       "value": 19,
        "weight": 35
       },
       {
@@ -690,7 +690,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 38
+     "value": 40
     },
     "rest_days": 7.2,
     "win_stats": {
@@ -910,7 +910,7 @@
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 4,
+     "nb_sources": 5,
      "personnes": [
       "José Mourinho"
      ],
@@ -1014,7 +1014,7 @@
       "Ancelotti",
       "Endrick",
       "Florentino Perez",
-      "José Mourinho",
+      "Jose Mourinho",
       "Nico Paz",
       "Ruben Amorim",
       "Vinícius Júnior",
@@ -1033,7 +1033,7 @@
      "nb_sources": 11,
      "personnes": [
       "Florentino Pérez",
-      "José Mourinho",
+      "Jose Mourinho",
       "Michael Olise",
       "Sergio Ramos",
       "Trent Alexander-Arnold",
@@ -1063,7 +1063,7 @@
      "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 17,
      "personnes": [
       "Bernardo Silva",
       "Guardiola",
@@ -1109,12 +1109,12 @@
      "date": "2026-12-13",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 31,
+     "nb_sources": 32,
      "personnes": [
       "Arda Guler",
       "Bellingham",
       "José Mourinho",
-      "Kylian Mbappé",
+      "Kylian Mbappe",
       "Vini Junior",
       "Vinicius Jr",
       "Vinicius Junior"
@@ -1233,8 +1233,8 @@
      "nb_sources": 28,
      "personnes": [
       "Ibrahima Konaté",
-      "José Mourinho",
-      "Kylian Mbappé",
+      "Jose Mourinho",
+      "Kylian Mbappe",
       "Mikel Arteta",
       "Valverde"
      ],
@@ -1349,7 +1349,7 @@
      "nb_sources": 11,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "José Mourinho",
       "Mesut Özil"
      ],
@@ -1365,9 +1365,9 @@
      "impact": "fort",
      "nb_sources": 33,
      "personnes": [
-      "Arda Güler",
+      "Arda Guler",
       "Eduardo Camavinga",
-      "José Mourinho",
+      "Jose Mourinho",
       "Jude Bellingham",
       "Kylian Mbappé",
       "Vinicius Jr",
@@ -1399,7 +1399,7 @@
      "impact": "fort",
      "nb_sources": 7,
      "personnes": [
-      "José Mourinho",
+      "Jose Mourinho",
       "Jude Bellingham",
       "Kylian Mbappé",
       "Mesut Özil"
@@ -1429,11 +1429,11 @@
      "nb_sources": 46,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "Eduardo Camavinga",
       "José Mourinho",
       "Kylian Mbappé",
-      "Vinícius Júnior"
+      "Vinicius Junior"
      ],
      "resume": "Notes du Real Madrid contre la Real Sociedad : Arda Guler brille, l’équipe de Mourinho écrase les locaux après la pause.",
      "ton": "positif"
@@ -1700,7 +1700,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 79/100 sur les 3 derniers matchs, 74/100 sur les 3 d'avant",
+       "raw": "performance 78/100 sur les 3 derniers matchs, 74/100 sur les 3 d'avant",
        "value": 61,
        "weight": 6
       },
@@ -1740,7 +1740,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (11 matchs), moyenne 2.42",
+       "raw": "3.0 pt par match en menant à la mi-temps (11 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1796,8 +1796,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 2 % de chances en cas de victoire, 0 % en cas de défaite, soit 2 points d'écart",
-       "value": 17,
+       "raw": "objectif le plus en jeu : Titre ; 2 % de chances en cas de victoire, 1 % en cas de défaite, soit 1 points d'écart",
+       "value": 14,
        "weight": 35
       },
       {
@@ -1844,7 +1844,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 54
+     "value": 53
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -2139,5 +2139,5 @@
  "opponent": "RC Deportivo La Coruña",
  "opponent_fd_id": 560,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T22:22:59Z"
+ "updated_at": "2026-12-14T22:37:40Z"
 }
