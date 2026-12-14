@@ -434,7 +434,7 @@
      "home": 1.38
     }
    },
-   "seen_at": "2026-12-14T18:35:17Z",
+   "seen_at": "2026-12-14T18:48:19Z",
    "stale": null
   },
   "match": {
@@ -1180,6 +1180,46 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "sc-braga-difficulte-benfica",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [],
+     "resume": "Benfica contre le Sporting Braga en direct.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "richard-rios-regres-blessure",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Richard Ríos"
+     ],
+     "resume": "Attention Benfica : Richard Ríos vise déjà son retour après sa blessure.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "marco-silva-comprehends-benfica",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Marco Silva"
+     ],
+     "resume": "« Marco Silva a très bien compris ce que c'est que de jouer à Benfica ».",
+     "ton": "positif"
+    },
+    {
      "categorie": "blessure",
      "cle": "blessure-jhon-duran-uel",
      "confirme": true,
@@ -1792,18 +1832,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "avant_match",
-     "cle": "sc-braga-difficulte-benfica",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Le SC Braga a été une épine dans le pied pour le Benfica.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "vie_du_groupe",
      "cle": "circati-titulaire-recuperation-ofi-creta",
      "confirme": false,
@@ -1946,7 +1974,7 @@
      "impact": "moyen",
      "nb_sources": 7,
      "personnes": [
-      "Dodi Lukébakio"
+      "Dodi Lukebakio"
      ],
      "resume": "Lukebakio malheureux : l'ailier veut quitter Benfica dès maintenant.",
      "ton": "negatif"
@@ -2320,8 +2348,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "45 déclaration(s) : 24 positive(s), 6 négative(s)",
-       "value": 70,
+       "raw": "48 déclaration(s) : 27 positive(s), 6 négative(s)",
+       "value": 72,
        "weight": 25
       },
       {
@@ -2602,13 +2630,14 @@
  "key": "fd-567381",
  "kickoff": "2026-12-14T20:15:00Z",
  "narrative": {
-  "adversaire_fr": "Le Sporting Clube de Braga éprouve davantage de difficultés à l'extérieur avec seulement deux victoires en huit déplacements. L'équipe doit en outre composer avec l'absence de Martinez, un atout offensif majeur suspendu pour cette rencontre.",
+  "adversaire_fr": "Le Sporting Clube de Braga présente des difficultés à l'extérieur avec seulement deux victoires en huit matchs et reste sur une défaite en coupe d'Europe. L'équipe doit en outre composer avec l'absence sur suspension de Martinez.",
   "available": true,
-  "conclusion_fr": "En raison de l'absence confirmée de Tomas Araujo, Jhon Duran et Leandro Barreiro pour Sport Lisboa e Benfica, ainsi que de Martinez pour le Sporting Clube de Braga, l'estimation de buts des deux équipes a été corrigée. Le niveau de confiance est faible, car les notes de forme et de motivation reposent sur des estimations à couverture partielle et les modèles simples comportent une incertitude inhérente.",
+  "conclusion_fr": "En raison de l'absence confirmée de Martinez côté Braga, ainsi que des forfaits de Tomas Araujo, Jhon Duran et Leandro Barreiro pour Benfica, la prudence reste de mise. Le niveau de confiance est moyen en raison des incertitudes sur les compositions exactes et la couverture partielle des données.",
   "confiance": "faible",
-  "enjeux_fr": "Sport Lisboa e Benfica vise le titre dans cette Primeira Liga avec un objectif de saison fortement en jeu. De son côté, le Sporting Clube de Braga cherche à conforter sa place dans le top six pour accrocher l'Europe.",
-  "facts_hash": "533f31da6516",
-  "generated_at": "2026-12-14T16:11:41Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Benfica vise la victoire pour se maintenir dans la course au titre en Primeira Liga. De son côté, le Sporting Clube de Braga cherche à consolider sa place dans le top six européen.",
+  "facts_hash": "c68543e5f363",
+  "generated_at": "2026-12-14T18:48:20Z",
   "joueurs_cles": [
    "Vangelis Pavlidis",
    "Gianluca Prestianni",
@@ -2617,12 +2646,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison de la couverture partielle des profils de forme et de motivation, ainsi que de la nature estimative du modèle statistique simple.",
-  "rapport_de_force_fr": "Le rapport de force est nettement favorable à Sport Lisboa e Benfica, qui affiche une note de forme de 91 contre 58 pour son adversaire. La dynamique et l'efficacité, tant offensive que défensive, penchent nettement du côté des locaux.",
-  "scenario_fr": "Le modèle statistique anticipe une domination de Sport Lisboa e Benfica avec des buts attendus de 1,94 contre 0,86 pour le Sporting Clube de Braga. Le scénario le plus probable table sur une victoire des locaux, avec des scores fréquents comme 1-0 ou 2-0 en leur faveur."
+  "pourquoi_confiance_fr": "La confiance est moyenne car, malgré un net avantage statistique et de forme pour Benfica, plusieurs joueurs importants sont absents des deux côtés et les notes de forme et de motivation reposent sur des couvertures partielles.",
+  "rapport_de_force_fr": "Benfica dispose d'une forme et d'une motivation supérieures à celles de son adversaire, avec une note de forme de 91 contre 58 pour Braga. Le modèle statistique donne Benfica largement favori avec une estimation de victoire de 67,8 %.",
+  "scenario_fr": "Benfica devrait imposer son rythme offensif à domicile en s'appuyant sur ses forces actuelles malgré plusieurs absences notables comme Tomas Araujo et Jhon Duran. Braga tentera de résister mais pourrait céder face à la dynamique locale."
  },
  "opponent": "Sporting Clube de Braga",
  "opponent_fd_id": 5613,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T18:35:18Z"
+ "updated_at": "2026-12-14T18:48:20Z"
 }

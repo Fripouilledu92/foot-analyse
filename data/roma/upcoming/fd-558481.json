@@ -2,7 +2,36 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Inquiétude à la Roma pour Molina, qui passe une IRM demain suite à un souci au fléchisseur droit, tandis que Ghilardi se prépare.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-molina-juventus",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/14-12-2026/molina-infortunio-roma-emergenza-sulle-fasce.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/roma/2026/12/14-153303814/roma_ansia_per_molina_domani_la_risonanza_ma_la_juve_lontana/",
+      "media": "Corriere dello Sport",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://football-italia.net/roma-lose-molina-for-juventus-clash-ghilardi/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-14T12:34:15Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 11,
    "matches": [
@@ -904,17 +933,103 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-molina-juventus",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Ghilardi",
+      "Lulli",
+      "Nahuel Molina"
+     ],
+     "resume": "Inquiétude à la Roma pour Molina, qui passe une IRM demain suite à un souci au fléchisseur droit, tandis que Ghilardi se prépare.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "suspension",
+     "cle": "indisponibles-pellegrini-rensch",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Gian Piero Gasperini",
+      "Gianluca Mancini",
+      "Lorenzo Pellegrini",
+      "Rensch"
+     ],
+     "resume": "Pellegrini et Rensch sont indisponibles et suspendus pour la prochaine journée.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "expulsion-gasperini-lazio-roma",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Gian Piero Gasperini",
+      "Maresca",
+      "Matias Soule",
+      "Paulo Dybala"
+     ],
+     "resume": "Gian Piero Gasperini est expulsé suite à sa colère après l'annulation du but de Matias Soule.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "blessure-molina-mercato-janvier",
+     "confirme": false,
+     "date": "2026-12-14",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Balde",
+      "Carreras",
+      "D'Amico",
+      "Nahuel Molina"
+     ],
+     "resume": "Crise sur les ailes à la Roma avec la blessure de Molina, poussant D'Amico à chercher des renforts sur le marché comme Carreras et Balde.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-gasperini-apres-derby",
+     "confirme": true,
+     "date": "2026-12-14",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 9,
+     "personnes": [
+      "Donyell Malen",
+      "Gian Piero Gasperini",
+      "Maresca",
+      "Rocchi",
+      "Soulé"
+     ],
+     "resume": "Gian Piero Gasperini s'exprime en conférence de presse après la défaite de la Roma dans le derby.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "lazio-roma-resultat",
      "confirme": true,
-     "date": "2026-12-13",
+     "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 27,
+     "nb_sources": 35,
      "personnes": [
       "Balerdi",
       "Bryan Cristante",
       "Donyell Malen",
+      "Evan Ndicka",
       "Frattesi",
       "Gian Piero Gasperini",
       "Hermoso",
@@ -923,43 +1038,27 @@
       "Matias Soule",
       "Mile Svilar",
       "Molina",
-      "Ndicka",
       "Noslin",
       "Paulo Dybala"
      ],
-     "resume": "La Lazio l'emporte face à la Roma et s'isole en tête de la Serie A.",
-     "ton": "negatif"
+     "resume": "Malen égalise pour la Roma dans le derby.",
+     "ton": "positif"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-gasperini-apres-derby",
-     "confirme": false,
-     "date": "2026-12-13",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Donyell Malen",
-      "Gian Piero Gasperini"
-     ],
-     "resume": "Gian Piero Gasperini s'exprime en conférence de presse après la défaite de la Roma dans le derby.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "discipline",
-     "cle": "expulsion-gasperini-lazio-roma",
+     "categorie": "resultat_match",
+     "cle": "roma-fatigue-avant-derby",
      "confirme": true,
-     "date": "2026-12-13",
+     "date": "2026-12-14",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 3,
+     "nb_sources": 2,
      "personnes": [
-      "Gian Piero Gasperini",
-      "Maresca",
-      "Matias Soule",
-      "Paulo Dybala"
+      "Dybala",
+      "Gasperini",
+      "Mora",
+      "Soulé"
      ],
-     "resume": "Gian Piero Gasperini est expulsé suite à sa colère après l'annulation du but de Matias Soule.",
+     "resume": "La Roma traverse une période délicate sans victoire en trois matches et avec un seul but inscrit.",
      "ton": "negatif"
     },
     {
@@ -1123,23 +1222,6 @@
     },
     {
      "categorie": "blessure",
-     "cle": "indisponibles-pellegrini-rensch",
-     "confirme": true,
-     "date": "2026-12-12",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Gian Piero Gasperini",
-      "Gianluca Mancini",
-      "Lorenzo Pellegrini",
-      "Rensch"
-     ],
-     "resume": "Pellegrini exprime sa nostalgie pour la Roma et évoque un retour possible avant janvier.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "blessure",
      "cle": "blessure-mancini-janvier",
      "confirme": true,
      "date": "2026-12-12",
@@ -1275,22 +1357,6 @@
      ],
      "resume": "La Roma et le Sporting font match nul 0-0.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "roma-fatigue-avant-derby",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Dybala",
-      "Mora",
-      "Soulé"
-     ],
-     "resume": "La Roma montre des signes de fatigue avant le derby, avec des difficultés offensives pour Mora, Soulé et Dybala.",
-     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1473,7 +1539,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Koné"
+      "Manu Kone"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -2330,29 +2396,29 @@
  "key": "fd-558481",
  "kickoff": "2026-12-19T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "La Juventus FC s'appuie sur une attaque performante et une solidité redoutable lorsqu'elle mène au score à la mi-temps. L'équipe affiche cependant des difficultés à inverser la tendance lorsqu'elle se retrouve menée.",
+  "adversaire_fr": "La Juventus FC s'appuie sur une bonne dynamique offensive récente en championnat et en coupe d'Europe. Son efficacité offensive et sa solidité en cas de score favorable en font un adversaire redoutable.",
   "available": true,
-  "conclusion_fr": "L'AS Roma aborde la rencontre avec l'étiquette de favorite selon les estimations du modèle, mais la Juventus FC dispose d'arguments récents solides. Le niveau de confiance est moyen en raison des incertitudes sur les dynamiques actuelles.",
+  "conclusion_fr": "Compte tenu de l'incertitude liée aux forfaits et à la forme fluctuante de la Roma, l'AS Roma reste légèrement favorisée par le modèle statistique. Le niveau de confiance est moyen.",
   "confiance": "moyen",
-  "enjeux_fr": "L'AS Roma vise le titre avec un objectif fort en Serie A, tandis que la Juventus FC cherche à intégrer le top 6 européen. Les deux formations ont besoin de points précieux pour consolider leurs ambitions respectives en haut du classement.",
-  "facts_hash": "95932cdf91c8",
-  "generated_at": "2026-12-14T17:39:57Z",
+  "enjeux_fr": "L'AS Roma vise une place dans le top 4 et la qualification en Ligue des champions pour répondre aux objectifs des Friedkin. La Juventus FC cherche à intégrer le top 6 européen pour se rapprocher du podium en Serie A.",
+  "facts_hash": "6335140bcc3a",
+  "generated_at": "2026-12-14T18:48:20Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
    "Rodrigo Mora",
    "Bremer",
-   "Nick Woltemade",
-   "Teun Koopmeiners"
+   "Teun Koopmeiners",
+   "Randal Kolo Muani"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est modérée car l'écart de forme est en faveur de la Juventus FC, tandis que l'avantage du terrain et les modèles de buts soutiennent l'AS Roma, créant des signaux partagés.",
-  "rapport_de_force_fr": "La Juventus FC présente une dynamique de forme supérieure à celle de l'AS Roma, bien que cette dernière bénéficie de l'avantage du terrain. Les estimations statistiques placent l'AS Roma avec une chance de victoire estimée autour de 57 %, contre 23,8 % pour la Juventus FC.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec une moyenne de buts élevée et des situations franches de part et d'autre. L'AS Roma cherchera à imposer son rythme à domicile face à une Juventus solide et en confiance."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "Le modèle statistique s'appuie sur des données de forme et de buts cohérentes, mais l'écart de forme récent favorable à la Juventus et les absences côté Roma tempèrent les certitudes.",
+  "rapport_de_force_fr": "La Juventus FC présente une meilleure note de forme récente que l'AS Roma, bien que cette dernière bénéficie de l'avantage du terrain. Les estimations statistiques donnent l'AS Roma favorite avec 57.0% de chances de victoire contre 23.8% pour la Juventus FC.",
+  "scenario_fr": "Le modèle anticipe une rencontre avec des buts, les scores les plus probables étant 1-1 ou une victoire de l'AS Roma sur le score de 2-1. Les deux équipes chercheront à imposer leur rythme pour faire basculer le match."
  },
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-14T18:21:20Z"
+ "updated_at": "2026-12-14T18:48:20Z"
 }
