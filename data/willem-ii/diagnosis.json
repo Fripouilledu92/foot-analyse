@@ -706,11 +706,11 @@
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "1-1 contre FC Groningen, buts attendus 0.54 à 2.95 ; 1-0 contre Feyenoord Rotterdam, buts attendus 1.06 à 1.77 ; 0-0 contre ADO Den Haag, buts attendus inconnus",
-     "value": 25,
+     "raw": "1-1 contre FC Groningen, buts attendus 0.54 à 2.95 ; 1-0 contre Feyenoord Rotterdam, buts attendus 1.06 à 1.77 ; 0-0 contre ADO Den Haag, buts attendus 0.30 à 1.46",
+     "value": 15,
      "weight": 10
     },
     {
@@ -725,24 +725,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 39/100 sur les 3 derniers matchs, 26/100 sur les 3 d'avant",
-     "value": 54,
+     "raw": "performance 35/100 sur les 3 derniers matchs, 26/100 sur les 3 d'avant",
+     "value": 50,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "0.6 but de performance par match sur les 3 derniers, 2.07 attendu contre ces adversaires ; 0.88 but par match sur la saison",
-     "value": 18,
+     "raw": "0.65 but de performance par match sur les 3 derniers, 2.07 attendu contre ces adversaires ; 0.88 but par match sur la saison",
+     "value": 19,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.95 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 2.69 encaissé par match sur la saison",
-     "value": 62,
+     "raw": "1.2 but de performance encaissé par match sur les 3 derniers, 2.04 attendu contre ces adversaires ; 2.69 encaissé par match sur la saison",
+     "value": 56,
      "weight": 7
     },
     {
@@ -813,7 +813,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 36
+   "value": 33
   },
   "internal_issues": [
    {
@@ -897,18 +897,18 @@
   "players_note": "aucun match de la saison en cours n'a encore été noté",
   "quality": {
    "competition": "DED",
-   "finishing": -1.4,
-   "goals_against": 2.87,
-   "goals_for": 0.93,
-   "goals_prevented": -9.7,
-   "matches": 15,
-   "on_target_against": 7.3,
-   "on_target_for": 2.9,
-   "save_pct": 60.9,
-   "shots_against": 21.1,
-   "shots_for": 10.7,
-   "xg_against": 2.22,
-   "xg_for": 1.03
+   "finishing": -1.8,
+   "goals_against": 2.69,
+   "goals_for": 0.88,
+   "goals_prevented": -8.3,
+   "matches": 16,
+   "on_target_against": 7.0,
+   "on_target_for": 2.8,
+   "save_pct": 61.6,
+   "shots_against": 20.7,
+   "shots_for": 10.4,
+   "xg_against": 2.17,
+   "xg_for": 0.98
   },
   "scorers": [
    {
@@ -1132,5 +1132,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Willem II Tilburg",
- "updated_at": "2026-12-14T22:48:32Z"
+ "updated_at": "2026-12-15T13:04:11Z"
 }
