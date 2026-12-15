@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 53,
-    "team": 56
+    "team": 55
    }
   },
   "head_to_head": [],
@@ -232,7 +232,7 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 30.7,
+   "away_clean_sheet": 30.8,
    "away_win": 71.8,
    "base": {
     "away_win": 69.1,
@@ -244,9 +244,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -21,
-    "goal_shift_pct": -3.7,
+    "goal_shift_pct": -3.8,
     "level_note": null,
-    "motivation_gap": 3
+    "motivation_gap": 2
    },
    "draw": 14.7,
    "expected_goals": {
@@ -296,14 +296,14 @@
      5.7,
      7.6,
      6.8,
-     4.5
+     4.6
     ],
     [
      2.5,
      6.7,
      8.9,
      8.0,
-     5.3
+     5.4
     ],
     [
      1.5,
@@ -314,9 +314,9 @@
     ],
     [
      0.6,
-     1.6,
+     1.5,
      2.1,
-     1.9,
+     1.8,
      1.2
     ],
     [
@@ -336,8 +336,8 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 69.1,
-     "detail": "forme : avantage FC Internazionale Milano (21 pts) ; motivation et enjeu : avantage US Lecce (3 pts)",
+     "away_win": 69.2,
+     "detail": "forme : avantage FC Internazionale Milano (21 pts) ; motivation et enjeu : avantage US Lecce (2 pts)",
      "draw": 16.3,
      "home_win": 14.5,
      "label": "Forme et motivation"
@@ -359,7 +359,7 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 69.1,
+     "away_win": 69.2,
      "draw": 16.3,
      "home_win": 14.5
     },
@@ -986,18 +986,47 @@
   "team": {
    "events": [
     {
-     "categorie": "declaration",
+     "categorie": "contrat_transfert",
+     "cle": "mercato-tiago-gabriel-juventus",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Tiago Gabriel"
+     ],
+     "resume": "Jorge Mendes propose le défenseur Tiago Gabriel à l'Inter pour 25 millions d'euros.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "declaration-trinchera-plusvalenze",
      "confirme": false,
      "date": "2026-12-15",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "personnes": [
       "Trinchera"
      ],
-     "resume": "Trinchera déclare que Lecce doit faire abstraction des rumeurs et réaliser des plus-values.",
+     "resume": "Les propos de Trinchera facilitent les démarches de l'agent Jorge Mendes.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-berisha-musculaire",
+     "confirme": true,
+     "date": "2026-12-15",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Di Francesco",
+      "Medon Berisha"
+     ],
+     "resume": "Lecce : Berisha s'arrête à nouveau en raison d'une lésion musculaire.",
+     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1103,20 +1132,6 @@
      "personnes": [],
      "resume": "Lecce fait face à une disette offensive historique de ses attaquants depuis 2022, sonnant l'alarme pour le mercato de janvier.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-trinchera-avant-sassuolo",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Trinchera"
-     ],
-     "resume": "Trinchera déclare que Lecce veut faire des points à domicile et se battre pour le maintien.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -1300,21 +1315,6 @@
      ],
      "resume": "Napoli 0-1 Lecce | Serie A Enilive",
      "ton": "positif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-berisha-musculaire",
-     "confirme": true,
-     "date": "2026-12-07",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Di Francesco",
-      "Medon Berisha"
-     ],
-     "resume": "Lecce : Berisha s'arrête à nouveau en raison d'une lésion musculaire.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1753,8 +1753,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "15 déclaration(s) : 6 positive(s), 1 négative(s)",
-       "value": 67,
+       "raw": "14 déclaration(s) : 5 positive(s), 1 négative(s)",
+       "value": 64,
        "weight": 25
       },
       {
@@ -1785,7 +1785,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 61
+     "value": 60
     },
     "rest_days": 6.1,
     "win_stats": {
@@ -1985,5 +1985,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-15T16:10:56Z"
+ "updated_at": "2026-12-15T19:10:38Z"
 }
