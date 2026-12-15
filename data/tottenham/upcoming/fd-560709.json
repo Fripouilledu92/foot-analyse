@@ -1807,8 +1807,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
-       "value": 41,
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "value": 30,
        "weight": 5
       },
       {
@@ -1831,7 +1831,7 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.14 but d'écart par match en seconde période",
+       "raw": "0.13 but d'écart par match en seconde période",
        "value": 54,
        "weight": 6
       },
@@ -1863,7 +1863,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 45
+     "value": 44
     },
     "motivation": {
      "components": [
@@ -2113,27 +2113,30 @@
  "key": "fd-560709",
  "kickoff": "2026-12-26T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "AFC Bournemouth traverse une période délicate avec trois défaites de suite et une défense en difficulté lors de ses derniers matchs. L'équipe affiche cependant des statistiques globales honorables avec 1.76 point par match cette saison.",
+  "adversaire_fr": "L'AFC Bournemouth affiche des difficultés récentes avec trois défaites de suite et une défense en difficulté sur ses derniers matchs. Néanmoins, l'équipe reste performante sur sa saison historique en termes de points par match.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des indicateurs statistiques et des dynamiques actuelles des deux équipes. Tottenham Hotspur FC part favori sur sa pelouse face à une équipe de Bournemouth en perte de vitesse.",
+  "conclusion_fr": "N/A. Le modèle statistique donne une estimation de victoire de 42,5 % pour Tottenham Hotspur FC. Le niveau de confiance est moyen en raison des données partielles sur certains critères.",
   "confiance": "moyen",
-  "enjeux_fr": "Tottenham Hotspur FC et AFC Bournemouth ciblent tous deux une place dans le top 6 qualificatif pour l'Europe. Les deux formations cherchent à capitaliser sur cette rencontre de Premier League pour se rapprocher de leurs objectifs.",
-  "facts_hash": "4e20d5b24b2f",
-  "generated_at": "2026-12-15T13:04:11Z",
+  "enjeux_fr": "Tottenham Hotspur FC et l'AFC Bournemouth ciblent tous deux une place en Europe parmi les six premiers. Les deux équipes abordent cette rencontre avec un objectif similaire au classement de Premier League.",
+  "facts_hash": "b0bdd495f5d3",
+  "generated_at": "2026-12-15T16:10:56Z",
   "joueurs_cles": [
    "James Maddison",
+   "Jan Paul van Hecke",
    "Dominic Solanke",
    "Marcus Tavernier",
-   "Evanilson"
+   "Evanilson",
+   "Justin Kluivert",
+   "Alex Scott"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique repose sur des estimations de buts et des écarts de forme modérés entre les deux formations.",
-  "rapport_de_force_fr": "Tottenham Hotspur FC dispose d'une meilleure note de forme de 55 contre 28 pour AFC Bournemouth. L'équipe à domicile bénéficie également d'une motivation estimée à 48 contre 40 pour son adversaire.",
-  "scenario_fr": "Le modèle statistique accorde l'avantage à Tottenham Hotspur FC avec une estimation de victoire à domicile de 46.8 pour cent. Les scores les plus probables incluent un match nul 1-1 ou une courte victoire de Tottenham Hotspur FC."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car certaines données de couverture comme les notes des joueurs ne sont pas pleinement disponibles, bien que le modèle statistique fournisse des estimations claires.",
+  "rapport_de_force_fr": "Le modèle statistique indique une estimation de victoire de 42,5 % pour Tottenham Hotspur FC, 25,4 % pour un match nul et 32,1 % pour l'AFC Bournemouth. Tottenham bénéficie d'un léger avantage de forme, tandis que la motivation des deux formations est évaluée à égalité.",
+  "scenario_fr": "Le match devrait voir les deux équipes tenter de contrôler le jeu, avec des scores probables serrés comme un match nul 1-1 ou une courte victoire locale. Les deux formations chercheront à réagir après leurs récentes contre-performances."
  },
  "opponent": "AFC Bournemouth",
  "opponent_fd_id": 1044,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-15T14:34:33Z"
+ "updated_at": "2026-12-15T16:10:56Z"
 }
