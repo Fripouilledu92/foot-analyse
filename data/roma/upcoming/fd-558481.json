@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 63,
+    "opponent": 67,
     "team": 52
    },
    "motivation": {
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -7.5,
-    "draw": -7.9,
-    "home": 15.4
+    "away": -7.1,
+    "draw": -7.6,
+    "home": 14.7
    },
    "implied": {
     "away": 26.8,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 16.5,
    "model": {
-    "away": 19.3,
-    "draw": 18.1,
-    "home": 62.6
+    "away": 19.7,
+    "draw": 18.4,
+    "home": 61.9
    },
    "odds": {
     "away": 3.2,
@@ -225,36 +225,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.9,
-   "away_win": 19.3,
+   "away_clean_sheet": 14.2,
+   "away_win": 19.7,
    "base": {
     "away_win": 19.6,
     "draw": 18.2,
     "home_win": 62.2
    },
-   "both_score": 58.2,
+   "both_score": 58.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -11,
-    "goal_shift_pct": 0.4,
+    "form_gap": -15,
+    "goal_shift_pct": -0.4,
     "level_note": null,
     "motivation_gap": 17
    },
-   "draw": 18.1,
+   "draw": 18.4,
    "expected_goals": {
-    "away": 1.13,
-    "home": 1.97
+    "away": 1.14,
+    "home": 1.95
    },
-   "home_clean_sheet": 32.3,
-   "home_win": 62.6,
+   "home_clean_sheet": 32.0,
+   "home_win": 61.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.0
+     "probability": 10.1
     },
     {
      "away": 1,
@@ -269,12 +269,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.8
+     "probability": 8.7
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 6.5
+     "probability": 6.4
     }
    ],
    "matches_used": {
@@ -282,39 +282,39 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 59.9,
+   "over_2_5": 59.7,
    "score_grid": [
     [
      4.5,
-     5.1,
+     5.2,
      2.9,
      1.1,
      0.3
     ],
     [
      8.9,
-     10.0,
+     10.1,
      5.7,
-     2.1,
+     2.2,
      0.6
     ],
     [
-     8.8,
+     8.7,
      9.9,
      5.6,
      2.1,
      0.6
     ],
     [
-     5.7,
-     6.5,
+     5.6,
+     6.4,
      3.7,
      1.4,
      0.4
     ],
     [
      2.8,
-     3.2,
+     3.1,
      1.8,
      0.7,
      0.2
@@ -329,17 +329,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.4,
-     "detail": "forme : avantage Juventus FC (11 pts) ; motivation et enjeu : avantage AS Roma (17 pts)",
-     "draw": 21.7,
-     "home_win": 56.9,
+     "away_win": 21.8,
+     "detail": "forme : avantage Juventus FC (15 pts) ; motivation et enjeu : avantage AS Roma (17 pts)",
+     "draw": 21.9,
+     "home_win": 56.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.3,
+     "away_win": 19.7,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 18.1,
-     "home_win": 62.6,
+     "draw": 18.4,
+     "home_win": 61.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +352,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 21.4,
-     "draw": 21.7,
-     "home_win": 56.9
+     "away_win": 21.8,
+     "draw": 21.9,
+     "home_win": 56.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -553,15 +553,15 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
-       "value": 30,
+       "value": 31,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.4 pt par match en menant à la mi-temps (5 matchs), moyenne 2.42",
-       "value": 50,
+       "raw": "3.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.42",
+       "value": 100,
        "weight": 5
       },
       {
@@ -576,8 +576,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.4 but d'écart par match en seconde période",
-       "value": 62,
+       "raw": "0.57 but d'écart par match en seconde période",
+       "value": 67,
        "weight": 6
       },
       {
@@ -608,7 +608,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 63
+     "value": 67
     },
     "motivation": {
      "components": [
@@ -1562,7 +1562,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Kone"
+      "Manu Koné"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -1790,18 +1790,6 @@
      ],
      "resume": "Artem Dovbyk est ciblé par Valence après un passage difficile à la Roma et à Bologne.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "compo-roma-genoa",
-     "confirme": false,
-     "date": "2026-12-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Compositions probables pour Roma vs Genoa.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -2365,13 +2353,13 @@
  "key": "fd-558481",
  "kickoff": "2026-12-19T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "La Juventus FC affiche une efficacité offensive et défensive solide sur ses derniers matchs. Elle montre toutefois des difficultés à réagir lorsqu'elle est menée à la mi-temps.",
+  "adversaire_fr": "La Juventus FC présente une solide solidité lorsqu'elle mène au score mais montre des difficultés à inverser la tendance en étant menée. Son attaque récente se montre efficace.",
   "available": true,
-  "conclusion_fr": "Aucune composition officielle ni alerte de dernière minute n'est disponible. Le niveau de confiance est moyen, car les indicateurs de forme et de motivation se croisent avec des incertitudes sur l'effectif.",
+  "conclusion_fr": "L'AS Roma part avec les faveurs des estimations statistiques pour s'imposer à domicile. Le niveau de confiance est moyen en raison des données partielles et de la forme de l'adversaire.",
   "confiance": "moyen",
-  "enjeux_fr": "L'AS Roma vise le titre avec un enjeu fort et se trouve à la quatrième place du classement. De son côté, la Juventus FC cherche à intégrer les six premiers pour se qualifier en Europe.",
-  "facts_hash": "8851ad26f4af",
-  "generated_at": "2026-12-15T20:36:38Z",
+  "enjeux_fr": "L'AS Roma vise le titre avec une opportunité importante de conforter sa place dans le haut du classement. La Juventus FC cherche à se rapprocher des six premières places qualificatives pour l'Europe.",
+  "facts_hash": "29bc7f914d7f",
+  "generated_at": "2026-12-15T23:38:26Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
@@ -2381,13 +2369,13 @@
    "Teun Koopmeiners"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est modérée en raison d'un écart important entre la dynamique de forme favorable à la Juventus et la motivation plus élevée de l'AS Roma, combiné à l'absence de données de composition définitive.",
-  "rapport_de_force_fr": "La Juventus FC présente une meilleure note de forme comparable que l'AS Roma, avec un avantage de 63 contre 52. En revanche, l'AS Roma dispose d'un net avantage en termes de motivation avec un score de 64 face à 44 pour son adversaire.",
-  "scenario_fr": "Le modèle statistique anticipe une rencontre plutôt ouverte avec des buts des deux côtés. L'AS Roma, jouant à domicile, part avec les faveurs des estimations de victoires."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations à couverture partielle et les confrontations directes ne sont pas fournies.",
+  "rapport_de_force_fr": "L'AS Roma bénéficie de l'avantage du terrain et d'une meilleure motivation globale. En revanche, la Juventus FC affiche une dynamique de forme supérieure avant cette rencontre.",
+  "scenario_fr": "Le modèle statistique accorde l'estimation d'un avantage à l'AS Roma avec des scores probables serrés ou en faveur des locaux. Le match pourrait voir des buts de part et d'autre dans un style spectaculaire."
  },
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-15T20:36:38Z"
+ "updated_at": "2026-12-15T23:38:26Z"
 }
