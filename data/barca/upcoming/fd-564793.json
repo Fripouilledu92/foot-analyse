@@ -2,7 +2,36 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Joao Cancelo a été exclu pour avoir mimé des lunettes en direction de l'arbitre.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "expulsion-joao-cancelo-coupe",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263569/cancelo-reivindica-hat-trick-asistencias.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0dUTHY4c2RWQ2JlTFptVlVOQlhzVnRYWlpfemJ6X0U1Sll0dnBtQnhlcnYwQW5MWFU4N0E2ci1INnRjT2RRWTE3SVBEWFhLMDByNmwxQkdQTEhjRkF5S1lDcVF1c1JEUnhpT25CV3VsQmdRb2gyVE85LS1CRUp2TnRJUVRNRW04aEloSA?oc=5",
+      "media": "The New York Times",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/calcio-estero/coppa-re-barcellona-ottavi-3-0-real-saragozza-espulso-cancelo-2304224",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Barcelona",
+    "time": "2026-12-15T22:04:27Z",
+    "title": "Problème de discipline"
+   }
+  ],
   "common_opponents": {
    "count": 17,
    "matches": [
@@ -159,7 +188,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 49,
+    "opponent": 50,
     "team": 88
    },
    "motivation": {
@@ -243,17 +272,17 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 39,
-    "goal_shift_pct": 8.9,
+    "form_gap": 38,
+    "goal_shift_pct": 8.7,
     "level_note": null,
     "motivation_gap": 5
    },
    "draw": 4.6,
    "expected_goals": {
     "away": 1.09,
-    "home": 4.37
+    "home": 4.36
    },
-   "home_clean_sheet": 33.6,
+   "home_clean_sheet": 33.5,
    "home_win": 91.9,
    "kind": "estimation",
    "levels": null,
@@ -289,7 +318,7 @@
     "home": 17
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 90.6,
+   "over_2_5": 90.5,
    "score_grid": [
     [
      0.4,
@@ -301,7 +330,7 @@
     [
      1.9,
      2.1,
-     1.1,
+     1.2,
      0.4,
      0.1
     ],
@@ -310,12 +339,12 @@
      4.6,
      2.5,
      0.9,
-     0.2
+     0.3
     ],
     [
      6.1,
      6.7,
-     3.6,
+     3.7,
      1.3,
      0.4
     ],
@@ -323,7 +352,7 @@
      6.7,
      7.3,
      4.0,
-     1.4,
+     1.5,
      0.4
     ]
    ],
@@ -337,7 +366,7 @@
     },
     {
      "away_win": 4.4,
-     "detail": "forme : avantage FC Barcelona (39 pts) ; motivation et enjeu : avantage FC Barcelona (5 pts)",
+     "detail": "forme : avantage FC Barcelona (38 pts) ; motivation et enjeu : avantage FC Barcelona (5 pts)",
      "draw": 6.9,
      "home_win": 88.7,
      "label": "Forme et motivation"
@@ -496,7 +525,7 @@
      "before_last": {
       "date": "2026-12-13T17:30:00Z",
       "match": "2-0 contre Getafe CF",
-      "value": 41
+      "value": 42
      },
      "components": [
       {
@@ -607,15 +636,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "4 match(s) joué(s) sur les 14 derniers jours",
-       "value": 60,
+       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+       "value": 80,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 49
+     "value": 50
     },
     "motivation": {
      "components": [
@@ -904,13 +933,44 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-pau-cubarsi-haaland",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Erling Haaland",
+      "Pau Cubarsí"
+     ],
+     "resume": "Pau Cubarsí déclare qu'Haaland est un joueur de top niveau qui encadrerait bien au Barça.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "victoire-barca-zaragoza-copa",
+     "confirme": true,
+     "date": "2026-12-16",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Hansi Flick",
+      "Lamine Yamal",
+      "Pedri"
+     ],
+     "resume": "Le FC Barcelone se promène contre Saragosse en Coupe du Roi.",
+     "ton": "positif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "interet-roma-balde",
      "confirme": true,
      "date": "2026-12-16",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 9,
+     "nb_sources": 11,
      "personnes": [
       "Alejandro Balde",
       "Hansi Flick",
@@ -947,6 +1007,61 @@
      ],
      "resume": "Joao Cancelo s'expose à deux matches de suspension après son expulsion à Zaragoza.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "expulsion-joao-cancelo-coupe",
+     "confirme": true,
+     "date": "2026-12-16",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Joao Cancelo"
+     ],
+     "resume": "Joao Cancelo a été exclu pour avoir mimé des lunettes en direction de l'arbitre.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "joao-cancelo-nouvel-ailier",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Joao Cancelo"
+     ],
+     "resume": "Joao Cancelo se révèle également performant en tant qu'ailier.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-flick-excuses-cancelo",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Hansi Flick",
+      "Joao Cancelo"
+     ],
+     "resume": "Flick déclare que Cancelo s'est excusé et qu'il doit analyser la situation.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "tirage-copa-del-rey-zaragoza",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Le FC Barcelone affrontera le Real Zaragoza lors des seizièmes de finale de la Copa del Rey 2026-27.",
+     "ton": "neutre"
     },
     {
      "categorie": "autre",
@@ -987,18 +1102,6 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Le Bayern et le Barça s'affrontent à Múnich pour un match crucial de la sixième journée de la Ligue des champions.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "tirage-copa-del-rey-zaragoza",
-     "confirme": false,
-     "date": "2026-12-14",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "Le FC Barcelone affrontera le Real Zaragoza lors des seizièmes de finale de la Copa del Rey 2026-27.",
      "ton": "neutre"
     },
     {
@@ -2016,8 +2119,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "51 déclaration(s) : 33 positive(s), 3 négative(s)",
-       "value": 79,
+       "raw": "55 déclaration(s) : 36 positive(s), 3 négative(s)",
+       "value": 80,
        "weight": 25
       },
       {
@@ -2364,5 +2467,5 @@
  "opponent": "Real Sociedad de Fútbol",
  "opponent_fd_id": 92,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-16T17:40:36Z"
+ "updated_at": "2026-12-16T19:06:33Z"
 }
