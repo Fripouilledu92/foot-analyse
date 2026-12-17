@@ -2,7 +2,31 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Pablo Fornals reste à l'écart du groupe et est incertain pour le match à Bilbao.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-pablo-fornals",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.mundodeportivo.com/futbol/betis/20261217/1004264204/pablo-fornals-sigue-margen-apunta-baja-san-mames.html",
+      "media": "Mundo Deportivo",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTUwzbmMtLV9tT0Q0blV0V3N3SGhJV3JQbHFzZVpsUnFmZ2NpZG5YLWNuQXdoQjJBLWtyWHFQSTBRQVpGQU9VemRnT0lIaHRzOTVTYXRJVEphck1LVW5wQ0pHTHl5VUp5eTI1RWlQQzF4eFRpaEwydG1MZktYRjB0Zm8yQjd5VmlXZTRQWWNxdkQ3cjkyYXfSAZYBQVVfeXFMTnJaQ0VVWGR3RFNxd1YyUFI2S2QwTzdaRFJqRDF4VEx5T0ZuVkphZWc4NDQ5SnVPYndHV19aZlp6UEJqazVVckdCTE1jSGpKV0s2MmVzbFFqWTAzQm80VG1peWFyckxELUFxR2F5bWtWR3drRGNlS2NuQzBpX2h6aDlPcERLWkxZd3VBYy10eWwwVlcyejNn?oc=5",
+      "media": "MARCA",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Real Betis Balompié",
+    "time": "2026-12-17T11:43:20Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -428,20 +452,6 @@
      ],
      "resume": "Unai Simón arrête le penalty de Budimir et maintient l'Athletic Club en tête.",
      "ton": "positif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "absence-vivian-real-madrid",
-     "confirme": false,
-     "date": "2026-12-03",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Vivian"
-     ],
-     "resume": "L'Athletic se prépare à recevoir le Real Madrid sans Vivian.",
-     "ton": "negatif"
     }
    ],
    "events_note": null,
@@ -962,13 +972,39 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-pablo-fornals",
+     "confirme": true,
+     "date": "2026-12-17",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Pablo Fornals"
+     ],
+     "resume": "Pablo Fornals reste à l'écart du groupe et est incertain pour le match à Bilbao.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "autre",
+     "cle": "calendrier-respiro-betis",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le calendrier offre enfin un répit au Betis.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "zamora-0-3-betis",
      "confirme": true,
      "date": "2026-12-16",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 15,
+     "nb_sources": 17,
      "personnes": [
       "Manu González"
      ],
@@ -2124,5 +2160,5 @@
  "opponent": "Athletic Club",
  "opponent_fd_id": 77,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T13:19:10Z"
+ "updated_at": "2026-12-17T14:41:29Z"
 }

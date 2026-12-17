@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 50,
+    "opponent": 55,
     "team": 54
    }
   },
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 3.9,
-    "draw": -3.4,
-    "home": -0.5
+    "away": 3.4,
+    "draw": -3.5,
+    "home": 0.1
    },
    "implied": {
     "away": 27.6,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 17.0,
    "model": {
-    "away": 31.5,
-    "draw": 21.0,
-    "home": 47.5
+    "away": 31.0,
+    "draw": 20.9,
+    "home": 48.1
    },
    "odds": {
     "away": 3.1,
@@ -232,29 +232,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 13.5,
-   "away_win": 31.5,
+   "away_clean_sheet": 13.3,
+   "away_win": 31.0,
    "base": {
     "away_win": 31.3,
     "draw": 21.0,
     "home_win": 47.7
    },
-   "both_score": 69.4,
+   "both_score": 69.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -2,
-    "goal_shift_pct": 0.2,
+    "goal_shift_pct": -0.5,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": -1
    },
-   "draw": 21.0,
+   "draw": 20.9,
    "expected_goals": {
-    "away": 1.62,
-    "home": 2.01
+    "away": 1.61,
+    "home": 2.02
    },
-   "home_clean_sheet": 19.8,
-   "home_win": 47.5,
+   "home_clean_sheet": 20.1,
+   "home_win": 48.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -266,7 +266,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 8.7
+     "probability": 8.6
     },
     {
      "away": 2,
@@ -276,12 +276,12 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 7.0
+     "probability": 6.9
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 5.8
+     "probability": 5.9
     }
    ],
    "matches_used": {
@@ -289,39 +289,39 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 70.1,
+   "over_2_5": 70.2,
    "score_grid": [
     [
      2.7,
      4.3,
-     3.5,
-     1.9,
-     0.8
+     3.4,
+     1.8,
+     0.7
     ],
     [
      5.4,
-     8.7,
-     7.0,
-     3.8,
+     8.6,
+     6.9,
+     3.7,
      1.5
     ],
     [
      5.4,
      8.7,
      7.0,
-     3.8,
+     3.7,
      1.5
     ],
     [
-     3.6,
-     5.8,
+     3.7,
+     5.9,
      4.7,
      2.5,
      1.0
     ],
     [
      1.8,
-     2.9,
+     3.0,
      2.4,
      1.3,
      0.5
@@ -336,17 +336,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 31.5,
-     "detail": "forme : avantage Chelsea FC (2 pts) ; motivation et enjeu : avantage Aston Villa FC (4 pts)",
-     "draw": 21.5,
-     "home_win": 47.0,
+     "away_win": 31.0,
+     "detail": "forme : avantage Chelsea FC (2 pts) ; motivation et enjeu : avantage Chelsea FC (1 pts)",
+     "draw": 21.4,
+     "home_win": 47.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 31.5,
+     "away_win": 31.0,
      "detail": "Spectacle contre Chaos : favori renforcé",
-     "draw": 21.0,
-     "home_win": 47.5,
+     "draw": 20.9,
+     "home_win": 48.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +359,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 31.5,
-     "draw": 21.5,
-     "home_win": 47.0
+     "away_win": 31.0,
+     "draw": 21.4,
+     "home_win": 47.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -774,9 +774,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 2 négative(s)",
-       "value": 33,
-       "weight": 25
+       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -804,9 +804,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 78,
+     "coverage_pct": 76,
      "kind": "estimation",
-     "value": 50
+     "value": 55
     },
     "rest_days": 9.1,
     "win_stats": {
@@ -2504,5 +2504,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T13:19:10Z"
+ "updated_at": "2026-12-17T14:41:29Z"
 }

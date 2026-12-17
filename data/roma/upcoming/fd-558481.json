@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Point sur les blessés à la Roma : Rensch fait son retour mais Ghilardi jouera à droite face à la Juve, tandis que Lulli occupera le flanc gauche en raison de la blessure de Molina.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "point-infortunados-roma-juventus",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/17-12-2026/roma-il-punto-sugli-infortunati-rientra-rensch-ma-con-la-juve-a-destra-ci-sara-ghilardi.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-17T10:20:59Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -904,6 +923,47 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-roma-juventus-ait-nouri-balde",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Roma et Juventus, le défi se joue aussi sur le marché des transferts avec Ait-Nouri et Balde.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "autre",
+     "cle": "blessures-couts-serie-a-roma",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "En Serie A, les blessures coûtent 125 millions d'euros avec la Roma comme équipe la plus touchée.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "point-infortunados-roma-juventus",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Ghilardi",
+      "Lulli",
+      "Molina",
+      "Rensch"
+     ],
+     "resume": "Point sur les blessés à la Roma : Rensch fait son retour mais Ghilardi jouera à droite face à la Juve, tandis que Lulli occupera le flanc gauche en raison de la blessure de Molina.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "compo-roma-juve",
      "confirme": false,
@@ -977,6 +1037,34 @@
      ],
      "resume": "L'avenir de Koné à la Roma revient d'actualité avec l'intérêt de Chelsea et le montant fixé pour un départ",
      "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-barcelone-malen",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Malen"
+     ],
+     "resume": "Malen de la Roma est suivi par Barcelone selon un rapport.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "suspension",
+     "cle": "suspension-gasperini-2-matchs",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Gasperini"
+     ],
+     "resume": "L'entraîneur de la Roma Gasperini écope de 2 matchs de suspension après son carton rouge lors de la défaite contre la Lazio.",
+     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1620,7 +1708,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Manu Koné"
+      "Manu Kone"
      ],
      "resume": "La Roma a pris sa décision concernant Manu Koné sur le marché des transferts.",
      "ton": "neutre"
@@ -1993,7 +2081,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "24 déclaration(s) : 10 positive(s), 6 négative(s)",
+       "raw": "25 déclaration(s) : 10 positive(s), 6 négative(s)",
        "value": 58,
        "weight": 25
       },
@@ -2320,5 +2408,5 @@
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T13:19:10Z"
+ "updated_at": "2026-12-17T14:41:29Z"
 }
