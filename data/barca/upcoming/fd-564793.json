@@ -566,8 +566,33 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-reus-real-sociedad",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Statistiques et données en direct du match de Coupe du Roi entre le Reus FC Reddis et la Real Sociedad.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "crystal-palace-real-sociedad-resultat",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Résultat et résumé du match de Ligue Europa entre Crystal Palace et la Real Sociedad se soldant par une défaite deux à un.",
+     "ton": "negatif"
+    }
+   ],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -827,7 +852,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -1199,7 +1224,7 @@
      "nb_sources": 2,
      "personnes": [
       "Erling Haaland",
-      "Pau Cubarsí"
+      "Pau Cubarsi"
      ],
      "resume": "Pau Cubarsí déclare qu'Haaland est un joueur de top niveau qui encadrerait bien au Barça.",
      "ton": "positif"
@@ -1355,7 +1380,7 @@
      "impact": "moyen",
      "nb_sources": 4,
      "personnes": [
-      "Pau Cubarsí"
+      "Pau Cubarsi"
      ],
      "resume": "Pau Cubarsí reçoit le Golden Boy et accroît sa légende à seulement 19 ans.",
      "ton": "positif"
@@ -2660,14 +2685,14 @@
  "key": "fd-564793",
  "kickoff": "2026-12-19T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "La Real Sociedad de Fútbol montre des difficultés face aux équipes de la première moitié de tableau et encaisse un nombre important de buts par match. Leur dynamique à l'extérieur reste fragile avec plusieurs défaites récentes en déplacement.",
+  "adversaire_fr": "La Real Sociedad de Fútbol présente des difficultés notables à l'extérieur avec six défaites en onze déplacements cette saison en championnat. L'équipe encaisse également en moyenne 2,0 buts par match hors de ses bases.",
   "available": true,
-  "conclusion_fr": "En raison de l'absence confirmée de Lamine Yamal (malade), le FC Barcelona devra composer sans l'un de ses atouts majeurs, mais conserve de solides arguments offensifs. Le niveau de confiance est élevé quant à une domination barcelonaise au vu de l'écart de forme global.",
+  "conclusion_fr": "Compte tenu des dynamiques et des statistiques des deux formations, le FC Barcelona est largement favori de cette rencontre. Le niveau de confiance est évalué à moyen.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « élevé » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le FC Barcelona vise la première place du championnat pour consolider sa position en tête de la Liga et poursuivre sa série de victoires. La Real Sociedad de Fútbol cherche à se rapprocher des places européennes en visant le top 6.",
-  "facts_hash": "090cb9678520",
-  "generated_at": "2026-12-17T19:34:35Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Le FC Barcelona vise la victoire pour conforter sa première place au classement et poursuivre sa course en tête de la Liga. De son côté, la Real Sociedad de Fútbol cherche à prendre des points précieux pour se rapprocher de la zone européenne.",
+  "facts_hash": "b7d3e24b5ac3",
+  "generated_at": "2026-12-17T20:03:32Z",
   "joueurs_cles": [
    "Raphinha",
    "Fermín López",
@@ -2680,12 +2705,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est élevée en raison de la nette supériorité statistique du FC Barcelona à domicile, de leur dynamique de victoires et de la solidité affichée tout au long de la saison face aux équipes de bas ou milieu de classement.",
-  "rapport_de_force_fr": "Le FC Barcelona dispose d'une nette supériorité avec une excellente forme récente, tandis que la Real Sociedad de Fútbol présente des statistiques plus mitigées et des difficultés défensives. Les estimations du modèle statistique placent le FC Barcelona largement en faveur pour cette rencontre.",
-  "scenario_fr": "Le FC Barcelona devrait dominer la possession et imposer un rythme offensif soutenu dès l'entame de match. La Real Sociedad de Fútbol tentera de procéder par des contres rapides pour exploiter les espaces, mais pourrait plier sous la pression constante des locaux."
+  "pourquoi_confiance_fr": "L'écart de forme et les statistiques globales plaident nettement en faveur du FC Barcelona, malgré l'absence de cadres importants dans le groupe.",
+  "rapport_de_force_fr": "Le FC Barcelona dispose d'une dynamique bien supérieure avec une note de forme de 88 contre 53 pour son adversaire. Le modèle statistique confère un net avantage aux locaux avec une estimation de victoire de 90,7 pour cent.",
+  "scenario_fr": "Le FC Barcelona devrait imposer son rythme offensif malgré l'absence notable de Lamine Yamal. La Real Sociedad tentera de résister mais pourrait céder face à la puissance offensive locale."
  },
  "opponent": "Real Sociedad de Fútbol",
  "opponent_fd_id": 92,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T19:48:41Z"
+ "updated_at": "2026-12-17T20:03:32Z"
 }

@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 39,
+    "opponent": 40,
     "team": 63
    },
    "motivation": {
@@ -191,7 +191,7 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 37.1,
+   "away_clean_sheet": 37.0,
    "away_win": 47.9,
    "base": {
     "away_win": 45.6,
@@ -202,8 +202,8 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 24,
-    "goal_shift_pct": 4.4,
+    "form_gap": 23,
+    "goal_shift_pct": 4.2,
     "level_note": null,
     "motivation_gap": -3
    },
@@ -212,7 +212,7 @@
     "away": 1.6,
     "home": 0.99
    },
-   "home_clean_sheet": 20.2,
+   "home_clean_sheet": 20.3,
    "home_win": 24.7,
    "kind": "estimation",
    "levels": null,
@@ -258,10 +258,10 @@
      2.0
     ],
     [
-     7.4,
+     7.5,
      11.9,
      9.5,
-     5.1,
+     5.0,
      2.0
     ],
     [
@@ -295,10 +295,10 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 51.5,
-     "detail": "forme : avantage Brighton & Hove Albion FC (24 pts) ; motivation et enjeu : avantage Fulham FC (3 pts)",
-     "draw": 25.0,
-     "home_win": 23.5,
+     "away_win": 51.4,
+     "detail": "forme : avantage Brighton & Hove Albion FC (23 pts) ; motivation et enjeu : avantage Fulham FC (3 pts)",
+     "draw": 25.1,
+     "home_win": 23.6,
      "label": "Forme et motivation"
     },
     {
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 51.5,
-     "draw": 25.0,
-     "home_win": 23.5
+     "away_win": 51.4,
+     "draw": 25.1,
+     "home_win": 23.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -566,15 +566,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 39
+     "value": 40
     },
     "motivation": {
      "components": [
@@ -821,6 +821,18 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "panathinaikos-brighton",
+     "confirme": true,
+     "date": "2026-12-17",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Actualités des équipes en direct avant la rencontre Panathinaikos contre Brighton.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "conference-presse-hurzeler-panathinaikos-dunk",
      "confirme": true,
@@ -833,18 +845,6 @@
       "Lewis Dunk"
      ],
      "resume": "Fabian Hürzeler s'exprime en conférence de presse sur la blessure de Lewis Dunk et le match contre le Panathinaikos en Conference League.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "panathinaikos-brighton",
-     "confirme": false,
-     "date": "2026-12-17",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Composition du match Panathinaikos contre Brighton et Hove Albion en Ligue Conférence.",
      "ton": "neutre"
     },
     {
@@ -862,16 +862,54 @@
      "ton": "neutre"
     },
     {
-     "categorie": "resultat_match",
+     "categorie": "avant_match",
      "cle": "brighton-ipswich-town-dec-2026",
+     "confirme": true,
+     "date": "2026-12-16",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Suivez le match en direct entre Brighton et Ipswich en Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "brighton-attente-promise-david",
      "confirme": false,
      "date": "2026-12-16",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Promise David"
+     ],
+     "resume": "Brighton attend que Promise David fasse ses preuves alors que le temps presse.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "fulham-brighton",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
      "nb_sources": 1,
      "personnes": [],
-     "resume": "Pronostic et compte rendu du match Brighton vs Ipswich Town avec la défaite des Tractor Boys.",
-     "ton": "positif"
+     "resume": "Informations sur le match du troisième tour de la FA Cup entre Fulham et Brighton & Hove Albion.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-wolves-resultat",
+     "confirme": false,
+     "date": "2026-12-15",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Brighton et les Wolves font match nul 3-3 en Premier League.",
+     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1490,5 +1528,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T19:48:41Z"
+ "updated_at": "2026-12-17T20:03:32Z"
 }
