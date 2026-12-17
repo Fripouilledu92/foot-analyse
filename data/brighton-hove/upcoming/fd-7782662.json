@@ -982,6 +982,59 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "conference-presse-hurzeler-panathinaikos-dunk",
+     "confirme": true,
+     "date": "2026-12-17",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Fabian Hürzeler",
+      "Lewis Dunk"
+     ],
+     "resume": "Fabian Hürzeler s'exprime en conférence de presse sur la blessure de Lewis Dunk et le match contre le Panathinaikos en Conference League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "panathinaikos-brighton",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Composition du match Panathinaikos contre Brighton et Hove Albion en Ligue Conférence.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-kostoulas-adaptation-brighton",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Charalampos Kostoulas"
+     ],
+     "resume": "Charalampos Kostoulas évoque ses difficultés d'adaptation à Brighton et ses comparaisons avec Batistuta.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brighton-ipswich-town-dec-2026",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Pronostic et compte rendu du match Brighton vs Ipswich Town avec la défaite des Tractor Boys.",
+     "ton": "positif"
+    },
+    {
      "categorie": "blessure",
      "cle": "mats-wieffer-retour-blessure",
      "confirme": false,
@@ -1295,9 +1348,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 0 positive(s), 0 négative(s)",
+       "raw": "3 déclaration(s) : 0 positive(s), 0 négative(s)",
        "value": 50,
-       "weight": 8
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1327,7 +1380,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 83
+     "value": 78
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1569,30 +1622,28 @@
  "key": "fd-7782662",
  "kickoff": "2026-12-17T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le Panathinaikos présente une attaque efficace sur sa saison mais encaisse un nombre important de buts. L'équipe reste sur deux défaites consésecutives en coupe d'Europe face à Nordsjælland et SC Freiburg.",
+  "adversaire_fr": "Le Panathinaikos évolue à domicile et affiche un profil offensif marqué en coupe d'Europe avec une moyenne de 2.4 buts par match. L'équipe reste cependant sur deux défaites consécutives dans la compétition.",
   "available": true,
-  "conclusion_fr": "Malick Yalcouye est forfait pour Brighton suite à une blessure au genou. Le niveau de confiance est faible en raison de données partielles et d'estimations statistiques incertaines.",
+  "conclusion_fr": "Malick Yalcouye est forfait pour Brighton et Lewis Dunk est annoncé absent suite à une blessure. Le niveau de confiance est faible en raison des incertitudes sur les compositions et de la nature estimée des statistiques.",
   "confiance": "faible",
-  "enjeux_fr": "Les deux équipes visent la qualification directe pour les huit premiers de la Ligue Conférence. Une victoire offre 100 % de chances d'atteindre cet objectif selon les simulations. La défaite écarterait l'équipe perdante de ce top 8.",
-  "facts_hash": "f7c254a311dd",
-  "generated_at": "2026-12-17T17:41:16Z",
+  "enjeux_fr": "Les deux équipes visent la qualification directe pour les huit premiers de la Ligue Conférence. Une victoire garantit cet objectif majeur tandis qu'une défaite compromet cette position.",
+  "facts_hash": "c3ce2288efd8",
+  "generated_at": "2026-12-17T18:49:22Z",
   "joueurs_cles": [
    "Pascal Groß",
    "Charalampos Kostoulas",
-   "Jack Hinshelwood",
    "Yasin Ayari",
-   "Maxim De Cuyper",
-   "Malick Yalcouyé",
-   "Diego Gómez"
+   "Diego Gómez",
+   "Malick Yalcouyé"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La couverture des données de l'adversaire est partielle et les indices de confiance sur la forme et la motivation sont faibles.",
-  "rapport_de_force_fr": "Le rapport de forme indique un avantage pour Brighton & Hove Albion FC avec un score comparable de 62 contre 57 pour le Panathinaikos. La motivation des deux formations est estimée égale à 86.",
-  "scenario_fr": "Le modèle statistique anticipe une rencontre ouverte avec des buts des deux côtés et une estimation de buts attendus de 1.3 pour l'équipe à domicile et 1.48 pour l'équipe extérieure. Le modèle donne une estimation de victoire de 40.3 pour cent pour Brighton, 33.0 pour cent pour le Panathinaikos et 26.7 pour cent de match nul."
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les données reposent en partie sur des estimations de modèles et des absences importantes pèsent sur l'effectif de Brighton.",
+  "rapport_de_force_fr": "Le modèle statistique estime un avantage pour l'équipe extérieure avec environ 40.3 pour cent de chances de victoire contre 33.0 pour cent pour l'adversaire. La forme récente et les composantes comparables penchent légèrement en faveur de Brighton & Hove Albion FC malgré un écart de motivation nul.",
+  "scenario_fr": "Le match s'annonce ouvert avec une tendance au chaos tactique et beaucoup de buts potentiels. Les estimations de buts attendus placent Panathinaikos à 1.3 contre 1.48 pour Brighton & Hove Albion FC."
  },
  "opponent": "Panathinaikos",
  "opponent_fd_id": 762484,
  "round": "LEAGUE_STAGE",
- "updated_at": "2026-12-17T18:23:44Z"
+ "updated_at": "2026-12-17T18:49:22Z"
 }
