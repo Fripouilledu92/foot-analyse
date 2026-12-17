@@ -2,15 +2,15 @@
  "competition": "Championship",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-17T16:06:41Z",
+   "fetched_at": "2026-12-17T18:22:24Z",
    "link": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 2,
-    "availability": 92,
+    "absent": 3,
+    "availability": 88,
     "doubtful": 0,
-    "factor": 0.993,
-    "factor_defense": 1.01,
+    "factor": 0.989,
+    "factor_defense": 1.015,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -37,7 +37,22 @@
       "key": false,
       "missed": 0,
       "player": "Pelle Mattsson",
-      "reason": "raison non précisée",
+      "reason": "blessure",
+      "seen": null,
+      "status": "absent",
+      "weight": "faible",
+      "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
+     },
+     {
+      "assists": 0,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Oscar Schwartau",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -47,15 +62,37 @@
     "raw_factor": 1.0
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 2,
-    "availability": 92,
+    "absent": 3,
+    "availability": 91,
     "doubtful": 0,
-    "factor": 0.993,
-    "factor_defense": 1.01,
-    "goal_share_missing_pct": 0.0,
+    "factor": 0.99,
+    "factor_defense": 1.011,
+    "goal_share_missing_pct": 8.1,
     "list": [
+     {
+      "assists": 1,
+      "chance_matches": null,
+      "chance_share_pct": null,
+      "chances_created": null,
+      "goals": 3,
+      "key": false,
+      "missed": 19,
+      "player": "Raul Jimenez",
+      "reason": "genou",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.0,
+       "goals_for": 4.0,
+       "goals_for_season": 1.76,
+       "matches": 1,
+       "points_per_game": 3.0
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 1 match(s) : 4,0 but(s) marqué(s) par match contre 1,76 en moyenne, 1,0 encaissé(s) contre 1,0 (trop peu de matchs pour en tirer une conclusion : non compté) ; déjà absent d'environ 19 des 21 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
+     },
      {
       "assists": 0,
       "chance_matches": null,
@@ -65,7 +102,7 @@
       "key": false,
       "missed": 0,
       "player": "Yerson Mosquera",
-      "reason": "raison non précisée",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
@@ -80,14 +117,14 @@
       "key": false,
       "missed": 0,
       "player": "Jordan James",
-      "reason": "raison non précisée",
+      "reason": "blessure",
       "seen": null,
       "status": "absent",
       "weight": "faible",
       "why": "importance réelle inconnue (aucun but, trop peu de matchs observés) : petit effet forfaitaire compté"
      }
     ],
-    "raw_factor": 1.0
+    "raw_factor": 0.959
    }
   },
   "breaking": [],
@@ -279,14 +316,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.9,
+   "away_clean_sheet": 30.0,
    "away_win": 45.1,
    "base": {
     "away_win": 41.3,
     "draw": 26.6,
     "home_win": 32.1
    },
-   "both_score": 56.4,
+   "both_score": 56.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -295,13 +332,13 @@
     "level_note": null,
     "motivation_gap": 15
    },
-   "draw": 26.2,
+   "draw": 26.3,
    "expected_goals": {
     "away": 1.63,
-    "home": 1.21
+    "home": 1.2
    },
-   "home_clean_sheet": 19.5,
-   "home_win": 28.7,
+   "home_clean_sheet": 19.6,
+   "home_win": 28.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -313,7 +350,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.5
+     "probability": 9.6
     },
     {
      "away": 2,
@@ -336,11 +373,11 @@
     "home": 21
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.0,
+   "over_2_5": 53.8,
    "score_grid": [
     [
-     5.8,
-     9.5,
+     5.9,
+     9.6,
      7.8,
      4.2,
      1.7
@@ -354,10 +391,10 @@
     ],
     [
      4.3,
-     7.0,
+     6.9,
      5.7,
      3.1,
-     1.3
+     1.2
     ],
     [
      1.7,
@@ -385,15 +422,15 @@
     {
      "away_win": 47.3,
      "detail": "forme : avantage Wolverhampton Wanderers FC (22 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (15 pts)",
-     "draw": 24.4,
-     "home_win": 28.3,
+     "draw": 24.5,
+     "home_win": 28.2,
      "label": "Forme et motivation"
     },
     {
      "away_win": 45.1,
      "detail": "Équilibré contre Verrou : résultat plus incertain",
-     "draw": 26.2,
-     "home_win": 28.7,
+     "draw": 26.3,
+     "home_win": 28.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -407,8 +444,8 @@
     },
     "before": {
      "away_win": 47.3,
-     "draw": 24.4,
-     "home_win": 28.3
+     "draw": 24.5,
+     "home_win": 28.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -638,8 +675,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 88,
        "weight": 7
       },
       {
@@ -934,7 +971,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-17T16:06:41Z",
+   "fetched_at": "2026-12-17T18:22:24Z",
    "link": "https://www.sportsmole.co.uk/football/wolves/preview/norwich-vs-wolves-prediction-team-news-lineups_611345.html",
    "opponent": {
     "lines": [
@@ -1076,7 +1113,7 @@
      "nb_sources": 31,
      "personnes": [
       "Armstrong",
-      "Cesar Peixoto",
+      "César Peixoto",
       "Fer Lopez",
       "Ladislav Krejci",
       "Tchatchoua",
@@ -1136,7 +1173,7 @@
      "impact": "moyen",
      "nb_sources": 19,
      "personnes": [
-      "Cesar Peixoto",
+      "César Peixoto",
       "Hwang Hee-Chan",
       "Jay Bothroyd",
       "Phillips"
@@ -1566,8 +1603,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 92,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 8.1 % des buts de l'équipe manquants",
+       "value": 91,
        "weight": 7
       },
       {
@@ -1861,34 +1898,28 @@
  "key": "fd-562015",
  "kickoff": "2026-12-19T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Norwich City présente une défense en difficulté sur ses derniers matchs et reste sur plusieurs matchs nuls consécutifs. L'équipe montre toutefois des capacités offensives avec des joueurs prolifiques sur la saison.",
+  "adversaire_fr": "Norwich City présente une attaque prolifique avec une moyenne de 1,95 but par match sur la saison mais encaisse également 1,52 but par match. L'équipe reste sur une série de cinq matchs nuls consécutifs en championnat.",
   "available": true,
-  "conclusion_fr": "Wolverhampton part avec un avantage statistique et de forme pour ce déplacement. Le niveau de confiance est moyen.",
+  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des profils de forme. Les estimations du modèle indiquent une probabilité de victoire de 45,1 % pour Wolverhampton, 26,3 % pour un match nul et 28,6 % pour Norwich City.",
   "confiance": "moyen",
-  "enjeux_fr": "Wolverhampton dispute une place importante en haut de tableau avec un enjeu lié au titre. Norwich cherche de son côté à se rapprocher des places européennes dans le top 6. L'écart de motivation montre un avantage pour Wolverhampton.",
-  "facts_hash": "ec6cbb4ad27f",
-  "generated_at": "2026-12-16T17:40:36Z",
+  "enjeux_fr": "Wolverhampton Wanderers FC vise le titre dans ce championnat avec un objectif de première place, tandis que Norwich City FC cherche à se rapprocher des six premiers pour viser une place européenne. Les deux équipes ont donc un enjeu majeur pour leur classement général à ce stade de la saison.",
+  "facts_hash": "8df3f25b516b",
+  "generated_at": "2026-12-17T18:23:44Z",
   "joueurs_cles": [
    "Fer López",
    "Adam Armstrong",
-   "Raúl Jiménez",
    "Ladislav Krejčí",
-   "Marshall Munetsi",
    "Mathias Kvistgaarden",
-   "Mohamed Toure",
-   "Anthony Musaba",
-   "Edmond-Paris Maghoma",
-   "Andre Brooks",
-   "Jovon Makama"
+   "Anthony Musaba"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur un modèle statistique et des notes de forme et de motivation aux couvertures partielles, malgré un écart notable entre les deux équipes.",
-  "rapport_de_force_fr": "Wolverhampton dispose d'une meilleure note de forme que son adversaire, affichant une dynamique plus solide. Le modèle statistique estime les probabilités à 28.3 pour cent pour Norwich, 26.1 pour cent pour le nul et 45.6 pour cent pour Wolverhampton.",
-  "scenario_fr": "Le modèle anticipe une rencontre ouverte avec des buts des deux côtés et une estimation de buts attendus favorable à Wolverhampton. Les scores probables incluent un match nul 1-1 ou une victoire de Wolverhampton 1-2."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car elle repose sur un modèle statistique d'estimation des buts et des dynamiques de forme, avec des écarts marqués mais des incertitudes inhérentes aux matchs à l'extérieur.",
+  "rapport_de_force_fr": "Wolverhampton affiche une note de forme de 75 contre 53 pour Norwich, et une motivation estimée à 62 contre 44 pour son adversaire. Le modèle statistique donne Wolverhampton favori avec une estimation de 45,1 % de chances de victoire, contre 28,6 % pour Norwich.",
+  "scenario_fr": "Le match devrait voir Wolverhampton imposer son jeu à l'extérieur grâce à sa dynamique supérieure et sa solidité défensive récente. Norwich tentera de s'appuyer sur son efficacité offensive pour inquiéter la défense adverse, mais le rapport de force penche en faveur des visiteurs."
  },
  "opponent": "Norwich City FC",
  "opponent_fd_id": 68,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T17:41:16Z"
+ "updated_at": "2026-12-17T18:23:44Z"
 }
