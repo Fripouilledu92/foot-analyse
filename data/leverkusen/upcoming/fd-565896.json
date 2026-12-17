@@ -1,8 +1,137 @@
 {
  "competition": "Bundesliga",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-17T19:48:27Z",
+   "link": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 1,
+    "availability": 94,
+    "doubtful": 0,
+    "factor": 0.988,
+    "factor_defense": 1.014,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 3.8,
+      "chances_created": 6,
+      "goals": 0,
+      "key": true,
+      "missed": 1,
+      "player": "Robin Koch",
+      "reason": "blessure",
+      "seen": {
+       "goals_against": 2.0,
+       "goals_against_season": 1.92,
+       "goals_for": 2.0,
+       "goals_for_season": 1.69,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 1 match(s) : 2,0 but(s) marqué(s) par match contre 1,69 en moyenne, 2,0 encaissé(s) contre 1,92 (trop peu de matchs pour en tirer une conclusion : non compté) ; titulaire habituel d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 2,
+    "availability": 91,
+    "doubtful": 0,
+    "factor": 0.999,
+    "factor_defense": 1.033,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 0.5,
+      "chances_created": 1,
+      "goals": 0,
+      "key": false,
+      "missed": 3,
+      "player": "Robert Andrich",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 0.67,
+       "goals_against_season": 1.05,
+       "goals_for": 2.67,
+       "goals_for_season": 2.42,
+       "matches": 3,
+       "points_per_game": 3.0
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 3 match(s) : 2,67 but(s) marqué(s) par match contre 2,42 en moyenne, 0,67 encaissé(s) contre 1,05 ; a déjà manqué environ 3 des 19 matchs joués ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": true,
+      "missed": 10,
+      "player": "Martin Terrie",
+      "reason": "blessure",
+      "seen": {
+       "goals_against": 1.4,
+       "goals_against_season": 1.05,
+       "goals_for": 2.4,
+       "goals_for_season": 2.42,
+       "matches": 10,
+       "points_per_game": 2.1
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 10 match(s) : 2,4 but(s) marqué(s) par match contre 2,42 en moyenne, 1,4 encaissé(s) contre 1,05 ; déjà absent d'environ 10 des 19 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Robin Koch (0 buts, 0 passes décisives) est annoncé absent : blessure.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Eintracht Frankfurt",
+    "time": "2026-12-17T19:48:27Z",
+    "title": "Robin Koch forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Martin Terrie (0 buts, 0 passes décisives) est annoncé absent : blessure.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Bayer 04 Leverkusen",
+    "time": "2026-12-17T19:48:27Z",
+    "title": "Martin Terrie forfait"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -144,7 +273,6 @@
     "left_out": [
      "Jeu · 16 critères collectifs",
      "Mental · réaction quand l'équipe est menée",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,10 +285,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 54,
-    "team": 82
+    "opponent": 58,
+    "team": 83
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +312,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.4,
-    "draw": -6.7,
-    "home": 15.1
+    "away": -8.3,
+    "draw": -6.6,
+    "home": 14.9
    },
    "implied": {
     "away": 20.0,
@@ -194,9 +323,9 @@
    },
    "margin_pct": 16.4,
    "model": {
-    "away": 11.6,
-    "draw": 12.4,
-    "home": 76.0
+    "away": 11.7,
+    "draw": 12.5,
+    "home": 75.8
    },
    "odds": {
     "away": 4.3,
@@ -224,37 +353,47 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 15.5,
+     "draw": 14.5,
+     "home_win": 70.0
+    },
+    "factor_away": 1.021,
+    "factor_home": 1.013,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 5.4,
-   "away_win": 11.6,
+   "away_clean_sheet": 5.6,
+   "away_win": 11.7,
    "base": {
     "away_win": 15.5,
     "draw": 14.5,
     "home_win": 70.0
    },
-   "both_score": 66.8,
-   "confidence": "moyen",
+   "both_score": 66.5,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 28,
-    "goal_shift_pct": 8.7,
+    "form_gap": 25,
+    "goal_shift_pct": 8.0,
     "level_note": null,
     "motivation_gap": 18
    },
-   "draw": 12.4,
+   "draw": 12.5,
    "expected_goals": {
     "away": 1.22,
-    "home": 2.91
+    "home": 2.89
    },
-   "home_clean_sheet": 29.4,
-   "home_win": 76.0,
+   "home_clean_sheet": 29.6,
+   "home_win": 75.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 8.3
+     "probability": 8.4
     },
     {
      "away": 1,
@@ -264,7 +403,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 6.8
+     "probability": 6.9
     },
     {
      "away": 0,
@@ -274,7 +413,7 @@
     {
      "away": 1,
      "home": 4,
-     "probability": 5.9
+     "probability": 5.8
     }
    ],
    "matches_used": {
@@ -282,25 +421,25 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 78.1,
+   "over_2_5": 77.7,
    "score_grid": [
     [
      1.6,
      2.0,
      1.2,
      0.5,
-     0.1
+     0.2
     ],
     [
-     4.7,
-     5.7,
+     4.8,
+     5.8,
      3.5,
      1.4,
      0.4
     ],
     [
-     6.8,
-     8.3,
+     6.9,
+     8.4,
      5.1,
      2.1,
      0.6
@@ -314,10 +453,10 @@
     ],
     [
      4.8,
-     5.9,
+     5.8,
      3.6,
-     1.5,
-     0.5
+     1.4,
+     0.4
     ]
    ],
    "steps": [
@@ -329,17 +468,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 13.2,
-     "detail": "forme : avantage Bayer 04 Leverkusen (28 pts) ; motivation et enjeu : avantage Bayer 04 Leverkusen (18 pts)",
-     "draw": 14.9,
-     "home_win": 71.9,
+     "away_win": 17.1,
+     "detail": "3 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 16.8,
+     "home_win": 66.1,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 13.3,
+     "detail": "forme : avantage Bayer 04 Leverkusen (25 pts) ; motivation et enjeu : avantage Bayer 04 Leverkusen (18 pts)",
+     "draw": 15.0,
+     "home_win": 71.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 11.6,
+     "away_win": 11.7,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 12.4,
-     "home_win": 76.0,
+     "draw": 12.5,
+     "home_win": 75.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -352,9 +498,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 13.2,
-     "draw": 14.9,
-     "home_win": 71.9
+     "away_win": 13.3,
+     "draw": 15.0,
+     "home_win": 71.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -530,7 +676,7 @@
      "before_last": {
       "date": "2026-12-12T17:30:00Z",
       "match": "2-2 contre Borussia Mönchengladbach",
-      "value": 60
+      "value": 63
      },
      "components": [
       {
@@ -625,8 +771,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 94,
        "weight": 7
       },
       {
@@ -647,9 +793,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 67,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 54
+     "value": 58
     },
     "motivation": {
      "components": [
@@ -899,7 +1045,57 @@
     "won": 5
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-17T19:48:27Z",
+   "link": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+   "opponent": {
+    "lines": [
+     1,
+     4,
+     4,
+     2
+    ],
+    "name": "Eintracht Frankfurt",
+    "xi": [
+     "Atubolu",
+     "Knauff",
+     "Maluze",
+     "Brassier",
+     "Baum",
+     "Chaibi",
+     "Onyedika",
+     "Aseko",
+     "Uzun",
+     "Ebnoutalib",
+     "Burkardt"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Bayer Leverkusen",
+    "xi": [
+     "Flekken",
+     "Quansah",
+     "Tapsoba",
+     "Medina",
+     "Gutierrez",
+     "Garcia",
+     "Fernandez",
+     "Diaby",
+     "Maza",
+     "Moreira",
+     "Schick"
+    ]
+   },
+   "updated": "17 Dec 2026 19:35"
+  },
   "team": {
    "events": [
     {
@@ -1033,7 +1229,7 @@
      "before_last": {
       "date": "2026-12-13T18:30:00Z",
       "match": "3-0 contre SV Werder Bremen",
-      "value": 76
+      "value": 77
      },
      "components": [
       {
@@ -1128,8 +1324,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 91,
        "weight": 7
       },
       {
@@ -1150,9 +1346,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 76
+     "value": 78
     },
     "motivation": {
      "components": [
@@ -1444,32 +1640,28 @@
  "key": "fd-565896",
  "kickoff": "2026-12-19T14:30:00Z",
  "narrative": {
-  "adversaire_fr": "Eintracht Frankfurt présente des difficultés à l'extérieur avec une seule victoire en sept déplacements et encaisse un nombre important de buts par match. L'équipe montre toutefois une certaine capacité de rebond après une défaite.",
+  "adversaire_fr": "L'Eintracht Frankfurt affiche une moyenne de 1,69 but marqué et 1,92 but encaissé par match cette saison. L'équipe enregistre le forfait de Robin Koch en défense.",
   "available": true,
-  "conclusion_fr": "Le modèle statistique estime une forte probabilité de victoire pour Bayer 04 Leverkusen. Le niveau de confiance est moyen en raison des estimations basées sur les profils et les dynamiques actuelles.",
-  "confiance": "moyen",
-  "enjeux_fr": "Bayer 04 Leverkusen vise une place en Ligue des champions en occupant la deuxième place du classement, tandis qu'Eintracht Frankfurt cherche à accrocher une place européenne en se positionnant au sixième rang.",
-  "facts_hash": "b402bcdc8a44",
-  "generated_at": "2026-12-17T18:49:22Z",
+  "conclusion_fr": "En raison du forfait de Martin Terrie pour Leverkusen et de Robin Koch pour Francfort, l'estimation de buts des deux équipes a été corrigée. Le modèle statistique donne le Bayer 04 Leverkusen vainqueur à 75,8 %, contre 12,5 % de match nul et 11,7 % pour une victoire de l'Eintracht Frankfurt.",
+  "confiance": "faible",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Le Bayer 04 Leverkusen vise la Ligue des champions en occupant la 2e place avec 28 points, tandis que l'Eintracht Frankfurt cherche une place européenne en se positionnant à la 6e place avec 20 points. L'enjeu est donc fort pour les deux formations dans le haut du classement de la Bundesliga.",
+  "facts_hash": "6c57bf3e9c5a",
+  "generated_at": "2026-12-17T19:48:41Z",
   "joueurs_cles": [
    "Patrik Schick",
-   "Christian Kofane",
-   "Nicolás Ezequiel Fernández",
    "Ibrahim Maza",
-   "Afonso Moreira",
-   "Facundo Medina",
    "Younes Ebnoutalib",
-   "Jonathan Burkardt",
-   "Can Uzun"
+   "Jonathan Burkardt"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations avec des indicateurs partiels, bien que les tendances de la saison et les modèles de buts s'accordent nettement.",
-  "rapport_de_force_fr": "Le Bayer 04 Leverkusen dispose d'une note de forme supérieure et d'une motivation plus élevée par rapport à Eintracht Frankfurt. Les statistiques historiques et à domicile confirment l'avantage des locaux avec une moyenne de points par match plus élevée.",
-  "scenario_fr": "Le modèle statistique anticipe une domination offensive de Leverkusen avec des buts attendus élevés, face à un Eintracht Frankfurt qui pourrait concéder des occasions en fin de match en raison de sa baisse de régime en seconde période."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations avec une couverture partielle, et les absences modifient les équilibres bien que les données statistiques globales soient claires en faveur de Leverkusen.",
+  "rapport_de_force_fr": "La note de forme est en faveur du Bayer 04 Leverkusen avec 83 contre 58 pour l'Eintracht Frankfurt. La motivation est également à l'avantage de Leverkusen avec 65 contre 47 pour son adversaire.",
+  "scenario_fr": "Le modèle statistique estime une domination du Bayer 04 Leverkusen avec des buts attendus de 2,89 contre 1,22 pour l'Eintracht Frankfurt. Le style de jeu de Leverkusen favorise le contrôle de la rencontre face à un adversaire équilibré."
  },
  "opponent": "Eintracht Frankfurt",
  "opponent_fd_id": 19,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T19:20:38Z"
+ "updated_at": "2026-12-17T19:48:41Z"
 }
