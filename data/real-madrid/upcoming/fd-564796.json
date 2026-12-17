@@ -869,15 +869,16 @@
   "team": {
    "events": [
     {
-     "categorie": "declaration",
+     "categorie": "avant_match",
      "cle": "avant-match-real-avila-real-madrid",
      "confirme": true,
      "date": "2026-12-17",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 19,
+     "impact": "fort",
+     "nb_sources": 20,
      "personnes": [
       "Andriy Lunin",
+      "Carlos Espí",
       "Endrick",
       "Federico Valverde",
       "Ibrahima Konaté",
@@ -889,7 +890,7 @@
       "Thibaut Courtois",
       "Vinicius Jr"
      ],
-     "resume": "Qu'se passe-t-il avec Vinícius ? Mourinho donne la convocation du Real Madrid pour affronter l'Ávila en Coupe.",
+     "resume": "Le Real Madrid affronte le Real Avila en Coupe du Roi sans Mbappé et Bellingham mais avec Vinicius Jr.",
      "ton": "neutre"
     },
     {
@@ -899,7 +900,7 @@
      "date": "2026-12-17",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 49,
+     "nb_sources": 50,
      "personnes": [
       "Ancelotti",
       "Endrick",
@@ -911,6 +912,30 @@
       "Yan Diomande"
      ],
      "resume": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "lesion-surprise-derniere-heure",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Une star du Real Madrid chute avant son retour : « Je mentirais si je disais que je vais bien ».",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "real-madrid-perd-des-points-liga",
+     "confirme": true,
+     "date": "2026-12-17",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [],
+     "resume": "Tebas: LaLiga voltará em breve à China, mas crise do Real Madrid precisa de solução à parte.",
      "ton": "negatif"
     },
     {
@@ -976,7 +1001,7 @@
       "Jude Bellingham",
       "Kylian Mbappé",
       "Thibaut Courtois",
-      "Vinícius Júnior"
+      "Vinicius Junior"
      ],
      "resume": "Real Madrid - Osasuna : Vinicius à l'examen au Bernabéu.",
      "ton": "neutre"
@@ -993,7 +1018,7 @@
       "José Mourinho",
       "Ousmane Diomandé",
       "Vinicius Jr",
-      "Vinícius Júnior"
+      "Vinicius Junior"
      ],
      "resume": "Vinícius pourrait avoir les jours comptés au Real Madrid.",
      "ton": "negatif"
@@ -1039,7 +1064,7 @@
       "Arda Guler",
       "Dean Huijsen",
       "José Mourinho",
-      "Vinícius Júnior"
+      "Vinícius Junior"
      ],
      "resume": "Mourinho confirme la titularisation de Vinicius.",
      "ton": "positif"
@@ -1135,10 +1160,10 @@
       "Arda Guler",
       "Bellingham",
       "José Mourinho",
-      "Kylian Mbappe",
+      "Kylian Mbappé",
       "Vini Junior",
       "Vinicius Jr",
-      "Vinícius Júnior"
+      "Vinicius Junior"
      ],
      "resume": "Real Madrid 5-0 Osasuna : Résumé.",
      "ton": "positif"
@@ -1158,18 +1183,6 @@
      ],
      "resume": "José Mourinho a justifié le fait d'avoir laissé Vinicius Jr sur le banc durant toute la rencontre face à Arsenal.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "real-madrid-perd-des-points-liga",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "L'Atlético et le Real Madrid perdent des points dans leur poursuite du Barça lors d'une journée folle en Liga.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1241,7 +1254,7 @@
      "personnes": [
       "Ibrahima Konaté",
       "José Mourinho",
-      "Kylian Mbappe",
+      "Kylian Mbappé",
       "Mikel Arteta",
       "Valverde"
      ],
@@ -1356,7 +1369,7 @@
      "nb_sources": 11,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "José Mourinho",
       "Mesut Özil"
      ],
@@ -1622,8 +1635,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "25 déclaration(s) : 9 positive(s), 1 négative(s)",
-       "value": 66,
+       "raw": "25 déclaration(s) : 9 positive(s), 2 négative(s)",
+       "value": 64,
        "weight": 25
       },
       {
@@ -1654,7 +1667,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 53
+     "value": 52
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1949,5 +1962,5 @@
  "opponent": "RC Deportivo La Coruña",
  "opponent_fd_id": 560,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-17T22:04:01Z"
+ "updated_at": "2026-12-17T22:21:34Z"
 }
