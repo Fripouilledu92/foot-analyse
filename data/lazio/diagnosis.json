@@ -1836,15 +1836,6 @@
    "detail": [
     {
      "competition": "SA",
-     "date": "2026-09-19T18:45:00Z",
-     "goals_against": 0,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "Venezia FC",
-     "result": "V"
-    },
-    {
-     "competition": "SA",
      "date": "2026-10-18T18:45:00Z",
      "goals_against": 0,
      "goals_for": 3,
@@ -1878,13 +1869,22 @@
      "home": false,
      "opponent": "Torino FC",
      "result": "V"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-12-18T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 6,
+     "home": false,
+     "opponent": "Frosinone Calcio",
+     "result": "V"
     }
    ],
-   "goals_against": 4,
-   "goals_for": 14,
+   "goals_against": 6,
+   "goals_for": 18,
    "matches": 5,
    "points": 13,
-   "sequence": "VVVNV"
+   "sequence": "VVNVV"
   },
   "form_home_last5": {
    "detail": [
@@ -1944,15 +1944,6 @@
    "detail": [
     {
      "competition": "SA",
-     "date": "2026-11-08T11:30:00Z",
-     "goals_against": 1,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "SSC Napoli",
-     "result": "N"
-    },
-    {
-     "competition": "SA",
      "date": "2026-11-21T14:00:00Z",
      "goals_against": 0,
      "goals_for": 3,
@@ -1986,42 +1977,51 @@
      "home": true,
      "opponent": "AS Roma",
      "result": "V"
+    },
+    {
+     "competition": "SA",
+     "date": "2026-12-18T17:30:00Z",
+     "goals_against": 2,
+     "goals_for": 6,
+     "home": false,
+     "opponent": "Frosinone Calcio",
+     "result": "V"
     }
    ],
-   "goals_against": 5,
-   "goals_for": 10,
+   "goals_against": 6,
+   "goals_for": 15,
    "matches": 5,
-   "points": 11,
-   "sequence": "NVVNV"
+   "points": 13,
+   "sequence": "VVNVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-13T11:30:00Z",
-    "match": "2-1 contre AS Roma",
-    "value": 68
+    "date": "2026-12-18T17:30:00Z",
+    "match": "6-2 contre Frosinone Calcio",
+    "value": 73
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "7 pts sur 9 ; adversaires : Torino FC (moyen), Atalanta BC (moyen), AS Roma (très fort)",
-     "value": 77,
+     "raw": "7 pts sur 9 ; adversaires : Atalanta BC (moyen), AS Roma (très fort), Frosinone Calcio (moyen)",
+     "value": 78,
      "weight": 14
     },
     {
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-1 contre Torino FC, buts attendus 2.43 à 1.10 ; 2-2 contre Atalanta BC, buts attendus 1.10 à 1.98 ; 2-1 contre AS Roma, buts attendus 2.14 à 1.75",
-     "value": 65,
+     "raw": "2-2 contre Atalanta BC, buts attendus 1.10 à 1.98 ; 2-1 contre AS Roma, buts attendus 2.14 à 1.75 ; 6-2 contre Frosinone Calcio, buts attendus 2.55 à 2.83 (estimés d’après les tirs)",
+     "value": 56,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.6 pt par match sur 15 matchs",
+     "raw": "2.62 pt par match sur 16 matchs",
      "value": 87,
      "weight": 8
     },
@@ -2029,24 +2029,24 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 71/100 sur les 3 derniers matchs, 53/100 sur les 3 d'avant",
-     "value": 65,
+     "raw": "performance 67/100 sur les 3 derniers matchs, 62/100 sur les 3 d'avant",
+     "value": 58,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.95 but de performance par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 2.27 but par match sur la saison",
-     "value": 74,
+     "raw": "2.63 but de performance par match sur les 3 derniers, 1.59 attendu contre ces adversaires ; 2.5 but par match sur la saison",
+     "value": 92,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.47 but de performance encaissé par match sur les 3 derniers, 1.83 attendu contre ces adversaires ; 0.87 encaissé par match sur la saison",
-     "value": 74,
+     "raw": "1.93 but de performance encaissé par match sur les 3 derniers, 2.08 attendu contre ces adversaires ; 0.94 encaissé par match sur la saison",
+     "value": 67,
      "weight": 7
     },
     {
@@ -2069,8 +2069,8 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.5 pt par match en menant à la mi-temps (8 matchs), moyenne 2.42",
-     "value": 57,
+     "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.42",
+     "value": 62,
      "weight": 5
     },
     {
@@ -2085,8 +2085,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.67 but d'écart par match en seconde période",
-     "value": 70,
+     "raw": "0.75 but d'écart par match en seconde période",
+     "value": 72,
      "weight": 6
     },
     {
@@ -2109,15 +2109,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 62,
    "kind": "estimation",
-   "value": 73
+   "value": 72
   },
   "internal_issues": [
    {
@@ -2262,12 +2262,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 49.6
+      "probability": 62.5
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 97.2
+      "probability": 99.0
      },
      {
       "key": "top6",
@@ -2283,10 +2283,10 @@
    }
   },
   "season_record": {
-   "goals_against": 13,
-   "goals_for": 34,
-   "played": 15,
-   "sequence": "VVVNVVVVVVNVVNV"
+   "goals_against": 15,
+   "goals_for": 40,
+   "played": 16,
+   "sequence": "VVVNVVVVVVNVVNVV"
   },
   "staff": {
    "coach": "Gennaro Gattuso",
@@ -2309,8 +2309,8 @@
    "SA": {
     "competition": "Serie A",
     "draw": 3,
-    "goal_difference": 27,
-    "goals_against": 13,
+    "goal_difference": 25,
+    "goals_against": 15,
     "goals_for": 40,
     "lost": 0,
     "matchday": 16,
@@ -2328,42 +2328,42 @@
    }
   },
   "style": {
-   "close_pct": 58,
-   "goals_per_match": 3.5,
-   "label": "Équilibré",
+   "close_pct": 50,
+   "goals_per_match": 3.83,
+   "label": "Spectacle",
    "matches": 12,
-   "text": "ni fermé ni débridé"
+   "text": "beaucoup de buts et des matchs qui basculent nettement"
   },
   "team": "SS Lazio",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 42.9,
+    "clean_sheet_pct": 37.5,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.71,
-    "goals_for_per_game": 2.43,
+    "goals_against_per_game": 0.88,
+    "goals_for_per_game": 2.88,
     "lost": 0,
-    "played": 7,
-    "points_per_game": 2.71,
-    "scored_2_plus_pct": 71.4,
+    "played": 8,
+    "points_per_game": 2.75,
+    "scored_2_plus_pct": 75.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 85.7,
-    "won": 6
+    "win_pct": 87.5,
+    "won": 7
    },
    "by_competition": {
     "SA": {
-     "clean_sheet_pct": 33.3,
+     "clean_sheet_pct": 31.2,
      "draw": 3,
      "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 0.87,
-     "goals_for_per_game": 2.27,
+     "goals_against_per_game": 0.94,
+     "goals_for_per_game": 2.5,
      "lost": 0,
-     "played": 15,
-     "points_per_game": 2.6,
-     "scored_2_plus_pct": 80.0,
+     "played": 16,
+     "points_per_game": 2.62,
+     "scored_2_plus_pct": 81.2,
      "unbeaten_pct": 100.0,
-     "win_pct": 80.0,
-     "won": 12
+     "win_pct": 81.2,
+     "won": 13
     }
    },
    "home": {
@@ -2384,8 +2384,8 @@
     "clean_sheet_pct": 20.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.6,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.9,
     "lost": 0,
     "played": 10,
     "points_per_game": 2.6,
@@ -2396,38 +2396,38 @@
    },
    "last5": {
     "clean_sheet_pct": 20.0,
-    "draw": 2,
+    "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.0,
+    "goals_against_per_game": 1.2,
+    "goals_for_per_game": 3.0,
     "lost": 0,
     "played": 5,
-    "points_per_game": 2.2,
-    "scored_2_plus_pct": 80.0,
-    "unbeaten_pct": 100.0,
-    "win_pct": 60.0,
-    "won": 3
-   },
-   "overall": {
-    "clean_sheet_pct": 33.3,
-    "draw": 3,
-    "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.87,
-    "goals_for_per_game": 2.27,
-    "lost": 0,
-    "played": 15,
     "points_per_game": 2.6,
-    "scored_2_plus_pct": 80.0,
+    "scored_2_plus_pct": 100.0,
     "unbeaten_pct": 100.0,
     "win_pct": 80.0,
-    "won": 12
+    "won": 4
+   },
+   "overall": {
+    "clean_sheet_pct": 31.2,
+    "draw": 3,
+    "failed_to_score_pct": 0.0,
+    "goals_against_per_game": 0.94,
+    "goals_for_per_game": 2.5,
+    "lost": 0,
+    "played": 16,
+    "points_per_game": 2.62,
+    "scored_2_plus_pct": 81.2,
+    "unbeaten_pct": 100.0,
+    "win_pct": 81.2,
+    "won": 13
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 15,
+    "current_unbeaten": 16,
     "current_winless": 0,
-    "current_wins": 1,
-    "longest_unbeaten": 15,
+    "current_wins": 2,
+    "longest_unbeaten": 16,
     "longest_wins": 6
    },
    "vs_bottom_half": {
@@ -2445,18 +2445,18 @@
     "won": 9
    },
    "vs_top_half": {
-    "clean_sheet_pct": 33.3,
+    "clean_sheet_pct": 28.6,
     "draw": 3,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 1.83,
+    "goals_against_per_game": 1.14,
+    "goals_for_per_game": 2.43,
     "lost": 0,
-    "played": 6,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 66.7,
+    "played": 7,
+    "points_per_game": 2.14,
+    "scored_2_plus_pct": 71.4,
     "unbeaten_pct": 100.0,
-    "win_pct": 50.0,
-    "won": 3
+    "win_pct": 57.1,
+    "won": 4
    }
   }
  },
@@ -2475,5 +2475,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SS Lazio",
- "updated_at": "2026-12-18T19:25:54Z"
+ "updated_at": "2026-12-18T19:33:55Z"
 }
