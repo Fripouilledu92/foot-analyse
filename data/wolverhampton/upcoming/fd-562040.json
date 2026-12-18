@@ -2,7 +2,31 @@
  "competition": "Championship",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Onze joueurs devraient rater le match entre Norwich City et les Wolves.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "norwich-wolves-2026",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1pQaGxYY0hlclhQdWlsV2xBRTZmd3R2OWdKajJhQlBjZGF2a0VvUGdsbldUMi1xWjJyQ21ncTdabVQ4X0h1YlVNdkpJM0dmQzZGelZNTXZMenFpel9ncnEwaVJRc092WG16R1BjSmFSRkpVbXJXdkNkVUwxbUNab05sWjU3MGlxSi1IaTJ2Z2tKdw?oc=5",
+      "media": "Football League World",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeXAweE5IZHJKZURqYjd2Mkx1MnNyRGlUVkgtMVdzWTNXTWtlS3hmb2xIRnY4UTUtVEt1Vm1CQ1M2QlFhRC1URGhjWFhuMHU0ZFM5ZlVrcUFIQ0JzQUZBaDBndEx6UXJDRW4ybVJVVDg4M2VaRTViTXpSdk9KaFJFZUc5WGZ1UU1HR3h3R2tmUVpadlMxNHNLbk1oNkJpMlZyZWlsZ0pn?oc=5",
+      "media": "The Pink Un",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Wolverhampton Wanderers FC",
+    "time": "2026-12-18T08:52:36Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 18,
    "matches": [
@@ -842,6 +866,37 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "norwich-wolves-2026",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Peixoto"
+     ],
+     "resume": "Onze joueurs devraient rater le match entre Norwich City et les Wolves.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "course-transfert-star-arsenal",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Cesc Fabregas",
+      "Max Dowman",
+      "Paul Merson",
+      "Peixoto"
+     ],
+     "resume": "Middlesbrough est soutenu pour devancer Southampton et les Wolves dans un transfert ridicule concernant Arsenal.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "wolverhampton-millwall-2026",
      "confirme": true,
@@ -1028,21 +1083,6 @@
      ],
      "resume": "Inquiétude concernant la blessure d'une star des Wolves.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "course-transfert-star-arsenal",
-     "confirme": false,
-     "date": "2026-12-10",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Max Dowman",
-      "Paul Merson"
-     ],
-     "resume": "Middlesbrough est soutenu pour devancer Southampton et les Wolves dans un transfert ridicule concernant Arsenal.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1687,13 +1727,13 @@
  "key": "fd-562040",
  "kickoff": "2026-12-29T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "Watford FC se trouve en grande difficulté à la vingt-deuxième place du classement avec de piètres résultats récents. L'équipe encaisse beaucoup de buts et présente des statistiques défensives très fragiles.",
+  "adversaire_fr": "Watford FC traverse une période difficile avec une défense très perméable et de mauvais résultats récents. L'équipe peine à conserver ses avantages au score et concède beaucoup d'occasions.",
   "available": true,
-  "conclusion_fr": "La tendance globale penche nettement en faveur de Wolverhampton Wanderers FC malgré l'enjeu crucial du maintien pour Watford FC. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux estimations statistiques.",
+  "conclusion_fr": "Wolverhampton est favori selon les estimations du modèle avec une probabilité de victoire de l'ordre de 57 pour cent. Le niveau de confiance est moyen en raison des incertitudes inhérentes à la compétition.",
   "confiance": "moyen",
-  "enjeux_fr": "Wolverhampton Wanderers FC lutte pour le titre de champion en position de leader du classement. De son côté, Watford FC cherche en priorité à assurer son maintien dans la division.",
-  "facts_hash": "9cee64a9c6c8",
-  "generated_at": "2026-12-18T14:41:21Z",
+  "enjeux_fr": "Wolverhampton Wanderers FC lutte pour le titre en Championship tandis que Watford FC cherche à assurer son maintien. Les deux formations ont des objectifs opposés mais cruciaux pour leur fin de saison.",
+  "facts_hash": "92b2320d715b",
+  "generated_at": "2026-12-18T16:36:09Z",
   "joueurs_cles": [
    "Fer López",
    "Adam Armstrong",
@@ -1705,13 +1745,13 @@
    "Iker Bravo"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car l'analyse repose sur des estimations statistiques et des indicateurs de forme et de motivation dont la couverture est partielle.",
-  "rapport_de_force_fr": "Wolverhampton Wanderers FC dispose d'une forme supérieure avec une note de 74 contre 36 pour Watford FC. Cependant, Watford FC bénéficie d'une légère avance en motivation avec une note de 65 contre 59 pour son adversaire.",
-  "scenario_fr": "Wolverhampton Wanderers FC devrait dominer la rencontre grâce à sa supériorité technique et sa solidité défensive. Le modèle statistique estime une victoire de Wolverhampton Wanderers FC à 57.3 pourcent, face à une équipe de Watford FC qui tentera de verrouiller le jeu."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique repose sur des estimations de forme et de motivation qui comportent une part d'incertitude malgré la différence au classement.",
+  "rapport_de_force_fr": "Wolverhampton possède un avantage net en termes de forme avec une note de 74 contre 36 pour Watford. Cependant, Watford bénéficie d'une motivation légèrement supérieure liée à l'urgence de sa situation au classement.",
+  "scenario_fr": "Le modèle statistique estime une domination de Wolverhampton avec des probabilités favorables à l'extérieur. Le match pourrait voir Wolverhampton dicter le rythme face à une équipe de Watford repliée."
  },
  "opponent": "Watford FC",
  "opponent_fd_id": 346,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T16:12:13Z"
+ "updated_at": "2026-12-18T16:36:09Z"
 }
