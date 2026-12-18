@@ -166,16 +166,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 53,
-    "team": 70
+    "opponent": 56,
+    "team": 71
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.8,
-   "away_win": 34.2,
+   "away_clean_sheet": 18.7,
+   "away_win": 33.9,
    "base": {
     "away_win": 32.4,
     "draw": 23.0,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 0,
-    "goal_shift_pct": 2.6,
+    "goal_shift_pct": 2.3,
     "level_note": null,
-    "motivation_gap": 17
+    "motivation_gap": 15
    },
    "draw": 23.1,
    "expected_goals": {
-    "away": 1.48,
-    "home": 1.67
+    "away": 1.47,
+    "home": 1.68
    },
-   "home_clean_sheet": 22.8,
-   "home_win": 42.7,
+   "home_clean_sheet": 22.9,
+   "home_win": 43.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -253,15 +253,15 @@
     [
      4.3,
      6.3,
-     4.7,
+     4.6,
      2.3,
-     0.9
+     0.8
     ],
     [
      7.2,
      10.6,
      7.8,
-     3.9,
+     3.8,
      1.4
     ],
     [
@@ -272,8 +272,8 @@
      1.2
     ],
     [
-     3.3,
-     4.9,
+     3.4,
+     5.0,
      3.7,
      1.8,
      0.7
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 34.1,
-     "detail": "forme : égalité ; motivation et enjeu : avantage Sunderland AFC (17 pts)",
+     "away_win": 33.9,
+     "detail": "forme : égalité ; motivation et enjeu : avantage Sunderland AFC (15 pts)",
      "draw": 23.5,
-     "home_win": 42.4,
+     "home_win": 42.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 34.2,
+     "away_win": 33.9,
      "detail": "Spectacle contre Équilibré : favori renforcé",
      "draw": 23.1,
-     "home_win": 42.7,
+     "home_win": 43.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 34.1,
+     "away_win": 33.9,
      "draw": 23.5,
-     "home_win": 42.4
+     "home_win": 42.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -337,7 +337,51 @@
    }
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-pochettino-mercato-hivernal",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Pochettino"
+     ],
+     "resume": "Pochettino fait des révélations cash sur le mercato hivernal de Manchester United.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "renforts-attendus-manchester-united",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Endrick",
+      "Pochettino"
+     ],
+     "resume": "L'Espagne réagit à la situation d'Endrick et aux cinq renforts attendus par Manchester United.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-mohamed-simakan-manchester-united",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Mohamed Simakan"
+     ],
+     "resume": "Manchester United passe à l'action pour Mohamed Simakan.",
+     "ton": "neutre"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -598,8 +642,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 67,
        "weight": 25
       },
       {
@@ -628,9 +672,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 78,
      "kind": "estimation",
-     "value": 53
+     "value": 57
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -1671,5 +1715,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T17:22:00Z"
+ "updated_at": "2026-12-18T18:19:21Z"
 }
