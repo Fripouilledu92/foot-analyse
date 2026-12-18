@@ -2,7 +2,26 @@
  "competition": "Primera Division",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Borja Iglesias pourra être présent contre l'Atlético.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "borja-iglesias-disponible-atletico",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSnVnRVZ0VUVDMXpjdDZ1OFMyX2hSNEFMcUNBSTlwQlpTTUhxTmxwell3cXdqMGJSTjlqZ3ZVNTFrUGduX2ZsTE4yLUZ3dDlrWVNYNmhpY2Q1QVBGZzQwR2NtaFFVa2VPazByRENyWUpmbTRzakgwOW9wcUZpREJ3Qnh0YV9ka3PSAYcBQVVfeXFMT3QtM1NEaEd5V1ppQzFNeC0waXk3VnZGbEJSMzRGWm1vT1FseEdBU1AzemxfdWo1S3BqS3dYbVptOG1sdzFJMzRXb2ItZ0JKcS1GQTVjLTRfeUVGbFNHSnNFSHJjdDNJM3M4Tm05RmVHWVg0NmQ2SmJyX3VPQ0N1YXlIWEFxTXkw?oc=5",
+      "media": "MARCA",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "RC Celta de Vigo",
+    "time": "2026-12-17T16:34:29Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 15,
    "matches": [
@@ -371,7 +390,36 @@
    }
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-javi-rodriguez-entraineur",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Javi Rodríguez"
+     ],
+     "resume": "Javi Rodríguez déclare que l'entraîneur a les idées très claires et que l'équipe le suit à fond.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "borja-iglesias-disponible-atletico",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Borja Iglesias"
+     ],
+     "resume": "Borja Iglesias pourra être présent contre l'Atlético.",
+     "ton": "positif"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -632,9 +680,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 75,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -662,9 +710,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 76,
      "kind": "estimation",
-     "value": 52
+     "value": 57
     },
     "rest_days": 5.8,
     "win_stats": {
@@ -1475,5 +1523,5 @@
  "opponent": "RC Celta de Vigo",
  "opponent_fd_id": 558,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T14:41:21Z"
+ "updated_at": "2026-12-18T15:58:35Z"
 }

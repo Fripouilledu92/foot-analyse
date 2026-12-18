@@ -166,15 +166,15 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
+     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
-     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 45,
+    "opponent": 44,
     "team": 69
    }
   },
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.8,
-   "away_win": 8.0,
+   "away_clean_sheet": 7.7,
+   "away_win": 7.9,
    "base": {
     "away_win": 10.2,
     "draw": 18.4,
@@ -203,9 +203,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 25,
-    "goal_shift_pct": 9.0,
+    "goal_shift_pct": 9.1,
     "level_note": null,
-    "motivation_gap": 24
+    "motivation_gap": 25
    },
    "draw": 16.1,
    "expected_goals": {
@@ -213,7 +213,7 @@
     "home": 2.56
    },
    "home_clean_sheet": 53.8,
-   "home_win": 75.9,
+   "home_win": 76.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,7 +225,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 11.6
+     "probability": 11.7
     },
     {
      "away": 0,
@@ -240,7 +240,7 @@
     {
      "away": 0,
      "home": 4,
-     "probability": 7.4
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -260,7 +260,7 @@
     [
      10.7,
      6.6,
-     2.1,
+     2.0,
      0.4,
      0.1
     ],
@@ -272,14 +272,14 @@
      0.1
     ],
     [
-     11.6,
+     11.7,
      7.2,
      2.2,
      0.5,
      0.1
     ],
     [
-     7.4,
+     7.5,
      4.6,
      1.4,
      0.3,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 6.9,
-     "detail": "forme : avantage FC Porto (25 pts) ; motivation et enjeu : avantage FC Porto (24 pts)",
+     "away_win": 6.8,
+     "detail": "forme : avantage FC Porto (25 pts) ; motivation et enjeu : avantage FC Porto (25 pts)",
      "draw": 13.9,
-     "home_win": 79.2,
+     "home_win": 79.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 8.0,
+     "away_win": 7.9,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 16.1,
-     "home_win": 75.9,
+     "home_win": 76.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 6.9,
+     "away_win": 6.8,
      "draw": 13.9,
-     "home_win": 79.2
+     "home_win": 79.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -611,9 +611,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 0 positive(s), 0 négative(s)",
-       "value": 50,
-       "weight": 8
+       "raw": "aucune déclaration relayée par une source reconnue",
+       "value": null,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -641,9 +641,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 74,
+     "coverage_pct": 54,
      "kind": "estimation",
-     "value": 45
+     "value": 44
     },
     "rest_days": 8.2,
     "win_stats": {
@@ -1569,21 +1569,6 @@
      ],
      "resume": "La série de victoires pousse Vítor Pereira à répéter le même onze de départ.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "farioli-propos-veron",
-     "confirme": false,
-     "date": "2026-12-04",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Francesco Farioli",
-      "Veron"
-     ],
-     "resume": "Francesco Farioli déclare à propos de Veron qu'il est un joueur de grande valeur pour le FC Porto, tant pour l'équipe B que pour l'équipe première.",
-     "ton": "positif"
     }
    ],
    "form_last5": {
@@ -1844,7 +1829,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "42 déclaration(s) : 22 positive(s), 4 négative(s)",
+       "raw": "41 déclaration(s) : 21 positive(s), 4 négative(s)",
        "value": 71,
        "weight": 25
       },
@@ -2167,5 +2152,5 @@
  "opponent": "CD Nacional",
  "opponent_fd_id": 5529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T14:41:21Z"
+ "updated_at": "2026-12-18T15:58:35Z"
 }

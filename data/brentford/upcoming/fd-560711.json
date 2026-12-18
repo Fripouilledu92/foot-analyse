@@ -849,6 +849,46 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transferts-nathan-collins",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Nathan Collins"
+     ],
+     "resume": "La BBC évoque des rumeurs de transfert concernant Nathan Collins à Brentford.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeurs-transfert-fabio-carvalho-lyon",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Fábio Carvalho"
+     ],
+     "resume": "L'Olympique Lyonnais manifeste de l'intérêt pour le milieu offensif de Brentford Fábio Carvalho.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "avant-match-brentford-newcastle",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Résumé et buts de la rencontre Newcastle contre Brentford se soldant sur un score de 5 à 1.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-brentford-manchester-city-efa-cup",
      "confirme": false,
@@ -972,18 +1012,6 @@
      "personnes": [],
      "resume": "Annonce de la rencontre de Premier League entre Ipswich Town et Brentford.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "avant-match-brentford-newcastle",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Résumé et buts de la rencontre Newcastle contre Brentford se soldant sur un score de 5 à 1.",
-     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1418,9 +1446,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "raw": "3 déclaration(s) : 3 positive(s), 0 négative(s)",
        "value": 100,
-       "weight": 17
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1450,7 +1478,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 71
+     "value": 73
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1722,5 +1750,5 @@
  "opponent": "Ipswich Town FC",
  "opponent_fd_id": 349,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T14:41:21Z"
+ "updated_at": "2026-12-18T15:58:35Z"
 }
