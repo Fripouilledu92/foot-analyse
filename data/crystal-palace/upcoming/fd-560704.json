@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 58,
-    "team": 56
+    "opponent": 65,
+    "team": 60
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 35.4,
-   "away_win": 61.5,
+   "away_clean_sheet": 35.6,
+   "away_win": 61.8,
    "base": {
     "away_win": 58.7,
     "draw": 22.1,
     "home_win": 19.2
    },
-   "both_score": 58.2,
+   "both_score": 58.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -22,
-    "goal_shift_pct": -4.6,
+    "goal_shift_pct": -5.0,
     "level_note": null,
-    "motivation_gap": -2
+    "motivation_gap": -5
    },
-   "draw": 21.2,
+   "draw": 21.1,
    "expected_goals": {
-    "away": 2.31,
-    "home": 1.04
+    "away": 2.32,
+    "home": 1.03
    },
-   "home_clean_sheet": 9.9,
-   "home_win": 17.3,
+   "home_clean_sheet": 9.8,
+   "home_win": 17.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -248,13 +248,13 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.0,
+   "over_2_5": 65.1,
    "score_grid": [
     [
      3.5,
      8.1,
      9.4,
-     7.2,
+     7.3,
      4.2
     ],
     [
@@ -262,27 +262,27 @@
      8.4,
      9.7,
      7.5,
-     4.3
+     4.4
     ],
     [
      1.9,
-     4.4,
-     5.1,
+     4.3,
+     5.0,
      3.9,
      2.3
     ],
     [
-     0.7,
+     0.6,
      1.5,
-     1.8,
+     1.7,
      1.3,
      0.8
     ],
     [
      0.2,
      0.4,
-     0.5,
      0.4,
+     0.3,
      0.2
     ]
    ],
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 65.8,
-     "detail": "forme : avantage Arsenal FC (22 pts) ; motivation et enjeu : avantage Arsenal FC (2 pts)",
-     "draw": 18.6,
-     "home_win": 15.6,
+     "away_win": 66.1,
+     "detail": "forme : avantage Arsenal FC (22 pts) ; motivation et enjeu : avantage Arsenal FC (5 pts)",
+     "draw": 18.5,
+     "home_win": 15.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 61.5,
+     "away_win": 61.8,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 21.2,
-     "home_win": 17.3,
+     "draw": 21.1,
+     "home_win": 17.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 65.8,
-     "draw": 18.6,
-     "home_win": 15.6
+     "away_win": 66.1,
+     "draw": 18.5,
+     "home_win": 15.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 151,
+    "matches": 152,
     "with_xg": 150
    }
   },
@@ -790,14 +790,14 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.16 but de performance par match sur les 3 derniers, 1.34 attendu contre ces adversaires ; 1.71 but par match sur la saison",
-       "value": 76,
+       "value": 77,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.84 but de performance encaissé par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 0.95 encaissé par match sur la saison",
+       "raw": "1.84 but de performance encaissé par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 0.95 encaissé par match sur la saison",
        "value": 58,
        "weight": 7
       },
@@ -877,8 +877,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 66 % de chances en cas de victoire, 56 % en cas de défaite, soit 10 points d'écart",
-       "value": 39,
+       "raw": "objectif le plus en jeu : Titre ; 66 % de chances en cas de victoire, 51 % en cas de défaite, soit 15 points d'écart",
+       "value": 54,
        "weight": 35
       },
       {
@@ -925,7 +925,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 58
+     "value": 65
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1174,7 +1174,7 @@
     "points_gap": {
      "18e (premier relégable)": 22,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 8,
+     "4e (dernière place en Ligue des champions)": 7,
      "6e (Europe)": 9
     },
     "position": 1,
@@ -1503,7 +1503,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Dario Osorio"
+      "Darío Osorio"
      ],
      "resume": "La somme millionnaire que Crystal Palace devrait payer pour Osorio et l'objectif à atteindre.",
      "ton": "neutre"
@@ -1803,16 +1803,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 39 % de chances en cas de victoire, 27 % en cas de défaite, soit 12 points d'écart",
-       "value": 46,
+       "raw": "objectif le plus en jeu : Maintien ; 41 % de chances en cas de victoire, 26 % en cas de défaite, soit 15 points d'écart",
+       "value": 54,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : AFC Bournemouth (Premier League)",
-       "value": 80,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -1851,7 +1851,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 56
+     "value": 61
     },
     "rest_days": 7.2,
     "win_stats": {
@@ -2058,7 +2058,7 @@
     "points_gap": {
      "18e (premier relégable)": -1,
      "1er": -23,
-     "4e (dernière place en Ligue des champions)": -15,
+     "4e (dernière place en Ligue des champions)": -16,
      "6e (Europe)": -14
     },
     "position": 20,
@@ -2103,5 +2103,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T16:52:19Z"
+ "updated_at": "2026-12-19T17:10:02Z"
 }
