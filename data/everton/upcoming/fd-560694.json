@@ -281,7 +281,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 44,
-    "team": 47
+    "team": 46
    },
    "motivation": {
     "confidence": "faible",
@@ -295,8 +295,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 45,
-    "team": 38
+    "opponent": 42,
+    "team": 36
    }
   },
   "head_to_head": [],
@@ -405,9 +405,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.5,
-    "draw": -1.5,
-    "home": 1.0
+    "away": 0.3,
+    "draw": -1.4,
+    "home": 1.1
    },
    "implied": {
     "away": 27.6,
@@ -416,9 +416,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 28.1,
-    "draw": 27.0,
-    "home": 44.9
+    "away": 27.9,
+    "draw": 27.1,
+    "home": 45.0
    },
    "odds": {
     "away": 3.41,
@@ -441,7 +441,7 @@
      "home": 1.92
     }
    },
-   "seen_at": "2026-12-19T17:09:39Z",
+   "seen_at": "2026-12-19T17:20:59Z",
    "stale": null
   },
   "match": {
@@ -465,7 +465,7 @@
    },
    "available": true,
    "away_clean_sheet": 23.6,
-   "away_win": 28.1,
+   "away_win": 27.9,
    "base": {
     "away_win": 26.6,
     "draw": 26.2,
@@ -475,18 +475,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 3,
-    "goal_shift_pct": -0.4,
+    "form_gap": 2,
+    "goal_shift_pct": -0.5,
     "level_note": null,
-    "motivation_gap": -7
+    "motivation_gap": -6
    },
-   "draw": 27.0,
+   "draw": 27.1,
    "expected_goals": {
     "away": 1.06,
     "home": 1.44
    },
    "home_clean_sheet": 34.5,
-   "home_win": 44.9,
+   "home_win": 45.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -575,17 +575,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 27.9,
-     "detail": "forme : avantage Everton FC (3 pts) ; motivation et enjeu : avantage Nottingham Forest FC (7 pts)",
+     "away_win": 27.8,
+     "detail": "forme : avantage Everton FC (2 pts) ; motivation et enjeu : avantage Nottingham Forest FC (6 pts)",
      "draw": 26.4,
      "home_win": 45.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.1,
+     "away_win": 27.9,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 27.0,
-     "home_win": 44.9,
+     "draw": 27.1,
+     "home_win": 45.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -598,7 +598,7 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 27.9,
+     "away_win": 27.8,
      "draw": 26.4,
      "home_win": 45.8
     },
@@ -612,7 +612,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 152,
+    "matches": 154,
     "with_xg": 150
    }
   },
@@ -735,7 +735,7 @@
      "before_last": {
       "date": "2026-12-13T14:00:00Z",
       "match": "2-2 contre Sunderland AFC",
-      "value": 52
+      "value": 51
      },
      "components": [
       {
@@ -774,7 +774,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.3 but de performance par match sur les 3 derniers, 1.12 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "raw": "1.3 but de performance par match sur les 3 derniers, 1.14 attendu contre ces adversaires ; 1.0 but par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -782,7 +782,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.46 but de performance encaissé par match sur les 3 derniers, 1.38 attendu contre ces adversaires ; 1.33 encaissé par match sur la saison",
+       "raw": "1.46 but de performance encaissé par match sur les 3 derniers, 1.37 attendu contre ces adversaires ; 1.33 encaissé par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -862,8 +862,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 90 % en cas de défaite, soit 6 points d'écart",
-       "value": 28,
+       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 92 % en cas de défaite, soit 4 points d'écart",
+       "value": 22,
        "weight": 35
       },
       {
@@ -910,7 +910,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 45
+     "value": 42
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -2121,7 +2121,7 @@
      "impact": "moyen",
      "nb_sources": 9,
      "personnes": [
-      "Ali Koc"
+      "Ali Koç"
      ],
      "resume": "Le groupe Friedkin étudie huit propositions d'intéressés pour les parts d'Everton.",
      "ton": "neutre"
@@ -2299,7 +2299,7 @@
      "before_last": {
       "date": "2026-12-13T14:00:00Z",
       "match": "1-2 contre Brighton & Hove Albion FC",
-      "value": 48
+      "value": 47
      },
      "components": [
       {
@@ -2307,7 +2307,7 @@
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
        "raw": "1 pts sur 9 ; adversaires : Aston Villa FC (moyen), Fulham FC (moyen), Brighton & Hove Albion FC (très fort)",
-       "value": 14,
+       "value": 13,
        "weight": 14
       },
       {
@@ -2315,7 +2315,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "1-2 contre Aston Villa FC, buts attendus 2.18 à 1.77 ; 2-2 contre Fulham FC, buts attendus 2.57 à 1.63 ; 1-2 contre Brighton & Hove Albion FC, buts attendus 0.73 à 2.05",
-       "value": 59,
+       "value": 57,
        "weight": 10
       },
       {
@@ -2330,23 +2330,23 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 36/100 sur les 3 derniers matchs, 34/100 sur les 3 d'avant",
-       "value": 47,
+       "raw": "performance 35/100 sur les 3 derniers matchs, 34/100 sur les 3 d'avant",
+       "value": 46,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.58 but de performance par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 1.13 but par match sur la saison",
-       "value": 56,
+       "raw": "1.58 but de performance par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.13 but par match sur la saison",
+       "value": 55,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.91 but de performance encaissé par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.4 encaissé par match sur la saison",
+       "raw": "1.91 but de performance encaissé par match sur les 3 derniers, 1.55 attendu contre ces adversaires ; 1.4 encaissé par match sur la saison",
        "value": 43,
        "weight": 7
       },
@@ -2426,8 +2426,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 96 % en cas de défaite, soit 3 points d'écart",
-       "value": 19,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 97 % en cas de défaite, soit 2 points d'écart",
+       "value": 15,
        "weight": 35
       },
       {
@@ -2474,7 +2474,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 48
+     "value": 47
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -2699,5 +2699,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T17:10:02Z"
+ "updated_at": "2026-12-19T17:21:01Z"
 }
