@@ -532,7 +532,7 @@
      "home": 1.96
     }
    },
-   "seen_at": "2026-12-19T12:50:19Z",
+   "seen_at": "2026-12-19T13:06:31Z",
    "stale": null
   },
   "match": {
@@ -708,7 +708,36 @@
    }
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "situation-catastrophique-malick-fofana",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Malick Fofana"
+     ],
+     "resume": "La situation de Malick Fofana devient de plus en plus difficile à Sunderland.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "autre",
+     "cle": "pino-proche-wembley",
+     "confirme": false,
+     "date": "2026-12-16",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Pino"
+     ],
+     "resume": "Pino est à un pas de Wembley.",
+     "ton": "positif"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -1219,6 +1248,47 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-thomas-frank-calendrier-surcharge",
+     "confirme": true,
+     "date": "2026-12-19",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Thomas Frank"
+     ],
+     "resume": "Thomas Frank, l'entraîneur de Crystal Palace, pousse un coup de gueule remarquable sur le bien-être des joueurs.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "crystal-palace-burnley-2-0",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Crystal Palace s'impose 2-0 face à Burnley en Premier League.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-ismaila-sarr-fermeture",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Ismaila Sarr",
+      "Thomas Frank"
+     ],
+     "resume": "Thomas Frank s'insurge contre le calendrier et insiste sur le fait qu'Ismaila Sarr ne sera pas vendu.",
+     "ton": "positif"
+    },
     {
      "categorie": "avant_match",
      "cle": "tirage-carabao-cup-liverpool-crystal-palace",
@@ -1809,8 +1879,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "5 déclaration(s) : 2 positive(s), 0 négative(s)",
-       "value": 70,
+       "raw": "6 déclaration(s) : 2 positive(s), 1 négative(s)",
+       "value": 58,
        "weight": 25
       },
       {
@@ -1841,7 +1911,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 70
+     "value": 68
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -2063,31 +2133,27 @@
  "key": "fd-560697",
  "kickoff": "2026-12-20T14:00:00Z",
  "narrative": {
-  "adversaire_fr": "Sunderland AFC montre une solide solidité lorsqu'il mène à la mi-temps mais peine à réagir quand il est mené. L'équipe présente une efficacité offensive limitée sur la saison. Son style de jeu et ses statistiques de buts encaissés laissent entrevoir des opportunités pour l'adversaire.",
+  "adversaire_fr": "Sunderland AFC présente une solidité intéressante lorsqu'il mène à la mi-temps mais affiche des difficultés à s'imposer lorsqu'il est mené. L'équipe doit composer avec des absences notables au milieu et en défense.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des données partielles et des estimations statistiques. Les estimations du modèle restent incertaines malgré l'avantage initial accordé à Sunderland AFC.",
-  "confiance": "moyen",
-  "enjeux_fr": "Les deux équipes luttent pour le maintien en Premier League. Crystal Palace occupe la dernière place tandis que Sunderland AFC est proche de la zone rouge. Une victoire est cruciale pour prendre des points d'avance dans cette lutte.",
-  "facts_hash": "0ea748a50332",
-  "generated_at": "2026-12-14T19:48:43Z",
+  "conclusion_fr": "Composition officielle remaniée pour Crystal Palace avec les absences de Jørgen Strand Larsen et Tyrick Mitchell, ainsi que pour Sunderland sans Enzo Le Fée et Wilson Isidor. Le niveau de confiance est faible en raison des incertitudes sur les compositions et les dynamiques récentes.",
+  "confiance": "faible",
+  "enjeux_fr": "Crystal Palace FC et Sunderland AFC luttent tous deux pour le maintien en Premier League. Une victoire permettrait de faire un pas important vers cet objectif dans cette première partie de saison.",
+  "facts_hash": "7ccad67be3ff",
+  "generated_at": "2026-12-19T13:06:35Z",
   "joueurs_cles": [
    "Jean-Philippe Mateta",
-   "Jørgen Strand Larsen",
    "Yeremi Pino",
-   "Tyrick Mitchell",
-   "Wilson Isidor",
-   "Enzo Le Fée",
    "Brian Brobbey",
    "Nilson Angulo"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car plusieurs notes de joueurs et critères collectifs sont absents ou marqués comme N/A. Les prévisions reposent sur des estimations de modèles statistiques avec des couvertures partielles.",
-  "rapport_de_force_fr": "Le modèle statistique donne l'avantage à l'équipe à domicile avec une estimation de victoire de 49.7 pourcent. Les notes de forme et de motivation sont proches entre les deux formations. Sunderland AFC bénéficie d'un léger avantage sur ces composantes comparables.",
-  "scenario_fr": "Le modèle anticipe une rencontre avec des buts des deux côtés et une probabilité de score de 1-1 ou 2-1. Sunderland AFC cherchera à exploiter sa solidité à domicile. Crystal Palace devra composer avec ses difficultés défensives en déplacement."
+  "pourquoi_confiance_fr": "La confiance est faible car les notes de forme et de motivation reposent sur des estimations partielles et les compositions subissent de nombreux changements.",
+  "rapport_de_force_fr": "Le rapport de force est estimé proche entre les deux formations avec un léger avantage de forme pour Sunderland AFC. Le modèle statistique donne Sunderland AFC vainqueur à 46,0 % contre 28,1 % pour Crystal Palace FC.",
+  "scenario_fr": "Le match s'annonce disputé avec un style de jeu équilibré pour Sunderland AFC face au profil plus ouvert de Crystal Palace FC. Les estimations de buts attendus tablent sur un score potentiel de 1-1 ou 2-1."
  },
  "opponent": "Sunderland AFC",
  "opponent_fd_id": 71,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T12:50:22Z"
+ "updated_at": "2026-12-19T13:06:35Z"
 }
