@@ -431,7 +431,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 52,
+    "opponent": 51,
     "team": 34
    }
   },
@@ -440,9 +440,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 1.7,
+    "away": 1.8,
     "draw": -0.3,
-    "home": -1.4
+    "home": -1.5
    },
    "implied": {
     "away": 17.9,
@@ -451,9 +451,9 @@
    },
    "margin_pct": 6.6,
    "model": {
-    "away": 19.6,
+    "away": 19.7,
     "draw": 22.0,
-    "home": 58.4
+    "home": 58.3
    },
    "odds": {
     "away": 5.24,
@@ -476,7 +476,7 @@
      "home": 1.52
     }
    },
-   "seen_at": "2026-12-19T17:20:59Z",
+   "seen_at": "2026-12-19T17:36:59Z",
    "stale": null
   },
   "match": {
@@ -500,7 +500,7 @@
    },
    "available": true,
    "away_clean_sheet": 14.4,
-   "away_win": 19.6,
+   "away_win": 19.7,
    "base": {
     "away_win": 24.1,
     "draw": 23.1,
@@ -511,9 +511,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -23,
-    "goal_shift_pct": -7.0,
+    "goal_shift_pct": -6.9,
     "level_note": null,
-    "motivation_gap": -18
+    "motivation_gap": -17
    },
    "draw": 22.0,
    "expected_goals": {
@@ -521,14 +521,14 @@
     "home": 1.94
    },
    "home_clean_sheet": 35.9,
-   "home_win": 58.4,
+   "home_win": 58.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.3
     },
     {
      "away": 0,
@@ -556,7 +556,7 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.9,
+   "over_2_5": 56.8,
    "score_grid": [
     [
      5.2,
@@ -567,8 +567,8 @@
     ],
     [
      10.0,
-     10.2,
-     5.2,
+     10.3,
+     5.3,
      1.8,
      0.5
     ],
@@ -587,7 +587,7 @@
      0.3
     ],
     [
-     3.1,
+     3.0,
      3.1,
      1.6,
      0.5,
@@ -610,17 +610,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 19.5,
-     "detail": "forme : avantage Rayo Vallecano de Madrid (23 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (18 pts)",
+     "away_win": 19.6,
+     "detail": "forme : avantage Rayo Vallecano de Madrid (23 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (17 pts)",
      "draw": 21.8,
-     "home_win": 58.7,
+     "home_win": 58.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.6,
+     "away_win": 19.7,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 22.0,
-     "home_win": 58.4,
+     "home_win": 58.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -633,9 +633,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 19.5,
+     "away_win": 19.6,
      "draw": 21.8,
-     "home_win": 58.7
+     "home_win": 58.6
     },
     "effect": "presque neutre",
     "home": {
@@ -647,7 +647,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 163,
+    "matches": 164,
     "with_xg": 161
    }
   },
@@ -817,7 +817,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.06 but de performance encaissé par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
+       "raw": "2.06 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
        "value": 35,
        "weight": 7
       },
@@ -841,7 +841,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
+       "raw": "2.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.42",
        "value": 41,
        "weight": 5
       },
@@ -897,8 +897,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 92 % de chances en cas de victoire, 80 % en cas de défaite, soit 11 points d'écart",
-       "value": 44,
+       "raw": "objectif le plus en jeu : Maintien ; 91 % de chances en cas de victoire, 81 % en cas de défaite, soit 11 points d'écart",
+       "value": 42,
        "weight": 35
       },
       {
@@ -945,7 +945,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 52
+     "value": 51
     },
     "rest_days": 7.9,
     "win_stats": {
@@ -1047,8 +1047,8 @@
       "clean_sheet_pct": 14.3,
       "draw": 2,
       "failed_to_score_pct": 28.6,
-      "goals_against_per_game": 1.14,
-      "goals_for_per_game": 1.29,
+      "goals_against_per_game": 1.29,
+      "goals_for_per_game": 1.43,
       "lost": 2,
       "played": 7,
       "points_per_game": 1.57,
@@ -1061,8 +1061,8 @@
       "clean_sheet_pct": 11.1,
       "draw": 1,
       "failed_to_score_pct": 33.3,
-      "goals_against_per_game": 2.44,
-      "goals_for_per_game": 1.0,
+      "goals_against_per_game": 2.33,
+      "goals_for_per_game": 0.89,
       "lost": 6,
       "played": 9,
       "points_per_game": 0.78,
@@ -1723,7 +1723,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.42",
        "value": 10,
        "weight": 5
       },
@@ -1779,8 +1779,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 2 % de chances en cas de victoire, 0 % en cas de défaite, soit 1 points d'écart",
-       "value": 14,
+       "raw": "objectif le plus en jeu : Maintien ; 2 % de chances en cas de victoire, 0 % en cas de défaite, soit 2 points d'écart",
+       "value": 15,
        "weight": 35
       },
       {
@@ -1827,7 +1827,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 42
+     "value": 43
     },
     "rest_days": 7.8,
     "win_stats": {
@@ -1927,29 +1927,29 @@
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 16.7,
-      "draw": 4,
+      "draw": 3,
       "failed_to_score_pct": 50.0,
-      "goals_against_per_game": 0.83,
+      "goals_against_per_game": 1.0,
       "goals_for_per_game": 0.5,
-      "lost": 2,
+      "lost": 3,
       "played": 6,
-      "points_per_game": 0.67,
+      "points_per_game": 0.5,
       "scored_2_plus_pct": 0.0,
-      "unbeaten_pct": 66.7,
+      "unbeaten_pct": 50.0,
       "win_pct": 0.0,
       "won": 0
      },
      "vs_top_half": {
       "clean_sheet_pct": 0.0,
-      "draw": 1,
+      "draw": 2,
       "failed_to_score_pct": 30.0,
-      "goals_against_per_game": 3.5,
+      "goals_against_per_game": 3.4,
       "goals_for_per_game": 1.0,
-      "lost": 9,
+      "lost": 8,
       "played": 10,
-      "points_per_game": 0.1,
+      "points_per_game": 0.2,
       "scored_2_plus_pct": 20.0,
-      "unbeaten_pct": 10.0,
+      "unbeaten_pct": 20.0,
       "win_pct": 0.0,
       "won": 0
      }
@@ -2045,5 +2045,5 @@
  "opponent": "Rayo Vallecano de Madrid",
  "opponent_fd_id": 87,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T17:21:01Z"
+ "updated_at": "2026-12-19T17:37:02Z"
 }
