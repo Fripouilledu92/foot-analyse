@@ -538,7 +538,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 43,
+    "opponent": 44,
     "team": 70
    },
    "motivation": {
@@ -679,9 +679,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.5,
+    "away": 0.4,
     "draw": 0.5,
-    "home": -1.0
+    "home": -0.9
    },
    "implied": {
     "away": 29.8,
@@ -690,9 +690,9 @@
    },
    "margin_pct": 7.1,
    "model": {
-    "away": 30.3,
+    "away": 30.2,
     "draw": 23.3,
-    "home": 46.4
+    "home": 46.5
    },
    "odds": {
     "away": 3.13,
@@ -715,7 +715,7 @@
      "home": 2
     }
    },
-   "seen_at": "2026-12-19T14:22:13Z",
+   "seen_at": "2026-12-19T14:37:45Z",
    "stale": null
   },
   "match": {
@@ -738,8 +738,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 18.4,
-   "away_win": 30.3,
+   "away_clean_sheet": 18.3,
+   "away_win": 30.2,
    "base": {
     "away_win": 24.8,
     "draw": 20.2,
@@ -749,18 +749,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 27,
-    "goal_shift_pct": 5.7,
+    "form_gap": 26,
+    "goal_shift_pct": 5.5,
     "level_note": null,
     "motivation_gap": 1
    },
    "draw": 23.3,
    "expected_goals": {
     "away": 1.34,
-    "home": 1.69
+    "home": 1.7
    },
-   "home_clean_sheet": 26.2,
-   "home_win": 46.4,
+   "home_clean_sheet": 26.3,
+   "home_win": 46.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -808,7 +808,7 @@
      8.2,
      10.9,
      7.3,
-     3.3,
+     3.2,
      1.1
     ],
     [
@@ -849,17 +849,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 30.4,
-     "detail": "forme : avantage Borussia Dortmund (27 pts) ; motivation et enjeu : avantage Borussia Dortmund (1 pts)",
+     "away_win": 30.2,
+     "detail": "forme : avantage Borussia Dortmund (26 pts) ; motivation et enjeu : avantage Borussia Dortmund (1 pts)",
      "draw": 23.7,
-     "home_win": 45.9,
+     "home_win": 46.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 30.3,
+     "away_win": 30.2,
      "detail": "Spectacle contre Équilibré : favori renforcé",
      "draw": 23.3,
-     "home_win": 46.4,
+     "home_win": 46.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -872,9 +872,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 30.4,
+     "away_win": 30.2,
      "draw": 23.7,
-     "home_win": 45.9
+     "home_win": 46.0
     },
     "effect": "favori renforcé",
     "home": {
@@ -1247,15 +1247,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 43
+     "value": 44
     },
     "motivation": {
      "components": [
@@ -2104,14 +2104,13 @@
  "key": "fd-565898",
  "kickoff": "2026-12-19T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Le RB Leipzig s'appuie sur une attaque prolifique cette saison mais montre des difficultés défensives récentes. L'équipe doit composer avec plusieurs absents notables absents du groupe pour cette rencontre.",
+  "adversaire_fr": "Le RB Leipzig concède beaucoup de buts sur ses derniers matchs et devra composer avec des absences notables dans son secteur offensif. L'équipe locale s'appuie généralement sur un jeu tourné vers le spectacle et de nombreuses occasions.",
   "available": true,
-  "conclusion_fr": "Composition officielle remaniée pour le RB Leipzig et forfaits importants de Gregor Kobel, Daniel Svensson et Felix Nmecha pour le Borussia Dortmund. Le modèle statistique anticipe un match ouvert avec une légère avance pour l'équipe à domicile. Niveau de confiance moyen en raison des incertitudes sur les compositions et les absents.",
+  "conclusion_fr": "En raison de la composition officielle remaniée de Leipzig et des incertitudes sur les effectifs, le modèle accorde une estimation favorable au Borussia Dortmund. Le niveau de confiance est faible en raison de la volatilité des dynamiques récentes.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le Borussia Dortmund vise le titre en Bundesliga avec une position de leader. Le RB Leipzig cherche à intégrer les quatre premiers pour se qualifier en Ligue des champions.",
-  "facts_hash": "e6f33be1d13c",
-  "generated_at": "2026-12-19T11:21:48Z",
+  "enjeux_fr": "Le Borussia Dortmund vise le titre en Bundesliga tandis que le RB Leipzig lutte pour une place en Ligue des champions. Les deux équipes ont besoin de points précieux pour conforter leurs objectifs respectifs au classement.",
+  "facts_hash": "023b2b17940d",
+  "generated_at": "2026-12-19T14:37:52Z",
   "joueurs_cles": [
    "Sehrou Guirassy",
    "Maximilian Beier",
@@ -2121,12 +2120,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle s'appuie sur des estimations de buts et intègre des changements importants liés aux compositions officielles et aux nombreux absents des deux côtés.",
-  "rapport_de_force_fr": "Le Borussia Dortmund affiche une meilleure forme récente avec une note de 70 contre 43 pour le RB Leipzig. Les estimations statistiques donnent une probabilité de victoire de 46,4 % pour le RB Leipzig et de 30,3 % pour le Borussia Dortmund.",
-  "scenario_fr": "Le match pourrait être animé avec des occasions de part et d'autre en raison des styles de jeu. Les deux équipes chercheront à exploiter les failles adverses malgré les absences dans les compositions."
+  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de motivation et de forme reposent sur des estimations et les compositions officielles montrent des absences importantes des deux côtés.",
+  "rapport_de_force_fr": "Le Borussia Dortmund affiche une meilleure note de forme comparable que son adversaire, ce qui lui donne un avantage psychologique. Toutefois, le RB Leipzig évolue à domicile et possède des statistiques offensives solides sur sa pelouse.",
+  "scenario_fr": "Le match devrait être animé avec des buts des deux côtés, reflétant les styles de jeu des formations. Le Borussia Dortmund pourrait exploiter les fragilités défensives récentes du RB Leipzig."
  },
  "opponent": "RB Leipzig",
  "opponent_fd_id": 721,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T14:22:21Z"
+ "updated_at": "2026-12-19T14:37:52Z"
 }
