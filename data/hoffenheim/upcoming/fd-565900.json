@@ -577,8 +577,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 37,
-    "team": 44
+    "opponent": 38,
+    "team": 46
    }
   },
   "head_to_head": [],
@@ -701,9 +701,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 8.7,
+    "away": 8.8,
     "draw": -3.1,
-    "home": -5.6
+    "home": -5.7
    },
    "implied": {
     "away": 53.0,
@@ -712,9 +712,9 @@
    },
    "margin_pct": 6.7,
    "model": {
-    "away": 61.7,
+    "away": 61.8,
     "draw": 19.2,
-    "home": 19.1
+    "home": 19.0
    },
    "odds": {
     "away": 1.77,
@@ -737,7 +737,7 @@
      "home": 3.05
     }
    },
-   "seen_at": "2026-12-19T18:07:06Z",
+   "seen_at": "2026-12-19T18:21:25Z",
    "stale": null
   },
   "match": {
@@ -760,8 +760,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 33.2,
-   "away_win": 61.7,
+   "away_clean_sheet": 33.3,
+   "away_win": 61.8,
    "base": {
     "away_win": 53.5,
     "draw": 20.5,
@@ -772,9 +772,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 38,
-    "goal_shift_pct": 9.0,
+    "goal_shift_pct": 9.2,
     "level_note": null,
-    "motivation_gap": 7
+    "motivation_gap": 8
    },
    "draw": 19.2,
    "expected_goals": {
@@ -782,7 +782,7 @@
     "home": 1.1
    },
    "home_clean_sheet": 13.4,
-   "home_win": 19.1,
+   "home_win": 19.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -850,7 +850,7 @@
     [
      0.3,
      0.5,
-     0.6,
+     0.5,
      0.4,
      0.2
     ]
@@ -871,17 +871,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 58.4,
-     "detail": "forme : avantage TSG 1899 Hoffenheim (38 pts) ; motivation et enjeu : avantage TSG 1899 Hoffenheim (7 pts)",
+     "away_win": 58.5,
+     "detail": "forme : avantage TSG 1899 Hoffenheim (38 pts) ; motivation et enjeu : avantage TSG 1899 Hoffenheim (8 pts)",
      "draw": 21.3,
-     "home_win": 20.3,
+     "home_win": 20.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 61.7,
+     "away_win": 61.8,
      "detail": "Équilibré contre Contrôle : favori renforcé",
      "draw": 19.2,
-     "home_win": 19.1,
+     "home_win": 19.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -894,9 +894,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 58.4,
+     "away_win": 58.5,
      "draw": 21.3,
-     "home_win": 20.3
+     "home_win": 20.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -908,7 +908,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 121,
+    "matches": 122,
     "with_xg": 117
    }
   },
@@ -1095,14 +1095,14 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
-       "value": 25,
+       "value": 24,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.42",
+       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 10,
        "weight": 5
       },
@@ -1158,8 +1158,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 5 % de chances en cas de victoire, 2 % en cas de défaite, soit 3 points d'écart",
-       "value": 19,
+       "raw": "objectif le plus en jeu : Maintien ; 6 % de chances en cas de victoire, 2 % en cas de défaite, soit 4 points d'écart",
+       "value": 21,
        "weight": 35
       },
       {
@@ -1206,7 +1206,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 37
+     "value": 38
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -1845,7 +1845,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.17 but de performance encaissé par match sur les 3 derniers, 1.75 attendu contre ces adversaires ; 1.68 encaissé par match sur la saison",
-       "value": 66,
+       "value": 67,
        "weight": 7
       },
       {
@@ -1868,7 +1868,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.8 pt par match en menant à la mi-temps (5 matchs), moyenne 2.42",
+       "raw": "1.8 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
        "value": 37,
        "weight": 5
       },
@@ -1925,7 +1925,7 @@
        "key": "stake",
        "label": "Enjeu réel du match",
        "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 96 % en cas de défaite, soit 3 points d'écart",
-       "value": 18,
+       "value": 20,
        "weight": 35
       },
       {
@@ -1972,7 +1972,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 52
+     "value": 53
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -2245,5 +2245,5 @@
  "opponent": "1. FC Union Berlin",
  "opponent_fd_id": 28,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T18:07:08Z"
+ "updated_at": "2026-12-19T18:21:27Z"
 }
