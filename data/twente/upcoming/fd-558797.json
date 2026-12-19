@@ -540,7 +540,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 39,
+    "opponent": 40,
     "team": 60
    },
    "motivation": {
@@ -564,9 +564,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 7.3,
+    "away": 7.2,
     "draw": 1.5,
-    "home": -8.9
+    "home": -8.8
    },
    "implied": {
     "away": 32.0,
@@ -575,9 +575,9 @@
    },
    "margin_pct": 7.5,
    "model": {
-    "away": 39.3,
+    "away": 39.2,
     "draw": 25.7,
-    "home": 35.0
+    "home": 35.1
    },
    "odds": {
     "away": 2.91,
@@ -600,7 +600,7 @@
      "home": 1.94
     }
    },
-   "seen_at": "2026-12-19T15:25:08Z",
+   "seen_at": "2026-12-19T15:38:06Z",
    "stale": null
   },
   "match": {
@@ -623,8 +623,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 22.8,
-   "away_win": 39.3,
+   "away_clean_sheet": 22.7,
+   "away_win": 39.2,
    "base": {
     "away_win": 44.1,
     "draw": 23.7,
@@ -634,18 +634,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 21,
-    "goal_shift_pct": 3.0,
+    "form_gap": 20,
+    "goal_shift_pct": 2.8,
     "level_note": null,
     "motivation_gap": -8
    },
    "draw": 25.7,
    "expected_goals": {
-    "away": 1.6,
+    "away": 1.59,
     "home": 1.48
    },
-   "home_clean_sheet": 20.2,
-   "home_win": 35.0,
+   "home_clean_sheet": 20.3,
+   "home_win": 35.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -667,7 +667,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 7.4
+     "probability": 7.3
     },
     {
      "away": 0,
@@ -684,20 +684,20 @@
    "score_grid": [
     [
      4.6,
-     7.4,
+     7.3,
      5.9,
      3.1,
-     1.3
+     1.2
     ],
     [
      6.8,
      10.9,
      8.7,
      4.6,
-     1.9
+     1.8
     ],
     [
-     5.0,
+     5.1,
      8.1,
      6.4,
      3.4,
@@ -734,17 +734,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 40.6,
-     "detail": "forme : avantage FC Twente '65 (21 pts) ; motivation et enjeu : avantage Feyenoord Rotterdam (8 pts)",
+     "away_win": 40.5,
+     "detail": "forme : avantage FC Twente '65 (20 pts) ; motivation et enjeu : avantage Feyenoord Rotterdam (8 pts)",
      "draw": 23.9,
-     "home_win": 35.5,
+     "home_win": 35.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 39.3,
+     "away_win": 39.2,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
      "draw": 25.7,
-     "home_win": 35.0,
+     "home_win": 35.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -757,9 +757,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 40.6,
+     "away_win": 40.5,
      "draw": 23.9,
-     "home_win": 35.5
+     "home_win": 35.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -907,7 +907,7 @@
      "before_last": {
       "date": "2026-12-13T13:30:00Z",
       "match": "5-6 contre FC Groningen",
-      "value": 46
+      "value": 47
      },
      "components": [
       {
@@ -1018,15 +1018,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 39
+     "value": 40
     },
     "motivation": {
      "components": [
@@ -1744,20 +1744,6 @@
      ],
      "resume": "Lemkin est titulaire en Eredivisie, tandis qu'Orjasaeter est laissé sur le banc.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "fortuna-sittard-twente-coupe",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Descotte"
-     ],
-     "resume": "Descotte marque et Fortuna Sittard bat le FC Twente 1-0 en KNVB Beker.",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -2322,5 +2308,5 @@
  "opponent": "Feyenoord Rotterdam",
  "opponent_fd_id": 675,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T15:25:09Z"
+ "updated_at": "2026-12-19T15:38:08Z"
 }
