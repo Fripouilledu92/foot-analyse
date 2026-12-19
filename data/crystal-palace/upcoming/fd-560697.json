@@ -361,7 +361,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 48,
+    "opponent": 49,
     "team": 44
    },
    "motivation": {
@@ -376,8 +376,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 72,
-    "team": 72
+    "opponent": 69,
+    "team": 71
    }
   },
   "head_to_head": [],
@@ -496,9 +496,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -2.3,
+    "away": -2.2,
     "draw": -2.7,
-    "home": 5.0
+    "home": 4.9
    },
    "implied": {
     "away": 30.4,
@@ -507,9 +507,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 28.1,
+    "away": 28.2,
     "draw": 25.9,
-    "home": 46.0
+    "home": 45.9
    },
    "odds": {
     "away": 3.09,
@@ -532,7 +532,7 @@
      "home": 1.96
     }
    },
-   "seen_at": "2026-12-19T14:37:45Z",
+   "seen_at": "2026-12-19T14:52:24Z",
    "stale": null
   },
   "match": {
@@ -556,7 +556,7 @@
    },
    "available": true,
    "away_clean_sheet": 20.1,
-   "away_win": 28.1,
+   "away_win": 28.2,
    "base": {
     "away_win": 25.7,
     "draw": 23.6,
@@ -566,18 +566,18 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -4,
-    "goal_shift_pct": -0.8,
+    "form_gap": -5,
+    "goal_shift_pct": -0.7,
     "level_note": null,
-    "motivation_gap": 0
+    "motivation_gap": 2
    },
    "draw": 25.9,
    "expected_goals": {
     "away": 1.17,
-    "home": 1.61
+    "home": 1.6
    },
    "home_clean_sheet": 31.1,
-   "home_win": 46.0,
+   "home_win": 45.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -599,7 +599,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 8.1
+     "probability": 8.0
     },
     {
      "away": 1,
@@ -629,7 +629,7 @@
      0.8
     ],
     [
-     8.1,
+     8.0,
      9.4,
      5.5,
      2.1,
@@ -666,17 +666,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 27.7,
-     "detail": "forme : avantage Sunderland AFC (4 pts) ; motivation et enjeu : égalité",
+     "away_win": 27.8,
+     "detail": "forme : avantage Sunderland AFC (5 pts) ; motivation et enjeu : avantage Crystal Palace FC (2 pts)",
      "draw": 24.7,
-     "home_win": 47.6,
+     "home_win": 47.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.1,
+     "away_win": 28.2,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
      "draw": 25.9,
-     "home_win": 46.0,
+     "home_win": 45.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -689,9 +689,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 27.7,
+     "away_win": 27.8,
      "draw": 24.7,
-     "home_win": 47.6
+     "home_win": 47.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -703,7 +703,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 150,
+    "matches": 151,
     "with_xg": 150
    }
   },
@@ -871,7 +871,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "1-0 contre Newcastle United FC, buts attendus 1.02 à 1.28 ; 0-3 contre Milan, buts attendus 0.94 à 2.08 (estimés d’après les tirs) ; 2-2 contre Nottingham Forest FC, buts attendus 2.27 à 2.08",
-       "value": 44,
+       "value": 45,
        "weight": 10
       },
       {
@@ -894,16 +894,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.2 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 0.81 but par match sur la saison",
-       "value": 38,
+       "raw": "1.2 but de performance par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 0.81 but par match sur la saison",
+       "value": 39,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.74 but de performance encaissé par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 1.48 encaissé par match sur la saison",
-       "value": 45,
+       "raw": "1.74 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.48 encaissé par match sur la saison",
+       "value": 46,
        "weight": 7
       },
       {
@@ -974,7 +974,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 48
+     "value": 49
     },
     "motivation": {
      "components": [
@@ -982,8 +982,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 73 % de chances en cas de victoire, 53 % en cas de défaite, soit 20 points d'écart",
-       "value": 71,
+       "raw": "objectif le plus en jeu : Maintien ; 73 % de chances en cas de victoire, 54 % en cas de défaite, soit 19 points d'écart",
+       "value": 67,
        "weight": 35
       },
       {
@@ -1030,7 +1030,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 72
+     "value": 69
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1566,7 +1566,7 @@
      "impact": "moyen",
      "nb_sources": 5,
      "personnes": [
-      "Darío Osorio"
+      "Dario Osorio"
      ],
      "resume": "La somme millionnaire que Crystal Palace devrait payer pour Osorio et l'objectif à atteindre.",
      "ton": "neutre"
@@ -1866,8 +1866,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 44 % de chances en cas de victoire, 24 % en cas de défaite, soit 20 points d'écart",
-       "value": 71,
+       "raw": "objectif le plus en jeu : Maintien ; 42 % de chances en cas de victoire, 22 % en cas de défaite, soit 20 points d'écart",
+       "value": 69,
        "weight": 35
       },
       {
@@ -1914,7 +1914,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 66
+     "value": 65
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -2158,5 +2158,5 @@
  "opponent": "Sunderland AFC",
  "opponent_fd_id": 71,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T14:37:52Z"
+ "updated_at": "2026-12-19T14:52:29Z"
 }

@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 54,
-    "team": 58
+    "opponent": 53,
+    "team": 64
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 14.0,
-   "away_win": 18.3,
+   "away_clean_sheet": 13.7,
+   "away_win": 17.9,
    "base": {
     "away_win": 20.9,
     "draw": 23.4,
     "home_win": 55.7
    },
-   "both_score": 53.0,
+   "both_score": 52.8,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 26,
-    "goal_shift_pct": 6.0,
+    "goal_shift_pct": 7.1,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": 11
    },
-   "draw": 22.3,
+   "draw": 22.1,
    "expected_goals": {
-    "away": 0.96,
-    "home": 1.96
+    "away": 0.95,
+    "home": 1.99
    },
-   "home_clean_sheet": 38.4,
-   "home_win": 59.4,
+   "home_clean_sheet": 38.8,
+   "home_win": 60.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +225,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 10.1
+     "probability": 10.0
     },
     {
      "away": 1,
@@ -240,7 +240,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 6.8
+     "probability": 6.9
     }
    ],
    "matches_used": {
@@ -248,39 +248,39 @@
     "home": 21
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 55.9,
+   "over_2_5": 56.2,
    "score_grid": [
     [
-     5.4,
-     5.2,
-     2.5,
+     5.3,
+     5.0,
+     2.4,
      0.8,
      0.2
     ],
     [
      10.6,
-     10.1,
-     4.8,
+     10.0,
+     4.7,
      1.5,
      0.4
     ],
     [
-     10.4,
+     10.5,
      9.9,
-     4.8,
+     4.7,
      1.5,
      0.4
     ],
     [
-     6.8,
-     6.5,
+     6.9,
+     6.6,
      3.1,
      1.0,
      0.2
     ],
     [
+     3.4,
      3.3,
-     3.2,
      1.5,
      0.5,
      0.1
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 17.8,
-     "detail": "forme : avantage Wolverhampton Wanderers FC (26 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (4 pts)",
-     "draw": 21.4,
-     "home_win": 60.8,
+     "away_win": 17.3,
+     "detail": "forme : avantage Wolverhampton Wanderers FC (26 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (11 pts)",
+     "draw": 21.2,
+     "home_win": 61.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 18.3,
+     "away_win": 17.9,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 22.3,
-     "home_win": 59.4,
+     "draw": 22.1,
+     "home_win": 60.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 17.8,
-     "draw": 21.4,
-     "home_win": 60.8
+     "away_win": 17.3,
+     "draw": 21.2,
+     "home_win": 61.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 257,
+    "matches": 258,
     "with_xg": 250
    }
   },
@@ -494,7 +494,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.13 but de performance par match sur les 3 derniers, 1.63 attendu contre ces adversaires ; 1.59 but par match sur la saison",
+       "raw": "1.13 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.59 but par match sur la saison",
        "value": 43,
        "weight": 7
       },
@@ -502,7 +502,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.17 but de performance encaissé par match sur les 3 derniers, 1.19 attendu contre ces adversaires ; 1.27 encaissé par match sur la saison",
+       "raw": "1.17 but de performance encaissé par match sur les 3 derniers, 1.2 attendu contre ces adversaires ; 1.27 encaissé par match sur la saison",
        "value": 54,
        "weight": 7
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 33 % de chances en cas de victoire, 18 % en cas de défaite, soit 15 points d'écart",
-       "value": 42,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 34 % de chances en cas de victoire, 20 % en cas de défaite, soit 14 points d'écart",
+       "value": 40,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 54
+     "value": 53
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -987,7 +987,7 @@
      "nb_sources": 31,
      "personnes": [
       "Armstrong",
-      "César Peixoto",
+      "Cesar Peixoto",
       "Fer Lopez",
       "Ladislav Krejci",
       "Tchatchoua",
@@ -1033,7 +1033,7 @@
      "impact": "moyen",
      "nb_sources": 19,
      "personnes": [
-      "César Peixoto",
+      "Cesar Peixoto",
       "Hwang Hee-Chan",
       "Jay Bothroyd",
       "Phillips"
@@ -1392,16 +1392,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 37 % de chances en cas de victoire, 24 % en cas de défaite, soit 13 points d'écart",
-       "value": 48,
+       "raw": "objectif le plus en jeu : Titre ; 38 % de chances en cas de victoire, 22 % en cas de défaite, soit 16 points d'écart",
+       "value": 59,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Watford FC (Championship)",
-       "value": 90,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -1440,7 +1440,7 @@
      "confidence": "faible",
      "coverage_pct": 87,
      "kind": "estimation",
-     "value": 60
+     "value": 66
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1683,5 +1683,5 @@
  "opponent": "Swansea City AFC",
  "opponent_fd_id": 72,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T14:37:52Z"
+ "updated_at": "2026-12-19T14:52:29Z"
 }
