@@ -2,15 +2,15 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-19T11:01:58Z",
+   "fetched_at": "2026-12-19T13:21:52Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 3,
-    "availability": 89,
+    "absent": 4,
+    "availability": 87,
     "doubtful": 0,
-    "factor": 0.999,
-    "factor_defense": 1.002,
+    "factor": 1.009,
+    "factor_defense": 0.98,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
@@ -64,6 +64,28 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 15,
+      "chance_share_pct": 1.8,
+      "chances_created": 2,
+      "goals": 0,
+      "key": false,
+      "missed": 10,
+      "player": "Hidemasa Morita",
+      "reason": "blessure : mollet, retour prévu le 09/01/2027",
+      "seen": {
+       "goals_against": 0.8,
+       "goals_against_season": 0.93,
+       "goals_for": 1.5,
+       "goals_for_season": 1.4,
+       "matches": 10,
+       "points_per_game": 1.8
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 10 match(s) : 1,5 but(s) marqué(s) par match contre 1,4 en moyenne, 0,8 encaissé(s) contre 0,93 ; déjà absent d'environ 10 des 15 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
@@ -96,7 +118,7 @@
      }
     ],
     "team": "Manchester City",
-    "time": "2026-12-19T11:01:58Z",
+    "time": "2026-12-19T13:21:52Z",
     "title": "Composition officielle remaniée"
    },
    {
@@ -113,7 +135,7 @@
      }
     ],
     "team": "Hull City",
-    "time": "2026-12-19T11:01:58Z",
+    "time": "2026-12-19T13:21:52Z",
     "title": "Composition officielle remaniée"
    }
   ],
@@ -295,7 +317,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-19T11:01:58Z",
+    "captured_at": "2026-12-19T13:21:52Z",
     "coach": null,
     "factor": 0.738,
     "formation": null,
@@ -338,7 +360,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-19T11:01:58Z",
+    "captured_at": "2026-12-19T13:21:52Z",
     "coach": null,
     "factor": 0.889,
     "formation": null,
@@ -438,7 +460,7 @@
      "home": 1.12
     }
    },
-   "seen_at": "2026-12-19T13:06:31Z",
+   "seen_at": "2026-12-19T13:21:51Z",
    "stale": null
   },
   "match": {
@@ -840,8 +862,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 89,
+       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 87,
        "weight": 7
       },
       {
@@ -2208,5 +2230,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T13:06:35Z"
+ "updated_at": "2026-12-19T13:21:58Z"
 }

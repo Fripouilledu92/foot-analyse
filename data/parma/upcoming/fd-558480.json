@@ -202,23 +202,6 @@
    },
    {
     "confirmed": true,
-    "detail": "Parma : pas titulaires : Simone Lontani (3 buts, 0 passes, absent du groupe), José Romero (2 buts, 0 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Parma",
-    "time": "2026-12-19T13:05:38Z",
-    "title": "Composition officielle remaniée"
-   },
-   {
-    "confirmed": true,
     "detail": "Sassuolo : pas titulaire : Vasilije Adzic (3 buts, 1 passes, absent du groupe)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
@@ -231,8 +214,25 @@
      }
     ],
     "team": "Sassuolo",
-    "time": "2026-12-19T13:05:38Z",
+    "time": "2026-12-19T13:20:58Z",
     "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Parma : pas titulaire : José Romero (2 buts, 0 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Parma",
+    "time": "2026-12-19T13:20:58Z",
+    "title": "Cadre absent du onze de départ"
    }
   ],
   "common_opponents": {
@@ -413,7 +413,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-19T13:05:38Z",
+    "captured_at": "2026-12-19T13:20:58Z",
     "coach": null,
     "factor": 0.917,
     "formation": null,
@@ -473,28 +473,27 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-19T13:05:38Z",
+    "captured_at": "2026-12-19T13:20:58Z",
     "coach": null,
-    "factor": 0.773,
+    "factor": 0.909,
     "formation": null,
-    "goal_share_missing_pct": 45.5,
+    "goal_share_missing_pct": 18.2,
     "key_players": [
      {
       "assists": 0,
       "goals": 3,
       "name": "Simone Lontani",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 0,
       "goals": 2,
       "name": "José Romero",
-      "status": "absent du groupe"
+      "status": "remplaçant"
      }
     ],
-    "level": "fort",
+    "level": "moyen",
     "missing_key": [
-     "Simone Lontani",
      "José Romero"
     ],
     "source": "apifootball.com (composition officielle)",
@@ -505,13 +504,13 @@
      "Adrián Bernabé",
      "Enrico Delprato",
      "Abdoulaye Ndiaye",
-     "Matija Frigan",
      "Nesta Elphege",
      "Mandela Keita",
      "Giovanni Daffara",
-     "Mariano Troilo"
+     "Mariano Troilo",
+     "Simone Lontani"
     ],
-    "summary_fr": "Parma : pas titulaires : Simone Lontani (3 buts, 0 passes, absent du groupe), José Romero (2 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Parma : pas titulaire : José Romero (2 buts, 0 passes, remplaçant)",
     "team": "Parma",
     "usual_starters_in_xi": null
    }
@@ -519,9 +518,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 2.9,
-    "draw": -0.2,
-    "home": -2.7
+    "away": 8.0,
+    "draw": -0.8,
+    "home": -7.2
    },
    "implied": {
     "away": 23.9,
@@ -530,9 +529,9 @@
    },
    "margin_pct": 6.3,
    "model": {
-    "away": 26.8,
-    "draw": 26.1,
-    "home": 47.1
+    "away": 31.9,
+    "draw": 25.5,
+    "home": 42.6
    },
    "odds": {
     "away": 3.93,
@@ -555,7 +554,7 @@
      "home": 1.64
     }
    },
-   "seen_at": "2026-12-19T13:06:31Z",
+   "seen_at": "2026-12-19T13:21:51Z",
    "stale": null
   },
   "match": {
@@ -573,19 +572,19 @@
      "draw": 24.0,
      "home_win": 43.1
     },
-    "factor_away": 0.773,
+    "factor_away": 0.909,
     "factor_home": 0.917,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
    "away_clean_sheet": 24.8,
-   "away_win": 26.8,
+   "away_win": 31.9,
    "base": {
     "away_win": 32.9,
     "draw": 24.0,
     "home_win": 43.1
    },
-   "both_score": 47.7,
+   "both_score": 52.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -594,40 +593,40 @@
     "level_note": null,
     "motivation_gap": -8
    },
-   "draw": 26.1,
+   "draw": 25.5,
    "expected_goals": {
-    "away": 1.01,
+    "away": 1.18,
     "home": 1.39
    },
-   "home_clean_sheet": 36.6,
-   "home_win": 47.1,
+   "home_clean_sheet": 30.7,
+   "home_win": 42.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.7
+     "probability": 12.5
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 12.7
+     "probability": 10.6
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.1
-    },
-    {
-     "away": 0,
-     "home": 0,
-     "probability": 9.1
+     "probability": 9.0
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.9
+     "probability": 8.7
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -635,41 +634,41 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.0,
+   "over_2_5": 47.6,
    "score_grid": [
     [
-     9.1,
-     9.1,
-     4.6,
-     1.5,
-     0.4
-    ],
-    [
-     12.7,
-     12.7,
-     6.4,
+     7.6,
+     9.0,
+     5.3,
      2.1,
-     0.5
+     0.6
     ],
     [
-     8.8,
-     8.9,
-     4.5,
-     1.5,
-     0.4
+     10.6,
+     12.5,
+     7.4,
+     2.9,
+     0.9
     ],
     [
+     7.4,
+     8.7,
+     5.2,
+     2.0,
+     0.6
+    ],
+    [
+     3.4,
      4.1,
-     4.1,
-     2.1,
-     0.7,
-     0.2
+     2.4,
+     0.9,
+     0.3
     ],
     [
+     1.2,
      1.4,
-     1.4,
-     0.7,
-     0.2,
+     0.8,
+     0.3,
      0.1
     ]
    ],
@@ -682,24 +681,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 27.3,
+     "away_win": 32.1,
      "detail": "composition officielle",
-     "draw": 27.1,
-     "home_win": 45.6,
+     "draw": 26.4,
+     "home_win": 41.5,
      "label": "Absents et composition"
     },
     {
-     "away_win": 27.1,
+     "away_win": 31.9,
      "detail": "forme : avantage Parma Calcio 1913 (4 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (8 pts)",
-     "draw": 27.0,
-     "home_win": 45.8,
+     "draw": 26.4,
+     "home_win": 41.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 26.8,
+     "away_win": 31.9,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 26.1,
-     "home_win": 47.1,
+     "draw": 25.5,
+     "home_win": 42.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -712,9 +711,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 27.1,
-     "draw": 27.0,
-     "home_win": 45.8
+     "away_win": 31.9,
+     "draw": 26.4,
+     "home_win": 41.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -1249,6 +1248,55 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "sassuolo-parma-compositions-probables",
+     "confirme": true,
+     "date": "2026-12-19",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Alberto Gilardino",
+      "Almqvist",
+      "Berardi",
+      "Bernabè",
+      "Caleta-Car",
+      "Daffara",
+      "Daniel Boloca",
+      "Delprato",
+      "Diego Carlos",
+      "Elphege",
+      "Fedde Leysen",
+      "Gila",
+      "Giovanni Fabbian",
+      "Idzes",
+      "Ismael Kone",
+      "Keita",
+      "Kieron Bowie",
+      "Laurienté",
+      "Lontani",
+      "Matic",
+      "Muric",
+      "Ndiaye",
+      "Nicolussi Caviglia",
+      "Obrador",
+      "Roberto d'Aversa",
+      "S Esposito",
+      "Sascha Britschgi",
+      "Stefano Turati",
+      "Sulemana",
+      "Thorstvedt",
+      "Tourè",
+      "Troilo",
+      "Valeri",
+      "Van der Brempt",
+      "Varali",
+      "Vasilije Adzic"
+     ],
+     "resume": "Annonce des formations officielles pour le match Sassuolo-Parma.",
+     "ton": "neutre"
+    },
     {
      "categorie": "avant_match",
      "cle": "sassuolo-parma-avant-match",
@@ -1970,7 +2018,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
-       "value": 25,
+       "value": 24,
        "weight": 5
       },
       {
@@ -2295,5 +2343,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T13:06:35Z"
+ "updated_at": "2026-12-19T13:21:58Z"
 }
