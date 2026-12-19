@@ -497,8 +497,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 55,
-    "team": 51
+    "opponent": 60,
+    "team": 52
    }
   },
   "head_to_head": [],
@@ -506,9 +506,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 9.5,
+    "away": 9.1,
     "draw": 0.8,
-    "home": -10.4
+    "home": -10.0
    },
    "implied": {
     "away": 32.0,
@@ -517,9 +517,9 @@
    },
    "margin_pct": 7.5,
    "model": {
-    "away": 41.5,
+    "away": 41.1,
     "draw": 25.0,
-    "home": 33.5
+    "home": 33.9
    },
    "odds": {
     "away": 2.91,
@@ -542,7 +542,7 @@
      "home": 1.94
     }
    },
-   "seen_at": "2026-12-19T19:56:15Z",
+   "seen_at": "2026-12-19T20:04:06Z",
    "stale": null
   },
   "match": {
@@ -565,8 +565,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 22.1,
-   "away_win": 41.5,
+   "away_clean_sheet": 21.9,
+   "away_win": 41.1,
    "base": {
     "away_win": 44.1,
     "draw": 23.7,
@@ -577,17 +577,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 21,
-    "goal_shift_pct": 3.7,
+    "goal_shift_pct": 3.0,
     "level_note": null,
-    "motivation_gap": -4
+    "motivation_gap": -8
    },
    "draw": 25.0,
    "expected_goals": {
-    "away": 1.73,
-    "home": 1.51
+    "away": 1.72,
+    "home": 1.52
    },
-   "home_clean_sheet": 17.8,
-   "home_win": 33.5,
+   "home_clean_sheet": 18.0,
+   "home_win": 33.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -604,7 +604,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.7
+     "probability": 7.8
     },
     {
      "away": 1,
@@ -627,23 +627,23 @@
     [
      3.9,
      6.8,
-     5.9,
-     3.4,
-     1.5
+     5.8,
+     3.3,
+     1.4
     ],
     [
-     5.9,
+     6.0,
      10.3,
      8.8,
-     5.1,
+     5.0,
      2.2
     ],
     [
      4.5,
-     7.7,
+     7.8,
      6.7,
      3.8,
-     1.7
+     1.6
     ],
     [
      2.3,
@@ -653,7 +653,7 @@
      0.8
     ],
     [
-     0.8,
+     0.9,
      1.5,
      1.3,
      0.7,
@@ -676,17 +676,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 43.0,
-     "detail": "forme : avantage FC Twente '65 (21 pts) ; motivation et enjeu : avantage Feyenoord Rotterdam (4 pts)",
+     "away_win": 42.6,
+     "detail": "forme : avantage FC Twente '65 (21 pts) ; motivation et enjeu : avantage Feyenoord Rotterdam (8 pts)",
      "draw": 23.2,
-     "home_win": 33.8,
+     "home_win": 34.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 41.5,
+     "away_win": 41.1,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
      "draw": 25.0,
-     "home_win": 33.5,
+     "home_win": 33.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -699,9 +699,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 43.0,
+     "away_win": 42.6,
      "draw": 23.2,
-     "home_win": 33.8
+     "home_win": 34.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -713,7 +713,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 145,
+    "matches": 143,
     "with_xg": 142
    }
   },
@@ -912,7 +912,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.22 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+       "raw": "0.22 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
        "value": 27,
        "weight": 5
       },
@@ -976,8 +976,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 27 % de chances en cas de victoire, 13 % en cas de défaite, soit 14 points d'écart",
-       "value": 49,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 31 % de chances en cas de victoire, 14 % en cas de défaite, soit 17 points d'écart",
+       "value": 57,
        "weight": 35
       },
       {
@@ -1024,7 +1024,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 55
+     "value": 60
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1866,7 +1866,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "1.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1930,8 +1930,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 90 % de chances en cas de victoire, 74 % en cas de défaite, soit 16 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 92 % de chances en cas de victoire, 76 % en cas de défaite, soit 17 points d'écart",
+       "value": 55,
        "weight": 35
       },
       {
@@ -2250,5 +2250,5 @@
  "opponent": "Feyenoord Rotterdam",
  "opponent_fd_id": 675,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T19:56:17Z"
+ "updated_at": "2026-12-19T20:04:07Z"
 }
