@@ -7,56 +7,12 @@
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 6,
-    "availability": 83,
+    "availability": 80,
     "doubtful": 0,
     "factor": 1.02,
     "factor_defense": 0.98,
-    "goal_share_missing_pct": 4.1,
+    "goal_share_missing_pct": 0.0,
     "list": [
-     {
-      "assists": 0,
-      "chance_matches": 13,
-      "chance_share_pct": 5.3,
-      "chances_created": 9,
-      "goals": 1,
-      "key": false,
-      "missed": 10,
-      "player": "Calvin Miller",
-      "reason": "blessure : genou, retour prévu le 01/01/2027",
-      "seen": {
-       "goals_against": 1.17,
-       "goals_against_season": 1.41,
-       "goals_for": 4.17,
-       "goals_for_season": 2.88,
-       "matches": 6,
-       "points_per_game": 2.5
-      },
-      "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 6 match(s) : 4,17 but(s) marqué(s) par match contre 2,88 en moyenne, 1,17 encaissé(s) contre 1,41 ; déjà absent d'environ 10 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe"
-     },
-     {
-      "assists": 0,
-      "chance_matches": 13,
-      "chance_share_pct": 1.2,
-      "chances_created": 2,
-      "goals": 1,
-      "key": false,
-      "missed": 15,
-      "player": "Stephen Kingsley",
-      "reason": "blessure : ischio-jambiers, retour prévu le 04/01/2027",
-      "seen": {
-       "goals_against": 1.09,
-       "goals_against_season": 1.41,
-       "goals_for": 3.36,
-       "goals_for_season": 2.88,
-       "matches": 11,
-       "points_per_game": 2.45
-      },
-      "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "sans lui sur 11 match(s) : 3,36 but(s) marqué(s) par match contre 2,88 en moyenne, 1,09 encaissé(s) contre 1,41 ; déjà absent d'environ 15 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
-     },
      {
       "assists": 0,
       "chance_matches": 13,
@@ -119,6 +75,50 @@
      {
       "assists": 0,
       "chance_matches": 13,
+      "chance_share_pct": 5.3,
+      "chances_created": 9,
+      "goals": 0,
+      "key": false,
+      "missed": 6,
+      "player": "Calvin Miller",
+      "reason": "blessure : genou, retour prévu le 01/01/2027",
+      "seen": {
+       "goals_against": 1.17,
+       "goals_against_season": 1.41,
+       "goals_for": 4.17,
+       "goals_for_season": 2.88,
+       "matches": 6,
+       "points_per_game": 2.5
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 6 match(s) : 4,17 but(s) marqué(s) par match contre 2,88 en moyenne, 1,17 encaissé(s) contre 1,41 ; a déjà manqué environ 6 des 17 matchs joués"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 1.2,
+      "chances_created": 2,
+      "goals": 0,
+      "key": false,
+      "missed": 11,
+      "player": "Stephen Kingsley",
+      "reason": "blessure : ischio-jambiers, retour prévu le 04/01/2027",
+      "seen": {
+       "goals_against": 1.09,
+       "goals_against_season": 1.41,
+       "goals_for": 3.36,
+       "goals_for_season": 2.88,
+       "matches": 11,
+       "points_per_game": 2.45
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 11 match(s) : 3,36 but(s) marqué(s) par match contre 2,88 en moyenne, 1,09 encaissé(s) contre 1,41 ; déjà absent d'environ 11 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 13,
       "chance_share_pct": 0.6,
       "chances_created": 1,
       "goals": 0,
@@ -139,7 +139,7 @@
       "why": "sans lui sur 9 match(s) : 2,56 but(s) marqué(s) par match contre 2,88 en moyenne, 1,33 encaissé(s) contre 1,41 ; déjà absent d'environ 9 des 17 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 0.98
+    "raw_factor": 1.0
    },
    "press": false,
    "source": "sportmonks.com (joueurs indisponibles)",
@@ -616,7 +616,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-19T14:07:27Z",
+   "seen_at": "2026-12-19T14:22:13Z",
    "stale": null
   },
   "match": {
@@ -1005,8 +1005,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "6 absent(s) et 0 incertain(s) annoncés ; 4.1 % des buts de l'équipe manquants",
-       "value": 83,
+       "raw": "6 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 80,
        "weight": 7
       },
       {
@@ -1029,7 +1029,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 86
+     "value": 85
     },
     "motivation": {
      "components": [
@@ -1217,9 +1217,9 @@
     "competition": "SPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 13,
-     "top1_pct": 23,
-     "top3_pct": 51,
+     "scorers": 8,
+     "top1_pct": 27,
+     "top3_pct": 60,
      "top_scorer": "Cláudio Braga"
     },
     "finishing": 14.8,
@@ -1293,53 +1293,11 @@
      "player": "Blair Spittal"
     },
     {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 12,
-     "player": "Stuart Findlay"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 12,
-     "player": "Laurent Mendy"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 2,
-     "player": "Malachi Fagan-Walcott"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 2,
-     "player": "Stephen Kingsley"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 7,
-     "player": "Calvin Miller"
-    },
-    {
      "assists": 2,
      "competition": "SPL",
      "goals": 0,
      "played": 12,
      "player": "Jordi Altena"
-    },
-    {
-     "assists": 2,
-     "competition": "SPL",
-     "goals": 0,
-     "played": 6,
-     "player": "Leart Kabashi"
     }
    ],
    "standing": {
@@ -2254,5 +2212,5 @@
  "opponent": "Hearts",
  "opponent_fd_id": 900314,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T14:07:42Z"
+ "updated_at": "2026-12-19T14:22:21Z"
 }

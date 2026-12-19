@@ -2,7 +2,44 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Le point sur les blessures à Sunderland avec une absence pour Talbi, un recul pour Xhaka et le retour de Ballard.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-talbi-xhaka-ballard",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YaVFMOE5SREs4MDZOTWl6bEJ2R2FJeF92UFNWWnFUVkFxaDR6aW1WeWh6eWtMSnhaSTdTdjRyOGcxUVJhYU1sbE8wWVVuX3IzbTdGWE5EUG0wQVFScmVVVTFLZ0ZLUTNKeHg4Q01BQVpVcHVlRUY3WWJqTWE3QQ?oc=5",
+      "media": "The False 9",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Sunderland AFC",
+    "time": "2026-12-19T00:48:16Z",
+    "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Point sur l'infirmerie avec neuf joueurs forfaits et sept incertains pour Sunderland et Crystal Palace.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-sunderland-crystal-palace",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3p3SW4xdFhBbHMtR0lWcHZIMUZETDJnRW5VaHNCTlQ5TVo3QXFERy1xZUdUNnlTTjhUNnkyNmR0cHN6dWVlTEZvWVVkOGN3cGNLbzV3b1BoSVN3UjJJZUEwOWNveUhkbmp4Y2ZvRWQtalhhazZxanlxRWpUeXAtRUZCZW82Sks2VjZjQ2lEQXY3RlVyZ3NlQWdYQTRxZmFKeUhiRHltMmVpZkZLcXdpdDFsUlhNM2c?oc=5",
+      "media": "Sunderland Echo",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Sunderland AFC",
+    "time": "2026-12-19T09:00:00Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -901,6 +938,84 @@
    "events": [
     {
      "categorie": "resultat_match",
+     "cle": "resultat-sunderland-man-utd",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Partage des points au Stadium of Light après le match nul zéro à zéro entre Sunderland et Manchester United.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-sunderland-crystal-palace",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Point sur l'infirmerie avec neuf joueurs forfaits et sept incertains pour Sunderland et Crystal Palace.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "autre",
+     "cle": "recrutement-sunderland",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le recrutement insuffisant est-il un problème pour Sunderland ?",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-regis-le-bris-formation",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Régis Le Bris"
+     ],
+     "resume": "Régis Le Bris discute du récent changement de formation de Sunderland avant un match crucial en Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-talbi-xhaka-ballard",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Ballard",
+      "Talbi",
+      "Xhaka"
+     ],
+     "resume": "Le point sur les blessures à Sunderland avec une absence pour Talbi, un recul pour Xhaka et le retour de Ballard.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "sanction-premier-league-sunderland",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Accord de sanction conclu entre la Premier League et le Sunderland AFC.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
      "cle": "avant-match-sunderland-crystal-palace",
      "confirme": true,
      "date": "2026-12-18",
@@ -1128,9 +1243,9 @@
       "Luke O'Nien",
       "Noah Sadiki",
       "Ramos",
-      "Regis Le Bris",
       "Rigg",
-      "Roefs"
+      "Roefs",
+      "Régis Le Bris"
      ],
      "resume": "L'AC Milan bat Sunderland 3-0 avec un but historique de Camarda.",
      "ton": "negatif"
@@ -1674,5 +1789,5 @@
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T14:07:42Z"
+ "updated_at": "2026-12-19T14:22:21Z"
 }
