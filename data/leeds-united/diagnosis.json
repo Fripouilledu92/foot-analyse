@@ -1168,7 +1168,7 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 67/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
+     "raw": "performance 68/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
      "value": 53,
      "weight": 6
     },
@@ -1184,7 +1184,7 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.64 but de performance encaissé par match sur les 3 derniers, 1.22 attendu contre ces adversaires ; 0.75 encaissé par match sur la saison",
+     "raw": "0.64 but de performance encaissé par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 0.75 encaissé par match sur la saison",
      "value": 89,
      "weight": 7
     },
@@ -1200,8 +1200,8 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
-     "value": 61,
+     "raw": "0.5 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+     "value": 60,
      "weight": 5
     },
     {
@@ -1209,7 +1209,7 @@
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
      "raw": "2.5 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-     "value": 57,
+     "value": 58,
      "weight": 5
     },
     {
@@ -1224,8 +1224,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.33 but d'écart par match en seconde période",
-     "value": 60,
+     "raw": "0.5 but d'écart par match en seconde période",
+     "value": 65,
      "weight": 6
     },
     {
@@ -1282,16 +1282,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 50 % de chances en cas de victoire, 31 % en cas de défaite, soit 19 points d'écart",
-     "value": 62,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 46 % de chances en cas de victoire, 32 % en cas de défaite, soit 14 points d'écart",
+     "value": 48,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Hull City AFC (Premier League)",
+     "value": 81,
      "weight": 10
     },
     {
@@ -1333,7 +1333,7 @@
    "kickoff": "2026-12-26T12:30:00Z",
    "kind": "estimation",
    "opponent": "Aston Villa FC",
-   "value": 76
+   "value": 69
   },
   "players_in_form": [
    {
@@ -1481,12 +1481,12 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 40.9
+      "probability": 39.0
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 70.8
+      "probability": 69.9
      },
      {
       "key": "safe",
@@ -1684,5 +1684,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Leeds United FC",
- "updated_at": "2026-12-19T19:50:17Z"
+ "updated_at": "2026-12-19T19:56:17Z"
 }
