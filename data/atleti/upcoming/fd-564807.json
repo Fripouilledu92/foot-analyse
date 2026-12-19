@@ -174,8 +174,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 33,
-    "team": 31
+    "opponent": 37,
+    "team": 34
    }
   },
   "head_to_head": [],
@@ -192,7 +192,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 32.3,
-   "away_win": 58.6,
+   "away_win": 58.4,
    "base": {
     "away_win": 57.9,
     "draw": 21.3,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 6,
-    "goal_shift_pct": 0.9,
+    "goal_shift_pct": 0.8,
     "level_note": null,
-    "motivation_gap": -2
+    "motivation_gap": -3
    },
-   "draw": 21.1,
+   "draw": 21.2,
    "expected_goals": {
     "away": 2.06,
     "home": 1.13
    },
-   "home_clean_sheet": 12.7,
-   "home_win": 20.3,
+   "home_clean_sheet": 12.8,
+   "home_win": 20.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -258,7 +258,7 @@
      3.1
     ],
     [
-     4.6,
+     4.7,
      9.6,
      9.9,
      6.8,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 58.8,
-     "detail": "forme : avantage Club Atlético de Madrid (6 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (2 pts)",
-     "draw": 20.9,
-     "home_win": 20.2,
+     "away_win": 58.7,
+     "detail": "forme : avantage Club Atlético de Madrid (6 pts) ; motivation et enjeu : avantage Rayo Vallecano de Madrid (3 pts)",
+     "draw": 21.0,
+     "home_win": 20.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 58.6,
+     "away_win": 58.4,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 21.1,
-     "home_win": 20.3,
+     "draw": 21.2,
+     "home_win": 20.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 58.8,
-     "draw": 20.9,
-     "home_win": 20.2
+     "away_win": 58.7,
+     "draw": 21.0,
+     "home_win": 20.3
     },
     "effect": "presque neutre",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 163,
+    "matches": 165,
     "with_xg": 161
    }
   },
@@ -462,8 +462,8 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : Levante UD (moyen), Athletic Club (fort), Villarreal CF (moyen)",
-       "value": 34,
+       "raw": "3 pts sur 9 ; adversaires : Levante UD (moyen), Athletic Club (fort), Villarreal CF (fort)",
+       "value": 35,
        "weight": 14
       },
       {
@@ -471,7 +471,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "2-1 contre Levante UD, buts attendus 2.85 à 0.92 ; 0-5 contre Athletic Club, buts attendus 1.62 à 1.51 (estimés d’après les tirs) ; 0-2 contre Villarreal CF, buts attendus 1.53 à 1.93",
-       "value": 65,
+       "value": 66,
        "weight": 10
       },
       {
@@ -487,7 +487,7 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 50/100 sur les 3 derniers matchs, 41/100 sur les 3 d'avant",
-       "value": 54,
+       "value": 55,
        "weight": 6
       },
       {
@@ -502,7 +502,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.06 but de performance encaissé par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
+       "raw": "2.06 but de performance encaissé par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
        "value": 35,
        "weight": 7
       },
@@ -518,7 +518,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.14 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.42",
+       "raw": "0.14 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.41",
        "value": 17,
        "weight": 5
       },
@@ -527,7 +527,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 85 % en cas de défaite, soit 7 points d'écart",
-       "value": 32,
+       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 86 % en cas de défaite, soit 9 points d'écart",
+       "value": 38,
        "weight": 35
       },
       {
@@ -843,7 +843,7 @@
       "Jan Oblak",
       "Jonathan David",
       "José Mourinho",
-      "Julián Álvarez",
+      "Julian Alvarez",
       "Kang-in Lee",
       "Lamine Yamal",
       "Lee Kang-in",
@@ -987,7 +987,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "5-6 contre Real Betis Balompié, buts attendus 3.35 à 1.84 ; 1-1 contre PSV, buts attendus 1.49 à 1.10 (estimés d’après les tirs) ; 2-2 contre Valencia CF, buts attendus 0.63 à 1.12",
-       "value": 64,
+       "value": 63,
        "weight": 10
       },
       {
@@ -1003,7 +1003,7 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 43/100 sur les 3 derniers matchs, 68/100 sur les 3 d'avant",
-       "value": 36,
+       "value": 35,
        "weight": 6
       },
       {
@@ -1018,7 +1018,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.18 but de performance encaissé par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 1.22 encaissé par match sur la saison",
+       "raw": "2.18 but de performance encaissé par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.22 encaissé par match sur la saison",
        "value": 46,
        "weight": 7
       },
@@ -1034,7 +1034,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
+       "raw": "0.5 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
        "value": 60,
        "weight": 5
       },
@@ -1098,8 +1098,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 96 % de chances en cas de victoire, 91 % en cas de défaite, soit 5 points d'écart",
-       "value": 25,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 96 % de chances en cas de victoire, 89 % en cas de défaite, soit 7 points d'écart",
+       "value": 29,
        "weight": 35
       },
       {
@@ -1146,7 +1146,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 46
+     "value": 48
     },
     "rest_days": null,
     "win_stats": {
@@ -1431,5 +1431,5 @@
  "opponent": "Rayo Vallecano de Madrid",
  "opponent_fd_id": 87,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T21:38:55Z"
+ "updated_at": "2026-12-19T21:50:36Z"
 }
