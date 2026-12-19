@@ -1,8 +1,227 @@
 {
  "competition": "Bundesliga",
  "facts": {
-  "absences": null,
-  "breaking": [],
+  "absences": {
+   "fetched_at": "2026-12-19T11:01:58Z",
+   "link": null,
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 3,
+    "availability": 38,
+    "doubtful": 0,
+    "factor": 0.954,
+    "factor_defense": 1.27,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 0.6,
+      "chances_created": 1,
+      "goals": 0,
+      "key": true,
+      "missed": 4,
+      "player": "Yanik Spalt",
+      "reason": "blessure : hanche",
+      "seen": {
+       "goals_against": 3.25,
+       "goals_against_season": 1.58,
+       "goals_for": 1.75,
+       "goals_for_season": 1.47,
+       "matches": 4,
+       "points_per_game": 1.0
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 4 match(s) : 1,75 but(s) marqué(s) par match contre 1,47 en moyenne, 3,25 encaissé(s) contre 1,58 ; a déjà manqué environ 4 des 19 matchs joués"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 0.6,
+      "chances_created": 1,
+      "goals": 0,
+      "key": true,
+      "missed": 2,
+      "player": "Jeff Chabot",
+      "reason": "blessure : ischio-jambiers",
+      "seen": {
+       "goals_against": 3.0,
+       "goals_against_season": 1.58,
+       "goals_for": 2.0,
+       "goals_for_season": 1.47,
+       "matches": 2,
+       "points_per_game": 1.5
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 2 match(s) : 2,0 but(s) marqué(s) par match contre 1,47 en moyenne, 3,0 encaissé(s) contre 1,58 (trop peu de matchs pour en tirer une conclusion : non compté) ; a déjà manqué environ 2 des 19 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 13,
+      "chance_share_pct": 3.3,
+      "chances_created": 6,
+      "goals": 0,
+      "key": true,
+      "missed": 1,
+      "player": "Ramon Hendriks",
+      "reason": "blessure : pied",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.58,
+       "goals_for": 2.0,
+       "goals_for_season": 1.47,
+       "matches": 1,
+       "points_per_game": 3.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 1 match(s) : 2,0 but(s) marqué(s) par match contre 1,47 en moyenne, 1,0 encaissé(s) contre 1,58 (trop peu de matchs pour en tirer une conclusion : non compté) ; titulaire habituel d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "press": false,
+   "source": "sportmonks.com (joueurs indisponibles)",
+   "team": {
+    "absent": 1,
+    "availability": 74,
+    "doubtful": 0,
+    "factor": 0.945,
+    "factor_defense": 1.026,
+    "goal_share_missing_pct": 5.7,
+    "list": [
+     {
+      "assists": 5,
+      "chance_matches": 13,
+      "chance_share_pct": 13.2,
+      "chances_created": 18,
+      "goals": 2,
+      "key": true,
+      "missed": 2,
+      "player": "Derry Scherhant",
+      "reason": "blessure : orteil, retour prévu le 31/12/2026",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 1.12,
+       "goals_for": 2.5,
+       "goals_for_season": 2.06,
+       "matches": 2,
+       "points_per_game": 2.0
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 2 match(s) : 2,5 but(s) marqué(s) par match contre 2,06 en moyenne, 1,0 encaissé(s) contre 1,12 (trop peu de matchs pour en tirer une conclusion : non compté) ; a déjà manqué environ 2 des 17 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 0.971
+   }
+  },
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Ramon Hendriks (0 buts, 0 passes décisives) est annoncé absent : blessure : pied.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "VfB Stuttgart",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Ramon Hendriks forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Jeff Chabot (0 buts, 0 passes décisives) est annoncé absent : blessure : ischio-jambiers.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "VfB Stuttgart",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Jeff Chabot forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Yanik Spalt (0 buts, 0 passes décisives) est annoncé absent : blessure : hanche.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "VfB Stuttgart",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Yanik Spalt forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Derry Scherhant (2 buts, 5 passes décisives) est annoncé absent : blessure : orteil, retour prévu le 31/12/2026.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "SC Freiburg",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Derry Scherhant forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "SC Freiburg : pas titulaires : Igor Matanovic (8 buts, 1 passes, absent du groupe), Derry Scherhant (2 buts, 5 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "SC Freiburg",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "VfB Stuttgart : pas titulaires : Josha Vagnoman (2 buts, 1 passes, absent du groupe), Grischa Prömel (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "VfB Stuttgart",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Composition officielle remaniée"
+   }
+  ],
   "common_opponents": {
    "count": 10,
    "matches": [
@@ -143,7 +362,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,9 +375,10 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 41,
+    "opponent": 40,
     "team": 76
    },
    "motivation": {
@@ -179,13 +398,136 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-19T11:01:58Z",
+    "coach": null,
+    "factor": 0.929,
+    "formation": null,
+    "goal_share_missing_pct": 14.3,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 9,
+      "name": "Ermedin Demirovic",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Bilal El Khannouss",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Josha Vagnoman",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Grischa Prömel",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Maximilian Mittelstädt",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Josha Vagnoman",
+     "Grischa Prömel"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Angelo Stiller",
+     "Maximilian Mittelstädt",
+     "Tiago Tomás",
+     "Ermedin Demirovic",
+     "Chris Führich",
+     "Bilal El Khannouss",
+     "Luca Jaquez",
+     "Atakan Karazor",
+     "Lorenz Assignon",
+     "Dan-Axel Zagadou",
+     "Dennis Seimen"
+    ],
+    "summary_fr": "VfB Stuttgart : pas titulaires : Josha Vagnoman (2 buts, 1 passes, absent du groupe), Grischa Prömel (2 buts, 1 passes, absent du groupe)",
+    "team": "VfB Stuttgart",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-19T11:01:58Z",
+    "coach": null,
+    "factor": 0.857,
+    "formation": null,
+    "goal_share_missing_pct": 28.6,
+    "key_players": [
+     {
+      "assists": 1,
+      "goals": 8,
+      "name": "Igor Matanovic",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 5,
+      "goals": 2,
+      "name": "Derry Scherhant",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 6,
+      "name": "Yuito Suzuki",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 4,
+      "name": "Maximilian Eggestein",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Yannik Engelhardt",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Igor Matanovic",
+     "Derry Scherhant"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Mio Backhaus",
+     "Philipp Lienhart",
+     "Maximilian Eggestein",
+     "Lucas Höler",
+     "Yuito Suzuki",
+     "Yannik Engelhardt",
+     "Lukas Kübler",
+     "Niklas Beste",
+     "Matthias Ginter",
+     "Vincenzo Grifo",
+     "Jordy Makengo"
+    ],
+    "summary_fr": "SC Freiburg : pas titulaires : Igor Matanovic (8 buts, 1 passes, absent du groupe), Derry Scherhant (2 buts, 5 passes, absent du groupe)",
+    "team": "SC Freiburg",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -10.6,
-    "draw": -6.5,
-    "home": 17.0
+    "away": -8.6,
+    "draw": -4.1,
+    "home": 12.6
    },
    "implied": {
     "away": 26.2,
@@ -194,9 +536,9 @@
    },
    "margin_pct": 6.8,
    "model": {
-    "away": 15.6,
-    "draw": 18.1,
-    "home": 66.3
+    "away": 17.6,
+    "draw": 20.5,
+    "home": 61.9
    },
    "odds": {
     "away": 3.58,
@@ -219,7 +561,7 @@
      "home": 1.94
     }
    },
-   "seen_at": "2026-12-18T23:37:24Z",
+   "seen_at": "2026-12-19T11:01:57Z",
    "stale": null
   },
   "match": {
@@ -231,57 +573,67 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "available": true,
-   "away_clean_sheet": 8.8,
-   "away_win": 15.6,
-   "base": {
-    "away_win": 19.0,
-    "draw": 19.7,
-    "home_win": 61.3
+   "adjustment": {
+    "before": {
+     "away_win": 18.8,
+     "draw": 19.6,
+     "home_win": 61.6
+    },
+    "factor_away": 0.929,
+    "factor_home": 0.857,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
-   "both_score": 60.8,
-   "confidence": "moyen",
+   "available": true,
+   "away_clean_sheet": 12.2,
+   "away_win": 17.6,
+   "base": {
+    "away_win": 18.8,
+    "draw": 19.6,
+    "home_win": 61.6
+   },
+   "both_score": 56.1,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 35,
-    "goal_shift_pct": 7.6,
+    "form_gap": 36,
+    "goal_shift_pct": 7.8,
     "level_note": null,
     "motivation_gap": 2
    },
-   "draw": 18.1,
+   "draw": 20.5,
    "expected_goals": {
-    "away": 1.1,
-    "home": 2.43
+    "away": 1.02,
+    "home": 2.1
    },
-   "home_clean_sheet": 33.3,
-   "home_win": 66.3,
+   "home_clean_sheet": 36.1,
+   "home_win": 61.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 2,
-     "probability": 9.5
+     "probability": 9.9
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.7
+     "probability": 9.8
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 7.8
-    },
-    {
-     "away": 1,
-     "home": 3,
-     "probability": 7.7
+     "probability": 9.4
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.1
+     "probability": 9.3
+    },
+    {
+     "away": 1,
+     "home": 3,
+     "probability": 7.0
     }
    ],
    "matches_used": {
@@ -289,64 +641,71 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 68.4,
+   "over_2_5": 60.3,
    "score_grid": [
     [
-     2.9,
-     3.2,
-     1.8,
-     0.7,
+     4.4,
+     4.5,
+     2.3,
+     0.8,
      0.2
     ],
     [
-     7.1,
-     7.8,
-     4.3,
+     9.3,
+     9.4,
+     4.8,
      1.6,
      0.4
     ],
     [
-     8.7,
-     9.5,
-     5.2,
-     1.9,
-     0.5
+     9.8,
+     9.9,
+     5.1,
+     1.7,
+     0.4
     ],
     [
+     6.8,
      7.0,
-     7.7,
-     4.2,
-     1.6,
-     0.4
+     3.5,
+     1.2,
+     0.3
     ],
     [
-     4.3,
-     4.7,
-     2.6,
-     0.9,
-     0.3
+     3.6,
+     3.7,
+     1.9,
+     0.6,
+     0.2
     ]
    ],
    "steps": [
     {
-     "away_win": 18.9,
+     "away_win": 18.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 19.5,
-     "home_win": 61.6,
+     "draw": 19.4,
+     "home_win": 61.9,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 15.5,
-     "detail": "forme : avantage SC Freiburg (35 pts) ; motivation et enjeu : avantage SC Freiburg (2 pts)",
-     "draw": 17.9,
-     "home_win": 66.6,
+     "away_win": 21.0,
+     "detail": "composition officielle",
+     "draw": 21.8,
+     "home_win": 57.2,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 17.5,
+     "detail": "forme : avantage SC Freiburg (36 pts) ; motivation et enjeu : avantage SC Freiburg (2 pts)",
+     "draw": 20.3,
+     "home_win": 62.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 15.6,
+     "away_win": 17.6,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 18.1,
-     "home_win": 66.3,
+     "draw": 20.5,
+     "home_win": 61.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +718,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 15.5,
-     "draw": 17.9,
-     "home_win": 66.6
+     "away_win": 17.5,
+     "draw": 20.3,
+     "home_win": 62.2
     },
     "effect": "presque neutre",
     "home": {
@@ -509,7 +868,7 @@
      "before_last": {
       "date": "2026-12-12T14:30:00Z",
       "match": "2-1 contre 1. FC Union Berlin",
-      "value": 36
+      "value": 37
      },
      "components": [
       {
@@ -604,8 +963,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 38,
        "weight": 7
       },
       {
@@ -626,9 +985,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 41
+     "value": 40
     },
     "motivation": {
      "components": [
@@ -1323,7 +1682,7 @@
      "before_last": {
       "date": "2026-12-17T20:00:00Z",
       "match": "3-0 contre Kauno Žalgiris",
-      "value": 63
+      "value": 64
      },
      "components": [
       {
@@ -1418,8 +1777,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 5.7 % des buts de l'équipe manquants",
+       "value": 74,
        "weight": 7
       },
       {
@@ -1440,7 +1799,7 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
      "value": 71
     },
@@ -1751,5 +2110,5 @@
  "opponent": "VfB Stuttgart",
  "opponent_fd_id": 10,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T23:37:34Z"
+ "updated_at": "2026-12-19T11:02:15Z"
 }

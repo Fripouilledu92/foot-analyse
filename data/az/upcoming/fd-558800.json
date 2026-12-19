@@ -2,7 +2,42 @@
  "competition": "Eredivisie",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Excelsior : pas titulaires : David Garden (3 buts, 0 passes, absent du groupe), Noah Naujoks (2 buts, 0 passes, absent du groupe), Casper Widell (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Excelsior",
+    "time": "2026-12-19T11:00:09Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "AZ Alkmaar : pas titulaire : Ayoub Oufkir (3 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "AZ Alkmaar",
+    "time": "2026-12-19T11:00:09Z",
+    "title": "Cadre absent du onze de départ"
+   }
+  ],
   "common_opponents": {
    "count": 15,
    "matches": [
@@ -174,18 +209,141 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 46,
-    "team": 49
+    "opponent": 45,
+    "team": 52
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-19T11:00:09Z",
+    "coach": null,
+    "factor": 0.841,
+    "formation": null,
+    "goal_share_missing_pct": 31.8,
+    "key_players": [
+     {
+      "assists": 7,
+      "goals": 4,
+      "name": "Irakli Yegoian",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 5,
+      "name": "Aymen Sliti",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "David Garden",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Noah Naujoks",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Casper Widell",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "David Garden",
+     "Noah Naujoks",
+     "Casper Widell"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Stijn van Gassel",
+     "Glenn Bijl",
+     "Rick Meissen",
+     "Lennard Hartjes",
+     "Ágúst Orri Thorsteinsson",
+     "Daniel van Vianen",
+     "Aymen Sliti",
+     "Mario Domínguez",
+     "Irakli Yegoian",
+     "Kasey Bos",
+     "Jan Plug"
+    ],
+    "summary_fr": "Excelsior : pas titulaires : David Garden (3 buts, 0 passes, absent du groupe), Noah Naujoks (2 buts, 0 passes, absent du groupe), Casper Widell (2 buts, 0 passes, absent du groupe)",
+    "team": "Excelsior",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-19T11:00:09Z",
+    "coach": null,
+    "factor": 0.965,
+    "formation": null,
+    "goal_share_missing_pct": 7.0,
+    "key_players": [
+     {
+      "assists": 3,
+      "goals": 7,
+      "name": "Mexx Meerdink",
+      "status": "titulaire"
+     },
+     {
+      "assists": 3,
+      "goals": 6,
+      "name": "Ro-Zangelo Daal",
+      "status": "titulaire"
+     },
+     {
+      "assists": 5,
+      "goals": 3,
+      "name": "Mateo Chávez",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Ayoub Oufkir",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Calvin Stengs",
+      "status": "titulaire"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Ayoub Oufkir"
+    ],
+    "source": "apifootball.com (composition officielle)",
+    "starters": [
+     "Jordy Clasie",
+     "Wesley Hoedt",
+     "Jari De Busser",
+     "Calvin Stengs",
+     "Peer Koopmeiners",
+     "Dave Kwakman",
+     "Ro-Zangelo Daal",
+     "Wouter Goes",
+     "Mexx Meerdink",
+     "Elijah Dijkstra",
+     "Mateo Chávez"
+    ],
+    "summary_fr": "AZ Alkmaar : pas titulaire : Ayoub Oufkir (3 buts, 0 passes, absent du groupe)",
+    "team": "AZ Alkmaar",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 5.3,
-    "draw": -2.6,
-    "home": -2.7
+    "away": 8.2,
+    "draw": -2.4,
+    "home": -5.8
    },
    "implied": {
     "away": 52.5,
@@ -194,9 +352,9 @@
    },
    "margin_pct": 7.6,
    "model": {
-    "away": 57.8,
-    "draw": 21.2,
-    "home": 21.0
+    "away": 60.7,
+    "draw": 21.4,
+    "home": 17.9
    },
    "odds": {
     "away": 1.77,
@@ -219,7 +377,7 @@
      "home": 4.1
     }
    },
-   "seen_at": "2026-12-18T23:37:24Z",
+   "seen_at": "2026-12-19T11:01:57Z",
    "stale": null
   },
   "match": {
@@ -231,56 +389,66 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "available": true,
-   "away_clean_sheet": 31.4,
-   "away_win": 57.8,
-   "base": {
-    "away_win": 58.6,
-    "draw": 21.0,
-    "home_win": 20.4
+   "adjustment": {
+    "before": {
+     "away_win": 58.3,
+     "draw": 21.1,
+     "home_win": 20.6
+    },
+    "factor_away": 0.965,
+    "factor_home": 0.841,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
-   "both_score": 59.9,
-   "confidence": "moyen",
+   "available": true,
+   "away_clean_sheet": 37.8,
+   "away_win": 60.7,
+   "base": {
+    "away_win": 58.3,
+    "draw": 21.1,
+    "home_win": 20.6
+   },
+   "both_score": 53.7,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -8,
-    "goal_shift_pct": -1.1,
+    "goal_shift_pct": -0.5,
     "level_note": null,
-    "motivation_gap": 3
+    "motivation_gap": 7
    },
-   "draw": 21.2,
+   "draw": 21.4,
    "expected_goals": {
-    "away": 2.06,
-    "home": 1.16
+    "away": 1.99,
+    "home": 0.97
    },
-   "home_clean_sheet": 12.8,
-   "home_win": 21.0,
+   "home_clean_sheet": 13.7,
+   "home_win": 17.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 2,
-     "home": 1,
-     "probability": 9.8
-    },
-    {
      "away": 1,
-     "home": 1,
-     "probability": 9.6
+     "home": 0,
+     "probability": 10.3
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 8.5
+     "probability": 10.2
     },
     {
      "away": 1,
-     "home": 0,
-     "probability": 8.2
+     "home": 1,
+     "probability": 10.0
+    },
+    {
+     "away": 2,
+     "home": 1,
+     "probability": 10.0
     },
     {
      "away": 3,
-     "home": 1,
+     "home": 0,
      "probability": 6.8
     }
    ],
@@ -289,64 +457,71 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.4,
+   "over_2_5": 56.9,
    "score_grid": [
     [
-     4.0,
-     8.2,
-     8.5,
-     5.8,
-     3.0
-    ],
-    [
-     4.6,
-     9.6,
-     9.8,
+     5.2,
+     10.3,
+     10.2,
      6.8,
-     3.5
+     3.4
     ],
     [
-     2.7,
-     5.5,
-     5.7,
-     3.9,
-     2.0
+     5.0,
+     10.0,
+     10.0,
+     6.6,
+     3.3
     ],
     [
+     2.4,
+     4.9,
+     4.8,
+     3.2,
+     1.6
+    ],
+    [
+     0.8,
+     1.6,
+     1.6,
      1.0,
-     2.1,
-     2.2,
-     1.5,
-     0.8
+     0.5
     ],
     [
-     0.3,
-     0.6,
-     0.6,
+     0.2,
      0.4,
-     0.2
+     0.4,
+     0.3,
+     0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 58.9,
+     "away_win": 58.6,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 20.8,
-     "home_win": 20.3,
+     "draw": 20.9,
+     "home_win": 20.5,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 58.1,
-     "detail": "forme : avantage SBV Excelsior (8 pts) ; motivation et enjeu : avantage AZ (3 pts)",
-     "draw": 21.0,
-     "home_win": 20.9,
+     "away_win": 61.3,
+     "detail": "composition officielle",
+     "draw": 21.1,
+     "home_win": 17.6,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 61.0,
+     "detail": "forme : avantage SBV Excelsior (8 pts) ; motivation et enjeu : avantage AZ (7 pts)",
+     "draw": 21.2,
+     "home_win": 17.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 57.8,
+     "away_win": 60.7,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 21.2,
-     "home_win": 21.0,
+     "draw": 21.4,
+     "home_win": 17.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -359,9 +534,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 58.1,
-     "draw": 21.0,
-     "home_win": 20.9
+     "away_win": 61.0,
+     "draw": 21.2,
+     "home_win": 17.8
     },
     "effect": "presque neutre",
     "home": {
@@ -373,7 +548,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 142,
+    "matches": 143,
     "with_xg": 142
    }
   },
@@ -512,7 +687,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "3-2 contre Feyenoord Rotterdam, buts attendus 1.85 à 1.28 ; 1-0 contre Telstar 1963, buts attendus 2.33 à 0.64 ; 2-0 contre PEC Zwolle, buts attendus 3.63 à 1.63",
-       "value": 84,
+       "value": 85,
        "weight": 10
       },
       {
@@ -535,15 +710,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.3 but de performance par match sur les 3 derniers, 1.85 attendu contre ces adversaires ; 1.47 but par match sur la saison",
-       "value": 54,
+       "raw": "2.3 but de performance par match sur les 3 derniers, 1.81 attendu contre ces adversaires ; 1.47 but par match sur la saison",
+       "value": 55,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.79 attendu contre ces adversaires ; 2.07 encaissé par match sur la saison",
+       "raw": "0.92 but de performance encaissé par match sur les 3 derniers, 1.8 attendu contre ces adversaires ; 2.07 encaissé par match sur la saison",
        "value": 70,
        "weight": 7
       },
@@ -623,8 +798,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 100 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
-       "value": 19,
+       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
+       "value": 18,
        "weight": 35
       },
       {
@@ -671,7 +846,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 46
+     "value": 45
     },
     "rest_days": 6.8,
     "win_stats": {
@@ -1260,42 +1435,6 @@
      ],
      "resume": "Le prochain pas de Troy Parrott au Real Betis a été révélé.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "az-psv-avant-match",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Suivi en direct du match AZ Alkmaar contre PSV.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "perisic-retour-psv-match-az",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 14,
-     "personnes": [],
-     "resume": "Perisic de retour au PSV, Bosz le dit à 100% pour l'AZ.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "az-noah-resultat",
-     "confirme": false,
-     "date": "2026-12-05",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "AZ s'incline 4-0 face à Noah en Conference League.",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -1461,7 +1600,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.03 but de performance encaissé par match sur les 3 derniers, 1.88 attendu contre ces adversaires ; 1.23 encaissé par match sur la saison",
-       "value": 83,
+       "value": 82,
        "weight": 7
       },
       {
@@ -1477,7 +1616,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.71 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.41",
-       "value": 87,
+       "value": 88,
        "weight": 5
       },
       {
@@ -1540,8 +1679,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 18 % de chances en cas de victoire, 8 % en cas de défaite, soit 11 points d'écart",
-       "value": 39,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 88 % de chances en cas de victoire, 71 % en cas de défaite, soit 16 points d'écart",
+       "value": 44,
        "weight": 35
       },
       {
@@ -1588,7 +1727,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 46
+     "value": 47
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1869,5 +2008,5 @@
  "opponent": "SBV Excelsior",
  "opponent_fd_id": 670,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T23:37:34Z"
+ "updated_at": "2026-12-19T11:02:15Z"
 }

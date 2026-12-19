@@ -2,15 +2,15 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-18T23:37:24Z",
+   "fetched_at": "2026-12-19T11:01:58Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 5,
-    "availability": 57,
+    "availability": 49,
     "doubtful": 0,
-    "factor": 0.889,
-    "factor_defense": 0.98,
+    "factor": 0.866,
+    "factor_defense": 1.002,
     "goal_share_missing_pct": 7.7,
     "list": [
      {
@@ -58,21 +58,6 @@
       "goals": 0,
       "key": false,
       "missed": 0,
-      "player": "Vitezslav Jaros",
-      "reason": "opération",
-      "seen": null,
-      "status": "absent",
-      "weight": "sans effet mesurable",
-      "why": "joue très peu d'après les feuilles de match observées"
-     },
-     {
-      "assists": 0,
-      "chance_matches": 15,
-      "chance_share_pct": 0.0,
-      "chances_created": 0,
-      "goals": 0,
-      "key": false,
-      "missed": 0,
       "player": "Hugo Ekitiké",
       "reason": "rupture : tendon d'Achille, retour prévu le 28/02/2027",
       "seen": null,
@@ -101,6 +86,28 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "sans lui sur 7 match(s) : 1,71 but(s) marqué(s) par match contre 1,86 en moyenne, 1,0 encaissé(s) contre 1,29 ; a déjà manqué environ 7 des 21 matchs joués"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 15,
+      "chance_share_pct": 4.0,
+      "chances_created": 8,
+      "goals": 0,
+      "key": true,
+      "missed": 1,
+      "player": "Virgil van Dijk",
+      "reason": "blessure : genou",
+      "seen": {
+       "goals_against": 0.0,
+       "goals_against_season": 1.29,
+       "goals_for": 0.0,
+       "goals_for_season": 1.86,
+       "matches": 1,
+       "points_per_game": 1.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 1 match(s) : 0,0 but(s) marqué(s) par match contre 1,86 en moyenne, 0,0 encaissé(s) contre 1,29 (trop peu de matchs pour en tirer une conclusion : non compté) ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.962
@@ -210,6 +217,23 @@
   "breaking": [
    {
     "confirmed": true,
+    "detail": "Virgil van Dijk (0 buts, 0 passes décisives) est annoncé absent : blessure : genou.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-19T11:01:58Z",
+    "title": "Virgil van Dijk forfait"
+   },
+   {
+    "confirmed": true,
     "detail": "Conor Bradley (3 buts, 1 passes décisives) est annoncé absent : opération.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
@@ -222,25 +246,8 @@
      }
     ],
     "team": "Liverpool FC",
-    "time": "2026-12-18T23:37:24Z",
+    "time": "2026-12-19T11:01:58Z",
     "title": "Conor Bradley forfait"
-   },
-   {
-    "confirmed": true,
-    "detail": "Tottenham Hotspur : pas titulaire : James Maddison (3 buts, 0 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Tottenham Hotspur",
-    "time": "2026-12-18T23:37:24Z",
-    "title": "Composition officielle remaniée"
    },
    {
     "confirmed": true,
@@ -256,8 +263,26 @@
      }
     ],
     "team": "Liverpool",
-    "time": "2026-12-18T23:37:24Z",
+    "time": "2026-12-19T11:01:58Z",
     "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": false,
+    "detail": "Virgil van Dijk peu susceptible de faire son retour de blessure pour Liverpool contre Tottenham, selon Andoni Iraola.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-van-dijk-tottenham",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcWlETDRqOTgzUzRHZTNaUUlCdVNxeHpEZjM5NHM0R1VWaVJGa0dWc1ZnUTVrOVNteENseGRKMWFhSGo5NGJDSktVWndUaEg3ZHg1T0pDQW5Pd3p2NHBIa2dUY1Q2b0RINWhwVWZtWFpiVkxhcFpmYXMxczZNQllUY1lJVHJxZnF4ai1SdnlGRFpkNXZ3RlI1T1MzZkZxaXJMTXc?oc=5",
+      "media": "The New York Times",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-18T14:45:56Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -416,7 +441,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 52,
+    "opponent": 51,
     "team": 50
    },
    "motivation": {
@@ -438,7 +463,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-18T23:37:24Z",
+    "captured_at": "2026-12-19T11:01:58Z",
     "coach": null,
     "factor": 0.962,
     "formation": null,
@@ -482,7 +507,7 @@
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Alisson",
-     "Virgil van Dijk",
+     "Joe Gomez",
      "Jérémy Jacquet",
      "Milos Kerkez",
      "Florian Wirtz",
@@ -498,17 +523,17 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-18T23:37:24Z",
+    "captured_at": "2026-12-19T11:01:58Z",
     "coach": null,
-    "factor": 0.906,
+    "factor": 1.0,
     "formation": null,
-    "goal_share_missing_pct": 18.8,
+    "goal_share_missing_pct": 0.0,
     "key_players": [
      {
       "assists": 0,
       "goals": 3,
       "name": "James Maddison",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 1,
@@ -523,15 +548,13 @@
       "status": "titulaire"
      }
     ],
-    "level": "fort",
-    "missing_key": [
-     "James Maddison"
-    ],
+    "level": null,
+    "missing_key": [],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Andrew Robertson",
      "Jan Paul van Hecke",
-     "Lucas Bergvall",
+     "James Maddison",
      "Sandro Tonali",
      "Dominic Solanke",
      "Mohammed Kudus",
@@ -541,7 +564,7 @@
      "Antonín Kinský",
      "Micky van de Ven"
     ],
-    "summary_fr": "Tottenham Hotspur : pas titulaire : James Maddison (3 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Tottenham Hotspur : tous les joueurs décisifs sont titulaires",
     "team": "Tottenham Hotspur",
     "usual_starters_in_xi": null
    }
@@ -549,9 +572,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -3.3,
-    "draw": 1.8,
-    "home": 1.5
+    "away": -0.8,
+    "draw": 1.7,
+    "home": -0.9
    },
    "implied": {
     "away": 24.1,
@@ -560,9 +583,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 20.8,
-    "draw": 26.6,
-    "home": 52.6
+    "away": 23.3,
+    "draw": 26.5,
+    "home": 50.2
    },
    "odds": {
     "away": 3.9,
@@ -585,7 +608,7 @@
      "home": 1.66
     }
    },
-   "seen_at": "2026-12-18T23:37:24Z",
+   "seen_at": "2026-12-19T11:01:57Z",
    "stale": null
   },
   "match": {
@@ -603,61 +626,61 @@
      "draw": 26.4,
      "home_win": 49.4
     },
-    "factor_away": 0.906,
+    "factor_away": 1.0,
     "factor_home": 0.962,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 24.8,
-   "away_win": 20.8,
+   "away_clean_sheet": 24.9,
+   "away_win": 23.3,
    "base": {
     "away_win": 24.2,
     "draw": 26.4,
     "home_win": 49.4
    },
-   "both_score": 41.3,
+   "both_score": 44.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -2,
-    "goal_shift_pct": -3.8,
+    "form_gap": -1,
+    "goal_shift_pct": -3.6,
     "level_note": null,
     "motivation_gap": -23
    },
-   "draw": 26.6,
+   "draw": 26.5,
    "expected_goals": {
-    "away": 0.8,
+    "away": 0.88,
     "home": 1.39
    },
-   "home_clean_sheet": 45.0,
-   "home_win": 52.6,
+   "home_clean_sheet": 41.4,
+   "home_win": 50.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 15.6
+     "probability": 14.3
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 12.4
+     "probability": 12.6
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 11.2
+     "probability": 10.3
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 10.9
+     "probability": 10.0
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.9
+     "probability": 9.1
     }
    ],
    "matches_used": {
@@ -665,41 +688,41 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 37.5,
+   "over_2_5": 39.7,
    "score_grid": [
     [
-     11.2,
-     8.9,
-     3.6,
-     0.9,
-     0.2
-    ],
-    [
-     15.6,
-     12.4,
-     5.0,
-     1.3,
+     10.3,
+     9.1,
+     4.0,
+     1.2,
      0.3
     ],
     [
-     10.9,
-     8.7,
-     3.5,
-     0.9,
-     0.2
+     14.3,
+     12.6,
+     5.6,
+     1.6,
+     0.4
     ],
     [
-     5.0,
-     4.0,
-     1.6,
-     0.4,
+     10.0,
+     8.8,
+     3.9,
+     1.1,
+     0.3
+    ],
+    [
+     4.6,
+     4.1,
+     1.8,
+     0.5,
      0.1
     ],
     [
-     1.8,
+     1.6,
      1.4,
      0.6,
-     0.1,
+     0.2,
      0.0
     ]
    ],
@@ -712,24 +735,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 23.1,
+     "away_win": 25.6,
      "detail": "composition officielle",
-     "draw": 28.1,
-     "home_win": 48.8,
+     "draw": 27.9,
+     "home_win": 46.6,
      "label": "Absents et composition"
     },
     {
-     "away_win": 21.5,
-     "detail": "forme : avantage Liverpool FC (2 pts) ; motivation et enjeu : avantage Liverpool FC (23 pts)",
-     "draw": 27.5,
-     "home_win": 51.0,
+     "away_win": 23.8,
+     "detail": "forme : avantage Liverpool FC (1 pts) ; motivation et enjeu : avantage Liverpool FC (23 pts)",
+     "draw": 27.4,
+     "home_win": 48.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.8,
+     "away_win": 23.3,
      "detail": "Équilibré contre Contrôle : favori renforcé",
-     "draw": 26.6,
-     "home_win": 52.6,
+     "draw": 26.5,
+     "home_win": 50.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -742,9 +765,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 21.5,
-     "draw": 27.5,
-     "home_win": 51.0
+     "away_win": 23.8,
+     "draw": 27.4,
+     "home_win": 48.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -762,6 +785,49 @@
   },
   "opponent": {
    "events": [
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "eloges-nyoni-apres-performance",
+     "confirme": true,
+     "date": "2026-12-18",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Szoboszlai",
+      "Trey Nyoni"
+     ],
+     "resume": "Le cas Szoboszlai et son avenir incertain à Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-van-dijk-tottenham",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Virgil van Dijk"
+     ],
+     "resume": "Virgil van Dijk peu susceptible de faire son retour de blessure pour Liverpool contre Tottenham, selon Andoni Iraola.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-frimpong-exigence-iraola",
+     "confirme": false,
+     "date": "2026-12-18",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Frimpong"
+     ],
+     "resume": "Frimpong révèle comment l'exigence d'Iraola pousse Liverpool à la course aux trophées.",
+     "ton": "positif"
+    },
     {
      "categorie": "blessure",
      "cle": "blessure-wataru-endo-mollet",
@@ -948,7 +1014,7 @@
      "before_last": {
       "date": "2026-12-12T15:00:00Z",
       "match": "0-0 contre Leeds United FC",
-      "value": 56
+      "value": 55
      },
      "components": [
       {
@@ -1044,7 +1110,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "5 absent(s) et 0 incertain(s) annoncés ; 7.7 % des buts de l'équipe manquants",
-       "value": 57,
+       "value": 49,
        "weight": 7
       },
       {
@@ -1067,7 +1133,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 52
+     "value": 51
     },
     "motivation": {
      "components": [
@@ -1887,29 +1953,30 @@
  "key": "fd-560700",
  "kickoff": "2026-12-19T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Liverpool FC présente une attaque efficace sur la saison malgré des absences notables dans son effectif. L'équipe à domicile doit composer avec plusieurs forfaits importants pour cette rencontre.",
+  "adversaire_fr": "Liverpool FC présente de solides statistiques globales mais doit composer avec plusieurs forfaits notables, dont Virgil van Dijk et Conor Bradley. Le modèle statistique donne Liverpool FC favori avec une estimation de 50,2 % de chances de victoire.",
   "available": true,
-  "conclusion_fr": "En raison des forfaits de Virgil van Dijk et Conor Bradley ainsi que de la composition officielle sans James Maddison et Víctor Muñoz, le niveau de confiance est faible. N/A en raison des incertitudes sur les compositions.",
+  "conclusion_fr": "Virgil van Dijk et Conor Bradley sont forfaits pour Liverpool FC, et Víctor Muñoz est absent du groupe. Avec un niveau de confiance faible justifié par les incertitudes et les profils proches, le modèle accorde une estimation de 50,2 % de victoire pour Liverpool FC, 26,5 % pour le match nul et 23,3 % pour Tottenham Hotspur FC.",
   "confiance": "faible",
-  "enjeux_fr": "Liverpool FC lutte pour garder sa place dans le top 6 européen tandis que Tottenham Hotspur cherche également à se rapprocher des places européennes en Premier League.",
-  "facts_hash": "caf4fb5c3399",
-  "generated_at": "2026-12-18T16:25:01Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en fin de saison. Liverpool FC cherche également à conforter sa position dans le top 6, avec un enjeu de points important pour atteindre ses objectifs.",
+  "facts_hash": "090447c2df07",
+  "generated_at": "2026-12-19T11:02:15Z",
   "joueurs_cles": [
+   "James Maddison",
    "Dominic Solanke",
    "Jan Paul van Hecke",
-   "Alexander Isak",
    "Florian Wirtz",
+   "Alexander Isak",
    "Dominik Szoboszlai",
    "Bradley Barcola"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible en raison des absences de cadres des deux côtés et des estimations de modèles statistiques qui comportent des incertitudes.",
-  "rapport_de_force_fr": "Les deux équipes affichent des notes de forme comparables similaires. Cependant, Liverpool FC dispose d'un avantage net en matière de motivation et d'enjeu réel du match d'après les simulations.",
-  "scenario_fr": "Le modèle statistique anticipe un match plutôt fermé avec des buts attendus modérés pour les deux formations. Liverpool FC est désigné comme favori renforcé par son style de jeu à domicile."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible en raison des incertitudes sur les composantes de motivation et de forme, ainsi que des absences importantes dans l'effectif adverse.",
+  "rapport_de_force_fr": "La forme est très proche entre les deux équipes, avec des scores respectifs de 50 et 51. Cependant, Liverpool FC dispose d'un avantage net en termes de motivation avec 62 points contre 46 pour Tottenham Hotspur FC.",
+  "scenario_fr": "Le modèle statistique anticipe un match relativement fermé, les scores les plus probables étant 1-0 ou 1-1. Liverpool FC cherchera à imposer son jeu malgré les absents, tandis que Tottenham Hotspur FC tentera de capitaliser sur ses forces en présence."
  },
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-18T23:37:34Z"
+ "updated_at": "2026-12-19T11:02:15Z"
 }
