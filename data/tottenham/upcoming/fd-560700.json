@@ -441,7 +441,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 51,
+    "opponent": 52,
     "team": 50
    },
    "motivation": {
@@ -572,9 +572,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": -0.8,
+    "away": -0.9,
     "draw": 1.7,
-    "home": -0.9
+    "home": -0.8
    },
    "implied": {
     "away": 24.1,
@@ -583,9 +583,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 23.3,
+    "away": 23.2,
     "draw": 26.5,
-    "home": 50.2
+    "home": 50.3
    },
    "odds": {
     "away": 3.9,
@@ -608,7 +608,7 @@
      "home": 1.66
     }
    },
-   "seen_at": "2026-12-19T12:20:25Z",
+   "seen_at": "2026-12-19T12:36:08Z",
    "stale": null
   },
   "match": {
@@ -631,8 +631,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 24.9,
-   "away_win": 23.3,
+   "away_clean_sheet": 24.8,
+   "away_win": 23.2,
    "base": {
     "away_win": 24.2,
     "draw": 26.4,
@@ -642,8 +642,8 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -1,
-    "goal_shift_pct": -3.6,
+    "form_gap": -2,
+    "goal_shift_pct": -3.8,
     "level_note": null,
     "motivation_gap": -23
    },
@@ -652,8 +652,8 @@
     "away": 0.88,
     "home": 1.39
    },
-   "home_clean_sheet": 41.4,
-   "home_win": 50.2,
+   "home_clean_sheet": 41.5,
+   "home_win": 50.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -742,17 +742,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 23.8,
-     "detail": "forme : avantage Liverpool FC (1 pts) ; motivation et enjeu : avantage Liverpool FC (23 pts)",
+     "away_win": 23.7,
+     "detail": "forme : avantage Liverpool FC (2 pts) ; motivation et enjeu : avantage Liverpool FC (23 pts)",
      "draw": 27.4,
-     "home_win": 48.8,
+     "home_win": 48.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 23.3,
+     "away_win": 23.2,
      "detail": "Équilibré contre Contrôle : favori renforcé",
      "draw": 26.5,
-     "home_win": 50.2,
+     "home_win": 50.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -765,9 +765,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 23.8,
+     "away_win": 23.7,
      "draw": 27.4,
-     "home_win": 48.8
+     "home_win": 48.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -1014,7 +1014,7 @@
      "before_last": {
       "date": "2026-12-12T15:00:00Z",
       "match": "0-0 contre Leeds United FC",
-      "value": 55
+      "value": 56
      },
      "components": [
       {
@@ -1125,15 +1125,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 51
+     "value": 52
     },
     "motivation": {
      "components": [
@@ -1953,13 +1953,14 @@
  "key": "fd-560700",
  "kickoff": "2026-12-19T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Liverpool FC présente de solides statistiques globales mais doit composer avec plusieurs forfaits notables, dont Virgil van Dijk et Conor Bradley. Le modèle statistique donne Liverpool FC favori avec une estimation de 50,2 % de chances de victoire.",
+  "adversaire_fr": "Liverpool FC doit composer avec des absences notables comme Virgil van Dijk et Conor Bradley. L'équipe possède néanmoins des attaquants dangereux comme Alexander Isak et Florian Wirtz.",
   "available": true,
-  "conclusion_fr": "Virgil van Dijk et Conor Bradley sont forfaits pour Liverpool FC, et Víctor Muñoz est absent du groupe. Avec un niveau de confiance faible justifié par les incertitudes et les profils proches, le modèle accorde une estimation de 50,2 % de victoire pour Liverpool FC, 26,5 % pour le match nul et 23,3 % pour Tottenham Hotspur FC.",
+  "conclusion_fr": "Les compositions officielles montrent Liverpool sans plusieurs cadres, ce qui pèse sur l'estimation de buts. Le niveau de confiance est moyen en raison des incertitudes sur les formes récentes et les absences.",
   "confiance": "faible",
-  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en fin de saison. Liverpool FC cherche également à conforter sa position dans le top 6, avec un enjeu de points important pour atteindre ses objectifs.",
-  "facts_hash": "090447c2df07",
-  "generated_at": "2026-12-19T11:02:15Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Liverpool FC lutte pour garder sa place dans le top 4 qualificatif pour l'Europe avec un enjeu important. Tottenham Hotspur FC vise également une qualification européenne et doit prendre des points à l'extérieur.",
+  "facts_hash": "1fc0007b04b7",
+  "generated_at": "2026-12-19T12:36:10Z",
   "joueurs_cles": [
    "James Maddison",
    "Dominic Solanke",
@@ -1971,12 +1972,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison des incertitudes sur les composantes de motivation et de forme, ainsi que des absences importantes dans l'effectif adverse.",
-  "rapport_de_force_fr": "La forme est très proche entre les deux équipes, avec des scores respectifs de 50 et 51. Cependant, Liverpool FC dispose d'un avantage net en termes de motivation avec 62 points contre 46 pour Tottenham Hotspur FC.",
-  "scenario_fr": "Le modèle statistique anticipe un match relativement fermé, les scores les plus probables étant 1-0 ou 1-1. Liverpool FC cherchera à imposer son jeu malgré les absents, tandis que Tottenham Hotspur FC tentera de capitaliser sur ses forces en présence."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de forme et de motivation reposent sur des estimations avec des couvertures partielles, malgré l'apport des compositions officielles.",
+  "rapport_de_force_fr": "Les estimations statistiques placent Liverpool FC en favori avec une probabilité de victoire estimée. Le modèle indique un léger avantage pour les locaux sur la base de leur saison et de leur dynamique.",
+  "scenario_fr": "Le match pourrait voir Liverpool FC dominer la possession et les occasions malgré ses absents. Tottenham Hotspur FC cherchera à exploiter les contres et la fébrilité défensive récente de son adversaire."
  },
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T12:20:26Z"
+ "updated_at": "2026-12-19T12:36:10Z"
 }
