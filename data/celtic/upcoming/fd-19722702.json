@@ -198,8 +198,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 60,
-    "team": 78
+    "opponent": 59,
+    "team": 68
    }
   },
   "head_to_head": [
@@ -229,29 +229,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 38.2,
-   "away_win": 72.3,
+   "away_clean_sheet": 37.7,
+   "away_win": 71.5,
    "base": {
     "away_win": 65.5,
     "draw": 18.1,
     "home_win": 16.4
    },
-   "both_score": 56.4,
+   "both_score": 56.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 37,
-    "goal_shift_pct": 10.6,
+    "goal_shift_pct": 9.1,
     "level_note": null,
-    "motivation_gap": 18
+    "motivation_gap": 9
    },
-   "draw": 15.6,
+   "draw": 15.9,
    "expected_goals": {
-    "away": 2.43,
-    "home": 0.96
+    "away": 2.4,
+    "home": 0.98
    },
-   "home_clean_sheet": 8.8,
-   "home_win": 12.1,
+   "home_clean_sheet": 9.1,
+   "home_win": 12.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -271,13 +271,13 @@
      "probability": 8.2
     },
     {
-     "away": 3,
-     "home": 0,
-     "probability": 8.1
-    },
-    {
      "away": 1,
      "home": 1,
+     "probability": 8.0
+    },
+    {
+     "away": 3,
+     "home": 0,
      "probability": 7.9
     }
    ],
@@ -286,32 +286,32 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.9,
+   "over_2_5": 65.6,
    "score_grid": [
     [
      3.4,
      8.2,
      9.9,
-     8.1,
-     4.9
-    ],
-    [
-     3.2,
      7.9,
-     9.6,
-     7.8,
      4.7
     ],
     [
+     3.3,
+     8.0,
+     9.6,
+     7.7,
+     4.6
+    ],
+    [
      1.6,
+     3.9,
+     4.7,
      3.8,
-     4.6,
-     3.7,
      2.3
     ],
     [
      0.5,
-     1.2,
+     1.3,
      1.5,
      1.2,
      0.7
@@ -333,17 +333,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 69.7,
-     "detail": "forme : avantage Celtic (37 pts) ; motivation et enjeu : avantage Celtic (18 pts)",
-     "draw": 17.2,
-     "home_win": 13.1,
+     "away_win": 68.9,
+     "detail": "forme : avantage Celtic (37 pts) ; motivation et enjeu : avantage Celtic (9 pts)",
+     "draw": 17.5,
+     "home_win": 13.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 72.3,
+     "away_win": 71.5,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 15.6,
-     "home_win": 12.1,
+     "draw": 15.9,
+     "home_win": 12.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -356,9 +356,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 69.7,
-     "draw": 17.2,
-     "home_win": 13.1
+     "away_win": 68.9,
+     "draw": 17.5,
+     "home_win": 13.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -370,7 +370,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 110,
+    "matches": 111,
     "with_xg": 105
    }
   },
@@ -493,7 +493,7 @@
      "before_last": {
       "date": "2026-12-19T15:00:00Z",
       "match": "1-0 contre Kilmarnock",
-      "value": 42
+      "value": 43
      },
      "components": [
       {
@@ -524,7 +524,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 48/100 sur les 3 derniers matchs, 34/100 sur les 3 d'avant",
+       "raw": "performance 48/100 sur les 3 derniers matchs, 35/100 sur les 3 d'avant",
        "value": 56,
        "weight": 6
       },
@@ -540,7 +540,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.24 attendu contre ces adversaires ; 1.67 encaissé par match sur la saison",
+       "raw": "1.11 but de performance encaissé par match sur les 3 derniers, 1.25 attendu contre ces adversaires ; 1.67 encaissé par match sur la saison",
        "value": 53,
        "weight": 7
       },
@@ -620,8 +620,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 35 % de chances en cas de victoire, 17 % en cas de défaite, soit 18 points d'écart",
-       "value": 58,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 35 % de chances en cas de victoire, 18 % en cas de défaite, soit 17 points d'écart",
+       "value": 56,
        "weight": 35
       },
       {
@@ -668,7 +668,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 60
+     "value": 59
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -909,7 +909,7 @@
     "points": 26,
     "points_gap": {
      "18e (premier relégable)": null,
-     "1er": -17,
+     "1er": -19,
      "4e (dernière place en Ligue des champions)": -1,
      "6e (Europe)": 5
     },
@@ -1264,7 +1264,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 97/100 sur les 3 derniers matchs, 78/100 sur les 3 d'avant",
+       "raw": "performance 97/100 sur les 3 derniers matchs, 77/100 sur les 3 d'avant",
        "value": 74,
        "weight": 6
       },
@@ -1360,8 +1360,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 62 % de chances en cas de victoire, 41 % en cas de défaite, soit 21 points d'écart",
-       "value": 74,
+       "raw": "objectif le plus en jeu : Titre ; 53 % de chances en cas de victoire, 37 % en cas de défaite, soit 16 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -1369,7 +1369,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Rangers (Premiership (Écosse))",
-       "value": 74,
+       "value": 58,
        "weight": 10
       },
       {
@@ -1408,7 +1408,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 77
+     "value": 67
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1670,11 +1670,11 @@
     "points": 43,
     "points_gap": {
      "18e (premier relégable)": null,
-     "1er": 0,
+     "1er": -2,
      "4e (dernière place en Ligue des champions)": 16,
      "6e (Europe)": 22
     },
-    "position": 1,
+    "position": 2,
     "teams": 12,
     "won": 14
    }
@@ -1692,5 +1692,5 @@
  "opponent": "Dundee United",
  "opponent_fd_id": 900282,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T16:21:45Z"
+ "updated_at": "2026-12-20T16:29:33Z"
 }
