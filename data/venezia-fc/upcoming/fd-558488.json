@@ -221,6 +221,29 @@
     "team": "AC Monza",
     "time": "2026-12-20T09:50:58Z",
     "title": "Samuele Birindelli forfait"
+   },
+   {
+    "confirmed": false,
+    "detail": "Pour le match Venezia-Monza, les joueurs convoqués par Nicola excluent Sverko, Franjic et Duncan.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "convoques-venezia-monza",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/venezia-monza-convocati-nicola-sverko-franjic-duncan-2305365",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5RktYLTVSU0xFdmVjZEw3Tmd3dzlkQjB5MTRReVc0ZF9fRDBKazdDTDczUGlmRTdybXBQVHRyajY2Q0hULXVwQVVkY1I0Y21rV05iOXZxeFV0eTZnS0c2NVVKajZHYTFaemRWRlAzWExrcTQ?oc=5",
+      "media": "Associazione Calcio Monza S.p.A. *",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Venezia FC",
+    "time": "2026-12-19T18:23:00Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -439,7 +462,7 @@
      "home": 2.05
     }
    },
-   "seen_at": "2026-12-20T09:52:28Z",
+   "seen_at": "2026-12-20T10:04:34Z",
    "stale": null
   },
   "match": {
@@ -1156,15 +1179,60 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "15ma-giornata-probabili-formazioni",
+     "confirme": true,
+     "date": "2026-12-19",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Nicola",
+      "Pisacane"
+     ],
+     "resume": "Compositions probables, joueurs indisponibles et suspendus pour la 15e journée de Serie A.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "convoques-venezia-monza",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Duncan",
+      "Franjic",
+      "Nicola",
+      "Sverko"
+     ],
+     "resume": "Pour le match Venezia-Monza, les joueurs convoqués par Nicola excluent Sverko, Franjic et Duncan.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "venezia-monza-avant-match",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Compositions probables pour le match Venezia contre Monza en Serie A.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-nicola-monza",
      "confirme": false,
      "date": "2026-12-19",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 2,
      "personnes": [
-      "Nicola"
+      "Nicola",
+      "Varela"
      ],
      "resume": "Nicola déclare que le match contre Monza est le plus important de la saison et qu'il ne perd pas de temps avec le mercato.",
      "ton": "neutre"
@@ -1185,18 +1253,6 @@
       "Toure"
      ],
      "resume": "Pour le match Venezia-Monza, Nicola évalue la titularisation de Dagasso à la place de Sohm tandis que Juric confirme Touré.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "venezia-monza-avant-match",
-     "confirme": false,
-     "date": "2026-12-18",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Compositions probables pour le match Venezia contre Monza en Serie A.",
      "ton": "neutre"
     },
     {
@@ -1325,21 +1381,6 @@
       "Yeboah"
      ],
      "resume": "Cagliari et le Venezia font match nul 0-0.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "15ma-giornata-probabili-formazioni",
-     "confirme": true,
-     "date": "2026-12-12",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Nicola",
-      "Pisacane"
-     ],
-     "resume": "Compositions probables, joueurs indisponibles et suspendus pour la 15e journée de Serie A.",
      "ton": "neutre"
     },
     {
@@ -2099,5 +2140,5 @@
  "opponent": "AC Monza",
  "opponent_fd_id": 5911,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T09:52:43Z"
+ "updated_at": "2026-12-20T10:04:36Z"
 }
