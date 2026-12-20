@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 31,
+    "opponent": 30,
     "team": 61
    },
    "motivation": {
@@ -191,19 +191,19 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 41.9,
-   "away_win": 53.0,
+   "away_clean_sheet": 42.0,
+   "away_win": 53.1,
    "base": {
     "away_win": 48.9,
     "draw": 27.5,
     "home_win": 23.6
    },
-   "both_score": 47.6,
+   "both_score": 47.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 30,
-    "goal_shift_pct": 7.8,
+    "form_gap": 31,
+    "goal_shift_pct": 8.0,
     "level_note": null,
     "motivation_gap": 10
    },
@@ -212,8 +212,8 @@
     "away": 1.71,
     "home": 0.87
    },
-   "home_clean_sheet": 18.1,
-   "home_win": 20.6,
+   "home_clean_sheet": 18.0,
+   "home_win": 20.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -248,13 +248,13 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.6,
+   "over_2_5": 47.7,
    "score_grid": [
     [
      7.6,
      13.0,
      11.1,
-     6.3,
+     6.4,
      2.7
     ],
     [
@@ -265,7 +265,7 @@
      2.4
     ],
     [
-     2.9,
+     2.8,
      4.9,
      4.2,
      2.4,
@@ -282,7 +282,7 @@
      0.2,
      0.3,
      0.3,
-     0.2,
+     0.1,
      0.1
     ]
    ],
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 57.3,
-     "detail": "forme : avantage Arsenal FC (30 pts) ; motivation et enjeu : avantage Arsenal FC (10 pts)",
+     "away_win": 57.4,
+     "detail": "forme : avantage Arsenal FC (31 pts) ; motivation et enjeu : avantage Arsenal FC (10 pts)",
      "draw": 23.8,
-     "home_win": 18.9,
+     "home_win": 18.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 53.0,
+     "away_win": 53.1,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
      "draw": 26.4,
-     "home_win": 20.6,
+     "home_win": 20.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 57.3,
+     "away_win": 57.4,
      "draw": 23.8,
-     "home_win": 18.9
+     "home_win": 18.8
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -518,7 +518,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -542,8 +542,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.33 but d'écart par match en seconde période",
-       "value": 40,
+       "raw": "-0.5 but d'écart par match en seconde période",
+       "value": 35,
        "weight": 6
       },
       {
@@ -574,7 +574,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 31
+     "value": 30
     },
     "motivation": {
      "components": [
@@ -1103,7 +1103,7 @@
      "personnes": [
       "Declan Rice",
       "Havertz",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Mikel Arteta",
       "Odegaard"
      ],
@@ -1440,7 +1440,7 @@
       "Eberechi Eze",
       "Ezri Konsa",
       "Gabriel Magalhães",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Kai Havertz",
       "Martin Odegaard",
       "Martin Ødegaard",
@@ -1631,7 +1631,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -1640,7 +1640,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
-       "value": 45,
+       "value": 44,
        "weight": 5
       },
       {
@@ -2029,5 +2029,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T14:12:21Z"
+ "updated_at": "2026-12-20T14:22:39Z"
 }

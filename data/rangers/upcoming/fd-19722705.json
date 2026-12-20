@@ -532,7 +532,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+       "raw": "0.33 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
        "value": 40,
        "weight": 5
       },
@@ -541,7 +541,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -891,15 +891,41 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "resultat-match",
+     "confirme": false,
+     "date": "2026-12-20",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Camilo Duran",
+      "Derek McInnes"
+     ],
+     "resume": "Le triomphe des Rangers en Coupe de la Ligue écossaise marque-t-il le début d'une nouvelle ère ?",
+     "ton": "positif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "avant-match-rangers-hearts-ibrox",
      "confirme": false,
      "date": "2026-12-20",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [],
-     "resume": "Rangers reçoit Hearts pour un match au sommet en Scottish Premiership.",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 7,
+     "personnes": [
+      "Christian Borchgrevink",
+      "Derek McInnes",
+      "Dujon Sterling",
+      "James Penrice",
+      "Nico Raskin",
+      "Sabah Kerjota",
+      "Stuart Findlay",
+      "Tochi Chukwuani",
+      "Tomas Magnusson",
+      "Wouter Vrancken"
+     ],
+     "resume": "Actualités de l'équipe des Rangers avant d'affronter Hearts à Ibrox avec des changements dans le onze et James Penrice suspendu.",
      "ton": "neutre"
     },
     {
@@ -935,6 +961,22 @@
     },
     {
      "categorie": "declaration",
+     "cle": "boyd-shankland-blesse-apres-coupe",
+     "confirme": false,
+     "date": "2026-12-20",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Derek McInnes",
+      "Kris Boyd",
+      "Lawrence Shankland"
+     ],
+     "resume": "Kris Boyd estime que Lawrence Shankland a été 'blessé' après la victoire des Rangers en Premier Sports Cup.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
      "cle": "commentaires-cavenagh-effectif-rangers",
      "confirme": false,
      "date": "2026-12-20",
@@ -960,21 +1002,6 @@
       "Derek McInnes"
      ],
      "resume": "Ce que McInnes va changer pour le match des Rangers contre Hearts à Ibrox.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "boyd-shankland-blesse-apres-coupe",
-     "confirme": false,
-     "date": "2026-12-19",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Kris Boyd",
-      "Lawrence Shankland"
-     ],
-     "resume": "Kris Boyd estime que Lawrence Shankland a été 'blessé' après la victoire des Rangers en Premier Sports Cup.",
      "ton": "neutre"
     },
     {
@@ -1274,20 +1301,6 @@
     },
     {
      "categorie": "resultat_match",
-     "cle": "resultat-match",
-     "confirme": false,
-     "date": "2026-12-15",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Derek McInnes"
-     ],
-     "resume": "Le triomphe des Rangers en Coupe de la Ligue écossaise marque-t-il le début d'une nouvelle ère ?",
-     "ton": "positif"
-    },
-    {
-     "categorie": "resultat_match",
      "cle": "hibs-rangers-double-confrontation-mcinnes",
      "confirme": true,
      "date": "2026-12-13",
@@ -1535,7 +1548,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "1.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 100,
        "weight": 5
       },
@@ -1903,5 +1916,5 @@
  "opponent": "Kilmarnock",
  "opponent_fd_id": 900180,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T14:12:21Z"
+ "updated_at": "2026-12-20T14:22:39Z"
 }
