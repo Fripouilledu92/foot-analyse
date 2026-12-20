@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 60,
+    "opponent": 58,
     "team": 51
    }
   },
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.7,
+   "away_clean_sheet": 9.6,
    "away_win": 9.4,
    "base": {
     "away_win": 11.5,
     "draw": 15.4,
     "home_win": 73.1
    },
-   "both_score": 50.7,
+   "both_score": 50.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 36,
-    "goal_shift_pct": 6.0,
+    "goal_shift_pct": 6.3,
     "level_note": null,
-    "motivation_gap": -9
+    "motivation_gap": -7
    },
-   "draw": 13.7,
+   "draw": 13.6,
    "expected_goals": {
     "away": 0.82,
-    "home": 2.33
+    "home": 2.34
    },
-   "home_clean_sheet": 43.9,
-   "home_win": 76.9,
+   "home_clean_sheet": 44.0,
+   "home_win": 77.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -235,12 +235,12 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 9.0
+     "probability": 9.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.2
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -248,10 +248,10 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.1,
+   "over_2_5": 61.2,
    "score_grid": [
     [
-     4.3,
+     4.2,
      3.5,
      1.4,
      0.4,
@@ -259,8 +259,8 @@
     ],
     [
      9.9,
-     8.2,
-     3.4,
+     8.1,
+     3.3,
      0.9,
      0.2
     ],
@@ -272,7 +272,7 @@
      0.2
     ],
     [
-     9.0,
+     9.1,
      7.4,
      3.1,
      0.8,
@@ -280,7 +280,7 @@
     ],
     [
      5.3,
-     4.3,
+     4.4,
      1.8,
      0.5,
      0.1
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.5,
-     "detail": "forme : avantage Liverpool FC (36 pts) ; motivation et enjeu : avantage Coventry City FC (9 pts)",
-     "draw": 17.3,
-     "home_win": 71.2,
+     "away_win": 11.4,
+     "detail": "forme : avantage Liverpool FC (36 pts) ; motivation et enjeu : avantage Coventry City FC (7 pts)",
+     "draw": 17.2,
+     "home_win": 71.3,
      "label": "Forme et motivation"
     },
     {
      "away_win": 9.4,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 13.7,
-     "home_win": 76.9,
+     "draw": 13.6,
+     "home_win": 77.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 11.5,
-     "draw": 17.3,
-     "home_win": 71.2
+     "away_win": 11.4,
+     "draw": 17.2,
+     "home_win": 71.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 158,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -519,7 +519,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.84 but de performance par match sur les 3 derniers, 1.58 attendu contre ces adversaires ; 1.06 but par match sur la saison",
+       "raw": "0.84 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.06 but par match sur la saison",
        "value": 31,
        "weight": 7
       },
@@ -527,8 +527,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.75 but de performance encaissé par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
-       "value": 14,
+       "raw": "2.75 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
+       "value": 15,
        "weight": 7
       },
       {
@@ -607,8 +607,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 69 % de chances en cas de victoire, 49 % en cas de défaite, soit 21 points d'écart",
-       "value": 72,
+       "raw": "objectif le plus en jeu : Maintien ; 68 % de chances en cas de victoire, 49 % en cas de défaite, soit 19 points d'écart",
+       "value": 68,
        "weight": 35
       },
       {
@@ -655,7 +655,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 60
+     "value": 58
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1011,7 +1011,7 @@
      "nb_sources": 5,
      "personnes": [
       "Andoni Iraola",
-      "Victor Muñoz"
+      "Victor Munoz"
      ],
      "resume": "Liverpool atteint les demi-finales de la League Cup en éliminant Bournemouth 4-2 grâce à un doublé de Victor Muñoz.",
      "ton": "positif"
@@ -1587,7 +1587,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.65 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 1.86 but par match sur la saison",
-       "value": 65,
+       "value": 64,
        "weight": 7
       },
       {
@@ -1674,8 +1674,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 37 % de chances en cas de victoire, 21 % en cas de défaite, soit 16 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 37 % de chances en cas de victoire, 20 % en cas de défaite, soit 16 points d'écart",
+       "value": 54,
        "weight": 35
       },
       {
@@ -2015,5 +2015,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T18:19:01Z"
+ "updated_at": "2026-12-20T18:33:55Z"
 }
