@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 63,
-    "team": 27
+    "team": 28
    },
    "motivation": {
     "confidence": "faible",
@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 47,
-    "team": 54
+    "opponent": 46,
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.9,
-   "away_win": 53.7,
+   "away_clean_sheet": 23.6,
+   "away_win": 52.9,
    "base": {
     "away_win": 48.8,
     "draw": 20.9,
@@ -202,25 +202,25 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -36,
-    "goal_shift_pct": -6.0,
+    "form_gap": -35,
+    "goal_shift_pct": -5.1,
     "level_note": null,
-    "motivation_gap": 7
+    "motivation_gap": 12
    },
-   "draw": 20.1,
+   "draw": 20.3,
    "expected_goals": {
-    "away": 2.06,
-    "home": 1.43
+    "away": 2.04,
+    "home": 1.44
    },
-   "home_clean_sheet": 12.8,
-   "home_win": 26.2,
+   "home_clean_sheet": 13.0,
+   "home_win": 26.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 2,
      "home": 1,
-     "probability": 9.3
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -230,16 +230,16 @@
     {
      "away": 2,
      "home": 2,
-     "probability": 6.6
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 6.5
+     "probability": 6.7
     },
     {
      "away": 1,
      "home": 2,
+     "probability": 6.5
+    },
+    {
+     "away": 2,
+     "home": 0,
      "probability": 6.4
     }
    ],
@@ -248,26 +248,26 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 67.7,
+   "over_2_5": 67.6,
    "score_grid": [
     [
      3.1,
      6.3,
-     6.5,
-     4.4,
-     2.3
+     6.4,
+     4.3,
+     2.2
     ],
     [
      4.4,
      9.0,
-     9.3,
-     6.4,
-     3.3
+     9.2,
+     6.3,
+     3.2
     ],
     [
-     3.1,
-     6.4,
-     6.6,
+     3.2,
+     6.5,
+     6.7,
      4.5,
      2.3
     ],
@@ -279,9 +279,9 @@
      1.1
     ],
     [
-     0.5,
+     0.6,
      1.1,
-     1.1,
+     1.2,
      0.8,
      0.4
     ]
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 52.1,
-     "detail": "forme : avantage Chelsea FC (36 pts) ; motivation et enjeu : avantage Ipswich Town FC (7 pts)",
-     "draw": 21.3,
-     "home_win": 26.6,
+     "away_win": 51.4,
+     "detail": "forme : avantage Chelsea FC (35 pts) ; motivation et enjeu : avantage Ipswich Town FC (12 pts)",
+     "draw": 21.4,
+     "home_win": 27.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 53.7,
+     "away_win": 52.9,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 20.1,
-     "home_win": 26.2,
+     "draw": 20.3,
+     "home_win": 26.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 52.1,
-     "draw": 21.3,
-     "home_win": 26.6
+     "away_win": 51.4,
+     "draw": 21.4,
+     "home_win": 27.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 159,
+    "matches": 158,
     "with_xg": 150
    }
   },
@@ -638,7 +638,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.49 but de performance encaissé par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 1.8 encaissé par match sur la saison",
-       "value": 46,
+       "value": 45,
        "weight": 7
       },
       {
@@ -654,7 +654,7 @@
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
        "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
-       "value": 41,
+       "value": 40,
        "weight": 5
       },
       {
@@ -717,8 +717,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 29 % de chances en cas de victoire, 17 % en cas de défaite, soit 12 points d'écart",
-       "value": 34,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 30 % de chances en cas de victoire, 19 % en cas de défaite, soit 10 points d'écart",
+       "value": 31,
        "weight": 35
       },
       {
@@ -765,7 +765,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 47
+     "value": 46
     },
     "rest_days": 3.3,
     "win_stats": {
@@ -1178,7 +1178,7 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Dara O'Shea",
+      "Dara O’Shea",
       "Gary O'Neil",
       "Gary O’Neill"
      ],
@@ -1545,7 +1545,7 @@
      "before_last": {
       "date": "2026-12-20T14:00:00Z",
       "match": "0-4 contre Brighton & Hove Albion FC",
-      "value": 29
+      "value": 28
      },
      "components": [
       {
@@ -1608,8 +1608,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.1 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.41",
-       "value": 12,
+       "raw": "0.11 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
+       "value": 13,
        "weight": 5
       },
       {
@@ -1632,8 +1632,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.38 but d'écart par match en seconde période",
-       "value": 39,
+       "raw": "-0.2 but d'écart par match en seconde période",
+       "value": 44,
        "weight": 6
       },
       {
@@ -1664,7 +1664,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 27
+     "value": 28
     },
     "motivation": {
      "components": [
@@ -1672,16 +1672,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 42 % de chances en cas de victoire, 25 % en cas de défaite, soit 17 points d'écart",
-       "value": 61,
+       "raw": "objectif le plus en jeu : Maintien ; 43 % de chances en cas de victoire, 24 % en cas de défaite, soit 20 points d'écart",
+       "value": 69,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Arsenal FC (Premier League)",
-       "value": 95,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -1720,7 +1720,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 59
+     "value": 62
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -1948,5 +1948,5 @@
  "opponent": "Chelsea FC",
  "opponent_fd_id": 61,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T19:21:11Z"
+ "updated_at": "2026-12-20T19:35:18Z"
 }
