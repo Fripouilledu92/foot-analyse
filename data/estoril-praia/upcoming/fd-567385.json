@@ -174,7 +174,7 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 31,
+    "opponent": 26,
     "team": 49
    }
   },
@@ -191,36 +191,36 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 9.9,
-   "away_win": 10.8,
+   "away_clean_sheet": 10.1,
+   "away_win": 11.0,
    "base": {
     "away_win": 12.7,
     "draw": 17.3,
     "home_win": 70.0
    },
-   "both_score": 50.7,
+   "both_score": 50.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -40,
-    "goal_shift_pct": -5.2,
+    "goal_shift_pct": -4.4,
     "level_note": null,
-    "motivation_gap": 18
+    "motivation_gap": 23
    },
-   "draw": 15.9,
+   "draw": 16.1,
    "expected_goals": {
     "away": 0.83,
-    "home": 2.31
+    "home": 2.3
    },
-   "home_clean_sheet": 43.7,
-   "home_win": 73.3,
+   "home_clean_sheet": 43.4,
+   "home_win": 72.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.6
+     "probability": 11.5
     },
     {
      "away": 0,
@@ -235,12 +235,12 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 8.9
+     "probability": 8.8
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 8.3
+     "probability": 8.4
     }
    ],
    "matches_used": {
@@ -248,10 +248,10 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 60.7,
+   "over_2_5": 60.5,
    "score_grid": [
     [
-     4.3,
+     4.4,
      3.6,
      1.5,
      0.4,
@@ -259,28 +259,28 @@
     ],
     [
      10.0,
-     8.3,
-     3.4,
-     0.9,
+     8.4,
+     3.5,
+     1.0,
      0.2
     ],
     [
-     11.6,
+     11.5,
      9.6,
      4.0,
      1.1,
      0.2
     ],
     [
-     8.9,
+     8.8,
      7.4,
      3.1,
-     0.8,
+     0.9,
      0.2
     ],
     [
-     5.2,
-     4.3,
+     5.1,
+     4.2,
      1.8,
      0.5,
      0.1
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.8,
-     "detail": "forme : avantage Sporting Clube de Portugal (40 pts) ; motivation et enjeu : avantage GD Estoril Praia (18 pts)",
-     "draw": 17.5,
-     "home_win": 70.7,
+     "away_win": 12.0,
+     "detail": "forme : avantage Sporting Clube de Portugal (40 pts) ; motivation et enjeu : avantage GD Estoril Praia (23 pts)",
+     "draw": 17.7,
+     "home_win": 70.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.8,
+     "away_win": 11.0,
      "detail": "Équilibré contre Contrôle : favori renforcé",
-     "draw": 15.9,
-     "home_win": 73.3,
+     "draw": 16.1,
+     "home_win": 72.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 11.8,
-     "draw": 17.5,
-     "home_win": 70.7
+     "away_win": 12.0,
+     "draw": 17.7,
+     "home_win": 70.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 128,
+    "matches": 127,
     "with_xg": 125
    }
   },
@@ -487,14 +487,14 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 76/100 sur les 3 derniers matchs, 59/100 sur les 3 d'avant",
-       "value": 66,
+       "value": 67,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.15 but de performance par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 2.05 but par match sur la saison",
+       "raw": "2.15 but de performance par match sur les 3 derniers, 1.46 attendu contre ces adversaires ; 2.05 but par match sur la saison",
        "value": 77,
        "weight": 7
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 98 % de chances en cas de victoire, 95 % en cas de défaite, soit 4 points d'écart",
-       "value": 20,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 98 % de chances en cas de victoire, 97 % en cas de défaite, soit 1 points d'écart",
+       "value": 13,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 50
+     "value": 46
     },
     "rest_days": 10.0,
     "win_stats": {
@@ -1416,5 +1416,5 @@
  "opponent": "Sporting Clube de Portugal",
  "opponent_fd_id": 498,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T19:48:42Z"
+ "updated_at": "2026-12-20T20:12:29Z"
 }
