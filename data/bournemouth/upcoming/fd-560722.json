@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 49,
-    "team": 35
+    "opponent": 46,
+    "team": 34
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 18.7,
-   "away_win": 34.6,
+   "away_clean_sheet": 18.6,
+   "away_win": 34.4,
    "base": {
     "away_win": 29.1,
     "draw": 22.9,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -34,
-    "goal_shift_pct": -8.5,
+    "goal_shift_pct": -8.2,
     "level_note": null,
-    "motivation_gap": -14
+    "motivation_gap": -12
    },
-   "draw": 23.6,
+   "draw": 23.5,
    "expected_goals": {
-    "away": 1.51,
+    "away": 1.5,
     "home": 1.68
    },
-   "home_clean_sheet": 22.2,
-   "home_win": 41.8,
+   "home_clean_sheet": 22.3,
+   "home_win": 42.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -248,24 +248,24 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.6,
+   "over_2_5": 61.7,
    "score_grid": [
     [
      4.1,
      6.2,
      4.7,
-     2.4,
+     2.3,
      0.9
     ],
     [
      7.0,
      10.5,
      7.9,
-     4.0,
+     3.9,
      1.5
     ],
     [
-     5.8,
+     5.9,
      8.8,
      6.6,
      3.3,
@@ -281,7 +281,7 @@
     [
      1.4,
      2.1,
-     1.5,
+     1.6,
      0.8,
      0.3
     ]
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 34.6,
-     "detail": "forme : avantage Aston Villa FC (34 pts) ; motivation et enjeu : avantage Aston Villa FC (14 pts)",
+     "away_win": 34.4,
+     "detail": "forme : avantage Aston Villa FC (34 pts) ; motivation et enjeu : avantage Aston Villa FC (12 pts)",
      "draw": 23.4,
-     "home_win": 41.9,
+     "home_win": 42.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 34.6,
+     "away_win": 34.4,
      "detail": "Contrôle contre Chaos : presque neutre",
-     "draw": 23.6,
-     "home_win": 41.8,
+     "draw": 23.5,
+     "home_win": 42.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 34.6,
+     "away_win": 34.4,
      "draw": 23.4,
-     "home_win": 41.9
+     "home_win": 42.2
     },
     "effect": "presque neutre",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 158,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -535,7 +535,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 100,
        "weight": 5
       },
@@ -599,8 +599,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 25 % de chances en cas de victoire, 12 % en cas de défaite, soit 13 points d'écart",
-       "value": 38,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 22 % de chances en cas de victoire, 11 % en cas de défaite, soit 11 points d'écart",
+       "value": 32,
        "weight": 35
       },
       {
@@ -647,7 +647,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 49
+     "value": 46
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -1212,16 +1212,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.45 but de performance par match sur les 3 derniers, 1.83 attendu contre ces adversaires ; 1.68 but par match sur la saison",
-       "value": 47,
+       "raw": "1.45 but de performance par match sur les 3 derniers, 1.85 attendu contre ces adversaires ; 1.68 but par match sur la saison",
+       "value": 46,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.62 but de performance encaissé par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 1.27 encaissé par match sur la saison",
-       "value": 21,
+       "raw": "2.62 but de performance encaissé par match sur les 3 derniers, 1.3 attendu contre ces adversaires ; 1.27 encaissé par match sur la saison",
+       "value": 23,
        "weight": 7
       },
       {
@@ -1236,7 +1236,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.41",
+       "raw": "0.0 pt par match en étant menée à la mi-temps (2 matchs), moyenne des compétitions 0.42",
        "value": 0,
        "weight": 5
       },
@@ -1244,8 +1244,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.12 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
-       "value": 44,
+       "raw": "2.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
+       "value": 42,
        "weight": 5
       },
       {
@@ -1260,8 +1260,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.47 but d'écart par match en seconde période",
-       "value": 36,
+       "raw": "-0.5 but d'écart par match en seconde période",
+       "value": 35,
        "weight": 6
       },
       {
@@ -1300,16 +1300,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 11 % de chances en cas de victoire, 4 % en cas de défaite, soit 7 points d'écart",
-       "value": 24,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 11 % de chances en cas de victoire, 5 % en cas de défaite, soit 6 points d'écart",
+       "value": 23,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Crystal Palace FC (Premier League)",
+       "value": 97,
        "weight": 10
       },
       {
@@ -1600,5 +1600,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T19:35:18Z"
+ "updated_at": "2026-12-20T19:48:42Z"
 }

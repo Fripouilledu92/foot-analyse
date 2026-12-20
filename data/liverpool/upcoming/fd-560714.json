@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 54,
+    "opponent": 55,
     "team": 58
    }
   },
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.7,
-   "away_win": 40.3,
+   "away_clean_sheet": 23.6,
+   "away_win": 40.2,
    "base": {
     "away_win": 39.2,
     "draw": 24.9,
@@ -203,9 +203,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 5,
-    "goal_shift_pct": 1.6,
+    "goal_shift_pct": 1.5,
     "level_note": null,
-    "motivation_gap": 4
+    "motivation_gap": 3
    },
    "draw": 24.9,
    "expected_goals": {
@@ -213,7 +213,7 @@
     "home": 1.44
    },
    "home_clean_sheet": 20.8,
-   "home_win": 34.8,
+   "home_win": 34.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 40.8,
-     "detail": "forme : avantage Liverpool FC (5 pts) ; motivation et enjeu : avantage Liverpool FC (4 pts)",
+     "away_win": 40.7,
+     "detail": "forme : avantage Liverpool FC (5 pts) ; motivation et enjeu : avantage Liverpool FC (3 pts)",
      "draw": 24.2,
-     "home_win": 35.0,
+     "home_win": 35.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 40.3,
+     "away_win": 40.2,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
      "draw": 24.9,
-     "home_win": 34.8,
+     "home_win": 34.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 40.8,
+     "away_win": 40.7,
      "draw": 24.2,
-     "home_win": 35.0
+     "home_win": 35.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 158,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -535,7 +535,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 100,
        "weight": 5
       },
@@ -599,8 +599,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 24 % de chances en cas de victoire, 11 % en cas de défaite, soit 13 points d'écart",
-       "value": 37,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 23 % de chances en cas de victoire, 9 % en cas de défaite, soit 14 points d'écart",
+       "value": 39,
        "weight": 35
       },
       {
@@ -647,7 +647,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 54
+     "value": 55
     },
     "rest_days": 4.3,
     "win_stats": {
@@ -953,7 +953,7 @@
       "Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitike",
+      "Hugo Ekitiké",
       "Leoni",
       "Meunier"
      ],
@@ -1635,7 +1635,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.65 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 1.86 but par match sur la saison",
-       "value": 65,
+       "value": 64,
        "weight": 7
       },
       {
@@ -1658,7 +1658,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
+       "raw": "1.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
        "value": 100,
        "weight": 5
       },
@@ -1666,7 +1666,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1682,8 +1682,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.29 but d'écart par match en seconde période",
-       "value": 59,
+       "raw": "0.27 but d'écart par match en seconde période",
+       "value": 58,
        "weight": 6
       },
       {
@@ -1722,8 +1722,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 42 % de chances en cas de victoire, 25 % en cas de défaite, soit 17 points d'écart",
-       "value": 56,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 43 % de chances en cas de victoire, 26 % en cas de défaite, soit 17 points d'écart",
+       "value": 57,
        "weight": 35
       },
       {
@@ -1770,7 +1770,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 60
+     "value": 61
     },
     "rest_days": 4.1,
     "win_stats": {
@@ -2063,5 +2063,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T19:35:18Z"
+ "updated_at": "2026-12-20T19:48:42Z"
 }

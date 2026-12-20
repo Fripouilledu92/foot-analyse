@@ -3178,7 +3178,7 @@
    "before_last": {
     "date": "2026-12-20T14:00:00Z",
     "match": "1-2 contre Nottingham Forest FC",
-    "value": 42
+    "value": 43
    },
    "components": [
     {
@@ -3241,8 +3241,8 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
-     "value": 30,
+     "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+     "value": 24,
      "weight": 5
     },
     {
@@ -3250,7 +3250,7 @@
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
      "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
-     "value": 41,
+     "value": 42,
      "weight": 5
     },
     {
@@ -3265,7 +3265,7 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.13 but d'écart par match en seconde période",
+     "raw": "-0.12 but d'écart par match en seconde période",
      "value": 46,
      "weight": 6
     },
@@ -3427,8 +3427,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 95 % en cas de défaite, soit 4 points d'écart",
-     "value": 22,
+     "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 92 % en cas de défaite, soit 6 points d'écart",
+     "value": 27,
      "weight": 35
     },
     {
@@ -3478,7 +3478,7 @@
    "kickoff": "2026-12-26T15:00:00Z",
    "kind": "estimation",
    "opponent": "Sunderland AFC",
-   "value": 47
+   "value": 49
   },
   "players_in_form": [
    {
@@ -3605,17 +3605,17 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 0.0
+      "probability": 0.1
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 0.4
+      "probability": 0.3
      },
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 97.2
+      "probability": 96.0
      }
     ]
    }
@@ -3808,5 +3808,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Everton FC",
- "updated_at": "2026-12-20T19:35:18Z"
+ "updated_at": "2026-12-20T19:48:42Z"
 }
