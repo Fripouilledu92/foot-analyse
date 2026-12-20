@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 45,
+    "opponent": 41,
     "team": 60
    },
    "motivation": {
@@ -174,8 +174,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 41,
-    "team": 42
+    "opponent": 45,
+    "team": 35
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 3.3,
-   "away_win": 7.7,
+   "away_clean_sheet": 3.4,
+   "away_win": 8.0,
    "base": {
     "away_win": 8.8,
     "draw": 8.7,
     "home_win": 82.5
    },
-   "both_score": 69.7,
+   "both_score": 69.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 15,
-    "goal_shift_pct": 3.2,
+    "form_gap": 19,
+    "goal_shift_pct": 2.3,
     "level_note": null,
-    "motivation_gap": 1
+    "motivation_gap": -10
    },
-   "draw": 7.9,
+   "draw": 8.1,
    "expected_goals": {
-    "away": 1.28,
-    "home": 3.41
+    "away": 1.29,
+    "home": 3.38
    },
-   "home_clean_sheet": 27.9,
-   "home_win": 84.4,
+   "home_clean_sheet": 27.6,
+   "home_win": 83.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +225,12 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 6.9
+     "probability": 7.0
     },
     {
      "away": 1,
      "home": 4,
-     "probability": 6.7
+     "probability": 6.6
     },
     {
      "away": 0,
@@ -248,7 +248,7 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 84.5,
+   "over_2_5": 84.3,
    "score_grid": [
     [
      0.9,
@@ -259,28 +259,28 @@
     ],
     [
      3.2,
-     4.0,
-     2.6,
+     4.1,
+     2.7,
      1.1,
      0.4
     ],
     [
      5.4,
-     6.9,
-     4.4,
+     7.0,
+     4.5,
      1.9,
      0.6
     ],
     [
      6.1,
      7.8,
-     5.0,
-     2.1,
+     5.1,
+     2.2,
      0.7
     ],
     [
      5.2,
-     6.7,
+     6.6,
      4.3,
      1.8,
      0.6
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 10.3,
-     "detail": "forme : avantage FC Internazionale Milano (15 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
-     "draw": 12.2,
-     "home_win": 77.5,
+     "away_win": 10.6,
+     "detail": "forme : avantage FC Internazionale Milano (19 pts) ; motivation et enjeu : avantage US Sassuolo Calcio (10 pts)",
+     "draw": 12.4,
+     "home_win": 76.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 7.7,
+     "away_win": 8.0,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 7.9,
-     "home_win": 84.4,
+     "draw": 8.1,
+     "home_win": 83.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 10.3,
-     "draw": 12.2,
-     "home_win": 77.5
+     "away_win": 10.6,
+     "draw": 12.4,
+     "home_win": 76.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 160,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -518,8 +518,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.5 pt par match en étant menée à la mi-temps (6 matchs), moyenne des compétitions 0.42",
-       "value": 60,
+       "raw": "0.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
+       "value": 0,
        "weight": 5
       },
       {
@@ -542,8 +542,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.38 but d'écart par match en seconde période",
-       "value": 39,
+       "raw": "-0.67 but d'écart par match en seconde période",
+       "value": 30,
        "weight": 6
       },
       {
@@ -574,7 +574,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 45
+     "value": 41
     },
     "motivation": {
      "components": [
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 87 % en cas de défaite, soit 6 points d'écart",
-       "value": 29,
+       "raw": "objectif le plus en jeu : Maintien ; 95 % de chances en cas de victoire, 86 % en cas de défaite, soit 8 points d'écart",
+       "value": 35,
        "weight": 35
       },
       {
@@ -1608,7 +1608,7 @@
       "Luka Sucic",
       "Manuel Akanji",
       "Marcus Thuram",
-      "Nicolò Barella",
+      "Nicolo Barella",
       "Pio Esposito",
       "Provedel",
       "Yann Bisseck"
@@ -2135,8 +2135,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.6 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
-       "value": 72,
+       "raw": "0.6 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
+       "value": 73,
        "weight": 5
       },
       {
@@ -2199,8 +2199,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 16 % de chances en cas de victoire, 7 % en cas de défaite, soit 8 points d'écart",
-       "value": 35,
+       "raw": "objectif le plus en jeu : Titre ; 16 % de chances en cas de victoire, 11 % en cas de défaite, soit 5 points d'écart",
+       "value": 26,
        "weight": 35
       },
       {
@@ -2247,7 +2247,7 @@
      "confidence": "faible",
      "coverage_pct": 90,
      "kind": "estimation",
-     "value": 51
+     "value": 48
     },
     "rest_days": null,
     "win_stats": {
@@ -2541,5 +2541,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T22:17:19Z"
+ "updated_at": "2026-12-20T22:36:21Z"
 }
