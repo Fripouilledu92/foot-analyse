@@ -206,7 +206,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 50,
+    "opponent": 45,
     "team": 72
    },
    "motivation": {
@@ -221,8 +221,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 58,
-    "team": 68
+    "opponent": 55,
+    "team": 57
    }
   },
   "head_to_head": [],
@@ -239,7 +239,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 27.5,
-   "away_win": 58.7,
+   "away_win": 58.6,
    "base": {
     "away_win": 54.1,
     "draw": 20.4,
@@ -249,18 +249,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 22,
-    "goal_shift_pct": 6.1,
+    "form_gap": 27,
+    "goal_shift_pct": 5.9,
     "level_note": null,
-    "motivation_gap": 10
+    "motivation_gap": 2
    },
    "draw": 19.4,
    "expected_goals": {
     "away": 2.13,
     "home": 1.29
    },
-   "home_clean_sheet": 11.8,
-   "home_win": 21.9,
+   "home_clean_sheet": 11.9,
+   "home_win": 22.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -295,7 +295,7 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.5,
+   "over_2_5": 66.4,
    "score_grid": [
     [
      3.3,
@@ -342,17 +342,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 56.7,
-     "detail": "forme : avantage SS Lazio (22 pts) ; motivation et enjeu : avantage SS Lazio (10 pts)",
+     "away_win": 56.6,
+     "detail": "forme : avantage SS Lazio (27 pts) ; motivation et enjeu : avantage SS Lazio (2 pts)",
      "draw": 20.7,
-     "home_win": 22.6,
+     "home_win": 22.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 58.7,
+     "away_win": 58.6,
      "detail": "Équilibré contre Spectacle : favori renforcé",
      "draw": 19.4,
-     "home_win": 21.9,
+     "home_win": 22.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -365,9 +365,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 56.7,
+     "away_win": 56.6,
      "draw": 20.7,
-     "home_win": 22.6
+     "home_win": 22.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -379,7 +379,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 156,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -509,7 +509,7 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : Cagliari Calcio (moyen), Parma Calcio 1913 (faible), Bologna FC 1909 (moyen)",
+       "raw": "3 pts sur 9 ; adversaires : Cagliari Calcio (faible), Parma Calcio 1913 (faible), Bologna FC 1909 (moyen)",
        "value": 32,
        "weight": 14
       },
@@ -533,15 +533,15 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 51/100 sur les 3 derniers matchs, 27/100 sur les 3 d'avant",
-       "value": 62,
+       "raw": "performance 50/100 sur les 3 derniers matchs, 28/100 sur les 3 d'avant",
+       "value": 61,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.82 but de performance par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.31 but par match sur la saison",
+       "raw": "1.82 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.31 but par match sur la saison",
        "value": 54,
        "weight": 7
       },
@@ -549,8 +549,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.33 but de performance encaissé par match sur les 3 derniers, 1.08 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
-       "value": 36,
+       "raw": "1.33 but de performance encaissé par match sur les 3 derniers, 1.06 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
+       "value": 35,
        "weight": 7
       },
       {
@@ -565,7 +565,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.22 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.41",
+       "raw": "0.22 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
        "value": 27,
        "weight": 5
       },
@@ -573,8 +573,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
-       "value": 100,
+       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "value": 42,
        "weight": 5
       },
       {
@@ -589,8 +589,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.13 but d'écart par match en seconde période",
-       "value": 46,
+       "raw": "-0.31 but d'écart par match en seconde période",
+       "value": 41,
        "weight": 6
       },
       {
@@ -621,7 +621,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 47
+     "value": 43
     },
     "motivation": {
      "components": [
@@ -629,8 +629,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 81 % de chances en cas de victoire, 63 % en cas de défaite, soit 19 points d'écart",
-       "value": 66,
+       "raw": "objectif le plus en jeu : Maintien ; 80 % de chances en cas de victoire, 62 % en cas de défaite, soit 17 points d'écart",
+       "value": 62,
        "weight": 35
       },
       {
@@ -1930,8 +1930,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 75 % de chances en cas de victoire, 56 % en cas de défaite, soit 19 points d'écart",
-       "value": 66,
+       "raw": "objectif le plus en jeu : Titre ; 74 % de chances en cas de victoire, 61 % en cas de défaite, soit 14 points d'écart",
+       "value": 51,
        "weight": 35
       },
       {
@@ -1978,7 +1978,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 75
+     "value": 69
     },
     "rest_days": null,
     "win_stats": {
@@ -2248,5 +2248,5 @@
  "opponent": "ACF Fiorentina",
  "opponent_fd_id": 99,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T18:49:02Z"
+ "updated_at": "2026-12-20T19:04:09Z"
 }

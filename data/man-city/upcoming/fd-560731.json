@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 29,
+    "opponent": 27,
     "team": 57
    }
   },
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.8,
-   "away_win": 20.1,
+   "away_clean_sheet": 16.7,
+   "away_win": 20.0,
    "base": {
     "away_win": 24.1,
     "draw": 25.3,
     "home_win": 50.6
    },
-   "both_score": 50.8,
+   "both_score": 50.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 23,
-    "goal_shift_pct": 9.2,
+    "goal_shift_pct": 9.5,
     "level_note": null,
-    "motivation_gap": 28
+    "motivation_gap": 30
    },
    "draw": 23.9,
    "expected_goals": {
     "away": 0.94,
     "home": 1.79
    },
-   "home_clean_sheet": 39.0,
-   "home_win": 56.0,
+   "home_clean_sheet": 39.1,
+   "home_win": 56.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -230,7 +230,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 1,
@@ -248,11 +248,11 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 51.3,
+   "over_2_5": 51.4,
    "score_grid": [
     [
      6.5,
-     6.2,
+     6.1,
      2.9,
      0.9,
      0.2
@@ -260,20 +260,20 @@
     [
      11.7,
      11.0,
-     5.2,
+     5.1,
      1.6,
      0.4
     ],
     [
-     10.4,
+     10.5,
      9.8,
      4.6,
      1.4,
      0.3
     ],
     [
-     6.2,
-     5.8,
+     6.3,
+     5.9,
      2.8,
      0.9,
      0.2
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 19.6,
-     "detail": "forme : avantage Manchester City FC (23 pts) ; motivation et enjeu : avantage Manchester City FC (28 pts)",
+     "away_win": 19.5,
+     "detail": "forme : avantage Manchester City FC (23 pts) ; motivation et enjeu : avantage Manchester City FC (30 pts)",
      "draw": 23.1,
-     "home_win": 57.3,
+     "home_win": 57.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.1,
+     "away_win": 20.0,
      "detail": "Chaos contre Contrôle : résultat plus incertain",
      "draw": 23.9,
-     "home_win": 56.0,
+     "home_win": 56.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 19.6,
+     "away_win": 19.5,
      "draw": 23.1,
-     "home_win": 57.3
+     "home_win": 57.5
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 158,
+    "matches": 159,
     "with_xg": 150
    }
   },
@@ -507,7 +507,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.04 but de performance par match sur les 3 derniers, 1.03 attendu contre ces adversaires ; 1.06 but par match sur la saison",
+       "raw": "1.04 but de performance par match sur les 3 derniers, 1.05 attendu contre ces adversaires ; 1.06 but par match sur la saison",
        "value": 45,
        "weight": 7
       },
@@ -515,8 +515,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.54 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.06 encaissé par match sur la saison",
-       "value": 57,
+       "raw": "1.54 but de performance encaissé par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.06 encaissé par match sur la saison",
+       "value": 58,
        "weight": 7
       },
       {
@@ -531,7 +531,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
+       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
        "value": 24,
        "weight": 5
       },
@@ -595,8 +595,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 4 % de chances en cas de victoire, 1 % en cas de défaite, soit 3 points d'écart",
-       "value": 16,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 4 % de chances en cas de victoire, 1 % en cas de défaite, soit 2 points d'écart",
+       "value": 14,
        "weight": 35
       },
       {
@@ -643,7 +643,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 29
+     "value": 27
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -1043,7 +1043,7 @@
      "nb_sources": 83,
      "personnes": [
       "Elliot Anderson",
-      "Enzo Fernández",
+      "Enzo Fernandez",
       "Erling Haaland",
       "Jeremy Doku",
       "Maresca",
@@ -1497,8 +1497,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.62 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.41",
-       "value": 76,
+       "raw": "0.62 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
+       "value": 75,
        "weight": 5
       },
       {
@@ -1561,7 +1561,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 72 % de chances en cas de victoire, 56 % en cas de défaite, soit 16 points d'écart",
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 70 % de chances en cas de victoire, 54 % en cas de défaite, soit 16 points d'écart",
        "value": 53,
        "weight": 35
       },
@@ -1872,5 +1872,5 @@
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T18:49:02Z"
+ "updated_at": "2026-12-20T19:04:09Z"
 }
