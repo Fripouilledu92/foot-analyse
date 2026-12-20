@@ -166,16 +166,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 69,
-    "team": 68
+    "opponent": 73,
+    "team": 70
    }
   },
   "head_to_head": [],
@@ -212,7 +212,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-20T13:07:53Z",
+   "seen_at": "2026-12-20T13:21:51Z",
    "stale": null
   },
   "match": {
@@ -225,25 +225,25 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 52.2,
+   "away_clean_sheet": 52.3,
    "away_win": 88.7,
    "base": {
     "away_win": 83.8,
     "draw": 10.3,
     "home_win": 5.9
    },
-   "both_score": 45.7,
+   "both_score": 45.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -55,
-    "goal_shift_pct": -10.6,
+    "goal_shift_pct": -10.8,
     "level_note": null,
-    "motivation_gap": -1
+    "motivation_gap": -3
    },
    "draw": 7.5,
    "expected_goals": {
-    "away": 3.1,
+    "away": 3.11,
     "home": 0.65
    },
    "home_clean_sheet": 4.5,
@@ -274,7 +274,7 @@
     {
      "away": 2,
      "home": 1,
-     "probability": 7.4
+     "probability": 7.3
     }
    ],
    "matches_used": {
@@ -282,10 +282,10 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 72.2,
+   "over_2_5": 72.3,
    "score_grid": [
     [
-     2.4,
+     2.3,
      7.3,
      11.3,
      11.7,
@@ -293,8 +293,8 @@
     ],
     [
      1.5,
-     4.8,
-     7.4,
+     4.7,
+     7.3,
      7.6,
      5.9
     ],
@@ -329,8 +329,8 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 85.0,
-     "detail": "forme : avantage Sport Lisboa e Benfica (55 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (1 pts)",
+     "away_win": 85.2,
+     "detail": "forme : avantage Sport Lisboa e Benfica (55 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (3 pts)",
      "draw": 10.1,
      "home_win": 4.8,
      "label": "Forme et motivation"
@@ -352,7 +352,7 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 85.0,
+     "away_win": 85.2,
      "draw": 10.1,
      "home_win": 4.8
     },
@@ -371,7 +371,34 @@
    }
   },
   "opponent": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-rui-costa-objectifs-2027",
+     "confirme": true,
+     "date": "2026-12-18",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Rui Costa"
+     ],
+     "resume": "Rui Costa déclare que 2027 doit être l'année de l'affirmation, des conquêtes et des titres.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-benfica-tondela-3-1",
+     "confirme": false,
+     "date": "2026-12-17",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Chronique du match Benfica-Tondela se soluant par une victoire 3-1.",
+     "ton": "positif"
+    }
+   ],
    "events_note": null,
    "fallback": null,
    "form_last5": {
@@ -632,9 +659,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -662,9 +689,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 74,
      "kind": "estimation",
-     "value": 69
+     "value": 73
     },
     "rest_days": 6.9,
     "win_stats": {
@@ -1954,27 +1981,35 @@
  "key": "fd-567383",
  "kickoff": "2026-12-21T18:45:00Z",
  "narrative": {
-  "adversaire_fr": "Sport Lisboa e Benfica dispose d'une attaque très efficace et d'une défense solide. L'équipe montre une excellente capacité de rebond et performe bien à l'extérieur.",
+  "adversaire_fr": "Sport Lisboa e Benfica possède une attaque redoutable avec une moyenne de 2.93 buts marqués par match en championnat et une solidité défensive remarquable. L'équipe reste sur plusieurs victoires consécutives toutes compétitions confondues et s'appuie sur une dynamique de performance très élevée.",
   "available": true,
-  "conclusion_fr": "Le modèle statistique estime une large domination de Sport Lisboa e Benfica avec une probabilité de victoire de l'extérieur très élevée. Le niveau de confiance est moyen en raison des incertitudes sur les compositions et l'impact des absents.",
+  "conclusion_fr": "Sport Lisboa e Benfica est largement favori de cette rencontre de Primeira Liga face à Rio Ave FC. Le niveau de confiance est élevé, justifié par l'écart abyssal de forme, de qualité offensive et de classement entre les deux formations.",
   "confiance": "moyen",
-  "enjeux_fr": "Rio Ave FC lutte pour son maintien à la quinzième place du classement. Sport Lisboa e Benfica vise le titre et occupe la deuxième place.",
-  "facts_hash": "cf5dc16f7a3e",
-  "generated_at": "2026-12-14T20:19:28Z",
+  "confiance_note": "L'IA proposait « élevé » ; ramené à « moyen » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Rio Ave FC lutte pour son maintien en Primeira Liga, occupant la 15e place du classement avec 12 points. De son côté, Sport Lisboa e Benfica est 2e avec 37 points et vise clairement la course au titre de champion.",
+  "facts_hash": "521152df28d1",
+  "generated_at": "2026-12-20T13:21:55Z",
   "joueurs_cles": [
    "Jalen Blesa",
    "Tamble Monteiro",
    "Vangelis Pavlidis",
-   "Gianluca Prestianni"
+   "Gianluca Prestianni",
+   "Rafa Silva",
+   "Leandro Barreiro Martins",
+   "Andreas Schjelderup",
+   "Claudio Echeverri",
+   "Jhon Durán",
+   "Clément Lenglet",
+   "Fredrik Aursnes"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car, bien que l'écart de forme soit considérable, plusieurs données contextuelles comme les listes officielles de joueurs absents sont absentes ou non confirmées.",
-  "rapport_de_force_fr": "Sport Lisboa e Benfica affiche une forme nettement supérieure avec une note de 93 contre 35 pour Rio Ave FC. En revanche, Rio Ave FC possède un léger avantage en motivation grâce à son enjeu de maintien.",
-  "scenario_fr": "Sport Lisboa e Benfica devrait confisquer le ballon et se procurer de nombreuses occasions. Rio Ave FC cherchera à faire dos rond et à exploiter ses temps forts en fin de match."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est élevée en raison de la domination statistique totale de Sport Lisboa e Benfica, de leur dynamique récente excellente et de la faiblesse des résultats de Rio Ave FC contre les équipes du top de classement.",
+  "rapport_de_force_fr": "Le rapport de force est nettement en faveur de Sport Lisboa e Benfica, qui affiche une forme étincelante avec une note de 92 contre seulement 37 pour Rio Ave FC. Les estimations statistiques placent le favori avec de très fortes probabilités de l'emporter à l'extérieur.",
+  "scenario_fr": "Sport Lisboa e Benfica devrait confisquer le ballon et multiplier les occasions face à une défense de Rio Ave FC souvent en difficulté et sous pression. Un scénario de match ouvert avec une domination nette des visiteurs est attendu, bien que Rio Ave tentera de procéder en contre."
  },
  "opponent": "Sport Lisboa e Benfica",
  "opponent_fd_id": 1903,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T13:07:58Z"
+ "updated_at": "2026-12-20T13:21:55Z"
 }
