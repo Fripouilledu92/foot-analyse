@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-19T23:39:10Z",
+   "fetched_at": "2026-12-20T09:52:30Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -103,12 +103,12 @@
      }
     ],
     "team": "Nottingham Forest FC",
-    "time": "2026-12-19T23:39:10Z",
+    "time": "2026-12-20T09:52:30Z",
     "title": "James McAtee forfait"
    },
    {
     "confirmed": true,
-    "detail": "Nottingham Forest : pas titulaire : Igor Jesus (2 buts, 0 passes, absent du groupe)",
+    "detail": "Nottingham Forest : pas titulaire : Dan Ndoye (3 buts, 1 passes, absent du groupe)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
     "level": "moyen",
@@ -120,8 +120,26 @@
      }
     ],
     "team": "Nottingham Forest",
-    "time": "2026-12-19T23:39:10Z",
+    "time": "2026-12-20T09:52:30Z",
     "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": false,
+    "detail": "Jack Grealish forfait pour deux prochains matches d'Everton en raison d'une clause de contrat.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "jack-grealish-absent-clause-contrat",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2M5b0w4RkVrVFhaVkFVYW9IZEhCQ1BjY0dmdmFNODdRU1Z0MGlRQ2s0WVhsZkxUQUFZa2k4bXhwODU1SUtBaWNHTzZKd2dhd3lYNkVfVUVGU3laVmxyc283MWRjcmxHMXhERTNWek9iYmdCZmZNQWViekk3NXFVSk1IazJ6UWFCRWw3dVVSZG52TTgwT1JNMU5FYnZNTGdqelZURXp4WnM0TVR5eXZzRnFuOA?oc=5",
+      "media": "Goodison News",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Everton FC",
+    "time": "2026-12-19T10:45:00Z",
+    "title": "Suspension"
    }
   ],
   "common_opponents": {
@@ -302,11 +320,11 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-19T23:39:10Z",
+    "captured_at": "2026-12-20T09:52:30Z",
     "coach": null,
-    "factor": 0.933,
+    "factor": 0.9,
     "formation": null,
-    "goal_share_missing_pct": 13.3,
+    "goal_share_missing_pct": 20.0,
     "key_players": [
      {
       "assists": 4,
@@ -324,25 +342,25 @@
       "assists": 1,
       "goals": 3,
       "name": "Dan Ndoye",
-      "status": "titulaire"
+      "status": "absent du groupe"
      },
      {
       "assists": 0,
       "goals": 2,
       "name": "Igor Jesus",
-      "status": "absent du groupe"
+      "status": "titulaire"
      }
     ],
     "level": "moyen",
     "missing_key": [
-     "Igor Jesus"
+     "Dan Ndoye"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Ousmane Diomande",
      "Neco Williams",
      "Morgan Gibbs-White",
-     "Dan Ndoye",
+     "Igor Jesus",
      "Liam Delap",
      "Xaver Schlager",
      "Ryan Yates",
@@ -351,12 +369,12 @@
      "Daniel Muñoz",
      "Nikola Milenković"
     ],
-    "summary_fr": "Nottingham Forest : pas titulaire : Igor Jesus (2 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Nottingham Forest : pas titulaire : Dan Ndoye (3 buts, 1 passes, absent du groupe)",
     "team": "Nottingham Forest",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-19T23:39:10Z",
+    "captured_at": "2026-12-20T09:52:30Z",
     "coach": null,
     "factor": 1.0,
     "formation": null,
@@ -393,9 +411,9 @@
      "Thierno Barry",
      "Vitaliy Mykolenko",
      "Tyler Dibling",
-     "Hayden Hackney",
      "Merlin Röhl",
-     "James Garner"
+     "James Garner",
+     "Harrison Armstrong"
     ],
     "summary_fr": "Everton : tous les joueurs décisifs sont titulaires",
     "team": "Everton",
@@ -405,9 +423,9 @@
   "market": {
    "bookmaker": "Moyenne du marché",
    "gap": {
-    "away": 0.4,
-    "draw": -1.5,
-    "home": 1.1
+    "away": 1.0,
+    "draw": -1.0,
+    "home": 0.0
    },
    "implied": {
     "away": 27.6,
@@ -416,9 +434,9 @@
    },
    "margin_pct": 6.4,
    "model": {
-    "away": 28.0,
-    "draw": 27.0,
-    "home": 45.0
+    "away": 28.6,
+    "draw": 27.5,
+    "home": 43.9
    },
    "odds": {
     "away": 3.41,
@@ -441,7 +459,7 @@
      "home": 1.92
     }
    },
-   "seen_at": "2026-12-19T23:39:08Z",
+   "seen_at": "2026-12-20T09:52:28Z",
    "stale": null
   },
   "match": {
@@ -455,23 +473,23 @@
   "model": {
    "adjustment": {
     "before": {
-     "away_win": 26.6,
+     "away_win": 26.5,
      "draw": 26.2,
-     "home_win": 47.2
+     "home_win": 47.3
     },
     "factor_away": 1.0,
-    "factor_home": 0.933,
+    "factor_home": 0.9,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 23.6,
-   "away_win": 28.0,
+   "away_clean_sheet": 24.8,
+   "away_win": 28.6,
    "base": {
-    "away_win": 26.6,
+    "away_win": 26.5,
     "draw": 26.2,
-    "home_win": 47.2
+    "home_win": 47.3
    },
-   "both_score": 50.0,
+   "both_score": 49.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -480,40 +498,40 @@
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 27.0,
+   "draw": 27.5,
    "expected_goals": {
     "away": 1.06,
-    "home": 1.45
+    "home": 1.39
    },
-   "home_clean_sheet": 34.6,
-   "home_win": 45.0,
+   "home_clean_sheet": 34.7,
+   "home_win": 43.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.5
+     "probability": 12.7
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 11.8
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.0
+     "probability": 12.0
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 8.7
+     "probability": 9.1
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 8.9
     },
     {
      "away": 0,
-     "home": 2,
-     "probability": 8.5
+     "home": 0,
+     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -521,39 +539,39 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.8,
+   "over_2_5": 44.4,
    "score_grid": [
     [
-     8.1,
-     8.7,
-     4.6,
-     1.6,
+     8.6,
+     9.1,
+     4.8,
+     1.7,
      0.4
     ],
     [
-     11.8,
-     12.5,
-     6.6,
+     12.0,
+     12.7,
+     6.7,
      2.4,
      0.6
     ],
     [
-     8.5,
-     9.0,
-     4.8,
+     8.4,
+     8.9,
+     4.7,
      1.7,
-     0.5
+     0.4
     ],
     [
+     3.9,
      4.1,
-     4.4,
-     2.3,
+     2.2,
      0.8,
      0.2
     ],
     [
-     1.5,
-     1.6,
+     1.4,
+     1.4,
      0.8,
      0.3,
      0.1
@@ -561,31 +579,31 @@
    ],
    "steps": [
     {
-     "away_win": 26.4,
+     "away_win": 26.3,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 25.5,
-     "home_win": 48.2,
+     "home_win": 48.3,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 28.1,
+     "away_win": 28.9,
      "detail": "composition officielle",
-     "draw": 26.4,
-     "home_win": 45.5,
+     "draw": 26.9,
+     "home_win": 44.2,
      "label": "Absents et composition"
     },
     {
-     "away_win": 27.8,
+     "away_win": 28.5,
      "detail": "forme : avantage Everton FC (2 pts) ; motivation et enjeu : avantage Nottingham Forest FC (7 pts)",
-     "draw": 26.4,
-     "home_win": 45.9,
+     "draw": 26.8,
+     "home_win": 44.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 28.0,
+     "away_win": 28.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 27.0,
-     "home_win": 45.0,
+     "draw": 27.5,
+     "home_win": 43.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -598,9 +616,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 27.8,
-     "draw": 26.4,
-     "home_win": 45.9
+     "away_win": 28.5,
+     "draw": 26.8,
+     "home_win": 44.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1115,15 +1133,33 @@
   "team": {
    "events": [
     {
-     "categorie": "blessure",
+     "categorie": "avant_match",
      "cle": "nottingham-forest-everton-avant-match",
+     "confirme": true,
+     "date": "2026-12-20",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Jarrad Branthwaite",
+      "Tyrique George"
+     ],
+     "resume": "Nottingham Forest - FC Everton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "everton-vise-international-anglais-moyes",
      "confirme": false,
-     "date": "2026-12-19",
+     "date": "2026-12-20",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Le point sur les blessures, suspensions et compositions probables pour le match entre Nottingham Forest et Everton.",
+     "nb_sources": 4,
+     "personnes": [
+      "David Moyes",
+      "Sergej Jakirovic"
+     ],
+     "resume": "In talks: How Everton can sign Moyes his own version of Lukaku",
      "ton": "neutre"
     },
     {
@@ -1131,30 +1167,114 @@
      "cle": "everton-vise-john-stones-david-moyes",
      "confirme": false,
      "date": "2026-12-19",
-     "fiabilite": "faible (aucune source reconnue)",
+     "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 1,
+     "nb_sources": 4,
      "personnes": [
       "David Moyes",
       "John Stones"
      ],
-     "resume": "David Moyes aimerait ramener John Stones à Everton alors que son départ approche.",
-     "ton": "positif"
+     "resume": "Report: Man Utd and Everton target Inter’s Stones in January swoop",
+     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "everton-vise-international-anglais-moyes",
+     "cle": "everton-vise-dion-beljo",
      "confirme": false,
      "date": "2026-12-19",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Everton table January offer for 'incredible' Bundesliga star as club respond",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "fleetwood-everton-liste-blessures-suspensions",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
      "personnes": [
-      "David Moyes",
-      "Sergej Jakirovic"
+      "David Moyes"
      ],
-     "resume": "Everton envisagerait de recruter un international anglais qualifié de fantastique pour David Moyes.",
-     "ton": "positif"
+     "resume": "Point sur les blessures, suspensions et compositions probables des équipes pour Fleetwood contre Everton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "everton-priorite-transfert-janvier-harrison-armstrong",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Harrison Armstrong"
+     ],
+     "resume": "Why Harrison Armstrong could force Everton into January ultimatum",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "everton-planifie-recrutement-attaquant-janvier",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 10,
+     "personnes": [
+      "Amin Chiakha",
+      "David Moyes",
+      "Dion Beljo",
+      "Keith Wyness"
+     ],
+     "resume": "Keith Wyness évoque les chances d'Everton et de Sunderland de signer Dion Beljo.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "everton-vise-christian-kofane",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Everton cible Christian Kofane pour renforcer son attaque.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "suspension",
+     "cle": "jack-grealish-absent-clause-contrat",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Jack Grealish"
+     ],
+     "resume": "Jack Grealish forfait pour deux prochains matches d'Everton en raison d'une clause de contrat.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "everton-points-cles-hackney-branthwaite-kofane",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Christian Kofane",
+      "Hackney",
+      "Jarrad Branthwaite"
+     ],
+     "resume": "Points sur Everton : contrôle tardif pour Hackney, retour de Branthwaite et contact avec Kofane.",
+     "ton": "neutre"
     },
     {
      "categorie": "vie_du_groupe",
@@ -1173,19 +1293,16 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "everton-planifie-recrutement-attaquant-janvier",
+     "cle": "everton-prix-wilson-isidor",
      "confirme": false,
      "date": "2026-12-19",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 9,
+     "nb_sources": 1,
      "personnes": [
-      "Amin Chiakha",
-      "David Moyes",
-      "Dion Beljo",
-      "Keith Wyness"
+      "Wilson Isidor"
      ],
-     "resume": "Keith Wyness évoque les chances d'Everton et de Sunderland de signer Dion Beljo.",
+     "resume": "Le prix de Wilson Isidor apparaît alors qu'Everton vise un accord en janvier pour l'attaquant de Sunderland.",
      "ton": "neutre"
     },
     {
@@ -1368,18 +1485,6 @@
       "David Moyes"
      ],
      "resume": "Qui prendra la place de David Moyes sur le banc d'Everton contre Fleetwood Town ?",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "fleetwood-everton-liste-blessures-suspensions",
-     "confirme": false,
-     "date": "2026-12-16",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Point sur les blessures, suspensions et compositions probables des équipes pour Fleetwood contre Everton.",
      "ton": "neutre"
     },
     {
@@ -1597,18 +1702,6 @@
      "personnes": [],
      "resume": "Everton s'impose 3-1 contre Chelsea avec les temps forts, le résumé et les buts.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "everton-vise-dion-beljo",
-     "confirme": false,
-     "date": "2026-12-12",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Newcastle, Everton, Leeds et Sunderland gardent un œil sur Dion Beljo évalué à 25 millions de livres sterling.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -2699,5 +2792,5 @@
  "opponent": "Nottingham Forest FC",
  "opponent_fd_id": 351,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-19T23:39:24Z"
+ "updated_at": "2026-12-20T09:52:43Z"
 }
