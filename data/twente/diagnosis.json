@@ -992,15 +992,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "DED",
-     "date": "2026-11-01T13:30:00Z",
-     "goals_against": 0,
-     "goals_for": 9,
-     "home": false,
-     "opponent": "SBV Excelsior",
-     "result": "V"
-    },
-    {
      "competition": "ECL",
      "date": "2026-11-26T20:00:00Z",
      "goals_against": 2,
@@ -1035,13 +1026,22 @@
      "home": false,
      "opponent": "AGF",
      "result": "D"
+    },
+    {
+     "competition": "DED",
+     "date": "2026-12-20T13:30:00Z",
+     "goals_against": 1,
+     "goals_for": 4,
+     "home": false,
+     "opponent": "Feyenoord Rotterdam",
+     "result": "V"
     }
    ],
-   "goals_against": 6,
-   "goals_for": 13,
+   "goals_against": 7,
+   "goals_for": 8,
    "matches": 5,
    "points": 6,
-   "sequence": "VDVDD"
+   "sequence": "DVDDV"
   },
   "form_home_last5": {
    "detail": [
@@ -1100,15 +1100,6 @@
   "form_last5": {
    "detail": [
     {
-     "competition": "ECL",
-     "date": "2026-11-26T20:00:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "SC Freiburg",
-     "result": "D"
-    },
-    {
      "competition": "DED",
      "date": "2026-11-29T19:00:00Z",
      "goals_against": 0,
@@ -1143,67 +1134,76 @@
      "home": true,
      "opponent": "Kairat",
      "result": "V"
+    },
+    {
+     "competition": "DED",
+     "date": "2026-12-20T13:30:00Z",
+     "goals_against": 1,
+     "goals_for": 4,
+     "home": false,
+     "opponent": "Feyenoord Rotterdam",
+     "result": "V"
     }
    ],
-   "goals_against": 6,
-   "goals_for": 5,
+   "goals_against": 5,
+   "goals_for": 8,
    "matches": 5,
-   "points": 6,
-   "sequence": "DVDDV"
+   "points": 9,
+   "sequence": "VDDVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-17T20:00:00Z",
-    "match": "1-0 contre Kairat",
-    "value": 59
+    "date": "2026-12-20T13:30:00Z",
+    "match": "4-1 contre Feyenoord Rotterdam",
+    "value": 62
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "3 pts sur 9 ; adversaires : Go Ahead Eagles (moyen), AGF (moyen), Kairat (moyen)",
-     "value": 33,
+     "raw": "6 pts sur 9 ; adversaires : AGF (moyen), Kairat (moyen), Feyenoord Rotterdam (fort)",
+     "value": 66,
      "weight": 14
     },
     {
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-3 contre Go Ahead Eagles, buts attendus 1.90 à 0.96 ; 0-1 contre AGF, buts attendus 1.72 à 0.89 (estimés d’après les tirs) ; 1-0 contre Kairat, buts attendus 2.15 à 0.68 (estimés d’après les tirs)",
-     "value": 72,
+     "raw": "0-1 contre AGF, buts attendus 1.72 à 0.89 (estimés d’après les tirs) ; 1-0 contre Kairat, buts attendus 2.15 à 0.68 (estimés d’après les tirs) ; 4-1 contre Feyenoord Rotterdam, buts attendus 1.96 à 1.13 (estimés d’après les tirs)",
+     "value": 79,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.95 pt par match sur 20 matchs",
-     "value": 65,
+     "raw": "2.0 pt par match sur 21 matchs",
+     "value": 67,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 52/100 sur les 3 derniers matchs, 67/100 sur les 3 d'avant",
-     "value": 43,
+     "raw": "performance 73/100 sur les 3 derniers matchs, 50/100 sur les 3 d'avant",
+     "value": 68,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.46 but de performance par match sur les 3 derniers, 1.84 attendu contre ces adversaires ; 2.2 but par match sur la saison",
-     "value": 50,
+     "raw": "1.8 but de performance par match sur les 3 derniers, 1.75 attendu contre ces adversaires ; 2.29 but par match sur la saison",
+     "value": 61,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.09 but de performance encaissé par match sur les 3 derniers, 1.63 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
-     "value": 79,
+     "raw": "0.78 but de performance encaissé par match sur les 3 derniers, 1.87 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+     "value": 92,
      "weight": 7
     },
     {
@@ -1218,7 +1218,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+     "raw": "1.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
      "value": 100,
      "weight": 5
     },
@@ -1242,8 +1242,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.87 but d'écart par match en seconde période",
-     "value": 76,
+     "raw": "1.06 but d'écart par match en seconde période",
+     "value": 82,
      "weight": 6
     },
     {
@@ -1266,15 +1266,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 62
+   "value": 74
   },
   "internal_issues": [
    {
@@ -1299,8 +1299,8 @@
    "depth": {
     "note": "sur les buteurs connus du classement des buteurs",
     "scorers": 8,
-    "top1_pct": 31,
-    "top3_pct": 55,
+    "top1_pct": 28,
+    "top3_pct": 56,
     "top_scorer": "Wout Weghorst"
    },
    "finishing": 0.2,
@@ -1325,18 +1325,18 @@
     "player": "Wout Weghorst"
    },
    {
+    "assists": 2,
+    "competition": "DED",
+    "goals": 5,
+    "played": 14,
+    "player": "Daouda Weidmann"
+   },
+   {
     "assists": null,
     "competition": "DED",
     "goals": 4,
     "played": 16,
     "player": "Marko Pjaca"
-   },
-   {
-    "assists": 2,
-    "competition": "DED",
-    "goals": 3,
-    "played": 14,
-    "player": "Daouda Weidmann"
    },
    {
     "assists": 1,
@@ -1346,7 +1346,14 @@
     "player": "Daan Rots"
    },
    {
-    "assists": 7,
+    "assists": 5,
+    "competition": "DED",
+    "goals": 3,
+    "played": 16,
+    "player": "Younes Taha"
+   },
+   {
+    "assists": 9,
     "competition": "DED",
     "goals": 3,
     "played": 15,
@@ -1358,13 +1365,6 @@
     "goals": 3,
     "played": 16,
     "player": "Ramiz Zerrouki"
-   },
-   {
-    "assists": 4,
-    "competition": "DED",
-    "goals": 2,
-    "played": 16,
-    "player": "Younes Taha"
    },
    {
     "assists": null,
@@ -1381,17 +1381,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 2.6
+      "probability": 4.7
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 84.2
+      "probability": 93.3
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 99.5
+      "probability": 99.9
      },
      {
       "key": "safe",
@@ -1402,10 +1402,10 @@
    }
   },
   "season_record": {
-   "goals_against": 21,
-   "goals_for": 44,
-   "played": 20,
-   "sequence": "DVVNVVVNDVVVVNVDVDDV"
+   "goals_against": 22,
+   "goals_for": 48,
+   "played": 21,
+   "sequence": "DVVNVVVNDVVVVNVDVDDVV"
   },
   "staff": {
    "coach": "John van den Brom",
@@ -1423,22 +1423,22 @@
    "DED": {
     "competition": "Eredivisie",
     "draw": 3,
-    "goal_difference": 19,
-    "goals_against": 16,
-    "goals_for": 35,
+    "goal_difference": 22,
+    "goals_against": 17,
+    "goals_for": 39,
     "lost": 3,
     "matchday": 17,
-    "played": 15,
-    "points": 30,
+    "played": 16,
+    "points": 33,
     "points_gap": {
-     "18e (premier relégable)": 22,
-     "1er": -8,
+     "18e (premier relégable)": 25,
+     "1er": -5,
      "4e (dernière place en Ligue des champions)": 0,
-     "6e (Europe)": 4
+     "6e (Europe)": 7
     },
     "position": 4,
     "teams": 18,
-    "won": 9
+    "won": 10
    },
    "ECL": {
     "competition": "Ligue Conférence",
@@ -1461,8 +1461,8 @@
    }
   },
   "style": {
-   "close_pct": 67,
-   "goals_per_match": 3.42,
+   "close_pct": 58,
+   "goals_per_match": 3.58,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1470,33 +1470,33 @@
   "team": "FC Twente '65",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 27.3,
+    "clean_sheet_pct": 25.0,
     "draw": 2,
-    "failed_to_score_pct": 18.2,
-    "goals_against_per_game": 1.09,
-    "goals_for_per_game": 2.36,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 1.08,
+    "goals_for_per_game": 2.5,
     "lost": 4,
-    "played": 11,
-    "points_per_game": 1.55,
-    "scored_2_plus_pct": 54.5,
-    "unbeaten_pct": 63.6,
-    "win_pct": 45.5,
-    "won": 5
+    "played": 12,
+    "points_per_game": 1.67,
+    "scored_2_plus_pct": 58.3,
+    "unbeaten_pct": 66.7,
+    "win_pct": 50.0,
+    "won": 6
    },
    "by_competition": {
     "DED": {
-     "clean_sheet_pct": 33.3,
+     "clean_sheet_pct": 31.2,
      "draw": 3,
-     "failed_to_score_pct": 6.7,
-     "goals_against_per_game": 1.07,
-     "goals_for_per_game": 2.33,
+     "failed_to_score_pct": 6.2,
+     "goals_against_per_game": 1.06,
+     "goals_for_per_game": 2.44,
      "lost": 3,
-     "played": 15,
-     "points_per_game": 2.0,
-     "scored_2_plus_pct": 66.7,
-     "unbeaten_pct": 80.0,
-     "win_pct": 60.0,
-     "won": 9
+     "played": 16,
+     "points_per_game": 2.06,
+     "scored_2_plus_pct": 68.8,
+     "unbeaten_pct": 81.2,
+     "win_pct": 62.5,
+     "won": 10
     },
     "ECL": {
      "clean_sheet_pct": 20.0,
@@ -1528,11 +1528,11 @@
     "won": 7
    },
    "last10": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 30.0,
     "draw": 1,
     "failed_to_score_pct": 10.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.3,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.5,
     "lost": 3,
     "played": 10,
     "points_per_game": 1.9,
@@ -1545,35 +1545,35 @@
     "clean_sheet_pct": 40.0,
     "draw": 0,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 1.0,
-    "lost": 3,
+    "goals_against_per_game": 1.0,
+    "goals_for_per_game": 1.6,
+    "lost": 2,
     "played": 5,
-    "points_per_game": 1.2,
-    "scored_2_plus_pct": 20.0,
-    "unbeaten_pct": 40.0,
-    "win_pct": 40.0,
-    "won": 2
+    "points_per_game": 1.8,
+    "scored_2_plus_pct": 40.0,
+    "unbeaten_pct": 60.0,
+    "win_pct": 60.0,
+    "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 30.0,
+    "clean_sheet_pct": 28.6,
     "draw": 3,
-    "failed_to_score_pct": 10.0,
+    "failed_to_score_pct": 9.5,
     "goals_against_per_game": 1.05,
-    "goals_for_per_game": 2.2,
+    "goals_for_per_game": 2.29,
     "lost": 5,
-    "played": 20,
-    "points_per_game": 1.95,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 75.0,
-    "win_pct": 60.0,
-    "won": 12
+    "played": 21,
+    "points_per_game": 2.0,
+    "scored_2_plus_pct": 61.9,
+    "unbeaten_pct": 76.2,
+    "win_pct": 61.9,
+    "won": 13
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 1,
+    "current_unbeaten": 2,
     "current_winless": 0,
-    "current_wins": 1,
+    "current_wins": 2,
     "longest_unbeaten": 7,
     "longest_wins": 4
    },
@@ -1592,18 +1592,18 @@
     "won": 6
    },
    "vs_top_half": {
-    "clean_sheet_pct": 28.6,
+    "clean_sheet_pct": 25.0,
     "draw": 3,
-    "failed_to_score_pct": 14.3,
-    "goals_against_per_game": 1.14,
-    "goals_for_per_game": 1.57,
+    "failed_to_score_pct": 12.5,
+    "goals_against_per_game": 1.12,
+    "goals_for_per_game": 1.88,
     "lost": 1,
-    "played": 7,
-    "points_per_game": 1.71,
-    "scored_2_plus_pct": 57.1,
-    "unbeaten_pct": 85.7,
-    "win_pct": 42.9,
-    "won": 3
+    "played": 8,
+    "points_per_game": 1.88,
+    "scored_2_plus_pct": 62.5,
+    "unbeaten_pct": 87.5,
+    "win_pct": 50.0,
+    "won": 4
    }
   }
  },
@@ -1623,5 +1623,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "FC Twente '65",
- "updated_at": "2026-12-20T14:41:57Z"
+ "updated_at": "2026-12-20T15:51:23Z"
 }
