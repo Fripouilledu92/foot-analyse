@@ -1301,15 +1301,6 @@
    "detail": [
     {
      "competition": "BL1",
-     "date": "2026-10-11T13:30:00Z",
-     "goals_against": 2,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "1. FC Köln",
-     "result": "D"
-    },
-    {
-     "competition": "BL1",
      "date": "2026-10-23T18:30:00Z",
      "goals_against": 2,
      "goals_for": 3,
@@ -1343,13 +1334,22 @@
      "home": false,
      "opponent": "Bayer 04 Leverkusen",
      "result": "D"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-20T18:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "FC Schalke 04",
+     "result": "D"
     }
    ],
    "goals_against": 13,
    "goals_for": 9,
    "matches": 5,
    "points": 4,
-   "sequence": "DVDND"
+   "sequence": "VDNDD"
   },
   "form_home_last5": {
    "detail": [
@@ -1409,15 +1409,6 @@
    "detail": [
     {
      "competition": "BL1",
-     "date": "2026-11-06T19:30:00Z",
-     "goals_against": 3,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Hamburger SV",
-     "result": "D"
-    },
-    {
-     "competition": "BL1",
      "date": "2026-11-21T14:30:00Z",
      "goals_against": 1,
      "goals_for": 0,
@@ -1451,67 +1442,76 @@
      "home": true,
      "opponent": "Eintracht Frankfurt",
      "result": "N"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-20T18:30:00Z",
+     "goals_against": 2,
+     "goals_for": 1,
+     "home": false,
+     "opponent": "FC Schalke 04",
+     "result": "D"
     }
    ],
-   "goals_against": 12,
+   "goals_against": 11,
    "goals_for": 7,
    "matches": 5,
    "points": 2,
-   "sequence": "DDNDN"
+   "sequence": "DNDND"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-12T17:30:00Z",
-    "match": "2-2 contre Eintracht Frankfurt",
-    "value": 24
+    "date": "2026-12-20T18:30:00Z",
+    "match": "1-2 contre FC Schalke 04",
+    "value": 26
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "2 pts sur 9 ; adversaires : SV Werder Bremen (moyen), Bayer 04 Leverkusen (fort), Eintracht Frankfurt (moyen)",
-     "value": 23,
+     "raw": "1 pts sur 9 ; adversaires : Bayer 04 Leverkusen (fort), Eintracht Frankfurt (moyen), FC Schalke 04 (moyen)",
+     "value": 12,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "3-3 contre SV Werder Bremen, buts attendus 2.71 à 1.47 ; 1-3 contre Bayer 04 Leverkusen, buts attendus 1.09 à 4.58 ; 2-2 contre Eintracht Frankfurt, buts attendus 1.05 à 2.20",
-     "value": 31,
+     "raw": "1-3 contre Bayer 04 Leverkusen, buts attendus 1.09 à 4.58 ; 2-2 contre Eintracht Frankfurt, buts attendus 1.05 à 2.20 ; 1-2 contre FC Schalke 04, buts attendus inconnus",
+     "value": 7,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "0.46 pt par match sur 13 matchs",
-     "value": 15,
+     "raw": "0.43 pt par match sur 14 matchs",
+     "value": 14,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 27/100 sur les 3 derniers matchs, 25/100 sur les 3 d'avant",
-     "value": 45,
+     "raw": "performance 10/100 sur les 3 derniers matchs, 31/100 sur les 3 d'avant",
+     "value": 27,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "1.81 but de performance par match sur les 3 derniers, 1.74 attendu contre ces adversaires ; 1.38 but par match sur la saison",
-     "value": 47,
+     "raw": "1.19 but de performance par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+     "value": 37,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.71 but de performance encaissé par match sur les 3 derniers, 1.98 attendu contre ces adversaires ; 2.62 encaissé par match sur la saison",
-     "value": 29,
+     "raw": "2.63 but de performance encaissé par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 2.57 encaissé par match sur la saison",
+     "value": 25,
      "weight": 7
     },
     {
@@ -1526,7 +1526,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.0 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+     "raw": "0.0 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
      "value": 0,
      "weight": 5
     },
@@ -1550,8 +1550,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-1.0 but d'écart par match en seconde période",
-     "value": 20,
+     "raw": "-0.93 but d'écart par match en seconde période",
+     "value": 22,
      "weight": 6
     },
     {
@@ -1574,7 +1574,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -1582,7 +1582,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 26
+   "value": 18
   },
   "internal_issues": [
    {
@@ -1766,16 +1766,16 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 11.8
+      "probability": 7.1
      }
     ]
    }
   },
   "season_record": {
-   "goals_against": 34,
-   "goals_for": 18,
-   "played": 13,
-   "sequence": "DDDDDDVNDDNDN"
+   "goals_against": 36,
+   "goals_for": 19,
+   "played": 14,
+   "sequence": "DDDDDDVNDDNDND"
   },
   "staff": {
    "coach": "Alexander Blessin",
@@ -1813,7 +1813,7 @@
   },
   "style": {
    "close_pct": 75,
-   "goals_per_match": 4.08,
+   "goals_per_match": 3.75,
    "label": "Chaos",
    "matches": 12,
    "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
@@ -1823,30 +1823,30 @@
    "away": {
     "clean_sheet_pct": 0.0,
     "draw": 1,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 3.0,
-    "goals_for_per_game": 1.29,
-    "lost": 5,
-    "played": 7,
-    "points_per_game": 0.57,
-    "scored_2_plus_pct": 28.6,
-    "unbeaten_pct": 28.6,
-    "win_pct": 14.3,
+    "failed_to_score_pct": 25.0,
+    "goals_against_per_game": 2.88,
+    "goals_for_per_game": 1.25,
+    "lost": 6,
+    "played": 8,
+    "points_per_game": 0.5,
+    "scored_2_plus_pct": 25.0,
+    "unbeaten_pct": 25.0,
+    "win_pct": 12.5,
     "won": 1
    },
    "by_competition": {
     "BL1": {
-     "clean_sheet_pct": 7.7,
+     "clean_sheet_pct": 7.1,
      "draw": 3,
-     "failed_to_score_pct": 30.8,
-     "goals_against_per_game": 2.62,
-     "goals_for_per_game": 1.38,
-     "lost": 9,
-     "played": 13,
-     "points_per_game": 0.46,
-     "scored_2_plus_pct": 38.5,
-     "unbeaten_pct": 30.8,
-     "win_pct": 7.7,
+     "failed_to_score_pct": 28.6,
+     "goals_against_per_game": 2.57,
+     "goals_for_per_game": 1.36,
+     "lost": 10,
+     "played": 14,
+     "points_per_game": 0.43,
+     "scored_2_plus_pct": 35.7,
+     "unbeaten_pct": 28.6,
+     "win_pct": 7.1,
      "won": 1
     }
    },
@@ -1868,12 +1868,12 @@
     "clean_sheet_pct": 10.0,
     "draw": 3,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 2.2,
-    "goals_for_per_game": 1.5,
+    "goals_against_per_game": 2.0,
+    "goals_for_per_game": 1.3,
     "lost": 6,
     "played": 10,
     "points_per_game": 0.6,
-    "scored_2_plus_pct": 40.0,
+    "scored_2_plus_pct": 30.0,
     "unbeaten_pct": 40.0,
     "win_pct": 10.0,
     "won": 1
@@ -1882,7 +1882,7 @@
     "clean_sheet_pct": 0.0,
     "draw": 2,
     "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 2.4,
+    "goals_against_per_game": 2.2,
     "goals_for_per_game": 1.4,
     "lost": 3,
     "played": 5,
@@ -1893,39 +1893,39 @@
     "won": 0
    },
    "overall": {
-    "clean_sheet_pct": 7.7,
+    "clean_sheet_pct": 7.1,
     "draw": 3,
-    "failed_to_score_pct": 30.8,
-    "goals_against_per_game": 2.62,
-    "goals_for_per_game": 1.38,
-    "lost": 9,
-    "played": 13,
-    "points_per_game": 0.46,
-    "scored_2_plus_pct": 38.5,
-    "unbeaten_pct": 30.8,
-    "win_pct": 7.7,
+    "failed_to_score_pct": 28.6,
+    "goals_against_per_game": 2.57,
+    "goals_for_per_game": 1.36,
+    "lost": 10,
+    "played": 14,
+    "points_per_game": 0.43,
+    "scored_2_plus_pct": 35.7,
+    "unbeaten_pct": 28.6,
+    "win_pct": 7.1,
     "won": 1
    },
    "streaks": {
-    "current_losses": 0,
-    "current_unbeaten": 1,
-    "current_winless": 6,
+    "current_losses": 1,
+    "current_unbeaten": 0,
+    "current_winless": 7,
     "current_wins": 0,
     "longest_unbeaten": 2,
     "longest_wins": 1
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 20.0,
+    "clean_sheet_pct": 16.7,
     "draw": 1,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 2.2,
-    "goals_for_per_game": 1.6,
-    "lost": 3,
-    "played": 5,
-    "points_per_game": 0.8,
-    "scored_2_plus_pct": 40.0,
-    "unbeaten_pct": 40.0,
-    "win_pct": 20.0,
+    "failed_to_score_pct": 16.7,
+    "goals_against_per_game": 2.17,
+    "goals_for_per_game": 1.5,
+    "lost": 4,
+    "played": 6,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 33.3,
+    "win_pct": 16.7,
     "won": 1
    },
    "vs_top_half": {
@@ -1960,5 +1960,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Borussia Mönchengladbach",
- "updated_at": "2026-12-20T20:05:01Z"
+ "updated_at": "2026-12-20T20:32:53Z"
 }
