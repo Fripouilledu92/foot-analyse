@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 55,
-    "team": 62
+    "opponent": 53,
+    "team": 64
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 29.5,
-   "away_win": 40.9,
+   "away_clean_sheet": 29.7,
+   "away_win": 41.2,
    "base": {
     "away_win": 39.8,
     "draw": 26.7,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 4,
-    "goal_shift_pct": 1.9,
+    "goal_shift_pct": 2.5,
     "level_note": null,
-    "motivation_gap": 7
+    "motivation_gap": 11
    },
-   "draw": 26.7,
+   "draw": 26.6,
    "expected_goals": {
-    "away": 1.41,
-    "home": 1.22
+    "away": 1.42,
+    "home": 1.21
    },
-   "home_clean_sheet": 24.3,
-   "home_win": 32.4,
+   "home_clean_sheet": 24.1,
+   "home_win": 32.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +225,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 10.1
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 8.8
+     "probability": 10.2
     },
     {
      "away": 2,
@@ -238,9 +233,14 @@
      "probability": 8.8
     },
     {
+     "away": 0,
+     "home": 1,
+     "probability": 8.7
+    },
+    {
      "away": 1,
      "home": 2,
-     "probability": 7.6
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -252,34 +252,34 @@
    "score_grid": [
     [
      7.2,
-     10.1,
+     10.2,
      7.2,
      3.4,
      1.2
     ],
     [
-     8.8,
+     8.7,
      12.4,
      8.8,
-     4.1,
+     4.2,
      1.5
     ],
     [
-     5.4,
-     7.6,
+     5.3,
+     7.5,
      5.3,
      2.5,
      0.9
     ],
     [
-     2.2,
-     3.1,
+     2.1,
+     3.0,
      2.2,
      1.0,
      0.4
     ],
     [
-     0.7,
+     0.6,
      0.9,
      0.7,
      0.3,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 41.4,
-     "detail": "forme : avantage Leeds United FC (4 pts) ; motivation et enjeu : avantage Leeds United FC (7 pts)",
-     "draw": 26.1,
-     "home_win": 32.5,
+     "away_win": 41.8,
+     "detail": "forme : avantage Leeds United FC (4 pts) ; motivation et enjeu : avantage Leeds United FC (11 pts)",
+     "draw": 26.0,
+     "home_win": 32.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 40.9,
+     "away_win": 41.2,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 26.7,
-     "home_win": 32.4,
+     "draw": 26.6,
+     "home_win": 32.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 41.4,
-     "draw": 26.1,
-     "home_win": 32.5
+     "away_win": 41.8,
+     "draw": 26.0,
+     "home_win": 32.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 155,
+    "matches": 158,
     "with_xg": 150
    }
   },
@@ -479,7 +479,7 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "5 pts sur 9 ; adversaires : Crystal Palace FC (faible), Paris Saint-Germain FC (fort), Coventry City FC (faible)",
+       "raw": "5 pts sur 9 ; adversaires : Crystal Palace FC (moyen), Paris Saint-Germain FC (fort), Coventry City FC (faible)",
        "value": 53,
        "weight": 14
       },
@@ -503,7 +503,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 61/100 sur les 3 derniers matchs, 43/100 sur les 3 d'avant",
+       "raw": "performance 62/100 sur les 3 derniers matchs, 42/100 sur les 3 d'avant",
        "value": 63,
        "weight": 6
       },
@@ -511,7 +511,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.71 but de performance par match sur les 3 derniers, 2.01 attendu contre ces adversaires ; 1.9 but par match sur la saison",
+       "raw": "2.71 but de performance par match sur les 3 derniers, 2.0 attendu contre ces adversaires ; 1.9 but par match sur la saison",
        "value": 69,
        "weight": 7
       },
@@ -519,7 +519,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.08 but de performance encaissé par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.48 encaissé par match sur la saison",
+       "raw": "1.08 but de performance encaissé par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 1.48 encaissé par match sur la saison",
        "value": 67,
        "weight": 7
       },
@@ -599,8 +599,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 24 % de chances en cas de victoire, 10 % en cas de défaite, soit 14 points d'écart",
-       "value": 39,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 23 % de chances en cas de victoire, 11 % en cas de défaite, soit 12 points d'écart",
+       "value": 35,
        "weight": 35
       },
       {
@@ -647,7 +647,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 55
+     "value": 53
     },
     "rest_days": 4.7,
     "win_stats": {
@@ -895,7 +895,7 @@
     "points": 22,
     "points_gap": {
      "18e (premier relégable)": 10,
-     "1er": -13,
+     "1er": -15,
      "4e (dernière place en Ligue des champions)": -7,
      "6e (Europe)": -3
     },
@@ -1395,8 +1395,8 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "7 pts sur 9 ; adversaires : Ipswich Town FC (moyen), Liverpool FC (fort), Fulham FC (moyen)",
-       "value": 76,
+       "raw": "7 pts sur 9 ; adversaires : Ipswich Town FC (faible), Liverpool FC (fort), Fulham FC (moyen)",
+       "value": 75,
        "weight": 14
       },
       {
@@ -1404,7 +1404,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "2-1 contre Ipswich Town FC, buts attendus 1.14 à 0.44 ; 0-0 contre Liverpool FC, buts attendus 1.16 à 2.40 ; 3-0 contre Fulham FC, buts attendus inconnus",
-       "value": 59,
+       "value": 58,
        "weight": 10
       },
       {
@@ -1419,23 +1419,23 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 68/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
-       "value": 53,
+       "raw": "performance 67/100 sur les 3 derniers matchs, 72/100 sur les 3 d'avant",
+       "value": 52,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.72 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.38 but par match sur la saison",
-       "value": 55,
+       "raw": "1.72 but de performance par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.38 but par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.64 but de performance encaissé par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 0.75 encaissé par match sur la saison",
+       "raw": "0.64 but de performance encaissé par match sur les 3 derniers, 1.21 attendu contre ces adversaires ; 0.75 encaissé par match sur la saison",
        "value": 89,
        "weight": 7
       },
@@ -1475,8 +1475,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.33 but d'écart par match en seconde période",
-       "value": 60,
+       "raw": "0.5 but d'écart par match en seconde période",
+       "value": 65,
        "weight": 6
       },
       {
@@ -1515,8 +1515,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 46 % de chances en cas de victoire, 32 % en cas de défaite, soit 14 points d'écart",
-       "value": 48,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 47 % de chances en cas de victoire, 32 % en cas de défaite, soit 15 points d'écart",
+       "value": 51,
        "weight": 35
       },
       {
@@ -1524,7 +1524,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Hull City AFC (Premier League)",
-       "value": 81,
+       "value": 77,
        "weight": 10
       },
       {
@@ -1762,7 +1762,7 @@
     "points": 27,
     "points_gap": {
      "18e (premier relégable)": 15,
-     "1er": -8,
+     "1er": -10,
      "4e (dernière place en Ligue des champions)": -2,
      "6e (Europe)": 2
     },
@@ -1809,5 +1809,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T16:54:03Z"
+ "updated_at": "2026-12-20T17:06:55Z"
 }

@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 31,
+    "opponent": 30,
     "team": 62
    },
    "motivation": {
@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 51,
-    "team": 61
+    "opponent": 53,
+    "team": 53
    }
   },
   "head_to_head": [],
@@ -191,46 +191,46 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 42.0,
-   "away_win": 53.1,
+   "away_clean_sheet": 41.5,
+   "away_win": 52.3,
    "base": {
     "away_win": 48.9,
     "draw": 27.5,
     "home_win": 23.6
    },
-   "both_score": 47.5,
+   "both_score": 47.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 31,
-    "goal_shift_pct": 8.0,
+    "form_gap": 32,
+    "goal_shift_pct": 6.6,
     "level_note": null,
-    "motivation_gap": 10
+    "motivation_gap": 0
    },
-   "draw": 26.4,
+   "draw": 26.6,
    "expected_goals": {
-    "away": 1.71,
-    "home": 0.87
+    "away": 1.69,
+    "home": 0.88
    },
-   "home_clean_sheet": 18.0,
-   "home_win": 20.5,
+   "home_clean_sheet": 18.4,
+   "home_win": 21.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 13.0
+     "probability": 12.9
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.3
+     "probability": 11.4
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 11.1
+     "probability": 10.9
     },
     {
      "away": 2,
@@ -240,7 +240,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 7.6
+     "probability": 7.7
     }
    ],
    "matches_used": {
@@ -248,32 +248,32 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.7,
+   "over_2_5": 47.4,
    "score_grid": [
     [
-     7.6,
-     13.0,
-     11.1,
-     6.4,
-     2.7
+     7.7,
+     12.9,
+     10.9,
+     6.2,
+     2.6
     ],
     [
-     6.6,
-     11.3,
+     6.7,
+     11.4,
      9.6,
-     5.5,
-     2.4
+     5.4,
+     2.3
     ],
     [
-     2.8,
-     4.9,
+     3.0,
+     5.0,
      4.2,
      2.4,
      1.0
     ],
     [
-     0.8,
-     1.4,
+     0.9,
+     1.5,
      1.2,
      0.7,
      0.3
@@ -282,7 +282,7 @@
      0.2,
      0.3,
      0.3,
-     0.1,
+     0.2,
      0.1
     ]
    ],
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 57.4,
-     "detail": "forme : avantage Arsenal FC (31 pts) ; motivation et enjeu : avantage Arsenal FC (10 pts)",
-     "draw": 23.8,
-     "home_win": 18.8,
+     "away_win": 56.6,
+     "detail": "forme : avantage Arsenal FC (32 pts) ; motivation et enjeu : égalité",
+     "draw": 24.0,
+     "home_win": 19.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 53.1,
+     "away_win": 52.3,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 26.4,
-     "home_win": 20.5,
+     "draw": 26.6,
+     "home_win": 21.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 57.4,
-     "draw": 23.8,
-     "home_win": 18.8
+     "away_win": 56.6,
+     "draw": 24.0,
+     "home_win": 19.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 155,
+    "matches": 158,
     "with_xg": 150
    }
   },
@@ -494,7 +494,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.94 but de performance par match sur les 3 derniers, 1.13 attendu contre ces adversaires ; 0.94 but par match sur la saison",
+       "raw": "0.94 but de performance par match sur les 3 derniers, 1.14 attendu contre ces adversaires ; 0.94 but par match sur la saison",
        "value": 38,
        "weight": 7
       },
@@ -542,8 +542,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.33 but d'écart par match en seconde période",
-       "value": 40,
+       "raw": "-0.5 but d'écart par match en seconde période",
+       "value": 35,
        "weight": 6
       },
       {
@@ -574,7 +574,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 31
+     "value": 30
     },
     "motivation": {
      "components": [
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 81 % de chances en cas de victoire, 67 % en cas de défaite, soit 14 points d'écart",
-       "value": 52,
+       "raw": "objectif le plus en jeu : Maintien ; 82 % de chances en cas de victoire, 67 % en cas de défaite, soit 15 points d'écart",
+       "value": 55,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 51
+     "value": 53
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -808,7 +808,7 @@
     "points": 13,
     "points_gap": {
      "18e (premier relégable)": 1,
-     "1er": -22,
+     "1er": -24,
      "4e (dernière place en Ligue des champions)": -16,
      "6e (Europe)": -12
     },
@@ -965,8 +965,8 @@
       "Erling Haaland",
       "Martin Odegaard",
       "Mikel Arteta",
-      "Vinicius Jr",
-      "Vinicius Junior"
+      "Vinicius Junior",
+      "Vinícius Jr"
      ],
      "resume": "L'Arsenal insiste sur Vinicius selon Mundo Deportivo.",
      "ton": "neutre"
@@ -1103,7 +1103,7 @@
      "personnes": [
       "Declan Rice",
       "Havertz",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Mikel Arteta",
       "Odegaard"
      ],
@@ -1356,7 +1356,7 @@
       "Bukayo Saka",
       "Declan Rice",
       "James Maddison",
-      "Martín Zubimendi",
+      "Martin Zubimendi",
       "Mikel Arteta"
      ],
      "resume": "Zubimendi, de vuelta con el Arsenal",
@@ -1440,7 +1440,7 @@
       "Eberechi Eze",
       "Ezri Konsa",
       "Gabriel Magalhães",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Kai Havertz",
       "Martin Odegaard",
       "Martin Ødegaard",
@@ -1695,16 +1695,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 68 % de chances en cas de victoire, 50 % en cas de défaite, soit 18 points d'écart",
-       "value": 64,
+       "raw": "objectif le plus en jeu : Titre ; 60 % de chances en cas de victoire, 46 % en cas de défaite, soit 14 points d'écart",
+       "value": 51,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Crystal Palace FC (Premier League)",
+       "value": 76,
        "weight": 10
       },
       {
@@ -1743,7 +1743,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 65
+     "value": 58
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1965,7 +1965,7 @@
      "player": "Noni Madueke"
     },
     {
-     "assists": null,
+     "assists": 1,
      "competition": "PL",
      "goals": 2,
      "played": 16,
@@ -1981,23 +1981,23 @@
    ],
    "standing": {
     "competition": "Premier League",
-    "draw": 5,
-    "goal_difference": 13,
+    "draw": 4,
+    "goal_difference": 14,
     "goals_against": 12,
-    "goals_for": 25,
+    "goals_for": 26,
     "lost": 1,
     "matchday": 16,
     "played": 16,
-    "points": 35,
+    "points": 37,
     "points_gap": {
-     "18e (premier relégable)": 23,
+     "18e (premier relégable)": 25,
      "1er": 0,
-     "4e (dernière place en Ligue des champions)": 6,
-     "6e (Europe)": 10
+     "4e (dernière place en Ligue des champions)": 8,
+     "6e (Europe)": 12
     },
     "position": 1,
     "teams": 20,
-    "won": 10
+    "won": 11
    }
   }
  },
@@ -2029,5 +2029,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T16:54:03Z"
+ "updated_at": "2026-12-20T17:06:55Z"
 }
