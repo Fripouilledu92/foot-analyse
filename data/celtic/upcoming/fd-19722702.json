@@ -2,7 +2,26 @@
  "competition": "Premiership (Écosse)",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "McGregor est absent pour le match du Celtic contre Aberdeen.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "absence-mcgregor-aberdeen",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
+      "media": "Sky Sports",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Celtic",
+    "time": "2026-12-20T10:44:00Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 26,
    "matches": [
@@ -912,6 +931,21 @@
      "ton": "neutre"
     },
     {
+     "categorie": "blessure",
+     "cle": "absence-mcgregor-aberdeen",
+     "confirme": false,
+     "date": "2026-12-20",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Martin O'Neill",
+      "McGregor"
+     ],
+     "resume": "McGregor est absent pour le match du Celtic contre Aberdeen.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-kasper-hogh-meilleur-niveau",
      "confirme": false,
@@ -1616,5 +1650,5 @@
  "opponent": "Dundee United",
  "opponent_fd_id": 900282,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T10:49:57Z"
+ "updated_at": "2026-12-20T11:16:42Z"
 }
