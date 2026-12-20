@@ -174,8 +174,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 36,
-    "team": 44
+    "opponent": 37,
+    "team": 52
    }
   },
   "head_to_head": [],
@@ -191,56 +191,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.9,
-   "away_win": 48.3,
+   "away_clean_sheet": 33.5,
+   "away_win": 47.6,
    "base": {
     "away_win": 48.0,
     "draw": 25.4,
     "home_win": 26.6
    },
-   "both_score": 52.2,
+   "both_score": 52.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -8,
-    "goal_shift_pct": -0.4,
+    "goal_shift_pct": 0.7,
     "level_note": null,
-    "motivation_gap": 8
+    "motivation_gap": 15
    },
-   "draw": 25.4,
+   "draw": 25.5,
    "expected_goals": {
-    "away": 1.56,
-    "home": 1.08
+    "away": 1.54,
+    "home": 1.09
    },
-   "home_clean_sheet": 21.0,
-   "home_win": 26.3,
+   "home_clean_sheet": 21.3,
+   "home_win": 26.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.0
+     "probability": 12.1
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.1
+     "probability": 11.0
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.4
+     "probability": 9.3
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 8.7
+     "probability": 8.5
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.7
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -248,39 +248,39 @@
     "home": 13
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 49.2,
+   "over_2_5": 49.1,
    "score_grid": [
     [
      7.1,
-     11.1,
-     8.7,
-     4.5,
-     1.8
+     11.0,
+     8.5,
+     4.4,
+     1.7
     ],
     [
-     7.7,
-     12.0,
-     9.4,
-     4.9,
+     7.8,
+     12.1,
+     9.3,
+     4.8,
      1.9
     ],
     [
-     4.2,
-     6.5,
+     4.3,
+     6.6,
      5.1,
      2.6,
      1.0
     ],
     [
-     1.5,
-     2.3,
-     1.8,
+     1.6,
+     2.4,
+     1.9,
      1.0,
      0.4
     ],
     [
      0.4,
-     0.6,
+     0.7,
      0.5,
      0.3,
      0.1
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 48.4,
-     "detail": "forme : avantage FC Alverca (8 pts) ; motivation et enjeu : avantage GD Estoril Praia (8 pts)",
-     "draw": 25.3,
-     "home_win": 26.3,
+     "away_win": 47.7,
+     "detail": "forme : avantage FC Alverca (8 pts) ; motivation et enjeu : avantage GD Estoril Praia (15 pts)",
+     "draw": 25.4,
+     "home_win": 26.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 48.3,
+     "away_win": 47.6,
      "detail": "Contrôle contre Équilibré : presque neutre",
-     "draw": 25.4,
-     "home_win": 26.3,
+     "draw": 25.5,
+     "home_win": 26.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 48.4,
-     "draw": 25.3,
-     "home_win": 26.3
+     "away_win": 47.7,
+     "draw": 25.4,
+     "home_win": 26.9
     },
     "effect": "presque neutre",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 127,
+    "matches": 129,
     "with_xg": 125
    }
   },
@@ -471,7 +471,7 @@
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
        "raw": "4-2 contre Moreirense FC, buts attendus 1.67 à 0.50 ; 1-2 contre Vitória SC, buts attendus 1.07 à 0.58 ; 0-1 contre Gil Vicente FC, buts attendus 1.44 à 1.15 (estimés d’après les tirs)",
-       "value": 61,
+       "value": 62,
        "weight": 10
       },
       {
@@ -494,8 +494,8 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.53 but de performance par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 1.4 but par match sur la saison",
-       "value": 57,
+       "raw": "1.53 but de performance par match sur les 3 derniers, 1.31 attendu contre ces adversaires ; 1.4 but par match sur la saison",
+       "value": 58,
        "weight": 7
       },
       {
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 22 % de chances en cas de victoire, 9 % en cas de défaite, soit 13 points d'écart",
-       "value": 37,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 21 % de chances en cas de victoire, 7 % en cas de défaite, soit 13 points d'écart",
+       "value": 38,
        "weight": 35
       },
       {
@@ -1108,8 +1108,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 18 % de chances en cas de victoire, 9 % en cas de défaite, soit 9 points d'écart",
-       "value": 38,
+       "raw": "objectif le plus en jeu : Maintien ; 20 % de chances en cas de victoire, 8 % en cas de défaite, soit 13 points d'écart",
+       "value": 48,
        "weight": 35
       },
       {
@@ -1156,7 +1156,7 @@
      "confidence": "faible",
      "coverage_pct": 64,
      "kind": "estimation",
-     "value": 61
+     "value": 66
     },
     "rest_days": 8.0,
     "win_stats": {
@@ -1362,5 +1362,5 @@
  "opponent": "FC Alverca",
  "opponent_fd_id": 7822,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T20:49:58Z"
+ "updated_at": "2026-12-20T21:04:18Z"
 }

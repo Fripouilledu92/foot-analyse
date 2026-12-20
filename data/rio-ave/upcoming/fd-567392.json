@@ -174,8 +174,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 33,
-    "team": 61
+    "opponent": 32,
+    "team": 69
    }
   },
   "head_to_head": [],
@@ -191,51 +191,51 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.5,
-   "away_win": 19.6,
+   "away_clean_sheet": 22.0,
+   "away_win": 20.1,
    "base": {
     "away_win": 19.0,
     "draw": 27.2,
     "home_win": 53.8
    },
-   "both_score": 41.6,
+   "both_score": 41.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -11,
-    "goal_shift_pct": 2.0,
+    "goal_shift_pct": 3.4,
     "level_note": null,
-    "motivation_gap": 28
+    "motivation_gap": 37
    },
-   "draw": 27.6,
+   "draw": 27.8,
    "expected_goals": {
-    "away": 0.75,
-    "home": 1.54
+    "away": 0.76,
+    "home": 1.52
    },
-   "home_clean_sheet": 47.1,
-   "home_win": 52.8,
+   "home_clean_sheet": 46.6,
+   "home_win": 52.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 15.6
-    },
-    {
-     "away": 0,
-     "home": 2,
-     "probability": 11.9
+     "probability": 15.5
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.7
+     "probability": 11.8
+    },
+    {
+     "away": 0,
+     "home": 2,
+     "probability": 11.8
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 10.1
+     "probability": 10.2
     },
     {
      "away": 1,
@@ -248,39 +248,39 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 40.1,
+   "over_2_5": 39.9,
    "score_grid": [
     [
-     10.1,
-     7.6,
-     2.9,
-     0.7,
+     10.2,
+     7.8,
+     3.0,
+     0.8,
      0.1
     ],
     [
-     15.6,
-     11.7,
-     4.4,
-     1.1,
+     15.5,
+     11.8,
+     4.5,
+     1.2,
      0.2
     ],
     [
-     11.9,
+     11.8,
      9.0,
      3.4,
      0.9,
      0.2
     ],
     [
-     6.1,
-     4.6,
+     5.9,
+     4.5,
      1.7,
      0.4,
      0.1
     ],
     [
-     2.4,
-     1.8,
+     2.3,
+     1.7,
      0.7,
      0.2,
      0.0
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 18.3,
-     "detail": "forme : avantage Vitória SC (11 pts) ; motivation et enjeu : avantage Rio Ave FC (28 pts)",
-     "draw": 25.7,
-     "home_win": 56.0,
+     "away_win": 18.8,
+     "detail": "forme : avantage Vitória SC (11 pts) ; motivation et enjeu : avantage Rio Ave FC (37 pts)",
+     "draw": 26.0,
+     "home_win": 55.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.6,
+     "away_win": 20.1,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 27.6,
-     "home_win": 52.8,
+     "draw": 27.8,
+     "home_win": 52.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 18.3,
-     "draw": 25.7,
-     "home_win": 56.0
+     "away_win": 18.8,
+     "draw": 26.0,
+     "home_win": 55.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 127,
+    "matches": 129,
     "with_xg": 125
    }
   },
@@ -494,16 +494,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.9 but de performance par match sur les 3 derniers, 1.62 attendu contre ces adversaires ; 1.0 but par match sur la saison",
-       "value": 31,
+       "raw": "0.9 but de performance par match sur les 3 derniers, 1.61 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "value": 32,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.83 but de performance encaissé par match sur les 3 derniers, 1.19 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
-       "value": 74,
+       "raw": "0.83 but de performance encaissé par match sur les 3 derniers, 1.18 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "value": 73,
        "weight": 7
       },
       {
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 95 % en cas de défaite, soit 4 points d'écart",
-       "value": 23,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 9 % de chances en cas de victoire, 3 % en cas de défaite, soit 6 points d'écart",
+       "value": 22,
        "weight": 35
       },
       {
@@ -1526,7 +1526,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.11 but de performance par match sur les 3 derniers, 1.48 attendu contre ces adversaires ; 0.93 but par match sur la saison",
+       "raw": "1.11 but de performance par match sur les 3 derniers, 1.46 attendu contre ces adversaires ; 0.93 but par match sur la saison",
        "value": 36,
        "weight": 7
       },
@@ -1614,8 +1614,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 63 % de chances en cas de victoire, 47 % en cas de défaite, soit 17 points d'écart",
-       "value": 60,
+       "raw": "objectif le plus en jeu : Maintien ; 66 % de chances en cas de victoire, 45 % en cas de défaite, soit 20 points d'écart",
+       "value": 71,
        "weight": 35
       },
       {
@@ -1662,7 +1662,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 70
+     "value": 74
     },
     "rest_days": null,
     "win_stats": {
@@ -1855,5 +1855,5 @@
  "opponent": "Vitória SC",
  "opponent_fd_id": 5543,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T20:49:58Z"
+ "updated_at": "2026-12-20T21:04:18Z"
 }
