@@ -880,16 +880,35 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
+     "categorie": "resultat_match",
+     "cle": "liverpool-bournemouth-dec-2026",
+     "confirme": true,
+     "date": "2026-12-19",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 37,
+     "personnes": [
+      "Amine Adli",
+      "Andoni Iraola",
+      "James McConnell",
+      "Trey Nyoni",
+      "Tyler Adams"
+     ],
+     "resume": "Liverpool l'emporte contre Bournemouth.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
      "cle": "bournemouth-hull-dec-2026",
      "confirme": true,
      "date": "2026-12-19",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 9,
+     "nb_sources": 15,
      "personnes": [
       "Alex Scott",
       "Amine Adli",
+      "Antonio Silva",
       "Eli Junior Kroupi",
       "James Hill",
       "Kluivert",
@@ -898,7 +917,31 @@
       "Rayan",
       "Truffert"
      ],
-     "resume": "Bournemouth affronte Coventry en Premier League avec des changements dans le onze de départ de Marco Rose.",
+     "resume": "Analyse du match nul un partout entre Bournemouth et Coventry.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "bournemouth-coventry-dec-2026",
+     "confirme": true,
+     "date": "2026-12-19",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [],
+     "resume": "Les Cherries regretteront de ne pas avoir converti leur domination en buts supplémentaires.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "bournemouth-newcastle-dec-2026",
+     "confirme": false,
+     "date": "2026-12-19",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Bournemouth et Newcastle font match nul 1-1 en Premier League.",
      "ton": "neutre"
     },
     {
@@ -943,24 +986,6 @@
       "Victor Munoz"
      ],
      "resume": "Liverpool s'impose 4-2 face à Bournemouth grâce à un doublé de Victor Munoz en quart de finale de Carabao Cup.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "liverpool-bournemouth-dec-2026",
-     "confirme": true,
-     "date": "2026-12-17",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 29,
-     "personnes": [
-      "Amine Adli",
-      "Andoni Iraola",
-      "James McConnell",
-      "Trey Nyoni",
-      "Tyler Adams"
-     ],
-     "resume": "Liverpool l'emporte contre Bournemouth.",
      "ton": "negatif"
     },
     {
@@ -1263,9 +1288,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 75,
-       "weight": 17
+       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 67,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1517,31 +1542,31 @@
  "key": "fd-560721",
  "kickoff": "2026-12-30T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Crystal Palace FC encaisse un nombre élevé de buts par match et montre des difficultés défensives notables. L'équipe a toutefois obtenu des résultats récents corrects, dont une victoire contre Manchester United FC.",
+  "adversaire_fr": "Crystal Palace FC encaisse un nombre élevé de buts par match sur la saison et présente une défense en difficulté lors de ses derniers matchs. L'équipe à domicile montre un profil de jeu orienté vers le chaos avec beaucoup de buts.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison de la nature estimée des indicateurs de forme et de motivation. Les estimations statistiques restent incertaines malgré les tendances affichées.",
-  "confiance": "moyen",
-  "enjeux_fr": "AFC Bournemouth vise une place en Europe en se classant dans les six premiers du championnat. Crystal Palace FC lutte de son côté pour son maintien en Premier League.",
-  "facts_hash": "34ebfc493da8",
-  "generated_at": "2026-12-20T10:13:08Z",
+  "conclusion_fr": "Le niveau de confiance est faible en raison de données d'absences et de compositions non disponibles. Les estimations du modèle restent des indications simples sans certitude.",
+  "confiance": "faible",
+  "enjeux_fr": "Crystal Palace FC joue pour son maintien avec un enjeu important en cas de victoire. AFC Bournemouth vise une place en Europe dans le top six.",
+  "facts_hash": "b0609a3c0ea3",
+  "generated_at": "2026-12-20T12:20:51Z",
   "joueurs_cles": [
-   "Marcus Tavernier",
-   "Evanilson",
-   "Justin Kluivert",
-   "Alex Scott",
    "Jean-Philippe Mateta",
    "Jørgen Strand Larsen",
    "Yeremi Pino",
-   "Tyrick Mitchell"
+   "Tyrick Mitchell",
+   "Marcus Tavernier",
+   "Evanilson",
+   "Justin Kluivert",
+   "Alex Scott"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car les données de forme et de motivation reposent sur des estimations et les compositions officielles ne sont pas encore disponibles.",
-  "rapport_de_force_fr": "Crystal Palace FC possède un léger avantage sur la forme récente et l'enjeu de motivation selon les comparaisons. Cependant, AFC Bournemouth présente des statistiques globales de victoires plus solides depuis le début de la saison.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec de nombreux buts et des possibilités de part et d'autre. Les estimations donnent une légère faveur à l'équipe visiteuse pour l'issue de la rencontre."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est faible car les listes d'absents officiels et les compositions ne sont pas fournies.",
+  "rapport_de_force_fr": "Crystal Palace FC affiche un léger avantage sur la forme récente et la motivation selon les composantes comparables. Le modèle statistique estime cependant une chance de victoire supérieure pour l'équipe extérieure.",
+  "scenario_fr": "Le modèle anticipe une rencontre ouverte avec des buts des deux côtés. Les scores les plus probables incluent le match nul un partout ou une courte victoire de l'adversaire."
  },
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T12:06:09Z"
+ "updated_at": "2026-12-20T12:20:51Z"
 }
