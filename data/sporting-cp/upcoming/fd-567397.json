@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 85,
-    "team": 44
+    "opponent": 80,
+    "team": 43
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 11.2,
-   "away_win": 17.8,
+   "away_clean_sheet": 11.4,
+   "away_win": 18.1,
    "base": {
     "away_win": 23.4,
     "draw": 19.0,
     "home_win": 57.6
    },
-   "both_score": 61.5,
+   "both_score": 61.6,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -16,
-    "goal_shift_pct": -8.9,
+    "goal_shift_pct": -8.4,
     "level_note": null,
-    "motivation_gap": -41
+    "motivation_gap": -37
    },
-   "draw": 17.0,
+   "draw": 17.2,
    "expected_goals": {
-    "away": 1.18,
-    "home": 2.19
+    "away": 1.19,
+    "home": 2.17
    },
-   "home_clean_sheet": 30.7,
-   "home_win": 65.2,
+   "home_clean_sheet": 30.5,
+   "home_win": 64.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +225,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 8.3
+     "probability": 8.2
     },
     {
      "away": 0,
@@ -248,39 +248,39 @@
     "home": 14
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 65.4,
+   "over_2_5": 65.3,
    "score_grid": [
     [
-     3.4,
+     3.5,
      4.1,
      2.4,
-     0.9,
+     1.0,
      0.3
     ],
     [
      7.5,
-     8.9,
+     9.0,
      5.3,
      2.1,
      0.6
     ],
     [
-     8.3,
+     8.2,
      9.7,
-     5.7,
+     5.8,
      2.3,
      0.7
     ],
     [
-     6.0,
+     5.9,
      7.1,
      4.2,
-     1.6,
+     1.7,
      0.5
     ],
     [
-     3.3,
-     3.9,
+     3.2,
+     3.8,
      2.3,
      0.9,
      0.3
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 19.7,
-     "detail": "forme : avantage Sport Lisboa e Benfica (16 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (41 pts)",
-     "draw": 20.0,
-     "home_win": 60.3,
+     "away_win": 20.0,
+     "detail": "forme : avantage Sport Lisboa e Benfica (16 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (37 pts)",
+     "draw": 20.2,
+     "home_win": 59.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 17.8,
+     "away_win": 18.1,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 17.0,
-     "home_win": 65.2,
+     "draw": 17.2,
+     "home_win": 64.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 19.7,
-     "draw": 20.0,
-     "home_win": 60.3
+     "away_win": 20.0,
+     "draw": 20.2,
+     "home_win": 59.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 127,
+    "matches": 128,
     "with_xg": 125
    }
   },
@@ -521,7 +521,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "3.7 but de performance par match sur les 3 derniers, 1.55 attendu contre ces adversaires ; 3.0 but par match sur la saison",
+       "raw": "3.7 but de performance par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 3.0 but par match sur la saison",
        "value": 100,
        "weight": 7
       },
@@ -609,8 +609,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 47 % de chances en cas de victoire, 26 % en cas de défaite, soit 21 points d'écart",
-       "value": 72,
+       "raw": "objectif le plus en jeu : Titre ; 46 % de chances en cas de victoire, 28 % en cas de défaite, soit 18 points d'écart",
+       "value": 63,
        "weight": 35
       },
       {
@@ -657,7 +657,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 85
+     "value": 80
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -1349,7 +1349,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.15 but de performance par match sur les 3 derniers, 1.46 attendu contre ces adversaires ; 2.05 but par match sur la saison",
+       "raw": "2.15 but de performance par match sur les 3 derniers, 1.45 attendu contre ces adversaires ; 2.05 but par match sur la saison",
        "value": 77,
        "weight": 7
       },
@@ -1438,7 +1438,7 @@
        "key": "stake",
        "label": "Enjeu réel du match",
        "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 2 points d'écart",
-       "value": 16,
+       "value": 14,
        "weight": 35
       },
       {
@@ -1446,7 +1446,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : CD Santa Clara (Primeira Liga)",
-       "value": 97,
+       "value": 94,
        "weight": 10
       },
       {
@@ -1485,7 +1485,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 54
+     "value": 53
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1785,5 +1785,5 @@
  "opponent": "Sport Lisboa e Benfica",
  "opponent_fd_id": 1903,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T17:44:56Z"
+ "updated_at": "2026-12-20T17:50:46Z"
 }
