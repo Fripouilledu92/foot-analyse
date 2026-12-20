@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 50,
-    "team": 31
+    "team": 35
    },
    "motivation": {
     "confidence": "faible",
@@ -174,8 +174,8 @@
      "Ton des déclarations",
      "Confiance"
     ],
-    "opponent": 17,
-    "team": 70
+    "opponent": 21,
+    "team": 61
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 39.6,
-   "away_win": 55.1,
+   "away_clean_sheet": 40.1,
+   "away_win": 55.8,
    "base": {
     "away_win": 57.7,
     "draw": 23.5,
     "home_win": 18.8
    },
-   "both_score": 49.2,
+   "both_score": 49.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -19,
-    "goal_shift_pct": 4.2,
+    "form_gap": -15,
+    "goal_shift_pct": 3.0,
     "level_note": null,
-    "motivation_gap": 53
+    "motivation_gap": 40
    },
-   "draw": 24.3,
+   "draw": 24.1,
    "expected_goals": {
-    "away": 1.69,
-    "home": 0.93
+    "away": 1.71,
+    "home": 0.91
    },
-   "home_clean_sheet": 18.4,
-   "home_win": 20.6,
+   "home_clean_sheet": 18.1,
+   "home_win": 20.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,12 +225,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 11.4
+     "probability": 11.3
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 10.4
+     "probability": 10.6
     },
     {
      "away": 2,
@@ -240,7 +240,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 7.3
+     "probability": 7.2
     }
    ],
    "matches_used": {
@@ -248,31 +248,31 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.5,
+   "over_2_5": 48.8,
    "score_grid": [
     [
-     7.3,
+     7.2,
      12.4,
-     10.4,
-     5.9,
-     2.5
+     10.6,
+     6.0,
+     2.6
     ],
     [
-     6.8,
-     11.4,
+     6.6,
+     11.3,
      9.7,
-     5.4,
-     2.3
+     5.5,
+     2.4
     ],
     [
-     3.1,
-     5.3,
-     4.5,
+     3.0,
+     5.2,
+     4.4,
      2.5,
      1.1
     ],
     [
-     1.0,
+     0.9,
      1.6,
      1.4,
      0.8,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 55.4,
-     "detail": "forme : avantage SSC Napoli (19 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (53 pts)",
-     "draw": 24.1,
-     "home_win": 20.5,
+     "away_win": 56.1,
+     "detail": "forme : avantage SSC Napoli (15 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (40 pts)",
+     "draw": 23.9,
+     "home_win": 20.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 55.1,
+     "away_win": 55.8,
      "detail": "Contrôle contre Équilibré : presque neutre",
-     "draw": 24.3,
-     "home_win": 20.6,
+     "draw": 24.1,
+     "home_win": 20.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 55.4,
-     "draw": 24.1,
-     "home_win": 20.5
+     "away_win": 56.1,
+     "draw": 23.9,
+     "home_win": 20.0
     },
     "effect": "presque neutre",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 159,
+    "matches": 156,
     "with_xg": 150
    }
   },
@@ -674,7 +674,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
+       "raw": "0.25 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
        "value": 30,
        "weight": 5
       },
@@ -683,7 +683,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 42,
+       "value": 41,
        "weight": 5
       },
       {
@@ -738,8 +738,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 11 % de chances en cas de victoire, 8 % en cas de défaite, soit 4 points d'écart",
-       "value": 18,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 12 % de chances en cas de victoire, 4 % en cas de défaite, soit 8 points d'écart",
+       "value": 26,
        "weight": 35
       },
       {
@@ -786,7 +786,7 @@
      "confidence": "faible",
      "coverage_pct": 69,
      "kind": "estimation",
-     "value": 17
+     "value": 21
     },
     "rest_days": null,
     "win_stats": {
@@ -962,7 +962,7 @@
      "assists": null,
      "competition": "SA",
      "goals": 4,
-     "played": 12,
+     "played": 13,
      "player": "Scott McTominay"
     },
     {
@@ -976,7 +976,7 @@
      "assists": null,
      "competition": "SA",
      "goals": 3,
-     "played": 14,
+     "played": 15,
      "player": "Rasmus Højlund"
     },
     {
@@ -990,7 +990,7 @@
      "assists": 3,
      "competition": "SA",
      "goals": 2,
-     "played": 15,
+     "played": 16,
      "player": "Matteo Politano"
     }
    ],
@@ -1161,7 +1161,7 @@
       "Ismael Kone",
       "Keita",
       "Kieron Bowie",
-      "Laurientè",
+      "Laurienté",
       "Lontani",
       "Matic",
       "Muric",
@@ -1800,7 +1800,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.71 but de performance par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 0.75 but par match sur la saison",
+       "raw": "0.71 but de performance par match sur les 3 derniers, 1.69 attendu contre ces adversaires ; 0.75 but par match sur la saison",
        "value": 22,
        "weight": 7
       },
@@ -1809,7 +1809,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.89 but de performance encaissé par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
-       "value": 40,
+       "value": 41,
        "weight": 7
       },
       {
@@ -1824,7 +1824,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.42",
+       "raw": "0.2 pt par match en étant menée à la mi-temps (5 matchs), moyenne des compétitions 0.41",
        "value": 24,
        "weight": 5
       },
@@ -1832,8 +1832,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 47,
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "value": 100,
        "weight": 5
       },
       {
@@ -1848,8 +1848,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.88 but d'écart par match en seconde période",
-       "value": 24,
+       "raw": "-0.67 but d'écart par match en seconde période",
+       "value": 30,
        "weight": 6
       },
       {
@@ -1880,7 +1880,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 31
+     "value": 35
     },
     "motivation": {
      "components": [
@@ -1888,8 +1888,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 49 % de chances en cas de victoire, 27 % en cas de défaite, soit 22 points d'écart",
-       "value": 75,
+       "raw": "objectif le plus en jeu : Maintien ; 44 % de chances en cas de victoire, 27 % en cas de défaite, soit 16 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -1936,7 +1936,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 73
+     "value": 66
     },
     "rest_days": null,
     "win_stats": {
@@ -2129,5 +2129,5 @@
  "opponent": "SSC Napoli",
  "opponent_fd_id": 113,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T19:04:09Z"
+ "updated_at": "2026-12-20T19:21:11Z"
 }
