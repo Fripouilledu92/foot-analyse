@@ -1244,7 +1244,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "0.2 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.42",
+     "raw": "0.2 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.41",
      "value": 24,
      "weight": 5
     },
@@ -1268,7 +1268,7 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "-0.69 but d'écart par match en seconde période",
+     "raw": "-0.71 but d'écart par match en seconde période",
      "value": 29,
      "weight": 6
     },
@@ -1304,7 +1304,66 @@
   },
   "internal_issues": [],
   "minor_announcements": 1,
-  "motivation_next": null,
+  "motivation_next": {
+   "competition": "Primera Division",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Maintien ; 2 % de chances en cas de victoire, 0 % en cas de défaite, soit 2 points d'écart",
+     "value": 15,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "4 déclaration(s) : 1 positive(s), 3 négative(s)",
+     "value": 25,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "7 défaite(s) de suite",
+     "value": 35,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": null,
+     "value": null,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 78,
+   "home": true,
+   "kickoff": "2027-01-03T17:30:00Z",
+   "kind": "estimation",
+   "opponent": "Elche CF",
+   "value": 31
+  },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
   "quality": {
@@ -1367,7 +1426,7 @@
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 0.3
+      "probability": 0.8
      }
     ]
    }
@@ -1402,7 +1461,7 @@
     "played": 17,
     "points": 5,
     "points_gap": {
-     "18e (premier relégable)": -8,
+     "18e (premier relégable)": -9,
      "1er": -46,
      "4e (dernière place en Ligue des champions)": -26,
      "6e (Europe)": -22
@@ -1560,5 +1619,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Málaga CF",
- "updated_at": "2026-12-20T17:06:55Z"
+ "updated_at": "2026-12-20T17:37:36Z"
 }
