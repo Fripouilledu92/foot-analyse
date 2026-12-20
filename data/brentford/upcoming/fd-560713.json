@@ -159,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 31,
-    "team": 51
+    "opponent": 30,
+    "team": 52
    },
    "motivation": {
     "confidence": "faible",
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 28.6,
-   "away_win": 59.9,
+   "away_clean_sheet": 28.7,
+   "away_win": 60.3,
    "base": {
     "away_win": 57.8,
     "draw": 18.3,
     "home_win": 23.9
    },
-   "both_score": 61.3,
+   "both_score": 61.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 20,
-    "goal_shift_pct": 2.4,
+    "form_gap": 22,
+    "goal_shift_pct": 2.8,
     "level_note": null,
     "motivation_gap": -11
    },
-   "draw": 17.9,
+   "draw": 17.7,
    "expected_goals": {
-    "away": 1.95,
+    "away": 1.96,
     "home": 1.25
    },
-   "home_clean_sheet": 14.2,
-   "home_win": 22.2,
+   "home_clean_sheet": 14.1,
+   "home_win": 22.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -235,7 +235,7 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 7.7
+     "probability": 7.8
     },
     {
      "away": 3,
@@ -248,27 +248,27 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.1,
+   "over_2_5": 62.2,
    "score_grid": [
     [
-     4.1,
+     4.0,
      7.9,
-     7.7,
-     5.0,
+     7.8,
+     5.1,
      2.5
     ],
     [
-     5.1,
+     5.0,
      9.9,
      9.7,
      6.3,
      3.1
     ],
     [
-     3.2,
+     3.1,
      6.2,
-     6.1,
-     3.9,
+     6.0,
+     4.0,
      1.9
     ],
     [
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 53.7,
-     "detail": "forme : avantage Brentford FC (20 pts) ; motivation et enjeu : avantage Coventry City FC (11 pts)",
-     "draw": 22.0,
-     "home_win": 24.3,
+     "away_win": 54.0,
+     "detail": "forme : avantage Brentford FC (22 pts) ; motivation et enjeu : avantage Coventry City FC (11 pts)",
+     "draw": 21.9,
+     "home_win": 24.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 59.9,
+     "away_win": 60.3,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 17.9,
-     "home_win": 22.2,
+     "draw": 17.7,
+     "home_win": 22.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 53.7,
-     "draw": 22.0,
-     "home_win": 24.3
+     "away_win": 54.0,
+     "draw": 21.9,
+     "home_win": 24.1
     },
     "effect": "favori renforcé",
     "home": {
@@ -543,8 +543,8 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.12 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.41",
-       "value": 15,
+       "raw": "0.0 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.42",
+       "value": 0,
        "weight": 5
       },
       {
@@ -567,8 +567,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.5 but d'écart par match en seconde période",
-       "value": 35,
+       "raw": "-0.6 but d'écart par match en seconde période",
+       "value": 32,
        "weight": 6
       },
       {
@@ -599,7 +599,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 31
+     "value": 30
     },
     "motivation": {
      "components": [
@@ -1419,7 +1419,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 90,
        "weight": 5
       },
@@ -1443,8 +1443,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.38 but d'écart par match en seconde période",
-       "value": 61,
+       "raw": "0.6 but d'écart par match en seconde période",
+       "value": 68,
        "weight": 6
       },
       {
@@ -1475,7 +1475,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 49
+     "value": 50
     },
     "motivation": {
      "components": [
@@ -1807,5 +1807,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T17:37:36Z"
+ "updated_at": "2026-12-20T17:44:56Z"
 }

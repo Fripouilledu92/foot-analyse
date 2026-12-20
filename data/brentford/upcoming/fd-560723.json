@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 39,
-    "team": 51
+    "team": 52
    },
    "motivation": {
     "confidence": "faible",
@@ -192,28 +192,28 @@
   "model": {
    "available": true,
    "away_clean_sheet": 7.1,
-   "away_win": 15.3,
+   "away_win": 15.2,
    "base": {
     "away_win": 15.4,
     "draw": 16.2,
     "home_win": 68.4
    },
-   "both_score": 65.8,
+   "both_score": 65.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 12,
-    "goal_shift_pct": 0.2,
+    "form_gap": 13,
+    "goal_shift_pct": 0.4,
     "level_note": null,
     "motivation_gap": -15
    },
-   "draw": 16.2,
+   "draw": 16.1,
    "expected_goals": {
     "away": 1.23,
-    "home": 2.64
+    "home": 2.65
    },
-   "home_clean_sheet": 29.2,
-   "home_win": 68.5,
+   "home_clean_sheet": 29.3,
+   "home_win": 68.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -235,7 +235,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 6.8
+     "probability": 6.7
     },
     {
      "away": 0,
@@ -252,15 +252,15 @@
    "score_grid": [
     [
      2.1,
-     2.6,
+     2.5,
      1.6,
      0.6,
      0.2
     ],
     [
      5.5,
-     6.8,
-     4.2,
+     6.7,
+     4.1,
      1.7,
      0.5
     ],
@@ -268,18 +268,18 @@
      7.3,
      8.9,
      5.5,
-     2.3,
+     2.2,
      0.7
     ],
     [
      6.4,
      7.9,
-     4.9,
+     4.8,
      2.0,
      0.6
     ],
     [
-     4.2,
+     4.3,
      5.2,
      3.2,
      1.3,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 15.7,
-     "detail": "forme : avantage Brentford FC (12 pts) ; motivation et enjeu : avantage Crystal Palace FC (15 pts)",
-     "draw": 16.8,
-     "home_win": 67.5,
+     "away_win": 15.6,
+     "detail": "forme : avantage Brentford FC (13 pts) ; motivation et enjeu : avantage Crystal Palace FC (15 pts)",
+     "draw": 16.7,
+     "home_win": 67.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 15.3,
+     "away_win": 15.2,
      "detail": "Contrôle contre Chaos : favori renforcé",
-     "draw": 16.2,
-     "home_win": 68.5,
+     "draw": 16.1,
+     "home_win": 68.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 15.7,
-     "draw": 16.8,
-     "home_win": 67.5
+     "away_win": 15.6,
+     "draw": 16.7,
+     "home_win": 67.6
     },
     "effect": "favori renforcé",
     "home": {
@@ -549,7 +549,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.41",
+       "raw": "0.38 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
        "value": 45,
        "weight": 5
       },
@@ -557,8 +557,8 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
-       "value": 41,
+       "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "value": 48,
        "weight": 5
       },
       {
@@ -573,8 +573,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.81 but d'écart par match en seconde période",
-       "value": 26,
+       "raw": "-0.73 but d'écart par match en seconde période",
+       "value": 28,
        "weight": 6
       },
       {
@@ -1446,7 +1446,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.41",
+       "raw": "0.75 pt par match en étant menée à la mi-temps (4 matchs), moyenne des compétitions 0.42",
        "value": 90,
        "weight": 5
       },
@@ -1470,8 +1470,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "0.38 but d'écart par match en seconde période",
-       "value": 61,
+       "raw": "0.6 but d'écart par match en seconde période",
+       "value": 68,
        "weight": 6
       },
       {
@@ -1502,7 +1502,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 49
+     "value": 50
     },
     "motivation": {
      "components": [
@@ -1840,5 +1840,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T17:37:36Z"
+ "updated_at": "2026-12-20T17:44:56Z"
 }

@@ -870,15 +870,6 @@
   "form_home_last5": {
    "detail": [
     {
-     "competition": "BL1",
-     "date": "2026-11-08T16:30:00Z",
-     "goals_against": 0,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "1. FC Union Berlin",
-     "result": "V"
-    },
-    {
      "competition": "ECL",
      "date": "2026-11-26T20:00:00Z",
      "goals_against": 1,
@@ -913,25 +904,25 @@
      "home": true,
      "opponent": "Panathinaikos",
      "result": "V"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-20T14:30:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "VfB Stuttgart",
+     "result": "V"
     }
    ],
-   "goals_against": 5,
+   "goals_against": 6,
    "goals_for": 9,
    "matches": 5,
    "points": 11,
-   "sequence": "VVNNV"
+   "sequence": "VNNVV"
   },
   "form_last5": {
    "detail": [
-    {
-     "competition": "BL1",
-     "date": "2026-11-29T14:30:00Z",
-     "goals_against": 2,
-     "goals_for": 2,
-     "home": true,
-     "opponent": "RB Leipzig",
-     "result": "N"
-    },
     {
      "competition": "BL1",
      "date": "2026-12-05T14:30:00Z",
@@ -967,67 +958,76 @@
      "home": false,
      "opponent": "Kauno Žalgiris",
      "result": "V"
+    },
+    {
+     "competition": "BL1",
+     "date": "2026-12-20T14:30:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": true,
+     "opponent": "VfB Stuttgart",
+     "result": "V"
     }
    ],
-   "goals_against": 5,
+   "goals_against": 4,
    "goals_for": 12,
    "matches": 5,
-   "points": 11,
-   "sequence": "NNVVV"
+   "points": 13,
+   "sequence": "NVVVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-17T20:00:00Z",
-    "match": "3-0 contre Kauno Žalgiris",
-    "value": 64
+    "date": "2026-12-20T14:30:00Z",
+    "match": "2-1 contre VfB Stuttgart",
+    "value": 71
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "9 pts sur 9 ; adversaires : Panathinaikos (faible), 1. FSV Mainz 05 (moyen), Kauno Žalgiris (faible)",
-     "value": 94,
+     "raw": "9 pts sur 9 ; adversaires : 1. FSV Mainz 05 (moyen), Kauno Žalgiris (faible), VfB Stuttgart (moyen)",
+     "value": 97,
      "weight": 14
     },
     {
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-1 contre Panathinaikos, buts attendus inconnus ; 4-1 contre 1. FSV Mainz 05, buts attendus 1.89 à 0.80 ; 3-0 contre Kauno Žalgiris, buts attendus inconnus",
-     "value": 74,
+     "raw": "4-1 contre 1. FSV Mainz 05, buts attendus 1.89 à 0.80 ; 3-0 contre Kauno Žalgiris, buts attendus inconnus ; 2-1 contre VfB Stuttgart, buts attendus inconnus",
+     "value": 82,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.12 pt par match sur 17 matchs",
-     "value": 71,
+     "raw": "2.17 pt par match sur 18 matchs",
+     "value": 72,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 84/100 sur les 3 derniers matchs, 60/100 sur les 3 d'avant",
-     "value": 73,
+     "raw": "performance 89/100 sur les 3 derniers matchs, 55/100 sur les 3 d'avant",
+     "value": 79,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.65 but de performance par match sur les 3 derniers, 2.08 attendu contre ces adversaires ; 2.06 but par match sur la saison",
-     "value": 68,
+     "raw": "2.65 but de performance par match sur les 3 derniers, 1.88 attendu contre ces adversaires ; 2.06 but par match sur la saison",
+     "value": 74,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.63 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.12 encaissé par match sur la saison",
-     "value": 88,
+     "raw": "0.63 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.11 encaissé par match sur la saison",
+     "value": 90,
      "weight": 7
     },
     {
@@ -1042,7 +1042,7 @@
      "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
      "key": "comeback",
      "label": "Mental · réaction quand l'équipe est menée",
-     "raw": "1.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
+     "raw": "1.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
      "value": 100,
      "weight": 5
     },
@@ -1050,8 +1050,8 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
-     "value": 66,
+     "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+     "value": 72,
      "weight": 5
     },
     {
@@ -1066,8 +1066,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.77 but d'écart par match en seconde période",
-     "value": 73,
+     "raw": "0.71 but d'écart par match en seconde période",
+     "value": 71,
      "weight": 6
     },
     {
@@ -1090,15 +1090,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 72
+   "value": 74
   },
   "internal_issues": [],
   "minor_announcements": 10,
@@ -1251,17 +1251,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 13.9
+      "probability": 18.0
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 79.5
+      "probability": 84.9
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 98.9
+      "probability": 99.2
      },
      {
       "key": "safe",
@@ -1272,10 +1272,10 @@
    }
   },
   "season_record": {
-   "goals_against": 19,
-   "goals_for": 35,
-   "played": 17,
-   "sequence": "VVVNVDDDVVVVNNVVV"
+   "goals_against": 20,
+   "goals_for": 37,
+   "played": 18,
+   "sequence": "VVVNVDDDVVVVNNVVVV"
   },
   "staff": {
    "coach": "J. Schuster",
@@ -1355,18 +1355,18 @@
    },
    "by_competition": {
     "BL1": {
-     "clean_sheet_pct": 30.8,
+     "clean_sheet_pct": 28.6,
      "draw": 3,
      "failed_to_score_pct": 0.0,
-     "goals_against_per_game": 1.08,
-     "goals_for_per_game": 2.15,
+     "goals_against_per_game": 1.07,
+     "goals_for_per_game": 2.14,
      "lost": 2,
-     "played": 13,
-     "points_per_game": 2.08,
-     "scored_2_plus_pct": 61.5,
-     "unbeaten_pct": 84.6,
-     "win_pct": 61.5,
-     "won": 8
+     "played": 14,
+     "points_per_game": 2.14,
+     "scored_2_plus_pct": 64.3,
+     "unbeaten_pct": 85.7,
+     "win_pct": 64.3,
+     "won": 9
     },
     "ECL": {
      "clean_sheet_pct": 25.0,
@@ -1384,82 +1384,82 @@
     }
    },
    "home": {
-    "clean_sheet_pct": 22.2,
+    "clean_sheet_pct": 20.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.11,
-    "goals_for_per_game": 2.33,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.3,
     "lost": 1,
-    "played": 9,
-    "points_per_game": 2.22,
-    "scored_2_plus_pct": 77.8,
-    "unbeaten_pct": 88.9,
-    "win_pct": 66.7,
-    "won": 6
+    "played": 10,
+    "points_per_game": 2.3,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 90.0,
+    "win_pct": 70.0,
+    "won": 7
    },
    "last10": {
     "clean_sheet_pct": 30.0,
     "draw": 2,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
-    "goals_for_per_game": 2.0,
-    "lost": 1,
+    "goals_against_per_game": 0.8,
+    "goals_for_per_game": 2.1,
+    "lost": 0,
     "played": 10,
-    "points_per_game": 2.3,
-    "scored_2_plus_pct": 70.0,
-    "unbeaten_pct": 90.0,
-    "win_pct": 70.0,
-    "won": 7
+    "points_per_game": 2.6,
+    "scored_2_plus_pct": 80.0,
+    "unbeaten_pct": 100.0,
+    "win_pct": 80.0,
+    "won": 8
    },
    "last5": {
     "clean_sheet_pct": 20.0,
-    "draw": 2,
+    "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.0,
+    "goals_against_per_game": 0.8,
     "goals_for_per_game": 2.4,
     "lost": 0,
     "played": 5,
-    "points_per_game": 2.2,
+    "points_per_game": 2.6,
     "scored_2_plus_pct": 80.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 60.0,
-    "won": 3
+    "win_pct": 80.0,
+    "won": 4
    },
    "overall": {
-    "clean_sheet_pct": 29.4,
+    "clean_sheet_pct": 27.8,
     "draw": 3,
-    "failed_to_score_pct": 5.9,
-    "goals_against_per_game": 1.12,
+    "failed_to_score_pct": 5.6,
+    "goals_against_per_game": 1.11,
     "goals_for_per_game": 2.06,
     "lost": 3,
-    "played": 17,
-    "points_per_game": 2.12,
-    "scored_2_plus_pct": 64.7,
-    "unbeaten_pct": 82.4,
-    "win_pct": 64.7,
-    "won": 11
+    "played": 18,
+    "points_per_game": 2.17,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 83.3,
+    "win_pct": 66.7,
+    "won": 12
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 9,
+    "current_unbeaten": 10,
     "current_winless": 0,
-    "current_wins": 3,
-    "longest_unbeaten": 9,
+    "current_wins": 4,
+    "longest_unbeaten": 10,
     "longest_wins": 4
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 50.0,
+    "clean_sheet_pct": 42.9,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 0.5,
-    "goals_for_per_game": 2.5,
+    "goals_against_per_game": 0.57,
+    "goals_for_per_game": 2.43,
     "lost": 0,
-    "played": 6,
-    "points_per_game": 2.67,
-    "scored_2_plus_pct": 66.7,
+    "played": 7,
+    "points_per_game": 2.71,
+    "scored_2_plus_pct": 71.4,
     "unbeaten_pct": 100.0,
-    "win_pct": 83.3,
-    "won": 5
+    "win_pct": 85.7,
+    "won": 6
    },
    "vs_top_half": {
     "clean_sheet_pct": 14.3,
@@ -1492,5 +1492,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SC Freiburg",
- "updated_at": "2026-12-20T17:37:36Z"
+ "updated_at": "2026-12-20T17:44:56Z"
 }
