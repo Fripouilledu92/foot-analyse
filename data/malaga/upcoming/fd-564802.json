@@ -191,14 +191,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.9,
-   "away_win": 50.7,
+   "away_clean_sheet": 32.3,
+   "away_win": 48.9,
    "base": {
-    "away_win": 44.6,
+    "away_win": 42.8,
     "draw": 25.5,
-    "home_win": 29.9
+    "home_win": 31.7
    },
-   "both_score": 53.6,
+   "both_score": 54.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -207,13 +207,13 @@
     "level_note": null,
     "motivation_gap": -42
    },
-   "draw": 24.5,
+   "draw": 24.7,
    "expected_goals": {
-    "away": 1.66,
-    "home": 1.08
+    "away": 1.63,
+    "home": 1.13
    },
-   "home_clean_sheet": 19.0,
-   "home_win": 24.8,
+   "home_clean_sheet": 19.5,
+   "home_win": 26.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,87 +225,87 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 10.7
+     "probability": 10.3
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.6
+     "probability": 9.5
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 8.9
+     "probability": 8.4
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 7.0
+     "probability": 7.1
     }
    ],
    "matches_used": {
-    "away": 16,
-    "home": 16
+    "away": 17,
+    "home": 17
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 51.8,
+   "over_2_5": 52.2,
    "score_grid": [
     [
-     6.4,
-     10.7,
-     8.9,
-     4.9,
-     2.0
-    ],
-    [
-     7.0,
-     11.6,
-     9.6,
-     5.3,
-     2.2
-    ],
-    [
-     3.8,
      6.3,
+     10.3,
+     8.4,
+     4.6,
+     1.9
+    ],
+    [
+     7.1,
+     11.6,
+     9.5,
      5.2,
+     2.1
+    ],
+    [
+     4.0,
+     6.6,
+     5.4,
      2.9,
      1.2
     ],
     [
-     1.4,
-     2.3,
-     1.9,
-     1.0,
-     0.4
+     1.5,
+     2.5,
+     2.0,
+     1.1,
+     0.5
     ],
     [
      0.4,
+     0.7,
      0.6,
-     0.5,
      0.3,
      0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 44.7,
+     "away_win": 42.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 25.4,
-     "home_win": 29.9,
+     "home_win": 31.7,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 50.9,
+     "away_win": 49.1,
      "detail": "forme : avantage Elche CF (16 pts) ; motivation et enjeu : avantage Elche CF (42 pts)",
-     "draw": 24.4,
-     "home_win": 24.7,
+     "draw": 24.6,
+     "home_win": 26.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 50.7,
+     "away_win": 48.9,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 24.5,
-     "home_win": 24.8,
+     "draw": 24.7,
+     "home_win": 26.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 50.9,
-     "draw": 24.4,
-     "home_win": 24.7
+     "away_win": 49.1,
+     "draw": 24.6,
+     "home_win": 26.4
     },
     "effect": "presque neutre",
     "home": {
@@ -518,7 +518,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.14 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.41",
+       "raw": "0.14 pt par match en étant menée à la mi-temps (7 matchs), moyenne des compétitions 0.42",
        "value": 17,
        "weight": 5
       },
@@ -526,7 +526,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.42",
+       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -833,17 +833,31 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "contrat-sergio-akieme",
+     "confirme": false,
+     "date": "2026-12-21",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Sergio Akieme"
+     ],
+     "resume": "Le Málaga annonce le recrutement en prêt jusqu'en 2027 du défenseur Sergio Akieme en provenance de Rennes.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-rayo-malaga-3-2",
      "confirme": true,
      "date": "2026-12-20",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 3,
+     "nb_sources": 4,
      "personnes": [
       "Nino"
      ],
-     "resume": "Malgré un doublé de Nino, Málaga s'incline 3-2 sur la pelouse du Rayo Vallecano et reste englué à la dernière place.",
+     "resume": "Le Rayo s'impose 3-2 face à Málaga en remontant le score, enfonçant un peu plus le club andalou à la dernière place.",
      "ton": "negatif"
     },
     {
@@ -860,20 +874,6 @@
      ],
      "resume": "Suivez le match en direct entre le Rayo Vallecano et Malaga en Liga EA Sports.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "contrat-sergio-akieme",
-     "confirme": false,
-     "date": "2026-12-19",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Sergio Akieme"
-     ],
-     "resume": "Sergio Akieme est proche d'un prêt à Málaga, Stade de Reims le libère.",
-     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1178,21 +1178,6 @@
      ],
      "resume": "Adrian Niño signe le meilleur début de saison buteur de Malaga en Liga depuis Salva Ballesta malgré la défaite.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-carlos-dotor-sevilla-malaga",
-     "confirme": false,
-     "date": "2026-12-07",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Carlos Dotor",
-      "Juanfran Funes"
-     ],
-     "resume": "Le milieu Carlos Dotor est le principal forfait de Malaga pour le déplacement sur la pelouse du Séville FC après s'être blessé en Coupe.",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -1373,7 +1358,7 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.2 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.41",
+       "raw": "0.2 pt par match en étant menée à la mi-temps (10 matchs), moyenne des compétitions 0.42",
        "value": 24,
        "weight": 5
       },
@@ -1381,7 +1366,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.42",
+       "raw": "0.5 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
        "value": 10,
        "weight": 5
       },
@@ -1685,5 +1670,5 @@
  "opponent": "Elche CF",
  "opponent_fd_id": 285,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T23:36:05Z"
+ "updated_at": "2026-12-21T13:18:22Z"
 }

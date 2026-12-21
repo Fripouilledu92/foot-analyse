@@ -191,14 +191,14 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 42.6,
-   "away_win": 53.8,
+   "away_clean_sheet": 40.4,
+   "away_win": 52.9,
    "base": {
-    "away_win": 48.9,
-    "draw": 27.5,
-    "home_win": 23.6
+    "away_win": 48.0,
+    "draw": 27.3,
+    "home_win": 24.7
    },
-   "both_score": 47.4,
+   "both_score": 49.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -207,30 +207,30 @@
     "level_note": null,
     "motivation_gap": 12
    },
-   "draw": 26.2,
+   "draw": 26.1,
    "expected_goals": {
-    "away": 1.74,
-    "home": 0.85
+    "away": 1.75,
+    "home": 0.91
    },
-   "home_clean_sheet": 17.6,
-   "home_win": 20.0,
+   "home_clean_sheet": 17.3,
+   "home_win": 21.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 0,
-     "probability": 13.0
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 11.3
+     "probability": 12.3
     },
     {
      "away": 1,
      "home": 1,
      "probability": 11.1
+    },
+    {
+     "away": 2,
+     "home": 0,
+     "probability": 10.8
     },
     {
      "away": 2,
@@ -240,72 +240,72 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 7.5
+     "probability": 7.0
     }
    ],
    "matches_used": {
-    "away": 15,
+    "away": 16,
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.0,
+   "over_2_5": 49.6,
    "score_grid": [
     [
-     7.5,
-     13.0,
-     11.3,
-     6.6,
-     2.9
+     7.0,
+     12.3,
+     10.8,
+     6.3,
+     2.7
     ],
     [
      6.4,
      11.1,
      9.7,
-     5.6,
-     2.4
+     5.7,
+     2.5
     ],
     [
-     2.7,
-     4.7,
-     4.1,
-     2.4,
-     1.0
+     2.9,
+     5.0,
+     4.4,
+     2.6,
+     1.1
     ],
     [
+     0.9,
+     1.5,
+     1.3,
      0.8,
-     1.4,
-     1.2,
-     0.7,
      0.3
     ],
     [
      0.2,
      0.3,
      0.3,
-     0.1,
+     0.2,
      0.1
     ]
    ],
    "steps": [
     {
-     "away_win": 52.6,
+     "away_win": 51.4,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 25.2,
-     "home_win": 22.3,
+     "draw": 25.0,
+     "home_win": 23.5,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 58.4,
+     "away_win": 57.3,
      "detail": "forme : avantage Arsenal FC (37 pts) ; motivation et enjeu : avantage Arsenal FC (12 pts)",
-     "draw": 23.5,
-     "home_win": 18.2,
+     "draw": 23.4,
+     "home_win": 19.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 53.8,
+     "away_win": 52.9,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 26.2,
-     "home_win": 20.0,
+     "draw": 26.1,
+     "home_win": 21.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 58.4,
-     "draw": 23.5,
-     "home_win": 18.2
+     "away_win": 57.3,
+     "draw": 23.4,
+     "home_win": 19.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -518,15 +518,15 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
-       "value": 41,
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "value": 40,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.42",
+       "raw": "1.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 26,
        "weight": 5
       },
@@ -1576,15 +1576,15 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.41",
-       "value": 41,
+       "raw": "0.33 pt par match en étant menée à la mi-temps (3 matchs), moyenne des compétitions 0.42",
+       "value": 40,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.42",
+       "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -1656,8 +1656,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "14 déclaration(s) : 8 positive(s), 1 négative(s)",
-       "value": 75,
+       "raw": "13 déclaration(s) : 7 positive(s), 1 négative(s)",
+       "value": 73,
        "weight": 25
       },
       {
@@ -1688,7 +1688,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 66
+     "value": 65
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1974,5 +1974,5 @@
  "opponent": "Fulham FC",
  "opponent_fd_id": 63,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-20T23:36:05Z"
+ "updated_at": "2026-12-21T13:18:22Z"
 }
