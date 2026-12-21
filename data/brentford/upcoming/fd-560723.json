@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 64,
-    "team": 40
+    "opponent": 61,
+    "team": 45
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 7.2,
-   "away_win": 16.1,
+   "away_clean_sheet": 7.0,
+   "away_win": 15.5,
    "base": {
     "away_win": 15.5,
     "draw": 16.2,
     "home_win": 68.3
    },
-   "both_score": 66.7,
+   "both_score": 66.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 12,
-    "goal_shift_pct": -1.2,
+    "goal_shift_pct": 0.0,
     "level_note": null,
-    "motivation_gap": -24
+    "motivation_gap": -16
    },
-   "draw": 16.5,
+   "draw": 16.2,
    "expected_goals": {
-    "away": 1.27,
-    "home": 2.63
+    "away": 1.25,
+    "home": 2.66
    },
-   "home_clean_sheet": 28.1,
-   "home_win": 67.4,
+   "home_clean_sheet": 28.5,
+   "home_win": 68.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,22 +225,22 @@
     {
      "away": 1,
      "home": 3,
-     "probability": 7.8
+     "probability": 7.9
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 7.0
+     "probability": 7.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 6.8
+     "probability": 6.7
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 6.2
+     "probability": 6.3
     }
    ],
    "matches_used": {
@@ -248,39 +248,39 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 74.6,
+   "over_2_5": 74.9,
    "score_grid": [
     [
      2.0,
-     2.6,
+     2.5,
      1.6,
      0.7,
      0.2
     ],
     [
      5.3,
-     6.8,
-     4.3,
-     1.8,
-     0.6
+     6.7,
+     4.2,
+     1.7,
+     0.5
     ],
     [
-     7.0,
+     7.1,
      8.9,
-     5.7,
-     2.4,
-     0.8
-    ],
-    [
-     6.2,
-     7.8,
-     5.0,
-     2.1,
+     5.6,
+     2.3,
      0.7
     ],
     [
-     4.0,
-     5.1,
+     6.3,
+     7.9,
+     4.9,
+     2.1,
+     0.6
+    ],
+    [
+     4.2,
+     5.2,
      3.3,
      1.4,
      0.4
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 16.5,
-     "detail": "forme : avantage Brentford FC (12 pts) ; motivation et enjeu : avantage Crystal Palace FC (24 pts)",
-     "draw": 17.1,
-     "home_win": 66.4,
+     "away_win": 15.9,
+     "detail": "forme : avantage Brentford FC (12 pts) ; motivation et enjeu : avantage Crystal Palace FC (16 pts)",
+     "draw": 16.8,
+     "home_win": 67.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 16.1,
+     "away_win": 15.5,
      "detail": "Contrôle contre Chaos : favori renforcé",
-     "draw": 16.5,
-     "home_win": 67.4,
+     "draw": 16.2,
+     "home_win": 68.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 16.5,
-     "draw": 17.1,
-     "home_win": 66.4
+     "away_win": 15.9,
+     "draw": 16.8,
+     "home_win": 67.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 159,
+    "matches": 160,
     "with_xg": 150
    }
   },
@@ -526,7 +526,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "1.98 but de performance par match sur les 3 derniers, 1.95 attendu contre ces adversaires ; 1.59 but par match sur la saison",
-       "value": 52,
+       "value": 53,
        "weight": 7
       },
       {
@@ -613,8 +613,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 58 % de chances en cas de victoire, 35 % en cas de défaite, soit 23 points d'écart",
-       "value": 78,
+       "raw": "objectif le plus en jeu : Maintien ; 54 % de chances en cas de victoire, 33 % en cas de défaite, soit 21 points d'écart",
+       "value": 73,
        "weight": 35
       },
       {
@@ -661,7 +661,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 64
+     "value": 61
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -775,29 +775,29 @@
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 0.0,
-      "draw": 2,
-      "failed_to_score_pct": 22.2,
-      "goals_against_per_game": 2.11,
-      "goals_for_per_game": 1.89,
+      "draw": 1,
+      "failed_to_score_pct": 25.0,
+      "goals_against_per_game": 2.0,
+      "goals_for_per_game": 1.75,
       "lost": 4,
-      "played": 9,
-      "points_per_game": 1.22,
-      "scored_2_plus_pct": 77.8,
-      "unbeaten_pct": 55.6,
-      "win_pct": 33.3,
+      "played": 8,
+      "points_per_game": 1.25,
+      "scored_2_plus_pct": 75.0,
+      "unbeaten_pct": 50.0,
+      "win_pct": 37.5,
       "won": 3
      },
      "vs_top_half": {
-      "clean_sheet_pct": 14.3,
-      "draw": 1,
-      "failed_to_score_pct": 42.9,
-      "goals_against_per_game": 2.71,
-      "goals_for_per_game": 0.71,
+      "clean_sheet_pct": 12.5,
+      "draw": 2,
+      "failed_to_score_pct": 37.5,
+      "goals_against_per_game": 2.75,
+      "goals_for_per_game": 1.0,
       "lost": 6,
-      "played": 7,
-      "points_per_game": 0.14,
-      "scored_2_plus_pct": 14.3,
-      "unbeaten_pct": 14.3,
+      "played": 8,
+      "points_per_game": 0.25,
+      "scored_2_plus_pct": 25.0,
+      "unbeaten_pct": 25.0,
       "win_pct": 0.0,
       "won": 0
      }
@@ -1446,7 +1446,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "2.23 but de performance encaissé par match sur les 3 derniers, 1.44 attendu contre ces adversaires ; 1.06 encaissé par match sur la saison",
-       "value": 39,
+       "value": 38,
        "weight": 7
       },
       {
@@ -1470,7 +1470,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.29 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
-       "value": 48,
+       "value": 47,
        "weight": 5
       },
       {
@@ -1525,8 +1525,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 42 % de chances en cas de victoire, 30 % en cas de défaite, soit 12 points d'écart",
-       "value": 42,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 43 % de chances en cas de victoire, 28 % en cas de défaite, soit 15 points d'écart",
+       "value": 51,
        "weight": 35
       },
       {
@@ -1534,7 +1534,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Coventry City FC (Premier League)",
-       "value": 72,
+       "value": 96,
        "weight": 10
       },
       {
@@ -1573,7 +1573,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 57
+     "value": 62
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1856,5 +1856,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T22:17:56Z"
+ "updated_at": "2026-12-21T22:38:09Z"
 }

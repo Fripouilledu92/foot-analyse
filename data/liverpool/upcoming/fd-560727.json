@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 58,
-    "team": 51
+    "opponent": 50,
+    "team": 45
    }
   },
   "head_to_head": [],
@@ -192,28 +192,28 @@
   "model": {
    "available": true,
    "away_clean_sheet": 9.5,
-   "away_win": 9.1,
+   "away_win": 9.0,
    "base": {
     "away_win": 11.2,
     "draw": 15.3,
     "home_win": 73.5
    },
-   "both_score": 50.3,
+   "both_score": 50.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 36,
-    "goal_shift_pct": 6.3,
+    "goal_shift_pct": 6.7,
     "level_note": null,
-    "motivation_gap": -7
+    "motivation_gap": -5
    },
-   "draw": 13.5,
+   "draw": 13.4,
    "expected_goals": {
     "away": 0.81,
-    "home": 2.35
+    "home": 2.36
    },
-   "home_clean_sheet": 44.4,
-   "home_win": 77.4,
+   "home_clean_sheet": 44.5,
+   "home_win": 77.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,7 +225,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 10.0
+     "probability": 9.9
     },
     {
      "away": 1,
@@ -240,7 +240,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 8.1
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -248,7 +248,7 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 61.2,
+   "over_2_5": 61.3,
    "score_grid": [
     [
      4.2,
@@ -258,8 +258,8 @@
      0.1
     ],
     [
-     10.0,
-     8.1,
+     9.9,
+     8.0,
      3.3,
      0.9,
      0.2
@@ -267,13 +267,13 @@
     [
      11.7,
      9.5,
-     3.9,
+     3.8,
      1.0,
      0.2
     ],
     [
      9.2,
-     7.4,
+     7.5,
      3.0,
      0.8,
      0.2
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.2,
-     "detail": "forme : avantage Liverpool FC (36 pts) ; motivation et enjeu : avantage Coventry City FC (7 pts)",
-     "draw": 17.1,
-     "home_win": 71.7,
+     "away_win": 11.1,
+     "detail": "forme : avantage Liverpool FC (36 pts) ; motivation et enjeu : avantage Coventry City FC (5 pts)",
+     "draw": 17.0,
+     "home_win": 71.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 9.1,
+     "away_win": 9.0,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 13.5,
-     "home_win": 77.4,
+     "draw": 13.4,
+     "home_win": 77.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 11.2,
-     "draw": 17.1,
-     "home_win": 71.7
+     "away_win": 11.1,
+     "draw": 17.0,
+     "home_win": 71.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 159,
+    "matches": 160,
     "with_xg": 150
    }
   },
@@ -519,7 +519,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.84 but de performance par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.06 but par match sur la saison",
+       "raw": "0.84 but de performance par match sur les 3 derniers, 1.57 attendu contre ces adversaires ; 1.06 but par match sur la saison",
        "value": 31,
        "weight": 7
       },
@@ -607,8 +607,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 68 % de chances en cas de victoire, 49 % en cas de défaite, soit 19 points d'écart",
-       "value": 68,
+       "raw": "objectif le plus en jeu : Maintien ; 65 % de chances en cas de victoire, 50 % en cas de défaite, soit 15 points d'écart",
+       "value": 55,
        "weight": 35
       },
       {
@@ -655,7 +655,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 58
+     "value": 50
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -755,29 +755,29 @@
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 22.2,
-      "draw": 0,
-      "failed_to_score_pct": 22.2,
-      "goals_against_per_game": 2.11,
-      "goals_for_per_game": 1.33,
-      "lost": 5,
+      "draw": 1,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 1.56,
+      "goals_for_per_game": 1.44,
+      "lost": 4,
       "played": 9,
-      "points_per_game": 1.33,
+      "points_per_game": 1.44,
       "scored_2_plus_pct": 33.3,
-      "unbeaten_pct": 44.4,
+      "unbeaten_pct": 55.6,
       "win_pct": 44.4,
       "won": 4
      },
      "vs_top_half": {
       "clean_sheet_pct": 0.0,
-      "draw": 1,
-      "failed_to_score_pct": 71.4,
-      "goals_against_per_game": 2.14,
-      "goals_for_per_game": 0.71,
-      "lost": 5,
+      "draw": 0,
+      "failed_to_score_pct": 85.7,
+      "goals_against_per_game": 2.86,
+      "goals_for_per_game": 0.57,
+      "lost": 6,
       "played": 7,
-      "points_per_game": 0.57,
+      "points_per_game": 0.43,
       "scored_2_plus_pct": 14.3,
-      "unbeaten_pct": 28.6,
+      "unbeaten_pct": 14.3,
       "win_pct": 14.3,
       "won": 1
      }
@@ -964,7 +964,7 @@
       "Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitiké",
+      "Hugo Ekitike",
       "Leoni",
       "Meunier"
      ],
@@ -1056,7 +1056,7 @@
      "nb_sources": 5,
      "personnes": [
       "Andoni Iraola",
-      "Victor Munoz"
+      "Victor Muñoz"
      ],
      "resume": "Liverpool atteint les demi-finales de la League Cup en éliminant Bournemouth 4-2 grâce à un doublé de Victor Muñoz.",
      "ton": "positif"
@@ -1596,7 +1596,7 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 64/100 sur les 3 derniers matchs, 47/100 sur les 3 d'avant",
-       "value": 62,
+       "value": 63,
        "weight": 6
       },
       {
@@ -1691,8 +1691,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 37 % de chances en cas de victoire, 20 % en cas de défaite, soit 16 points d'écart",
-       "value": 54,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 36 % de chances en cas de victoire, 24 % en cas de défaite, soit 12 points d'écart",
+       "value": 43,
        "weight": 35
       },
       {
@@ -1700,7 +1700,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Aston Villa FC (Premier League)",
-       "value": 97,
+       "value": 85,
        "weight": 10
       },
       {
@@ -1739,7 +1739,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 56
+     "value": 51
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1852,32 +1852,32 @@
       "longest_wins": 4
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 37.5,
+      "clean_sheet_pct": 44.4,
       "draw": 3,
-      "failed_to_score_pct": 12.5,
-      "goals_against_per_game": 0.75,
-      "goals_for_per_game": 2.0,
+      "failed_to_score_pct": 11.1,
+      "goals_against_per_game": 0.67,
+      "goals_for_per_game": 1.89,
       "lost": 0,
-      "played": 8,
-      "points_per_game": 2.25,
-      "scored_2_plus_pct": 75.0,
+      "played": 9,
+      "points_per_game": 2.33,
+      "scored_2_plus_pct": 66.7,
       "unbeaten_pct": 100.0,
-      "win_pct": 62.5,
-      "won": 5
+      "win_pct": 66.7,
+      "won": 6
      },
      "vs_top_half": {
-      "clean_sheet_pct": 37.5,
+      "clean_sheet_pct": 28.6,
       "draw": 2,
-      "failed_to_score_pct": 50.0,
-      "goals_against_per_game": 1.25,
-      "goals_for_per_game": 0.88,
+      "failed_to_score_pct": 57.1,
+      "goals_against_per_game": 1.43,
+      "goals_for_per_game": 0.86,
       "lost": 3,
-      "played": 8,
-      "points_per_game": 1.38,
-      "scored_2_plus_pct": 37.5,
-      "unbeaten_pct": 62.5,
-      "win_pct": 37.5,
-      "won": 3
+      "played": 7,
+      "points_per_game": 1.14,
+      "scored_2_plus_pct": 42.9,
+      "unbeaten_pct": 57.1,
+      "win_pct": 28.6,
+      "won": 2
      }
     }
    },
@@ -2032,5 +2032,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T22:17:56Z"
+ "updated_at": "2026-12-21T22:38:09Z"
 }
