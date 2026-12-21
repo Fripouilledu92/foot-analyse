@@ -221,8 +221,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 29,
-    "team": 67
+    "opponent": 27,
+    "team": 60
    }
   },
   "head_to_head": [],
@@ -238,51 +238,51 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.3,
-   "away_win": 19.5,
+   "away_clean_sheet": 21.1,
+   "away_win": 19.3,
    "base": {
     "away_win": 18.8,
     "draw": 27.2,
     "home_win": 54.0
    },
-   "both_score": 41.6,
+   "both_score": 41.5,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -19,
-    "goal_shift_pct": 1.9,
+    "goal_shift_pct": 1.2,
     "level_note": null,
-    "motivation_gap": 38
+    "motivation_gap": 33
    },
-   "draw": 27.5,
+   "draw": 27.3,
    "expected_goals": {
     "away": 0.75,
-    "home": 1.55
+    "home": 1.56
    },
-   "home_clean_sheet": 47.2,
-   "home_win": 53.0,
+   "home_clean_sheet": 47.5,
+   "home_win": 53.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 15.5
+     "probability": 15.6
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 12.0
+     "probability": 12.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 11.7
+     "probability": 11.6
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 10.1
+     "probability": 10.0
     },
     {
      "away": 1,
@@ -295,38 +295,38 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 40.3,
+   "over_2_5": 40.5,
    "score_grid": [
     [
-     10.1,
-     7.6,
+     10.0,
+     7.5,
      2.8,
      0.7,
      0.1
     ],
     [
-     15.5,
-     11.7,
-     4.4,
+     15.6,
+     11.6,
+     4.3,
      1.1,
      0.2
     ],
     [
-     12.0,
+     12.1,
      9.0,
      3.4,
      0.8,
      0.2
     ],
     [
-     6.2,
+     6.3,
      4.7,
      1.7,
      0.4,
      0.1
     ],
     [
-     2.4,
+     2.5,
      1.8,
      0.7,
      0.2,
@@ -342,17 +342,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 18.1,
-     "detail": "forme : avantage Vitória SC (19 pts) ; motivation et enjeu : avantage Rio Ave FC (38 pts)",
-     "draw": 25.6,
-     "home_win": 56.3,
+     "away_win": 17.8,
+     "detail": "forme : avantage Vitória SC (19 pts) ; motivation et enjeu : avantage Rio Ave FC (33 pts)",
+     "draw": 25.4,
+     "home_win": 56.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.5,
+     "away_win": 19.3,
      "detail": "Verrou contre Équilibré : résultat plus incertain",
-     "draw": 27.5,
-     "home_win": 53.0,
+     "draw": 27.3,
+     "home_win": 53.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -365,9 +365,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 18.1,
-     "draw": 25.6,
-     "home_win": 56.3
+     "away_win": 17.8,
+     "draw": 25.4,
+     "home_win": 56.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -379,7 +379,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 131,
+    "matches": 132,
     "with_xg": 125
    }
   },
@@ -550,7 +550,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "0.82 but de performance encaissé par match sur les 3 derniers, 1.22 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
-       "value": 75,
+       "value": 76,
        "weight": 7
       },
       {
@@ -629,8 +629,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 2 % en cas de défaite, soit 6 points d'écart",
-       "value": 22,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 4 points d'écart",
+       "value": 19,
        "weight": 35
       },
       {
@@ -1695,7 +1695,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.7 but de performance par match sur les 3 derniers, 1.52 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "raw": "1.7 but de performance par match sur les 3 derniers, 1.53 attendu contre ces adversaires ; 1.0 but par match sur la saison",
        "value": 48,
        "weight": 7
       },
@@ -1783,8 +1783,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 58 % de chances en cas de victoire, 36 % en cas de défaite, soit 22 points d'écart",
-       "value": 75,
+       "raw": "objectif le plus en jeu : Maintien ; 56 % de chances en cas de victoire, 37 % en cas de défaite, soit 19 points d'écart",
+       "value": 66,
        "weight": 35
       },
       {
@@ -1831,7 +1831,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 75
+     "value": 71
     },
     "rest_days": null,
     "win_stats": {
@@ -2031,5 +2031,5 @@
  "opponent": "Vitória SC",
  "opponent_fd_id": 5543,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T22:03:22Z"
+ "updated_at": "2026-12-21T23:05:51Z"
 }
