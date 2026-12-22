@@ -48,6 +48,24 @@
     "team": "FC Internazionale Milano",
     "time": "2026-12-22T22:21:26Z",
     "title": "Blessure, forfait ou retour"
+   },
+   {
+    "confirmed": false,
+    "detail": "Chivu annonce la perte de Dimarco lors du match et critique l'état du terrain.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "point-infirmerie-inter-dimarco",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-chivu-2306461",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-23T00:01:23Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -573,7 +591,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "1.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "raw": "1.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
        "value": 28,
        "weight": 5
       },
@@ -894,13 +912,28 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "declaration-chivu-apres-supercoppa",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Cristian Chivu",
+      "Gennaro Gattuso"
+     ],
+     "resume": "Chivu analyse la défaite de l'Inter en Supercoppa et regrette l'état du terrain.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-inter-lazio-supercoppa",
      "confirme": true,
-     "date": "2026-12-22",
+     "date": "2026-12-23",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 30,
+     "nb_sources": 32,
      "personnes": [
       "Akanji",
       "Calhanoglu",
@@ -917,6 +950,40 @@
       "Piotr Zielinski"
      ],
      "resume": "L'Inter s'incline 1-2 contre la Lazio en Supercoppa.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "point-infirmerie-inter-dimarco",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Cristian Chivu",
+      "Federico Dimarco"
+     ],
+     "resume": "Chivu annonce la perte de Dimarco lors du match et critique l'état du terrain.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "problemes-non-resolus-inter",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 8,
+     "personnes": [
+      "Bisseck",
+      "Chivu",
+      "Manuel Akanji",
+      "Martinez",
+      "Nicolo Barella",
+      "Oliver Provstgaard"
+     ],
+     "resume": "Inter, voici les problèmes qui doivent être résolus : c'est à Chivu de jouer",
      "ton": "negatif"
     },
     {
@@ -971,24 +1038,6 @@
       "Spence"
      ],
      "resume": "Erreurs individuelles et problèmes défensifs de l'Inter à résoudre pour Chivu.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "problemes-non-resolus-inter",
-     "confirme": true,
-     "date": "2026-12-22",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 7,
-     "personnes": [
-      "Bisseck",
-      "Chivu",
-      "Manuel Akanji",
-      "Martinez",
-      "Nicolo Barella"
-     ],
-     "resume": "Inter, voici les problèmes qui doivent être résolus : c'est à Chivu de jouer",
      "ton": "negatif"
     },
     {
@@ -1948,7 +1997,7 @@
       "Luka Sucic",
       "Manuel Akanji",
       "Marcus Thuram",
-      "Nicolò Barella",
+      "Nicolo Barella",
       "Pio Esposito",
       "Provedel",
       "Yann Bisseck"
@@ -2199,28 +2248,6 @@
      ],
      "resume": "Cristian Chivu annonce la titularisation de Martinez et affirme faire ses choix pour le bien du groupe.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "resultat-frosinone-inter-4-4",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 44,
-     "personnes": [
-      "Carlos Augusto",
-      "Cristian Chivu",
-      "Federico Dimarco",
-      "John Stones",
-      "Lautaro Martinez",
-      "Luis Henrique",
-      "Marcus Thuram",
-      "Pio Esposito",
-      "Spence"
-     ],
-     "resume": "L'Inter a arraché le match nul sur le terrain de Frosinone.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -2409,7 +2436,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.38 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
+       "raw": "2.38 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
        "value": 49,
        "weight": 5
       },
@@ -2481,8 +2508,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "56 déclaration(s) : 12 positive(s), 13 négative(s)",
-       "value": 49,
+       "raw": "57 déclaration(s) : 12 positive(s), 14 négative(s)",
+       "value": 48,
        "weight": 25
       },
       {
@@ -2807,5 +2834,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T23:01:50Z"
+ "updated_at": "2026-12-22T23:17:20Z"
 }
