@@ -884,6 +884,97 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "arrivee-piero-ausilio-tottenham",
+     "confirme": true,
+     "date": "2026-12-22",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 15,
+     "personnes": [
+      "Piero Ausilio"
+     ],
+     "resume": "Tottenham trouve Ausilio.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-de-zerbi-solanke-attaquant",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Dominic Solanke",
+      "Roberto De Zerbi"
+     ],
+     "resume": "De Zerbi soutient Solanke et minimise le besoin d'un nouvel attaquant pour Tottenham en janvier.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-varela",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Roberto De Zerbi",
+      "Varela"
+     ],
+     "resume": "De Zerbi cherche désespérément un attaquant avec 35 millions prêts pour Varela, le Tottenham n'ayant pas de problème à combler les demandes du Monza.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-richarlison",
+     "confirme": true,
+     "date": "2026-12-22",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 24,
+     "personnes": [
+      "De Zerbi",
+      "Fabinho",
+      "Mohamed Salah",
+      "Richarlison"
+     ],
+     "resume": "Richarlison accepte de rejoindre Trabzonspor, Tottenham fixe le montant du transfert.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-defenseur-tottenham",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "La Roma cible des défenseurs de Tottenham et de Manchester United tandis qu'un attaquant de Chelsea reste la priorité.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "depenses-tottenham-de-zerbi",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Jan Paul van Hecke",
+      "Mateus Fernandes",
+      "Roberto De Zerbi",
+      "Sandro Tonali",
+      "Savinho"
+     ],
+     "resume": "Roberto De Zerbi réclame quatre recrues après un été très actif en termes de dépenses pour Tottenham.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "38989546cc64c9ab",
      "confirme": false,
@@ -1154,9 +1245,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1184,9 +1275,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 76,
+     "coverage_pct": 100,
      "kind": "estimation",
-     "value": 43
+     "value": 49
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -1387,13 +1478,13 @@
  "key": "fd-560731",
  "kickoff": "2027-01-03T16:30:00Z",
  "narrative": {
-  "adversaire_fr": "Manchester City FC affiche une attaque performante et des résultats solides à domicile cette saison. L'équipe montre une bonne solidité lorsqu'elle mène au score et gère bien ses fins de match. Sa dynamique récente reste positive malgré quelques matchs nuls.",
+  "adversaire_fr": "Manchester City FC présente une attaque prolifique et une grande solidité lorsqu'elle mène au score. L'équipe à domicile encaisse cependant un nombre notable de buts, offrant des opportunités.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des écarts de forme. Les estimations du modèle prévoient un avantage pour Manchester City FC. Aucune alerte de dernière minute ni composition officielle ne modifie cette tendance.",
+  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des profils de forme. La victoire est estimée en faveur de Manchester City FC selon le modèle de buts.",
   "confiance": "moyen",
-  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe avec un enjeu faible selon les simulations. Manchester City FC lutte pour la Ligue des champions avec un enjeu plus important. Les deux équipes cherchent à s'imposer pour conforter leurs objectifs en Premier League.",
-  "facts_hash": "2ec79bb9f7fb",
-  "generated_at": "2026-12-22T20:04:33Z",
+  "enjeux_fr": "Tottenham Hotspur FC cherche des points pour se rapprocher des places européennes après une série délicate. Manchester City FC vise la victoire pour conforter sa place dans le top quatre et rester au contact du leader.",
+  "facts_hash": "775129e64026",
+  "generated_at": "2026-12-22T22:06:26Z",
   "joueurs_cles": [
    "James Maddison",
    "Jan Paul van Hecke",
@@ -1407,13 +1498,13 @@
    "Joško Gvardiol"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car elle repose sur un modèle statistique d'estimation et des écarts de forme et de motivation nets entre les deux équipes. Les données disponibles permettent d'établir un scénario probable sans certitude absolue.",
-  "rapport_de_force_fr": "Manchester City FC dispose d'une meilleure note de forme et d'une motivation supérieure à Tottenham Hotspur FC. Le modèle statistique donne Manchester City FC favori avec une estimation de victoire à domicile. Les chiffres traduisent un avantage net pour l'adversaire du jour.",
-  "scenario_fr": "Manchester City FC devrait confisquer le ballon et imposer son rythme face à un adversaire en difficulté. Tottenham Hotspur FC tentera de résister défensivement et de exploiter les contres. Le modèle anticipe des buts avec une domination logique des locaux."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car il repose sur des estimations statistiques et des écarts de forme et de motivation quantifiés par le modèle.",
+  "rapport_de_force_fr": "Manchester City FC dispose d'un avantage net sur le plan de la forme récente et de la motivation globale. Les estimations statistiques placent l'équipe à domicile en position de favorite pour cette rencontre.",
+  "scenario_fr": "Manchester City FC devrait dominer territorialement et se procurer de nombreuses occasions de but. Tottenham Hotspur FC tentera de résister et de procéder par contre-attaques pour surprendre la défense adverse."
  },
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T20:04:33Z"
+ "updated_at": "2026-12-22T22:06:26Z"
 }
