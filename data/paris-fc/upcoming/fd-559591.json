@@ -2,7 +2,26 @@
  "competition": "Ligue 1",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Après une élimination en Coupe de France et une baisse d'efficacité, Liam Rosenior cherche à remobiliser le Paris FC pour la rentrée.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "relance-equipe-liam-rosenior-coupe",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/Elimination-en-coupe-de-france-efficacite-en-berne-comment-liam-rosenior-va-muscler-sa-rentree-pour-relancer-le-paris-fc/1752581",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Paris FC",
+    "time": "2026-12-22T06:27:00Z",
+    "title": "Problème interne"
+   }
+  ],
   "common_opponents": {
    "count": 12,
    "matches": [
@@ -826,6 +845,58 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "interet-clubs-premier-league-lassine-sinayoko",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Lassine Sinayoko"
+     ],
+     "resume": "Lassine Sinayoko du Paris FC attire l'intérêt de la Premier League.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "dilemmes-mercato-hivernal-paris-fc",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Paris FC fait face à des dilemmes pour le mercato hivernal entre ambition de renforcement et risque de déstabilisation du vestiaire.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "relance-equipe-liam-rosenior-coupe",
+     "confirme": false,
+     "date": "2026-12-22",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Liam Rosenior"
+     ],
+     "resume": "Après une élimination en Coupe de France et une baisse d'efficacité, Liam Rosenior cherche à remobiliser le Paris FC pour la rentrée.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "besoin-recrutement-mercato-hiver",
+     "confirme": false,
+     "date": "2026-12-21",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Il est estimé que le Paris FC doit impérativement recruter lors du mercato d'hiver pour ne pas couler.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "derby-paris-psg-paris-fc",
      "confirme": true,
@@ -851,6 +922,18 @@
       "Thiago Silva"
      ],
      "resume": "11 à la suite et le derby : le PSG roi de Paris.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "rennes-paris-fc-resultat",
+     "confirme": false,
+     "date": "2026-12-21",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Paris FC s'est incliné 2 buts à 1 face à Rennes en Ligue 1.",
      "ton": "negatif"
     },
     {
@@ -1251,8 +1334,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "4 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 62,
+       "raw": "5 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1283,7 +1366,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 67
+     "value": 63
     },
     "rest_days": null,
     "win_stats": {
@@ -1526,5 +1609,5 @@
  "opponent": "Le Havre AC",
  "opponent_fd_id": 533,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T19:24:50Z"
+ "updated_at": "2026-12-22T14:38:14Z"
 }
