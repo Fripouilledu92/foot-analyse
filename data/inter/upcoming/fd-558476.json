@@ -2,7 +2,36 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "L'Inter s'inquiète pour Dimarco après sa sortie à la mi-temps en Supercoupe.",
+    "effect": "Information prise en compte dans l'analyse.",
+    "key": "blessure-dimarco-cuisse",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://football-italia.net/inter-sweat-on-dimarco-half-time-supercoppa/",
+      "media": "Football Italia",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/inter-lazio-supercoppa-riprende-dimarco-diouf-spence-sinistra-2306492",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.gazzetta.it/calcio/fantanews/strumenti-fantacalcio/indisponibili/22-12-2026/dimarco-infortunio-le-condizioni-del-difensore-dell-inter.shtml",
+      "media": "La Gazzetta dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-22T21:20:52Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -847,19 +876,54 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-dimarco-cuisse",
+     "confirme": true,
+     "date": "2026-12-22",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Chivu",
+      "Dimarco",
+      "Diouf",
+      "Spence"
+     ],
+     "resume": "L'Inter s'inquiète pour Dimarco après sa sortie à la mi-temps en Supercoupe.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "resultat-inter-lazio-supercoppa",
      "confirme": true,
      "date": "2026-12-22",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 4,
+     "nb_sources": 10,
      "personnes": [
+      "Frattesi",
+      "Gattuso",
+      "Isaksen",
       "Lautaro",
       "Petar Sucic"
      ],
      "resume": "Sucic s'endort, Isaksen ne pardonne pas : la Lazio mène 1-0 contre l'Inter au Meazza.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-marotta-mercato-supercoppa",
+     "confirme": true,
+     "date": "2026-12-22",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Beppe Marotta",
+      "Vicario"
+     ],
+     "resume": "Beppe Marotta déclare aborder le mercato sans anxiété et privilégier un noyau dur italien.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -874,20 +938,6 @@
      ],
      "resume": "Alessandro Bastoni déclare que l'Inter est critique envers elle-même mais que les chiffres montrent que ce n'est pas une tragédie.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-marotta-mercato-supercoppa",
-     "confirme": true,
-     "date": "2026-12-22",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Beppe Marotta"
-     ],
-     "resume": "Beppe Marotta déclare aborder le mercato sans anxiété et privilégier un noyau dur italien.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -2729,5 +2779,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T21:03:58Z"
+ "updated_at": "2026-12-22T21:33:33Z"
 }
