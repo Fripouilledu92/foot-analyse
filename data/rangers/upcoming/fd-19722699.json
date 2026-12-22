@@ -159,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 39,
-    "team": 87
+    "opponent": 42,
+    "team": 86
    },
    "motivation": {
     "confidence": "faible",
@@ -205,56 +205,56 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 5.7,
-   "away_win": 6.0,
+   "away_clean_sheet": 6.4,
+   "away_win": 7.0,
    "base": {
-    "away_win": 8.4,
-    "draw": 13.2,
-    "home_win": 78.4
+    "away_win": 9.3,
+    "draw": 14.0,
+    "home_win": 76.7
    },
-   "both_score": 49.4,
+   "both_score": 50.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 48,
-    "goal_shift_pct": 9.7,
+    "form_gap": 44,
+    "goal_shift_pct": 8.9,
     "level_note": null,
     "motivation_gap": -2
    },
-   "draw": 10.8,
+   "draw": 11.7,
    "expected_goals": {
-    "away": 0.74,
-    "home": 2.86
+    "away": 0.77,
+    "home": 2.74
    },
-   "home_clean_sheet": 47.6,
-   "home_win": 83.2,
+   "home_clean_sheet": 46.4,
+   "home_win": 81.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.2
+     "probability": 11.3
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 10.7
+     "probability": 10.3
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.3
+     "probability": 8.6
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 8.2
     },
     {
      "away": 1,
      "home": 3,
      "probability": 7.9
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -262,39 +262,39 @@
     "home": 18
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 69.7,
+   "over_2_5": 68.1,
    "score_grid": [
     [
-     2.7,
-     2.0,
-     0.8,
+     3.0,
+     2.3,
+     0.9,
      0.2,
      0.0
     ],
     [
-     7.8,
-     5.8,
-     2.2,
-     0.5,
+     8.2,
+     6.3,
+     2.4,
+     0.6,
      0.1
     ],
     [
-     11.2,
-     8.3,
-     3.1,
+     11.3,
+     8.6,
+     3.3,
+     0.8,
+     0.2
+    ],
+    [
+     10.3,
+     7.9,
+     3.0,
      0.8,
      0.1
     ],
     [
-     10.7,
-     7.9,
-     2.9,
-     0.7,
-     0.1
-    ],
-    [
-     7.6,
-     5.7,
+     7.1,
+     5.4,
      2.1,
      0.5,
      0.1
@@ -302,24 +302,24 @@
    ],
    "steps": [
     {
-     "away_win": 9.4,
+     "away_win": 10.3,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 14.9,
-     "home_win": 75.7,
+     "draw": 15.7,
+     "home_win": 74.0,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 6.9,
-     "detail": "forme : avantage Rangers (48 pts) ; motivation et enjeu : avantage Dundee (2 pts)",
-     "draw": 12.5,
-     "home_win": 80.6,
+     "away_win": 7.9,
+     "detail": "forme : avantage Rangers (44 pts) ; motivation et enjeu : avantage Dundee (2 pts)",
+     "draw": 13.5,
+     "home_win": 78.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 6.0,
+     "away_win": 7.0,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 10.8,
-     "home_win": 83.2,
+     "draw": 11.7,
+     "home_win": 81.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -332,9 +332,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 6.9,
-     "draw": 12.5,
-     "home_win": 80.6
+     "away_win": 7.9,
+     "draw": 13.5,
+     "home_win": 78.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -347,7 +347,7 @@
    },
    "xg_coverage": {
     "matches": 111,
-    "with_xg": 105
+    "with_xg": 111
    }
   },
   "opponent": {
@@ -481,11 +481,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-0 contre Falkirk, buts attendus 1.92 à 0.51 ; 1-3 contre Kilmarnock, buts attendus 0.79 à 3.05 ; 0-2 contre Motherwell, buts attendus inconnus",
-       "value": 29,
+       "raw": "1-0 contre Falkirk, buts attendus 1.92 à 0.51 ; 1-3 contre Kilmarnock, buts attendus 0.79 à 3.05 ; 0-2 contre Motherwell, buts attendus 1.07 à 1.28",
+       "value": 43,
        "weight": 10
       },
       {
@@ -500,24 +500,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 31/100 sur les 3 derniers matchs, 10/100 sur les 3 d'avant",
-       "value": 55,
+       "raw": "performance 38/100 sur les 3 derniers matchs, 10/100 sur les 3 d'avant",
+       "value": 61,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.79 but de performance par match sur les 3 derniers, 1.49 attendu contre ces adversaires ; 1.16 but par match sur la saison",
-       "value": 31,
+       "raw": "0.96 but de performance par match sur les 3 derniers, 1.49 attendu contre ces adversaires ; 1.16 but par match sur la saison",
+       "value": 34,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.76 but de performance encaissé par match sur les 3 derniers, 1.35 attendu contre ces adversaires ; 1.84 encaissé par match sur la saison",
-       "value": 37,
+       "raw": "1.64 but de performance encaissé par match sur les 3 derniers, 1.35 attendu contre ces adversaires ; 1.84 encaissé par match sur la saison",
+       "value": 40,
        "weight": 7
       },
       {
@@ -588,7 +588,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 39
+     "value": 42
     },
     "motivation": {
      "components": [
@@ -781,18 +781,18 @@
      "top3_pct": 57,
      "top_scorer": "Joe Westley"
     },
-    "finishing": -0.0,
-    "goals_against": 1.83,
-    "goals_for": 1.22,
-    "goals_prevented": 2.6,
-    "matches": 18,
-    "on_target_against": 5.5,
-    "on_target_for": 3.9,
-    "save_pct": 66.7,
-    "shots_against": 17.6,
-    "shots_for": 11.7,
-    "xg_against": 1.98,
-    "xg_for": 1.22
+    "finishing": -1.1,
+    "goals_against": 1.84,
+    "goals_for": 1.16,
+    "goals_prevented": 1.9,
+    "matches": 19,
+    "on_target_against": 5.3,
+    "on_target_for": 3.7,
+    "save_pct": 65.3,
+    "shots_against": 17.2,
+    "shots_for": 11.9,
+    "xg_against": 1.94,
+    "xg_for": 1.21
    },
    "scorers": [
     {
@@ -896,6 +896,20 @@
       "Peter Grant"
      ],
      "resume": "Sutton estime que les Rangers sont l'équipe à battre dans la course au titre.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat_match",
+     "confirme": false,
+     "date": "2026-12-21",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Scott Allan"
+     ],
+     "resume": "Hearts n'a jamais pu s'installer lors de sa défaite 4-1 contre les Rangers à Ibrox, selon Scott Allan.",
      "ton": "positif"
     },
     {
@@ -1121,18 +1135,6 @@
      ],
      "resume": "L'ailier des Rangers et de l'équipe d'Écosse Johnston, qualifié de force de la nature, est décédé.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "resultat_match",
-     "confirme": false,
-     "date": "2026-12-18",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Les Rangers sont en tête de la Premiership écossaise tandis que le Celtic et Hearts chassent.",
-     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1473,11 +1475,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "3-0 contre Dundee United, buts attendus 1.60 à 0.32 ; 2-1 contre Hibernian, buts attendus 2.67 à 1.29 ; 4-1 contre Hearts, buts attendus inconnus",
-       "value": 84,
+       "raw": "3-0 contre Dundee United, buts attendus 1.60 à 0.32 ; 2-1 contre Hibernian, buts attendus 2.67 à 1.29 ; 4-1 contre Hearts, buts attendus 1.90 à 0.82",
+       "value": 83,
        "weight": 10
       },
       {
@@ -1493,23 +1495,23 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 91/100 sur les 3 derniers matchs, 99/100 sur les 3 d'avant",
-       "value": 59,
+       "value": 58,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.88 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 2.06 but par match sur la saison",
-       "value": 89,
+       "raw": "2.53 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 2.06 but par match sur la saison",
+       "value": 80,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.77 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 0.83 encaissé par match sur la saison",
-       "value": 93,
+       "raw": "0.74 but de performance encaissé par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 0.83 encaissé par match sur la saison",
+       "value": 94,
        "weight": 7
       },
       {
@@ -1580,7 +1582,7 @@
      "confidence": "faible",
      "coverage_pct": 67,
      "kind": "estimation",
-     "value": 87
+     "value": 86
     },
     "motivation": {
      "components": [
@@ -1773,18 +1775,18 @@
      "top3_pct": 68,
      "top_scorer": "Ryan Naderi"
     },
-    "finishing": -9.2,
-    "goals_against": 0.82,
-    "goals_for": 1.94,
-    "goals_prevented": 2.9,
-    "matches": 17,
-    "on_target_against": 3.4,
-    "on_target_for": 6.9,
-    "save_pct": 75.9,
-    "shots_against": 9.4,
-    "shots_for": 20.7,
-    "xg_against": 0.99,
-    "xg_for": 2.48
+    "finishing": -7.1,
+    "goals_against": 0.83,
+    "goals_for": 2.06,
+    "goals_prevented": 2.7,
+    "matches": 18,
+    "on_target_against": 3.3,
+    "on_target_for": 6.7,
+    "save_pct": 75.0,
+    "shots_against": 9.2,
+    "shots_for": 20.6,
+    "xg_against": 0.98,
+    "xg_for": 2.45
    },
    "scorers": [
     {
@@ -1878,5 +1880,5 @@
  "opponent": "Dundee",
  "opponent_fd_id": 900284,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T22:03:22Z"
+ "updated_at": "2026-12-22T13:15:57Z"
 }

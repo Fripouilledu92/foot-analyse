@@ -159,8 +159,8 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 39,
-    "team": 67
+    "opponent": 38,
+    "team": 63
    },
    "motivation": {
     "confidence": "faible",
@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 74,
-    "team": 61
+    "opponent": 66,
+    "team": 76
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 32.0,
-   "away_win": 59.0,
+   "away_clean_sheet": 33.0,
+   "away_win": 59.5,
    "base": {
-    "away_win": 56.7,
-    "draw": 22.3,
-    "home_win": 21.0
+    "away_win": 55.5,
+    "draw": 22.8,
+    "home_win": 21.7
    },
-   "both_score": 61.1,
+   "both_score": 60.1,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 28,
-    "goal_shift_pct": 3.7,
+    "form_gap": 25,
+    "goal_shift_pct": 6.7,
     "level_note": null,
-    "motivation_gap": -13
+    "motivation_gap": 10
    },
-   "draw": 21.7,
+   "draw": 21.6,
    "expected_goals": {
     "away": 2.28,
-    "home": 1.14
+    "home": 1.11
    },
-   "home_clean_sheet": 10.2,
-   "home_win": 19.3,
+   "home_clean_sheet": 10.3,
+   "home_win": 18.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -225,7 +225,7 @@
     {
      "away": 2,
      "home": 0,
-     "probability": 8.5
+     "probability": 8.8
     },
     {
      "away": 1,
@@ -235,7 +235,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 7.5
+     "probability": 7.7
     },
     {
      "away": 3,
@@ -248,17 +248,17 @@
     "home": 16
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.4,
+   "over_2_5": 65.7,
    "score_grid": [
     [
-     3.3,
-     7.5,
-     8.5,
-     6.5,
-     3.7
+     3.4,
+     7.7,
+     8.8,
+     6.7,
+     3.8
     ],
     [
-     3.7,
+     3.8,
      8.5,
      9.7,
      7.4,
@@ -266,46 +266,46 @@
     ],
     [
      2.1,
-     4.8,
-     5.5,
-     4.2,
-     2.4
+     4.7,
+     5.4,
+     4.1,
+     2.3
     ],
     [
      0.8,
-     1.8,
-     2.1,
-     1.6,
+     1.7,
+     2.0,
+     1.5,
      0.9
     ],
     [
      0.2,
      0.5,
      0.6,
-     0.5,
-     0.3
+     0.4,
+     0.2
     ]
    ],
    "steps": [
     {
-     "away_win": 60.5,
+     "away_win": 59.1,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 19.9,
-     "home_win": 19.6,
+     "draw": 20.5,
+     "home_win": 20.4,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 63.0,
-     "detail": "forme : avantage Arsenal FC (28 pts) ; motivation et enjeu : avantage Crystal Palace FC (13 pts)",
-     "draw": 19.2,
-     "home_win": 17.8,
+     "away_win": 63.6,
+     "detail": "forme : avantage Arsenal FC (25 pts) ; motivation et enjeu : avantage Arsenal FC (10 pts)",
+     "draw": 19.1,
+     "home_win": 17.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 59.0,
+     "away_win": 59.5,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 21.7,
-     "home_win": 19.3,
+     "draw": 21.6,
+     "home_win": 18.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 63.0,
-     "draw": 19.2,
-     "home_win": 17.8
+     "away_win": 63.6,
+     "draw": 19.1,
+     "home_win": 17.3
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -332,8 +332,8 @@
     }
    },
    "xg_coverage": {
-    "matches": 159,
-    "with_xg": 150
+    "matches": 160,
+    "with_xg": 160
    }
   },
   "opponent": {
@@ -498,11 +498,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-2 contre Jagiellonia Białystok, buts attendus inconnus ; 2-1 contre Manchester United FC, buts attendus 1.86 à 2.78 ; 2-2 contre Sunderland AFC, buts attendus inconnus",
-       "value": 22,
+       "raw": "2-2 contre Jagiellonia Białystok, buts attendus inconnus ; 2-1 contre Manchester United FC, buts attendus 1.86 à 2.78 ; 2-2 contre Sunderland AFC, buts attendus 0.86 à 1.19",
+       "value": 20,
        "weight": 10
       },
       {
@@ -517,24 +517,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 36/100 sur les 3 derniers matchs, 26/100 sur les 3 d'avant",
-       "value": 50,
+       "raw": "performance 34/100 sur les 3 derniers matchs, 26/100 sur les 3 d'avant",
+       "value": 49,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.98 but de performance par match sur les 3 derniers, 1.95 attendu contre ces adversaires ; 1.59 but par match sur la saison",
-       "value": 52,
+       "raw": "1.79 but de performance par match sur les 3 derniers, 1.95 attendu contre ces adversaires ; 1.59 but par match sur la saison",
+       "value": 49,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.96 but de performance encaissé par match sur les 3 derniers, 1.16 attendu contre ces adversaires ; 2.14 encaissé par match sur la saison",
-       "value": 20,
+       "raw": "1.83 but de performance encaissé par match sur les 3 derniers, 1.16 attendu contre ces adversaires ; 2.14 encaissé par match sur la saison",
+       "value": 24,
        "weight": 7
       },
       {
@@ -605,7 +605,7 @@
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 39
+     "value": 38
     },
     "motivation": {
      "components": [
@@ -613,8 +613,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 54 % de chances en cas de victoire, 32 % en cas de défaite, soit 21 points d'écart",
-       "value": 74,
+       "raw": "objectif le plus en jeu : Maintien ; 49 % de chances en cas de victoire, 32 % en cas de défaite, soit 17 points d'écart",
+       "value": 61,
        "weight": 35
       },
       {
@@ -661,7 +661,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 74
+     "value": 66
     },
     "rest_days": 7.2,
     "win_stats": {
@@ -812,18 +812,18 @@
      "top3_pct": 73,
      "top_scorer": "Jean-Philippe Mateta"
     },
-    "finishing": -0.3,
-    "goals_against": 2.4,
-    "goals_for": 1.33,
-    "goals_prevented": -4.2,
-    "matches": 15,
-    "on_target_against": 6.6,
+    "finishing": 0.8,
+    "goals_against": 2.38,
+    "goals_for": 1.38,
+    "goals_prevented": -5.0,
+    "matches": 16,
+    "on_target_against": 6.5,
     "on_target_for": 3.8,
-    "save_pct": 63.6,
-    "shots_against": 18.8,
-    "shots_for": 10.3,
-    "xg_against": 2.12,
-    "xg_for": 1.35
+    "save_pct": 63.5,
+    "shots_against": 18.6,
+    "shots_for": 10.1,
+    "xg_against": 2.06,
+    "xg_for": 1.32
    },
    "scorers": [
     {
@@ -1092,8 +1092,8 @@
       "Erling Haaland",
       "Martin Odegaard",
       "Mikel Arteta",
-      "Vinicius Junior",
-      "Vinícius Jr"
+      "Vinicius Jr",
+      "Vinicius Junior"
      ],
      "resume": "L'Arsenal insiste sur Vinicius selon Mundo Deportivo.",
      "ton": "neutre"
@@ -1488,41 +1488,6 @@
      ],
      "resume": "Zubimendi, de vuelta con el Arsenal",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "analyse-dependance-declan-rice",
-     "confirme": true,
-     "date": "2026-12-08",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 10,
-     "personnes": [
-      "Alan Smith",
-      "Declan Rice",
-      "Gabriel Magalhães",
-      "Mikel Arteta",
-      "Paul Merson"
-     ],
-     "resume": "Arsenal annonce la prolongation de Declan Rice",
-     "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-merino-serie-sans-victoire",
-     "confirme": false,
-     "date": "2026-12-08",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [
-      "Declan Rice",
-      "Martin Ødegaard",
-      "Mikel Arteta",
-      "Mikel Merino"
-     ],
-     "resume": "Pas de panique ! Declan Rice assure qu'Arsenal joue son meilleur football depuis des années malgré cinq nuls d'affilée.",
-     "ton": "positif"
     }
    ],
    "form_last5": {
@@ -1652,11 +1617,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "2-4 contre Real Madrid CF, buts attendus 1.34 à 1.83 (estimés d’après les tirs) ; 4-1 contre AFC Bournemouth, buts attendus 3.71 à 1.72 ; 3-2 contre Manchester United FC, buts attendus inconnus",
-       "value": 70,
+       "raw": "2-4 contre Real Madrid CF, buts attendus 1.34 à 1.83 (estimés d’après les tirs) ; 4-1 contre AFC Bournemouth, buts attendus 3.71 à 1.72 ; 3-2 contre Manchester United FC, buts attendus 1.19 à 2.84",
+       "value": 53,
        "weight": 10
       },
       {
@@ -1671,24 +1636,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 69/100 sur les 3 derniers matchs, 55/100 sur les 3 d'avant",
-       "value": 63,
+       "raw": "performance 61/100 sur les 3 derniers matchs, 55/100 sur les 3 d'avant",
+       "value": 56,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.84 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 1.77 but par match sur la saison",
-       "value": 79,
+       "raw": "2.54 but de performance par match sur les 3 derniers, 1.72 attendu contre ces adversaires ; 1.77 but par match sur la saison",
+       "value": 72,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.09 but de performance encaissé par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
-       "value": 50,
+       "raw": "2.23 but de performance encaissé par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "value": 48,
        "weight": 7
       },
       {
@@ -1759,7 +1724,7 @@
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 64
+     "value": 61
     },
     "motivation": {
      "components": [
@@ -1767,24 +1732,24 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 60 % de chances en cas de victoire, 49 % en cas de défaite, soit 12 points d'écart",
-       "value": 45,
+       "raw": "objectif le plus en jeu : Titre ; 60 % de chances en cas de victoire, 41 % en cas de défaite, soit 20 points d'écart",
+       "value": 69,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Fulham FC (Premier League)",
-       "value": 83,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "15 déclaration(s) : 7 positive(s), 2 négative(s)",
-       "value": 67,
+       "raw": "14 déclaration(s) : 6 positive(s), 2 négative(s)",
+       "value": 64,
        "weight": 25
       },
       {
@@ -1815,7 +1780,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 71
     },
     "rest_days": 7.1,
     "win_stats": {
@@ -1966,18 +1931,18 @@
      "top3_pct": 57,
      "top_scorer": "Martin Ødegaard"
     },
-    "finishing": -2.1,
-    "goals_against": 0.8,
-    "goals_for": 1.67,
-    "goals_prevented": 3.0,
-    "matches": 15,
-    "on_target_against": 3.0,
-    "on_target_for": 5.0,
-    "save_pct": 73.3,
-    "shots_against": 12.1,
-    "shots_for": 13.6,
-    "xg_against": 1.0,
-    "xg_for": 1.81
+    "finishing": -0.3,
+    "goals_against": 0.88,
+    "goals_for": 1.75,
+    "goals_prevented": 3.9,
+    "matches": 16,
+    "on_target_against": 3.2,
+    "on_target_for": 5.1,
+    "save_pct": 72.5,
+    "shots_against": 12.3,
+    "shots_for": 13.4,
+    "xg_against": 1.12,
+    "xg_for": 1.77
    },
    "scorers": [
     {
@@ -2103,5 +2068,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-21T23:32:59Z"
+ "updated_at": "2026-12-22T13:15:57Z"
 }

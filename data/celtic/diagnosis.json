@@ -598,11 +598,11 @@
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "5-1 contre St. Johnstone, buts attendus 3.14 à 0.33 ; 3-2 contre Omonia, buts attendus inconnus ; 3-0 contre Aberdeen, buts attendus inconnus",
-     "value": 96,
+     "raw": "5-1 contre St. Johnstone, buts attendus 3.14 à 0.33 ; 3-2 contre Omonia, buts attendus inconnus ; 3-0 contre Aberdeen, buts attendus 1.98 à 0.34",
+     "value": 91,
      "weight": 10
     },
     {
@@ -617,15 +617,15 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 97/100 sur les 3 derniers matchs, 77/100 sur les 3 d'avant",
-     "value": 74,
+     "raw": "performance 94/100 sur les 3 derniers matchs, 77/100 sur les 3 d'avant",
+     "value": 72,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "3.36 but de performance par match sur les 3 derniers, 1.64 attendu contre ces adversaires ; 2.29 but par match sur la saison",
+     "raw": "3.19 but de performance par match sur les 3 derniers, 1.64 attendu contre ces adversaires ; 2.29 but par match sur la saison",
      "value": 100,
      "weight": 7
     },
@@ -633,8 +633,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.89 but de performance encaissé par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.25 encaissé par match sur la saison",
-     "value": 78,
+     "raw": "0.94 but de performance encaissé par match sur les 3 derniers, 1.56 attendu contre ces adversaires ; 1.25 encaissé par match sur la saison",
+     "value": 76,
      "weight": 7
     },
     {
@@ -705,7 +705,7 @@
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 89
+   "value": 88
   },
   "internal_issues": [],
   "minor_announcements": 6,
@@ -780,18 +780,18 @@
     "top3_pct": 52,
     "top_scorer": "Camilo Durán"
    },
-   "finishing": -4.2,
-   "goals_against": 0.94,
-   "goals_for": 2.41,
-   "goals_prevented": 0.8,
-   "matches": 17,
+   "finishing": -3.1,
+   "goals_against": 0.89,
+   "goals_for": 2.44,
+   "goals_prevented": 1.1,
+   "matches": 18,
    "on_target_against": 3.7,
-   "on_target_for": 8.1,
-   "save_pct": 74.6,
-   "shots_against": 10.5,
+   "on_target_for": 7.9,
+   "save_pct": 75.8,
+   "shots_against": 10.4,
    "shots_for": 20.8,
-   "xg_against": 0.99,
-   "xg_for": 2.66
+   "xg_against": 0.95,
+   "xg_for": 2.62
   },
   "scorers": [
    {
@@ -1133,5 +1133,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Celtic",
- "updated_at": "2026-12-21T19:24:50Z"
+ "updated_at": "2026-12-22T13:15:57Z"
 }
