@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 34,
-    "team": 52
+    "team": 51
    }
   },
   "head_to_head": [],
@@ -192,7 +192,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 21.1,
-   "away_win": 45.0,
+   "away_win": 45.1,
    "base": {
     "away_win": 48.2,
     "draw": 22.1,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 9,
-    "goal_shift_pct": 4.6,
+    "goal_shift_pct": 4.4,
     "level_note": null,
-    "motivation_gap": 18
+    "motivation_gap": 17
    },
    "draw": 22.4,
    "expected_goals": {
     "away": 1.86,
-    "home": 1.56
+    "home": 1.55
    },
-   "home_clean_sheet": 15.6,
-   "home_win": 32.6,
+   "home_clean_sheet": 15.5,
+   "home_win": 32.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -262,7 +262,7 @@
      9.5,
      8.8,
      5.5,
-     2.5
+     2.6
     ],
     [
      4.0,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 45.1,
-     "detail": "forme : avantage Crystal Palace FC (9 pts) ; motivation et enjeu : avantage Crystal Palace FC (18 pts)",
+     "away_win": 45.2,
+     "detail": "forme : avantage Crystal Palace FC (9 pts) ; motivation et enjeu : avantage Crystal Palace FC (17 pts)",
      "draw": 22.3,
-     "home_win": 32.6,
+     "home_win": 32.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 45.0,
+     "away_win": 45.1,
      "detail": "Chaos contre Contrôle : presque neutre",
      "draw": 22.4,
-     "home_win": 32.6,
+     "home_win": 32.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 45.1,
+     "away_win": 45.2,
      "draw": 22.3,
-     "home_win": 32.6
+     "home_win": 32.5
     },
     "effect": "presque neutre",
     "home": {
@@ -904,12 +904,15 @@
     {
      "categorie": "vie_du_groupe",
      "cle": "crystal-palace-conceding-late-goals",
-     "confirme": false,
+     "confirme": true,
      "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
+     "nb_sources": 4,
+     "personnes": [
+      "Adam Wharton",
+      "Dario Osorio"
+     ],
      "resume": "Analyse sur les raisons pour lesquelles Crystal Palace concède autant de buts en fin de match.",
      "ton": "negatif"
     },
@@ -990,6 +993,35 @@
      ],
      "resume": "Crystal Palace bat Sunderland 1-0 en League Cup et se qualifie.",
      "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-richards-saison-difficile",
+     "confirme": true,
+     "date": "2026-12-20",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Chris Richards",
+      "Jean-Philippe Mateta"
+     ],
+     "resume": "La saison cauchemardesque de Chris Richards se poursuit avec l'effondrement de Crystal Palace.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "crystal-palace-manque-de-mental",
+     "confirme": true,
+     "date": "2026-12-20",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Thomas Frank"
+     ],
+     "resume": "Frank déclare après le match nul contre Sunderland que les choses ne tournent tout simplement pas en leur faveur.",
+     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1277,18 +1309,6 @@
      ],
      "resume": "La somme millionnaire que Crystal Palace devrait payer pour Osorio et l'objectif à atteindre.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "crystal-palace-manque-de-mental",
-     "confirme": false,
-     "date": "2026-12-09",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Crystal Palace manque-t-il de solidité mentale ?",
-     "ton": "negatif"
     }
    ],
    "form_last5": {
@@ -1549,8 +1569,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "5 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
+       "raw": "7 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 43,
        "weight": 25
       },
       {
@@ -1581,7 +1601,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 53
+     "value": 51
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -1837,5 +1857,5 @@
  "opponent": "AFC Bournemouth",
  "opponent_fd_id": 1044,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T20:55:11Z"
+ "updated_at": "2026-12-22T21:03:58Z"
 }
