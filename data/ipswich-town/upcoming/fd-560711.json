@@ -527,7 +527,7 @@
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
        "raw": "2.29 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
-       "value": 48,
+       "value": 47,
        "weight": 5
       },
       {
@@ -883,11 +883,12 @@
      "date": "2026-12-22",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 9,
+     "nb_sources": 12,
      "personnes": [
       "Anthony Barry",
       "Carlos Corberan",
       "Gary O'Neil",
+      "Roy Keane",
       "Thomas Tuchel",
       "Vitor Pereira"
      ],
@@ -915,21 +916,22 @@
      "ton": "neutre"
     },
     {
-     "categorie": "contrat_transfert",
+     "categorie": "vie_du_groupe",
      "cle": "licenciement-gary-oneil",
      "confirme": true,
      "date": "2026-12-22",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 20,
+     "nb_sources": 31,
      "personnes": [
       "Connor Bennett",
       "Craig Finbow",
       "Gary O'Neil",
       "Marcelino Núñez",
+      "Roy Keane",
       "Vitor Pereira"
      ],
-     "resume": "Actualités d'Ipswich : O'Neil 'mis fin à ses souffrances'.",
+     "resume": "Gary O'Neil a été limogé par Ipswich Town.",
      "ton": "negatif"
     },
     {
@@ -957,23 +959,23 @@
      "ton": "negatif"
     },
     {
-     "categorie": "resultat_match",
+     "categorie": "declaration",
      "cle": "brighton-ipswich",
      "confirme": true,
      "date": "2026-12-21",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 19,
+     "impact": "moyen",
+     "nb_sources": 37,
      "personnes": [
       "Darnell Furlong",
       "Davis",
+      "Diego Gomez",
       "Enciso",
       "Evan Ferguson",
       "Exequiel Palacios",
       "Fabian Hurzeler",
       "Flemming",
       "Gary O'Neil",
-      "Gomez",
       "Greaves",
       "Hinshelwood",
       "Kadioglu",
@@ -981,12 +983,13 @@
       "Lewis Dunk",
       "Maeda",
       "Malick Yalcouye",
+      "Pascal Gross",
       "Stefanos Tzimas",
       "Vuskovic",
       "Walton",
       "Zadok Yohanna"
      ],
-     "resume": "Brighton - Ipswich : 4-0 | Premier League - Résultats",
+     "resume": "Brighton 4-0 Ipswich : Ce qu'a déclaré Gary O'Neil.",
      "ton": "negatif"
     },
     {
@@ -1002,6 +1005,50 @@
      "ton": "neutre"
     },
     {
+     "categorie": "declaration",
+     "cle": "declaration-oneil-defi",
+     "confirme": false,
+     "date": "2026-12-20",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Gary O'Neil"
+     ],
+     "resume": "« J'aurais pu rester dans un club de milieu de tableau en France » : O'Neil promet de lutter malgré les chants réclamant sa destitution à Ipswich.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "pression-oneil-ipswich",
+     "confirme": true,
+     "date": "2026-12-20",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 30,
+     "personnes": [
+      "Dara",
+      "Gary O'Neil",
+      "Vitor Pereira"
+     ],
+     "resume": "L'avenir d'O'Neil à Ipswich Town est incertain.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-oneil-brighton",
+     "confirme": false,
+     "date": "2026-12-20",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Gary O'Neil"
+     ],
+     "resume": "L'interview d'après-match de Gary O'Neil après la défaite d'Ipswich contre Brighton.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "ipswich-tottenham-avant-match",
      "confirme": false,
@@ -1012,22 +1059,6 @@
      "personnes": [],
      "resume": "Composition pour le match Tottenham - Ipswich Town lors de la 11e journée de Premier League 2026/2027.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "vie_du_groupe",
-     "cle": "pression-oneil-ipswich",
-     "confirme": true,
-     "date": "2026-12-20",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 29,
-     "personnes": [
-      "Dara",
-      "Gary O’Neil",
-      "Vitor Pereira"
-     ],
-     "resume": "L'avenir d'O'Neil à Ipswich Town est incertain.",
-     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1288,7 +1319,7 @@
      "nb_sources": 44,
      "personnes": [
       "Dara O'Shea",
-      "Gary O'Neil"
+      "Gary O’Neil"
      ],
      "resume": "Ipswich est balayé en dix minutes par Newcastle.",
      "ton": "negatif"
@@ -1623,8 +1654,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "9 déclaration(s) : 3 positive(s), 3 négative(s)",
-       "value": 50,
+       "raw": "12 déclaration(s) : 3 positive(s), 5 négative(s)",
+       "value": 42,
        "weight": 25
       },
       {
@@ -1655,7 +1686,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 61
+     "value": 59
     },
     "rest_days": 6.0,
     "win_stats": {
@@ -1883,5 +1914,5 @@
  "opponent": "Brentford FC",
  "opponent_fd_id": 402,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T20:34:27Z"
+ "updated_at": "2026-12-22T20:55:11Z"
 }

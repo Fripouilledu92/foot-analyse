@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 41,
-    "team": 74
+    "opponent": 39,
+    "team": 77
    }
   },
   "head_to_head": [],
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 11.1,
-   "away_win": 19.3,
+   "away_clean_sheet": 10.9,
+   "away_win": 18.8,
    "base": {
     "away_win": 24.3,
     "draw": 18.8,
     "home_win": 56.9
    },
-   "both_score": 63.4,
+   "both_score": 63.3,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 16,
-    "goal_shift_pct": 8.5,
+    "goal_shift_pct": 9.3,
     "level_note": null,
-    "motivation_gap": 33
+    "motivation_gap": 38
    },
-   "draw": 17.1,
+   "draw": 17.0,
    "expected_goals": {
-    "away": 1.25,
-    "home": 2.2
+    "away": 1.24,
+    "home": 2.22
    },
-   "home_clean_sheet": 28.7,
-   "home_win": 63.6,
+   "home_clean_sheet": 28.9,
+   "home_win": 64.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -230,12 +230,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 7.7
+     "probability": 7.8
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.0
+     "probability": 7.1
     },
     {
      "away": 0,
@@ -248,38 +248,38 @@
     "home": 15
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.9,
+   "over_2_5": 67.1,
    "score_grid": [
     [
      3.2,
-     4.0,
-     2.5,
+     3.9,
+     2.4,
      1.0,
      0.3
     ],
     [
      7.0,
      8.7,
-     5.5,
-     2.3,
+     5.4,
+     2.2,
      0.7
     ],
     [
-     7.7,
+     7.8,
      9.6,
      6.0,
      2.5,
      0.8
     ],
     [
-     5.6,
-     7.0,
+     5.7,
+     7.1,
      4.4,
      1.8,
      0.6
     ],
     [
-     3.1,
+     3.2,
      3.9,
      2.4,
      1.0,
@@ -295,17 +295,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 21.0,
-     "detail": "forme : avantage Sport Lisboa e Benfica (16 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (33 pts)",
-     "draw": 20.1,
-     "home_win": 58.9,
+     "away_win": 20.6,
+     "detail": "forme : avantage Sport Lisboa e Benfica (16 pts) ; motivation et enjeu : avantage Sport Lisboa e Benfica (38 pts)",
+     "draw": 20.0,
+     "home_win": 59.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.3,
+     "away_win": 18.8,
      "detail": "Spectacle contre Équilibré : favori renforcé",
-     "draw": 17.1,
-     "home_win": 63.6,
+     "draw": 17.0,
+     "home_win": 64.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -318,9 +318,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 21.0,
-     "draw": 20.1,
-     "home_win": 58.9
+     "away_win": 20.6,
+     "draw": 20.0,
+     "home_win": 59.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -332,7 +332,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 132,
+    "matches": 133,
     "with_xg": 132
    }
   },
@@ -494,7 +494,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.15 but de performance par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 2.05 but par match sur la saison",
+       "raw": "2.15 but de performance par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 2.05 but par match sur la saison",
        "value": 78,
        "weight": 7
       },
@@ -582,8 +582,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 3 points d'écart",
-       "value": 17,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 1 points d'écart",
+       "value": 14,
        "weight": 35
       },
       {
@@ -630,7 +630,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 41
+     "value": 39
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -799,7 +799,7 @@
      "assists": 1,
      "competition": "PPL",
      "goals": 9,
-     "played": 14,
+     "played": 15,
      "player": "Luis Suárez"
     },
     {
@@ -813,14 +813,14 @@
      "assists": 1,
      "competition": "PPL",
      "goals": 5,
-     "played": 12,
+     "played": 13,
      "player": "Rodrigo Zalazar"
     },
     {
      "assists": 1,
      "competition": "PPL",
      "goals": 3,
-     "played": 14,
+     "played": 15,
      "player": "Flávio Gonçalves"
     },
     {
@@ -834,7 +834,7 @@
      "assists": 2,
      "competition": "PPL",
      "goals": 2,
-     "played": 11,
+     "played": 12,
      "player": "Fotis Ioannidis"
     },
     {
@@ -848,21 +848,21 @@
      "assists": 4,
      "competition": "PPL",
      "goals": 2,
-     "played": 14,
+     "played": 15,
      "player": "Geny Catamo"
     },
     {
      "assists": null,
      "competition": "PPL",
      "goals": 2,
-     "played": 14,
+     "played": 15,
      "player": "Gonçalo Inácio"
     },
     {
      "assists": null,
      "competition": "PPL",
      "goals": 2,
-     "played": 14,
+     "played": 15,
      "player": "Luis Guilherme"
     },
     {
@@ -876,7 +876,7 @@
      "assists": 1,
      "competition": "PPL",
      "goals": 1,
-     "played": 14,
+     "played": 15,
      "player": "Sergi Altimira"
     }
    ],
@@ -894,7 +894,7 @@
      "18e (premier relégable)": 24,
      "1er": -13,
      "4e (dernière place en Ligue des champions)": 4,
-     "6e (Europe)": 7
+     "6e (Europe)": 6
     },
     "position": 3,
     "teams": 18,
@@ -1281,7 +1281,7 @@
      "personnes": [
       "Andreas Schjelderup",
       "Claudio Echeverri",
-      "Joao Palhinha",
+      "João Palhinha",
       "Lenglet",
       "Marco Silva"
      ],
@@ -1523,7 +1523,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Antonio Silva",
+      "António Silva",
       "Jose Mourinho"
      ],
      "resume": "Antonio Silva exprime son ressentiment envers Jose Mourinho après son passage à Benfica.",
@@ -1986,7 +1986,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "4.28 but de performance par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 3.1 but par match sur la saison",
+       "raw": "4.28 but de performance par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 3.1 but par match sur la saison",
        "value": 100,
        "weight": 7
       },
@@ -1994,8 +1994,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.07 but de performance encaissé par match sur les 3 derniers, 1.32 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
-       "value": 69,
+       "raw": "1.07 but de performance encaissé par match sur les 3 derniers, 1.35 attendu contre ces adversaires ; 1.05 encaissé par match sur la saison",
+       "value": 70,
        "weight": 7
       },
       {
@@ -2074,8 +2074,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 49 % de chances en cas de victoire, 33 % en cas de défaite, soit 16 points d'écart",
-       "value": 58,
+       "raw": "objectif le plus en jeu : Titre ; 50 % de chances en cas de victoire, 32 % en cas de défaite, soit 17 points d'écart",
+       "value": 62,
        "weight": 35
       },
       {
@@ -2122,7 +2122,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 75
+     "value": 76
     },
     "rest_days": 8.1,
     "win_stats": {
@@ -2268,9 +2268,9 @@
     "competition": "PPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 11,
-     "top1_pct": 43,
-     "top3_pct": 69,
+     "scorers": 10,
+     "top1_pct": 44,
+     "top3_pct": 71,
      "top_scorer": "Vangelis Pavlidis"
     },
     "finishing": 9.2,
@@ -2356,13 +2356,6 @@
      "goals": 1,
      "played": 14,
      "player": "Clément Lenglet"
-    },
-    {
-     "assists": 1,
-     "competition": "PPL",
-     "goals": 1,
-     "played": 11,
-     "player": "Fredrik Aursnes"
     }
    ],
    "standing": {
@@ -2379,7 +2372,7 @@
      "18e (premier relégable)": 34,
      "1er": -3,
      "4e (dernière place en Ligue des champions)": 14,
-     "6e (Europe)": 17
+     "6e (Europe)": 16
     },
     "position": 2,
     "teams": 18,
@@ -2419,5 +2412,5 @@
  "opponent": "Sporting Clube de Portugal",
  "opponent_fd_id": 498,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T20:34:27Z"
+ "updated_at": "2026-12-22T20:55:11Z"
 }
