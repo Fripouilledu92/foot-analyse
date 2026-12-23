@@ -894,7 +894,7 @@
     "goals_against": 34,
     "goals_for": 22,
     "lost": 9,
-    "matchday": 16,
+    "matchday": 17,
     "played": 16,
     "points": 15,
     "points_gap": {
@@ -911,6 +911,78 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat_inter_lazio_supercoppa",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Calhanoglu",
+      "Spence",
+      "Sucic"
+     ],
+     "resume": "La revue de presse salue la performance de la Lazio et pointe la déception de l'Inter.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-mercato-defenseur-janvier",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 24,
+     "personnes": [
+      "Barella",
+      "Benjamin Pavard",
+      "Bergomi",
+      "Caprile",
+      "Chevalier",
+      "Chivu",
+      "Dumfries",
+      "Giuseppe Marotta",
+      "Kostov",
+      "Lautaro",
+      "Le Normand",
+      "Luis Henrique",
+      "Maghlout",
+      "Palacio",
+      "Tiago Gabriel"
+     ],
+     "resume": "L'Inter cherchera un defenseur au mercato de janvier pour corriger ses problemes defensifs.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "depart-ausilio-manchester-united",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Piero Ausilio"
+     ],
+     "resume": "Le Manchester United évalue l'ancien directeur sportif de l'Inter Piero Ausilio pour son poste de directeur sportif.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-provedel-apres-supercoppa",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Ivan Provedel"
+     ],
+     "resume": "Ivan Provedel déclare après la défaite en Supercoupe qu'il leur a manqué d'être décisifs et qu'il s'intéresse peu au fait d'être titulaire.",
+     "ton": "negatif"
+    },
     {
      "categorie": "declaration",
      "cle": "declaration-chivu-apres-supercoppa",
@@ -984,20 +1056,6 @@
       "Oliver Provstgaard"
      ],
      "resume": "Inter, voici les problèmes qui doivent être résolus : c'est à Chivu de jouer",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-provedel-apres-supercoppa",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Ivan Provedel"
-     ],
-     "resume": "Ivan Provedel déclare après la défaite en Supercoupe qu'il leur a manqué d'être décisifs et qu'il s'intéresse peu au fait d'être titulaire.",
      "ton": "negatif"
     },
     {
@@ -1164,33 +1222,6 @@
      ],
      "resume": "La mère de Frattesi déclare que sa dernière année à l'Inter a été difficile et qu'il n'a jamais apprécié d'être une doublure de luxe.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "interet-mercato-defenseur-janvier",
-     "confirme": true,
-     "date": "2026-12-22",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 23,
-     "personnes": [
-      "Barella",
-      "Benjamin Pavard",
-      "Bergomi",
-      "Caprile",
-      "Chevalier",
-      "Chivu",
-      "Dumfries",
-      "Giuseppe Marotta",
-      "Kostov",
-      "Lautaro",
-      "Luis Henrique",
-      "Maghlout",
-      "Palacio",
-      "Tiago Gabriel"
-     ],
-     "resume": "L'Inter cherchera un defenseur au mercato de janvier pour corriger ses problemes defensifs.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1653,20 +1684,6 @@
       "Yann Bisseck"
      ],
      "resume": "Les compositions officielles pour Lecce-Inter avec les choix de Chivu.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "depart-ausilio-manchester-united",
-     "confirme": false,
-     "date": "2026-12-18",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Piero Ausilio"
-     ],
-     "resume": "Le Manchester United évalue l'ancien directeur sportif de l'Inter Piero Ausilio pour son poste de directeur sportif.",
      "ton": "neutre"
     },
     {
@@ -2508,8 +2525,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "57 déclaration(s) : 12 positive(s), 14 négative(s)",
-       "value": 48,
+       "raw": "56 déclaration(s) : 11 positive(s), 14 négative(s)",
+       "value": 47,
        "weight": 25
       },
       {
@@ -2540,7 +2557,7 @@
      "confidence": "faible",
      "coverage_pct": 90,
      "kind": "estimation",
-     "value": 51
+     "value": 50
     },
     "rest_days": null,
     "win_stats": {
@@ -2790,7 +2807,7 @@
     "goals_against": 25,
     "goals_for": 48,
     "lost": 1,
-    "matchday": 16,
+    "matchday": 17,
     "played": 16,
     "points": 37,
     "points_gap": {
@@ -2834,5 +2851,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-22T23:35:51Z"
+ "updated_at": "2026-12-23T13:15:11Z"
 }
