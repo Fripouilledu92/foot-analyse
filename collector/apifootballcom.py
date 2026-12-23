@@ -237,6 +237,10 @@ def main():
     c.write(DB / "index.json", index)
     try:
         seen = lineups_today(index)
+    except Refused as e:          # même sans tranche à relire, un compte refusé doit se voir
+        state["refused"] = {"since": (state.get("refused") or {}).get("since") or c.iso(c.NOW), "message": str(e)}
+        c.write(STATE, state)
+        seen = f"non relues (compte refusé : {e})"
     except Stop as e:
         seen = f"non relues ({e})"
     total = len(periods(c.NOW)) * len({**LEAGUES, **CUPS})
