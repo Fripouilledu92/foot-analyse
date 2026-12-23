@@ -935,7 +935,58 @@
   },
   "probable": null,
   "team": {
-   "events": [],
+   "events": [
+    {
+     "categorie": "declaration",
+     "cle": "declaration-luis-enrique-mercato",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Désiré Doué",
+      "Khvicha Kvaratskhelia",
+      "Luis Enrique"
+     ],
+     "resume": "La grosse annonce de Luis Enrique sur le mercato du PSG.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "decision-psg-nico-williams",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 50,
+     "personnes": [
+      "Julián Álvarez",
+      "Luis Enrique",
+      "Nico Williams"
+     ],
+     "resume": "Le PSG prend une décision concernant Nico Williams.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "lesions-psg-point",
+     "confirme": true,
+     "date": "2026-12-22",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Achraf Hakimi",
+      "Désiré Doué",
+      "Fabian Ruiz",
+      "Khvicha Kvaratskhelia",
+      "Presnel Kimpembe"
+     ],
+     "resume": "Fabian Ruiz est absent du groupe du PSG pour le déplacement à Toulouse.",
+     "ton": "negatif"
+    }
+   ],
    "form_last5": {
     "detail": [
      {
@@ -1194,8 +1245,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "aucune déclaration relayée par une source reconnue",
-       "value": null,
+       "raw": "4 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -1224,9 +1275,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 54,
+     "coverage_pct": 78,
      "kind": "estimation",
-     "value": 43
+     "value": 49
     },
     "rest_days": null,
     "win_stats": {
@@ -1552,27 +1603,29 @@
  "key": "fd-559585",
  "kickoff": "2027-01-03T19:45:00Z",
  "narrative": {
-  "adversaire_fr": "Le Racing Club de Lens affiche des difficultés défensives sur la saison avec 1,95 but encaissé par match en moyenne. L'équipe à domicile montre toutefois une certaine solidité à domicile lors de ses derniers matchs de championnat.",
+  "adversaire_fr": "Le Racing Club de Lens affiche des statistiques inégales à domicile et à l'extérieur, avec un total de six victoires en quatorze matchs de championnat. L'équipe a montré des difficultés défensives sur la saison avec 1,95 but encaissé par match en moyenne. Ses derniers résultats incluent toutefois des victoires face à l'OGC Nice et au FK Bodø/Glimt.",
   "available": true,
-  "conclusion_fr": "N/A. L'analyse statistique donne Paris Saint-Germain FC favori avec 56,7 pour cent de chances de victoire, mais le niveau de confiance est faible en raison des données partielles sur la motivation et la fraîcheur.",
-  "confiance": "faible",
-  "enjeux_fr": "Paris Saint-Germain FC joue pour conforter sa place de leader et viser le titre en Ligue 1. De son côté, le Racing Club de Lens cherche à se rapprocher des places européennes dans le top 6.",
-  "facts_hash": "fc54af97e102",
-  "generated_at": "2026-12-21T17:19:18Z",
+  "conclusion_fr": "N/A. Le niveau de confiance est moyen car les estimations reposent sur un modèle statistique de buts et des données de forme partielles. Les estimations indiquent un avantage pour le Paris Saint-Germain FC mais le match reste ouvert.",
+  "confiance": "moyen",
+  "enjeux_fr": "Le Racing Club de Lens vise une place dans les six premiers pour se qualifier en Europe, tandis que le Paris Saint-Germain FC est en course pour le titre en Ligue 1. Les deux équipes ont donc des objectifs importants au classement à défendre lors de cette rencontre.",
+  "facts_hash": "5d12672c7afb",
+  "generated_at": "2026-12-23T16:06:06Z",
   "joueurs_cles": [
    "Ferrán Torres",
    "Ousmane Dembélé",
+   "Fabián Ruiz",
+   "Vitinha",
    "Abdallah Sima",
    "Florian Thauvin"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de motivation et de forme sont absentes ou estimées avec des données limitées, notamment les listes d'absents et le repos.",
-  "rapport_de_force_fr": "Paris Saint-Germain FC domine nettement la forme récente avec une note de 82 contre 60 pour le Racing Club de Lens. Le modèle statistique estime les chances de victoire à 56,7 pour cent pour Paris et 24,9 pour cent pour Lens.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec une moyenne de buts élevée et des scores probables comme un à deux ou un à un. Paris Saint-Germain FC part avec un avantage net grâce à son efficacité offensive et sa supériorité en forme."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des incertitudes inhérentes aux estimations statistiques et des profils de forme et de motivation qui comportent des critères non couverts.",
+  "rapport_de_force_fr": "Le Paris Saint-Germain FC présente une note de forme supérieure à celle du Racing Club de Lens, avec un avantage de vingt-deux points dans ce domaine. En revanche, le Racing Club de Lens bénéficie d'une motivation légèrement supérieure selon les composantes comparées. Le modèle statistique estime une probabilité de victoire de l'équipe visiteuse de 56,7 pour cent contre 24,9 pour cent pour l'équipe à domicile.",
+  "scenario_fr": "Le modèle de buts prévoit une rencontre ouverte avec une moyenne de buts élevée et des situations franches des deux côtés. Le Paris Saint-Germain FC cherchera à imposer sa maîtrise technique et sa solidité défensive observée récemment. Le Racing Club de Lens tentera de capitaliser sur son dynamique à domicile pour bousculer le leader."
  },
  "opponent": "Racing Club de Lens",
  "opponent_fd_id": 546,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T15:45:10Z"
+ "updated_at": "2026-12-23T16:06:06Z"
 }
