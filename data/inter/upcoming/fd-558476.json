@@ -230,7 +230,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 48,
-    "team": 61
+    "team": 62
    },
    "motivation": {
     "confidence": "faible",
@@ -262,7 +262,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 3.7,
-   "away_win": 8.3,
+   "away_win": 8.2,
    "base": {
     "away_win": 9.4,
     "draw": 9.2,
@@ -272,18 +272,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 13,
-    "goal_shift_pct": 2.8,
+    "form_gap": 14,
+    "goal_shift_pct": 3.0,
     "level_note": null,
     "motivation_gap": 1
    },
    "draw": 8.5,
    "expected_goals": {
     "away": 1.27,
-    "home": 3.29
+    "home": 3.3
    },
-   "home_clean_sheet": 28.1,
-   "home_win": 83.2,
+   "home_clean_sheet": 28.2,
+   "home_win": 83.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -339,10 +339,10 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 83.2,
+   "over_2_5": 83.3,
    "score_grid": [
     [
-     1.1,
+     1.0,
      1.3,
      0.8,
      0.4,
@@ -370,7 +370,7 @@
      0.7
     ],
     [
-     5.1,
+     5.2,
      6.5,
      4.1,
      1.8,
@@ -386,17 +386,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 11.0,
-     "detail": "forme : avantage FC Internazionale Milano (13 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
+     "away_win": 10.9,
+     "detail": "forme : avantage FC Internazionale Milano (14 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
      "draw": 12.8,
-     "home_win": 76.2,
+     "home_win": 76.3,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 8.3,
+     "away_win": 8.2,
      "detail": "Spectacle contre Spectacle : favori renforcé",
      "draw": 8.5,
-     "home_win": 83.2,
+     "home_win": 83.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -409,9 +409,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 11.0,
+     "away_win": 10.9,
      "draw": 12.8,
-     "home_win": 76.2
+     "home_win": 76.3
     },
     "effect": "favori renforcé",
     "home": {
@@ -2105,7 +2105,7 @@
       "Luka Sucic",
       "Manuel Akanji",
       "Marcus Thuram",
-      "Nicolo Barella",
+      "Nicolò Barella",
       "Pio Esposito",
       "Provedel",
       "Yann Bisseck"
@@ -2309,52 +2309,6 @@
       "Federico Dimarco"
      ],
      "resume": "Federico Dimarco déclare que l'équipe est forte mais doit le prouver sur le terrain et non en paroles.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-borussia-dortmund-inter",
-     "confirme": true,
-     "date": "2026-12-09",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 18,
-     "personnes": [
-      "Akanji",
-      "Andy Diouf",
-      "Barella",
-      "Benjamin Pavard",
-      "Bisseck",
-      "Cristian Chivu",
-      "Dimarco",
-      "Josep Martinez",
-      "Kovac",
-      "Lautaro Martinez",
-      "Marcus Thuram",
-      "Mkhitaryan",
-      "Pep Martinez",
-      "Pepo Martinez",
-      "Pio Esposito",
-      "Sucic",
-      "Zielinski"
-     ],
-     "resume": "Borussia Dortmund-Inter, les compositions probables : Mkhitaryan titulaire.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "choix-gardiens-inter-frosinone",
-     "confirme": false,
-     "date": "2026-12-09",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Cristian Chivu",
-      "Martinez",
-      "Provedel"
-     ],
-     "resume": "Cristian Chivu annonce la titularisation de Martinez et affirme faire ses choix pour le bien du groupe.",
      "ton": "neutre"
     }
    ],
@@ -2584,15 +2538,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 59
+     "value": 60
     },
     "motivation": {
      "components": [
@@ -2608,15 +2562,15 @@
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : SS Lazio (Serie A)",
+       "value": 79,
        "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "55 déclaration(s) : 11 positive(s), 14 négative(s)",
+       "raw": "54 déclaration(s) : 11 positive(s), 14 négative(s)",
        "value": 47,
        "weight": 25
       },
@@ -2648,7 +2602,7 @@
      "confidence": "faible",
      "coverage_pct": 90,
      "kind": "estimation",
-     "value": 50
+     "value": 48
     },
     "rest_days": null,
     "win_stats": {
@@ -2976,5 +2930,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T19:09:12Z"
+ "updated_at": "2026-12-23T20:35:37Z"
 }
