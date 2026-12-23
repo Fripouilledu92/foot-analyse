@@ -198,7 +198,7 @@
     "draw": 25.7,
     "home_win": 42.9
    },
-   "both_score": 50.0,
+   "both_score": 55.2,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -246,6 +246,27 @@
    "matches_used": {
     "away": 16,
     "home": 16
+   },
+   "matchup": {
+    "away": {
+     "att": 1.083,
+     "dfn": 0.879,
+     "matches": 16,
+     "style": "dominatrice",
+     "tier": "moyenne"
+    },
+    "home": {
+     "att": 0.902,
+     "dfn": 0.776,
+     "matches": 16,
+     "style": "fermée",
+     "tier": "moyenne"
+    },
+    "model_pct": 50.0,
+    "past": {
+     "both_pct": 51.1,
+     "matches": 650
+    }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
    "over_2_5": 45.0,
@@ -875,15 +896,29 @@
   "team": {
    "events": [
     {
-     "categorie": "avant_match",
+     "categorie": "resultat_match",
      "cle": "tottenham-bournemouth-crise",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
      "personnes": [],
-     "resume": "Tottenham affronte Bournemouth avec un De Zerbi en quête de rachat et des Cherries en crise.",
+     "resume": "Tottenham et Bournemouth se sont neutralisés sur le score de 2 à 2 en Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "f6c5e0761ab749d3",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Victor Munoz"
+     ],
+     "resume": "Liverpool s'impose 4-2 face à Bournemouth grâce à un doublé de Victor Munoz en quart de finale de Carabao Cup.",
      "ton": "negatif"
     },
     {
@@ -1007,20 +1042,6 @@
       "Tyler Adams"
      ],
      "resume": "L'Arsenal bat le Bournemouth 4-1.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "f6c5e0761ab749d3",
-     "confirme": false,
-     "date": "2026-12-17",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Victor Munoz"
-     ],
-     "resume": "Liverpool s'impose 4-2 face à Bournemouth grâce à un doublé de Victor Munoz en quart de finale de Carabao Cup.",
      "ton": "negatif"
     },
     {
@@ -1323,8 +1344,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 67,
+       "raw": "4 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 75,
        "weight": 25
       },
       {
@@ -1355,7 +1376,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 59
+     "value": 60
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1636,5 +1657,5 @@
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T15:37:30Z"
+ "updated_at": "2026-12-23T15:45:10Z"
 }

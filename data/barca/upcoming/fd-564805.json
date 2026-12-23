@@ -198,7 +198,7 @@
     "draw": 17.9,
     "home_win": 14.1
    },
-   "both_score": 55.2,
+   "both_score": 55.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -246,6 +246,27 @@
    "matches_used": {
     "away": 18,
     "home": 17
+   },
+   "matchup": {
+    "away": {
+     "att": 2.157,
+     "dfn": 0.7,
+     "matches": 18,
+     "style": "dominatrice",
+     "tier": "grosse"
+    },
+    "home": {
+     "att": 0.767,
+     "dfn": 0.841,
+     "matches": 17,
+     "style": "fermée",
+     "tier": "moyenne"
+    },
+    "model_pct": 55.2,
+    "past": {
+     "both_pct": 55.6,
+     "matches": 880
+    }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
    "over_2_5": 68.3,
@@ -852,6 +873,63 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "contrat_transfert",
+     "cle": "prolongation-marc-bernal-2031",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Marc Bernal"
+     ],
+     "resume": "Marc Bernal prolonge au FC Barcelone jusqu'en juin 2031.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "karim-adeyemi-performance-prix",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Karim Adeyemi"
+     ],
+     "resume": "Karim Adeyemi donne satisfaction au FC Barcelone pour son coût et s'est rapidement mis au niveau.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "suspension",
+     "cle": "suspension-gerard-martin",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Gerard Martín",
+      "Hansi Flick"
+     ],
+     "resume": "La probable suspension d'un match de Gerard Martín suite à son expulsion obligera Hansi Flick à repenser sa défense pour le derbi contre l'Espanyol.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "souhaits-laporta-2027",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Joan Laporta"
+     ],
+     "resume": "Joan Laporta formule ses souhaits pour 2027 : que l'équipe continue sur sa lancée avec une nouvelle Liga et la Ligue des champions.",
+     "ton": "positif"
+    },
     {
      "categorie": "blessure",
      "cle": "blessure-joan-garcia-nez",
@@ -2135,7 +2213,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "53 déclaration(s) : 36 positive(s), 2 négative(s)",
+       "raw": "54 déclaration(s) : 37 positive(s), 2 négative(s)",
        "value": 82,
        "weight": 25
       },
@@ -2514,5 +2592,5 @@
  "opponent": "RCD Espanyol de Barcelona",
  "opponent_fd_id": 80,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T15:37:30Z"
+ "updated_at": "2026-12-23T15:45:10Z"
 }
