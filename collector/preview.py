@@ -20,6 +20,7 @@ from datetime import timedelta
 
 import analyze
 import collect as c
+import btts
 import goalmodel
 import matchstats
 import ratings
@@ -279,6 +280,15 @@ def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
         style = {"home": sh, "away": sa, "before": {"home_win": round(100 * probs[0], 1), "draw": round(100 * probs[1], 1), "away_win": round(100 * probs[2], 1)},
                  "effect": "résultat plus incertain" if gamma < 0.97 else "favori renforcé" if gamma > 1.03 else "presque neutre"}
         probs = new
+    # « Les deux marquent » : profils des deux équipes, seulement pour un match de leur championnat (là où la
+    # correction a été réglée).
+    both, matchup = pct(lambda h, a: h > 0 and a > 0), None
+    if code in LEVEL:
+        ph, pa = btts.profile(home_id, code, comp["matches"]), btts.profile(away_id, code, comp["matches"])
+        if ph and pa:
+            raw = both
+            both, past = btts.adjust(raw, ph, pa)
+            matchup = {"home": ph, "away": pa, "past": past, "model_pct": raw}
     return {
         "available": True, "kind": "estimation",
         "method": "modèle de buts tenant compte de la force des adversaires, des buts attendus (qualité des occasions), "
@@ -288,7 +298,7 @@ def model(code, home_id, away_id, comps, f_home=1.0, f_away=1.0):
         "xg_coverage": {"matches": n_done, "with_xg": with_xg},
         "expected_goals": {"home": round(lh, 2), "away": round(la, 2)},
         "home_win": round(100 * probs[0], 1), "draw": round(100 * probs[1], 1), "away_win": round(100 - round(100 * probs[0], 1) - round(100 * probs[1], 1), 1),
-        "over_2_5": pct(lambda h, a: h + a > 2), "both_score": pct(lambda h, a: h > 0 and a > 0),
+        "over_2_5": pct(lambda h, a: h + a > 2), "both_score": both, "matchup": matchup,
         "home_clean_sheet": pct(lambda h, a: a == 0), "away_clean_sheet": pct(lambda h, a: h == 0),
         "likely_scores": [{"home": h, "away": a, "probability": round(100 * v, 1)}
                           for (h, a), v in sorted(grid.items(), key=lambda kv: -kv[1])[:5]],
