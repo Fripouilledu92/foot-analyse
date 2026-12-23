@@ -925,6 +925,66 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "resultat_liverpool-tottenham",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Cody Gakpo a rappelé ses qualités lors de la victoire de Liverpool contre Tottenham à Anfield.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "depenses-tottenham-de-zerbi",
+     "confirme": false,
+     "date": "2026-12-23",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Dominic Solanke",
+      "Jan Paul van Hecke",
+      "Mateus Fernandes",
+      "Roberto De Zerbi",
+      "Sandro Tonali",
+      "Savinho"
+     ],
+     "resume": "Roberto De Zerbi réclame quatre recrues après un été très actif en termes de dépenses pour Tottenham.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "arrivee-piero-ausilio-tottenham",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 21,
+     "personnes": [
+      "Piero Ausilio",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham trouve Ausilio.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "avant-match-tottenham-bournemouth",
+     "confirme": true,
+     "date": "2026-12-23",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham-Bournemouth : De Zerbi cherche le rachat, Bournemouth en crise.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-de-zerbi-solanke-attaquant",
      "confirme": false,
@@ -957,36 +1017,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "declaration",
-     "cle": "declaration-de-zerbi-penalties-liverpool",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Destiny Udogie",
-      "Roberto De Zerbi"
-     ],
-     "resume": "Roberto De Zerbi affirme que les Spurs ne simuleront pas pour obtenir des penalties.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "arrivee-piero-ausilio-tottenham",
-     "confirme": true,
-     "date": "2026-12-22",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 18,
-     "personnes": [
-      "Piero Ausilio",
-      "Roberto De Zerbi"
-     ],
-     "resume": "Tottenham trouve Ausilio.",
-     "ton": "positif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-varela",
      "confirme": false,
@@ -1015,24 +1045,6 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "depenses-tottenham-de-zerbi",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Jan Paul van Hecke",
-      "Mateus Fernandes",
-      "Roberto De Zerbi",
-      "Sandro Tonali",
-      "Savinho"
-     ],
-     "resume": "Roberto De Zerbi réclame quatre recrues après un été très actif en termes de dépenses pour Tottenham.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-phil-foden",
      "confirme": false,
      "date": "2026-12-22",
@@ -1041,20 +1053,6 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Rumeurs de transfert concernant Tottenham et Phil Foden.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "avant-match-tottenham-bournemouth",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Roberto De Zerbi"
-     ],
-     "resume": "Tottenham-Bournemouth : De Zerbi cherche le rachat, Bournemouth en crise.",
      "ton": "neutre"
     },
     {
@@ -1342,8 +1340,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "3 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 67,
+       "raw": "4 déclaration(s) : 2 positive(s), 0 négative(s)",
+       "value": 75,
        "weight": 25
       },
       {
@@ -1374,7 +1372,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 47
+     "value": 49
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -1609,13 +1607,13 @@
  "key": "fd-560719",
  "kickoff": "2026-12-29T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Brighton & Hove Albion FC se montre solide avec de bons résultats récents en championnat et une défense efficace. L'équipe affiche un taux de victoires global important cette saison.",
+  "adversaire_fr": "Brighton & Hove Albion FC affiche une excellente solidité défensive et une attaque redoutable cette saison. Leur dynamique récente est positive avec plusieurs victoires et une efficacité notable dans les secondes périodes. C'est un adversaire du haut de tableau particulièrement difficile à manœuvrer.",
   "available": true,
-  "conclusion_fr": "La confiance dans cette analyse est moyenne en raison des estimations des modèles et des données disponibles. Brighton & Hove Albion FC aborde ce match avec de meilleures statistiques récentes.",
+  "conclusion_fr": "Le modèle statistique accorde la faveur à Brighton & Hove Albion FC, qui semble mieux armé pour s'imposer. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux estimations de forme et de motivation. C'est un match serré en perspective où les détails feront la différence.",
   "confiance": "moyen",
-  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en se maintenant dans la première moitié du classement de Premier League. Brighton & Hove Albion FC lutte pour le titre avec des objectifs élevés dans le haut du classement.",
-  "facts_hash": "0bf118570c31",
-  "generated_at": "2026-12-23T16:06:06Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en se classant parmi les six premiers du championnat. Brighton & Hove Albion FC lutte pour le titre avec de solides ambitions en haut de tableau. Les deux équipes ont donc un besoin urgent de points pour leurs objectifs respectifs.",
+  "facts_hash": "70fc256caa4c",
+  "generated_at": "2026-12-23T21:28:27Z",
   "joueurs_cles": [
    "James Maddison",
    "Jan Paul van Hecke",
@@ -1630,12 +1628,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car il repose sur des estimations statistiques et des indicateurs de forme pondérés, malgré des composantes partielles.",
-  "rapport_de_force_fr": "Brighton & Hove Albion FC dispose d'une forme supérieure et d'une motivation plus élevée par rapport à Tottenham Hotspur FC. Le modèle statistique donne le statut de favori à Brighton & Hove Albion FC pour cette rencontre à l'extérieur.",
-  "scenario_fr": "Le modèle anticipe une rencontre où Brighton & Hove Albion FC pourrait prendre l'avantage au score. Les scores les plus probables incluent des victoires de Brighton & Hove Albion FC ou un score de parité."
+  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique s'appuie sur des estimations de forme et de motivation dont la couverture et la certitude varient, tout en intégrant des écarts notables entre les deux formations.",
+  "rapport_de_force_fr": "Brighton & Hove Albion FC aborde cette rencontre avec une forme supérieure et une motivation plus élevée selon les estimations. Le modèle statistique donne un avantage à Brighton & Hove Albion FC avec une estimation de victoire de 48 %. En revanche, Tottenham Hotspur FC évolue à domicile mais traverse une période plus délicate.",
+  "scenario_fr": "Brighton & Hove Albion FC devrait confisquer le ballon et imposer son rythme grâce à son style dominateur. Tottenham Hotspur FC cherchera à faire dos rond et à exploiter les moindres espaces en contre-attaque. Les scores les plus probables incluent des victoires serrées des visiteurs ou un score de parité."
  },
  "opponent": "Brighton & Hove Albion FC",
  "opponent_fd_id": 397,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T17:37:31Z"
+ "updated_at": "2026-12-23T21:28:27Z"
 }
