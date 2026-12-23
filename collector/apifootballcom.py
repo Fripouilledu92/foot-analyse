@@ -45,6 +45,10 @@ class Stop(Exception):
     pass
 
 
+class Refused(Stop):
+    """Compte refusé (essai terminé, paiement demandé, clé invalide) : à signaler, ce n'est pas « aucun match »."""
+
+
 def get(**params):
     url = BASE + "?" + urllib.parse.urlencode({"APIkey": KEY, **params})
     req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "la-main-verte/1.0 (usage personnel)"})
@@ -54,9 +58,12 @@ def get(**params):
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as e:
         raise Stop(f"{type(e).__name__}")
     if isinstance(j, dict):
-        if j.get("error") == 404:      # aucun match sur la période
+        msg = str(j.get("message") or j)[:120]
+        if any(w in msg.lower() for w in ("payment", "account", "apikey", "api key", "authentication", "subscri", "expired")):
+            raise Refused(msg)          # ce service répond « 404 » même pour un refus de paiement
+        if str(j.get("error")) == "404":      # aucun match sur la période
             return []
-        raise Stop(str(j.get("message") or j)[:120])
+        raise Stop(msg)
     return j
 
 
@@ -214,8 +221,14 @@ def main():
                         added += 1
                 state["done"][tag] = c.iso(c.NOW)
                 time.sleep(0.3)
+    except Refused as e:
+        state["refused"] = {"since": (state.get("refused") or {}).get("since") or c.iso(c.NOW), "message": str(e)}
+        print(f"APIfootball : compte refusé ({e})")
     except Stop as e:
         print(f"APIfootball : arrêt pour ce passage ({e}), reprise au suivant")
+    else:
+        if calls:
+            state.pop("refused", None)
     for tid, db in dbs.items():
         c.write(DB / f"{tid}.json", db)
     for code in LEAGUES:

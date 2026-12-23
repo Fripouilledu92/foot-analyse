@@ -96,6 +96,29 @@ def streaks(rows):
             "longest_wins": longest(lambda s: s == "V"), "longest_unbeaten": longest(lambda s: s != "D")}
 
 
+def btts(rows):
+    """« Les deux marquent » sur une liste de matchs : combien de fois, et à quelle fréquence l'équipe marque et encaisse."""
+    n = len(rows)
+    if not n:
+        return None
+    both = sum(r["goals_for"] > 0 and r["goals_against"] > 0 for r in rows)
+    scored = sum(r["goals_for"] > 0 for r in rows)
+    conceded = sum(r["goals_against"] > 0 for r in rows)
+    ht = [r for r in rows if r.get("ht_for") is not None]
+    pct = lambda k, total=n: round(100 * k / total, 1)
+    return {"played": n, "both": both, "both_pct": pct(both), "scored": scored, "scored_pct": pct(scored),
+            "conceded": conceded, "conceded_pct": pct(conceded),
+            "first_half_scored_pct": pct(sum(r["ht_for"] > 0 for r in ht), len(ht)) if ht else None}
+
+
+def btts_stats(results):
+    """Général, domicile, extérieur, 5 derniers (1 = les deux ont marqué), et le niveau d'avant le dernier match."""
+    return {"overall": btts(results), "home": btts([r for r in results if r["home"]]),
+            "away": btts([r for r in results if not r["home"]]),
+            "last5": "".join("1" if r["goals_for"] and r["goals_against"] else "0" for r in results[-5:]),
+            "before_last": (btts(results[:-1]) or {}).get("both_pct")}
+
+
 def win_stats(results, ranks=None):
     """Statistiques de victoire : général, domicile, extérieur, par compétition, selon le niveau de l'adversaire."""
     if not results:
@@ -105,7 +128,7 @@ def win_stats(results, ranks=None):
            "last5": record(results[-5:]), "last10": record(results[-10:]),
            "by_competition": {code: record([r for r in results if r["competition"] == code])
                               for code in sorted({r["competition"] for r in results})},
-           "streaks": streaks(results)}
+           "streaks": streaks(results), "btts": btts_stats(results)}
     if ranks:  # rang actuel de chaque adversaire dans le championnat
         half = len(ranks) / 2
         known = [r for r in results if r["opponent_id"] in ranks]

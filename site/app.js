@@ -46,6 +46,11 @@ const fr = (n, d = 1) => (n === null || n === undefined ? "N/A" : Number(n).toLo
 const pill = (kind, label, icon = "") => `<span class="pill ${kind}">${icon}${esc(label)}</span>`;
 const conf = (c) => (c ? pill("", "confiance " + c) : "");
 const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<i class="${esc(r)}">${esc(r)}</i>`).join("")}</span>` : `<span class="sub">N/A</span>`);
+// « Les deux marquent » : l'indicateur principal des matchs. 1 = oui (vert), 0 = non (rouge).
+const seqB = (s) => (s ? `<span class="seq" aria-label="${[...s].filter((r) => r === "1").length} fois sur ${s.length} les deux équipes ont marqué">${[...s].map((r) => (r === "1" ? `<i class="oui">✓</i>` : `<i class="non">✗</i>`)).join("")}</span>` : `<span class="sub">N/A</span>`);
+// Seuils vérifiés sur la saison rejouée : sous 50 %, les deux ont marqué moins d'une fois sur deux ; au-dessus de 60 %, environ 6 à 7 fois sur 10.
+const openness = (v) => (Math.round(v) >= 60 ? "match ouvert" : Math.round(v) >= 50 ? "indécis" : "match fermé");
+const bttsBar = (v) => `<div class="mini"><i style="flex:${v};background:var(--green)"></i><i style="flex:${100 - v};background:var(--red)"></i></div>`;
 const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : "") + n);
 const SHORTS = {};   // nom complet -> nom court officiel des équipes suivies
 const short = (name) => SHORTS[name] || String(name || "").replace(/\b(FC|AC|AS|SS|SSC|US|ACF|BC|CFC|Calcio|Balompié|19\d\d)\b/g, "").replace(/\s+/g, " ").trim();
@@ -337,6 +342,7 @@ function renderDiagnostic(d) {
     <p class="fine">Hors coupe nationale, non couverte par la source gratuite.</p></section>
   <section class="card" style="--i:${i++}"><div class="eyebrow">Blessés, suspendus, problèmes internes</div>
     ${[...(f.absences || []), ...(f.internal_issues || [])].map(eventRow).join("") || `<p class="note">Aucune information de ce type dans la presse suivie sur 14 jours. Cela ne prouve pas qu'il n'y a aucun absent.</p>`}</section>
+  ${bttsCard(f.win_stats, d.team.name, i++)}
   ${winCard(f.win_stats, d.team.name, i++)}
   ${Object.values(f.standings || {}).map((s) => standingCard(s, i++)).join("")}
   <section class="card" style="--i:${i++}"><div class="eyebrow">Forme de l'équipe ${pill("fait", "Fait")}</div>
@@ -401,11 +407,11 @@ function renderMatch(p, team, i, open = i === 0) {
        <p class="fine">Résultats de la saison, sans ordre chronologique (la source ne donne pas les dates).</p>`
     : `<p class="note">Aucune statistique trouvée pour ${esc(short(p.opponent))}, même dans la source de secours : ${esc(fb.reason || "N/A")}.</p>`;
   const oppEvents = o.events === null ? `<p class="note">${esc(o.events_note)}</p>` : (o.events.map(eventRow).join("") || `<p class="note">Aucune information notable trouvée dans la presse sur l'adversaire.</p>`);
-  const pr = probs(p);
-  const peek = pr ? `${short(team.name)} ${fr(pr.team, 0)} % · nul ${fr(pr.draw, 0)} % · ${short(p.opponent)} ${fr(pr.opp, 0)} %` : "probabilités N/A";
+  const peek = m.available ? `Les deux marquent ${fr(m.both_score, 0)} % · ${openness(m.both_score)}` : "estimation N/A";
   const n = p.narrative;
   return `${breakingBanner(f.breaking, i)}<section class="card" id="m-${esc(p.key)}" style="--i:${i}">${head}
     <details class="more fold" ${open ? "open" : ""}><summary><span>${open ? "Analyse du match" : "Ouvrir l'analyse"}</span><small>${esc(peek)}</small></summary>
+    ${sec("Les deux marquent ?", bttsSection(p, team), true)}
     ${sec("Probabilités, forme et face à face", `<h3>.</h3><h3 style="margin-top:0">Probabilités</h3>${probsHtml}
         ${t.profile ? `<h3>Forme et motivation des deux équipes</h3>` + duel(p, team).replace(/^\s*<h3>[\s\S]*?<\/h3>/, "") : ""}
         <h3>Face à face chiffré ${pill("fait", "Fait")}</h3>${cmp}<div class="row" style="align-items:flex-start;margin-top:18px">${side(t, true)}${side(o, false)}</div>
@@ -787,6 +793,52 @@ function scoreBlock(score, { eyebrow, title, sub = "", size = 132, prev = null, 
     <details class="more"><summary>Voir le détail du calcul</summary>${components(score, prevParts)}</details>`;
 }
 
+// La fiche « les deux marquent » d'un match : la chance de chaque équipe de marquer, puis les faits des deux côtés.
+function bttsSection(p, team) {
+  const f = p.facts, m = f.model, t = f.team, o = f.opponent;
+  const a = short(team.name), b = short(p.opponent);
+  const wsT = t.profile?.win_stats?.btts, wsO = (o.profile?.win_stats || o.fallback?.win_stats)?.btts;
+  const venT = wsT?.[p.home ? "home" : "away"], venO = wsO?.[p.home ? "away" : "home"];
+  const scoreT = m.available ? 100 - (p.home ? m.away_clean_sheet : m.home_clean_sheet) : null;
+  const scoreO = m.available ? 100 - (p.home ? m.home_clean_sheet : m.away_clean_sheet) : null;
+  const ratio = (x, k) => (x ? `${x[k]}/${x.played} · ${fr(x[k + "_pct"], 0)} %` : "N/A");
+  const q = (x, k, d = 1) => (x.quality?.[k] === undefined || x.quality?.[k] === null ? "N/A" : fr(x.quality[k], d));
+  const rows = [
+    ["Marque au moins un but", ratio(wsT?.overall, "scored"), ratio(wsO?.overall, "scored")],
+    ["Encaisse au moins un but", ratio(wsT?.overall, "conceded"), ratio(wsO?.overall, "conceded")],
+    ["Les deux ont marqué", ratio(wsT?.overall, "both"), ratio(wsO?.overall, "both")],
+    [`Les deux ont marqué, ${p.home ? "à domicile" : "à l'extérieur"} / ${p.home ? "à l'extérieur" : "à domicile"}`, ratio(venT, "both"), ratio(venO, "both")],
+    ["Marque dès la 1re mi-temps", wsT?.overall?.first_half_scored_pct != null ? fr(wsT.overall.first_half_scored_pct, 0) + " %" : "N/A", wsO?.overall?.first_half_scored_pct != null ? fr(wsO.overall.first_half_scored_pct, 0) + " %" : "N/A"],
+    ["Tirs cadrés par match (créés · concédés)", `${q(t, "on_target_for")} · ${q(t, "on_target_against")}`, `${q(o, "on_target_for")} · ${q(o, "on_target_against")}`],
+    ["Buts attendus par match (créés · concédés)", `${q(t, "xg_for", 2)} · ${q(t, "xg_against", 2)}`, `${q(o, "xg_for", 2)} · ${q(o, "xg_against", 2)}`],
+    ["Buts au-dessus (+) ou en dessous (−) de ses occasions", t.quality?.finishing != null ? (t.quality.finishing > 0 ? "+" : "") + fr(t.quality.finishing, 1) : "N/A", o.quality?.finishing != null ? (o.quality.finishing > 0 ? "+" : "") + fr(o.quality.finishing, 1) : "N/A"],
+    ["Jours de repos", t.profile?.rest_days != null ? fr(t.profile.rest_days, 0) : "N/A", o.profile?.rest_days != null ? fr(o.profile.rest_days, 0) : "N/A"],
+    ["Motivation (sur 100)", t.profile?.motivation?.value ?? "N/A", o.profile?.motivation?.value ?? "N/A"],
+  ];
+  // Qui peut bloquer le match : l'équipe qui a le moins de chances de marquer.
+  const weak = m.available ? (scoreT <= scoreO ? [a, scoreT, b] : [b, scoreO, a]) : null;
+  const head = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)}</p>
+    <div class="rings" style="grid-template-columns:repeat(3,1fr)">
+      <div>${ring(m.both_score, { size: 108, stroke: 12, text: Math.round(m.both_score) + "%", color: "var(--green)" })}<div class="lab">Les deux<br>marquent</div></div>
+      <div>${ring(scoreT, { size: 96, stroke: 11, text: Math.round(scoreT) + "%" })}<div class="lab">${esc(a)}<br>marque</div></div>
+      <div>${ring(scoreO, { size: 96, stroke: 11, text: Math.round(scoreO) + "%", color: "var(--orange)" })}<div class="lab">${esc(b)}<br>marque</div></div></div>
+    <p class="note"><b>${openness(m.both_score)[0].toUpperCase() + openness(m.both_score).slice(1)}.</b> Ce qui peut le bloquer : ${esc(weak[0])} ne marque pas (${fr(100 - weak[1], 0)} % de chances), face à ${esc(weak[2])}.</p>`
+    : `<p class="note">Estimation : N/A. ${esc(m.reason)}.</p>`;
+  return `${head}
+    <table style="width:100%;margin-top:12px"><tr><th></th><th class="r">${esc(a)}</th><th class="r">${esc(b)}</th></tr>${rows.map((r) => `<tr><td>${esc(r[0])}</td><td class="r num">${esc(String(r[1]))}</td><td class="r num">${esc(String(r[2]))}</td></tr>`).join("")}</table>
+    <p class="fine">Résultats : toutes les compétitions suivies. Tirs et buts attendus : championnat seul. La chance vient du modèle de buts (force des attaques et des défenses, adversaires, domicile, absents annoncés, forme et motivation) ; le tableau sert à comprendre le match, il n'ajoute pas un second calcul. Testé sur 740 matchs : ajouter ces critères un par un ne l'améliore presque pas. Ce n'est pas un conseil de pari.</p>`;
+}
+
+function bttsCard(w, name, i) {
+  const s = w?.btts, o = s?.overall;
+  if (!o) return "";
+  const one = (x, label, color) => `<div>${ring(x ? x.both_pct : null, { size: 108, stroke: 12, text: x ? Math.round(x.both_pct) + "%" : null, color })}<div class="lab">${label}<br>${x ? `${x.both} sur ${x.played}` : ""}</div></div>`;
+  return `<section class="card" style="--i:${i}"><div class="eyebrow">Les deux marquent ${pill("fait", "Fait")}</div>
+    <h2>${o.both} fois sur ${o.played}, les deux équipes ont marqué</h2><p class="sub num">${esc(short(name))} marque dans ${fr(o.scored_pct, 0)} % de ses matchs et encaisse dans ${fr(o.conceded_pct, 0)} %.</p>
+    <div class="rings" style="margin-top:18px;grid-template-columns:repeat(3,1fr)">${one(o, "En général", "var(--green)")}${one(s.home, "À domicile", "var(--blue)")}${one(s.away, "À l'extérieur", "var(--teal)")}</div>
+    <p style="margin-top:12px">5 derniers : ${seqB(s.last5)}</p></section>`;
+}
+
 function winCard(w, name, i) {
   if (!w) return `<section class="card" style="--i:${i}"><div class="eyebrow">Statistiques de victoire</div><p class="note">Aucun match terminé dans les compétitions couvertes.</p></section>`;
   const o = w.overall, st = w.streaks || {}, pct = (r) => (r ? r.win_pct : null);
@@ -893,29 +945,21 @@ function crest(id, name, size = 28) {
 
 // ---------- filtre des matchs à venir ----------
 // Quatre réglages. À leur valeur de départ, ils ne filtrent rien.
-const FILTER0 = { days: 14, win: 40, draw: 40, odd: 1 };
+const FILTER0 = { days: 14, both: 40 };
 const PERIODS = [[1, "Aujourd'hui et demain"], [3, "3 jours"], [7, "7 jours"], [14, "2 semaines"]];
-function favOf(m) {
-  if (!m.probs) return null;
-  const side = m.probs.home >= m.probs.away ? "home" : "away";
-  return { side, name: short(m[side].name), prob: m.probs[side], odd: m.odds ? m.odds[side] : null };
-}
-function filterActive() { const f = state.filter || FILTER0; return f.days < FILTER0.days || f.win > FILTER0.win || f.draw < FILTER0.draw || f.odd > FILTER0.odd; }
+function filterActive() { const f = state.filter || FILTER0; return f.days < FILTER0.days || f.both > FILTER0.both; }
 function passes(m) {
-  const f = state.filter || FILTER0, v = favOf(m);
+  const f = state.filter || FILTER0;
   if (f.days < FILTER0.days) {   // jusqu'à la fin du dernier jour de la période
     const end = new Date(); end.setHours(23, 59, 59, 999); end.setDate(end.getDate() + f.days);
     if (new Date(m.kickoff) > end) return false;
   }
-  if (f.win > FILTER0.win && (!v || v.prob < f.win)) return false;
-  if (f.draw < FILTER0.draw && (!m.probs || m.probs.draw > f.draw)) return false;
-  if (f.odd > FILTER0.odd && (!v || v.odd == null || v.odd < f.odd)) return false;
+  if (f.both > FILTER0.both && (!m.btts || m.btts.both < f.both)) return false;
   return true;
 }
 function filterLabels() {
   const f = state.filter || FILTER0;
-  return { win: f.win > FILTER0.win ? `${f.win} % ou plus` : "sans limite", draw: f.draw < FILTER0.draw ? `${f.draw} % ou moins` : "sans limite",
-    odd: f.odd > FILTER0.odd ? `${odd(f.odd)} ou plus` : "sans limite" };
+  return { both: f.both > FILTER0.both ? `${f.both} % ou plus` : "sans limite" };
 }
 function filterButton() {
   const n = filterActive() ? (state.fxAll || []).filter(passes).length : null;
@@ -929,9 +973,7 @@ function filterPanel() {
     <div class="flt"><span class="t">Période</span>
       <div class="chips" role="group" aria-label="Période" style="margin-top:8px">${PERIODS.map(([d, name]) => `<button class="chip ${f.days === d ? "on" : ""}" data-days="${d}" aria-pressed="${f.days === d}">${name}</button>`).join("")}</div></div>
     <div class="flts">
-      ${line("win", "Chances de victoire du favori", 40, 90, 5, f.win, l.win, "Le favori est l'équipe à qui notre analyse donne le plus de chances de gagner.")}
-      ${line("draw", "Chances de match nul", 10, 40, 1, f.draw, l.draw, "Pour écarter les matchs que l'analyse juge serrés.")}
-      ${line("odd", "Cote du favori", 1, 3, 0.05, f.odd, l.odd, "Cote du bookmaker pour la victoire du favori. Un match sans cote connue est écarté dès que ce critère est réglé.")}
+      ${line("both", "Chance que les deux marquent", 40, 75, 5, f.both, l.both, "Un match sans estimation est écarté dès que ce critère est réglé.")}
     </div>
     <div class="row" style="justify-content:space-between;margin-top:14px;gap:12px"><span class="sub" id="fx-count">${filterActive() ? "" : "Aucun critère réglé : tous les matchs sont affichés."}</span><button class="chip" id="fx-reset">Tout remettre à zéro</button></div>
     <p class="fine">Les matchs retenus s'affichent dans le calendrier juste en dessous. Outil de tri, pas un conseil de pari : les probabilités sont des estimations.</p></div>`;
@@ -946,9 +988,8 @@ function fxList() {
         <div class="fxs">${later.map(row).join("")}</div></details>` : ""}`;
   }
   const hit = all.filter(passes);
-  const note = (m) => { const v = favOf(m); return v ? `<div class="fav">Favori : <b>${esc(v.name)}</b> · ${fr(v.prob, 0)} %${v.odd != null ? ` · cote ${odd(v.odd)}` : " · cote inconnue"} · nul ${fr(m.probs.draw, 0)} %</div>` : ""; };
   return `<p class="sub" style="margin:12px 0 4px"><b>${hit.length}</b> match${hit.length > 1 ? "s retenus" : " retenu"} par le filtre, sur ${all.length}.</p>
-    ${hit.length ? `<div class="fxs">${hit.map((m) => row(m).replace(/<\/div>\s*$/, note(m) + "</div>")).join("")}</div>` : `<p class="note">Aucun match ne remplit ces critères. Desserre un réglage.</p>`}`;
+    ${hit.length ? `<div class="fxs">${hit.map(row).join("")}</div>` : `<p class="note">Aucun match ne remplit ce critère. Desserre un réglage.</p>`}`;
 }
 function bindMatchRows(root) {
   root.querySelectorAll("[data-open]").forEach((el) => {
@@ -983,13 +1024,11 @@ function bindFilter() {
 function renderEquipes() {
   const next = (state.next || []).filter((m) => new Date(m.kickoff) > Date.now() - 2 * 3600e3);
   state.fxAll = next;
-  const row = (m) => { const p = m.probs;
+  const row = (m) => { const b = m.btts;
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
       <div class="who"><span>${crest(m.home.id, m.home.name, 26)}${esc(short(m.home.name))}</span><span>${crest(m.away.id, m.away.name, 26)}${esc(short(m.away.name))}</span></div>
-      <div class="odds">${p ? `<div class="mini"><i style="flex:${p.home};background:var(--blue)"></i><i style="flex:${p.draw};background:var(--gray)"></i><i style="flex:${p.away};background:var(--orange)"></i></div>
-        <span class="num">${fr(p.home, 0)} · ${fr(p.draw, 0)} · ${fr(p.away, 0)} %</span>` : `<span class="sub">probabilités N/A</span>`}
-        ${m.odds ? `<span class="num cote" data-tip="Cotes Winamax : victoire à domicile, nul, victoire à l'extérieur">cotes ${odd(m.odds.home)} · ${odd(m.odds.draw)} · ${odd(m.odds.away)}</span>` : ""}
+      <div class="odds">${b ? `${bttsBar(b.both)}<span class="num">Les deux marquent <b>${fr(b.both, 0)} %</b></span><span class="num cote">${openness(b.both)}</span>` : `<span class="sub">estimation N/A</span>`}
         ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
   state.fxRow = row;
   const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
@@ -1002,17 +1041,17 @@ function renderEquipes() {
       <div class="rings" style="margin:16px 0 6px;grid-template-columns:repeat(3,1fr)">
         <div>${ring(s.form?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.form?.value), prev: s.form?.before_last?.value ?? undefined, tipText: s.form?.before_last ? `Avant le dernier match (${s.form.before_last.match}) : ${s.form.before_last.value}/100. Foncé : niveau d'avant. Vif : gain. Clair : perte.` : "" })}<div class="lab">Forme<br>globale ${trendMark(s.form?.value, s.form?.before_last?.value, 0)}</div></div>
         <div>${ring(s.motivation?.value ?? null, { size: 96, stroke: 11, sub: "/100", color: tone(s.motivation?.value), prev: s.prev?.motivation ?? undefined })}<div class="lab">Motivation<br>prochain match ${trendMark(s.motivation?.value, s.prev?.motivation, 0)}</div></div>
-        <div>${ring(s.win_pct ?? null, { size: 96, stroke: 11, text: s.win_pct == null ? null : Math.round(s.win_pct) + "%", color: "var(--green)", prev: s.prev?.win_pct ?? undefined })}<div class="lab">Victoires<br>cette saison ${trendMark(s.win_pct, s.prev?.win_pct, 0)}</div></div></div>
+        <div>${ring(s.btts?.overall?.both_pct ?? null, { size: 96, stroke: 11, text: s.btts?.overall ? Math.round(s.btts.overall.both_pct) + "%" : null, color: "var(--green)", prev: s.btts?.before_last ?? undefined })}<div class="lab">Les deux marquent<br>${s.btts?.overall ? `${s.btts.overall.both} sur ${s.btts.overall.played}` : ""} ${trendMark(s.btts?.overall?.both_pct, s.btts?.before_last, 0)}</div></div></div>
       ${s.form?.before_last ? `<p class="fine">Forme : écart dû au dernier match (${esc(s.form.before_last.match)}).${s.prev?.method_changed ? " Motivation : écart visible à partir de demain, le calcul ayant changé aujourd'hui." : ""}</p>` : s.prev?.method_changed ? `<p class="fine">Écarts de forme et de motivation : visibles à partir de demain, la méthode de calcul ayant changé aujourd'hui.</p>` : ""}
       ${depthLine(s.depth)}
-      <div class="row" style="justify-content:space-between;margin-top:10px">${seq(s.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
+      <div class="row" style="justify-content:space-between;margin-top:10px">${seqB(s.btts?.last5)}<span class="pill fait">Voir l'analyse</span></div></section>`;
   }).join("");
   const url = state.repo ? `https://github.com/${esc(state.repo)}/actions/workflows/add-team.yml` : null;
   return `<section class="card" style="--i:0"><div class="row" style="justify-content:space-between"><div class="grow"><div class="eyebrow">${state.teams.length} équipes suivies</div><h2>Trouver une équipe</h2></div>
       <div class="row" style="flex:1 1 300px;gap:8px;flex-wrap:nowrap"><input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 160px;min-width:0;font-size:1rem;padding:10px 14px">${filterButton()}</div></div>
       ${filterPanel()}${state.db ? `<p class="fine" style="margin-top:10px">Base de données : ${state.db.teams} équipes déjà observées (suivies, adversaires et clubs de leurs championnats), ${state.db.sheets} feuilles de match détaillées depuis le ${day(state.db.first)}. Elle grossit à chaque collecte et sert dès qu'une de ces équipes devient un adversaire.</p>` : ""}</section>
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
-      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : victoire à domicile, nul, victoire à l'extérieur.</p>
+      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. Barre : en vert la chance que les deux marquent, en rouge qu'une seule ou aucune.</p>
       <div id="fx-list">${fxList()}</div></section>
     ${pastCard(2)}
     ${cards}
