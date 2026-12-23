@@ -48,8 +48,8 @@ const conf = (c) => (c ? pill("", "confiance " + c) : "");
 const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<i class="${esc(r)}">${esc(r)}</i>`).join("")}</span>` : `<span class="sub">N/A</span>`);
 // « Les deux marquent » : l'indicateur principal des matchs. 1 = oui (vert), 0 = non (rouge).
 const seqB = (s) => (s ? `<span class="seq" aria-label="${[...s].filter((r) => r === "1").length} fois sur ${s.length} les deux équipes ont marqué">${[...s].map((r) => (r === "1" ? `<i class="oui">✓</i>` : `<i class="non">✗</i>`)).join("")}</span>` : `<span class="sub">N/A</span>`);
-// Seuils vérifiés sur la saison rejouée : sous 50 %, les deux ont marqué moins d'une fois sur deux ; au-dessus de 60 %, environ 6 à 7 fois sur 10.
-const openness = (v) => (Math.round(v) >= 60 ? "match ouvert" : Math.round(v) >= 50 ? "indécis" : "match fermé");
+// Seuils vérifiés sur les saisons rejouées : sous 50 %, les deux marquent moins d'une fois sur deux ; au-dessus de 60 %, environ 6 fois sur 10.
+const openness = (v) => (Math.round(v) >= 60 ? "match ouvert" : Math.round(v) >= 50 ? "plutôt oui" : "plutôt non");
 const bttsBar = (v) => `<div class="mini"><i style="flex:${v};background:var(--green)"></i><i style="flex:${100 - v};background:var(--red)"></i></div>`;
 const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : "") + n);
 const SHORTS = {};   // nom complet -> nom court officiel des équipes suivies
@@ -817,16 +817,19 @@ function bttsSection(p, team) {
   ];
   // Qui peut bloquer le match : l'équipe qui a le moins de chances de marquer.
   const weak = m.available ? (scoreT <= scoreO ? [a, scoreT, b] : [b, scoreO, a]) : null;
+  const who = (x) => `équipe ${x.tier}, ${x.style}`, mu = m.matchup;
+  const muHtml = mu ? `<p class="note"><b>L'affiche :</b> ${esc(a)} (${esc(who(p.home ? mu.home : mu.away))}) contre ${esc(b)} (${esc(who(p.home ? mu.away : mu.home))}). ${mu.past ? `Entre 2021 et 2026, sur ${mu.past.matches} matchs de ce type, les deux ont marqué ${fr(mu.past.both_pct, 0)} % du temps.` : "Trop peu de matchs de ce type depuis 2021 pour donner un chiffre."} Modèle de buts seul : ${fr(mu.model_pct, 0)} %, corrigé par les profils : ${fr(m.both_score, 0)} %.
+      <br><span class="fine">Niveau : points par match (grosse dès 1,8, petite sous 1,1). Style : ouverte (attaque et encaisse beaucoup), dominatrice (attaque, encaisse peu), fragile (attaque peu, encaisse beaucoup), fermée (peu des deux).</span></p>` : "";
   const head = m.available ? `<p style="margin-bottom:10px">${pill("", "Estimation")} ${conf(m.confidence)}</p>
     <div class="rings" style="grid-template-columns:repeat(3,1fr)">
       <div>${ring(m.both_score, { size: 108, stroke: 12, text: Math.round(m.both_score) + "%", color: "var(--green)" })}<div class="lab">Les deux<br>marquent</div></div>
       <div>${ring(scoreT, { size: 96, stroke: 11, text: Math.round(scoreT) + "%" })}<div class="lab">${esc(a)}<br>marque</div></div>
       <div>${ring(scoreO, { size: 96, stroke: 11, text: Math.round(scoreO) + "%", color: "var(--orange)" })}<div class="lab">${esc(b)}<br>marque</div></div></div>
-    <p class="note"><b>${openness(m.both_score)[0].toUpperCase() + openness(m.both_score).slice(1)}.</b> Ce qui peut le bloquer : ${esc(weak[0])} ne marque pas (${fr(100 - weak[1], 0)} % de chances), face à ${esc(weak[2])}.</p>`
+    <p class="note"><b>${openness(m.both_score)[0].toUpperCase() + openness(m.both_score).slice(1)}.</b> Ce qui peut le bloquer : ${esc(weak[0])} ne marque pas (${fr(100 - weak[1], 0)} % de chances), face à ${esc(weak[2])}.</p>${muHtml}`
     : `<p class="note">Estimation : N/A. ${esc(m.reason)}.</p>`;
   return `${head}
     <table style="width:100%;margin-top:12px"><tr><th></th><th class="r">${esc(a)}</th><th class="r">${esc(b)}</th></tr>${rows.map((r) => `<tr><td>${esc(r[0])}</td><td class="r num">${esc(String(r[1]))}</td><td class="r num">${esc(String(r[2]))}</td></tr>`).join("")}</table>
-    <p class="fine">Résultats : toutes les compétitions suivies. Tirs et buts attendus : championnat seul. La chance vient du modèle de buts (force des attaques et des défenses, adversaires, domicile, absents annoncés, forme et motivation) ; le tableau sert à comprendre le match, il n'ajoute pas un second calcul. Testé sur 740 matchs : ajouter ces critères un par un ne l'améliore presque pas. Ce n'est pas un conseil de pari.</p>`;
+    <p class="fine">Résultats : toutes les compétitions suivies. Tirs et buts attendus : championnat seul. La chance vient du modèle de buts (force des attaques et des défenses, adversaires, domicile, absents annoncés, forme et motivation), corrigé en championnat par le niveau et le style des deux équipes (réglé sur 16 000 matchs, gain faible). Le tableau sert à comprendre le match. Ce n'est pas un conseil de pari.</p>`;
 }
 
 function bttsCard(w, name, i) {
