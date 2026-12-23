@@ -128,6 +128,7 @@ def main():
                 "last5": (facts.get("form_last5") or {}).get("sequence"),
                 "standing": {k: table[k] for k in ("competition", "position", "teams", "points")} if table else None,
                 "win_pct": ((facts.get("win_stats") or {}).get("overall") or {}).get("win_pct"),
+                "btts": (facts.get("win_stats") or {}).get("btts"),
                 "prev": prev_day(t), "depth": depth(t, facts), "style": (facts.get("style") or {}).get("label"),
                 "colors": (read(DATA / t["slug"] / "squad.json") or {}).get("colors"),
                 "short": (read(DATA / t["slug"] / "squad.json") or {}).get("short"),
@@ -175,7 +176,10 @@ def main():
             entry = {"key": p["key"], "kickoff": p["kickoff"], "competition": p["competition"], "home": home, "away": away, "slug": t["slug"],
                      "frozen": bool(p.get("frozen")),
                      "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None,
-                     "odds": ((p.get("facts") or {}).get("market") or {}).get("odds")}
+                     "odds": ((p.get("facts") or {}).get("market") or {}).get("odds"),
+                     # Les deux marquent, et la chance de chaque équipe de marquer (= l'autre ne garde pas sa cage inviolée).
+                     "btts": {"both": m["both_score"], "home": round(100 - m["away_clean_sheet"], 1),
+                              "away": round(100 - m["home_clean_sheet"], 1)} if m.get("available") else None}
             k = same_match(p["kickoff"], home, away)
             if k not in coming or (entry["probs"] and not coming[k]["probs"]):
                 coming[k] = entry
@@ -183,7 +187,7 @@ def main():
             if m["status"] in ("SCHEDULED", "TIMED") and m["utc_date"] >= now:
                 k = same_match(m["utc_date"], m["home"], m["away"])
                 coming.setdefault(k, {"key": f"fd-{m['fd_id']}", "kickoff": m["utc_date"], "competition": m["competition_name"], "home": m["home"],
-                                      "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None})
+                                      "away": m["away"], "slug": t["slug"], "frozen": False, "probs": None, "btts": None})
     horizon = _plus_days(now, 14)   # deux semaines de matchs : le calendrier et le filtre travaillent sur toute cette période
     upcoming15 = [e for e in sorted(coming.values(), key=lambda e: e["kickoff"]) if e["kickoff"][:10] <= horizon][:320]
 
@@ -202,12 +206,19 @@ def main():
               "strong": [strong(r) for r in scored],
               "market": market_record(scored)}
 
+    # Une source refusée par son fournisseur doit se voir sur le site, pas passer pour « aucun match ».
+    published = read(DATA / "meta.json", {})
+    refused = (read(DATA / "_apf" / "state.json", {}) or {}).get("refused")
+    if refused:
+        published["errors"] = (published.get("errors") or []) + [
+            f"APIfootball.com refuse le compte depuis le {refused['since'][8:10]}/{refused['since'][5:7]} (essai terminé) : plus de nouvelles "
+            "compositions ni statistiques par joueur de cette source. Ce qui a été relevé avant reste utilisé."]
     dump(DIST / "data" / "index.json", {
         "past": past[:20], "record": record,
         "next": upcoming15, "db": teamdb_summary(), "backtest": read(DATA / "_state" / "backtest.json"),
         "repo": os.environ.get("GITHUB_REPOSITORY"), "season": season,
         "teams": [{"slug": t["slug"], "name": t["name"], "fd_id": t.get("fd_id"), "summary": summary(t)} for t in teams],
-        "meta": read(DATA / "meta.json", {})})
+        "meta": published})
     size = sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file())
     print(f"public/ prêt : {sum(1 for f in DIST.rglob('*') if f.is_file())} fichiers, {size // 1024} Ko")
 
