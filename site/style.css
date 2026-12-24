@@ -299,16 +299,17 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .fx .when b { display: block; font-size: 0.82rem; } .fx .when span { color: var(--text2); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
 .fx .who { display: grid; gap: 6px; min-width: 0; } .fx .who span { display: flex; align-items: center; font-weight: 600; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fx .who .nom { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.fx .who .wp { margin-left: auto; padding-left: 8px; font-variant-numeric: tabular-nums; }
+.fx .who .wp { flex: none; padding-left: 12px; font-variant-numeric: tabular-nums; }
 .fx .who span.nul { padding-left: 34px; font-weight: 500; font-size: 0.76rem; color: var(--text2); }
 .fx .who .wdot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
-.fx:has(.bars2) { grid-template-columns: 92px minmax(0, 1fr) minmax(260px, 400px); }
+.fx:has(.bars2) { grid-template-columns: 92px minmax(0, 1fr) minmax(0, 1fr); }
 .fx .odds b { white-space: nowrap; }
 .fx .bars2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
 .fx .odds { text-align: right; font-size: 0.76rem; color: var(--text2); }
 .mini { display: flex; gap: 2px; height: 8px; border-radius: 99px; overflow: hidden; margin-bottom: 5px; } .mini i { display: block; height: 100%; border-radius: 99px; min-width: 3px; }
 @media (max-width: 560px) { .fx .who span { font-size: 0.86rem; } .fx .who .wp { padding-left: 4px; } .fx .who .wdot { margin-right: 4px; } .fx .who .crest { margin-right: 6px; } .fx .who span.nul { padding-left: 32px; } }
 @media (max-width: 560px) { .fx:has(.bars2) { grid-template-columns: 70px minmax(0, 1fr); } .fx { grid-template-columns: 70px minmax(0, 1fr); } .fx .odds { grid-column: 2; text-align: left; } .fx .bars2 { grid-column: 1 / -1; gap: 14px; } }
+@media (max-width: 700px) { .fx:has(.bars2) { grid-template-columns: 70px minmax(0, 1fr); } .fx .bars2 { grid-column: 1 / -1; text-align: left; } }
 [hidden] { display: none !important; }
 /* Rendu sans animation : après un filtre, un tri ou un rafraîchissement, tout s'affiche directement. */
 .still .card, .still .card * { transition: none !important; animation: none !important; }
