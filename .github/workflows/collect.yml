@@ -95,6 +95,8 @@ jobs:
       - name: Lire les cotes Winamax
         if: always()
         continue-on-error: true
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python collector/odds.py
       - name: Feuilles de match de la saison (Sportmonks)
         if: always()

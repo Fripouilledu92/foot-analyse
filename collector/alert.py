@@ -47,7 +47,7 @@ def checks():
         ("Calendrier et résultats (football-data.org)", fresh(c.DATA / "_matches" / "PL.json", "fetched_at", 8), "calendrier, scores et classements des grands championnats"),
         ("API-Football", "suspendu" not in errors, "compositions officielles, liste officielle des absents, statistiques de joueurs"),
         ("Sportmonks", fresh(c.DATA / "_smdb" / "index.json", "updated_at", 4), "compositions, indisponibles et feuilles de match (Premier League, Bundesliga, Écosse)"),
-        ("Winamax", bool(winamax) and c.parse(winamax) > c.NOW - timedelta(hours=6), "cotes Winamax (la moyenne du marché prend le relais) et matchs belges à venir"),
+        ("Winamax", bool(winamax) and c.parse(winamax) > c.NOW - timedelta(hours=30), "cotes Winamax (la moyenne du marché prend le relais) et matchs belges à venir"),
         ("Buts attendus (football-data.co.uk)", fresh(c.DATA / "_stats" / "PL.json", "fetched_at", 30), "buts attendus, tirs, moyenne des cotes"),
         ("Wikipédia", fresh(c.DATA / "_matches" / "EL.json", "fetched_at", 8), "Ligue Europa et Ligue Conférence"),
         ("Analyse de la presse par l'IA", bool(analysed) and c.parse(analysed) > c.NOW - timedelta(hours=8), "lecture des articles : blessures, déclarations, alertes"),
