@@ -991,7 +991,7 @@ function filterPanel() {
     <div class="flts">
       ${line("win", "Chances de victoire du favori", 40, 90, 5, f.win, l.win, "Le favori est l'équipe à qui notre analyse donne le plus de chances de gagner.")}
       ${line("draw", "Chances de match nul", 10, 40, 1, f.draw, l.draw, "Pour écarter les matchs que l'analyse juge serrés.")}
-      ${line("odd", "Cote du favori", 1, 3, 0.05, f.odd, l.odd, noOdds ? "Aucune cote disponible en ce moment (Winamax ne répond pas à notre serveur) : ce réglage est bloqué." : "Cote du bookmaker pour la victoire du favori. Un match sans cote connue est écarté dès que ce critère est réglé.", noOdds)}
+      ${line("odd", "Cote du favori", 1, 3, 0.05, f.odd, l.odd, noOdds ? "Aucune cote disponible en ce moment : ce réglage est bloqué." : "Cote du bookmaker pour la victoire du favori. Un match sans cote connue est écarté dès que ce critère est réglé.", noOdds)}
     </div>
     <p class="fine flt-titre">Les deux marquent</p>
     <div class="flts">
