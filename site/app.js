@@ -949,21 +949,31 @@ function crest(id, name, size = 28) {
 
 // ---------- filtre des matchs à venir ----------
 // Quatre réglages. À leur valeur de départ, ils ne filtrent rien.
-const FILTER0 = { days: 14, both: 40 };
+const FILTER0 = { days: 14, win: 40, draw: 40, odd: 1, both: 40 };
 const PERIODS = [[1, "Aujourd'hui et demain"], [3, "3 jours"], [7, "7 jours"], [14, "2 semaines"]];
-function filterActive() { const f = state.filter || FILTER0; return f.days < FILTER0.days || f.both > FILTER0.both; }
+// Le favori = l'équipe à qui le modèle donne le plus de chances de gagner.
+function favOf(m) {
+  if (!m.probs) return null;
+  const side = m.probs.home >= m.probs.away ? "home" : "away";
+  return { side, name: short(m[side].name), prob: m.probs[side], odd: m.odds ? m.odds[side] : null };
+}
+function filterActive() { const f = state.filter || FILTER0; return f.days < FILTER0.days || f.win > FILTER0.win || f.draw < FILTER0.draw || f.odd > FILTER0.odd || f.both > FILTER0.both; }
 function passes(m) {
-  const f = state.filter || FILTER0;
+  const f = state.filter || FILTER0, v = favOf(m);
   if (f.days < FILTER0.days) {   // jusqu'à la fin du dernier jour de la période
     const end = new Date(); end.setHours(23, 59, 59, 999); end.setDate(end.getDate() + f.days);
     if (new Date(m.kickoff) > end) return false;
   }
+  if (f.win > FILTER0.win && (!v || v.prob < f.win)) return false;
+  if (f.draw < FILTER0.draw && (!m.probs || m.probs.draw > f.draw)) return false;
+  if (f.odd > FILTER0.odd && (!v || v.odd == null || v.odd < f.odd)) return false;
   if (f.both > FILTER0.both && (!m.btts || m.btts.both < f.both)) return false;
   return true;
 }
 function filterLabels() {
   const f = state.filter || FILTER0;
-  return { both: f.both > FILTER0.both ? `${f.both} % ou plus` : "sans limite" };
+  return { win: f.win > FILTER0.win ? `${f.win} % ou plus` : "sans limite", draw: f.draw < FILTER0.draw ? `${f.draw} % ou moins` : "sans limite",
+    odd: f.odd > FILTER0.odd ? `${odd(f.odd)} ou plus` : "sans limite", both: f.both > FILTER0.both ? `${f.both} % ou plus` : "sans limite" };
 }
 function filterButton() {
   const n = filterActive() ? (state.fxAll || []).filter(passes).length : null;
@@ -971,11 +981,19 @@ function filterButton() {
 }
 function filterPanel() {
   const f = state.filter || FILTER0, l = filterLabels();
-  const line = (key, title, min, max, step, value, label, hint) => `<label class="flt"><span class="t">${title}<b data-out="${key}">${label}</b></span>
-    <input type="range" data-flt="${key}" min="${min}" max="${max}" step="${step}" value="${value}" aria-label="${title}"><span class="fine">${hint}</span></label>`;
+  const line = (key, title, min, max, step, value, label, hint, off) => `<label class="flt"><span class="t">${title}<b data-out="${key}">${label}</b></span>
+    <input type="range" data-flt="${key}" min="${min}" max="${max}" step="${step}" value="${value}" aria-label="${title}"${off ? " disabled" : ""}><span class="fine">${hint}</span></label>`;
+  const noOdds = !(state.fxAll || []).some((m) => m.odds);
   return `<div id="fx-filter" class="fltbox" ${state.filterOpen ? "" : "hidden"}>
     <div class="flt"><span class="t">Période</span>
       <div class="chips" role="group" aria-label="Période" style="margin-top:8px">${PERIODS.map(([d, name]) => `<button class="chip ${f.days === d ? "on" : ""}" data-days="${d}" aria-pressed="${f.days === d}">${name}</button>`).join("")}</div></div>
+    <p class="fine flt-titre">Victoire et cote</p>
+    <div class="flts">
+      ${line("win", "Chances de victoire du favori", 40, 90, 5, f.win, l.win, "Le favori est l'équipe à qui notre analyse donne le plus de chances de gagner.")}
+      ${line("draw", "Chances de match nul", 10, 40, 1, f.draw, l.draw, "Pour écarter les matchs que l'analyse juge serrés.")}
+      ${line("odd", "Cote du favori", 1, 3, 0.05, f.odd, l.odd, noOdds ? "Aucune cote disponible en ce moment (Winamax ne répond pas à notre serveur) : ce réglage est bloqué." : "Cote du bookmaker pour la victoire du favori. Un match sans cote connue est écarté dès que ce critère est réglé.", noOdds)}
+    </div>
+    <p class="fine flt-titre">Les deux marquent</p>
     <div class="flts">
       ${line("both", "Chance que les deux marquent", 40, 75, 5, f.both, l.both, "Un match sans estimation est écarté dès que ce critère est réglé.")}
     </div>
@@ -991,9 +1009,12 @@ function fxList() {
       ${later.length ? `<details class="more fold"><summary><span>${later.length > 1 ? `Les ${later.length} matchs suivants` : "Le match suivant"}</span><small>jusqu'au ${fmt(later[later.length - 1].kickoff, { day: "numeric", month: "long" })}</small></summary>
         <div class="fxs">${later.map(row).join("")}</div></details>` : ""}`;
   }
-  const hit = all.filter(passes);
+  const hit = all.filter(passes), f = state.filter || FILTER0;
+  // Rappel du favori et de sa cote, seulement quand un filtre de victoire ou de cote est réglé.
+  const fav = f.win > FILTER0.win || f.draw < FILTER0.draw || f.odd > FILTER0.odd;
+  const note = (m) => { const v = fav && favOf(m); return v ? `<div class="fav">Favori : <b>${esc(v.name)}</b> · ${fr(v.prob, 0)} %${v.odd != null ? ` · cote ${odd(v.odd)}` : " · cote inconnue"} · nul ${fr(m.probs.draw, 0)} %</div>` : ""; };
   return `<p class="sub" style="margin:12px 0 4px"><b>${hit.length}</b> match${hit.length > 1 ? "s retenus" : " retenu"} par le filtre, sur ${all.length}.</p>
-    ${hit.length ? `<div class="fxs">${hit.map(row).join("")}</div>` : `<p class="note">Aucun match ne remplit ce critère. Desserre un réglage.</p>`}`;
+    ${hit.length ? `<div class="fxs">${hit.map((m) => row(m).replace(/<\/div>\s*$/, note(m) + "</div>")).join("")}</div>` : `<p class="note">Aucun match ne remplit ces critères. Desserre un réglage.</p>`}`;
 }
 function bindMatchRows(root) {
   root.querySelectorAll("[data-open]").forEach((el) => {
