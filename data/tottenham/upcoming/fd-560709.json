@@ -184,7 +184,26 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Richarlison s'en va chez Salah à Trabzonspor ! De Zerbi l'avait écarté du groupe à Tottenham.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "de-zerbi-ecarte-richarlison",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQi1kWFpJMjg5ZzNSQWI1bERZbXVKSnJ0N2dUbDE1eGRLVVNhQklxZGtWVXF2YW1LUHQyRWVXdGwwRWIyTjl4Y3p4X20zbkF4emVfejBlZ3dYODR1ajlDZkNMdnRZTnl6cF9ieW4tTE54NldhVFNGczB6SjRCSUlsRXV4M1BKQUsyelhPNVFWY2UyX1cwMWNmaXFmT0FQNmQtODBTbjMwRDl0WDQxdURwa1cxSlJVNlBHeVBfeERWclF2b1VRQ1psVURsVHJBZGxqb1FPbVYyX2xqd2lEN2g5SHVtQzBnaHJ3dVlHdFNPLUlUTG1ycWdIaHlSdThPdDhaN2h0TUlVMzY3VDU2VjNnaUdrOWk3MDB0a3VMbTQ0OWtyZ3V0bW9ZN0x6cHhEeUltUVA4?oc=5",
+      "media": "Eurosport.it",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Tottenham Hotspur FC",
+    "time": "2026-12-24T16:12:49Z",
+    "title": "Problème de discipline"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -394,7 +413,7 @@
     }
    },
    "previous": null,
-   "seen_at": "2026-12-24T20:39:35Z",
+   "seen_at": "2026-12-24T21:24:28Z",
    "stale": null
   },
   "match": {
@@ -1271,6 +1290,50 @@
    "events": [
     {
      "categorie": "contrat_transfert",
+     "cle": "transfert-richarlison-trabzonspor",
+     "confirme": true,
+     "date": "2026-12-24",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Richarlison"
+     ],
+     "resume": "Richarlison des Spurs rejoint Trabzonspor et rejoint Salah et Fabinho.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-varela",
+     "confirme": true,
+     "date": "2026-12-24",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Gustavo Varela",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham est lié à Varela, mais deux clubs de Serie A mènent la course.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "de-zerbi-ecarte-richarlison",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Richarlison",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Richarlison s'en va chez Salah à Trabzonspor ! De Zerbi l'avait écarté du groupe à Tottenham.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "bataille-transfert-richarlison",
      "confirme": true,
      "date": "2026-12-24",
@@ -1975,13 +2038,13 @@
  "key": "fd-560709",
  "kickoff": "2026-12-26T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "AFC Bournemouth montre des difficultés défensives récentes avec une note de 22 dans ce domaine sur les derniers matchs. L'équipe a connu plusieurs revers consécutifs toutes compétitions confondues.",
+  "adversaire_fr": "L'AFC Bournemouth affiche une moyenne de 1.73 point par match cette saison en Premier League et s'appuie sur une attaque prolifique. Toutefois, leur défense montre des signes de faiblesse lors des derniers matchs.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est faible en raison des incertitudes sur les composantes de motivation et de forme. Les estimations statistiques restent indicatives et ne garantissent pas l'issue de la rencontre.",
+  "conclusion_fr": "Concernant les alertes de dernière minute, une information non confirmée fait état d'un départ de Richarlison vers Trabzonspor après avoir été écarté par De Zerbi. Avec un niveau de confiance faible, le modèle accorde un léger avantage à Tottenham Hotspur FC à domicile.",
   "confiance": "faible",
-  "enjeux_fr": "Tottenham Hotspur FC cherche à se rapprocher des places européennes en Premier League. De son côté, AFC Bournemouth vise également une qualification pour l'Europe et espère progresser au classement.",
-  "facts_hash": "c76a614d309f",
-  "generated_at": "2026-12-24T20:39:44Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise une place dans le top 6 européen tandis que l'AFC Bournemouth cherche également à s'approcher des places européennes en Premier League. L'enjeu de ce match est donc important pour les deux formations au classement.",
+  "facts_hash": "dfd87866f120",
+  "generated_at": "2026-12-24T21:24:29Z",
   "joueurs_cles": [
    "James Maddison",
    "Jan Paul van Hecke",
@@ -1993,12 +2056,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de motivation et de forme reposent sur des estimations partielles avec une couverture limitée.",
-  "rapport_de_force_fr": "Tottenham Hotspur FC dispose d'un avantage au niveau de la forme récente avec une note de 48 contre 35 pour son adversaire. Cependant, AFC Bournemouth présente une motivation légèrement supérieure avec 39 points contre 36.",
-  "scenario_fr": "Le modèle statistique estime une probabilité de victoire de 45.1 pour cent pour Tottenham Hotspur FC et de 29.2 pour cent pour AFC Bournemouth. Un score de parité ou une courte victoire à domicile fait partie des scénarios probables selon les grilles de buts."
+  "pourquoi_confiance_fr": "La confiance est faible en raison des incertitudes sur la dynamique récente des deux équipes et des données de motivation estimées avec une couverture partielle.",
+  "rapport_de_force_fr": "Le modèle statistique donne Tottenham Hotspur FC légèrement favori avec 45.1 pour cent de chances de victoire contre 29.2 pour cent pour l'AFC Bournemouth. La note de forme est de 50 pour Tottenham et de 35 pour Bournemouth, ce qui donne un avantage aux locaux.",
+  "scenario_fr": "Tottenham cherchera à imposer son jeu à domicile en s'appuyant sur ses forces offensives. L'AFC Bournemouth tentera de exploiter les espaces pour surprendre la défense adverse dans un match ouvert."
  },
  "opponent": "AFC Bournemouth",
  "opponent_fd_id": 1044,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T20:39:44Z"
+ "updated_at": "2026-12-24T21:24:29Z"
 }

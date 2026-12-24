@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Richarlison s'en va chez Salah à Trabzonspor ! De Zerbi l'avait écarté du groupe à Tottenham.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "de-zerbi-ecarte-richarlison",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQi1kWFpJMjg5ZzNSQWI1bERZbXVKSnJ0N2dUbDE1eGRLVVNhQklxZGtWVXF2YW1LUHQyRWVXdGwwRWIyTjl4Y3p4X20zbkF4emVfejBlZ3dYODR1ajlDZkNMdnRZTnl6cF9ieW4tTE54NldhVFNGczB6SjRCSUlsRXV4M1BKQUsyelhPNVFWY2UyX1cwMWNmaXFmT0FQNmQtODBTbjMwRDl0WDQxdURwa1cxSlJVNlBHeVBfeERWclF2b1VRQ1psVURsVHJBZGxqb1FPbVYyX2xqd2lEN2g5SHVtQzBnaHJ3dVlHdFNPLUlUTG1ycWdIaHlSdThPdDhaN2h0TUlVMzY3VDU2VjNnaUdrOWk3MDB0a3VMbTQ0OWtyZ3V0bW9ZN0x6cHhEeUltUVA4?oc=5",
+      "media": "Eurosport.it",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Tottenham Hotspur FC",
+    "time": "2026-12-24T16:12:49Z",
+    "title": "Problème de discipline"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -926,6 +945,50 @@
    "events": [
     {
      "categorie": "contrat_transfert",
+     "cle": "transfert-richarlison-trabzonspor",
+     "confirme": true,
+     "date": "2026-12-24",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Richarlison"
+     ],
+     "resume": "Richarlison des Spurs rejoint Trabzonspor et rejoint Salah et Fabinho.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-varela",
+     "confirme": true,
+     "date": "2026-12-24",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Gustavo Varela",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham est lié à Varela, mais deux clubs de Serie A mènent la course.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "discipline",
+     "cle": "de-zerbi-ecarte-richarlison",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Richarlison",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Richarlison s'en va chez Salah à Trabzonspor ! De Zerbi l'avait écarté du groupe à Tottenham.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "bataille-transfert-richarlison",
      "confirme": true,
      "date": "2026-12-24",
@@ -1630,13 +1693,13 @@
  "key": "fd-560719",
  "kickoff": "2026-12-29T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Brighton & Hove Albion FC affiche une solide défense et une attaque prolifique cette saison en championnat. L'équipe montre également une excellente solidité lorsqu'elle mène au score à la mi-temps.",
+  "adversaire_fr": "Brighton & Hove Albion FC affiche de solides performances à l'extérieur et une efficacité défensive remarquable cette saison. Leur dynamique récente comprend plusieurs victoires nettes.",
   "available": true,
-  "conclusion_fr": "N/A. Le niveau de confiance est moyen car les estimations reposent sur un modèle statistique et des notes de forme estimées, avec des données d'absences et de compositions non disponibles.",
+  "conclusion_fr": "Compte tenu des dynamiques actuelles, Brighton & Hove Albion FC part avec un avantage estimé par le modèle statistique. Le niveau de confiance est moyen en raison des incertitudes inhérentes à ce championnat.",
   "confiance": "moyen",
-  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en se positionnant parmi les six premiers du classement. Brighton & Hove Albion FC est en course pour le titre en Premier League et défend une place sur le podium.",
-  "facts_hash": "e909dfb02960",
-  "generated_at": "2026-12-24T16:06:45Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe tandis que Brighton & Hove Albion FC joue le titre en Premier League. L'écart de points au classement montre des objectifs différents pour les deux formations.",
+  "facts_hash": "4fef5eee35eb",
+  "generated_at": "2026-12-24T21:24:29Z",
   "joueurs_cles": [
    "James Maddison",
    "Jan Paul van Hecke",
@@ -1651,12 +1714,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle s'appuie sur des estimations de forme et de motivation avec une couverture partielle, et les listes officielles des absents sont absentes.",
-  "rapport_de_force_fr": "Brighton & Hove Albion FC dispose d'une meilleure note de forme et d'une motivation supérieure par rapport à Tottenham Hotspur FC. Le modèle statistique confère l'avantage à Brighton avec une estimation de victoire à 48 % contre 25,6 % pour Tottenham.",
-  "scenario_fr": "Le modèle statistique anticipe un match où Brighton & Hove Albion FC pourrait prendre l'avantage, les scores les plus probables étant une victoire de Brighton par un but ou deux à zéro. Tottenham Hotspur FC tentera de compenser ses récentes défaites à domicile."
+  "pourquoi_confiance_fr": "Le modèle statistique s'appuie sur un historique de matchs complet mais les écarts de forme et de motivation restent des estimations sujettes à variation.",
+  "rapport_de_force_fr": "Brighton & Hove Albion FC bénéficie d'une meilleure forme récente et d'un indice de motivation supérieur à celui de Tottenham Hotspur FC. Le modèle statistique donne le statut de favori à l'équipe visiteuse pour cette rencontre.",
+  "scenario_fr": "Le modèle statistique anticipe un match où Brighton & Hove Albion FC pourrait prendre l'avantage au score. Les scores les plus probables incluent une victoire à l'extérieur ou un match nul."
  },
  "opponent": "Brighton & Hove Albion FC",
  "opponent_fd_id": 397,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T20:39:44Z"
+ "updated_at": "2026-12-24T21:24:29Z"
 }
