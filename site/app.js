@@ -1035,8 +1035,8 @@ function renderEquipes() {
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
       <div class="who">${side(m.home, w?.home, "blue")}${side(m.away, w?.away, "orange")}${w ? `<span class="nul">Match nul<b class="wp">${dot("gray")}${fr(w.draw, 0)} %</b></span>` : ""}</div>
-      <div class="odds">${w ? `${winBar(w)}<span class="num wlab">Victoire</span>` : ""}${b ? `${bttsBar(b.both)}<span class="num">Les deux marquent <b>${fr(b.both, 0)} %</b></span><span class="num cote">${openness(b.both)}</span>` : `<span class="sub">estimation N/A</span>`}
-        ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
+      <div class="odds bars2"><div>${w ? `${winBar(w)}<span class="num">Victoire</span>` : ""}</div><div>${b ? `${bttsBar(b.both)}<span class="num">Les deux marquent <b>${fr(b.both, 0)} %</b></span><span class="num cote">${openness(b.both)}</span>` : `<span class="sub">estimation N/A</span>`}
+        ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div></div>`; };
   state.fxRow = row;
   const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
   const cards = state.teams.map((t, i) => {
@@ -1058,7 +1058,7 @@ function renderEquipes() {
       <div class="row" style="flex:1 1 300px;gap:8px;flex-wrap:nowrap"><input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 160px;min-width:0;font-size:1rem;padding:10px 14px">${filterButton()}</div></div>
       ${filterPanel()}${state.db ? `<p class="fine" style="margin-top:10px">Base de données : ${state.db.teams} équipes déjà observées (suivies, adversaires et clubs de leurs championnats), ${state.db.sheets} feuilles de match détaillées depuis le ${day(state.db.first)}. Elle grossit à chaque collecte et sert dès qu'une de ces équipes devient un adversaire.</p>` : ""}</section>
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
-      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. À côté de chaque équipe : sa chance de gagner (estimation). Première barre : victoire (bleu à domicile, gris nul, orange à l'extérieur). Seconde barre : en vert la chance que les deux marquent, en rouge qu'une seule ou aucune.</p>
+      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. À côté de chaque équipe : sa chance de gagner (estimation). Barre de gauche : victoire (bleu à domicile, gris nul, orange à l'extérieur). Barre de droite : en vert la chance que les deux marquent, en rouge qu'une seule ou aucune.</p>
       <div id="fx-list">${fxList()}</div></section>
     ${pastCard(2)}
     ${cards}
