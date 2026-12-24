@@ -457,7 +457,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 42,
+    "opponent": 43,
     "team": 40
    },
    "motivation": {
@@ -478,7 +478,41 @@
   },
   "head_to_head": [],
   "lineup": null,
-  "market": null,
+  "market": {
+   "bookmaker": "Moyenne du marché",
+   "gap": {
+    "away": 7.8,
+    "draw": 0.0,
+    "home": -7.8
+   },
+   "implied": {
+    "away": 21.8,
+    "draw": 27.4,
+    "home": 50.8
+   },
+   "margin_pct": 6.5,
+   "model": {
+    "away": 29.6,
+    "draw": 27.4,
+    "home": 43.0
+   },
+   "odds": {
+    "away": 4.3,
+    "draw": 3.43,
+    "home": 1.85
+   },
+   "open": {
+    "at": "2026-12-24T20:39:35Z",
+    "odds": {
+     "away": 4.3,
+     "draw": 3.43,
+     "home": 1.85
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-24T20:39:35Z",
+   "stale": null
+  },
   "match": {
    "away_team": "Sunderland AFC",
    "competition": "Premier League",
@@ -499,8 +533,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 24.9,
-   "away_win": 29.5,
+   "away_clean_sheet": 25.0,
+   "away_win": 29.6,
    "base": {
     "away_win": 29.3,
     "draw": 26.7,
@@ -510,8 +544,8 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -2,
-    "goal_shift_pct": -2.9,
+    "form_gap": -3,
+    "goal_shift_pct": -3.1,
     "level_note": null,
     "motivation_gap": -17
    },
@@ -520,8 +554,8 @@
     "away": 1.09,
     "home": 1.39
    },
-   "home_clean_sheet": 33.8,
-   "home_win": 43.1,
+   "home_clean_sheet": 33.7,
+   "home_win": 43.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -538,7 +572,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.1
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -577,11 +611,11 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.0,
+   "over_2_5": 44.9,
    "score_grid": [
     [
      8.4,
-     9.1,
+     9.2,
      5.0,
      1.8,
      0.5
@@ -601,7 +635,7 @@
      0.5
     ],
     [
-     3.8,
+     3.7,
      4.1,
      2.2,
      0.8,
@@ -631,17 +665,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 29.4,
-     "detail": "forme : avantage Sunderland AFC (2 pts) ; motivation et enjeu : avantage Sunderland AFC (17 pts)",
+     "away_win": 29.5,
+     "detail": "forme : avantage Sunderland AFC (3 pts) ; motivation et enjeu : avantage Sunderland AFC (17 pts)",
      "draw": 26.8,
-     "home_win": 43.9,
+     "home_win": 43.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.5,
+     "away_win": 29.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 27.4,
-     "home_win": 43.1,
+     "home_win": 43.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -654,9 +688,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 29.4,
+     "away_win": 29.5,
      "draw": 26.8,
-     "home_win": 43.9
+     "home_win": 43.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -820,7 +854,7 @@
      "before_last": {
       "date": "2026-12-20T14:00:00Z",
       "match": "2-2 contre Crystal Palace FC",
-      "value": 48
+      "value": 49
      },
      "components": [
       {
@@ -931,15 +965,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 42
+     "value": 43
     },
     "motivation": {
      "components": [
@@ -2891,5 +2925,5 @@
  "opponent": "Sunderland AFC",
  "opponent_fd_id": 71,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T19:06:19Z"
+ "updated_at": "2026-12-24T20:39:44Z"
 }

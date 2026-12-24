@@ -321,7 +321,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 48,
-    "team": 34
+    "team": 35
    },
    "motivation": {
     "confidence": "faible",
@@ -341,7 +341,41 @@
   },
   "head_to_head": [],
   "lineup": null,
-  "market": null,
+  "market": {
+   "bookmaker": "Moyenne du marché",
+   "gap": {
+    "away": -1.0,
+    "draw": -1.0,
+    "home": 2.0
+   },
+   "implied": {
+    "away": 31.0,
+    "draw": 26.8,
+    "home": 42.2
+   },
+   "margin_pct": 6.7,
+   "model": {
+    "away": 30.0,
+    "draw": 25.8,
+    "home": 44.2
+   },
+   "odds": {
+    "away": 3.02,
+    "draw": 3.5,
+    "home": 2.22
+   },
+   "open": {
+    "at": "2026-12-24T20:39:35Z",
+    "odds": {
+     "away": 3.02,
+     "draw": 3.5,
+     "home": 2.22
+    }
+   },
+   "previous": null,
+   "seen_at": "2026-12-24T20:39:35Z",
+   "stale": null
+  },
   "match": {
    "away_team": "AFC Bournemouth",
    "competition": "Premier League",
@@ -362,8 +396,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 25.9,
-   "away_win": 29.9,
+   "away_clean_sheet": 26.0,
+   "away_win": 30.0,
    "base": {
     "away_win": 31.4,
     "draw": 25.7,
@@ -373,8 +407,8 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -14,
-    "goal_shift_pct": -1.0,
+    "form_gap": -13,
+    "goal_shift_pct": -0.8,
     "level_note": null,
     "motivation_gap": 12
    },
@@ -383,8 +417,8 @@
     "away": 1.09,
     "home": 1.35
    },
-   "home_clean_sheet": 33.8,
-   "home_win": 44.3,
+   "home_clean_sheet": 33.7,
+   "home_win": 44.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -411,7 +445,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 8.7
+     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -440,7 +474,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 44.0,
+   "over_2_5": 43.9,
    "score_grid": [
     [
      8.8,
@@ -458,7 +492,7 @@
     ],
     [
      8.0,
-     8.7,
+     8.6,
      4.7,
      1.7,
      0.5
@@ -494,17 +528,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 30.1,
-     "detail": "forme : avantage Tottenham Hotspur FC (14 pts) ; motivation et enjeu : avantage AFC Bournemouth (12 pts)",
+     "away_win": 30.2,
+     "detail": "forme : avantage Tottenham Hotspur FC (13 pts) ; motivation et enjeu : avantage AFC Bournemouth (12 pts)",
      "draw": 27.1,
-     "home_win": 42.8,
+     "home_win": 42.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.9,
+     "away_win": 30.0,
      "detail": "Contrôle contre Contrôle : favori renforcé",
      "draw": 25.8,
-     "home_win": 44.3,
+     "home_win": 44.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -517,9 +551,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 30.1,
+     "away_win": 30.2,
      "draw": 27.1,
-     "home_win": 42.8
+     "home_win": 42.7
     },
     "effect": "favori renforcé",
     "home": {
@@ -1151,6 +1185,18 @@
      "ton": "neutre"
     },
     {
+     "categorie": "resultat_match",
+     "cle": "tottenham-bournemouth-crise",
+     "confirme": true,
+     "date": "2026-12-24",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [],
+     "resume": "Tottenham et Bournemouth se sont neutralisés sur le score de 2 à 2 en Premier League.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-amende-joueurs-bill-foley",
      "confirme": true,
@@ -1175,18 +1221,6 @@
      "personnes": [],
      "resume": "Bournemouth s'est incliné 0-1 face à Chelsea en Premier League.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "tottenham-bournemouth-crise",
-     "confirme": true,
-     "date": "2026-12-23",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [],
-     "resume": "Tottenham et Bournemouth se sont neutralisés sur le score de 2 à 2 en Premier League.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -1593,8 +1627,8 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
@@ -1913,27 +1947,30 @@
  "key": "fd-560709",
  "kickoff": "2026-12-26T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC évolue à domicile avec une défense récente affichant une bonne efficacité. L'équipe reste sur des résultats mitigés en championnat avec des difficultés récentes à l'extérieur.",
+  "adversaire_fr": "Tottenham Hotspur FC affiche une défense solide sur ses derniers matchs et s'appuie sur une bonne solidité lorsqu'il mène au score. L'équipe concède en moyenne 1.06 but par match cette saison en Premier League.",
   "available": true,
-  "conclusion_fr": "N/A. Le modèle statistique indique une estimation de victoire pour Tottenham Hotspur FC à 44.3 pourcent, un match nul à 25.8 pourcent et une victoire d'AFC Bournemouth à 29.9 pourcent.",
+  "conclusion_fr": "En l'absence de composition officielle confirmée au moment de l'analyse, ce pronostic repose sur les estimations statistiques et les données actuelles. Le niveau de confiance est faible en raison des incertitudes sur les dynamiques des deux formations.",
   "confiance": "faible",
-  "enjeux_fr": "L'objectif principal en jeu pour les deux équipes est une place en Europe dans le top 6. AFC Bournemouth cherche à consolider sa position tandis que Tottenham Hotspur FC tente de se rapprocher de la première partie de tableau.",
-  "facts_hash": "c30336dab1df",
-  "generated_at": "2026-12-24T17:33:15Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise à se rapprocher de la première partie de tableau en Premier League. AFC Bournemouth cherche à consolider sa position et à se rapprocher des places européennes.",
+  "facts_hash": "891bbded27e4",
+  "generated_at": "2026-12-24T20:39:44Z",
   "joueurs_cles": [
+   "James Maddison",
+   "Jan Paul van Hecke",
+   "Dominic Solanke",
    "Marcus Tavernier",
    "Evanilson",
-   "James Maddison",
-   "Dominic Solanke"
+   "Justin Kluivert",
+   "Alex Scott"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison de la nature volatile des formes récentes des deux équipes et des incertitudes sur les compositions officielles qui ne sont pas confirmées.",
-  "rapport_de_force_fr": "Le rapport de forme donne un avantage à Tottenham Hotspur FC avec 48 points contre 34 pour AFC Bournemouth. En revanche, Bournemouth dispose d'un léger avantage en matière de motivation avec 59 points contre 35.",
-  "scenario_fr": "Le modèle statistique estime un match équilibré avec un score probable de 1 à 1 ou une courte victoire de Tottenham Hotspur FC. Les deux équipes chercheront à exploiter leurs phases offensives tout en gérant leurs fragilités défensives récentes."
+  "pourquoi_confiance_fr": "La confiance est faible car les composantes de forme et de motivation reposent sur des estimations et les écarts entre les équipes sont serrés.",
+  "rapport_de_force_fr": "Le modèle statistique accorde une estimation de 44.2 % de chances de victoire pour Tottenham Hotspur FC et de 30.0 % pour AFC Bournemouth, avec un match nul estimé à 25.8 %. La forme récente est à l'avantage de Tottenham Hotspur FC tandis que la motivation est en faveur d'AFC Bournemouth.",
+  "scenario_fr": "Le match pourrait être fermé avec des estimations de buts attendus de 1.35 pour Tottenham Hotspur FC et 1.09 pour AFC Bournemouth. Les scores les plus probables incluent un match nul 1-1 ou une victoire serrée de Tottenham Hotspur FC."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T17:33:15Z"
+ "updated_at": "2026-12-24T20:39:44Z"
 }

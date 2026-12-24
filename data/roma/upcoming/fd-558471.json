@@ -910,6 +910,62 @@
    "events": [
     {
      "categorie": "declaration",
+     "cle": "chierico-conseille-lookman-mercato",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Chierico"
+     ],
+     "resume": "Chierico déclare que la Roma doit agir sur le marché des transferts et que Lookman serait une excellente recrue.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "autre",
+     "cle": "objectifs-financiers-friedkin-champions-league",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Gasperini"
+     ],
+     "resume": "La famille Friedkin demande la qualification en Ligue des champions pour augmenter les revenus du club.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-roma-cambiaghi",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Cambiaghi"
+     ],
+     "resume": "La Roma et Naples gardent un œil sur Cambiaghi, tandis que le Bologna et le joueur étudient leurs intentions pour janvier.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "interet-roma-dorgu",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Dorgu"
+     ],
+     "resume": "La Roma apprécie Dorgu mais aucun contact n'a encore eu lieu, tandis que la position de United est connue.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
      "cle": "orlando-notes-dybala",
      "confirme": false,
      "date": "2026-12-24",
@@ -2281,8 +2337,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "24 déclaration(s) : 9 positive(s), 7 négative(s)",
-       "value": 54,
+       "raw": "25 déclaration(s) : 10 positive(s), 7 négative(s)",
+       "value": 56,
        "weight": 25
       },
       {
@@ -2618,28 +2674,27 @@
  "key": "fd-558471",
  "kickoff": "2027-01-02T17:00:00Z",
  "narrative": {
-  "adversaire_fr": "Frosinone Calcio présente une attaque très efficace sur ses trois derniers matchs mais montre une fragilité défensive notable avec 3.08 buts encaissés en moyenne sur la même période. L'équipe peine à réagir lorsqu'elle est menée à la mi-temps mais possède un bon rebond après une défaite.",
+  "adversaire_fr": "Frosinone Calcio présente une attaque très efficace sur ses derniers matchs mais une défense en difficulté qui encaisse beaucoup de buts.",
   "available": true,
-  "conclusion_fr": "N/A. L'AS Roma aborde la rencontre dans une période délicate après plusieurs défaites consécutives, mais son statut de favori à domicile et les enjeux de fin de saison pèsent en sa faveur.",
+  "conclusion_fr": "Le modèle estime l'AS Roma favorite avec une probabilité de victoire de 70 pour cent, malgré des notes de forme et de motivation limitées en couverture.",
   "confiance": "moyen",
-  "enjeux_fr": "L'AS Roma vise une place en Ligue des champions dans le top quatre du classement. Frosinone Calcio lutte pour une qualification européenne parmi les six premiers.",
-  "facts_hash": "05fbda1ddc55",
-  "generated_at": "2026-12-24T17:33:15Z",
+  "enjeux_fr": "L'AS Roma vise une place en Ligue des champions tandis que Frosinone Calcio lutte pour une qualification européenne.",
+  "facts_hash": "c662c264a77d",
+  "generated_at": "2026-12-24T20:39:44Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
-   "Rodrigo Mora",
    "Antonio Raimondo",
    "Giacomo Calò"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique s'appuie sur des estimations de forme et de motivation dont la couverture est partielle, malgré des données solides sur les confrontations face aux adversaires communs.",
-  "rapport_de_force_fr": "L'AS Roma possède une meilleure dynamique historique sur la saison avec 1.77 point par match, tandis que Frosinone Calcio affiche une note de forme supérieure à l'extérieur. Le modèle statistique donne l'AS Roma largement favorite avec une estimation de victoire à 70,0 pour cent contre 17,6 pour cent pour Frosinone Calcio.",
-  "scenario_fr": "Le match s'annonce spectaculaire avec un grand nombre de buts et des situations qui peuvent basculer nettement de chaque côté. Le modèle prévoit une rencontre ouverte où les deux équipes ont de fortes chances de marquer."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des données partielles sur la motivation et l'absence de notes de jeu officielles pour les deux équipes.",
+  "rapport_de_force_fr": "L'AS Roma bénéficie de l'avantage du terrain et d'une meilleure motivation, mais Frosinone Calcio affiche une forme récente supérieure.",
+  "scenario_fr": "Le modèle statistique anticipe un match spectaculaire et offensif avec un nombre élevé de buts des deux côtés."
  },
  "opponent": "Frosinone Calcio",
  "opponent_fd_id": 470,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T19:06:19Z"
+ "updated_at": "2026-12-24T20:39:44Z"
 }
