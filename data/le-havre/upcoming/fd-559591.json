@@ -174,7 +174,7 @@
      "Ton des déclarations",
      "Confiance"
     ],
-    "opponent": 58,
+    "opponent": 62,
     "team": 58
    }
   },
@@ -191,29 +191,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 10.6,
-   "away_win": 12.6,
+   "away_clean_sheet": 10.5,
+   "away_win": 12.4,
    "base": {
     "away_win": 12.8,
     "draw": 18.5,
     "home_win": 68.7
    },
-   "both_score": 53.8,
+   "both_score": 53.7,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -2,
-    "goal_shift_pct": -0.4,
+    "goal_shift_pct": -1.0,
     "level_note": null,
-    "motivation_gap": 0
+    "motivation_gap": -4
    },
-   "draw": 18.4,
+   "draw": 18.3,
    "expected_goals": {
-    "away": 0.84,
-    "home": 2.24
+    "away": 0.83,
+    "home": 2.26
    },
-   "home_clean_sheet": 43.4,
-   "home_win": 69.0,
+   "home_clean_sheet": 43.6,
+   "home_win": 69.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -262,14 +262,14 @@
      "style": "dominatrice",
      "tier": "moyenne"
     },
-    "model_pct": 50.6,
+    "model_pct": 50.5,
     "past": {
      "both_pct": 53.1,
      "matches": 1112
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 59.4,
+   "over_2_5": 59.6,
    "score_grid": [
     [
      4.6,
@@ -294,7 +294,7 @@
     ],
     [
      8.7,
-     7.2,
+     7.3,
      3.0,
      0.8,
      0.2
@@ -309,24 +309,24 @@
    ],
    "steps": [
     {
-     "away_win": 12.6,
+     "away_win": 12.7,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 18.3,
      "home_win": 69.0,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 12.5,
-     "detail": "forme : avantage Paris FC (2 pts) ; motivation et enjeu : égalité",
-     "draw": 18.2,
-     "home_win": 69.3,
+     "away_win": 12.3,
+     "detail": "forme : avantage Paris FC (2 pts) ; motivation et enjeu : avantage Paris FC (4 pts)",
+     "draw": 18.1,
+     "home_win": 69.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 12.6,
+     "away_win": 12.4,
      "detail": "Équilibré contre Spectacle : presque neutre",
-     "draw": 18.4,
-     "home_win": 69.0,
+     "draw": 18.3,
+     "home_win": 69.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -339,9 +339,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 12.5,
-     "draw": 18.2,
-     "home_win": 69.3
+     "away_win": 12.3,
+     "draw": 18.1,
+     "home_win": 69.6
     },
     "effect": "presque neutre",
     "home": {
@@ -399,20 +399,6 @@
      "personnes": [],
      "resume": "Le président du Paris FC déclare que son club est celui de la population et d'une galaxie différente du PSG.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessure-chergui-cuisse",
-     "confirme": false,
-     "date": "2026-12-10",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [
-      "Samir Chergui"
-     ],
-     "resume": "Blessé, le défenseur du Paris FC Samir Chergui est forfait pour le derby face au PSG.",
-     "ton": "negatif"
     }
    ],
    "events_note": null,
@@ -675,8 +661,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
+       "raw": "5 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 60,
        "weight": 25
       },
       {
@@ -707,7 +693,7 @@
      "confidence": "faible",
      "coverage_pct": 69,
      "kind": "estimation",
-     "value": 58
+     "value": 62
     },
     "rest_days": null,
     "win_stats": {
@@ -959,6 +945,20 @@
   "probable": null,
   "team": {
    "events": [
+    {
+     "categorie": "contrat_transfert",
+     "cle": "pret-jean-baptiste-bosey-le-havre",
+     "confirme": false,
+     "date": "2026-12-24",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Jean-Baptiste Bosey"
+     ],
+     "resume": "L'attaquant Jean-Baptiste Bosey rejoint Le Havre en prêt jusqu'à la fin de la saison.",
+     "ton": "positif"
+    },
     {
      "categorie": "resultat_match",
      "cle": "angers-le-havre-resultat-1-1",
@@ -1779,5 +1779,5 @@
  "opponent": "Paris FC",
  "opponent_fd_id": 1045,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-23T21:28:27Z"
+ "updated_at": "2026-12-24T13:16:18Z"
 }
