@@ -298,6 +298,9 @@ details.sec .secbody > h3:first-child { margin-top: 0; }
 .fx:last-child { border-bottom: 0; } .fx:hover { background: var(--card2); }
 .fx .when b { display: block; font-size: 0.82rem; } .fx .when span { color: var(--text2); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
 .fx .who { display: grid; gap: 6px; min-width: 0; } .fx .who span { display: flex; align-items: center; font-weight: 600; font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fx .who .nom { display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.fx .who .wp { margin-left: auto; padding-left: 8px; font-variant-numeric: tabular-nums; }
+.fx .who span.nul { padding-left: 34px; font-weight: 500; font-size: 0.76rem; color: var(--text2); }
 .fx .odds { text-align: right; font-size: 0.76rem; color: var(--text2); }
 .mini { display: flex; gap: 2px; height: 8px; border-radius: 99px; overflow: hidden; margin-bottom: 5px; } .mini i { display: block; height: 100%; border-radius: 99px; min-width: 3px; }
 @media (max-width: 560px) { .fx { grid-template-columns: 70px minmax(0, 1fr); } .fx .odds { grid-column: 2; text-align: left; } }
