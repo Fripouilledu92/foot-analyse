@@ -50,6 +50,7 @@ const seq = (s) => (s ? `<span class="seq">${[...s].map((r) => `<i class="${esc(
 const seqB = (s) => (s ? `<span class="seq" aria-label="${[...s].filter((r) => r === "1").length} fois sur ${s.length} les deux équipes ont marqué">${[...s].map((r) => (r === "1" ? `<i class="oui">✓</i>` : `<i class="non">✗</i>`)).join("")}</span>` : `<span class="sub">N/A</span>`);
 // Seuils vérifiés sur les saisons rejouées : sous 50 %, les deux marquent moins d'une fois sur deux ; au-dessus de 60 %, environ 6 fois sur 10.
 const openness = (v) => (Math.round(v) >= 60 ? "match ouvert" : Math.round(v) >= 50 ? "plutôt oui" : "plutôt non");
+const winBar = (w) => `<div class="mini"><i style="flex:${w.home};background:var(--blue)"></i><i style="flex:${w.draw};background:var(--gray)"></i><i style="flex:${w.away};background:var(--orange)"></i></div>`;
 const bttsBar = (v) => `<div class="mini"><i style="flex:${v};background:var(--green)"></i><i style="flex:${100 - v};background:var(--red)"></i></div>`;
 const signed = (n) => (n === null || n === undefined ? "N/A" : (n > 0 ? "+" : "") + n);
 const SHORTS = {};   // nom complet -> nom court officiel des équipes suivies
@@ -1029,11 +1030,12 @@ function renderEquipes() {
   state.fxAll = next;
   const row = (m) => { const b = m.btts, w = m.probs;
     // Chance de victoire à côté de chaque équipe, puis le nul (estimation du modèle, à 90 minutes).
-    const side = (t, v) => `<span>${crest(t.id, t.name, 26)}<span class="nom">${esc(short(t.name))}</span>${w ? `<b class="wp">${fr(v, 0)} %</b>` : ""}</span>`;
+    const dot = (c) => `<i class="wdot" style="background:var(--${c})"></i>`;
+    const side = (t, v, c) => `<span>${crest(t.id, t.name, 26)}<span class="nom">${esc(short(t.name))}</span>${w ? `<b class="wp">${dot(c)}${fr(v, 0)} %</b>` : ""}</span>`;
     return `<div class="fx tap" data-open="${esc(m.slug)}" data-key="${esc(m.key || "")}" data-kickoff="${esc(m.kickoff)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-comp="${esc(m.competition)}" data-tip="${esc(m.competition)} · ouvre l'analyse de ce match">
       <div class="when"><b>${fmt(m.kickoff, { weekday: "short", day: "numeric", month: "short" })}</b><span>${fmt(m.kickoff, { hour: "2-digit", minute: "2-digit" })}</span></div>
-      <div class="who">${side(m.home, w?.home)}${side(m.away, w?.away)}${w ? `<span class="nul">Match nul<b class="wp">${fr(w.draw, 0)} %</b></span>` : ""}</div>
-      <div class="odds">${b ? `${bttsBar(b.both)}<span class="num">Les deux marquent <b>${fr(b.both, 0)} %</b></span><span class="num cote">${openness(b.both)}</span>` : `<span class="sub">estimation N/A</span>`}
+      <div class="who">${side(m.home, w?.home, "blue")}${side(m.away, w?.away, "orange")}${w ? `<span class="nul">Match nul<b class="wp">${dot("gray")}${fr(w.draw, 0)} %</b></span>` : ""}</div>
+      <div class="odds">${w ? `${winBar(w)}<span class="num wlab">Victoire</span>` : ""}${b ? `${bttsBar(b.both)}<span class="num">Les deux marquent <b>${fr(b.both, 0)} %</b></span><span class="num cote">${openness(b.both)}</span>` : `<span class="sub">estimation N/A</span>`}
         ${m.frozen ? pill("frozen", "Figée", LOCK) : ""}</div></div>`; };
   state.fxRow = row;
   const first = next.slice(0, 15), later = next.slice(15), rows = first.map(row).join("");
@@ -1056,7 +1058,7 @@ function renderEquipes() {
       <div class="row" style="flex:1 1 300px;gap:8px;flex-wrap:nowrap"><input id="team-search" type="search" placeholder="Chercher une équipe" aria-label="Chercher une équipe" style="flex:1 1 160px;min-width:0;font-size:1rem;padding:10px 14px">${filterButton()}</div></div>
       ${filterPanel()}${state.db ? `<p class="fine" style="margin-top:10px">Base de données : ${state.db.teams} équipes déjà observées (suivies, adversaires et clubs de leurs championnats), ${state.db.sheets} feuilles de match détaillées depuis le ${day(state.db.first)}. Elle grossit à chaque collecte et sert dès qu'une de ces équipes devient un adversaire.</p>` : ""}</section>
     <section class="card" style="--i:1" id="next-card"><div class="eyebrow">Calendrier ${pill("fait", "Fait")}</div><h2>${first.length > 1 ? `Les ${first.length} prochains matchs` : "Prochain match"}</h2>
-      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. À côté de chaque équipe : sa chance de gagner (estimation). Barre : en vert la chance que les deux marquent, en rouge qu'une seule ou aucune.</p>
+      <p class="sub">Toutes équipes confondues, du plus proche au plus lointain. À côté de chaque équipe : sa chance de gagner (estimation). Première barre : victoire (bleu à domicile, gris nul, orange à l'extérieur). Seconde barre : en vert la chance que les deux marquent, en rouge qu'une seule ou aucune.</p>
       <div id="fx-list">${fxList()}</div></section>
     ${pastCard(2)}
     ${cards}
