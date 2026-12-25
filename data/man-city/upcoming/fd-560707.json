@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-24T21:23:46Z",
+   "fetched_at": "2026-12-25T13:15:11Z",
    "link": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -22,7 +22,7 @@
       "key": true,
       "missed": 0,
       "player": "Yoane Wissa",
-      "reason": "suspendu",
+      "reason": "malade",
       "seen": null,
       "status": "absent",
       "weight": "moyen",
@@ -59,7 +59,7 @@
       "key": false,
       "missed": 14,
       "player": "Ewen Jaouen",
-      "reason": "ischio-jambiers",
+      "reason": "dos",
       "seen": {
        "goals_against": 1.36,
        "goals_against_season": 1.31,
@@ -120,7 +120,7 @@
     "raw_factor": 1.0
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
     "absent": 1,
     "availability": 97,
@@ -158,7 +158,7 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Yoane Wissa (0 buts, 0 passes décisives) est annoncé absent : suspendu.",
+    "detail": "Yoane Wissa (0 buts, 0 passes décisives) est annoncé absent : malade.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -170,8 +170,42 @@
      }
     ],
     "team": "Newcastle United FC",
-    "time": "2026-12-24T21:23:46Z",
+    "time": "2026-12-25T13:15:11Z",
     "title": "Yoane Wissa forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Manchester City : pas titulaires : Rayan Cherki (7 buts, 2 passes, absent du groupe), Phil Foden (3 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Manchester City",
+    "time": "2026-12-25T13:17:01Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Newcastle United : pas titulaires : Anthony Elanga (2 buts, 1 passes, absent du groupe), Joe Willock (2 buts, 1 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Newcastle United",
+    "time": "2026-12-25T13:17:01Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -350,29 +384,146 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-25T13:17:01Z",
+    "coach": null,
+    "factor": 0.92,
+    "formation": null,
+    "goal_share_missing_pct": 16.0,
+    "key_players": [
+     {
+      "assists": 3,
+      "goals": 8,
+      "name": "Harvey Barnes",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Matias Fernandez-Pardo",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Anthony Elanga",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 2,
+      "name": "Joe Willock",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Anthony Elanga",
+     "Joe Willock"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Lewis Hall",
+     "Nico González",
+     "Joelinton",
+     "Harvey Barnes",
+     "Malick Thiaw",
+     "Matías Fernández-Pardo",
+     "Lukas Hornicek",
+     "Jacob Murphy",
+     "Dan Burn",
+     "Jacob Ramsey",
+     "Lewis Miley"
+    ],
+    "summary_fr": "Newcastle United : pas titulaires : Anthony Elanga (2 buts, 1 passes, absent du groupe), Joe Willock (2 buts, 1 passes, absent du groupe)",
+    "team": "Newcastle United",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-25T13:17:01Z",
+    "coach": null,
+    "factor": 0.894,
+    "formation": null,
+    "goal_share_missing_pct": 21.3,
+    "key_players": [
+     {
+      "assists": 0,
+      "goals": 21,
+      "name": "Erling Haaland",
+      "status": "titulaire"
+     },
+     {
+      "assists": 2,
+      "goals": 7,
+      "name": "Rayan Cherki",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 5,
+      "goals": 1,
+      "name": "Joško Gvardiol",
+      "status": "titulaire"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Antoine Semenyo",
+      "status": "titulaire"
+     },
+     {
+      "assists": 1,
+      "goals": 3,
+      "name": "Phil Foden",
+      "status": "absent du groupe"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Rayan Cherki",
+     "Phil Foden"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Gianluigi Donnarumma",
+     "Elliot Anderson",
+     "Marc Guéhi",
+     "Erling Haaland",
+     "Jérémy Doku",
+     "Enzo Fernández",
+     "Josko Gvardiol",
+     "Matheus Nunes",
+     "Ayyoub Bouaddi",
+     "Antoine Semenyo",
+     "Abdukodir Khusanov"
+    ],
+    "summary_fr": "Manchester City : pas titulaires : Rayan Cherki (7 buts, 2 passes, absent du groupe), Phil Foden (3 buts, 1 passes, absent du groupe)",
+    "team": "Manchester City",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -8.0,
-    "draw": 2.8,
-    "home": 5.3
+    "away": -9.8,
+    "draw": 4.2,
+    "home": 5.6
    },
    "implied": {
-    "away": 50.8,
-    "draw": 22.9,
-    "home": 26.2
+    "away": 50.7,
+    "draw": 22.8,
+    "home": 26.5
    },
-   "margin_pct": 10.5,
+   "margin_pct": 10.9,
    "model": {
-    "away": 42.8,
-    "draw": 25.7,
-    "home": 31.5
+    "away": 40.9,
+    "draw": 27.0,
+    "home": 32.1
    },
    "odds": {
     "away": 1.78,
     "draw": 3.95,
-    "home": 3.45
+    "home": 3.4
    },
    "open": {
     "at": "2026-12-24T23:53:51Z",
@@ -383,14 +534,14 @@
     }
    },
    "previous": {
-    "at": "2026-12-24T23:31:38Z",
+    "at": "2026-12-24T23:53:51Z",
     "odds": {
-     "away": 1.84,
-     "draw": 3.94,
-     "home": 3.72
+     "away": 1.78,
+     "draw": 3.95,
+     "home": 3.45
     }
    },
-   "seen_at": "2026-12-24T23:53:51Z",
+   "seen_at": "2026-12-25T13:16:59Z",
    "stale": null
   },
   "match": {
@@ -408,19 +559,19 @@
      "draw": 25.9,
      "home_win": 33.4
     },
-    "factor_away": 1.024,
-    "factor_home": 0.993,
-    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+    "factor_away": 0.894,
+    "factor_home": 0.92,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 25.7,
-   "away_win": 42.8,
+   "away_clean_sheet": 28.4,
+   "away_win": 40.9,
    "base": {
     "away_win": 40.7,
     "draw": 25.9,
     "home_win": 33.4
    },
-   "both_score": 59.1,
+   "both_score": 57.0,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -429,40 +580,40 @@
     "level_note": null,
     "motivation_gap": 9
    },
-   "draw": 25.7,
+   "draw": 27.0,
    "expected_goals": {
-    "away": 1.66,
-    "home": 1.36
+    "away": 1.48,
+    "home": 1.26
    },
-   "home_clean_sheet": 19.1,
-   "home_win": 31.5,
+   "home_clean_sheet": 22.7,
+   "home_win": 32.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.0
-    },
-    {
-     "away": 2,
-     "home": 1,
-     "probability": 9.1
+     "probability": 12.0
     },
     {
      "away": 1,
      "home": 0,
+     "probability": 9.5
+    },
+    {
+     "away": 2,
+     "home": 1,
+     "probability": 8.9
+    },
+    {
+     "away": 0,
+     "home": 1,
      "probability": 8.1
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.5
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 6.7
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -484,49 +635,49 @@
      "style": "fermée",
      "tier": "moyenne"
     },
-    "model_pct": 60.1,
+    "model_pct": 55.4,
     "past": {
      "both_pct": 55.6,
      "matches": 880
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.0,
+   "over_2_5": 51.7,
    "score_grid": [
     [
-     4.9,
+     6.4,
+     9.5,
+     7.1,
+     3.5,
+     1.3
+    ],
+    [
      8.1,
-     6.7,
-     3.7,
-     1.5
+     12.0,
+     8.9,
+     4.4,
+     1.6
     ],
     [
-     6.7,
-     11.0,
-     9.1,
-     5.0,
-     2.1
-    ],
-    [
-     4.5,
-     7.5,
-     6.2,
-     3.4,
-     1.4
+     5.1,
+     7.6,
+     5.6,
+     2.8,
+     1.0
     ],
     [
      2.1,
-     3.4,
-     2.8,
-     1.6,
-     0.6
+     3.2,
+     2.4,
+     1.2,
+     0.4
     ],
     [
      0.7,
-     1.2,
      1.0,
-     0.5,
-     0.2
+     0.7,
+     0.4,
+     0.1
     ]
    ],
    "steps": [
@@ -538,24 +689,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 43.4,
-     "detail": "4 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 23.9,
-     "home_win": 32.8,
+     "away_win": 40.4,
+     "detail": "composition officielle",
+     "draw": 25.5,
+     "home_win": 34.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 44.5,
+     "away_win": 42.4,
      "detail": "forme : avantage Manchester City FC (9 pts) ; motivation et enjeu : avantage Manchester City FC (9 pts)",
-     "draw": 23.9,
-     "home_win": 31.5,
+     "draw": 25.4,
+     "home_win": 32.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 42.8,
+     "away_win": 40.9,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 25.7,
-     "home_win": 31.5,
+     "draw": 27.0,
+     "home_win": 32.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -568,9 +719,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 44.5,
-     "draw": 23.9,
-     "home_win": 31.5
+     "away_win": 42.4,
+     "draw": 25.4,
+     "home_win": 32.2
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1115,58 +1266,7 @@
     "won": 7
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-24T21:23:46Z",
-   "link": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html",
-   "opponent": {
-    "lines": [
-     1,
-     4,
-     2,
-     3,
-     1
-    ],
-    "name": "Newcastle United",
-    "xi": [
-     "Hornicek",
-     "Miley",
-     "Thiaw",
-     "Botman",
-     "Hall",
-     "Gonzalez",
-     "Ramsey",
-     "Murphy",
-     "Joelinton",
-     "Barnes",
-     "Fernandez-Pardo"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     2,
-     3,
-     1
-    ],
-    "name": "Manchester City",
-    "xi": [
-     "Donnarumma",
-     "Nunes",
-     "Dias",
-     "Guehi",
-     "Gvardiol",
-     "Anderson",
-     "E Fernandez",
-     "Semenyo",
-     "Cherki",
-     "Doku",
-     "Haaland"
-    ]
-   },
-   "updated": "24 Dec 2026 17:17"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1302,7 +1402,7 @@
      "nb_sources": 5,
      "personnes": [
       "Holmes Junior",
-      "Rayan Ait-Nouri"
+      "Rayan Aït-Nouri"
      ],
      "resume": "Rumeurs de transfert concernant Rayan Ait-Nouri et Manchester City.",
      "ton": "neutre"
@@ -2309,5 +2409,5 @@
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-24T23:53:53Z"
+ "updated_at": "2026-12-25T13:17:12Z"
 }
