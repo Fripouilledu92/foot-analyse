@@ -3,6 +3,21 @@
   "absences": [
    {
     "categorie": "blessure",
+    "cle": "blessure-dan-neil-longue-duree",
+    "confirme": false,
+    "date": "2026-12-23",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "fort",
+    "nb_sources": 3,
+    "personnes": [
+     "Dan Neil",
+     "Derek McInnes"
+    ],
+    "resume": "Derek McInnes confirme l'absence de longue durée pour Dan Neil qui nécessitera un réajustement.",
+    "ton": "negatif"
+   },
+   {
+    "categorie": "blessure",
     "cle": "shankland-out-gassama-fitness-ross-county",
     "confirme": false,
     "date": "2026-12-19",
@@ -19,21 +34,6 @@
     ],
     "resume": "En finale de la League Cup, Shankland est de retour sur le banc pour les Rangers.",
     "ton": "positif"
-   },
-   {
-    "categorie": "blessure",
-    "cle": "blessure-dan-neil-longue-duree",
-    "confirme": false,
-    "date": "2026-12-17",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "fort",
-    "nb_sources": 2,
-    "personnes": [
-     "Dan Neil",
-     "Derek McInnes"
-    ],
-    "resume": "Derek McInnes confirme l'absence de longue durée pour Dan Neil qui nécessitera un réajustement.",
-    "ton": "negatif"
    },
    {
     "categorie": "blessure",
@@ -57,12 +57,14 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "moyenne (un seul média reconnu)",
     "impact": "moyen",
-    "nb_sources": 10,
+    "nb_sources": 12,
     "personnes": [
      "Bojan Mivoski",
      "Connor Barron",
      "Danilo",
      "Derek McInnes",
+     "Josh McPake",
+     "Kosta Nedeljkovic",
      "Thelo Aasgaard",
      "Tochi Chukwuani"
     ],
@@ -91,51 +93,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTFk0OHh3dU94Z0FXY00tcHBOeUE3X2thc19DcGhtQ0tDbFU1UnZMdFpnYmExLWVGM1pPUnVqZ3pjSUlVMWJHWlJjbjlRZS1CNmp0Q2l4VWZtaXpXY2xKQ3B0ejZNWnEzRGw0MlR1SF9CZ0ZFX1Z6UURrVC1nVTNQM0p6dWxKejhMaWk3Mm5OajJrQ25IRFlmLW1lcEVabm5idThxM2ptR01EYmM4S2xOS25B?oc=5",
       "media": "Ibrox News",
       "published_at": "2026-12-18T17:00:00Z",
-      "reliability": "non classé"
-     }
-    ],
-    "ton": "positif"
-   },
-   {
-    "categorie": "avant_match",
-    "cle": "fernandez-makhanya-solidite-rangers",
-    "confirme": false,
-    "date": "2026-12-25",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "moyen",
-    "nb_sources": 6,
-    "personnes": [
-     "Allan",
-     "Derek McInnes",
-     "Fernandez",
-     "Olwethu Makhanya"
-    ],
-    "pourquoi": "Mettre en avant des joueurs clés pour la solidité défensive souligne leur rôle important dans l'équilibre de l'équipe.",
-    "resume": "Selon Allan, Fernandez et Makhanya sont essentiels à la solidité des Rangers.",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1Zid0FlVVlUSFVZSkx4MmVuaUZRZ3ZKQ3FqT0JXUHpHVF9iLUc0RE9BSk55ZjFoRF9TSlFqS1lQRXpmbER5bk5Nek1POFMwd3h0cUlvZndpcmx6eDhUSzdUMEZ4MGpCczFhUlhsbWlDVk5tSFhsYm1nWElmRkpGbndUd0FkekRtdGJpaEp1YkdxVVN4aDVJNW1oeWR2VTVjTVhEVm96SlQ?oc=5",
-      "media": "Ibrox Noise",
-      "published_at": "2026-12-05T18:02:02Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaExjOG5VamhIWktpeDgwQktPOFdla29Tc1lXX25BbThCUVZQOHNSWk5XN0pWS0hDNTBPb05vdk4wYUtETmdfT1NSZkNEODVwejBiNWcyQkxwdV9hNk5UMW5FbmJmX0xtYXpLQ2tCb0ZiWmVjSFZJcWdIOXJJMExJRUxaMkhQTnFBOWFraTM5eHV1SG1RTGFaVVR5RQ?oc=5",
-      "media": "Yahoo Sports",
-      "published_at": "2026-12-07T09:56:57Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdk9TZXBKTTg5dFJ0X1VEQnh5TWNnOTRseUhSS0VES053M25UWXFXclpIcDAyNFA3SmgtV2JoR3E3ZW8xS3pVNEhVcUgwVWZ0cTJleGdOUFUxdFV0VFFjUXloV2thclRYMFBCeTRlWWRhalFkQUZlQ0p0eUlwS25QMFRuMVpUZzFJZnZJUXB0NXJ6enNyQTI1MWY2bmtKdl83TlhaYlBNa3JxVVBibEpCTjgtTGtOMlE2NlIzOA?oc=5",
-      "media": "Ibrox News",
-      "published_at": "2026-12-18T08:54:09Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ta1ZWdEVZVy12Z3p1S3pjT2h2Zy11cGswLXdBRDBHU0hvNWI0MF9FVGIwTjI0ME9aejNEeU1EOVU4ZVpvR0tPVTd1cjBsU1VjNHZ0c0pvbnVkY245WF9mRERpblFxLXA3?oc=5",
-      "media": "Dave.Sport",
-      "published_at": "2026-12-24T15:31:00Z",
       "reliability": "non classé"
      }
     ],
@@ -191,7 +148,7 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 4,
+    "nb_sources": 5,
     "personnes": [
      "Derek McInnes",
      "James Penrice"
@@ -218,9 +175,9 @@
       "reliability": "non classé"
      },
      {
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRU52WGNKb3BUR2FoTHp2NnZmSVdlSk1TWU11UVhKc2ZjZnFkeWNoZzdPQ21LZ1ZmYTVVMnBNZm1kSUFDaVQ5ZzdaWWtXaHktOHctMTVaY2Uxc2Z3TzM3NDlhcEFsMXlzSWl2bGJDZWdiMkRCN05ZR3JUU1JDSHIyN3JQcWxhamcxUElYVDZHd3ZNVWJGRnRIOW1La0RyWEtqTlZYYU94N1gwdw?oc=5",
-      "media": "Ibrox News",
-      "published_at": "2026-12-25T08:30:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qaldqVWtJazlWa0xzc0Zjb01mQjRwMHdKUjZmTVVXOTlEQzNyRE9ULWFNbWZseTlpcnN5dGJjMEhtUzRERUtqUFFiOU9SMzFxUVIwcnN1RlNMS3RGelpmOUxnX0tfbG4z?oc=5",
+      "media": "cwibc.co.id",
+      "published_at": "2026-12-23T13:16:05Z",
       "reliability": "non classé"
      }
     ],
@@ -234,7 +191,7 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 6,
+    "nb_sources": 7,
     "personnes": [
      "Badredine Bouanani",
      "McInnes",
@@ -389,6 +346,115 @@
      }
     ],
     "ton": "neutre"
+   },
+   {
+    "categorie": "avant_match",
+    "cle": "mcinnes-point-a-prouver-rangers",
+    "confirme": false,
+    "date": "2026-12-24",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 4,
+    "personnes": [
+     "Derek McInnes"
+    ],
+    "pourquoi": "La pression mise sur l'entraîneur pour performer lors du match revanche peut influencer sa préparation psychologique.",
+    "resume": "Pourquoi Derek McInnes a un point à prouver aux Rangers à l'approche de la revanche contre Hibernian.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVNic1REVldDcUZpNkVsSExGSHEzTUs4VmtIR1ljNGtiUDlWaTJqekxmRnFfdTU5dmVlMWFHQnpYNkVXdUJzT0JzalZnUHFVb0dsTGRldkt6eVd3RmlMWUVETW12TFp1aDVFTUV6OFZiOTRpbFlKd1ZqcDNkTEJQSDl2RQ?oc=5",
+      "media": "Yahoo",
+      "published_at": "2026-12-07T09:00:00Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWhGTHYtdUdkTFA4SDFDc0VSbTJIdGxVaEdHU3JYRDlHWlY1Z1JKU29xdTNJaEhTYmVqRmx3a2hUQVY1ZnJQcGp1RkxWSV9fUGswbFVsa1RlNzg5VW5IeVZuc1ZBcXJHemdpMHRxR216YndXZFlEQUxneUg1Q2RydUM5SGVxYjc5bVJGQWJPMG41eFEwTGRtMS1qX3JOVGlmOTFoODNwTzBBb1Q4?oc=5",
+      "media": "Ibrox News",
+      "published_at": "2026-12-07T09:00:00Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMWJFd3BTUDdxQnhDSDVaNGxlZG52NDdCRkp4ZzJzNjVpXzJpYTcyRW1lVnF5YWhwY092UUstMDFWNEQtQ3RqYzNnM1ZKcEpXdkNOU2tjenFDREJVdlMtS054bnRfSlptWDBsU1VNVQ?oc=5",
+      "media": "Rangers Football Club",
+      "published_at": "2026-12-18T11:30:51Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aVnlWdXJ5a1pZUmpSa1RNaWhDX2dYR1U5aU1VQkR0ajBxZ08xT2hrVEtzbUcxOFFQRlZsa08xZDdQTGowdjZkX1hxRktXWlpNNnBQWTJ4cjBubGh5eFUzNjJHM1doWWJIdkhlLThFWVMxUQ?oc=5",
+      "media": "Rangers Football Club",
+      "published_at": "2026-12-24T04:21:20Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "avant_match",
+    "cle": "avant_match-kilmarnock-rangers",
+    "confirme": false,
+    "date": "2026-12-23",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "moyen",
+    "nb_sources": 2,
+    "personnes": [
+     "McInnes"
+    ],
+    "pourquoi": "Les choix tactiques de l'entraîneur influencent directement la performance de l'équipe pour le prochain match.",
+    "resume": "McInnes va-t-il faire un changement ? Composition probable en 4-2-3-1 de Rangers face à Kilmarnock.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVU5WGswY1ZieGc2bFR3SWFKNXVPaDRtVGIwNjZQOVhEYUM1M0I1SnkzMnlKemxGY2o4SFI0cS02SS0tcVBkUE9nbHNXOFNLODVNQjNFZTlvcHEyT280bTZEdzhMTFlpSEx5TzR1Mlc2VENhTXRTUEZJZTAtaWNCNWpnNk1KcGZ1ZGU1djJXNmt4bjJkWUZ0N2ttNFRmTmdvMzZLaGZWSWQ1aXZFYjc2ZE1uREhobkV0ZFE?oc=5",
+      "media": "Ibrox News",
+      "published_at": "2026-12-23T10:13:16Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdGxlS0w3WUZOQlk4bTdnZUVYNnNxa1RWQVppR2RnTFRkamtyRjNsS2FWSV9MSTJzUzZkRkx2SFFLOXY3S1dMYklJRTJrVTJlMUtWVE9famZ5UUNZSHE2TjNuVG1LajRhdXIzQVNQT0pocEk2WGVyWFRzNkdXSm56YTE0V1V1WGVXRFlnd3N0bERzb1NyaTJuZ3RFZ1MydTBQal9CbldPN01adjV5YjNLdHFR?oc=5",
+      "media": "The 4th Official",
+      "published_at": "2026-12-23T21:45:43Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "blessure",
+    "cle": "blessure-dan-neil-longue-duree",
+    "confirme": false,
+    "date": "2026-12-23",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "faible (aucune source reconnue)",
+    "impact": "fort",
+    "nb_sources": 3,
+    "personnes": [
+     "Dan Neil",
+     "Derek McInnes"
+    ],
+    "pourquoi": "L'absence de longue durée d'un joueur clé modifie les plans tactiques et l'effectif disponible pour les prochains matchs.",
+    "resume": "Derek McInnes confirme l'absence de longue durée pour Dan Neil qui nécessitera un réajustement.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2tCSk9XS3BQZHZ2TjkxV1RhalkzTmxpYnBZYzBPYmhSZ25JZjBPdVpsSXV2STRNeFM5cDI2Ni11QkR1YndPN0tSMk0yMG9iQ2tzb0FJMVRtWjhEM1Y1dU9jUTRRY2dfRGw3dDV6X2d2U0ZLSTJHdzdZcnhTMDg1b01nYTFzNnBrZUpZRU9JdldpWXZiT21QMEVfU0ZOcVVwOFdZczVKSzU?oc=5",
+      "media": "SportsJOE.ie",
+      "published_at": "2026-12-17T14:48:09Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTdMRXV6bl9jalZTWkh3UWVrZkFOWHZKc183UmIyaFp5aTdGa2k3RzVIcDBKek1OWW9rX085WFNLazhYMWsyN3BscEZndU1SRjZyVE53NnBXdHlfS1F0R1VKOXl3dk9FcHVQTHhEOUl1aFlodXVXQURjekdnU2MtaHlhcnJXUDFvMGlXU2Fsd0wyMkd3NzNuSGpOenVmb1JDQ295RU5taHlZVEI5a2J6VERn?oc=5",
+      "media": "Ibrox Noise",
+      "published_at": "2026-12-17T14:58:29Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNkdma1BNMlRvdmdlXzh3eWpzWnpPazliWmVGMGlmcHdjc1N4SG93Z1l6eXVPRTdDNzYxWjgzTy1mVG85RHA1Vlp2Y3hyaHQzdGFBa0o4RGJzQzctNkI1WWVLcE5WYU43N19EVEZzem5WQ2c3Y3pXUXgteGZnV0llbG90Smx6d2VLbjBVcUhHMXJObW9nT2NyeGVIVFl3a2tMcWJ5LVJ1ZkFsb0VNbDhZN2hxN2N5c3p3Vlpoejd3?oc=5",
+      "media": "Rangers News",
+      "published_at": "2026-12-23T21:33:14Z",
+      "reliability": "non classé"
+     }
+    ],
+    "ton": "negatif"
    },
    {
     "categorie": "declaration",
@@ -985,42 +1051,6 @@
     "ton": "positif"
    },
    {
-    "categorie": "avant_match",
-    "cle": "mcinnes-point-a-prouver-rangers",
-    "confirme": false,
-    "date": "2026-12-18",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "moyen",
-    "nb_sources": 3,
-    "personnes": [
-     "Derek McInnes"
-    ],
-    "pourquoi": "La pression mise sur l'entraîneur pour performer lors du match revanche peut influencer sa préparation psychologique.",
-    "resume": "Pourquoi Derek McInnes a un point à prouver aux Rangers à l'approche de la revanche contre Hibernian.",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVNic1REVldDcUZpNkVsSExGSHEzTUs4VmtIR1ljNGtiUDlWaTJqekxmRnFfdTU5dmVlMWFHQnpYNkVXdUJzT0JzalZnUHFVb0dsTGRldkt6eVd3RmlMWUVETW12TFp1aDVFTUV6OFZiOTRpbFlKd1ZqcDNkTEJQSDl2RQ?oc=5",
-      "media": "Yahoo",
-      "published_at": "2026-12-07T09:00:00Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWhGTHYtdUdkTFA4SDFDc0VSbTJIdGxVaEdHU3JYRDlHWlY1Z1JKU29xdTNJaEhTYmVqRmx3a2hUQVY1ZnJQcGp1RkxWSV9fUGswbFVsa1RlNzg5VW5IeVZuc1ZBcXJHemdpMHRxR216YndXZFlEQUxneUg1Q2RydUM5SGVxYjc5bVJGQWJPMG41eFEwTGRtMS1qX3JOVGlmOTFoODNwTzBBb1Q4?oc=5",
-      "media": "Ibrox News",
-      "published_at": "2026-12-07T09:00:00Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FMWJFd3BTUDdxQnhDSDVaNGxlZG52NDdCRkp4ZzJzNjVpXzJpYTcyRW1lVnF5YWhwY092UUstMDFWNEQtQ3RqYzNnM1ZKcEpXdkNOU2tjenFDREJVdlMtS054bnRfSlptWDBsU1VNVQ?oc=5",
-      "media": "Rangers Football Club",
-      "published_at": "2026-12-18T11:30:51Z",
-      "reliability": "non classé"
-     }
-    ],
-    "ton": "neutre"
-   },
-   {
     "categorie": "vie_du_groupe",
     "cle": "mcinnes-options-tactiques-sterling",
     "confirme": false,
@@ -1087,37 +1117,6 @@
      }
     ],
     "ton": "neutre"
-   },
-   {
-    "categorie": "blessure",
-    "cle": "blessure-dan-neil-longue-duree",
-    "confirme": false,
-    "date": "2026-12-17",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "fort",
-    "nb_sources": 2,
-    "personnes": [
-     "Dan Neil",
-     "Derek McInnes"
-    ],
-    "pourquoi": "L'absence de longue durée d'un joueur clé modifie les plans tactiques et l'effectif disponible pour les prochains matchs.",
-    "resume": "Derek McInnes confirme l'absence de longue durée pour Dan Neil qui nécessitera un réajustement.",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2tCSk9XS3BQZHZ2TjkxV1RhalkzTmxpYnBZYzBPYmhSZ25JZjBPdVpsSXV2STRNeFM5cDI2Ni11QkR1YndPN0tSMk0yMG9iQ2tzb0FJMVRtWjhEM1Y1dU9jUTRRY2dfRGw3dDV6X2d2U0ZLSTJHdzdZcnhTMDg1b01nYTFzNnBrZUpZRU9JdldpWXZiT21QMEVfU0ZOcVVwOFdZczVKSzU?oc=5",
-      "media": "SportsJOE.ie",
-      "published_at": "2026-12-17T14:48:09Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTdMRXV6bl9jalZTWkh3UWVrZkFOWHZKc183UmIyaFp5aTdGa2k3RzVIcDBKek1OWW9rX085WFNLazhYMWsyN3BscEZndU1SRjZyVE53NnBXdHlfS1F0R1VKOXl3dk9FcHVQTHhEOUl1aFlodXVXQURjekdnU2MtaHlhcnJXUDFvMGlXU2Fsd0wyMkd3NzNuSGpOenVmb1JDQ295RU5taHlZVEI5a2J6VERn?oc=5",
-      "media": "Ibrox Noise",
-      "published_at": "2026-12-17T14:58:29Z",
-      "reliability": "non classé"
-     }
-    ],
-    "ton": "negatif"
    },
    {
     "categorie": "contrat_transfert",
@@ -1269,12 +1268,14 @@
     "date": "2026-12-25",
     "fiabilite": "moyenne (un seul média reconnu)",
     "impact": "moyen",
-    "nb_sources": 10,
+    "nb_sources": 12,
     "personnes": [
      "Bojan Mivoski",
      "Connor Barron",
      "Danilo",
      "Derek McInnes",
+     "Josh McPake",
+     "Kosta Nedeljkovic",
      "Thelo Aasgaard",
      "Tochi Chukwuani"
     ],
@@ -1288,7 +1289,7 @@
     "date": "2026-12-25",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 6,
+    "nb_sources": 7,
     "personnes": [
      "Badredine Bouanani",
      "McInnes",
@@ -1665,7 +1666,7 @@
     "date": "2026-12-25",
     "fiabilite": "faible (aucune source reconnue)",
     "impact": "moyen",
-    "nb_sources": 4,
+    "nb_sources": 5,
     "personnes": [
      "Derek McInnes",
      "James Penrice"
@@ -1717,7 +1718,7 @@
     "ton": "negatif"
    }
   ],
-  "minor_announcements": 14,
+  "minor_announcements": 16,
   "motivation_next": {
    "competition": "Premiership (Écosse)",
    "components": [
@@ -2100,5 +2101,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Rangers",
- "updated_at": "2026-12-25T20:39:33Z"
+ "updated_at": "2026-12-25T21:26:35Z"
 }

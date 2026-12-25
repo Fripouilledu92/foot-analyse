@@ -966,6 +966,81 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "santiago-gimenez-etape-retour-entrainement",
+     "confirme": true,
+     "date": "2026-12-25",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Farioli",
+      "Santiago Gimenez"
+     ],
+     "resume": "Milan : Santiago Gimenez cherche un club et pourrait mettre fin à son prêt pour se relancer, Farioli commente la situation des remplaçants.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "prpic-santiago-gimenez-forfait-smalling-retour",
+     "confirme": true,
+     "date": "2026-12-25",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Chris Smalling",
+      "Francisco Moura",
+      "Prpic",
+      "Santiago Gimenez"
+     ],
+     "resume": "FC Porto : Prpic et Santiago Gimenez de fora, Smalling de volta",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "samu-decisif-fc-porto",
+     "confirme": true,
+     "date": "2026-12-25",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "André Villas-Boas",
+      "Samu"
+     ],
+     "resume": "Samu a un but dans sa botte.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "farioli-declaration-mercato-hiver",
+     "confirme": false,
+     "date": "2026-12-25",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Farioli"
+     ],
+     "resume": "Farioli déclare à propos du marché des transferts qu'il faudra être chirurgical.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "farioli-declaration-temps-jeu",
+     "confirme": false,
+     "date": "2026-12-25",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Farioli"
+     ],
+     "resume": "Farioli déclare que certains joueurs n'ont pas eu ce qu'ils méritaient.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "blessure",
      "cle": "deux-condicionados-dernier-entrainement-porto",
      "confirme": false,
@@ -1102,20 +1177,6 @@
      "personnes": [],
      "resume": "Le plan de la SAD du FC Porto pour le mercato d'hiver est dévoilé.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "samu-decisif-fc-porto",
-     "confirme": true,
-     "date": "2026-12-23",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 7,
-     "personnes": [
-      "Samu"
-     ],
-     "resume": "Samu a un but dans sa botte.",
-     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -1290,21 +1351,6 @@
      ],
      "resume": "Victoire de Porto contre Famalicão sur le score de 4-3.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "santiago-gimenez-etape-retour-entrainement",
-     "confirme": true,
-     "date": "2026-12-21",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 5,
-     "personnes": [
-      "Farioli",
-      "Santiago Gimenez"
-     ],
-     "resume": "Milan : Santiago Gimenez cherche un club et pourrait mettre fin à son prêt pour se relancer, Farioli commente la situation des remplaçants.",
-     "ton": "negatif"
     },
     {
      "categorie": "blessure",
@@ -1837,23 +1883,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "blessure",
-     "cle": "prpic-santiago-gimenez-forfait-smalling-retour",
-     "confirme": false,
-     "date": "2026-12-16",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Chris Smalling",
-      "Francisco Moura",
-      "Prpic",
-      "Santiago Gimenez"
-     ],
-     "resume": "FC Porto : Prpic et Santiago Gimenez de fora, Smalling de volta",
-     "ton": "neutre"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "interet-chelsea-tottenham-samu-aghehowa",
      "confirme": true,
@@ -2287,8 +2316,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "42 déclaration(s) : 18 positive(s), 9 négative(s)",
-       "value": 61,
+       "raw": "44 déclaration(s) : 18 positive(s), 9 négative(s)",
+       "value": 60,
        "weight": 25
       },
       {
@@ -2617,31 +2646,28 @@
  "key": "fd-567394",
  "kickoff": "2026-12-28T20:45:00Z",
  "narrative": {
-  "adversaire_fr": "Le CD Nacional affiche des difficultés à l'extérieur avec une position au classement à la 11e place et un profil fragile sur le plan défensif. L'équipe peine à réagir lorsqu'elle est menée au score mais conserve une bonne solidité lorsqu'elle parvient à mener à la mi-temps.",
+  "adversaire_fr": "Le CD Nacional affiche des difficultés à l'extérieur et encaisse plus de buts qu'il n'en marque. L'équipe peine particulièrement lorsqu'elle est menée au score à la mi-temps.",
   "available": true,
-  "conclusion_fr": "Le FC Porto est nettement favori pour remporter ce match de Primeira Liga face au CD Nacional. Le niveau de confiance est moyen en raison des estimations statistiques et des profils fournis.",
+  "conclusion_fr": "Le FC Porto est nettement favori pour remporter cette rencontre face au CD Nacional. Le niveau de confiance est moyen en raison des estimations statistiques et des profils de forme.",
   "confiance": "moyen",
-  "enjeux_fr": "Le FC Porto vise la tête du championnat et l'objectif du titre de Primeira Liga. De son côté, le CD Nacional lutte pour son maintien dans l'élite portugaise.",
-  "facts_hash": "ed42895cf6bc",
-  "generated_at": "2026-12-25T16:09:11Z",
+  "enjeux_fr": "Le FC Porto vise la première place du classement et le titre en Primeira Liga. De son côté, le CD Nacional lutte pour son maintien dans l'élite.",
+  "facts_hash": "8dfeffdb193b",
+  "generated_at": "2026-12-25T21:26:35Z",
   "joueurs_cles": [
    "Borja Sainz",
    "Gabriel Veiga",
    "Victor Froholdt",
-   "André Silva",
-   "Samu Aghehowa",
    "Miguel Baeza",
-   "Matchoi Djaló",
    "Markus Jensen"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est estimée à moyen car les données reposent sur des modèles de buts et des estimations de forme et de motivation, bien que l'écart entre les deux équipes soit prononcé.",
-  "rapport_de_force_fr": "Le FC Porto dispose d'un avantage net sur le plan de la forme avec une note de 82 contre 47 pour son adversaire. La motivation est également en faveur du FC Porto avec 68 points contre 46 pour le CD Nacional.",
-  "scenario_fr": "Le modèle statistique accorde une probabilité de victoire de 75,6 pour cent au FC Porto, avec une tendance à voir plusieurs buts dans un match au style qualifié de chaos. Le CD Nacional pourrait avoir du mal à contenir les offensives locales tout au long de la rencontre."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur un modèle statistique de buts et des écarts de forme et de motivation.",
+  "rapport_de_force_fr": "Le FC Porto possède une forme bien supérieure avec une note de 82 contre 47 pour le CD Nacional. La motivation est également à l'avantage du FC Porto avec 68 contre 46.",
+  "scenario_fr": "Le modèle statistique estime une domination du FC Porto avec une probabilité de victoire à domicile de 75,6 pour cent. Les buts attendus s'élèvent à 2,60 pour le FC Porto contre 0,66 pour le CD Nacional."
  },
  "opponent": "CD Nacional",
  "opponent_fd_id": 5529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-25T20:39:33Z"
+ "updated_at": "2026-12-25T21:26:35Z"
 }
