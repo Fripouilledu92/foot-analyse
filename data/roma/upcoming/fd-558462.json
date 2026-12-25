@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Paradoxe à la Roma : entre blessure et deux grosses erreurs, Svilar doit aussi donner des réponses.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "svilar-blessure-erreurs",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/paradosso-casa-roma-infortunio-errori-gravi-svilar-dare-risposte-2307148",
+      "media": "TuttoMercatoWeb",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "AS Roma",
+    "time": "2026-12-25T20:08:20Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -904,21 +923,51 @@
    "events": [
     {
      "categorie": "contrat_transfert",
+     "cle": "roma-cherche-renforts-mercato",
+     "confirme": true,
+     "date": "2026-12-25",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Gian Piero Gasperini",
+      "Koné"
+     ],
+     "resume": "Gasperini demande le recrutement d'un ailier lors du prochain mercato.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "interet-roma-dorgu",
      "confirme": true,
      "date": "2026-12-25",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 4,
      "personnes": [
       "Cambiaghi",
       "D'Amico",
       "Dorgu",
       "Le Normand",
+      "Manu Koné",
       "Udogie"
      ],
-     "resume": "Le Normand à l'Inter, deux cadors sur Cambiaghi et Dorgu à la Roma font partie des principales actualités.",
+     "resume": "La Roma accentue sa pression pour Udogie tout en surveillant Dorgu, tandis que le Real Madrid s'intéresse à Koné.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "svilar-blessure-erreurs",
+     "confirme": false,
+     "date": "2026-12-25",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Svilar"
+     ],
+     "resume": "Paradoxe à la Roma : entre blessure et deux grosses erreurs, Svilar doit aussi donner des réponses.",
+     "ton": "negatif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1103,21 +1152,6 @@
      ],
      "resume": "À l'intérieur de la crise soudaine de la Roma : la Lazio en forme, le tempérament de Gasperini et le problème Dybala.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "roma-cherche-renforts-mercato",
-     "confirme": true,
-     "date": "2026-12-22",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 5,
-     "personnes": [
-      "Gasperini",
-      "Koné"
-     ],
-     "resume": "La Roma cible des renforts en vue du mercato de janvier avec Diallo et Dorgu dans le viseur.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -2660,13 +2694,13 @@
  "key": "fd-558462",
  "kickoff": "2027-01-05T17:30:00Z",
  "narrative": {
-  "adversaire_fr": "Venezia FC souffre d'un classement délicat à la dix-neuvième place avec un total de onze points. L'équipe montre des difficultés offensives sur la saison mais possède une solidité relative à domicile malgré des performances en demi-teinte.",
+  "adversaire_fr": "Venezia FC possède la 19e place de Serie A et affiche une attaque en difficulté avec seulement 0.69 but par match sur la saison. Leur défense encaisse en moyenne 1.75 but par match, ce qui laisse des espaces exploitables. À domicile, ils restent sur des résultats mitigés et montrent un bilan global de 3 victoires en 16 matchs.",
   "available": true,
-  "conclusion_fr": "N/A. L'estimation statistique accorde une chance importante à l'AS Roma mais le niveau de confiance est limité par la mauvaise dynamique récente des deux équipes.",
+  "conclusion_fr": "Aucune information de composition officielle n'est disponible. Le niveau de confiance est moyen en raison de la mauvaise dynamique récente de l'AS Roma et de l'avantage de motivation de Venezia FC.",
   "confiance": "moyen",
-  "enjeux_fr": "L'AS Roma cherche à se rapprocher du top du classement et à relancer sa dynamique après des résultats négatifs. Venezia FC lutte pour son maintien en Serie A et souhaite prendre des points précieux à domicile.",
-  "facts_hash": "b4358d5d02ab",
-  "generated_at": "2026-12-25T17:36:56Z",
+  "enjeux_fr": "Venezia FC lutte pour son maintien avec un enjeu fort et un besoin urgent de points. AS Roma vise la qualification en Ligue des champions et cherche à se relancer après des résultats délicats. Les deux équipes ont donc une pression importante mais des objectifs très différents au classement.",
+  "facts_hash": "eaeb18ce2d5f",
+  "generated_at": "2026-12-25T23:39:06Z",
   "joueurs_cles": [
    "Donyell Malen",
    "Matias Soule",
@@ -2676,12 +2710,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car l'AS Roma traverse une période de turbulences sportives avec des défaites consécutives, malgré des statistiques globales et des estimations de modèle favorables à l'extérieur.",
-  "rapport_de_force_fr": "Les estimations placent l'AS Roma en position de favori avec une probabilité de victoire estimée autour de 58.7 pour cent. Venezia FC présente une motivation supérieure selon les indicateurs, mais l'écart de qualité globale penche nettement pour les visiteurs.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec une domination de l'AS Roma qui devrait se procurer davantage d'occasions. Venezia FC pourrait procéder en contre-attaque pour exploiter les fragilités défensives récentes des visiteurs."
+  "pourquoi_confiance_fr": "La confiance est moyenne car l'AS Roma traverse une période de turbulences avec des défaites récentes, tandis que Venezia FC joue sa survie avec une motivation supérieure, bien que le profil global des effectifs reste en faveur des visiteurs.",
+  "rapport_de_force_fr": "Les notes de forme sont strictement identiques entre les deux équipes, mais Venezia FC dispose d'un avantage net en matière de motivation grâce à l'enjeu du maintien. L'AS Roma se présente toutefois avec un statut de grosse équipe dominatrice face à une formation de Venezia FC classée 19e. Le modèle statistique estime la probabilité de victoire de l'AS Roma à 58.7 % contre 21.0 % pour Venezia FC et 20.3 % pour le match nul.",
+  "scenario_fr": "L'AS Roma devrait confisquer le ballon et tenter d'imposer son jeu offensif malgré une dynamique récente compliquée. Venezia FC cherchera à procéder en contre et à exploiter les largesses défensives romaines en fin de match. Le modèle anticipe une rencontre avec des buts, les scores les plus probables étant 1-2 ou 1-1."
  },
  "opponent": "Venezia FC",
  "opponent_fd_id": 454,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-25T22:06:09Z"
+ "updated_at": "2026-12-25T23:39:06Z"
 }
