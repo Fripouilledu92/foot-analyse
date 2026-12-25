@@ -937,7 +937,66 @@
    }
   ],
   "minor_announcements": 8,
-  "motivation_next": null,
+  "motivation_next": {
+   "competition": "Bundesliga",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 71 % de chances en cas de victoire, 56 % en cas de défaite, soit 16 points d'écart",
+     "value": 53,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "3 déclaration(s) : 1 positive(s), 1 négative(s)",
+     "value": 50,
+     "weight": 25
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "1 défaite(s) de suite",
+     "value": 42,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
+     "value": 46,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 90,
+   "home": true,
+   "kickoff": "2027-01-08T19:30:00Z",
+   "kind": "estimation",
+   "opponent": "1. FSV Mainz 05",
+   "value": 55
+  },
   "players_in_form": [
    {
     "assists": 0,
@@ -1363,18 +1422,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Dortmund réalise une saison solide en haut de classement malgré une récente défaite. Le modèle statistique éstime à 67.3 pourcent la probabilité de finir dans le top 4 en Bundesliga.",
-  "confiance": "élevé",
-  "contexte_fr": "Le Borussia Dortmund occupe la 3ème place en Bundesliga et la 6ème place en Ligue des champions. Des rumeurs et des intérêts de transferts concernent des joueurs cadres comme Gregor Kobel et Karim Adeyemi.",
-  "facts_hash": "f807da67c993",
-  "forme_fr": "Le Borussia Dortmund totalise 2.15 points par match sur 20 rencontres cette saison. Sur ses 3 derniers matchs, l'équipe a pris 6 points sur 9, avec une défaite 0-2 contre le RB Leipzig.",
-  "generated_at": "2026-12-24T17:33:15Z",
+  "conclusion_fr": "Le Borussia Dortmund occupe une place intéressante sur le podium de la Bundesliga tout en gérant un calendrier exigeant. La gestion de l'effectif et la concentration face aux rumeurs de transferts seront déterminantes pour la suite.",
+  "confiance": "moyen",
+  "contexte_fr": "Le prochain match de Bundesliga opposera le Borussia Dortmund à 1. FSV Mainz 05 le 08 janvier 2027 à domicile. Le modèle statistique estime la probabilité d'une qualification en Ligue des champions via le top 4 à 67.3 % à ce stade de la saison.",
+  "facts_hash": "5e6b6a08a9cb",
+  "forme_fr": "Le Borussia Dortmund affiche 13 victoires, 4 nuls et 3 défaites en 20 matchs cette saison. Sur ses 3 derniers matchs, l'équipe a pris 6 points sur 9 avec notamment une défaite 2-0 contre le RB Leipzig. Elle se classe actuellement 3ème en Bundesliga et 6ème en Ligue des champions.",
+  "generated_at": "2026-12-25T20:39:33Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "L'efficacité offensive reste limitée avec un score d'attaque estimé à 43. Waldemar Anton est suspendu suite à un carton rouge reçu lors de la défaite à Leipzig.",
-  "points_forts_fr": "L'équipe affiche une excellente solidité lorsqu'elle est menée à la mi-temps, avec un indice de 100. En Bundesliga, le pourcentage d'invincibilité atteint 85.0 pourcent."
+  "points_faibles_fr": "Le BVB éprouve des difficultés à maîtriser totalement le jeu face aux adversaires coriaces, comme l'illustre la défaite récente face au RB Leipzig. L'équipe devra aussi composer avec la suspension de Waldemar Anton suite à une décision de la DFB.",
+  "points_forts_fr": "L'équipe montre de très bonnes ressources mentales lorsqu'elle est menée à la mi-temps, ainsi qu'une solidité défensive correcte avec une moyenne de 1 but encaissé par match sur la saison. Les performances offensivement s'appuient sur des buteurs efficaces comme Felix Kalu Nmecha et Sehrou Guirassy."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Borussia Dortmund",
- "updated_at": "2026-12-24T17:33:15Z"
+ "updated_at": "2026-12-25T20:39:33Z"
 }
