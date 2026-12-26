@@ -894,7 +894,7 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+     "raw": "1 match(s) joué(s) sur les 14 derniers jours",
      "value": 100,
      "weight": 2
     }
@@ -913,16 +913,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 76 % de chances en cas de victoire, 59 % en cas de défaite, soit 17 points d'écart",
-     "value": 56,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 75 % de chances en cas de victoire, 59 % en cas de défaite, soit 16 points d'écart",
+     "value": 52,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Swansea City AFC (Championship)",
+     "value": 96,
      "weight": 10
     },
     {
@@ -945,8 +945,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "7.0 jours depuis le match précédent connu",
-     "value": 100,
+     "raw": "3.2 jours depuis le match précédent connu",
+     "value": 50,
      "weight": 10
     },
     {
@@ -960,11 +960,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 87,
-   "home": true,
-   "kickoff": "2026-12-26T15:00:00Z",
+   "home": false,
+   "kickoff": "2026-12-29T19:45:00Z",
    "kind": "estimation",
-   "opponent": "Swansea City AFC",
-   "value": 63
+   "opponent": "Watford FC",
+   "value": 55
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1276,5 +1276,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Wolverhampton Wanderers FC",
- "updated_at": "2026-12-26T14:51:55Z"
+ "updated_at": "2026-12-26T15:07:01Z"
 }
