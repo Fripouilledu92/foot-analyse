@@ -26,9 +26,9 @@
     "decision": "prise en compte dans l'analyse",
     "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "fort",
-    "nb_sources": 35,
+    "nb_sources": 36,
     "personnes": [
-     "Fabian Hürzeler",
+     "Fabian Hurzeler",
      "Jack Hinshelwood"
     ],
     "pourquoi": "Le résultat du match influence directement le classement et la dynamique sportive de l'équipe.",
@@ -934,15 +934,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "ECL",
-     "date": "2026-11-05T20:00:00Z",
-     "goals_against": 0,
-     "goals_for": 1,
-     "home": false,
-     "opponent": "Getafe",
-     "result": "V"
-    },
-    {
      "competition": "PL",
      "date": "2026-11-22T14:00:00Z",
      "goals_against": 2,
@@ -977,13 +968,22 @@
      "home": false,
      "opponent": "Panathinaikos",
      "result": "N"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-26T15:00:00Z",
+     "goals_against": 0,
+     "goals_for": 4,
+     "home": false,
+     "opponent": "Fulham FC",
+     "result": "V"
     }
    ],
    "goals_against": 3,
-   "goals_for": 2,
+   "goals_for": 5,
    "matches": 5,
    "points": 6,
-   "sequence": "VDNNN"
+   "sequence": "DNNNV"
   },
   "form_home_last5": {
    "detail": [
@@ -1042,15 +1042,6 @@
   "form_last5": {
    "detail": [
     {
-     "competition": "PL",
-     "date": "2026-12-05T17:30:00Z",
-     "goals_against": 0,
-     "goals_for": 0,
-     "home": false,
-     "opponent": "Nottingham Forest FC",
-     "result": "N"
-    },
-    {
      "competition": "ECL",
      "date": "2026-12-10T20:00:00Z",
      "goals_against": 2,
@@ -1085,67 +1076,76 @@
      "home": true,
      "opponent": "Ipswich Town FC",
      "result": "V"
+    },
+    {
+     "competition": "PL",
+     "date": "2026-12-26T15:00:00Z",
+     "goals_against": 0,
+     "goals_for": 4,
+     "home": false,
+     "opponent": "Fulham FC",
+     "result": "V"
     }
    ],
    "goals_against": 4,
-   "goals_for": 9,
+   "goals_for": 13,
    "matches": 5,
-   "points": 9,
-   "sequence": "NNVNV"
+   "points": 11,
+   "sequence": "NVNVV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-20T14:00:00Z",
-    "match": "4-0 contre Ipswich Town FC",
-    "value": 59
+    "date": "2026-12-26T15:00:00Z",
+    "match": "4-0 contre Fulham FC",
+    "value": 65
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "7 pts sur 9 ; adversaires : Everton FC (moyen), Panathinaikos (faible), Ipswich Town FC (faible)",
-     "value": 71,
+     "raw": "7 pts sur 9 ; adversaires : Panathinaikos (faible), Ipswich Town FC (faible), Fulham FC (moyen)",
+     "value": 70,
      "weight": 14
     },
     {
-     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+     "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (2 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "2-1 contre Everton FC, buts attendus 2.05 à 0.73 ; 1-1 contre Panathinaikos, buts attendus inconnus ; 4-0 contre Ipswich Town FC, buts attendus 3.25 à 1.11",
-     "value": 58,
+     "raw": "1-1 contre Panathinaikos, buts attendus inconnus ; 4-0 contre Ipswich Town FC, buts attendus 3.25 à 1.11 ; 4-0 contre Fulham FC, buts attendus inconnus",
+     "value": 67,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "1.86 pt par match sur 21 matchs",
-     "value": 62,
+     "raw": "1.91 pt par match sur 22 matchs",
+     "value": 64,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 65/100 sur les 3 derniers matchs, 43/100 sur les 3 d'avant",
-     "value": 65,
+     "raw": "performance 69/100 sur les 3 derniers matchs, 58/100 sur les 3 d'avant",
+     "value": 61,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.22 but de performance par match sur les 3 derniers, 1.91 attendu contre ces adversaires ; 1.9 but par match sur la saison",
-     "value": 65,
+     "raw": "2.88 but de performance par match sur les 3 derniers, 1.89 attendu contre ces adversaires ; 2.0 but par match sur la saison",
+     "value": 82,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "0.81 but de performance encaissé par match sur les 3 derniers, 1.09 attendu contre ces adversaires ; 0.67 encaissé par match sur la saison",
-     "value": 81,
+     "raw": "0.52 but de performance encaissé par match sur les 3 derniers, 1.07 attendu contre ces adversaires ; 0.64 encaissé par match sur la saison",
+     "value": 94,
      "weight": 7
     },
     {
@@ -1168,7 +1168,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "3.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
+     "raw": "3.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
      "value": 100,
      "weight": 5
     },
@@ -1184,8 +1184,8 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.75 but d'écart par match en seconde période",
-     "value": 72,
+     "raw": "0.88 but d'écart par match en seconde période",
+     "value": 76,
      "weight": 6
     },
     {
@@ -1208,15 +1208,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-     "value": 80,
+     "raw": "4 match(s) joué(s) sur les 14 derniers jours",
+     "value": 60,
      "weight": 2
     }
    ],
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 65
+   "value": 68
   },
   "internal_issues": [],
   "minor_announcements": 6,
@@ -1227,8 +1227,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Titre ; 41 % de chances en cas de victoire, 26 % en cas de défaite, soit 14 points d'écart",
-     "value": 53,
+     "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 36 % en cas de défaite, soit 15 points d'écart",
+     "value": 55,
      "weight": 35
     },
     {
@@ -1236,7 +1236,7 @@
      "key": "priority",
      "label": "Priorité dans le calendrier",
      "raw": "match à plus fort enjeu tout proche : Manchester United FC (Premier League)",
-     "value": 95,
+     "value": 97,
      "weight": 10
     },
     {
@@ -1251,8 +1251,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "1 victoire(s) de suite",
-     "value": 62,
+     "raw": "2 victoire(s) de suite",
+     "value": 75,
      "weight": 12
     },
     {
@@ -1278,7 +1278,7 @@
    "kickoff": "2026-12-29T19:30:00Z",
    "kind": "estimation",
    "opponent": "Tottenham Hotspur FC",
-   "value": 65
+   "value": 68
   },
   "players_in_form": [
    {
@@ -1360,8 +1360,8 @@
    "depth": {
     "note": "sur les buteurs connus du classement des buteurs",
     "scorers": 7,
-    "top1_pct": 23,
-    "top3_pct": 58,
+    "top1_pct": 21,
+    "top3_pct": 57,
     "top_scorer": "Pascal Groß"
    },
    "finishing": 0.7,
@@ -1395,9 +1395,16 @@
    {
     "assists": 2,
     "competition": "PL",
-    "goals": 4,
+    "goals": 5,
     "played": 17,
     "player": "Charalampos Kostoulas"
+   },
+   {
+    "assists": 1,
+    "competition": "PL",
+    "goals": 4,
+    "played": 16,
+    "player": "Yasin Ayari"
    },
    {
     "assists": 4,
@@ -1405,13 +1412,6 @@
     "goals": 4,
     "played": 17,
     "player": "Diego Gómez"
-   },
-   {
-    "assists": 1,
-    "competition": "PL",
-    "goals": 3,
-    "played": 16,
-    "player": "Yasin Ayari"
    },
    {
     "assists": 6,
@@ -1435,17 +1435,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 35.6
+      "probability": 45.7
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 95.7
+      "probability": 98.5
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 99.0
+      "probability": 99.9
      },
      {
       "key": "safe",
@@ -1457,9 +1457,9 @@
   },
   "season_record": {
    "goals_against": 14,
-   "goals_for": 40,
-   "played": 21,
-   "sequence": "VDNVVVVNDVVVDVDNNNVNV"
+   "goals_for": 44,
+   "played": 22,
+   "sequence": "VDNVVVVNDVVVDVDNNNVNVV"
   },
   "staff": {
    "coach": "F. Hürzeler",
@@ -1496,9 +1496,9 @@
    "PL": {
     "competition": "Premier League",
     "draw": 3,
-    "goal_difference": 23,
+    "goal_difference": 25,
     "goals_against": 11,
-    "goals_for": 34,
+    "goals_for": 36,
     "lost": 4,
     "matchday": 17,
     "played": 17,
@@ -1515,8 +1515,8 @@
    }
   },
   "style": {
-   "close_pct": 67,
-   "goals_per_match": 2.0,
+   "close_pct": 58,
+   "goals_per_match": 2.25,
    "label": "Équilibré",
    "matches": 12,
    "text": "ni fermé ni débridé"
@@ -1524,31 +1524,31 @@
   "team": "Brighton & Hove Albion FC",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 63.6,
+    "clean_sheet_pct": 66.7,
     "draw": 4,
-    "failed_to_score_pct": 45.5,
-    "goals_against_per_game": 0.82,
-    "goals_for_per_game": 1.18,
+    "failed_to_score_pct": 41.7,
+    "goals_against_per_game": 0.75,
+    "goals_for_per_game": 1.42,
     "lost": 3,
-    "played": 11,
-    "points_per_game": 1.45,
-    "scored_2_plus_pct": 27.3,
-    "unbeaten_pct": 72.7,
-    "win_pct": 36.4,
-    "won": 4
+    "played": 12,
+    "points_per_game": 1.58,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 75.0,
+    "win_pct": 41.7,
+    "won": 5
    },
    "btts": {
     "away": {
      "both": 2,
-     "both_pct": 18.2,
+     "both_pct": 16.7,
      "conceded": 4,
-     "conceded_pct": 36.4,
-     "first_half_scored_pct": 37.5,
-     "played": 11,
-     "scored": 6,
-     "scored_pct": 54.5
+     "conceded_pct": 33.3,
+     "first_half_scored_pct": 44.4,
+     "played": 12,
+     "scored": 7,
+     "scored_pct": 58.3
     },
-    "before_last": 25.0,
+    "before_last": 23.8,
     "home": {
      "both": 3,
      "both_pct": 30.0,
@@ -1559,16 +1559,16 @@
      "scored": 9,
      "scored_pct": 90.0
     },
-    "last5": "01110",
+    "last5": "11100",
     "overall": {
      "both": 5,
-     "both_pct": 23.8,
+     "both_pct": 22.7,
      "conceded": 8,
-     "conceded_pct": 38.1,
-     "first_half_scored_pct": 56.2,
-     "played": 21,
-     "scored": 15,
-     "scored_pct": 71.4
+     "conceded_pct": 36.4,
+     "first_half_scored_pct": 58.8,
+     "played": 22,
+     "scored": 16,
+     "scored_pct": 72.7
     }
    },
    "by_competition": {
@@ -1587,18 +1587,18 @@
      "won": 2
     },
     "PL": {
-     "clean_sheet_pct": 62.5,
+     "clean_sheet_pct": 64.7,
      "draw": 3,
-     "failed_to_score_pct": 31.2,
-     "goals_against_per_game": 0.69,
-     "goals_for_per_game": 2.0,
+     "failed_to_score_pct": 29.4,
+     "goals_against_per_game": 0.65,
+     "goals_for_per_game": 2.12,
      "lost": 4,
-     "played": 16,
-     "points_per_game": 1.88,
-     "scored_2_plus_pct": 56.2,
-     "unbeaten_pct": 75.0,
-     "win_pct": 56.2,
-     "won": 9
+     "played": 17,
+     "points_per_game": 1.94,
+     "scored_2_plus_pct": 58.8,
+     "unbeaten_pct": 76.5,
+     "win_pct": 58.8,
+     "won": 10
     }
    },
    "home": {
@@ -1620,7 +1620,7 @@
     "draw": 4,
     "failed_to_score_pct": 40.0,
     "goals_against_per_game": 0.7,
-    "goals_for_per_game": 1.5,
+    "goals_for_per_game": 1.7,
     "lost": 2,
     "played": 10,
     "points_per_game": 1.6,
@@ -1631,53 +1631,53 @@
    },
    "last5": {
     "clean_sheet_pct": 40.0,
-    "draw": 3,
-    "failed_to_score_pct": 20.0,
+    "draw": 2,
+    "failed_to_score_pct": 0.0,
     "goals_against_per_game": 0.8,
-    "goals_for_per_game": 1.8,
+    "goals_for_per_game": 2.6,
     "lost": 0,
     "played": 5,
-    "points_per_game": 1.8,
-    "scored_2_plus_pct": 60.0,
+    "points_per_game": 2.2,
+    "scored_2_plus_pct": 80.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 40.0,
-    "won": 2
+    "win_pct": 60.0,
+    "won": 3
    },
    "overall": {
-    "clean_sheet_pct": 61.9,
+    "clean_sheet_pct": 63.6,
     "draw": 6,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 0.67,
-    "goals_for_per_game": 1.9,
+    "failed_to_score_pct": 27.3,
+    "goals_against_per_game": 0.64,
+    "goals_for_per_game": 2.0,
     "lost": 4,
-    "played": 21,
-    "points_per_game": 1.86,
-    "scored_2_plus_pct": 52.4,
-    "unbeaten_pct": 81.0,
-    "win_pct": 52.4,
-    "won": 11
+    "played": 22,
+    "points_per_game": 1.91,
+    "scored_2_plus_pct": 54.5,
+    "unbeaten_pct": 81.8,
+    "win_pct": 54.5,
+    "won": 12
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 6,
+    "current_unbeaten": 7,
     "current_winless": 0,
-    "current_wins": 1,
-    "longest_unbeaten": 6,
+    "current_wins": 2,
+    "longest_unbeaten": 7,
     "longest_wins": 4
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 85.7,
+    "clean_sheet_pct": 87.5,
     "draw": 2,
-    "failed_to_score_pct": 28.6,
-    "goals_against_per_game": 0.14,
-    "goals_for_per_game": 2.57,
+    "failed_to_score_pct": 25.0,
+    "goals_against_per_game": 0.12,
+    "goals_for_per_game": 2.75,
     "lost": 0,
-    "played": 7,
-    "points_per_game": 2.43,
-    "scored_2_plus_pct": 71.4,
+    "played": 8,
+    "points_per_game": 2.5,
+    "scored_2_plus_pct": 75.0,
     "unbeaten_pct": 100.0,
-    "win_pct": 71.4,
-    "won": 5
+    "win_pct": 75.0,
+    "won": 6
    },
    "vs_top_half": {
     "clean_sheet_pct": 44.4,
@@ -1710,5 +1710,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Brighton & Hove Albion FC",
- "updated_at": "2026-12-26T16:49:42Z"
+ "updated_at": "2026-12-26T17:07:25Z"
 }
