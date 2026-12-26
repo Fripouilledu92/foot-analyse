@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-26T13:49:37Z",
+   "fetched_at": "2026-12-26T14:09:14Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -129,10 +129,10 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "AFC Bournemouth : pas titulaire : Justin Kluivert (3 buts, 3 passes, absent du groupe)",
+    "detail": "AFC Bournemouth : pas titulaire : Evanilson (6 buts, 5 passes, remplaçant)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
-    "level": "moyen",
+    "level": "fort",
     "sources": [
      {
       "link": null,
@@ -141,8 +141,8 @@
      }
     ],
     "team": "AFC Bournemouth",
-    "time": "2026-12-26T13:49:37Z",
-    "title": "Cadre absent du onze de départ"
+    "time": "2026-12-26T14:09:14Z",
+    "title": "Composition officielle remaniée"
    }
   ],
   "common_opponents": {
@@ -323,7 +323,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-26T13:49:37Z",
+    "captured_at": "2026-12-26T14:09:14Z",
     "coach": null,
     "factor": 1.0,
     "formation": null,
@@ -352,14 +352,14 @@
     "missing_key": [],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
-     "Andrew Robertson",
      "Jan Paul van Hecke",
      "James Maddison",
+     "Destiny Udogie",
      "Sandro Tonali",
+     "Mateus Fernandes",
      "Dominic Solanke",
      "Mohammed Kudus",
      "Pedro Porro",
-     "Rodrigo Bentancur",
      "Antonín Kinský",
      "Micky van de Ven",
      "Luca Williams-Barnett"
@@ -369,17 +369,17 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-26T13:49:37Z",
+    "captured_at": "2026-12-26T14:09:14Z",
     "coach": null,
-    "factor": 0.959,
+    "factor": 0.919,
     "formation": null,
-    "goal_share_missing_pct": 8.1,
+    "goal_share_missing_pct": 16.2,
     "key_players": [
      {
       "assists": 5,
       "goals": 6,
       "name": "Evanilson",
-      "status": "titulaire"
+      "status": "remplaçant"
      },
      {
       "assists": 1,
@@ -391,7 +391,7 @@
       "assists": 3,
       "goals": 3,
       "name": "Justin Kluivert",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 1,
@@ -400,9 +400,9 @@
       "status": "titulaire"
      }
     ],
-    "level": "moyen",
+    "level": "fort",
     "missing_key": [
-     "Justin Kluivert"
+     "Evanilson"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
@@ -410,15 +410,15 @@
      "Adrien Truffert",
      "James Hill",
      "Alex Scott",
-     "Evanilson",
      "Tyler Adams",
      "António Silva",
      "Adam Smith",
      "Marcus Tavernier",
+     "Justin Kluivert",
      "Junior Kroupi",
      "Rayan"
     ],
-    "summary_fr": "AFC Bournemouth : pas titulaire : Justin Kluivert (3 buts, 3 passes, absent du groupe)",
+    "summary_fr": "AFC Bournemouth : pas titulaire : Evanilson (6 buts, 5 passes, remplaçant)",
     "team": "AFC Bournemouth",
     "usual_starters_in_xi": null
    }
@@ -426,9 +426,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.7,
-    "draw": 0.0,
-    "home": 1.7
+    "away": -3.1,
+    "draw": 0.2,
+    "home": 2.9
    },
    "implied": {
     "away": 31.2,
@@ -437,9 +437,9 @@
    },
    "margin_pct": 10.7,
    "model": {
-    "away": 29.5,
-    "draw": 25.8,
-    "home": 44.7
+    "away": 28.1,
+    "draw": 26.0,
+    "home": 45.9
    },
    "odds": {
     "away": 2.9,
@@ -480,19 +480,19 @@
      "draw": 25.7,
      "home_win": 42.9
     },
-    "factor_away": 0.959,
+    "factor_away": 0.919,
     "factor_home": 1.0,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
    "away_clean_sheet": 25.8,
-   "away_win": 29.5,
+   "away_win": 28.1,
    "base": {
     "away_win": 31.4,
     "draw": 25.7,
     "home_win": 42.9
    },
-   "both_score": 54.8,
+   "both_score": 54.2,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -501,25 +501,25 @@
     "level_note": null,
     "motivation_gap": 12
    },
-   "draw": 25.8,
+   "draw": 26.0,
    "expected_goals": {
-    "away": 1.08,
+    "away": 1.03,
     "home": 1.35
    },
-   "home_clean_sheet": 34.1,
-   "home_win": 44.7,
+   "home_clean_sheet": 35.7,
+   "home_win": 45.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.8
+     "probability": 12.9
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 11.9
+     "probability": 12.5
     },
     {
      "away": 1,
@@ -529,7 +529,7 @@
     {
      "away": 0,
      "home": 0,
-     "probability": 8.8
+     "probability": 9.2
     },
     {
      "away": 1,
@@ -556,48 +556,48 @@
      "style": "fermée",
      "tier": "moyenne"
     },
-    "model_pct": 48.9,
+    "model_pct": 47.7,
     "past": {
      "both_pct": 51.1,
      "matches": 650
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 43.8,
+   "over_2_5": 42.6,
    "score_grid": [
     [
-     8.8,
+     9.2,
      9.5,
-     5.1,
-     1.8,
-     0.5
-    ],
-    [
-     11.9,
-     12.8,
-     6.9,
-     2.5,
-     0.7
-    ],
-    [
-     8.1,
-     8.7,
-     4.7,
+     4.9,
      1.7,
      0.4
     ],
     [
-     3.6,
+     12.5,
+     12.9,
+     6.6,
+     2.3,
+     0.6
+    ],
+    [
+     8.4,
+     8.7,
+     4.5,
+     1.5,
+     0.4
+    ],
+    [
+     3.8,
      3.9,
-     2.1,
-     0.8,
+     2.0,
+     0.7,
      0.2
     ],
     [
-     1.2,
+     1.3,
      1.3,
      0.7,
-     0.3,
+     0.2,
      0.1
     ]
    ],
@@ -610,24 +610,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 30.2,
+     "away_win": 28.9,
      "detail": "composition officielle",
-     "draw": 27.2,
-     "home_win": 42.6,
+     "draw": 27.4,
+     "home_win": 43.7,
      "label": "Absents et composition"
     },
     {
-     "away_win": 29.7,
+     "away_win": 28.5,
      "detail": "forme : avantage Tottenham Hotspur FC (13 pts) ; motivation et enjeu : avantage AFC Bournemouth (12 pts)",
-     "draw": 27.1,
-     "home_win": 43.1,
+     "draw": 27.3,
+     "home_win": 44.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.5,
+     "away_win": 28.1,
      "detail": "Contrôle contre Contrôle : favori renforcé",
-     "draw": 25.8,
-     "home_win": 44.7,
+     "draw": 26.0,
+     "home_win": 45.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -640,9 +640,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 29.7,
-     "draw": 27.1,
-     "home_win": 43.1
+     "away_win": 28.5,
+     "draw": 27.3,
+     "home_win": 44.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -1168,21 +1168,21 @@
      "assists": null,
      "competition": "PL",
      "goals": 4,
-     "played": 13,
+     "played": 14,
      "player": "James Maddison"
     },
     {
      "assists": null,
      "competition": "PL",
      "goals": 2,
-     "played": 15,
+     "played": 16,
      "player": "Jan Paul van Hecke"
     },
     {
      "assists": 1,
      "competition": "PL",
      "goals": 2,
-     "played": 16,
+     "played": 17,
      "player": "Dominic Solanke"
     }
    ],
@@ -1200,7 +1200,7 @@
      "18e (premier relégable)": 8,
      "1er": -17,
      "4e (dernière place en Ligue des champions)": -9,
-     "6e (Europe)": -5
+     "6e (Europe)": -7
     },
     "position": 12,
     "teams": 20,
@@ -1956,28 +1956,28 @@
      "assists": 1,
      "competition": "PL",
      "goals": 6,
-     "played": 16,
+     "played": 17,
      "player": "Marcus Tavernier"
     },
     {
      "assists": 5,
      "competition": "PL",
      "goals": 6,
-     "played": 16,
+     "played": 17,
      "player": "Evanilson"
     },
     {
      "assists": 3,
      "competition": "PL",
      "goals": 3,
-     "played": 13,
+     "played": 14,
      "player": "Justin Kluivert"
     },
     {
      "assists": 1,
      "competition": "PL",
      "goals": 1,
-     "played": 12,
+     "played": 13,
      "player": "Alex Scott"
     }
    ],
@@ -1995,7 +1995,7 @@
      "18e (premier relégable)": 11,
      "1er": -14,
      "4e (dernière place en Ligue des champions)": -6,
-     "6e (Europe)": -2
+     "6e (Europe)": -4
     },
     "position": 11,
     "teams": 20,
@@ -2009,29 +2009,30 @@
  "key": "fd-560709",
  "kickoff": "2026-12-26T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC présente une solidité intéressante lorsqu'elle mène au score mais sort de plusieurs résultats délicats. L'équipe s'appuie sur une défense relativement stable bien qu'elle cherche à retrouver de l'efficacité offensive.",
+  "adversaire_fr": "Tottenham Hotspur FC présente une solidité notable lorsqu'elle mène au score mais sort d'une dynamique difficile. Le modèle statistique simple accorde une estimation de 45.9 pour cent de victoire à domicile.",
   "available": true,
-  "conclusion_fr": "AFC Bournemouth doit composer sans Justin Kluivert, absent du groupe, ce qui réduit son potentiel offensif. Le niveau de confiance est faible en raison des incertitudes sur la dynamique des deux équipes.",
+  "conclusion_fr": "AFC Bournemouth : pas titulaire : Evanilson (6 buts, 5 passes, remplaçant). Le niveau de confiance est faible en raison de la nature volatile des dynamiques récentes. Les estimations du modèle restent de simples indications sans certitude.",
   "confiance": "faible",
-  "enjeux_fr": "Les deux formations cherchent à se relancer dans la course aux places européennes en Premier League. AFC Bournemouth vise à capitaliser sur sa motivation supérieure pour grimper au classement, tandis que Tottenham Hotspur FC tente de stopper une série négative pour se rapprocher du top 6.",
-  "facts_hash": "fee378920664",
-  "generated_at": "2026-12-26T11:49:34Z",
+  "enjeux_fr": "Les deux formations visent une place dans le top 6 européen pour se relancer en Premier League. AFC Bournemouth cherche à capitaliser sur sa position tandis que Tottenham Hotspur FC tente de s'accrocher à la course européenne.",
+  "facts_hash": "0e25991ef2be",
+  "generated_at": "2026-12-26T14:09:24Z",
   "joueurs_cles": [
    "Marcus Tavernier",
-   "Evanilson",
+   "Justin Kluivert",
    "Alex Scott",
+   "Evanilson",
    "James Maddison",
    "Dominic Solanke",
    "Jan Paul van Hecke"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car les deux équipes traversent des dynamiques irrégulières et les estimations statistiques reposent sur des écarts serrés entre les notes de forme et de motivation.",
-  "rapport_de_force_fr": "Le modèle statistique accorde l'avantage à Tottenham Hotspur FC avec une estimation de victoire de 44.7 %, contre 29.5 % pour AFC Bournemouth et 25.8 % de match nul. En matière de forme récente, Tottenham affiche un score supérieur (48 contre 35), mais AFC Bournemouth domine sur le plan de la motivation (59 contre 35).",
-  "scenario_fr": "Un début de match prudent est probable entre deux équipes en quête de certitudes, avec des opportunités pour les milieux créateurs. Les deux formations pourraient se neutraliser dans un style de contrôle, le score le plus probable étant un match nul un partout ou une courte avance locale."
+  "pourquoi_confiance_fr": "La confiance est faible car les données de forme et de motivation reposent sur des estimations et les équipes traversent des séries délicates sans victoire récente.",
+  "rapport_de_force_fr": "Tottenham Hotspur FC dispose d'un avantage de forme avec 48 points contre 35 pour AFC Bournemouth. En revanche, AFC Bournemouth montre une motivation supérieure estimée à 59 contre 35 pour son adversaire.",
+  "scenario_fr": "Le modèle statistique prévoit une rencontre fermée avec un score probable de un partout ou une courte victoire des locaux. Les estimations indiquent une probabilité de match nul de 26 pour cent."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T13:49:42Z"
+ "updated_at": "2026-12-26T14:09:24Z"
 }
