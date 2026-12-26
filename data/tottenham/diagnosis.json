@@ -1032,7 +1032,7 @@
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "3 pts sur 9 ; adversaires : Hull City AFC (fort), Liverpool FC (fort), AFC Bournemouth (moyen)",
+     "raw": "3 pts sur 9 ; adversaires : Hull City AFC (moyen), Liverpool FC (fort), AFC Bournemouth (moyen)",
      "value": 35,
      "weight": 14
     },
@@ -1072,7 +1072,7 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.16 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+     "raw": "1.16 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
      "value": 68,
      "weight": 7
     },
@@ -1186,8 +1186,8 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 10 % de chances en cas de victoire, 3 % en cas de défaite, soit 7 points d'écart",
-     "value": 25,
+     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 6 % de chances en cas de victoire, 4 % en cas de défaite, soit 2 points d'écart",
+     "value": 15,
      "weight": 35
     },
     {
@@ -1237,7 +1237,7 @@
    "kickoff": "2026-12-29T19:30:00Z",
    "kind": "estimation",
    "opponent": "Brighton & Hove Albion FC",
-   "value": 48
+   "value": 45
   },
   "players_in_form": [
    {
@@ -1371,17 +1371,17 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 0.8
+      "probability": 0.9
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 4.4
+      "probability": 4.5
      },
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 100.0
+      "probability": 99.9
      }
     ]
    }
@@ -1423,7 +1423,7 @@
     "points_gap": {
      "18e (premier relégable)": 10,
      "1er": -14,
-     "4e (dernière place en Ligue des champions)": -6,
+     "4e (dernière place en Ligue des champions)": -7,
      "6e (Europe)": -4
     },
     "position": 11,
@@ -1613,5 +1613,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Tottenham Hotspur FC",
- "updated_at": "2026-12-26T19:02:26Z"
+ "updated_at": "2026-12-26T19:47:10Z"
 }

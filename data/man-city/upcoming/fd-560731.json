@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 38,
-    "team": 56
+    "team": 53
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 17.4,
-   "away_win": 20.9,
+   "away_clean_sheet": 17.5,
+   "away_win": 21.1,
    "base": {
     "away_win": 23.7,
     "draw": 25.3,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 18,
-    "goal_shift_pct": 6.5,
+    "goal_shift_pct": 6.0,
     "level_note": null,
-    "motivation_gap": 18
+    "motivation_gap": 15
    },
    "draw": 24.3,
    "expected_goals": {
-    "away": 0.95,
-    "home": 1.75
+    "away": 0.96,
+    "home": 1.74
    },
-   "home_clean_sheet": 38.5,
-   "home_win": 54.8,
+   "home_clean_sheet": 38.4,
+   "home_win": 54.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -230,7 +230,7 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 10.3
+     "probability": 10.2
     },
     {
      "away": 1,
@@ -249,51 +249,51 @@
    },
    "matchup": {
     "away": {
-     "att": 0.905,
+     "att": 0.906,
      "dfn": 0.758,
      "matches": 17,
      "style": "fermée",
      "tier": "moyenne"
     },
     "home": {
-     "att": 1.298,
-     "dfn": 0.89,
+     "att": 1.299,
+     "dfn": 0.891,
      "matches": 16,
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 50.8,
+    "model_pct": 50.9,
     "past": {
      "both_pct": 55.6,
      "matches": 880
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 50.8,
+   "over_2_5": 50.7,
    "score_grid": [
     [
      6.7,
      6.4,
-     3.0,
+     3.1,
      1.0,
      0.2
     ],
     [
      11.7,
      11.2,
-     5.3,
+     5.4,
      1.7,
      0.4
     ],
     [
-     10.3,
+     10.2,
      9.8,
      4.7,
      1.5,
      0.4
     ],
     [
-     6.0,
+     5.9,
      5.7,
      2.7,
      0.9,
@@ -316,17 +316,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 20.4,
-     "detail": "forme : avantage Manchester City FC (18 pts) ; motivation et enjeu : avantage Manchester City FC (18 pts)",
-     "draw": 23.5,
-     "home_win": 56.1,
+     "away_win": 20.6,
+     "detail": "forme : avantage Manchester City FC (18 pts) ; motivation et enjeu : avantage Manchester City FC (15 pts)",
+     "draw": 23.6,
+     "home_win": 55.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 20.9,
+     "away_win": 21.1,
      "detail": "Chaos contre Contrôle : résultat plus incertain",
      "draw": 24.3,
-     "home_win": 54.8,
+     "home_win": 54.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -339,9 +339,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 20.4,
-     "draw": 23.5,
-     "home_win": 56.1
+     "away_win": 20.6,
+     "draw": 23.6,
+     "home_win": 55.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -353,7 +353,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 165,
+    "matches": 166,
     "with_xg": 160
    }
   },
@@ -510,7 +510,7 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : Hull City AFC (fort), Liverpool FC (fort), AFC Bournemouth (moyen)",
+       "raw": "3 pts sur 9 ; adversaires : Hull City AFC (moyen), Liverpool FC (fort), AFC Bournemouth (moyen)",
        "value": 35,
        "weight": 14
       },
@@ -550,7 +550,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.16 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "raw": "1.16 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
        "value": 68,
        "weight": 7
       },
@@ -630,8 +630,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 5 points d'écart",
-       "value": 20,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 4 points d'écart",
+       "value": 19,
        "weight": 35
       },
       {
@@ -898,7 +898,7 @@
     "points_gap": {
      "18e (premier relégable)": 10,
      "1er": -14,
-     "4e (dernière place en Ligue des champions)": -6,
+     "4e (dernière place en Ligue des champions)": -7,
      "6e (Europe)": -4
     },
     "position": 11,
@@ -1431,7 +1431,7 @@
      "nb_sources": 83,
      "personnes": [
       "Elliot Anderson",
-      "Enzo Fernández",
+      "Enzo Fernandez",
       "Erling Haaland",
       "Jeremy Doku",
       "Maresca",
@@ -1642,7 +1642,7 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "4 pts sur 9 ; adversaires : FC Barcelona (très fort), Chelsea FC (moyen), Hull City AFC (fort)",
+       "raw": "4 pts sur 9 ; adversaires : FC Barcelona (très fort), Chelsea FC (moyen), Hull City AFC (moyen)",
        "value": 49,
        "weight": 14
       },
@@ -1667,7 +1667,7 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 70/100 sur les 3 derniers matchs, 62/100 sur les 3 d'avant",
-       "value": 60,
+       "value": 59,
        "weight": 6
       },
       {
@@ -1683,7 +1683,7 @@
        "key": "defense",
        "label": "Efficacité · défense",
        "raw": "1.68 but de performance encaissé par match sur les 3 derniers, 2.26 attendu contre ces adversaires ; 1.45 encaissé par match sur la saison",
-       "value": 66,
+       "value": 65,
        "weight": 7
       },
       {
@@ -1762,8 +1762,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 72 % de chances en cas de victoire, 56 % en cas de défaite, soit 16 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 73 % de chances en cas de victoire, 59 % en cas de défaite, soit 14 points d'écart",
+       "value": 47,
        "weight": 35
       },
       {
@@ -1810,7 +1810,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 60
+     "value": 58
     },
     "rest_days": 4.8,
     "win_stats": {
@@ -2013,7 +2013,7 @@
      "assists": null,
      "competition": "PL",
      "goals": 15,
-     "played": 16,
+     "played": 17,
      "player": "Erling Haaland"
     },
     {
@@ -2027,7 +2027,7 @@
      "assists": 2,
      "competition": "PL",
      "goals": 5,
-     "played": 15,
+     "played": 16,
      "player": "Rayan Cherki"
     },
     {
@@ -2041,7 +2041,7 @@
      "assists": 1,
      "competition": "PL",
      "goals": 3,
-     "played": 15,
+     "played": 16,
      "player": "Enzo Fernández"
     },
     {
@@ -2055,21 +2055,21 @@
      "assists": 3,
      "competition": "PL",
      "goals": 2,
-     "played": 11,
+     "played": 12,
      "player": "Antoine Semenyo"
     },
     {
      "assists": 1,
      "competition": "PL",
      "goals": 1,
-     "played": 16,
+     "played": 17,
      "player": "Marc Guéhi"
     },
     {
      "assists": 5,
      "competition": "PL",
      "goals": 1,
-     "played": 16,
+     "played": 17,
      "player": "Joško Gvardiol"
     }
    ],
@@ -2086,7 +2086,7 @@
     "points_gap": {
      "18e (premier relégable)": 18,
      "1er": -6,
-     "4e (dernière place en Ligue des champions)": 2,
+     "4e (dernière place en Ligue des champions)": 1,
      "6e (Europe)": 4
     },
     "position": 3,
@@ -2129,5 +2129,5 @@
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T19:32:54Z"
+ "updated_at": "2026-12-26T19:47:10Z"
 }
