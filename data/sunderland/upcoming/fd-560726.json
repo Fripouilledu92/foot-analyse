@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 40,
-    "team": 46
+    "opponent": 36,
+    "team": 51
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.8,
+    "away": 9.1,
     "draw": 0.9,
-    "home": -10.7
+    "home": -10.0
    },
    "implied": {
     "away": 25.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 15.4,
    "model": {
-    "away": 35.3,
+    "away": 34.6,
     "draw": 28.8,
-    "home": 35.9
+    "home": 36.6
    },
    "odds": {
     "away": 3.4,
@@ -225,8 +225,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 30.4,
-   "away_win": 35.3,
+   "away_clean_sheet": 29.9,
+   "away_win": 34.6,
    "base": {
     "away_win": 34.5,
     "draw": 28.8,
@@ -237,17 +237,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -12,
-    "goal_shift_pct": -1.5,
+    "goal_shift_pct": -0.1,
     "level_note": null,
-    "motivation_gap": 6
+    "motivation_gap": 15
    },
    "draw": 28.8,
    "expected_goals": {
-    "away": 1.18,
-    "home": 1.19
+    "away": 1.16,
+    "home": 1.21
    },
-   "home_clean_sheet": 30.7,
-   "home_win": 35.9,
+   "home_clean_sheet": 31.2,
+   "home_win": 36.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -259,12 +259,12 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 11.1
+     "probability": 11.3
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 11.0
+     "probability": 10.9
     },
     {
      "away": 0,
@@ -274,7 +274,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.8
+     "probability": 7.9
     }
    ],
    "matches_used": {
@@ -283,15 +283,15 @@
    },
    "matchup": {
     "away": {
-     "att": 0.908,
+     "att": 0.907,
      "dfn": 0.972,
      "matches": 16,
      "style": "fermée",
      "tier": "moyenne"
     },
     "home": {
-     "att": 0.668,
-     "dfn": 1.038,
+     "att": 0.667,
+     "dfn": 1.037,
      "matches": 16,
      "style": "fragile",
      "tier": "petite"
@@ -307,36 +307,36 @@
    "score_grid": [
     [
      9.3,
-     11.0,
-     6.5,
-     2.6,
-     0.8
+     10.9,
+     6.3,
+     2.5,
+     0.7
     ],
     [
-     11.1,
+     11.3,
      13.1,
-     7.7,
+     7.6,
      3.0,
      0.9
     ],
     [
-     6.6,
-     7.8,
+     6.8,
+     7.9,
      4.6,
      1.8,
      0.5
     ],
     [
-     2.6,
-     3.1,
-     1.8,
+     2.7,
+     3.2,
+     1.9,
      0.7,
      0.2
     ],
     [
      0.8,
-     0.9,
-     0.5,
+     1.0,
+     0.6,
      0.2,
      0.1
     ]
@@ -350,17 +350,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 35.8,
-     "detail": "forme : avantage Hull City AFC (12 pts) ; motivation et enjeu : avantage Sunderland AFC (6 pts)",
-     "draw": 27.9,
-     "home_win": 36.4,
+     "away_win": 35.0,
+     "detail": "forme : avantage Hull City AFC (12 pts) ; motivation et enjeu : avantage Sunderland AFC (15 pts)",
+     "draw": 27.8,
+     "home_win": 37.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.3,
+     "away_win": 34.6,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 28.8,
-     "home_win": 35.9,
+     "home_win": 36.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -373,9 +373,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 35.8,
-     "draw": 27.9,
-     "home_win": 36.4
+     "away_win": 35.0,
+     "draw": 27.8,
+     "home_win": 37.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -387,7 +387,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 161,
+    "matches": 160,
     "with_xg": 160
    }
   },
@@ -570,7 +570,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.23 but de performance encaissé par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "raw": "1.23 but de performance encaissé par match sur les 3 derniers, 1.51 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
        "value": 69,
        "weight": 7
       },
@@ -594,7 +594,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.33 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "raw": "2.33 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
        "value": 49,
        "weight": 5
       },
@@ -650,8 +650,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 34 % de chances en cas de victoire, 21 % en cas de défaite, soit 13 points d'écart",
-       "value": 37,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 34 % de chances en cas de victoire, 25 % en cas de défaite, soit 10 points d'écart",
+       "value": 30,
        "weight": 35
       },
       {
@@ -698,7 +698,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 40
+     "value": 36
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -923,7 +923,7 @@
     "played": 16,
     "points": 24,
     "points_gap": {
-     "18e (premier relégable)": 12,
+     "18e (premier relégable)": 11,
      "1er": -13,
      "4e (dernière place en Ligue des champions)": -5,
      "6e (Europe)": -3
@@ -943,13 +943,15 @@
      "date": "2026-12-26",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 19,
+     "nb_sources": 23,
      "personnes": [
       "Angulo",
       "David Moyes",
       "Hume",
       "Mandava",
+      "Mauricio Pochettino",
       "Mukiele",
+      "Oliver Glasner",
       "Pickford",
       "Roefs",
       "Régis Le Bris",
@@ -1121,7 +1123,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Regis le Bris",
+      "Régis Le Bris",
       "Trai Hume"
      ],
      "resume": "Conférence de presse de Regis le Bris avant le match Sunderland contre Crystal Palace.",
@@ -1178,7 +1180,7 @@
      "impact": "moyen",
      "nb_sources": 6,
      "personnes": [
-      "Regis le Bris"
+      "Régis Le Bris"
      ],
      "resume": "Ce qu'a déclaré Regis le Bris après la défaite de Sunderland contre Crystal Palace 1-0.",
      "ton": "negatif"
@@ -1276,7 +1278,7 @@
      "nb_sources": 6,
      "personnes": [
       "Malick Fofana",
-      "Regis Le Bris"
+      "Régis Le Bris"
      ],
      "resume": "La situation de Malick Fofana à Sunderland devient de plus en plus difficile après une nouvelle mauvaise prestation.",
      "ton": "negatif"
@@ -1581,7 +1583,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.4 but de performance par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 0.86 but par match sur la saison",
+       "raw": "1.4 but de performance par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 0.86 but par match sur la saison",
        "value": 37,
        "weight": 7
       },
@@ -1613,7 +1615,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (2 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -1669,8 +1671,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 78 % de chances en cas de victoire, 64 % en cas de défaite, soit 13 points d'écart",
-       "value": 50,
+       "raw": "objectif le plus en jeu : Maintien ; 80 % de chances en cas de victoire, 64 % en cas de défaite, soit 16 points d'écart",
+       "value": 58,
        "weight": 35
       },
       {
@@ -1678,7 +1680,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Manchester United FC (Premier League)",
-       "value": 84,
+       "value": 85,
        "weight": 10
       },
       {
@@ -1717,7 +1719,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 52
+     "value": 55
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -1898,8 +1900,8 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 4,
-     "top1_pct": 30,
-     "top3_pct": 90,
+     "top1_pct": 27,
+     "top3_pct": 82,
      "top_scorer": "Wilson Isidor"
     },
     "finishing": -7.7,
@@ -1940,7 +1942,7 @@
     {
      "assists": 1,
      "competition": "PL",
-     "goals": 1,
+     "goals": 2,
      "played": 17,
      "player": "Nilson Angulo"
     }
@@ -1948,22 +1950,22 @@
    "standing": {
     "competition": "Premier League",
     "draw": 5,
-    "goal_difference": -11,
+    "goal_difference": -10,
     "goals_against": 25,
-    "goals_for": 14,
+    "goals_for": 15,
     "lost": 8,
     "matchday": 17,
-    "played": 16,
-    "points": 14,
+    "played": 17,
+    "points": 17,
     "points_gap": {
-     "18e (premier relégable)": 2,
-     "1er": -23,
-     "4e (dernière place en Ligue des champions)": -15,
-     "6e (Europe)": -13
+     "18e (premier relégable)": 4,
+     "1er": -20,
+     "4e (dernière place en Ligue des champions)": -12,
+     "6e (Europe)": -10
     },
-    "position": 16,
+    "position": 15,
     "teams": 20,
-    "won": 3
+    "won": 4
    }
   }
  },
@@ -1999,5 +2001,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T15:20:42Z"
+ "updated_at": "2026-12-26T16:07:40Z"
 }

@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 26,
-    "team": 42
+    "opponent": 24,
+    "team": 41
    }
   },
   "head_to_head": [
@@ -197,9 +197,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.7,
+    "away": -1.6,
     "draw": -0.2,
-    "home": 1.9
+    "home": 1.8
    },
    "implied": {
     "away": 49.0,
@@ -208,9 +208,9 @@
    },
    "margin_pct": 14.6,
    "model": {
-    "away": 47.3,
+    "away": 47.4,
     "draw": 25.5,
-    "home": 27.2
+    "home": 27.1
    },
    "odds": {
     "away": 1.78,
@@ -240,7 +240,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 31.0,
-   "away_win": 47.3,
+   "away_win": 47.4,
    "base": {
     "away_win": 43.6,
     "draw": 26.0,
@@ -251,9 +251,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 19,
-    "goal_shift_pct": 6.4,
+    "goal_shift_pct": 6.6,
     "level_note": null,
-    "motivation_gap": 16
+    "motivation_gap": 17
    },
    "draw": 25.5,
    "expected_goals": {
@@ -261,7 +261,7 @@
     "home": 1.17
    },
    "home_clean_sheet": 18.8,
-   "home_win": 27.2,
+   "home_win": 27.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -297,15 +297,15 @@
    },
    "matchup": {
     "away": {
-     "att": 1.172,
+     "att": 1.171,
      "dfn": 0.765,
      "matches": 22,
      "style": "dominatrice",
      "tier": "grosse"
     },
     "home": {
-     "att": 0.934,
-     "dfn": 1.062,
+     "att": 0.933,
+     "dfn": 1.06,
      "matches": 22,
      "style": "fragile",
      "tier": "petite"
@@ -317,7 +317,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.0,
+   "over_2_5": 54.1,
    "score_grid": [
     [
      5.8,
@@ -364,17 +364,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 49.0,
-     "detail": "forme : avantage Wolverhampton Wanderers FC (19 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (16 pts)",
+     "away_win": 49.1,
+     "detail": "forme : avantage Wolverhampton Wanderers FC (19 pts) ; motivation et enjeu : avantage Wolverhampton Wanderers FC (17 pts)",
      "draw": 24.2,
-     "home_win": 26.8,
+     "home_win": 26.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 47.3,
+     "away_win": 47.4,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
      "draw": 25.5,
-     "home_win": 27.2,
+     "home_win": 27.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -387,9 +387,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 49.0,
+     "away_win": 49.1,
      "draw": 24.2,
-     "home_win": 26.8
+     "home_win": 26.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -401,7 +401,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 266,
+    "matches": 264,
     "with_xg": 262
    }
   },
@@ -563,15 +563,15 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.46 but de performance par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 1.36 but par match sur la saison",
-       "value": 55,
+       "raw": "1.46 but de performance par match sur les 3 derniers, 1.29 attendu contre ces adversaires ; 1.36 but par match sur la saison",
+       "value": 54,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.24 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.64 encaissé par match sur la saison",
+       "raw": "1.24 but de performance encaissé par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.64 encaissé par match sur la saison",
        "value": 50,
        "weight": 7
       },
@@ -595,7 +595,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.41",
+       "raw": "2.14 pt par match en menant à la mi-temps (7 matchs), moyenne 2.4",
        "value": 45,
        "weight": 5
       },
@@ -651,8 +651,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 99 % de chances en cas de victoire, 97 % en cas de défaite, soit 2 points d'écart",
-       "value": 16,
+       "raw": "objectif le plus en jeu : Maintien ; 98 % de chances en cas de victoire, 97 % en cas de défaite, soit 1 points d'écart",
+       "value": 14,
        "weight": 35
       },
       {
@@ -699,7 +699,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 26
+     "value": 24
     },
     "rest_days": 2.7,
     "win_stats": {
@@ -899,7 +899,7 @@
      "player": "Lyndon Dykes"
     },
     {
-     "assists": null,
+     "assists": 1,
      "competition": "ELC",
      "goals": 3,
      "played": 5,
@@ -966,6 +966,20 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "wolverhampton-swansea-2026-12-26",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 13,
+     "personnes": [
+      "R. Jiménez"
+     ],
+     "resume": "Un article de direct mentionne que Wolverhampton peut prendre la tête du classement en cas de victoire contre Swansea lors du Boxing Day.",
+     "ton": "positif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "wolverhampton-charlton-athletic-2026",
      "confirme": false,
@@ -976,20 +990,6 @@
      "personnes": [],
      "resume": "Middlesbrough mène le classement du championnat tandis que Wolves et West Brom poursuivent.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "wolverhampton-swansea-2026-12-26",
-     "confirme": false,
-     "date": "2026-12-26",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 9,
-     "personnes": [
-      "R. Jiménez"
-     ],
-     "resume": "Un article de direct mentionne que Wolverhampton peut prendre la tête du classement en cas de victoire contre Swansea lors du Boxing Day.",
-     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1313,7 +1313,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 63/100 sur les 3 derniers matchs, 70/100 sur les 3 d'avant",
+       "raw": "performance 63/100 sur les 3 derniers matchs, 71/100 sur les 3 d'avant",
        "value": 50,
        "weight": 6
       },
@@ -1353,7 +1353,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "raw": "3.0 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
        "value": 100,
        "weight": 5
       },
@@ -1409,8 +1409,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 27 % de chances en cas de victoire, 16 % en cas de défaite, soit 12 points d'écart",
-       "value": 45,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 77 % de chances en cas de victoire, 64 % en cas de défaite, soit 12 points d'écart",
+       "value": 44,
        "weight": 35
       },
       {
@@ -1418,7 +1418,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Watford FC (Championship)",
-       "value": 93,
+       "value": 83,
        "weight": 10
       },
       {
@@ -1457,7 +1457,7 @@
      "confidence": "faible",
      "coverage_pct": 87,
      "kind": "estimation",
-     "value": 50
+     "value": 48
     },
     "rest_days": 2.7,
     "win_stats": {
@@ -1624,9 +1624,9 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 5,
-     "top1_pct": 32,
-     "top3_pct": 76,
-     "top_scorer": "Fer López"
+     "top1_pct": 35,
+     "top3_pct": 77,
+     "top_scorer": "Adam Armstrong"
     },
     "finishing": -1.5,
     "goals_against": 1.14,
@@ -1643,18 +1643,18 @@
    },
    "scorers": [
     {
+     "assists": 1,
+     "competition": "ELC",
+     "goals": 9,
+     "played": 4,
+     "player": "Adam Armstrong"
+    },
+    {
      "assists": 3,
      "competition": "ELC",
      "goals": 8,
      "played": 5,
      "player": "Fer López"
-    },
-    {
-     "assists": 1,
-     "competition": "ELC",
-     "goals": 8,
-     "played": 4,
-     "player": "Adam Armstrong"
     },
     {
      "assists": 1,
@@ -1729,5 +1729,5 @@
  "opponent": "Millwall FC",
  "opponent_fd_id": 384,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T15:52:14Z"
+ "updated_at": "2026-12-26T16:07:40Z"
 }
