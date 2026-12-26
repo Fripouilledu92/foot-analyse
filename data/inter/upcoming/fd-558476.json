@@ -2,7 +2,26 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Inquiétude pour Dimarco touché à la cuisse gauche lors de la Supercoupe avec un verdict attendu le 28, tandis que Carlos Augusto vise le match contre Sassuolo et que Calhanoglu est géré avec prudence.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "point-infirmerie-inter-dimarco-augusto-calhanoglu",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.corrieredellosport.it/news/calcio/serie-a/inter/2026/12/26-153507950/ansia_dimarco_il_28_il_verdetto_linter_ha_i_big_da_gestire/",
+      "media": "Corriere dello Sport",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "FC Internazionale Milano",
+    "time": "2026-12-26T07:00:00Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -183,25 +202,25 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.5,
-    "draw": -4.2,
-    "home": 5.7
+    "away": -1.4,
+    "draw": -4.1,
+    "home": 5.5
    },
    "implied": {
     "away": 9.7,
-    "draw": 12.7,
-    "home": 77.6
+    "draw": 12.6,
+    "home": 77.7
    },
-   "margin_pct": 8.4,
+   "margin_pct": 9.1,
    "model": {
-    "away": 8.2,
+    "away": 8.3,
     "draw": 8.5,
-    "home": 83.3
+    "home": 83.2
    },
    "odds": {
     "away": 9.5,
     "draw": 7.25,
-    "home": 1.19
+    "home": 1.18
    },
    "open": {
     "at": "2026-12-24T23:53:51Z",
@@ -211,8 +230,15 @@
      "home": 1.19
     }
    },
-   "previous": null,
-   "seen_at": "2026-12-24T23:53:51Z",
+   "previous": {
+    "at": "2026-12-24T23:53:51Z",
+    "odds": {
+     "away": 9.5,
+     "draw": 7.25,
+     "home": 1.19
+    }
+   },
+   "seen_at": "2026-12-26T11:01:57Z",
    "stale": null
   },
   "match": {
@@ -226,7 +252,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 3.7,
-   "away_win": 8.2,
+   "away_win": 8.3,
    "base": {
     "away_win": 9.4,
     "draw": 9.2,
@@ -247,7 +273,7 @@
     "home": 3.3
    },
    "home_clean_sheet": 28.2,
-   "home_win": 83.3,
+   "home_win": 83.2,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -350,17 +376,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 10.9,
+     "away_win": 11.0,
      "detail": "forme : avantage FC Internazionale Milano (14 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
      "draw": 12.8,
-     "home_win": 76.3,
+     "home_win": 76.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 8.2,
+     "away_win": 8.3,
      "detail": "Spectacle contre Spectacle : favori renforcé",
      "draw": 8.5,
-     "home_win": 83.3,
+     "home_win": 83.2,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -373,9 +399,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 10.9,
+     "away_win": 11.0,
      "draw": 12.8,
-     "home_win": 76.3
+     "home_win": 76.2
     },
     "effect": "favori renforcé",
     "home": {
@@ -936,6 +962,39 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "resultat_inter_lazio_supercoppa",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Calhanoglu",
+      "Chivu",
+      "Spence",
+      "Sucic"
+     ],
+     "resume": "La revue de presse salue la performance de la Lazio et pointe la déception de l'Inter.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "point-infirmerie-inter-dimarco-augusto-calhanoglu",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Carlos Augusto",
+      "Dimarco",
+      "Hakan Calhanoglu"
+     ],
+     "resume": "Inquiétude pour Dimarco touché à la cuisse gauche lors de la Supercoupe avec un verdict attendu le 28, tandis que Carlos Augusto vise le match contre Sassuolo et que Calhanoglu est géré avec prudence.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "situation-contrat-calhanoglu",
      "confirme": true,
@@ -1180,22 +1239,6 @@
       "Zaccagni"
      ],
      "resume": "La Lazio prend trois points d'avance sur l'Inter et la Roma au classement.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "resultat_inter_lazio_supercoppa",
-     "confirme": true,
-     "date": "2026-12-23",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Calhanoglu",
-      "Spence",
-      "Sucic"
-     ],
-     "resume": "La revue de presse salue la performance de la Lazio et pointe la déception de l'Inter.",
      "ton": "negatif"
     },
     {
@@ -2484,8 +2527,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "55 déclaration(s) : 12 positive(s), 17 négative(s)",
-       "value": 45,
+       "raw": "53 déclaration(s) : 11 positive(s), 17 négative(s)",
+       "value": 44,
        "weight": 25
       },
       {
@@ -2516,7 +2559,7 @@
      "confidence": "faible",
      "coverage_pct": 90,
      "kind": "estimation",
-     "value": 48
+     "value": 47
     },
     "rest_days": null,
     "win_stats": {
@@ -2844,5 +2887,5 @@
  "opponent": "US Sassuolo Calcio",
  "opponent_fd_id": 471,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-25T22:06:09Z"
+ "updated_at": "2026-12-26T11:02:18Z"
 }
