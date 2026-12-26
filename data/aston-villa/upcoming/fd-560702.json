@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-26T11:11:02Z",
+   "fetched_at": "2026-12-26T11:21:25Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -54,7 +54,24 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, absent du groupe)",
+    "detail": "Aston Villa : pas titulaire : Alysson (8 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Aston Villa",
+    "time": "2026-12-26T11:21:25Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, remplaçant)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
     "level": "moyen",
@@ -66,7 +83,7 @@
      }
     ],
     "team": "Leeds United",
-    "time": "2026-12-26T11:11:02Z",
+    "time": "2026-12-26T11:21:25Z",
     "title": "Cadre absent du onze de départ"
    },
    {
@@ -266,7 +283,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-26T11:11:02Z",
+    "captured_at": "2026-12-26T11:21:25Z",
     "coach": null,
     "factor": 0.909,
     "formation": null,
@@ -282,7 +299,7 @@
       "assists": 0,
       "goals": 4,
       "name": "Noah Okafor",
-      "status": "absent du groupe"
+      "status": "remplaçant"
      },
      {
       "assists": 1,
@@ -315,16 +332,16 @@
      "Nico Elvedi",
      "Ilia Gruev"
     ],
-    "summary_fr": "Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Leeds United : pas titulaire : Noah Okafor (4 buts, 0 passes, remplaçant)",
     "team": "Leeds United",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-26T11:11:02Z",
+    "captured_at": "2026-12-26T11:21:25Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.905,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 19.0,
     "key_players": [
      {
       "assists": 1,
@@ -342,7 +359,7 @@
       "assists": 0,
       "goals": 8,
       "name": "Alysson",
-      "status": "titulaire"
+      "status": "absent du groupe"
      },
      {
       "assists": 5,
@@ -357,23 +374,25 @@
       "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Alysson"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Zion Suzuki",
      "Matty Cash",
      "Taylor Harwood-Bellis",
+     "Tyrone Mings",
      "Ross Barkley",
      "John McGinn",
      "Boubacar Kamara",
+     "Emiliano Buendía",
      "Nicolas Jackson",
-     "Pau Torres",
      "Ian Maatsen",
-     "Johan Manzambi",
-     "Alysson"
+     "Johan Manzambi"
     ],
-    "summary_fr": "Aston Villa : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "Aston Villa : pas titulaire : Alysson (8 buts, 0 passes, absent du groupe)",
     "team": "Aston Villa",
     "usual_starters_in_xi": null
    }
@@ -381,9 +400,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 6.2,
-    "draw": 1.1,
-    "home": -7.4
+    "away": 8.6,
+    "draw": 1.9,
+    "home": -10.6
    },
    "implied": {
     "away": 28.6,
@@ -392,9 +411,9 @@
    },
    "margin_pct": 11.2,
    "model": {
-    "away": 34.8,
-    "draw": 27.6,
-    "home": 37.6
+    "away": 37.2,
+    "draw": 28.4,
+    "home": 34.4
    },
    "odds": {
     "away": 3.15,
@@ -436,18 +455,18 @@
      "home_win": 34.7
     },
     "factor_away": 0.909,
-    "factor_home": 1.0,
+    "factor_home": 0.905,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 28.0,
-   "away_win": 34.8,
+   "away_clean_sheet": 31.6,
+   "away_win": 37.2,
    "base": {
     "away_win": 38.4,
     "draw": 26.9,
     "home_win": 34.7
    },
-   "both_score": 54.4,
+   "both_score": 53.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -456,40 +475,40 @@
     "level_note": null,
     "motivation_gap": 2
    },
-   "draw": 27.6,
+   "draw": 28.4,
    "expected_goals": {
     "away": 1.21,
-    "home": 1.27
+    "home": 1.15
    },
    "home_clean_sheet": 29.8,
-   "home_win": 37.6,
+   "home_win": 34.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 12.9
+     "probability": 13.1
+    },
+    {
+     "away": 1,
+     "home": 0,
+     "probability": 11.4
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 10.6
-    },
-    {
-     "away": 1,
-     "home": 0,
-     "probability": 10.1
+     "probability": 10.8
     },
     {
      "away": 0,
      "home": 0,
-     "probability": 8.3
+     "probability": 9.4
     },
     {
-     "away": 1,
-     "home": 2,
-     "probability": 8.2
+     "away": 2,
+     "home": 1,
+     "probability": 8.0
     }
    ],
    "matches_used": {
@@ -511,48 +530,48 @@
      "style": "dominatrice",
      "tier": "moyenne"
     },
-    "model_pct": 50.6,
+    "model_pct": 48.1,
     "past": {
      "both_pct": 51.1,
      "matches": 650
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 45.3,
+   "over_2_5": 42.1,
    "score_grid": [
     [
-     8.3,
-     10.1,
-     6.1,
-     2.5,
-     0.7
+     9.4,
+     11.4,
+     6.9,
+     2.8,
+     0.8
     ],
     [
-     10.6,
-     12.9,
-     7.8,
-     3.1,
+     10.8,
+     13.1,
+     8.0,
+     3.2,
      1.0
     ],
     [
-     6.8,
-     8.2,
-     5.0,
-     2.0,
+     6.2,
+     7.6,
+     4.6,
+     1.9,
      0.6
     ],
     [
+     2.4,
      2.9,
-     3.5,
-     2.1,
-     0.9,
-     0.3
+     1.8,
+     0.7,
+     0.2
     ],
     [
-     0.9,
-     1.1,
      0.7,
-     0.3,
+     0.8,
+     0.5,
+     0.2,
      0.1
     ]
    ],
@@ -565,24 +584,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 35.5,
+     "away_win": 38.0,
      "detail": "composition officielle",
-     "draw": 27.1,
-     "home_win": 37.4,
+     "draw": 27.9,
+     "home_win": 34.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 35.0,
+     "away_win": 37.5,
      "detail": "forme : avantage Aston Villa FC (3 pts) ; motivation et enjeu : avantage Aston Villa FC (2 pts)",
-     "draw": 27.1,
-     "home_win": 37.9,
+     "draw": 27.9,
+     "home_win": 34.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 34.8,
+     "away_win": 37.2,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 27.6,
-     "home_win": 37.6,
+     "draw": 28.4,
+     "home_win": 34.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -595,9 +614,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 35.0,
-     "draw": 27.1,
-     "home_win": 37.9
+     "away_win": 37.5,
+     "draw": 27.9,
+     "home_win": 34.6
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1320,7 +1339,7 @@
       "Gomes",
       "Leon Goretzka",
       "Unai Emery",
-      "Victor Lindelöf"
+      "Victor Lindelof"
      ],
      "resume": "Leon Goretzka va manquer jusqu'à quatre semaines de compétition en raison d'une blessure aux ischio-jambiers et Victor Lindelof est également forfait.",
      "ton": "negatif"
@@ -2275,5 +2294,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T11:11:03Z"
+ "updated_at": "2026-12-26T11:21:27Z"
 }
