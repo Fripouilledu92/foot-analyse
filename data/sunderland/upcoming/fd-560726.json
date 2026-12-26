@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 44,
+    "opponent": 46,
     "team": 37
    }
   },
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.8,
-    "draw": 0.4,
-    "home": -10.2
+    "away": 10.0,
+    "draw": 0.5,
+    "home": -10.5
    },
    "implied": {
     "away": 25.5,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 15.4,
    "model": {
-    "away": 35.3,
-    "draw": 28.3,
-    "home": 36.4
+    "away": 35.5,
+    "draw": 28.4,
+    "home": 36.1
    },
    "odds": {
     "away": 3.4,
@@ -225,8 +225,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 30.2,
-   "away_win": 35.3,
+   "away_clean_sheet": 30.3,
+   "away_win": 35.5,
    "base": {
     "away_win": 34.8,
     "draw": 28.3,
@@ -237,17 +237,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 0,
-    "goal_shift_pct": -1.0,
+    "goal_shift_pct": -1.3,
     "level_note": null,
-    "motivation_gap": -7
+    "motivation_gap": -9
    },
-   "draw": 28.3,
+   "draw": 28.4,
    "expected_goals": {
     "away": 1.18,
-    "home": 1.2
+    "home": 1.19
    },
-   "home_clean_sheet": 30.9,
-   "home_win": 36.4,
+   "home_clean_sheet": 30.8,
+   "home_win": 36.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -259,7 +259,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 11.2
+     "probability": 11.1
     },
     {
      "away": 1,
@@ -274,7 +274,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.9
+     "probability": 7.8
     }
    ],
    "matches_used": {
@@ -283,15 +283,15 @@
    },
    "matchup": {
     "away": {
-     "att": 0.91,
-     "dfn": 0.973,
+     "att": 0.913,
+     "dfn": 0.976,
      "matches": 16,
      "style": "fermée",
      "tier": "moyenne"
     },
     "home": {
-     "att": 0.692,
-     "dfn": 1.007,
+     "att": 0.695,
+     "dfn": 1.01,
      "matches": 17,
      "style": "fragile",
      "tier": "petite"
@@ -308,26 +308,26 @@
     [
      9.3,
      11.0,
-     6.4,
+     6.5,
      2.5,
      0.7
     ],
     [
-     11.2,
+     11.1,
      13.1,
      7.7,
      3.0,
      0.9
     ],
     [
-     6.7,
-     7.9,
+     6.6,
+     7.8,
      4.6,
      1.8,
      0.5
     ],
     [
-     2.7,
+     2.6,
      3.1,
      1.8,
      0.7,
@@ -336,7 +336,7 @@
     [
      0.8,
      0.9,
-     0.6,
+     0.5,
      0.2,
      0.1
     ]
@@ -350,17 +350,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 35.5,
-     "detail": "forme : égalité ; motivation et enjeu : avantage Hull City AFC (7 pts)",
-     "draw": 27.8,
-     "home_win": 36.6,
+     "away_win": 35.7,
+     "detail": "forme : égalité ; motivation et enjeu : avantage Hull City AFC (9 pts)",
+     "draw": 27.9,
+     "home_win": 36.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 35.3,
+     "away_win": 35.5,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 28.3,
-     "home_win": 36.4,
+     "draw": 28.4,
+     "home_win": 36.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -373,9 +373,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 35.5,
-     "draw": 27.8,
-     "home_win": 36.6
+     "away_win": 35.7,
+     "draw": 27.9,
+     "home_win": 36.4
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -387,7 +387,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 164,
+    "matches": 165,
     "with_xg": 160
    }
   },
@@ -555,15 +555,15 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 50/100 sur les 3 derniers matchs, 66/100 sur les 3 d'avant",
-       "value": 42,
+       "value": 43,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.26 but de performance par match sur les 3 derniers, 1.24 attendu contre ces adversaires ; 1.38 but par match sur la saison",
-       "value": 50,
+       "raw": "1.26 but de performance par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 1.38 but par match sur la saison",
+       "value": 51,
        "weight": 7
       },
       {
@@ -650,8 +650,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 37 % de chances en cas de victoire, 21 % en cas de défaite, soit 16 points d'écart",
-       "value": 43,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 39 % de chances en cas de victoire, 22 % en cas de défaite, soit 18 points d'écart",
+       "value": 47,
        "weight": 35
       },
       {
@@ -698,7 +698,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 44
+     "value": 46
     },
     "rest_days": 3.8,
     "win_stats": {
@@ -1278,7 +1278,7 @@
      "nb_sources": 6,
      "personnes": [
       "Malick Fofana",
-      "Régis Le Bris"
+      "Regis Le Bris"
      ],
      "resume": "La situation de Malick Fofana à Sunderland devient de plus en plus difficile après une nouvelle mauvaise prestation.",
      "ton": "negatif"
@@ -1672,15 +1672,15 @@
        "key": "stake",
        "label": "Enjeu réel du match",
        "raw": "objectif le plus en jeu : Maintien ; 93 % de chances en cas de victoire, 86 % en cas de défaite, soit 7 points d'écart",
-       "value": 30,
+       "value": 31,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Liverpool FC (Premier League)",
-       "value": 90,
+       "raw": "match à plus fort enjeu tout proche : Manchester United FC (Premier League)",
+       "value": 85,
        "weight": 10
       },
       {
@@ -2001,5 +2001,5 @@
  "opponent": "Hull City AFC",
  "opponent_fd_id": 322,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T17:07:25Z"
+ "updated_at": "2026-12-26T17:23:49Z"
 }
