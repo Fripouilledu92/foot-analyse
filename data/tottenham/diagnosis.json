@@ -673,34 +673,6 @@
      }
     ],
     "ton": "positif"
-   },
-   {
-    "categorie": "avant_match",
-    "cle": "38989546cc64c9ab",
-    "confirme": false,
-    "date": "2026-12-12",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "faible (aucune source reconnue)",
-    "impact": "fort",
-    "nb_sources": 2,
-    "personnes": [],
-    "pourquoi": "Annonce d'un match de premier plan face à un rival direct.",
-    "resume": "Tottenham Hotspur - Chelsea.",
-    "sources": [
-     {
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZKS19NLUlOWlFvTmRUaUtzTWxFVkVOU0RXY0NXVEZrYWlzVjJpUHNnblRENldlZF9sUl9aeExNWlFQRDJUUGpKVFhFb0dLb3B4aFFuN3lOUU1ZdGFYUlNhQ0I2OEpuWDlQNW56VGFQeWZpRHpCcG00RmZMLXY3WHdoYk8?oc=5",
-      "media": "Flashscore.com",
-      "published_at": "2026-12-02T19:10:25Z",
-      "reliability": "non classé"
-     },
-     {
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNc1U5bUg5Ri1YYXB1cV80Qy1wTjdfaFNnQ1E5MHdkSFZtdUJuU3A5MnNzNmJQTmFvTjFka1ZlaW0yV2Y3bDB5cHFOZmxocTZDcmxHUXBFZ2M0QVpvdi1yc2RvbEZEaVR0Z0NHdkE2eUlxWC1ESEIzX2lta21tYmdlT2xQYm15Wng0NmtDOUl4RFZScm5CZ0g0SDhlYW4tbGYySzdyUGlHNmFOa3VXTmNZeUNEM0ptYmRwR0JKRFpPM0hvenIzb0o3WDhhOWpJckZFTkNpeHFYblA1enprbVE?oc=5",
-      "media": "CANAL+",
-      "published_at": "2026-12-12T14:44:54Z",
-      "reliability": "non classé"
-     }
-    ],
-    "ton": "neutre"
    }
   ],
   "breaking": [],
@@ -1048,7 +1020,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.4",
+     "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
      "value": 66,
      "weight": 5
     },
@@ -1137,16 +1109,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 3 % de chances en cas de victoire, 0 % en cas de défaite, soit 2 points d'écart",
-     "value": 15,
+     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 3 % de chances en cas de victoire, 1 % en cas de défaite, soit 2 points d'écart",
+     "value": 14,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Brighton & Hove Albion FC (Premier League)",
+     "value": 99,
      "weight": 10
     },
     {
@@ -1322,17 +1294,17 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 0.3
+      "probability": 0.2
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 1.7
+      "probability": 2.1
      },
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 99.6
+      "probability": 99.5
      }
     ]
    }
@@ -1564,5 +1536,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Tottenham Hotspur FC",
- "updated_at": "2026-12-26T14:36:50Z"
+ "updated_at": "2026-12-26T14:51:55Z"
 }

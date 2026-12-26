@@ -379,7 +379,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 57,
+    "opponent": 54,
     "team": 66
    }
   },
@@ -505,9 +505,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -6.4,
+    "away": -6.1,
     "draw": 3.3,
-    "home": 3.1
+    "home": 2.8
    },
    "implied": {
     "away": 47.3,
@@ -516,9 +516,9 @@
    },
    "margin_pct": 11.2,
    "model": {
-    "away": 40.9,
+    "away": 41.2,
     "draw": 27.0,
-    "home": 32.1
+    "home": 31.8
    },
    "odds": {
     "away": 1.9,
@@ -564,8 +564,8 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 28.4,
-   "away_win": 40.9,
+   "away_clean_sheet": 28.5,
+   "away_win": 41.2,
    "base": {
     "away_win": 40.7,
     "draw": 25.9,
@@ -576,17 +576,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 9,
-    "goal_shift_pct": 3.2,
+    "goal_shift_pct": 3.7,
     "level_note": null,
-    "motivation_gap": 9
+    "motivation_gap": 12
    },
    "draw": 27.0,
    "expected_goals": {
-    "away": 1.48,
-    "home": 1.26
+    "away": 1.49,
+    "home": 1.25
    },
-   "home_clean_sheet": 22.7,
-   "home_win": 32.1,
+   "home_clean_sheet": 22.5,
+   "home_win": 31.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -598,12 +598,12 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.5
+     "probability": 9.6
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 0,
@@ -613,7 +613,7 @@
     {
      "away": 1,
      "home": 2,
-     "probability": 7.6
+     "probability": 7.5
     }
    ],
    "matches_used": {
@@ -622,14 +622,14 @@
    },
    "matchup": {
     "away": {
-     "att": 1.29,
-     "dfn": 0.885,
+     "att": 1.291,
+     "dfn": 0.886,
      "matches": 16,
      "style": "dominatrice",
      "tier": "grosse"
     },
     "home": {
-     "att": 0.981,
+     "att": 0.982,
      "dfn": 0.984,
      "matches": 16,
      "style": "fermée",
@@ -646,7 +646,7 @@
    "score_grid": [
     [
      6.4,
-     9.5,
+     9.6,
      7.1,
      3.5,
      1.3
@@ -654,13 +654,13 @@
     [
      8.1,
      12.0,
-     8.9,
+     9.0,
      4.4,
-     1.6
+     1.7
     ],
     [
      5.1,
-     7.6,
+     7.5,
      5.6,
      2.8,
      1.0
@@ -668,7 +668,7 @@
     [
      2.1,
      3.2,
-     2.4,
+     2.3,
      1.2,
      0.4
     ],
@@ -696,17 +696,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 42.4,
-     "detail": "forme : avantage Manchester City FC (9 pts) ; motivation et enjeu : avantage Manchester City FC (9 pts)",
+     "away_win": 42.7,
+     "detail": "forme : avantage Manchester City FC (9 pts) ; motivation et enjeu : avantage Manchester City FC (12 pts)",
      "draw": 25.4,
-     "home_win": 32.2,
+     "home_win": 31.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 40.9,
+     "away_win": 41.2,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
      "draw": 27.0,
-     "home_win": 32.1,
+     "home_win": 31.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -719,9 +719,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 42.4,
+     "away_win": 42.7,
      "draw": 25.4,
-     "home_win": 32.2
+     "home_win": 31.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -733,7 +733,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 160,
+    "matches": 161,
     "with_xg": 160
    }
   },
@@ -927,7 +927,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.4",
+       "raw": "2.6 pt par match en menant à la mi-temps (5 matchs), moyenne 2.41",
        "value": 66,
        "weight": 5
       },
@@ -983,8 +983,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 32 % de chances en cas de victoire, 18 % en cas de défaite, soit 13 points d'écart",
-       "value": 38,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 30 % de chances en cas de victoire, 18 % en cas de défaite, soit 11 points d'écart",
+       "value": 34,
        "weight": 35
       },
       {
@@ -1031,7 +1031,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 57
+     "value": 54
     },
     "rest_days": 7.3,
     "win_stats": {
@@ -1964,7 +1964,7 @@
      "before_last": {
       "date": "2026-12-19T15:00:00Z",
       "match": "2-1 contre Hull City AFC",
-      "value": 62
+      "value": 63
      },
      "components": [
       {
@@ -2035,7 +2035,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.78 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
+       "raw": "2.78 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
        "value": 81,
        "weight": 5
       },
@@ -2091,7 +2091,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 73 % de chances en cas de victoire, 55 % en cas de défaite, soit 18 points d'écart",
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 77 % de chances en cas de victoire, 59 % en cas de défaite, soit 18 points d'écart",
        "value": 58,
        "weight": 35
       },
@@ -2430,13 +2430,13 @@
  "key": "fd-560707",
  "kickoff": "2026-12-26T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Newcastle United évolue à domicile mais doit composer avec des absences notables dans son effectif. L'équipe s'appuie traditionnellement sur une organisation solide, malgré des résultats inconstants à domicile cette saison. Sa défense devra contenir le potentiel offensif adverse pour espérer un résultat positif.",
+  "adversaire_fr": "Newcastle United FC présente des statistiques solides à l'extérieur cette saison mais devra composer avec plusieurs absences notables. L'équipe s'appuie sur une bonne dynamique récente malgré des difficultés dans l'animation offensive face aux blocs denses.",
   "available": true,
-  "conclusion_fr": "En raison des compositions officielles remaniées et des incertitudes sur les dynamiques du jour, la prudence est de mise. Le modèle statistique estime les chances de victoire à 40,9 pour cent pour Manchester City, contre 32,1 pour cent pour Newcastle et 27,0 pour cent pour un match nul. Le niveau de confiance est faible en raison des nombreux changements dans les compositions.",
+  "conclusion_fr": "En raison des compositions officielles remaniées et des absences confirmées de chaque côté, la prudence reste de mise. Le niveau de confiance est faible, car les estimations du modèle statistique laissent entrevoir une forte incertitude sur l'issue du match.",
   "confiance": "faible",
-  "enjeux_fr": "Newcastle United cherche à conforter sa place et à se rapprocher des places européennes en Premier League. Manchester City vise la victoire pour consolider sa position sur le podium et rester au contact du sommet. Les deux formations ont donc un besoin urgent de points dans cette période de fêtes.",
-  "facts_hash": "bfd6ead8f521",
-  "generated_at": "2026-12-26T14:09:24Z",
+  "enjeux_fr": "Manchester City FC vise une place dans les quatre premiers pour se qualifier en Ligue des champions, tandis que Newcastle United FC lutte pour intégrer le top 6 européen. Les deux formations chercheront à exploiter ce match du Boxing Day pour conforter leurs ambitions au classement.",
+  "facts_hash": "e15e2c9951a0",
+  "generated_at": "2026-12-26T14:51:55Z",
   "joueurs_cles": [
    "Erling Haaland",
    "Joško Gvardiol",
@@ -2446,12 +2446,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible en raison de la présence de compositions officielles remaniées modifiant les forces en présence, ainsi que des estimations de modèles qui comportent une incertitude inhérente aux matchs de Premier League.",
-  "rapport_de_force_fr": "Manchester City présente une meilleure note de forme et une motivation légèrement supérieure par rapport à son adversaire du jour. Les estimations statistiques donnent un léger avantage aux visiteurs, bien que les deux équipes affichent des dynamiques récentes intéressantes. L'écart de forme reste cependant modéré entre les deux camps.",
-  "scenario_fr": "Le match devrait offrir des phases équilibrées avec des opportunités de part et d'autre. Manchester City tentera de dominer le jeu et de dicter le rythme grâce à ses individualités offensives. Newcastle cherchera à exploiter les moindres espaces en transition rapide pour surprendre son adversaire."
+  "pourquoi_confiance_fr": "Le modèle statistique indique une incertitude élevée avec des compositions d'équipe remaniées et des notes de confiance globales limitées sur plusieurs composantes.",
+  "rapport_de_force_fr": "Manchester City FC dispose d'une meilleure note de forme et d'une motivation supérieure à son adversaire. Cependant, le modèle statistique évalue la rencontre de manière serrée avec des estimations de buts proches pour les deux équipes.",
+  "scenario_fr": "Le match pourrait être ouvert et indécis en raison des styles de jeu des deux équipes. Manchester City cherchera à imposer sa domination technique, tandis que Newcastle tentera de capitaliser sur les espaces en contre-attaque."
  },
  "opponent": "Newcastle United FC",
  "opponent_fd_id": 67,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T14:36:50Z"
+ "updated_at": "2026-12-26T14:51:55Z"
 }
