@@ -1,7 +1,78 @@
 {
  "competition": "Premier League",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-27T21:18:34Z",
+   "link": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 2,
+    "availability": 95,
+    "doubtful": 0,
+    "factor": 0.994,
+    "factor_defense": 1.006,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 17,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 16,
+      "player": "Jack Grealish",
+      "reason": "ineligible",
+      "seen": {
+       "goals_against": 1.31,
+       "goals_against_season": 1.43,
+       "goals_for": 2.0,
+       "goals_for_season": 2.13,
+       "matches": 16,
+       "points_per_game": 1.94
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 16 match(s) : 2,0 but(s) marqué(s) par match contre 2,13 en moyenne, 1,31 encaissé(s) contre 1,43 ; déjà absent d'environ 16 des 23 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 17,
+      "chance_share_pct": 2.5,
+      "chances_created": 5,
+      "goals": 0,
+      "key": false,
+      "missed": 3,
+      "player": "Mateo Kovacic",
+      "reason": "blessure",
+      "seen": {
+       "goals_against": 1.67,
+       "goals_against_season": 1.43,
+       "goals_for": 2.33,
+       "goals_for_season": 2.13,
+       "matches": 3,
+       "points_per_game": 2.33
+      },
+      "status": "absent",
+      "weight": "faible",
+      "why": "sans lui sur 3 match(s) : 2,33 but(s) marqué(s) par match contre 2,13 en moyenne, 1,67 encaissé(s) contre 1,43 ; a déjà manqué environ 3 des 23 matchs joués ; joue très peu d'après les feuilles de match observées"
+     }
+    ],
+    "raw_factor": 1.0
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 16,
@@ -143,7 +214,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,10 +227,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 27,
-    "team": 75
+    "opponent": 33,
+    "team": 77
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +254,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.1,
-    "draw": -0.2,
-    "home": -1.8
+    "away": 1.3,
+    "draw": 0.1,
+    "home": -1.3
    },
    "implied": {
     "away": 56.1,
@@ -194,9 +265,9 @@
    },
    "margin_pct": 10.0,
    "model": {
-    "away": 58.2,
-    "draw": 22.5,
-    "home": 19.3
+    "away": 57.4,
+    "draw": 22.8,
+    "home": 19.8
    },
    "odds": {
     "away": 1.62,
@@ -231,30 +302,40 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
+   "adjustment": {
+    "before": {
+     "away_win": 50.0,
+     "draw": 24.6,
+     "home_win": 25.4
+    },
+    "factor_away": 0.994,
+    "factor_home": 1.006,
+    "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
+   },
    "available": true,
-   "away_clean_sheet": 36.0,
-   "away_win": 58.2,
+   "away_clean_sheet": 35.7,
+   "away_win": 57.4,
    "base": {
     "away_win": 50.0,
     "draw": 24.6,
     "home_win": 25.4
    },
    "both_score": 54.1,
-   "confidence": "moyen",
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 48,
-    "goal_shift_pct": 13.9,
+    "form_gap": 44,
+    "goal_shift_pct": 13.0,
     "level_note": null,
     "motivation_gap": 23
    },
-   "draw": 22.5,
+   "draw": 22.8,
    "expected_goals": {
-    "away": 2.03,
-    "home": 1.02
+    "away": 2.0,
+    "home": 1.03
    },
-   "home_clean_sheet": 13.1,
-   "home_win": 19.3,
+   "home_clean_sheet": 13.5,
+   "home_win": 19.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -266,17 +347,17 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.8
+     "probability": 9.9
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 9.8
+     "probability": 9.7
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 9.6
+     "probability": 9.7
     },
     {
      "away": 3,
@@ -310,40 +391,40 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 58.9,
+   "over_2_5": 58.4,
    "score_grid": [
     [
-     4.7,
-     9.6,
-     9.8,
-     6.6,
-     3.4
+     4.8,
+     9.7,
+     9.7,
+     6.5,
+     3.2
     ],
     [
-     4.8,
-     9.8,
+     5.0,
+     9.9,
      10.0,
      6.7,
-     3.4
+     3.3
     ],
     [
-     2.5,
-     5.0,
+     2.6,
+     5.1,
      5.1,
      3.4,
      1.7
     ],
     [
-     0.8,
-     1.7,
-     1.7,
+     0.9,
+     1.8,
+     1.8,
      1.2,
      0.6
     ],
     [
      0.2,
-     0.4,
-     0.4,
+     0.5,
+     0.5,
      0.3,
      0.2
     ]
@@ -357,17 +438,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 60.7,
-     "detail": "forme : avantage Manchester City FC (48 pts) ; motivation et enjeu : avantage Manchester City FC (23 pts)",
-     "draw": 20.9,
-     "home_win": 18.3,
+     "away_win": 51.5,
+     "detail": "2 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 23.4,
+     "home_win": 25.1,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 60.0,
+     "detail": "forme : avantage Manchester City FC (44 pts) ; motivation et enjeu : avantage Manchester City FC (23 pts)",
+     "draw": 21.2,
+     "home_win": 18.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 58.2,
+     "away_win": 57.4,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 22.5,
-     "home_win": 19.3,
+     "draw": 22.8,
+     "home_win": 19.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -380,9 +468,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 60.7,
-     "draw": 20.9,
-     "home_win": 18.3
+     "away_win": 60.0,
+     "draw": 21.2,
+     "home_win": 18.8
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -560,7 +648,7 @@
      "before_last": {
       "date": "2026-12-26T15:00:00Z",
       "match": "0-2 contre Sunderland AFC",
-      "value": 35
+      "value": 41
      },
      "components": [
       {
@@ -655,8 +743,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -677,9 +765,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 27
+     "value": 33
     },
     "motivation": {
      "components": [
@@ -956,9 +1044,80 @@
     "won": 4
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-27T21:18:34Z",
+   "link": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+   "opponent": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Everton",
+    "xi": [
+     "Pickford",
+     "Rohl",
+     "Tarkowski",
+     "Branthwaite",
+     "Mykolenko",
+     "Hackney",
+     "Garner",
+     "Dibling",
+     "Dewsbury-Hall",
+     "George",
+     "Barry"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Manchester City",
+    "xi": [
+     "Rulli",
+     "Khusanov",
+     "Dias",
+     "Guehi",
+     "Gvardiol",
+     "Bouaddi",
+     "Anderson",
+     "Ndiaye",
+     "Cherki",
+     "Doku",
+     "Haaland"
+    ]
+   },
+   "updated": "27 Dec 2026 21:16"
+  },
   "team": {
    "events": [
+    {
+     "categorie": "declaration",
+     "cle": "donnarumma-critiques-manchester-city",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 81,
+     "personnes": [
+      "Doku",
+      "Enzo Maresca",
+      "Gianluigi Donnarumma",
+      "James Trafford",
+      "Joe Hart",
+      "Murphy",
+      "Walter Zenga"
+     ],
+     "resume": "Donnarumma menacé après les propos de Maresca, entraîneur de Manchester City.",
+     "ton": "negatif"
+    },
     {
      "categorie": "contrat_transfert",
      "cle": "rumeur-depart-donnarumma-inter",
@@ -972,26 +1131,6 @@
      ],
      "resume": "L'Inter envisage de recruter Gianluigi Donnarumma alors qu'un départ de Manchester City est attendu en 2027.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "donnarumma-critiques-manchester-city",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 80,
-     "personnes": [
-      "Doku",
-      "Enzo Maresca",
-      "Gianluigi Donnarumma",
-      "James Trafford",
-      "Joe Hart",
-      "Murphy",
-      "Walter Zenga"
-     ],
-     "resume": "Donnarumma menacé après les propos de Maresca, entraîneur de Manchester City.",
-     "ton": "negatif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1016,14 +1155,14 @@
      "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 10,
+     "nb_sources": 14,
      "personnes": [
       "Enzo Maresca",
       "Holmes Junior",
-      "Rayan A t-Nouri",
-      "Rayan Aït-Nouri"
+      "Rayan Ait-Nouri",
+      "Rayan A t-Nouri"
      ],
-     "resume": "Rumeurs de transfert concernant Rayan Ait-Nouri et Manchester City.",
+     "resume": "La Juventus s'intéresse à Rayan Ait-Nouri de Manchester City.",
      "ton": "neutre"
     },
     {
@@ -1033,7 +1172,7 @@
      "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 79,
+     "nb_sources": 86,
      "personnes": [
       "Enzo Fernández",
       "Enzo Maresca",
@@ -1041,7 +1180,7 @@
       "Gianluigi Donnarumma",
       "Jeremy Doku"
      ],
-     "resume": "Manchester City boxe Newcastle.",
+     "resume": "Manchester City bat Newcastle malgré une erreur de Donnarumma.",
      "ton": "positif"
     },
     {
@@ -1691,7 +1830,7 @@
      "before_last": {
       "date": "2026-12-26T20:00:00Z",
       "match": "2-1 contre Newcastle United FC",
-      "value": 65
+      "value": 67
      },
      "components": [
       {
@@ -1786,8 +1925,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "2 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 95,
        "weight": 7
       },
       {
@@ -1808,9 +1947,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 71
+     "value": 73
     },
     "motivation": {
      "components": [
@@ -2172,5 +2311,5 @@
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T21:03:50Z"
+ "updated_at": "2026-12-27T21:19:18Z"
 }
