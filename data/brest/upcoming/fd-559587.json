@@ -585,7 +585,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+       "raw": "2.5 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
        "value": 58,
        "weight": 5
       },
@@ -625,7 +625,7 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+       "raw": "0 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
        "weight": 2
       }
@@ -955,6 +955,30 @@
    "events": [
     {
      "categorie": "resultat_match",
+     "cle": "resultat-brest-lens",
+     "confirme": false,
+     "date": "2026-12-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [],
+     "resume": "Toulouse et Brest se neutralisent sur un score de 1-1 en Ligue 1.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "brest-marsiglia-1-5",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Brest s'incline 1-5 face à Marseille en Ligue 1.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
      "cle": "resultat-psg-brest",
      "confirme": true,
      "date": "2026-12-26",
@@ -1221,7 +1245,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
+       "raw": "2.0 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
        "value": 42,
        "weight": 5
       },
@@ -1603,5 +1627,5 @@
  "opponent": "Olympique de Marseille",
  "opponent_fd_id": 516,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T19:03:43Z"
+ "updated_at": "2026-12-27T20:36:28Z"
 }
