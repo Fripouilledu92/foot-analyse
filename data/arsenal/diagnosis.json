@@ -2466,15 +2466,15 @@
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.54 but de performance par match sur les 3 derniers, 1.71 attendu contre ces adversaires ; 1.77 but par match sur la saison",
-     "value": 73,
+     "raw": "2.54 but de performance par match sur les 3 derniers, 1.67 attendu contre ces adversaires ; 1.77 but par match sur la saison",
+     "value": 74,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "2.23 but de performance encaissé par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+     "raw": "2.23 but de performance encaissé par match sur les 3 derniers, 1.66 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
      "value": 47,
      "weight": 7
     },
@@ -2498,7 +2498,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+     "raw": "2.25 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
      "value": 47,
      "weight": 5
     },
@@ -2589,16 +2589,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 33 % en cas de défaite, soit 18 points d'écart",
-     "value": 64,
+     "raw": "objectif le plus en jeu : Titre ; 52 % de chances en cas de victoire, 37 % en cas de défaite, soit 15 points d'écart",
+     "value": 54,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Fulham FC (Premier League)",
-     "value": 97,
+     "raw": "match à plus fort enjeu tout proche : Ipswich Town FC (Premier League)",
+     "value": 81,
      "weight": 10
     },
     {
@@ -2621,8 +2621,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "7.1 jours depuis le match précédent connu",
-     "value": 100,
+     "raw": "3.0 jours depuis le match précédent connu",
+     "value": 50,
      "weight": 10
     },
     {
@@ -2637,10 +2637,10 @@
    "confidence": "faible",
    "coverage_pct": 100,
    "home": false,
-   "kickoff": "2026-12-27T19:00:00Z",
+   "kickoff": "2026-12-30T19:30:00Z",
    "kind": "estimation",
-   "opponent": "Crystal Palace FC",
-   "value": 69
+   "opponent": "Fulham FC",
+   "value": 60
   },
   "players_in_form": [
    {
@@ -2833,12 +2833,12 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 45.1
+      "probability": 46.0
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 97.8
+      "probability": 98.2
      },
      {
       "key": "top6",
@@ -3108,5 +3108,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Arsenal FC",
- "updated_at": "2026-12-27T18:48:44Z"
+ "updated_at": "2026-12-27T19:03:43Z"
 }
