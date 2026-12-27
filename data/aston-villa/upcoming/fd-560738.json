@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 38,
+    "opponent": 41,
     "team": 56
    }
   },
@@ -205,29 +205,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.0,
-   "away_win": 54.1,
+   "away_clean_sheet": 32.8,
+   "away_win": 53.8,
    "base": {
     "away_win": 45.4,
     "draw": 24.6,
     "home_win": 30.0
    },
-   "both_score": 58.3,
+   "both_score": 58.4,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 52,
-    "goal_shift_pct": 14.0,
+    "goal_shift_pct": 13.5,
     "level_note": null,
-    "motivation_gap": 18
+    "motivation_gap": 15
    },
-   "draw": 23.0,
+   "draw": 23.1,
    "expected_goals": {
-    "away": 1.84,
+    "away": 1.83,
     "home": 1.11
    },
-   "home_clean_sheet": 15.9,
-   "home_win": 22.9,
+   "home_clean_sheet": 16.1,
+   "home_win": 23.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -244,12 +244,12 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 9.7
+     "probability": 9.6
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 8.9
+     "probability": 8.8
     },
     {
      "away": 3,
@@ -263,20 +263,20 @@
    },
    "matchup": {
     "away": {
-     "att": 1.144,
-     "dfn": 0.976,
+     "att": 1.143,
+     "dfn": 0.975,
      "matches": 17,
      "style": "dominatrice",
      "tier": "moyenne"
     },
     "home": {
-     "att": 0.878,
-     "dfn": 1.025,
+     "att": 0.877,
+     "dfn": 1.024,
      "matches": 17,
      "style": "fragile",
      "tier": "petite"
     },
-    "model_pct": 56.3,
+    "model_pct": 56.4,
     "past": {
      "both_pct": 53.1,
      "matches": 1112
@@ -287,21 +287,21 @@
    "score_grid": [
     [
      5.3,
-     9.7,
-     8.9,
+     9.6,
+     8.8,
      5.4,
      2.5
     ],
     [
-     5.8,
+     5.9,
      10.7,
      9.8,
      6.0,
-     2.8
+     2.7
     ],
     [
-     3.2,
-     5.9,
+     3.3,
+     6.0,
      5.5,
      3.3,
      1.5
@@ -330,17 +330,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 54.4,
-     "detail": "forme : avantage Aston Villa FC (52 pts) ; motivation et enjeu : avantage Aston Villa FC (18 pts)",
-     "draw": 22.8,
-     "home_win": 22.8,
+     "away_win": 54.1,
+     "detail": "forme : avantage Aston Villa FC (52 pts) ; motivation et enjeu : avantage Aston Villa FC (15 pts)",
+     "draw": 22.9,
+     "home_win": 23.0,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 54.1,
+     "away_win": 53.8,
      "detail": "Équilibré contre Équilibré : presque neutre",
-     "draw": 23.0,
-     "home_win": 22.9,
+     "draw": 23.1,
+     "home_win": 23.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -353,9 +353,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 54.4,
-     "draw": 22.8,
-     "home_win": 22.8
+     "away_win": 54.1,
+     "draw": 22.9,
+     "home_win": 23.0
     },
     "effect": "presque neutre",
     "home": {
@@ -367,7 +367,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 167,
+    "matches": 169,
     "with_xg": 160
    }
   },
@@ -529,7 +529,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.59 but de performance par match sur les 3 derniers, 1.19 attendu contre ces adversaires ; 1.06 but par match sur la saison",
+       "raw": "0.59 but de performance par match sur les 3 derniers, 1.2 attendu contre ces adversaires ; 1.06 but par match sur la saison",
        "value": 30,
        "weight": 7
       },
@@ -537,7 +537,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.12 but de performance encaissé par match sur les 3 derniers, 1.42 attendu contre ces adversaires ; 1.47 encaissé par match sur la saison",
+       "raw": "2.12 but de performance encaissé par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.47 encaissé par match sur la saison",
        "value": 34,
        "weight": 7
       },
@@ -561,7 +561,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "2.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 42,
        "weight": 5
       },
@@ -617,8 +617,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 89 % en cas de défaite, soit 7 points d'écart",
-       "value": 32,
+       "raw": "objectif le plus en jeu : Maintien ; 97 % de chances en cas de victoire, 88 % en cas de défaite, soit 9 points d'écart",
+       "value": 36,
        "weight": 35
       },
       {
@@ -665,7 +665,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 38
+     "value": 41
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1035,7 +1035,7 @@
      "impact": "moyen",
      "nb_sources": 20,
      "personnes": [
-      "Emiliano Buendía",
+      "Emiliano Buendia",
       "Unai Emery"
      ],
      "resume": "DIRECT. Mercato: Buendia prolonge à Aston Villa",
@@ -1092,7 +1092,7 @@
      "impact": "moyen",
      "nb_sources": 6,
      "personnes": [
-      "Emiliano Buendía"
+      "Emiliano Buendia"
      ],
      "resume": "Aston Villa serait inquiet concernant un éventuel départ d'Emiliano Buendia.",
      "ton": "negatif"
@@ -1184,9 +1184,9 @@
       "Emmanuel Emegha",
       "Estevao",
       "Ian Maatsen",
-      "Joao Gomes",
       "Johan Manzambi",
       "John McGinn",
+      "João Gomes",
       "João Pedro",
       "Matty Cash",
       "Moises Caicedo",
@@ -1533,14 +1533,14 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.81 but de performance par match sur les 3 derniers, 1.68 attendu contre ces adversaires ; 1.91 but par match sur la saison",
-       "value": 83,
+       "value": 82,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.33 but de performance encaissé par match sur les 3 derniers, 1.62 attendu contre ces adversaires ; 1.35 encaissé par match sur la saison",
+       "raw": "0.33 but de performance encaissé par match sur les 3 derniers, 1.64 attendu contre ces adversaires ; 1.35 encaissé par match sur la saison",
        "value": 95,
        "weight": 7
       },
@@ -1564,7 +1564,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (12 matchs), moyenne 2.4",
+       "raw": "2.5 pt par match en menant à la mi-temps (12 matchs), moyenne 2.41",
        "value": 58,
        "weight": 5
       },
@@ -1620,8 +1620,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 27 % de chances en cas de victoire, 13 % en cas de défaite, soit 14 points d'écart",
-       "value": 47,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 28 % de chances en cas de victoire, 14 % en cas de défaite, soit 13 points d'écart",
+       "value": 46,
        "weight": 35
       },
       {
@@ -1629,7 +1629,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : AFC Bournemouth (Premier League)",
-       "value": 99,
+       "value": 94,
        "weight": 10
       },
       {
@@ -1668,7 +1668,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 61
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -1966,27 +1966,28 @@
  "key": "fd-560738",
  "kickoff": "2027-01-05T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Everton FC traverse une période difficile avec deux défaites consécutives et des difficultés défensives notables sur ses derniers matchs. L'équipe peine à réagir lorsqu'elle est menée au score mais conserve un bilan correct à domicile sur la saison.",
+  "adversaire_fr": "Everton traverse une période difficile avec une série de défaites consécutives et des difficultés défensives marquées lors de ses derniers matchs.",
   "available": true,
-  "conclusion_fr": "Selon le modèle statistique, Aston Villa FC dispose d'une estimation de victoire de 46,7 pour cent contre 28,7 pour cent pour Everton FC. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux estimations de forme et de motivation.",
+  "conclusion_fr": "Le modèle statistique estime une victoire d'Aston Villa avec une probabilité favorable, dans un match qui reste ouvert.",
   "confiance": "moyen",
-  "enjeux_fr": "Aston Villa FC vise une place dans le top 6 européen et cherche à conforter sa position au classement. Everton FC lutte pour son maintien en Premier League et tente de s'éloigner de la zone rouge.",
-  "facts_hash": "4ef4c6b56320",
-  "generated_at": "2026-12-26T14:51:55Z",
+  "enjeux_fr": "Aston Villa cherche à conforter sa place dans le top 4 pour viser la Ligue des champions, tandis qu'Everton lutte pour son maintien en Premier League.",
+  "facts_hash": "abe260ae0b6a",
+  "generated_at": "2026-12-27T18:33:58Z",
   "joueurs_cles": [
    "Nicolas Jackson",
+   "Johan Manzambi",
+   "John McGinn",
    "Thierno Barry",
-   "Kiernan Dewsbury Hall",
-   "John McGinn"
+   "Kiernan Dewsbury Hall"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est moyen car il s'appuie sur des estimations de forme et de motivation dont la couverture et la certitude sont partielles.",
-  "rapport_de_force_fr": "Aston Villa FC possède une forme nettement supérieure avec une note de forme de 79 contre 35 pour Everton FC. L'écart de motivation est également en faveur d'Aston Villa FC, tout comme les estimations statistiques qui donnent l'équipe visiteuse favorite.",
-  "scenario_fr": "Aston Villa FC devrait prendre le contrôle du jeu en s'appuyant sur son dynamisme récent et ses attaquants. Everton FC tentera de résister et de profiter des opportunités à domicile pour inverser la tendance."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des écarts notables de forme et de classement, bien que les matchs de championnat réservent toujours une part d'incertitude.",
+  "rapport_de_force_fr": "Aston Villa dispose d'une forme nettement supérieure et d'une meilleure motivation globale selon les estimations, ce qui en fait le favori de la rencontre.",
+  "scenario_fr": "Aston Villa devrait confisquer le ballon et dominer les débats face à une équipe d'Everton replacée en défense et cherchant à contrer."
  },
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T18:18:47Z"
+ "updated_at": "2026-12-27T18:33:58Z"
 }

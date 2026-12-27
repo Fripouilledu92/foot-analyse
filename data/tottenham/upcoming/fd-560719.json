@@ -502,8 +502,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 59,
-    "team": 32
+    "opponent": 63,
+    "team": 34
    }
   },
   "head_to_head": [],
@@ -511,9 +511,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 12.7,
+    "away": 12.8,
     "draw": 0.2,
-    "home": -12.9
+    "home": -13.0
    },
    "implied": {
     "away": 37.5,
@@ -522,9 +522,9 @@
    },
    "margin_pct": 11.1,
    "model": {
-    "away": 50.2,
+    "away": 50.3,
     "draw": 26.7,
-    "home": 23.1
+    "home": 23.0
    },
    "odds": {
     "away": 2.4,
@@ -570,8 +570,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 42.1,
-   "away_win": 50.2,
+   "away_clean_sheet": 42.2,
+   "away_win": 50.3,
    "base": {
     "away_win": 45.5,
     "draw": 26.8,
@@ -582,17 +582,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -21,
-    "goal_shift_pct": -7.9,
+    "goal_shift_pct": -8.2,
     "level_note": null,
-    "motivation_gap": -27
+    "motivation_gap": -29
    },
    "draw": 26.7,
    "expected_goals": {
-    "away": 1.37,
-    "home": 0.87
+    "away": 1.38,
+    "home": 0.86
    },
-   "home_clean_sheet": 25.3,
-   "home_win": 23.1,
+   "home_clean_sheet": 25.2,
+   "home_win": 23.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -604,7 +604,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 12.7
+     "probability": 12.6
     },
     {
      "away": 0,
@@ -628,14 +628,14 @@
    },
    "matchup": {
     "away": {
-     "att": 1.369,
+     "att": 1.368,
      "dfn": 0.604,
      "matches": 17,
      "style": "dominatrice",
      "tier": "grosse"
     },
     "home": {
-     "att": 0.906,
+     "att": 0.905,
      "dfn": 0.758,
      "matches": 17,
      "style": "fermée",
@@ -648,7 +648,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 38.8,
+   "over_2_5": 38.9,
    "score_grid": [
     [
      10.6,
@@ -659,7 +659,7 @@
     ],
     [
      9.2,
-     12.7,
+     12.6,
      8.7,
      4.0,
      1.4
@@ -672,7 +672,7 @@
      0.6
     ],
     [
-     1.2,
+     1.1,
      1.6,
      1.1,
      0.5,
@@ -702,17 +702,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 48.7,
-     "detail": "forme : avantage Brighton & Hove Albion FC (21 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (27 pts)",
+     "away_win": 48.9,
+     "detail": "forme : avantage Brighton & Hove Albion FC (21 pts) ; motivation et enjeu : avantage Brighton & Hove Albion FC (29 pts)",
      "draw": 27.6,
-     "home_win": 23.6,
+     "home_win": 23.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 50.2,
+     "away_win": 50.3,
      "detail": "Contrôle contre Équilibré : favori renforcé",
      "draw": 26.7,
-     "home_win": 23.1,
+     "home_win": 23.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -725,9 +725,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 48.7,
+     "away_win": 48.9,
      "draw": 27.6,
-     "home_win": 23.6
+     "home_win": 23.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -739,7 +739,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 167,
+    "matches": 169,
     "with_xg": 160
    }
   },
@@ -933,7 +933,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -989,8 +989,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 36 % en cas de défaite, soit 15 points d'écart",
-       "value": 56,
+       "raw": "objectif le plus en jeu : Titre ; 54 % de chances en cas de victoire, 36 % en cas de défaite, soit 18 points d'écart",
+       "value": 63,
        "weight": 35
       },
       {
@@ -1037,7 +1037,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 59
+     "value": 63
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -1362,6 +1362,129 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-omar-marmoush",
+     "confirme": false,
+     "date": "2026-12-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Omar Marmoush"
+     ],
+     "resume": "Tottenham cherche un nouvel ailier, Marmoush sur la sellette.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-transfert-cody-gakpo",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Cody Gakpo",
+      "Omar Marmoush",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham veut piquer Cody Gakpo à Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-udogie-juventus-de-zerbi",
+     "confirme": false,
+     "date": "2026-12-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Destiny Udogie",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Udogie, Juve lointaine : De Zerbi le blinde et il se motive, « Je reprends la Nazionale ».",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-de-zerbi-maddison-solanke",
+     "confirme": false,
+     "date": "2026-12-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Dominic Solanke",
+      "James Maddison",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Roberto De Zerbi et James Maddison soutiennent Dominic Solanke, toujours en manque de buts à Tottenham.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "victoire-tottenham-maddison",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 41,
+     "personnes": [
+      "Ashley Robertson",
+      "Dele Alli",
+      "James Maddison",
+      "Roberto De Zerbi",
+      "Thomas Meunier"
+     ],
+     "resume": "Tottenham s'impose à Sunderland grâce à James Maddison.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-de-zerbi-marmoush",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 19,
+     "personnes": [
+      "Omar Marmoush",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham : Roberto De Zerbi en remet une couche sur Omar Marmoush.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat-tottenham-bournemouth-1-0",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Tottenham 1-0 Bournemouth (26 de Dic., 2026) Análisis del partido",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "resultat_match",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 37,
+     "personnes": [
+      "James Maddison",
+      "Lucas Bergvall",
+      "Mateus Fernandes",
+      "Roberto De Zerbi"
+     ],
+     "resume": "Tottenham et Fulham se neutralisent en championnat.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "depenses-tottenham-de-zerbi",
      "confirme": true,
@@ -1412,21 +1535,6 @@
      ],
      "resume": "Tottenham trouve Ausilio.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-de-zerbi-marmoush",
-     "confirme": false,
-     "date": "2026-12-26",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [
-      "Omar Marmoush",
-      "Roberto De Zerbi"
-     ],
-     "resume": "De Zerbi justifie l'absence de Marmoush face à Bournemouth : « Sa condition n'est pas bonne ».",
-     "ton": "negatif"
     },
     {
      "categorie": "avant_match",
@@ -1512,22 +1620,6 @@
       "Vangelis Pavlidis"
      ],
      "resume": "United et Tottenham se disputent Pavlidis, l'attaquant du Benfica qui a inscrit 27 buts.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "resultat_match",
-     "confirme": true,
-     "date": "2026-12-26",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 35,
-     "personnes": [
-      "James Maddison",
-      "Lucas Bergvall",
-      "Mateus Fernandes"
-     ],
-     "resume": "Tottenham et Fulham se neutralisent en championnat.",
      "ton": "neutre"
     },
     {
@@ -1837,7 +1929,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
+       "raw": "2.67 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
        "value": 72,
        "weight": 5
       },
@@ -1893,8 +1985,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 5 % de chances en cas de victoire, 3 % en cas de défaite, soit 3 points d'écart",
-       "value": 16,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 5 points d'écart",
+       "value": 20,
        "weight": 35
       },
       {
@@ -1909,8 +2001,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "10 déclaration(s) : 2 positive(s), 3 négative(s)",
-       "value": 45,
+       "raw": "12 déclaration(s) : 4 positive(s), 3 négative(s)",
+       "value": 54,
        "weight": 25
       },
       {
@@ -1941,7 +2033,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 45
+     "value": 49
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2176,17 +2268,18 @@
  "key": "fd-560719",
  "kickoff": "2026-12-29T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Brighton & Hove Albion possède une attaque prolifique et une défense très solide cette saison. L'équipe s'appuie sur une bonne dynamique de victoires et un effectif performant malgré quelques absences.",
+  "adversaire_fr": "Brighton & Hove Albion FC affiche une attaque redoutable et une défense très solide en championnat. L'équipe sait conserver ses avantages au score lorsqu'elle mène à la mi-temps.",
   "available": true,
-  "conclusion_fr": "En raison de Martin Dubravka et Malick Yalcouye forfaits confirmés, Brighton & Hove Albion aborde cette rencontre avec un statut de favori statistique estimé à environ 50 pour cent de chances de l'emporter. Le niveau de confiance est faible en raison des incertitudes sur les composantes de motivation et de forme.",
+  "conclusion_fr": "En raison des absences de Martin Dubravka et Malick Yalcouye, le modèle statistique estime une victoire de Brighton & Hove Albion FC autour de 50 pour cent.",
   "confiance": "faible",
-  "enjeux_fr": "Tottenham Hotspur cherche à se rapprocher des places européennes en occupant la onzième place du classement. Brighton & Hove Albion vise le titre de champion et se positionne sur le podium à la troisième place.",
-  "facts_hash": "f05c91ce3e1a",
-  "generated_at": "2026-12-27T18:18:47Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Tottenham Hotspur FC cherche à se rapprocher des places européennes en première partie de tableau de Premier League. Brighton & Hove Albion FC vise le titre et souhaite conforter sa position sur le podium.",
+  "facts_hash": "d91b3b0f2abb",
+  "generated_at": "2026-12-27T18:33:58Z",
   "joueurs_cles": [
    "James Maddison",
-   "Jan Paul van Hecke",
    "Dominic Solanke",
+   "Jan Paul van Hecke",
    "Pascal Groß",
    "Jack Hinshelwood",
    "Charalampos Kostoulas",
@@ -2194,13 +2287,13 @@
    "Maxim De Cuyper"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car les notes de motivation reposent sur des données partielles et les modèles statistiques restent des estimations sujettes à variation.",
-  "rapport_de_force_fr": "Brighton présente une meilleure forme récente et une plus forte motivation selon les composantes comparables, tandis que Tottenham joue à domicile. Le modèle statistique confère l'avantage à Brighton avec une estimation de victoire à l'extérieur.",
-  "scenario_fr": "Brighton pourrait imposer son jeu et chercher à exploiter ses occasions face à une équipe de Tottenham solide lorsqu'elle mène mais en difficulté lorsqu'elle est menée. Les deux formations tenteront de faire la différence malgré l'absence de certains cadres."
+  "model": "gemini-3.5-flash-lite",
+  "pourquoi_confiance_fr": "La confiance est moyenne car l'écart de forme et les statistiques de Brighton sont favorables, mais les matchs de Premier League restent incertains.",
+  "rapport_de_force_fr": "Brighton & Hove Albion FC dispose d'une meilleure forme récente et d'une motivation supérieure à celle de Tottenham Hotspur FC. Les estimations statistiques donnent l'équipe extérieure favorite pour cette rencontre.",
+  "scenario_fr": "Brighton & Hove Albion FC devrait prendre le contrôle du jeu et se procurer les occasions les plus nettes. Tottenham Hotspur FC tentera de résister à domicile malgré plusieurs absences notables."
  },
  "opponent": "Brighton & Hove Albion FC",
  "opponent_fd_id": 397,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T18:18:47Z"
+ "updated_at": "2026-12-27T18:33:58Z"
 }
