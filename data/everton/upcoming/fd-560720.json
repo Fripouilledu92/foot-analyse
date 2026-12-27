@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 75,
-    "team": 26
+    "team": 27
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.1,
-    "draw": 0.1,
-    "home": -1.1
+    "away": 0.9,
+    "draw": 0.2,
+    "home": -1.0
    },
    "implied": {
     "away": 56.1,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 10.0,
    "model": {
-    "away": 57.2,
-    "draw": 22.8,
-    "home": 20.0
+    "away": 57.0,
+    "draw": 22.9,
+    "home": 20.1
    },
    "odds": {
     "away": 1.62,
@@ -233,7 +233,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 35.4,
-   "away_win": 57.2,
+   "away_win": 57.0,
    "base": {
     "away_win": 50.0,
     "draw": 24.6,
@@ -243,38 +243,38 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -49,
-    "goal_shift_pct": -10.8,
+    "form_gap": -48,
+    "goal_shift_pct": -10.6,
     "level_note": null,
     "motivation_gap": -11
    },
-   "draw": 22.8,
+   "draw": 22.9,
    "expected_goals": {
     "away": 2.0,
     "home": 1.04
    },
-   "home_clean_sheet": 13.5,
-   "home_win": 20.0,
+   "home_clean_sheet": 13.6,
+   "home_win": 20.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
-     "away": 2,
-     "home": 1,
-     "probability": 10.0
-    },
-    {
      "away": 1,
      "home": 1,
      "probability": 10.0
     },
     {
      "away": 2,
+     "home": 1,
+     "probability": 10.0
+    },
+    {
+     "away": 1,
      "home": 0,
      "probability": 9.6
     },
     {
-     "away": 1,
+     "away": 2,
      "home": 0,
      "probability": 9.6
     },
@@ -303,7 +303,7 @@
      "style": "fragile",
      "tier": "petite"
     },
-    "model_pct": 55.8,
+    "model_pct": 55.9,
     "past": {
      "both_pct": 47.8,
      "matches": 1558
@@ -357,17 +357,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 59.7,
-     "detail": "forme : avantage Manchester City FC (49 pts) ; motivation et enjeu : avantage Manchester City FC (11 pts)",
+     "away_win": 59.5,
+     "detail": "forme : avantage Manchester City FC (48 pts) ; motivation et enjeu : avantage Manchester City FC (11 pts)",
      "draw": 21.3,
      "home_win": 19.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 57.2,
+     "away_win": 57.0,
      "detail": "Équilibré contre Chaos : résultat plus incertain",
-     "draw": 22.8,
-     "home_win": 20.0,
+     "draw": 22.9,
+     "home_win": 20.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -380,7 +380,7 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 59.7,
+     "away_win": 59.5,
      "draw": 21.3,
      "home_win": 19.1
     },
@@ -980,6 +980,64 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "everton-vise-john-stones-david-moyes",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "David Moyes",
+      "John Stones"
+     ],
+     "resume": "Rumeurs de transfert concernant John Stones à Everton.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "moyes-reagit-chants-hostiles",
+     "confirme": false,
+     "date": "2026-12-27",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "David Moyes"
+     ],
+     "resume": "David Moyes comprend les chants hostiles des supporters après une nouvelle défaite, affirmant que les fans veulent gagner.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "thierno-barry-buteur-everton",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 19,
+     "personnes": [
+      "David Moyes",
+      "Iliman Ndiaye",
+      "Romelu Lukaku",
+      "Thierno Barry"
+     ],
+     "resume": "Thierno Barry fait une confidence sur son utilisation de ChatGPT.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "sunderland-everton-2-0-resultat",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Everton s'est incliné 2-0 face à Sunderland en Premier League.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "everton-sunderland-0-2-resultat",
      "confirme": false,
@@ -989,6 +1047,35 @@
      "nb_sources": 1,
      "personnes": [],
      "resume": "Le Sunderland aggrave la crise d'Everton en s'imposant 2 à 0.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "everton-sunderland-2-0-resultat",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "David Moyes"
+     ],
+     "resume": "Fin du match de Premier League avec la défaite d'Everton 0-2 face à Sunderland.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "moyes-critique-defaite-sunderland",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "David Moyes",
+      "Noah Sadiki"
+     ],
+     "resume": "Certains supporters d'Everton ont rejoint les chants hostiles envers David Moyes après la défaite contre Sunderland.",
      "ton": "negatif"
     },
     {
@@ -1047,21 +1134,6 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "everton-vise-john-stones-david-moyes",
-     "confirme": true,
-     "date": "2026-12-26",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 11,
-     "personnes": [
-      "David Moyes",
-      "John Stones"
-     ],
-     "resume": "Rumeurs de transfert concernant John Stones à Everton.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
      "cle": "everton-vise-alternative-thierno-barry",
      "confirme": false,
      "date": "2026-12-26",
@@ -1075,23 +1147,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "declaration",
-     "cle": "thierno-barry-buteur-everton",
-     "confirme": true,
-     "date": "2026-12-26",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 18,
-     "personnes": [
-      "David Moyes",
-      "Iliman Ndiaye",
-      "Romelu Lukaku",
-      "Thierno Barry"
-     ],
-     "resume": "Thierno Barry fait une confidence sur son utilisation de ChatGPT.",
-     "ton": "positif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "everton-vise-luis-suarez",
      "confirme": false,
@@ -1100,24 +1155,10 @@
      "impact": "moyen",
      "nb_sources": 9,
      "personnes": [
-      "Luis Suárez"
+      "Luis Suarez"
      ],
      "resume": "Everton et Luis Suárez : le Sporting rejette une offre de 45 millions.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "everton-vise-maximiliano-falcon",
-     "confirme": false,
-     "date": "2026-12-25",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Maximiliano Falcon"
-     ],
-     "resume": "Maximiliano Falcón accepte une offre d'Everton et fait son retour dans le football chilien.",
-     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1182,7 +1223,7 @@
      "impact": "moyen",
      "nb_sources": 3,
      "personnes": [
-      "Farès Ghedjemis"
+      "Fares Ghedjemis"
      ],
      "resume": "Les dernières informations concernant le transfert de 17 millions de livres de Farès Ghedjemis à Everton.",
      "ton": "neutre"
@@ -1823,30 +1864,6 @@
      "personnes": [],
      "resume": "Kostoulas marque pour doubler l'avance de Brighton face à Everton.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "brighton-everton-but-gross",
-     "confirme": false,
-     "date": "2026-12-13",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Pascal Gross donne l'avantage à Brighton contre Everton après une longue vérification VAR pour une main.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "resultat_match",
-     "cle": "brighton-everton-0-0-resultat",
-     "confirme": false,
-     "date": "2026-12-13",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Suivez le match nul 0-0 en direct entre Brighton et Everton.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -2075,15 +2092,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "moyen",
      "coverage_pct": 89,
      "kind": "estimation",
-     "value": 30
+     "value": 31
     },
     "motivation": {
      "components": [
@@ -2107,9 +2124,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
-       "weight": 17
+       "raw": "5 déclaration(s) : 2 positive(s), 3 négative(s)",
+       "value": 40,
+       "weight": 25
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -2139,7 +2156,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 48
+     "value": 46
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2395,5 +2412,5 @@
  "opponent": "Manchester City FC",
  "opponent_fd_id": 65,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T13:16:21Z"
+ "updated_at": "2026-12-27T14:38:18Z"
 }

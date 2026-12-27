@@ -159,7 +159,7 @@
      "Physique · fin de match",
      "Physique · charge de matchs"
     ],
-    "opponent": 26,
+    "opponent": 27,
     "team": 79
    },
    "motivation": {
@@ -205,8 +205,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 33.1,
-   "away_win": 54.2,
+   "away_clean_sheet": 33.0,
+   "away_win": 54.1,
    "base": {
     "away_win": 45.4,
     "draw": 24.6,
@@ -216,8 +216,8 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 53,
-    "goal_shift_pct": 14.2,
+    "form_gap": 52,
+    "goal_shift_pct": 14.0,
     "level_note": null,
     "motivation_gap": 18
    },
@@ -227,7 +227,7 @@
     "home": 1.11
    },
    "home_clean_sheet": 15.9,
-   "home_win": 22.8,
+   "home_win": 22.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -283,13 +283,13 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.5,
+   "over_2_5": 56.4,
    "score_grid": [
     [
      5.3,
      9.7,
      8.9,
-     5.5,
+     5.4,
      2.5
     ],
     [
@@ -302,7 +302,7 @@
     [
      3.2,
      5.9,
-     5.4,
+     5.5,
      3.3,
      1.5
     ],
@@ -330,17 +330,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 54.5,
-     "detail": "forme : avantage Aston Villa FC (53 pts) ; motivation et enjeu : avantage Aston Villa FC (18 pts)",
+     "away_win": 54.4,
+     "detail": "forme : avantage Aston Villa FC (52 pts) ; motivation et enjeu : avantage Aston Villa FC (18 pts)",
      "draw": 22.8,
-     "home_win": 22.7,
+     "home_win": 22.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 54.2,
+     "away_win": 54.1,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 23.0,
-     "home_win": 22.8,
+     "home_win": 22.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -353,9 +353,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 54.5,
+     "away_win": 54.4,
      "draw": 22.8,
-     "home_win": 22.7
+     "home_win": 22.8
     },
     "effect": "presque neutre",
     "home": {
@@ -601,15 +601,15 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "3 match(s) joué(s) sur les 14 derniers jours",
-       "value": 80,
+       "raw": "2 match(s) joué(s) sur les 14 derniers jours",
+       "value": 100,
        "weight": 2
       }
      ],
      "confidence": "faible",
      "coverage_pct": 72,
      "kind": "estimation",
-     "value": 26
+     "value": 27
     },
     "motivation": {
      "components": [
@@ -890,13 +890,27 @@
   "team": {
    "events": [
     {
-     "categorie": "contrat_transfert",
+     "categorie": "resultat_match",
+     "cle": "compositions-aston-villa-leeds",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 8,
+     "personnes": [
+      "Unai Emery"
+     ],
+     "resume": "Victoire de l'Aston Villa d'Emery pendant le Boxing Day.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
      "cle": "transfert-garnacho-aston-villa",
      "confirme": true,
-     "date": "2026-12-26",
+     "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 17,
+     "nb_sources": 24,
      "personnes": [
       "Alejandro Garnacho",
       "Buendia",
@@ -906,7 +920,7 @@
       "Unai Emery",
       "Xabi Alonso"
      ],
-     "resume": "Unai Emery confirme les envies de départ d'Alejandro Garnacho d'Aston Villa.",
+     "resume": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa.",
      "ton": "negatif"
     },
     {
@@ -1170,10 +1184,10 @@
       "Emmanuel Emegha",
       "Estevao",
       "Ian Maatsen",
-      "Joao Gomes",
       "Joao Pedro",
       "Johan Manzambi",
       "John McGinn",
+      "João Gomes",
       "Matty Cash",
       "Moises Caicedo",
       "Morgan Rogers",
@@ -1636,8 +1650,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "9 déclaration(s) : 3 positive(s), 0 négative(s)",
-       "value": 67,
+       "raw": "11 déclaration(s) : 4 positive(s), 1 négative(s)",
+       "value": 64,
        "weight": 25
       },
       {
@@ -1988,5 +2002,5 @@
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T13:16:21Z"
+ "updated_at": "2026-12-27T14:38:18Z"
 }
