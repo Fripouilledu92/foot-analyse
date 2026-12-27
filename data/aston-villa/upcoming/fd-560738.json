@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 37,
-    "team": 58
+    "team": 59
    }
   },
   "head_to_head": [
@@ -206,7 +206,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 33.2,
-   "away_win": 54.4,
+   "away_win": 54.5,
    "base": {
     "away_win": 45.4,
     "draw": 24.6,
@@ -217,17 +217,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 52,
-    "goal_shift_pct": 14.5,
+    "goal_shift_pct": 14.7,
     "level_note": null,
-    "motivation_gap": 21
+    "motivation_gap": 22
    },
    "draw": 22.9,
    "expected_goals": {
-    "away": 1.84,
+    "away": 1.85,
     "home": 1.1
    },
    "home_clean_sheet": 15.8,
-   "home_win": 22.7,
+   "home_win": 22.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -316,7 +316,7 @@
     [
      0.3,
      0.6,
-     0.6,
+     0.5,
      0.3,
      0.2
     ]
@@ -330,17 +330,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 54.7,
-     "detail": "forme : avantage Aston Villa FC (52 pts) ; motivation et enjeu : avantage Aston Villa FC (21 pts)",
-     "draw": 22.8,
-     "home_win": 22.6,
+     "away_win": 54.8,
+     "detail": "forme : avantage Aston Villa FC (52 pts) ; motivation et enjeu : avantage Aston Villa FC (22 pts)",
+     "draw": 22.7,
+     "home_win": 22.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 54.4,
+     "away_win": 54.5,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 22.9,
-     "home_win": 22.7,
+     "home_win": 22.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -353,9 +353,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 54.7,
-     "draw": 22.8,
-     "home_win": 22.6
+     "away_win": 54.8,
+     "draw": 22.7,
+     "home_win": 22.5
     },
     "effect": "presque neutre",
     "home": {
@@ -933,6 +933,26 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-garnacho-aston-villa",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 25,
+     "personnes": [
+      "Alejandro Garnacho",
+      "Buendia",
+      "Guessand",
+      "Harvey Elliott",
+      "John Mercado",
+      "Unai Emery",
+      "Xabi Alonso"
+     ],
+     "resume": "Aston Villa : l'AS Roma se jette sur Alejandro Garnacho !",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "compositions-aston-villa-leeds",
      "confirme": true,
@@ -945,26 +965,6 @@
      ],
      "resume": "Victoire de l'Aston Villa d'Emery pendant le Boxing Day.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "transfert-garnacho-aston-villa",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 24,
-     "personnes": [
-      "Alejandro Garnacho",
-      "Buendia",
-      "Guessand",
-      "Harvey Elliott",
-      "John Mercado",
-      "Unai Emery",
-      "Xabi Alonso"
-     ],
-     "resume": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa.",
-     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1227,10 +1227,10 @@
       "Emmanuel Emegha",
       "Estevao",
       "Ian Maatsen",
+      "Joao Gomes",
+      "Joao Pedro",
       "Johan Manzambi",
       "John McGinn",
-      "João Gomes",
-      "João Pedro",
       "Matty Cash",
       "Moises Caicedo",
       "Morgan Rogers",
@@ -1679,8 +1679,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "10 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 65,
+       "raw": "9 déclaration(s) : 4 positive(s), 0 négative(s)",
+       "value": 72,
        "weight": 25
       },
       {
@@ -1711,7 +1711,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 61
+     "value": 63
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -2032,5 +2032,5 @@
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T22:03:19Z"
+ "updated_at": "2026-12-27T23:38:40Z"
 }

@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 35,
-    "team": 57
+    "team": 58
    }
   },
   "head_to_head": [],
@@ -183,9 +183,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 9.3,
+    "away": 9.4,
     "draw": -0.9,
-    "home": -8.4
+    "home": -8.5
    },
    "implied": {
     "away": 31.8,
@@ -194,9 +194,9 @@
    },
    "margin_pct": 10.5,
    "model": {
-    "away": 41.1,
+    "away": 41.2,
     "draw": 24.2,
-    "home": 34.7
+    "home": 34.6
    },
    "odds": {
     "away": 2.85,
@@ -225,8 +225,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 23.6,
-   "away_win": 41.1,
+   "away_clean_sheet": 23.7,
+   "away_win": 41.2,
    "base": {
     "away_win": 33.0,
     "draw": 24.1,
@@ -237,24 +237,24 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 46,
-    "goal_shift_pct": 13.3,
+    "goal_shift_pct": 13.5,
     "level_note": null,
-    "motivation_gap": 22
+    "motivation_gap": 23
    },
    "draw": 24.2,
    "expected_goals": {
     "away": 1.59,
     "home": 1.44
    },
-   "home_clean_sheet": 20.4,
-   "home_win": 34.7,
+   "home_clean_sheet": 20.3,
+   "home_win": 34.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.1
+     "probability": 11.0
     },
     {
      "away": 2,
@@ -314,7 +314,7 @@
     ],
     [
      6.9,
-     11.1,
+     11.0,
      8.8,
      4.7,
      1.9
@@ -350,17 +350,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 41.2,
-     "detail": "forme : avantage Aston Villa FC (46 pts) ; motivation et enjeu : avantage Aston Villa FC (22 pts)",
+     "away_win": 41.3,
+     "detail": "forme : avantage Aston Villa FC (46 pts) ; motivation et enjeu : avantage Aston Villa FC (23 pts)",
      "draw": 24.1,
-     "home_win": 34.7,
+     "home_win": 34.6,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 41.1,
+     "away_win": 41.2,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 24.2,
-     "home_win": 34.7,
+     "home_win": 34.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -373,9 +373,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 41.2,
+     "away_win": 41.3,
      "draw": 24.1,
-     "home_win": 34.7
+     "home_win": 34.6
     },
     "effect": "presque neutre",
     "home": {
@@ -976,6 +976,26 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-garnacho-aston-villa",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 25,
+     "personnes": [
+      "Alejandro Garnacho",
+      "Buendia",
+      "Guessand",
+      "Harvey Elliott",
+      "John Mercado",
+      "Unai Emery",
+      "Xabi Alonso"
+     ],
+     "resume": "Aston Villa : l'AS Roma se jette sur Alejandro Garnacho !",
+     "ton": "neutre"
+    },
+    {
      "categorie": "resultat_match",
      "cle": "compositions-aston-villa-leeds",
      "confirme": true,
@@ -988,26 +1008,6 @@
      ],
      "resume": "Victoire de l'Aston Villa d'Emery pendant le Boxing Day.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "transfert-garnacho-aston-villa",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 24,
-     "personnes": [
-      "Alejandro Garnacho",
-      "Buendia",
-      "Guessand",
-      "Harvey Elliott",
-      "John Mercado",
-      "Unai Emery",
-      "Xabi Alonso"
-     ],
-     "resume": "Unai Emery annonce qu'Alejandro Garnacho veut quitter Aston Villa.",
-     "ton": "negatif"
     },
     {
      "categorie": "resultat_match",
@@ -1270,10 +1270,10 @@
       "Emmanuel Emegha",
       "Estevao",
       "Ian Maatsen",
+      "Joao Gomes",
+      "Joao Pedro",
       "Johan Manzambi",
       "John McGinn",
-      "João Gomes",
-      "João Pedro",
       "Matty Cash",
       "Moises Caicedo",
       "Morgan Rogers",
@@ -1722,8 +1722,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "10 déclaration(s) : 4 positive(s), 1 négative(s)",
-       "value": 65,
+       "raw": "9 déclaration(s) : 4 positive(s), 0 négative(s)",
+       "value": 72,
        "weight": 25
       },
       {
@@ -1754,7 +1754,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 63
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -2076,5 +2076,5 @@
  "opponent": "AFC Bournemouth",
  "opponent_fd_id": 1044,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T22:03:19Z"
+ "updated_at": "2026-12-27T23:38:40Z"
 }
