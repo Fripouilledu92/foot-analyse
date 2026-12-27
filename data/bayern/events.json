@@ -1,6 +1,661 @@
 {
  "events": [
   {
+   "category": "contrat_transfert",
+   "confirmed": true,
+   "first_date": "2026-12-26T19:00:27Z",
+   "impact": "moyen",
+   "key": "rumeur-transfert-marcus-rashford",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-27T16:55:17Z",
+   "persons": [
+    "Harry Kane",
+    "Marcus Rashford"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 32,
+   "sources": [
+    {
+     "domain": "nytimes.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEk5U2JxcWxWOUxIcUFCcFhDOGFpSklwNHRLeHB5Yi1QNVZRbGNUWlM5eFdDYzg3SnpNbDd0bGtjZ0lHQjdpbW1mTHIyY3lSTU1TLXJWMG5Bc3ZjNkJlb1pVUHFpUDRzLXZ4VGI1OGFPTVZXLW9McGhuQVBWWS15by1DUkhRQ0NkNkJmMHZFMml3YWhEMnlHV0hod3NLdExyYUZicmVlZVg?oc=5",
+     "media": "The New York Times",
+     "published_at": "2026-12-26T19:00:27Z",
+     "reliability": "reconnu",
+     "title": "Marcus Rashford to Bayern Munich? It would make more sense than you might think - The Athletic"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZk1ySG9DZWhxaFRUa3BkVWhtdjBlN01fQTdhaWh5YjhYcDBzc2FlalVGUnhtcU96Tll5dDJFZzlIckdPUDNGQ3dUOGQyZ2k4RjNZT2RJR0lCTEY3Z0hrSkVRXzNyN3dFa2prUXlJTWw0Zm1CMGplUlRLMnNRb0ZpNVdQVFJQLWdFbC1VOXpuUldlZw?oc=5",
+     "media": "Kicker",
+     "published_at": "2026-12-26T19:01:53Z",
+     "reliability": "reconnu",
+     "title": "Rashford ein Kandidat beim FC Bayern?"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://www.kicker.de/transferticker-953155/artikel",
+     "media": "Kicker",
+     "published_at": "2026-12-26T19:05:33Z",
+     "reliability": "reconnu",
+     "title": "Beschäftigen sich die Bayern mit Rashford? - 16-Jähriger vor Unterschrift bei Real"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://www.kicker.de/transferticker-953155/artikel",
+     "media": "Kicker",
+     "published_at": "2026-12-26T19:05:33Z",
+     "reliability": "reconnu",
+     "title": "Beschäftigen sich die Bayern mit Rashford? - Garnacho \"will gehen\""
+    },
+    {
+     "domain": "goal.com",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMnpWSDMwdUhUVnM1aWZFSHh1YzFvam1FUFJRWmRtWFNUa3Y0ZkVrZlEzQ204bEw5UjI3M2p5Q2FVVEcxSkZadGFRNi1DWk93eEZ3MXFGUWxFV0NfYVoxajJLUHNQZ1F3elNvUjNaOVpsc053SDNHZVBuX19wdWFzRnY5Zm44bnlJb1NtSGExc2x5UjctRVc2OGRSMzROU3NEa0psTUk4Q1diWlpQbV9UZjZuRHBSbkFFbEd2ZlF2cGw5V0E1c3JSRlI3OVNHcnd2bkhFNw?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:33:03Z",
+     "reliability": "reconnu",
+     "title": "Ex-Barca-Leihspieler als Kane-Ersatz? FC Bayern fragt offenbar bei Marcus Rashford an"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmxSbVJYSExTN0NkYS1HaG81Y2J5NmwwYlFXRHRDZEJXTTlqWG9nS2JEcE1qalIwVWhub3pSaVZ3WExJaFRtYy1zRW0xVXZLazk0ZEYwaGtqR29zODlPZzFSd2lNTVdhWmx5NmVKWGg2WkNqOFFkNlNLWEdUaEF1ckVkRG5vVW5ROXRkQTFnLXdpMWM2WTMzdHl1OWFEc3ZOa2pGUVZJenFFUFZDSXhQWkx1RzNqMG9PQ3BDbWZhVDRIMjlhYmpnS1pEOTM?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:33:03Z",
+     "reliability": "reconnu",
+     "title": "Harry Kane replacement? Bayern Munich reportedly enquire about Marcus Rashford"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ2MtNWFOTE53VnF0UTJJZ2lUb3ZjakYxYm5tRmM3aDRSTC1ZeWJCdTBmTkE5aHFHNUtFZ1N2WTlZMmtjcWQ0TnIxaVRucEtpXzFUTFM2bl9KU1RGOHNlMjZ3WmYyQ0hoNVk2endDeXN3aFBqM1BXZlFuTjlZWXhOX19uNk5fNW45RHR6RmZJRktqcDNqVVd5Nm5NVUdPWXZGQ3NhX0dOSktvbk1BOTZ2cm5YNHI0TGVURjRLcGdnQVZCTlV5TlU2VFc1QzBvRjM0WFRPWmtrblVKQQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:33:03Z",
+     "reliability": "reconnu",
+     "title": "Un ancien prêté du Barça pour remplacer Kane ? Le Bayern Munich aurait contacté Marcus Rashford"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZXlOVlJZT1ZyLXRWN1dYSUFNYXk5ekYyUXptZ1Z5ckQyODZtMXhoamFpTERvZUEzZnV1ajYzWFd6NmhYNnNTX2hBLVVLYndYRkxSOTE1bExRaXR1NVZBaC0yVlFJQzRUb2JyZzVXcldfZ25pVzV6RXpXWVJLMkxGRVU2bVVobTJxVS02ODgwUGpNc0J1eHhUZ2lST0NjeGhTdE9IQ1hqaXRDX21VTEpNcjJSci13T3pIMnR1SXN2SjVNdWt0dUZGRDVkY1h5T29kZlk4RFRBQQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:33:03Z",
+     "reliability": "reconnu",
+     "title": "Pour remplacer Harry Kane ? Le Bayern Munich se serait renseigné sur un international anglais"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOallqNDBzNU9wa2ZWZzhPOFV1dDJDYjZCczlGSGFPNWY5SlNvWXpaVzU5RExKeXJPNWxOcHg3RWtQU2dvOS1jSy1CTVhzcWVxejlla1hwUUdxMTdjVFNjaHlDcm1VelFrel92WHpFSDNzREQ4akxvamFfbzZSYmlKRFRVbzJxeFlkb3ZLS2JWZzJFLTQtek1jSHBVa3otd1gxRjY1NWJpVF8tTGJfRkc4VU1TRzVXMG8xTm1abzdCSTZiMnM3MnEzZDkwN1FNeHNx?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:33:03Z",
+     "reliability": "reconnu",
+     "title": "Harry Kane replacement? Bayern Munich reportedly enquire about England international"
+    },
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/transferts/direct-mercato-suivez-en-live-toutes-les-infos-et-rumeurs-du-24-decembre-2026_LN-202612240112.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-26T19:33:04Z",
+     "reliability": "reconnu",
+     "title": "DIRECT. Mercato: le Bayern pense à Marcus Rashford"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-rashford-rinforzare-attacco-2307296",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-26T19:34:38Z",
+     "reliability": "reconnu",
+     "title": "Bayern Monaco, Rashford è il nome nuovo per rinforzare l'attacco"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWlhCYnpud3lNMHZydXJQc0s1WktDX3VLTnhWWFZsRllLNkYyc1RGWmdyMUk2c0c0cFl6WXJERHRYMG5oZnNMQnN2T1l6enRZU3dkZ1kzQ0J2eFpxTGlhSmRoU0k0eU50b1V3NTRzcWJ0bG5MeEJUREVPdU0wQm42eHFZZXFtQUxwUEM5RWtRbk1lUFhMWEhzN3J2RFZsVGt0akZxdzZxRTZFLXFsNVBvXzNiUzRZZ1QwWDlUeWFkdEV2WFowVjNyM3VncEdnQWpTYTgzMVJMd1dVU0JCU2tDT2Rfd0FtZ0xmbW8tSDdYbVozc0dFc0o5aGVjeW1SY2M?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-26T19:35:13Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich vise Marcus Rashford ! Premiers contacts pour l’attaquant de Manchester United avant le mercato de janvier"
+    }
+   ],
+   "summary_fr": "Le Bayern s'intéresserait à Marcus Rashford.",
+   "tone": "neutre",
+   "why_fr": "Un intérêt prononcé pour un joueur offensif peut déboucher sur un renfort majeur pour l'effectif."
+  },
+  {
+   "category": "vie_du_groupe",
+   "confirmed": true,
+   "first_date": "2026-12-13T18:50:21Z",
+   "impact": "fort",
+   "key": "crise-resultats-bayern",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-27T16:54:51Z",
+   "persons": [
+    "José Mourinho",
+    "Kylian Mbappé"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 22,
+   "sources": [
+    {
+     "domain": "rmcsport.bfmtv.com",
+     "lang": "fr",
+     "link": "https://rmcsport.bfmtv.com/football/bundesliga/le-bayern-munich-en-crise-apres-la-claque-historique-contre-le-slavia-prague-les-bavarois-s-ecroulent-a-hoffenheim_AV-202612130401.html",
+     "media": "RMC Sport",
+     "published_at": "2026-12-13T18:50:21Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich en crise: après la claque historique contre le Slavia Prague, les Bavarois s’écroulent à Hoffenheim"
+    },
+    {
+     "domain": "eurosport.fr",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSU5BbXpGYk5Nd0p1T2NwalZaZzVFbGo1X3FfRzZwSldtSGZMLUUxem5iNWtKMFVvSERuTGR4eVZIcDdVR3lJbERLVmhldEZJYXMtRzgtWGZ4Z0ZON0l4TXViaDBUallzY2lSUXcxdEppR0ZhLXpIQ3dXT3pONFY2Ul84ZXNmN1ZnMVNGNlZveVo0Um80X3pBbk9GSU9ZRGFmWU1MQktkSXNwTUFUZG1RX3JxNDN1elU5NGVTMkM3Y09wM3h2SjFSVjkzRFFnU3dvS00zanNidVE4LTc5NXlwa1pfem5BeEE?oc=5",
+     "media": "Eurosport",
+     "published_at": "2026-12-13T19:20:00Z",
+     "reliability": "reconnu",
+     "title": "Cette fois, c'est la crise au Bayern"
+    },
+    {
+     "domain": "eurosport.fr",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGlCUmJKX3F1YjhxaFFfbnBMVHpnRzJsZXd6QjRUc0VhRndobTBmSGFqdWpwNE9YLVp1Y0FELTBCR2NfVVFrWmxmOUVqVXctNHdKQnRsdnNaZXA4ZWF2SW1BSGVTNWhlb0hwaFBweTZzd21jeDJ4SVJ1SmdnZm1FN040bzlKc1pud1p0SXZBMkdyejdrdG1jcjMtcFBVeVhKV0cxaGhhcEhBVG5EVHJDZkx3cjdPS3RIUnpxazMxbVdRU1BaS2lF?oc=5",
+     "media": "Eurosport",
+     "published_at": "2026-12-13T20:46:00Z",
+     "reliability": "reconnu",
+     "title": "\"Ce n’est pas digne du Bayern\" : Munich, grosse tempête"
+    },
+    {
+     "domain": "sportschau.de",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjEtQ0o1akFHQVhtem9zaWtSeWhhR29GQXJ4dUZfSGpLTV9EaEwtZ1BxUmNnV2ZCdnZOMDA1NDhFWmtYZUpzX3d5S29OMWVEcnNZUkdGWVJsMURPUEJ5SnBsNWg5dnA1RDV0SXFLNi16SzdtcTczZHc5WHBZd0VtVnI3WWJDTFlyaG8xcFowa09Md0M3ZW1ta3VRZzlCVWlPdWU0cg?oc=5",
+     "media": "sportschau.de",
+     "published_at": "2026-12-14T06:16:04Z",
+     "reliability": "reconnu",
+     "title": "Der FC Bayern München taumelt in die Winterpause"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVA1S0Qxd0otR2VUeUpqcTB0WDU0am1FVjBtUV9ITHNmay1ubG1VTTlPS1FDdFNtcmpoQWJTY1BSaFlZVVVFb016WE9uczliOHMybzgwV0ktVm94eWg0TUZmb3QwLS1uMEcwOFdhMGJLbzRVdlBSZHhId3FKSXlsZFowbGM0eHZJWGxpLTAyRTBCSFVfRmhMbUhBZHF4QnM?oc=5",
+     "media": "Kicker",
+     "published_at": "2026-12-14T06:44:26Z",
+     "reliability": "reconnu",
+     "title": "(k+) Diese grundlegenden Fragen stellen sich jetzt beim FC Bayern"
+    },
+    {
+     "domain": "skysports.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNclItZEQ1YUlFSVdrb2dBTmdEYXdya1ZSSy0zTXJzY2c4N1gxTkxYNlVWTDVKM3NwaEQ2RmVQZjlEejluaVM4MVdPU2JWMk1vRW0wV2Nka3VxWHpRMklCOVBETWZqdVNyUlFyeDVqb2x3ckxzNVZTeENVTDRMd0U4aHVoUGNjMzN6aUFRVVlxd3pBa1N2WnhBcldrbzR5N0l0cjc4Q1RVVDV5QmM0Yk1vQUgwaTlsQXVmb0R0YW5kQlRzaWlhWl96NlFuNGstZmNvSEtoMkhsaEVCZ2xhYTdKMXlpLXplXzRZ?oc=5",
+     "media": "Sky Sports",
+     "published_at": "2026-12-14T09:29:42Z",
+     "reliability": "reconnu",
+     "title": "Lazio win Rome derby and Barcelona are brilliant but Bayern Munich are definitely in crisis - Euro Debrief"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a5198229075607456096-manchester-united-inquiete-fortement-langleterre-le-bayern-senfonce-dans-la-crise",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-14T10:21:43Z",
+     "reliability": "reconnu",
+     "title": "Manchester United inquiète fortement l’Angleterre, le Bayern s’enfonce dans la crise"
+    },
+    {
+     "domain": "apnews.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHd0OURkd2FUZHVBdW9ybGxwX0hyenNHd3NXeTNDUGRmd0t0UTNRNUNNdzJQbEVCZ3kxZ25Bb3RxUTZtTzVyY0pyMzZocFVYNTlqVFJQdUM2ZmVQR1VCWWZWaEdBSE5uZ1hfdl83dFk5ZkFWOVRVQWxhYlFIY2xqSk1rVTRoZURWZW8yalp4NnlkWFRoaVNndnZaazRWdw?oc=5",
+     "media": "AP News",
+     "published_at": "2026-12-14T11:03:00Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich’s decline has been shocking. Injuries alone don’t explain it"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm0xS0V2UzNId1BPM2FoZjFWUkFKbEp0NmJFTzRvNEhnUF9uamw5LTBGWVlpV091c2dVWkRpVDdBeVlXeHBZTmZ3LTRkUlZscFM2aVYzVWxvemlqTUlxQkhhX1VOZ0huWTR2VS1JNlJ2NWdTTy1PSzRFbnZrWUwzeVJFUnduNkVVRlJhQQ?oc=5",
+     "media": "Kicker",
+     "published_at": "2026-12-14T15:55:34Z",
+     "reliability": "reconnu",
+     "title": "(k+) Die größten Probleme - und mögliche Lösungen"
+    },
+    {
+     "domain": "lequipe.fr",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcngybEYxWkNCakhqMmhoR3lqNEdlc2xqNjZYMU9mYXhyaUExOVpnY2tMeVFVR0s5Szh2Z0gyRFFNR3pLSy1zLWQ2c05qcFFDT0xWMHlydEtCRlhuNEJGZnd3S0hoUXJfRWVhNWNhUlBRWV9Xd3VlU3pYMS16Xzd0YWc3WnA3UkVzWFBpeVAzUkNPa3RrVEZVbGw3WVEwM2todEltREc2T1A3ZFh5Q2w0RDVfajB0OUFhYm1kYm53TDhZdk9DN0drRmgyUXdocDBabE1rX3hXbElNbnl5ZHc?oc=5",
+     "media": "L'Équipe",
+     "published_at": "2026-12-14T18:00:44Z",
+     "reliability": "reconnu",
+     "title": "Le pire départ depuis 2020 : c'est quoi le problème au Bayern Munich ?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOajRUaXI0R0diRXNFOTZGYndLQS02NF9jb0xqVm40UGhLRmhVb3VVUk9uNmg5Z1FsWVdoT1RpMzBuUW5wYmxQV29fcGV3YnhjT0FaMUhydXJZSWo4dnNfSDI3eVF6d0tYRm8tSmx2RXBCYTlrdGVEbUZWOEdvcFdjcENlU2hNbndLTDEtVGgyR2RYREVEa0RsQ2FPVkg2OXZ3VDRvNVUwWUstRG1lbnJjYXYtWHdoTmFQTWxTX0c3V0daSDRhenVYN2o0NFQ5cndMdFZnOUZpd0xRRXh5ZjNhVU91QQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-14T19:39:12Z",
+     "reliability": "reconnu",
+     "title": "Des chiffres effrayants dignes d'un relégable : 5 indicateurs qui trahissent la crise du Bayern Munich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVA0b1lCcXQ2cWxqUDNZdkI1T1dQd3FzZzN1X05pLWVQNHBxMjMycl9GOFBRRUczM2JQWXZRSGtoXzdRbDdyblk1Q2FvOHFhaTFQdFJxOGdPX3k0WjJLNmdGVGlQcWw5UzhYaFg1ampMek5GbkNRSzNGcXRxQlVaSjNMTk5Tb05PZnFVT1UxejEwb2tFUWY4LU03S0JsVFJsV3dOOW5pWUs0bUVyanRmNG9KTjB2ZV9IQ0I1QnBIVWZKb3FVWEdIWVJlT0JjTkJUNUJpZ0t3?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-14T19:39:57Z",
+     "reliability": "reconnu",
+     "title": "Numbers of a relegation-threatened side: five indicators that expose Bayern Munich's crisis"
+    }
+   ],
+   "summary_fr": "Cette fois, c'est la crise au Bayern.",
+   "tone": "negatif",
+   "why_fr": "L'installation d'une crise institutionnelle et sportive perturbe la préparation des prochaines échéances."
+  },
+  {
+   "category": "vie_du_groupe",
+   "confirmed": true,
+   "first_date": "2026-12-03T13:12:04Z",
+   "impact": "moyen",
+   "key": "colere-bayern-kimmich",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-27T15:46:45Z",
+   "persons": [
+    "Jamal Musiala",
+    "Joshua Kimmich",
+    "Michael Olise",
+    "Vincent Kompany"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 22,
+   "sources": [
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnBWYXZHQWRNcnRDeGVFaUtKUUlFQzZYaUFEQi1xaHdDajVhUTAyMmxKR1Z6MmxEelBaM1J6MXIzMVd5a1JPU2NFd2RKZm5KSDVXT2RtSTdUcXZZR1pwN2prdWI5R01wMXRJLTFIRl9qX2NfYWFKbzk3VmdtUVp1MDRDbGN3TUtBSmRUR2JVSDVVQkhNNG5KT284NFdTRUNDOC1XQ19MSjk0SnFJUC1lczZZRFdzOWM?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T13:12:04Z",
+     "reliability": "reconnu",
+     "title": "'Everyone knows Jo!' - Bayern Munich launch official appeal over Joshua Kimmich ban as Vincent Kompany reveals surprise captain choice"
+    },
+    {
+     "domain": "mundodeportivo.com",
+     "lang": "es",
+     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261203/1004258787/bayern-recurre-dura-sancion-kimmich.html",
+     "media": "Mundo Deportivo",
+     "published_at": "2026-12-03T14:09:18Z",
+     "reliability": "reconnu",
+     "title": "El Bayern recurre la dura sanción a Kimmich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnV6cTRQVnNGQWN4ZkVkbUhRNmRFcWUtb2VpdFA4ZGw1VnFtSnV3X0ZhQTJvVWh5SFlpbUliVk5GcW5lWTRZb2Q3Znk5VUQtM2NEZjlNM3RBVWt0R0NEWnNfNWlSMDFTNnBBU3U3WjZCQU5tS2NMRUZKYWtYSHpPc1h0bzJhYVhoWmlyV1c1cllnMFVxdTVVTnVCcjFmMzJ4Tl9HdHVqQllYNmZibDVPTEFUVFNxRlFKOWlWbFREY3lYZw?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T06:23:26Z",
+     "reliability": "reconnu",
+     "title": "\"That bothered the bosses\": Bayern Munich reportedly angry with Joshua Kimmich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRWFqQTQwNEw3V0JhZ0ZWeF9yRDVnTVBWWVpwZmNseUlXMFVGamdOSlhfNDJlaUZxb2JWNHFSejJaSGh3SkRaU2VKbEEtcEptNTd5SDFidFdZdTdRandMUGR4LVI0dnhwTHVEOFNwMWNtMGQ1cjhLa0lEZTFmOEc1WW40cTVPeTBQUHNwMFF0Q3dMRnJSMk9HUEt4TG5kVWE2T0ZhVjFXLVpBb1d5SmtwZnhVTldSMmlXNThYTXhNeF81MVZBUkVIbXpnakl3WU02?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T06:36:48Z",
+     "reliability": "reconnu",
+     "title": "« Ils n’aiment pas ça » : pourquoi Joshua Kimmich aurait provoqué la colère du Bayern Munich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHdHbTk2NTVEYXAzOTBuQXpyUVI4c2E1OUhZdEs5b09rNVZoNkQtYU5kdFNCejFJcC1CR0dwenpCZXByVVl4anN4RWdSb3pGdm5vaXowQWhKZWJNR2pFQ1VQOWRxbWNFMFRZNy04UVNDeWdCc1dqNUliSG9QbUN0dWY1anJzUE5OcjJGZUdOOURGbHkycjZfRlZxNVIzOFlrcUJadGV6djA4aGVUUlhjeEFqZzdJaWdtWDlKYW93dmg1amowdVF0dVNPX0JLRkhEWnVv?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T06:37:03Z",
+     "reliability": "reconnu",
+     "title": "\"They don't like that at all\": Why Bayern Munich are said to be furious with Joshua Kimmich"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a609705265330321279-bayern-munich-affaire-musiala-joshua-kimmich-est-en-train-de-mettre-le-feu-en-interne",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-04T19:02:12Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich, affaire Musiala : Joshua Kimmich est en train de mettre le feu en interne"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUxLQklEX25oLXRlSnM5YjhESndzQUU2RmxNR1BUWXoyWXowek9ZUnZ6YU01bFFzeDNmbzZRV24tT1BWQWFDYU96S1ZxVjA5Y0xCeUhUcWNfWldjOHFvcnhUWU1uR1BVV1ZJb2ZYTWpVbjFkRG9TWHhSbHNLalBfa3RvVUUyQlFoZDRDdE1Cbnhfcl9Eb3FOdXZKQ3QtS3JqUFVSX01rMFhqakJSS1M4Q0JB?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-08T05:01:20Z",
+     "reliability": "reconnu",
+     "title": "'Christmas presents are on my list!' - Vincent Kompany shuts down early holiday talk for Joshua Kimmich and makes bold Champions League claim"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblkyNUNuOWNHcHdpd0YzT2s2aGxwR3JxT0JOMG9JeGlwUi1WRGloM0tEQXFFTHZKN04wWkl6dmFxVVFrV1c5R3NqeU5ndHl6QV9SS3hyUGxnUnR6aF9mdGhUdFZBSG1Xb2pVVS03Vk1IX2dsUEc4UmFWa205Z1ZYeElXNUN2cDlhNzBjX1ZheVdVMGd2Q3p4cl9NVklWczI3TnBCb1FiVHE3b2JqQzNjUU43LWQ2VGpQaGhLVmRIZUtON3hhMjg5LVgzMlFmXzY4TzExd0xvQjFZckk3NEZQUWFZUXlvOWlxdTNFc0NmN29Bc1c5cDE1cDRzb1BJZjQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-09T05:08:38Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich news and rumours: Joshua Kimmich hopes for reduced ban after red card"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUU1iMTd4akhrYUhmVEFXYU9sQUtzekJQSHd2SG0xZTRnQXVaWEltTVR3Vng2c2x5d0VLMHRJNjU5WDlzSkk2b2RyazBvT2NFbkJLWGpCSkhPa0RLMjB5OGxIQzc2ZHZlUFVkVGhmeVdOdk9pSDZDdC1lZ3FXZWlja3hzdDFCTExuWFR5VHo5VW05dGRlemRHVFBPaXc3WnRYQzc2dGJKcERfQklhbU1lOXhjSDdvQ0Q4MjZvUTNwY0gxZ0N1eDVSWnM0YXVuN0NUQTBuTnZBZWJYZWZ0OXBRbjI1Q0d5WC1jMzJFZUNfeFk4cVl1RFZQVDhTbDY4YUZOTDlvalg2LVA1TGo3bkhySk90bUtZOHdwZW5fVm5VVEtIc3FMckNQSGNMUkxaNDFJaWc?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-09T05:20:08Z",
+     "reliability": "reconnu",
+     "title": "« Il est clair qu’il doit y avoir une sanction » : Joshua Kimmich espère une réduction de sa suspension après son carton rouge, actualités et rumeurs du Bayern Munich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmJwVXk1UWVaWVY1SXpyLXJZbFJDZUw0SWc5YjVLX0JvVWZ1YkZoVk56UkJaSW42cklOSUc1OHd2dm15UmF6RE82OTRMazNrZ010cGVESThENUdJSmJMMWZPRTJtM0p2a3czS01MOHRnVjZKcGduVzBmVkhMTmFta1JnQjF1Z2p5dEFKMDdseFVjbllNdFFrZW5CS1JwMHlHMUl4d0ZBZHpRRHBndkxXX1pBalFpZDQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-11T09:29:57Z",
+     "reliability": "reconnu",
+     "title": "Prises de bec : Olise provoque la colère des joueurs du Bayern Munich"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEdmZklnUFgyLWpCOHJqQUtPcU9TZzFJUzJpNDdyYl9zeDd1VktWaGszTTVvd0N4RW50RzFUQ0VoZmNrZlFEaDhKOWJTT1FSUTE1alFnRm0wbE5SZXAwSWEzQzdKQVZGdk4yYk40TEM4VmQ4b3dFOWhvNUxQTTVEZ3lVbnFQZjU3dGpnNGtkNGtxR3pnT3VuSXlOa3RxNEpPQnYw?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-11T09:29:59Z",
+     "reliability": "reconnu",
+     "title": "Verbal clashes: Olise angers Bayern Munich team-mates"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTF94YUdIVW9hSkZ3enB0aEo5WGN4RUJ3ejR2c0Zpb25ydnFBVFZKVjc4eVczWlk3VzVlOXB1ZHUzNEJ6WHgwWE1ySEl6d19oUmZJdjZ0SW81cGJDNDI5UWh3SEpBaWNnZk5ieTg4VWhURUE3U19CNFQwcWZQMDY4NnA4MG5zYk85Y1NYS2VtcXVfd0lBWEhRajgzR0l2RGFuVGZZelRUWElCdVNyWmJTZzF4Tkw0MndCa0hxUXZqRlh6VWV3RG92NWlKWm1UZ0FoanU4SEtmU1JESUk?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-27T15:46:42Z",
+     "reliability": "reconnu",
+     "title": "« Il est venu dans mon bureau » : Joshua Kimmich a réclamé des transferts au patron du Bayern Munich"
+    }
+   ],
+   "summary_fr": "Joshua Kimmich aurait provoqué la colère du Bayern Munich.",
+   "tone": "negatif",
+   "why_fr": "Un conflit interne impliquant un milieu de terrain majeur peut affecter la concentration de l'équipe."
+  },
+  {
+   "category": "contrat_transfert",
+   "confirmed": true,
+   "first_date": "2026-12-02T07:45:00Z",
+   "impact": "moyen",
+   "key": "mouvements-mercato-bayern",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-27T08:38:51Z",
+   "persons": [
+    "Dayot Upamecano",
+    "Eric Maxim Choupo-Moting",
+    "Güther",
+    "Herbert Hainer",
+    "Ismael Saibari",
+    "Jan-Christian Dreesen",
+    "Joshua Zirkzee",
+    "Max Eberl",
+    "Nicolo Tresoldi",
+    "Robert Lewandowski",
+    "Sacha Boey",
+    "Victor Osimhen",
+    "Vincent Kompany"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 58,
+   "sources": [
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWNyemdoNWZsNG1DVzZsMGM5ZndoTWJudm4zUkRZWk9vMV8zMDZVMUlTUHdCLW1obkh2cE0xQzZvUVV4c254ODhndFNDd1R2d21XcUpzb2tzZ0d0T2YyYkJVRHFMVnJacUtlckZ2TlhIWnV0bU9ud3hlajNqRGdxRXJhTWNiVVBmdFJsbTFrR01FNi1lMGttTUhQcWNtd3laUm5MTnptY3VxZw?oc=5",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-02T07:45:00Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich a une nouvelle priorité pour son attaque"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://www.kicker.de/das-thema-tresoldi-und-die-perspektive-beim-fc-bayern-1277549/artikel",
+     "media": "Kicker",
+     "published_at": "2026-12-03T17:05:11Z",
+     "reliability": "reconnu",
+     "title": "Das Thema Tresoldi - und die Perspektive beim FC Bayern"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1VITnpvUl9GVUc3TXdBNDI5eFVCZUVMRkFSdTFTSERYN05kdHh3R1lfLXotOWRhMUQ4OF9KWm02QTlHTTV2RWxaVGxCb0JsVnFfZU8tNHFFZ2UwRDFKcE1QSkYwLUgxZDVXM0JVQzRySXowUUN5UFZlWmtzX3VPVnJ1eG5tY2JLUS1QWGM2TE9IbGl2S2RTV1ZIQS1ELU01Yy1oVGhuMjFUeHhMXzFFdHVCQ3hXd19uanU4UlRqWGdPaVlNNFAzT0JrdlpSVnhEX3c?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T19:17:20Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich en contact avec une pépite de Liverpool et choisit son futur attaquant"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm9RQnJGYTJ6aC1LSkpicjIwQUFnX2diMl9Ic2NoRFlHNUdTMGY4ZkNydlhlNjZqN0ZDejZoYUpaUV9KRkFIMnJOclpJZmZrcGJuYnMwRHEtRFY5M0cwMUc1R25YTndtLUxmSnFycEtXTTA2cUFpQThiaXgtazFPMHdES29PUW5qQjVNTl9EdC1EV2dDSTVzWm5yTVV0UVoxVWN6WURDOUh1Wmt4WWRaSjNpY0VXUDhBdXN2Ug?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T19:17:44Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich in contact with Liverpool star and pick their new striker"
+    },
+    {
+     "domain": "kicker.de",
+     "lang": "de",
+     "link": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel",
+     "media": "Kicker",
+     "published_at": "2026-12-03T19:21:03Z",
+     "reliability": "reconnu",
+     "title": "FC Bayern will Union-Juwel Güther verpflichten"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2IwUzNBdW9jVXVxVnVIV2dJZVlTNnhvM1lyU1d6LUNObk5najNZVDdoQlpoOGg0bi1sOEpvWkRlYmR3Y2RHMHdCZ1dsQWVNemFqaC1YMFdzSFl0cllGVmhYUUhERHBPSDUxdzgxNmsweHBCZjhVUDBuT1FWVHJ2VFRxVUQ1WFkxVy1rS3N5bC14SFNFaGU0VWF5YnVIR3Q4YVpSdzZaTVBhaDJOeFk1cy1PUjNMSXBSeEpIZ1k2SE1ENzhyZXJIQmVOSzBTbGVyWDZJeEZRVUh4alE?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T20:30:00Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern discute de Nicolo Tresoldi : pourquoi son transfert pourrait malgré tout avoir du sens"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNFJ5VHBIZU9CRE9XcmlGa3lEcUdReHcybXhkaU9FRTV2YnBTMkVIY19mSVo5dDRNbFA5Tk9KTHZwdWpib2VBRWI3aURmZVFiY21QU0JkZm5qMHN5WDFRODdNM3MxaWw5S0tMNGV2azVGSnNhZ3pKQ0syN2VoN1EzX0dhR0RxbWhiNTAxYkVYV19JbU5FS0dJV2NxOEZrNmZ0dmhCOHM3VnFoWDVLcXJ6cHMtQWxxOUNjd3ZFcUNycGtTOG4tdFRhZ3RDM2I3cTB2YkxqWExnTlF2MkZpY09LR1FSZWE?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T20:37:32Z",
+     "reliability": "reconnu",
+     "title": "Le nom de Nicolo Tresoldi surgit partout autour du Bayern Munich : mais pourquoi partirait-il cet hiver ?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT3JCR0xub3dONjZqd0R5TERJc192T291aDJKRlJoZElTT2dYYXlqWl9iNlhfMFZnc196aWttMm9ndzZteFRfdFlzVlZhcy1MMXJGRl9rMVdEQVh6RkpRVGxtYk1xOG5NSVhScEYtWHFLLWI5TWdFSW5NR1cwYk1ldXhldzBjNmFiSWNyaHdiYXB0eUFUdllkZmlOSW9tc2pNQ1FZWmxoSHBLVVdQdGtTVVV3ZnNRWTJpLWgzRFBBeWw2QkFMZXBsRHJRVFdzeUhLTGQyU1pxbzdyRmhw?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T20:37:32Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich s’intéresse à Nicolo Tresoldi, mais pourquoi l’attaquant partirait-il cet hiver ?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEdFekM5TGEtY3hlbjJNWlhIRGdoZVVEd29WZ2dtaC1YNWVNOGZNazhRMVB1SkR1bmNUNE1yX2FTcWJwa2VXQ0xURHg3a2cySFJ0dEZCcFIwVUl1ZG1RMEQ2STZkalgwODVPR1ZjUG5WZUM1WldZNUJ4YjNEdmZ6cl9ERUJ5OFEwa0hXWHlodXY1Z0FzZVJJb2tXTmhrMWJmWWdiaHBiZnF1OGpGNGpEN3ZJSmxUM1NMcVRWck5XVkUzN1dOd0RhWDljcGxBS0RtenRha0dheUNfTC0t?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-03T20:45:00Z",
+     "reliability": "reconnu",
+     "title": "Le nom de Nicolo Tresoldi revient partout au Bayern Munich, mais pourquoi partirait-il cet hiver ?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObEtxcGxfZXl3d3dVLUhhUmkxeno3bVdoZkRnV1R6RlM5TmVsSmdHcjV1aV9fME5nN3k2M3Exa1pIWTE3YUN2eC1vTXNKYkNobmN2cE9FMkptTHgtQWt0Wmstdm5kTUF3Y2I2dF9jMDl0bW1VbWJfcFFDdHZ5OThNcGh3VlVwQl9lQmFGOFlNS0JhV2M0b3VndmFXOExjN3QwR2tjaXFmc29tdl9TUEZ6U19fUmJBczhNQlh5czdzdzR0Q3ozeHRvSjFWeUxGNU9oS0JTaDJJWkJCUFNpSVlGc1VSWlRGNjZqaXBoRmlhN19vaWVjaGdvM2RZeVdnUFZna3c?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T05:33:03Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern tient peut-être son futur numéro 10 ! Un joyau de la DFB arrivera-t-il dès janvier ? | Goal.com Français"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSWg4aUx0cXFIWWJLWWo3Y29yUXI2ZjUxZGFzVnlOLWhNdnRuampoT29Fb0hFRk11elN2cXlqNzRDVGRoZ3k5VEFYc1pqNm9CUDFmZzVuUzVFQ3BpanNWRlF2LS1YX3FtQ1lJcGU1YTBtR1A5T1FsemlaQ0E1enBVUm1zRTJTajZHWlBYNHZDaTNnaWhlRnVNMlB4TzBjLXdpWDEzVkhuMXp3VG9lTnZPM2ZLOVJ6TkN2N0I2UHdUbHB0anJ1UHAyR2FVTnQ5UF9XUEdIaDdIaDdUYVhfdExtM0c1czMtcmxQWU1GNWhZOXVoRGFTTEdrTEx2RDQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T05:33:11Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich eye future No. 10: Could Germany youth talent join in January?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONnJndUZ4LVo5SzBCN1NjVlNaUGlZTVZZZEFEdFd1akRFWmF2MTlFbEV0R2lqQVdZekw2aUpRc1NyOVRLVmFvRTNHNW5KblA3bXF2MTVib2xOZWZzbm0xWDgtT2cwSG1UVUdQWkNNMTNwR2VuRUNYR01JVWdWRUFiTzB3ODFMLVV4R1hmV2JzM2g0TXVXekhJS2dHeGZrMEh1UXIxMVAxQnFXbjhfQ0xVNnZPUHVERDgxcnQ0d0VTLU9EMDVMbUs5S0NTZ1AyQjFjbHZLcmI4RVBtUlJvbzRBQy13UFB6R0MtOXpmamVDN0NrUk0?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-04T05:37:21Z",
+     "reliability": "reconnu",
+     "title": "Wechsel schon im Winter? FC Bayern München buhlt angeblich intensiv um Supertalent von Bundesligakonkurrent"
+    }
+   ],
+   "summary_fr": "Rebondissement dans le mercato du Bayern Munich.",
+   "tone": "neutre",
+   "why_fr": "La perspective de se renforcer cet hiver face aux nombreuses blessures peut influencer directement les performances de l'équipe."
+  },
+  {
+   "category": "contrat_transfert",
+   "confirmed": true,
+   "first_date": "2026-12-20T10:11:11Z",
+   "impact": "faible",
+   "key": "rumeur-transfert-rio-ngumoha",
+   "kind": "interprétation IA d'après les titres",
+   "last_date": "2026-12-27T07:47:27Z",
+   "persons": [
+    "Andoni Iraola",
+    "Dietmar Hamann",
+    "Lennart Karl",
+    "Rio Ngumoha"
+   ],
+   "reliability": "bonne (plusieurs médias reconnus)",
+   "source_count": 24,
+   "sources": [
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWjNaV3pIeThZT3F6c2IzM3ExMnB1aWlfTG1uQTFoUUhhQV95cTR0NGhmNGxsM3hiN19LVnFoY1FGVzE1cHZSTWhSN2NhOFB3OVVGYmpYbVR1bTFUZE90dVJFTTdIRDA3eFJSQ2t3cFJZdWJ4MEVieFRkVEdXWWw3NFp3Y091VktRVkdadkZoaVIwdDFXZEdva0V0d3E2MHVrVE5sZE9XNkhRc05SdklHZm9LZmQ4X0ZmYWJ3N1N3RlFlUTRQbmpGRlRndXNPSUY2dHl1TQ?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-20T10:11:11Z",
+     "reliability": "reconnu",
+     "title": "Liverpool : Andoni Iraola adresse un message clair au Bayern Munich au sujet de Rio Ngumoha"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTJoT1ROb3Q5RFkwUGxWVlpGRFBhT1JlVUpGUEQtTXV3VjNqbHFJNzZVZHZrSVFDeGhjMnV1dlZ6SmhaVk50Q1Y0WDN1ZmtDSWRNSlJSY0pIZ3VvTFRKR1JiRFI5RXdoR0FVUjdobXBHUDdxWUIwOXZMX0lnVS1lV2ZFd0NacGF6QVdXTXgwdVRXVkVlRnpxMzFsYl9VNHhpbzVIZVUxTE04c1E4bVNB?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-20T10:11:11Z",
+     "reliability": "reconnu",
+     "title": "Liverpool boss Andoni Iraola sends clear message to Bayern Munich over Rio Ngumoha transfer interest"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-mette-occhi-ngumoha-liverpool-muro-prepara-rinnovo-2306144",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-21T19:41:28Z",
+     "reliability": "reconnu",
+     "title": "Il Bayern Monaco mette gli occhi su Ngumoha, ma il Liverpool fa muro e prepara il rinnovo"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a6904229825120016376-le-bayern-munich-pousse-a-fond-pour-recruter-rio-ngumoha",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-22T07:48:04Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich pousse à fond pour recruter Rio Ngumoha"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3A4VUhPRWZFRm9yd3o2VEFGdUVET1lJVVNqMk9jQVltWjF0d0pseUNUNkIzTUR0SFpZd1owQVBOdzYydGRnYlVpN0JVdVZhWHpxa1JuMm1PU2wtaGR5VHd3dmtmSzNreWxuV21tTDNjWmJWbF8yQy1mdnRlelRzQkp5Z3g0UzVmc1JtUU5tSEM5ald6ZHI1WmZBSWk5UmZzOEYwUHVvNjZrbENkaEE?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-22T11:30:21Z",
+     "reliability": "reconnu",
+     "title": "Bayern Munich plot January raid for Liverpool starlet Rio Ngumoha as personal terms agreed"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeW9SRTVIcnF1Xy1USWc1ZDlhRkg0NUVvMGFBV0ZMYzNuWVZ4NGFacGVTUGJVUDFKWTJWTFNEdlJVc19SREI2SGlrZWxrMjVTWmdEZmQ1bC1VdnVjUDQxOEVWU3hlcXpfOFhZOGhRbGNtTFRKNkZ5c2liRFhiczZXcldwRUhVSVBWeC1zOEdpZGszM2F5UFQwWGNQek9fZXpaQVY4em5CdUdUUkRaVUQwRG04d1ExcjdRQkcwbjBKYnhfbGt5TVNFUDJZYThOWEM2LUg3ZFE5ZGF4d1loS2ZVekNILXJlQmthSWJJb3pxSUFuNExn?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-22T11:37:48Z",
+     "reliability": "reconnu",
+     "title": "Le Bayern Munich vise le jeune Rio Ngumoha de Liverpool dès janvier, accord trouvé sur les conditions personnelles"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "de",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0NVQzVzb0VHSkZrY2RGbnpicEU1OXNPeU9QWjdaV1dxdWJNTlJiNURtSk5wdU9SNXYtZTdXam1qeUlma3JtbmZweHVzMmx6NmFXQVFETWNzOVI0THhPcUxLaEpzYW9aSDNyVERDWGZNMnhIRU1PVUxHNHVGYm5zR2NEYUZ2U3F2aHo4SXB6ZVVkZHo5QjJaMDY3SXRrTXo2bWt3YTFqbm1FajRHMlh0UmtQY0tleXdRWnhUcml0QzRDMkdNaF9kSl9tWHN4VnZ5UkhxemMtT0x6VW5ZY19oSDdHb3RNZVk?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-22T17:34:19Z",
+     "reliability": "reconnu",
+     "title": "\"Erst der Anfang einer großen Reise!\" Wird der FC Bayern im Transferpoker von Ngumoha nur ausgenutzt?"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "fr",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRFF4Z2xRdkxYeEJMVFpFbjNqaTdJRC1wMGNkeEpMWFphRkRGbUFEbHo2WUQ3bmdyTXp6ajhHVEkzUzdBeWVmQ3lrSjFLRlhJR2k2Vjdvd29yWUtaeTJua2FLaFJPWGpqYUFhbk92djNxZVVMamJZR2gyMFl6bTkybmlXZ2xDN2Fzb0d2R3lwTlFfcE9XbzhCcWkwam9yekY5YmE4MjNHTGF1TE1wdFdvRGE5Ry1Nekh4aWVhZVZtR2lTZlRiZi1IS3hvNGhuTjhWZEtPT2FSaXhHc3lVUDNhQXVhZWFPb2xNbEtSRmR0WUJjZmlUNWMxMmdNR0hBbGM?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-22T17:34:19Z",
+     "reliability": "reconnu",
+     "title": "Rio Ngumoha fait des déclarations qui interpellent : le Bayern Munich sans espoir ? | Goal.com Français"
+    },
+    {
+     "domain": "goal.com",
+     "lang": "en",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbC1rTk1SZWRzc1kzVnNTUS11bnNPRFdXb2hLdjVFN1pjMUxxQW9SS2ZYMDJzaFZnaXZFZDlyLWdCZE5LVGFUY2dDMk5EeWJOSm42akdUdWhfZWxDWnl1cDllMGJLdzZ6d2trQnpxcWpNTUdCLURqVFlGNnNLbkxwVHg3ODNXLTU1dFVGQlBXbmpVNXpLdC1iYjhuY0RHUUxBRDZ3VjJYUFVJaUxQM1NLZUVWZlIzaU9lTFNoVkhkWFpodW10UnlsR3R2R2hCNk5YSUl5TG5YVkJqV0ZRNFZ2YkxROXc1dDJ3OWx4VlpRMWJyM3BnLVE?oc=5",
+     "media": "Goal.com",
+     "published_at": "2026-12-22T17:41:55Z",
+     "reliability": "reconnu",
+     "title": "Liverpool's Rio Ngumoha makes striking comments: Are Bayern Munich out of the running for their top transfer target?"
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-22T17:58:12Z",
+     "reliability": "reconnu",
+     "title": "JT Foot Mercato : le Bayern fonce sur Rio Ngumoha"
+    },
+    {
+     "domain": "tuttomercatoweb.com",
+     "lang": "it",
+     "link": "https://www.tuttomercatoweb.com/calcio-estero/ngumoha-allontana-bayern-monaco-voglio-vincere-premier-champions-liverpool-2306521",
+     "media": "TuttoMercatoWeb",
+     "published_at": "2026-12-23T00:26:52Z",
+     "reliability": "reconnu",
+     "title": "Ngumoha allontana il Bayern Monaco: \"Voglio vincere Premier e Champions col Liverpool\""
+    },
+    {
+     "domain": "footmercato.net",
+     "lang": "fr",
+     "link": "https://www.footmercato.net/a8004884840047862714-liverpool-la-declaration-de-rio-ngumoha-qui-climatise-le-bayern-munich",
+     "media": "Foot Mercato",
+     "published_at": "2026-12-23T11:25:31Z",
+     "reliability": "reconnu",
+     "title": "Liverpool : la déclaration de Rio Ngumoha qui climatise le Bayern Munich"
+    }
+   ],
+   "summary_fr": "Dietmar Hamann est irrité par l'intérêt du FC Bayern pour Rio Ngumoha.",
+   "tone": "negatif",
+   "why_fr": "La critique d'un ancien joueur sur la politique de recrutement des jeunes n'impacte pas directement le terrain."
+  },
+  {
    "category": "declaration",
    "confirmed": false,
    "first_date": "2026-12-26T14:00:54Z",
@@ -1078,134 +1733,6 @@
    "why_fr": "Cette distinction individuelle récompense la forme de l'attaquant mais ne modifie pas directement la dynamique collective."
   },
   {
-   "category": "contrat_transfert",
-   "confirmed": true,
-   "first_date": "2026-12-20T10:11:11Z",
-   "impact": "faible",
-   "key": "rumeur-transfert-rio-ngumoha",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-24T07:42:36Z",
-   "persons": [
-    "Andoni Iraola",
-    "Rio Ngumoha"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 19,
-   "sources": [
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWjNaV3pIeThZT3F6c2IzM3ExMnB1aWlfTG1uQTFoUUhhQV95cTR0NGhmNGxsM3hiN19LVnFoY1FGVzE1cHZSTWhSN2NhOFB3OVVGYmpYbVR1bTFUZE90dVJFTTdIRDA3eFJSQ2t3cFJZdWJ4MEVieFRkVEdXWWw3NFp3Y091VktRVkdadkZoaVIwdDFXZEdva0V0d3E2MHVrVE5sZE9XNkhRc05SdklHZm9LZmQ4X0ZmYWJ3N1N3RlFlUTRQbmpGRlRndXNPSUY2dHl1TQ?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-20T10:11:11Z",
-     "reliability": "reconnu",
-     "title": "Liverpool : Andoni Iraola adresse un message clair au Bayern Munich au sujet de Rio Ngumoha"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWTJoT1ROb3Q5RFkwUGxWVlpGRFBhT1JlVUpGUEQtTXV3VjNqbHFJNzZVZHZrSVFDeGhjMnV1dlZ6SmhaVk50Q1Y0WDN1ZmtDSWRNSlJSY0pIZ3VvTFRKR1JiRFI5RXdoR0FVUjdobXBHUDdxWUIwOXZMX0lnVS1lV2ZFd0NacGF6QVdXTXgwdVRXVkVlRnpxMzFsYl9VNHhpbzVIZVUxTE04c1E4bVNB?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-20T10:11:11Z",
-     "reliability": "reconnu",
-     "title": "Liverpool boss Andoni Iraola sends clear message to Bayern Munich over Rio Ngumoha transfer interest"
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/bayern-monaco-mette-occhi-ngumoha-liverpool-muro-prepara-rinnovo-2306144",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-21T19:41:28Z",
-     "reliability": "reconnu",
-     "title": "Il Bayern Monaco mette gli occhi su Ngumoha, ma il Liverpool fa muro e prepara il rinnovo"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a6904229825120016376-le-bayern-munich-pousse-a-fond-pour-recruter-rio-ngumoha",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-22T07:48:04Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich pousse à fond pour recruter Rio Ngumoha"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN3A4VUhPRWZFRm9yd3o2VEFGdUVET1lJVVNqMk9jQVltWjF0d0pseUNUNkIzTUR0SFpZd1owQVBOdzYydGRnYlVpN0JVdVZhWHpxa1JuMm1PU2wtaGR5VHd3dmtmSzNreWxuV21tTDNjWmJWbF8yQy1mdnRlelRzQkp5Z3g0UzVmc1JtUU5tSEM5ald6ZHI1WmZBSWk5UmZzOEYwUHVvNjZrbENkaEE?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-22T11:30:21Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich plot January raid for Liverpool starlet Rio Ngumoha as personal terms agreed"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeW9SRTVIcnF1Xy1USWc1ZDlhRkg0NUVvMGFBV0ZMYzNuWVZ4NGFacGVTUGJVUDFKWTJWTFNEdlJVc19SREI2SGlrZWxrMjVTWmdEZmQ1bC1VdnVjUDQxOEVWU3hlcXpfOFhZOGhRbGNtTFRKNkZ5c2liRFhiczZXcldwRUhVSVBWeC1zOEdpZGszM2F5UFQwWGNQek9fZXpaQVY4em5CdUdUUkRaVUQwRG04d1ExcjdRQkcwbjBKYnhfbGt5TVNFUDJZYThOWEM2LUg3ZFE5ZGF4d1loS2ZVekNILXJlQmthSWJJb3pxSUFuNExn?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-22T11:37:48Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich vise le jeune Rio Ngumoha de Liverpool dès janvier, accord trouvé sur les conditions personnelles"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0NVQzVzb0VHSkZrY2RGbnpicEU1OXNPeU9QWjdaV1dxdWJNTlJiNURtSk5wdU9SNXYtZTdXam1qeUlma3JtbmZweHVzMmx6NmFXQVFETWNzOVI0THhPcUxLaEpzYW9aSDNyVERDWGZNMnhIRU1PVUxHNHVGYm5zR2NEYUZ2U3F2aHo4SXB6ZVVkZHo5QjJaMDY3SXRrTXo2bWt3YTFqbm1FajRHMlh0UmtQY0tleXdRWnhUcml0QzRDMkdNaF9kSl9tWHN4VnZ5UkhxemMtT0x6VW5ZY19oSDdHb3RNZVk?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-22T17:34:19Z",
-     "reliability": "reconnu",
-     "title": "\"Erst der Anfang einer großen Reise!\" Wird der FC Bayern im Transferpoker von Ngumoha nur ausgenutzt?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRFF4Z2xRdkxYeEJMVFpFbjNqaTdJRC1wMGNkeEpMWFphRkRGbUFEbHo2WUQ3bmdyTXp6ajhHVEkzUzdBeWVmQ3lrSjFLRlhJR2k2Vjdvd29yWUtaeTJua2FLaFJPWGpqYUFhbk92djNxZVVMamJZR2gyMFl6bTkybmlXZ2xDN2Fzb0d2R3lwTlFfcE9XbzhCcWkwam9yekY5YmE4MjNHTGF1TE1wdFdvRGE5Ry1Nekh4aWVhZVZtR2lTZlRiZi1IS3hvNGhuTjhWZEtPT2FSaXhHc3lVUDNhQXVhZWFPb2xNbEtSRmR0WUJjZmlUNWMxMmdNR0hBbGM?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-22T17:34:19Z",
-     "reliability": "reconnu",
-     "title": "Rio Ngumoha fait des déclarations qui interpellent : le Bayern Munich sans espoir ? | Goal.com Français"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbC1rTk1SZWRzc1kzVnNTUS11bnNPRFdXb2hLdjVFN1pjMUxxQW9SS2ZYMDJzaFZnaXZFZDlyLWdCZE5LVGFUY2dDMk5EeWJOSm42akdUdWhfZWxDWnl1cDllMGJLdzZ6d2trQnpxcWpNTUdCLURqVFlGNnNLbkxwVHg3ODNXLTU1dFVGQlBXbmpVNXpLdC1iYjhuY0RHUUxBRDZ3VjJYUFVJaUxQM1NLZUVWZlIzaU9lTFNoVkhkWFpodW10UnlsR3R2R2hCNk5YSUl5TG5YVkJqV0ZRNFZ2YkxROXc1dDJ3OWx4VlpRMWJyM3BnLVE?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-22T17:41:55Z",
-     "reliability": "reconnu",
-     "title": "Liverpool's Rio Ngumoha makes striking comments: Are Bayern Munich out of the running for their top transfer target?"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-22T17:58:12Z",
-     "reliability": "reconnu",
-     "title": "JT Foot Mercato : le Bayern fonce sur Rio Ngumoha"
-    },
-    {
-     "domain": "tuttomercatoweb.com",
-     "lang": "it",
-     "link": "https://www.tuttomercatoweb.com/calcio-estero/ngumoha-allontana-bayern-monaco-voglio-vincere-premier-champions-liverpool-2306521",
-     "media": "TuttoMercatoWeb",
-     "published_at": "2026-12-23T00:26:52Z",
-     "reliability": "reconnu",
-     "title": "Ngumoha allontana il Bayern Monaco: \"Voglio vincere Premier e Champions col Liverpool\""
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a8004884840047862714-liverpool-la-declaration-de-rio-ngumoha-qui-climatise-le-bayern-munich",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-23T11:25:31Z",
-     "reliability": "reconnu",
-     "title": "Liverpool : la déclaration de Rio Ngumoha qui climatise le Bayern Munich"
-    }
-   ],
-   "summary_fr": "Le Bayern Munich intensifie ses efforts pour recruter Rio Ngumoha de Liverpool.",
-   "tone": "neutre",
-   "why_fr": "Il s'agit de négociations de mercato en cours sans conséquence immédiate sur le terrain."
-  },
-  {
    "category": "blessure",
    "confirmed": true,
    "first_date": "2026-12-15T09:19:10Z",
@@ -1351,145 +1878,6 @@
    "summary_fr": "Jonathan Tah critique la direction du Bayern à propos de Musiala et estime qu'elle pourrait s'excuser.",
    "tone": "negatif",
    "why_fr": "Cette prise de position publique d'un cadre met en lumière des tensions internes entre les joueurs et la direction au sujet d'un joueur clé."
-  },
-  {
-   "category": "contrat_transfert",
-   "confirmed": true,
-   "first_date": "2026-12-02T07:45:00Z",
-   "impact": "moyen",
-   "key": "mouvements-mercato-bayern",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-23T11:02:34Z",
-   "persons": [
-    "Dayot Upamecano",
-    "Eric Maxim Choupo-Moting",
-    "Güther",
-    "Herbert Hainer",
-    "Ismael Saibari",
-    "Jan-Christian Dreesen",
-    "Joshua Zirkzee",
-    "Max Eberl",
-    "Nicolò Tresoldi",
-    "Robert Lewandowski",
-    "Sacha Boey",
-    "Victor Osimhen",
-    "Vincent Kompany"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 57,
-   "sources": [
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUWNyemdoNWZsNG1DVzZsMGM5ZndoTWJudm4zUkRZWk9vMV8zMDZVMUlTUHdCLW1obkh2cE0xQzZvUVV4c254ODhndFNDd1R2d21XcUpzb2tzZ0d0T2YyYkJVRHFMVnJacUtlckZ2TlhIWnV0bU9ud3hlajNqRGdxRXJhTWNiVVBmdFJsbTFrR01FNi1lMGttTUhQcWNtd3laUm5MTnptY3VxZw?oc=5",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-02T07:45:00Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich a une nouvelle priorité pour son attaque"
-    },
-    {
-     "domain": "kicker.de",
-     "lang": "de",
-     "link": "https://www.kicker.de/das-thema-tresoldi-und-die-perspektive-beim-fc-bayern-1277549/artikel",
-     "media": "Kicker",
-     "published_at": "2026-12-03T17:05:11Z",
-     "reliability": "reconnu",
-     "title": "Das Thema Tresoldi - und die Perspektive beim FC Bayern"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa1VITnpvUl9GVUc3TXdBNDI5eFVCZUVMRkFSdTFTSERYN05kdHh3R1lfLXotOWRhMUQ4OF9KWm02QTlHTTV2RWxaVGxCb0JsVnFfZU8tNHFFZ2UwRDFKcE1QSkYwLUgxZDVXM0JVQzRySXowUUN5UFZlWmtzX3VPVnJ1eG5tY2JLUS1QWGM2TE9IbGl2S2RTV1ZIQS1ELU01Yy1oVGhuMjFUeHhMXzFFdHVCQ3hXd19uanU4UlRqWGdPaVlNNFAzT0JrdlpSVnhEX3c?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T19:17:20Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich en contact avec une pépite de Liverpool et choisit son futur attaquant"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNm9RQnJGYTJ6aC1LSkpicjIwQUFnX2diMl9Ic2NoRFlHNUdTMGY4ZkNydlhlNjZqN0ZDejZoYUpaUV9KRkFIMnJOclpJZmZrcGJuYnMwRHEtRFY5M0cwMUc1R25YTndtLUxmSnFycEtXTTA2cUFpQThiaXgtazFPMHdES29PUW5qQjVNTl9EdC1EV2dDSTVzWm5yTVV0UVoxVWN6WURDOUh1Wmt4WWRaSjNpY0VXUDhBdXN2Ug?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T19:17:44Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich in contact with Liverpool star and pick their new striker"
-    },
-    {
-     "domain": "kicker.de",
-     "lang": "de",
-     "link": "https://www.kicker.de/fc-bayern-will-union-juwel-guether-verpflichten-1277605/artikel",
-     "media": "Kicker",
-     "published_at": "2026-12-03T19:21:03Z",
-     "reliability": "reconnu",
-     "title": "FC Bayern will Union-Juwel Güther verpflichten"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2IwUzNBdW9jVXVxVnVIV2dJZVlTNnhvM1lyU1d6LUNObk5najNZVDdoQlpoOGg0bi1sOEpvWkRlYmR3Y2RHMHdCZ1dsQWVNemFqaC1YMFdzSFl0cllGVmhYUUhERHBPSDUxdzgxNmsweHBCZjhVUDBuT1FWVHJ2VFRxVUQ1WFkxVy1rS3N5bC14SFNFaGU0VWF5YnVIR3Q4YVpSdzZaTVBhaDJOeFk1cy1PUjNMSXBSeEpIZ1k2SE1ENzhyZXJIQmVOSzBTbGVyWDZJeEZRVUh4alE?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T20:30:00Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern discute de Nicolo Tresoldi : pourquoi son transfert pourrait malgré tout avoir du sens"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNFJ5VHBIZU9CRE9XcmlGa3lEcUdReHcybXhkaU9FRTV2YnBTMkVIY19mSVo5dDRNbFA5Tk9KTHZwdWpib2VBRWI3aURmZVFiY21QU0JkZm5qMHN5WDFRODdNM3MxaWw5S0tMNGV2azVGSnNhZ3pKQ0syN2VoN1EzX0dhR0RxbWhiNTAxYkVYV19JbU5FS0dJV2NxOEZrNmZ0dmhCOHM3VnFoWDVLcXJ6cHMtQWxxOUNjd3ZFcUNycGtTOG4tdFRhZ3RDM2I3cTB2YkxqWExnTlF2MkZpY09LR1FSZWE?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T20:37:32Z",
-     "reliability": "reconnu",
-     "title": "Le nom de Nicolo Tresoldi surgit partout autour du Bayern Munich : mais pourquoi partirait-il cet hiver ?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT3JCR0xub3dONjZqd0R5TERJc192T291aDJKRlJoZElTT2dYYXlqWl9iNlhfMFZnc196aWttMm9ndzZteFRfdFlzVlZhcy1MMXJGRl9rMVdEQVh6RkpRVGxtYk1xOG5NSVhScEYtWHFLLWI5TWdFSW5NR1cwYk1ldXhldzBjNmFiSWNyaHdiYXB0eUFUdllkZmlOSW9tc2pNQ1FZWmxoSHBLVVdQdGtTVVV3ZnNRWTJpLWgzRFBBeWw2QkFMZXBsRHJRVFdzeUhLTGQyU1pxbzdyRmhw?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T20:37:32Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich s’intéresse à Nicolo Tresoldi, mais pourquoi l’attaquant partirait-il cet hiver ?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWEdFekM5TGEtY3hlbjJNWlhIRGdoZVVEd29WZ2dtaC1YNWVNOGZNazhRMVB1SkR1bmNUNE1yX2FTcWJwa2VXQ0xURHg3a2cySFJ0dEZCcFIwVUl1ZG1RMEQ2STZkalgwODVPR1ZjUG5WZUM1WldZNUJ4YjNEdmZ6cl9ERUJ5OFEwa0hXWHlodXY1Z0FzZVJJb2tXTmhrMWJmWWdiaHBiZnF1OGpGNGpEN3ZJSmxUM1NMcVRWck5XVkUzN1dOd0RhWDljcGxBS0RtenRha0dheUNfTC0t?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T20:45:00Z",
-     "reliability": "reconnu",
-     "title": "Le nom de Nicolo Tresoldi revient partout au Bayern Munich, mais pourquoi partirait-il cet hiver ?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObEtxcGxfZXl3d3dVLUhhUmkxeno3bVdoZkRnV1R6RlM5TmVsSmdHcjV1aV9fME5nN3k2M3Exa1pIWTE3YUN2eC1vTXNKYkNobmN2cE9FMkptTHgtQWt0Wmstdm5kTUF3Y2I2dF9jMDl0bW1VbWJfcFFDdHZ5OThNcGh3VlVwQl9lQmFGOFlNS0JhV2M0b3VndmFXOExjN3QwR2tjaXFmc29tdl9TUEZ6U19fUmJBczhNQlh5czdzdzR0Q3ozeHRvSjFWeUxGNU9oS0JTaDJJWkJCUFNpSVlGc1VSWlRGNjZqaXBoRmlhN19vaWVjaGdvM2RZeVdnUFZna3c?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T05:33:03Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern tient peut-être son futur numéro 10 ! Un joyau de la DFB arrivera-t-il dès janvier ? | Goal.com Français"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSWg4aUx0cXFIWWJLWWo3Y29yUXI2ZjUxZGFzVnlOLWhNdnRuampoT29Fb0hFRk11elN2cXlqNzRDVGRoZ3k5VEFYc1pqNm9CUDFmZzVuUzVFQ3BpanNWRlF2LS1YX3FtQ1lJcGU1YTBtR1A5T1FsemlaQ0E1enBVUm1zRTJTajZHWlBYNHZDaTNnaWhlRnVNMlB4TzBjLXdpWDEzVkhuMXp3VG9lTnZPM2ZLOVJ6TkN2N0I2UHdUbHB0anJ1UHAyR2FVTnQ5UF9XUEdIaDdIaDdUYVhfdExtM0c1czMtcmxQWU1GNWhZOXVoRGFTTEdrTEx2RDQ?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T05:33:11Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich eye future No. 10: Could Germany youth talent join in January?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONnJndUZ4LVo5SzBCN1NjVlNaUGlZTVZZZEFEdFd1akRFWmF2MTlFbEV0R2lqQVdZekw2aUpRc1NyOVRLVmFvRTNHNW5KblA3bXF2MTVib2xOZWZzbm0xWDgtT2cwSG1UVUdQWkNNMTNwR2VuRUNYR01JVWdWRUFiTzB3ODFMLVV4R1hmV2JzM2g0TXVXekhJS2dHeGZrMEh1UXIxMVAxQnFXbjhfQ0xVNnZPUHVERDgxcnQ0d0VTLU9EMDVMbUs5S0NTZ1AyQjFjbHZLcmI4RVBtUlJvbzRBQy13UFB6R0MtOXpmamVDN0NrUk0?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T05:37:21Z",
-     "reliability": "reconnu",
-     "title": "Wechsel schon im Winter? FC Bayern München buhlt angeblich intensiv um Supertalent von Bundesligakonkurrent"
-    }
-   ],
-   "summary_fr": "Rebondissement dans le mercato du Bayern Munich.",
-   "tone": "neutre",
-   "why_fr": "La perspective de se renforcer cet hiver face aux nombreuses blessures peut influencer directement les performances de l'équipe."
   },
   {
    "category": "declaration",
@@ -2142,7 +2530,7 @@
    "last_date": "2026-12-21T18:30:36Z",
    "persons": [
     "Harry Kane",
-    "Nicolò Tresoldi",
+    "Nicoló Tresoldi",
     "Uli Hoeness"
    ],
    "reliability": "bonne (plusieurs médias reconnus)",
@@ -4308,134 +4696,6 @@
   {
    "category": "vie_du_groupe",
    "confirmed": true,
-   "first_date": "2026-12-13T18:50:21Z",
-   "impact": "fort",
-   "key": "crise-resultats-bayern",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-17T12:02:04Z",
-   "persons": [
-    "José Mourinho",
-    "Kylian Mbappé"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 20,
-   "sources": [
-    {
-     "domain": "rmcsport.bfmtv.com",
-     "lang": "fr",
-     "link": "https://rmcsport.bfmtv.com/football/bundesliga/le-bayern-munich-en-crise-apres-la-claque-historique-contre-le-slavia-prague-les-bavarois-s-ecroulent-a-hoffenheim_AV-202612130401.html",
-     "media": "RMC Sport",
-     "published_at": "2026-12-13T18:50:21Z",
-     "reliability": "reconnu",
-     "title": "Le Bayern Munich en crise: après la claque historique contre le Slavia Prague, les Bavarois s’écroulent à Hoffenheim"
-    },
-    {
-     "domain": "eurosport.fr",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSU5BbXpGYk5Nd0p1T2NwalZaZzVFbGo1X3FfRzZwSldtSGZMLUUxem5iNWtKMFVvSERuTGR4eVZIcDdVR3lJbERLVmhldEZJYXMtRzgtWGZ4Z0ZON0l4TXViaDBUallzY2lSUXcxdEppR0ZhLXpIQ3dXT3pONFY2Ul84ZXNmN1ZnMVNGNlZveVo0Um80X3pBbk9GSU9ZRGFmWU1MQktkSXNwTUFUZG1RX3JxNDN1elU5NGVTMkM3Y09wM3h2SjFSVjkzRFFnU3dvS00zanNidVE4LTc5NXlwa1pfem5BeEE?oc=5",
-     "media": "Eurosport",
-     "published_at": "2026-12-13T19:20:00Z",
-     "reliability": "reconnu",
-     "title": "Cette fois, c'est la crise au Bayern"
-    },
-    {
-     "domain": "eurosport.fr",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGlCUmJKX3F1YjhxaFFfbnBMVHpnRzJsZXd6QjRUc0VhRndobTBmSGFqdWpwNE9YLVp1Y0FELTBCR2NfVVFrWmxmOUVqVXctNHdKQnRsdnNaZXA4ZWF2SW1BSGVTNWhlb0hwaFBweTZzd21jeDJ4SVJ1SmdnZm1FN040bzlKc1pud1p0SXZBMkdyejdrdG1jcjMtcFBVeVhKV0cxaGhhcEhBVG5EVHJDZkx3cjdPS3RIUnpxazMxbVdRU1BaS2lF?oc=5",
-     "media": "Eurosport",
-     "published_at": "2026-12-13T20:46:00Z",
-     "reliability": "reconnu",
-     "title": "\"Ce n’est pas digne du Bayern\" : Munich, grosse tempête"
-    },
-    {
-     "domain": "sportschau.de",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjEtQ0o1akFHQVhtem9zaWtSeWhhR29GQXJ4dUZfSGpLTV9EaEwtZ1BxUmNnV2ZCdnZOMDA1NDhFWmtYZUpzX3d5S29OMWVEcnNZUkdGWVJsMURPUEJ5SnBsNWg5dnA1RDV0SXFLNi16SzdtcTczZHc5WHBZd0VtVnI3WWJDTFlyaG8xcFowa09Md0M3ZW1ta3VRZzlCVWlPdWU0cg?oc=5",
-     "media": "sportschau.de",
-     "published_at": "2026-12-14T06:16:04Z",
-     "reliability": "reconnu",
-     "title": "Der FC Bayern München taumelt in die Winterpause"
-    },
-    {
-     "domain": "kicker.de",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVA1S0Qxd0otR2VUeUpqcTB0WDU0am1FVjBtUV9ITHNmay1ubG1VTTlPS1FDdFNtcmpoQWJTY1BSaFlZVVVFb016WE9uczliOHMybzgwV0ktVm94eWg0TUZmb3QwLS1uMEcwOFdhMGJLbzRVdlBSZHhId3FKSXlsZFowbGM0eHZJWGxpLTAyRTBCSFVfRmhMbUhBZHF4QnM?oc=5",
-     "media": "Kicker",
-     "published_at": "2026-12-14T06:44:26Z",
-     "reliability": "reconnu",
-     "title": "(k+) Diese grundlegenden Fragen stellen sich jetzt beim FC Bayern"
-    },
-    {
-     "domain": "skysports.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNclItZEQ1YUlFSVdrb2dBTmdEYXdya1ZSSy0zTXJzY2c4N1gxTkxYNlVWTDVKM3NwaEQ2RmVQZjlEejluaVM4MVdPU2JWMk1vRW0wV2Nka3VxWHpRMklCOVBETWZqdVNyUlFyeDVqb2x3ckxzNVZTeENVTDRMd0U4aHVoUGNjMzN6aUFRVVlxd3pBa1N2WnhBcldrbzR5N0l0cjc4Q1RVVDV5QmM0Yk1vQUgwaTlsQXVmb0R0YW5kQlRzaWlhWl96NlFuNGstZmNvSEtoMkhsaEVCZ2xhYTdKMXlpLXplXzRZ?oc=5",
-     "media": "Sky Sports",
-     "published_at": "2026-12-14T09:29:42Z",
-     "reliability": "reconnu",
-     "title": "Lazio win Rome derby and Barcelona are brilliant but Bayern Munich are definitely in crisis - Euro Debrief"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a5198229075607456096-manchester-united-inquiete-fortement-langleterre-le-bayern-senfonce-dans-la-crise",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-14T10:21:43Z",
-     "reliability": "reconnu",
-     "title": "Manchester United inquiète fortement l’Angleterre, le Bayern s’enfonce dans la crise"
-    },
-    {
-     "domain": "apnews.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZHd0OURkd2FUZHVBdW9ybGxwX0hyenNHd3NXeTNDUGRmd0t0UTNRNUNNdzJQbEVCZ3kxZ25Bb3RxUTZtTzVyY0pyMzZocFVYNTlqVFJQdUM2ZmVQR1VCWWZWaEdBSE5uZ1hfdl83dFk5ZkFWOVRVQWxhYlFIY2xqSk1rVTRoZURWZW8yalp4NnlkWFRoaVNndnZaazRWdw?oc=5",
-     "media": "AP News",
-     "published_at": "2026-12-14T11:03:00Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich’s decline has been shocking. Injuries alone don’t explain it"
-    },
-    {
-     "domain": "kicker.de",
-     "lang": "de",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdm0xS0V2UzNId1BPM2FoZjFWUkFKbEp0NmJFTzRvNEhnUF9uamw5LTBGWVlpV091c2dVWkRpVDdBeVlXeHBZTmZ3LTRkUlZscFM2aVYzVWxvemlqTUlxQkhhX1VOZ0huWTR2VS1JNlJ2NWdTTy1PSzRFbnZrWUwzeVJFUnduNkVVRlJhQQ?oc=5",
-     "media": "Kicker",
-     "published_at": "2026-12-14T15:55:34Z",
-     "reliability": "reconnu",
-     "title": "(k+) Die größten Probleme - und mögliche Lösungen"
-    },
-    {
-     "domain": "lequipe.fr",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcngybEYxWkNCakhqMmhoR3lqNEdlc2xqNjZYMU9mYXhyaUExOVpnY2tMeVFVR0s5Szh2Z0gyRFFNR3pLSy1zLWQ2c05qcFFDT0xWMHlydEtCRlhuNEJGZnd3S0hoUXJfRWVhNWNhUlBRWV9Xd3VlU3pYMS16Xzd0YWc3WnA3UkVzWFBpeVAzUkNPa3RrVEZVbGw3WVEwM2todEltREc2T1A3ZFh5Q2w0RDVfajB0OUFhYm1kYm53TDhZdk9DN0drRmgyUXdocDBabE1rX3hXbElNbnl5ZHc?oc=5",
-     "media": "L'Équipe",
-     "published_at": "2026-12-14T18:00:44Z",
-     "reliability": "reconnu",
-     "title": "Le pire départ depuis 2020 : c'est quoi le problème au Bayern Munich ?"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOajRUaXI0R0diRXNFOTZGYndLQS02NF9jb0xqVm40UGhLRmhVb3VVUk9uNmg5Z1FsWVdoT1RpMzBuUW5wYmxQV29fcGV3YnhjT0FaMUhydXJZSWo4dnNfSDI3eVF6d0tYRm8tSmx2RXBCYTlrdGVEbUZWOEdvcFdjcENlU2hNbndLTDEtVGgyR2RYREVEa0RsQ2FPVkg2OXZ3VDRvNVUwWUstRG1lbnJjYXYtWHdoTmFQTWxTX0c3V0daSDRhenVYN2o0NFQ5cndMdFZnOUZpd0xRRXh5ZjNhVU91QQ?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-14T19:39:12Z",
-     "reliability": "reconnu",
-     "title": "Des chiffres effrayants dignes d'un relégable : 5 indicateurs qui trahissent la crise du Bayern Munich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVA0b1lCcXQ2cWxqUDNZdkI1T1dQd3FzZzN1X05pLWVQNHBxMjMycl9GOFBRRUczM2JQWXZRSGtoXzdRbDdyblk1Q2FvOHFhaTFQdFJxOGdPX3k0WjJLNmdGVGlQcWw5UzhYaFg1ampMek5GbkNRSzNGcXRxQlVaSjNMTk5Tb05PZnFVT1UxejEwb2tFUWY4LU03S0JsVFJsV3dOOW5pWUs0bUVyanRmNG9KTjB2ZV9IQ0I1QnBIVWZKb3FVWEdIWVJlT0JjTkJUNUJpZ0t3?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-14T19:39:57Z",
-     "reliability": "reconnu",
-     "title": "Numbers of a relegation-threatened side: five indicators that expose Bayern Munich's crisis"
-    }
-   ],
-   "summary_fr": "Cette fois, c'est la crise au Bayern.",
-   "tone": "negatif",
-   "why_fr": "L'installation d'une crise institutionnelle et sportive perturbe la préparation des prochaines échéances."
-  },
-  {
-   "category": "vie_du_groupe",
-   "confirmed": true,
    "first_date": "2026-12-07T06:39:56Z",
    "impact": "moyen",
    "key": "bilan-remplacants-crise-blessures",
@@ -6124,136 +6384,6 @@
    "summary_fr": "Joshua Kimmich admet son erreur et espère une réduction de sa suspension après son carton rouge.",
    "tone": "neutre",
    "why_fr": "L'absence d'un joueur cadre comme Kimmich impacte directement le milieu de terrain de l'équipe pour les prochaines rencontres."
-  },
-  {
-   "category": "vie_du_groupe",
-   "confirmed": true,
-   "first_date": "2026-12-03T13:12:04Z",
-   "impact": "moyen",
-   "key": "colere-bayern-kimmich",
-   "kind": "interprétation IA d'après les titres",
-   "last_date": "2026-12-11T09:31:58Z",
-   "persons": [
-    "Jamal Musiala",
-    "Joshua Kimmich",
-    "Michael Olise",
-    "Vincent Kompany"
-   ],
-   "reliability": "bonne (plusieurs médias reconnus)",
-   "source_count": 20,
-   "sources": [
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWnBWYXZHQWRNcnRDeGVFaUtKUUlFQzZYaUFEQi1xaHdDajVhUTAyMmxKR1Z6MmxEelBaM1J6MXIzMVd5a1JPU2NFd2RKZm5KSDVXT2RtSTdUcXZZR1pwN2prdWI5R01wMXRJLTFIRl9qX2NfYWFKbzk3VmdtUVp1MDRDbGN3TUtBSmRUR2JVSDVVQkhNNG5KT284NFdTRUNDOC1XQ19MSjk0SnFJUC1lczZZRFdzOWM?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-03T13:12:04Z",
-     "reliability": "reconnu",
-     "title": "'Everyone knows Jo!' - Bayern Munich launch official appeal over Joshua Kimmich ban as Vincent Kompany reveals surprise captain choice"
-    },
-    {
-     "domain": "mundodeportivo.com",
-     "lang": "es",
-     "link": "https://www.mundodeportivo.com/futbol/bundesliga/20261203/1004258787/bayern-recurre-dura-sancion-kimmich.html",
-     "media": "Mundo Deportivo",
-     "published_at": "2026-12-03T14:09:18Z",
-     "reliability": "reconnu",
-     "title": "El Bayern recurre la dura sanción a Kimmich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnV6cTRQVnNGQWN4ZkVkbUhRNmRFcWUtb2VpdFA4ZGw1VnFtSnV3X0ZhQTJvVWh5SFlpbUliVk5GcW5lWTRZb2Q3Znk5VUQtM2NEZjlNM3RBVWt0R0NEWnNfNWlSMDFTNnBBU3U3WjZCQU5tS2NMRUZKYWtYSHpPc1h0bzJhYVhoWmlyV1c1cllnMFVxdTVVTnVCcjFmMzJ4Tl9HdHVqQllYNmZibDVPTEFUVFNxRlFKOWlWbFREY3lYZw?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T06:23:26Z",
-     "reliability": "reconnu",
-     "title": "\"That bothered the bosses\": Bayern Munich reportedly angry with Joshua Kimmich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRWFqQTQwNEw3V0JhZ0ZWeF9yRDVnTVBWWVpwZmNseUlXMFVGamdOSlhfNDJlaUZxb2JWNHFSejJaSGh3SkRaU2VKbEEtcEptNTd5SDFidFdZdTdRandMUGR4LVI0dnhwTHVEOFNwMWNtMGQ1cjhLa0lEZTFmOEc1WW40cTVPeTBQUHNwMFF0Q3dMRnJSMk9HUEt4TG5kVWE2T0ZhVjFXLVpBb1d5SmtwZnhVTldSMmlXNThYTXhNeF81MVZBUkVIbXpnakl3WU02?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T06:36:48Z",
-     "reliability": "reconnu",
-     "title": "« Ils n’aiment pas ça » : pourquoi Joshua Kimmich aurait provoqué la colère du Bayern Munich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHdHbTk2NTVEYXAzOTBuQXpyUVI4c2E1OUhZdEs5b09rNVZoNkQtYU5kdFNCejFJcC1CR0dwenpCZXByVVl4anN4RWdSb3pGdm5vaXowQWhKZWJNR2pFQ1VQOWRxbWNFMFRZNy04UVNDeWdCc1dqNUliSG9QbUN0dWY1anJzUE5OcjJGZUdOOURGbHkycjZfRlZxNVIzOFlrcUJadGV6djA4aGVUUlhjeEFqZzdJaWdtWDlKYW93dmg1amowdVF0dVNPX0JLRkhEWnVv?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-04T06:37:03Z",
-     "reliability": "reconnu",
-     "title": "\"They don't like that at all\": Why Bayern Munich are said to be furious with Joshua Kimmich"
-    },
-    {
-     "domain": "footmercato.net",
-     "lang": "fr",
-     "link": "https://www.footmercato.net/a609705265330321279-bayern-munich-affaire-musiala-joshua-kimmich-est-en-train-de-mettre-le-feu-en-interne",
-     "media": "Foot Mercato",
-     "published_at": "2026-12-04T19:02:12Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich, affaire Musiala : Joshua Kimmich est en train de mettre le feu en interne"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSUxLQklEX25oLXRlSnM5YjhESndzQUU2RmxNR1BUWXoyWXowek9ZUnZ6YU01bFFzeDNmbzZRV24tT1BWQWFDYU96S1ZxVjA5Y0xCeUhUcWNfWldjOHFvcnhUWU1uR1BVV1ZJb2ZYTWpVbjFkRG9TWHhSbHNLalBfa3RvVUUyQlFoZDRDdE1Cbnhfcl9Eb3FOdXZKQ3QtS3JqUFVSX01rMFhqakJSS1M4Q0JB?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-08T05:01:20Z",
-     "reliability": "reconnu",
-     "title": "'Christmas presents are on my list!' - Vincent Kompany shuts down early holiday talk for Joshua Kimmich and makes bold Champions League claim"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNblkyNUNuOWNHcHdpd0YzT2s2aGxwR3JxT0JOMG9JeGlwUi1WRGloM0tEQXFFTHZKN04wWkl6dmFxVVFrV1c5R3NqeU5ndHl6QV9SS3hyUGxnUnR6aF9mdGhUdFZBSG1Xb2pVVS03Vk1IX2dsUEc4UmFWa205Z1ZYeElXNUN2cDlhNzBjX1ZheVdVMGd2Q3p4cl9NVklWczI3TnBCb1FiVHE3b2JqQzNjUU43LWQ2VGpQaGhLVmRIZUtON3hhMjg5LVgzMlFmXzY4TzExd0xvQjFZckk3NEZQUWFZUXlvOWlxdTNFc0NmN29Bc1c5cDE1cDRzb1BJZjQ?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-09T05:08:38Z",
-     "reliability": "reconnu",
-     "title": "Bayern Munich news and rumours: Joshua Kimmich hopes for reduced ban after red card"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUU1iMTd4akhrYUhmVEFXYU9sQUtzekJQSHd2SG0xZTRnQXVaWEltTVR3Vng2c2x5d0VLMHRJNjU5WDlzSkk2b2RyazBvT2NFbkJLWGpCSkhPa0RLMjB5OGxIQzc2ZHZlUFVkVGhmeVdOdk9pSDZDdC1lZ3FXZWlja3hzdDFCTExuWFR5VHo5VW05dGRlemRHVFBPaXc3WnRYQzc2dGJKcERfQklhbU1lOXhjSDdvQ0Q4MjZvUTNwY0gxZ0N1eDVSWnM0YXVuN0NUQTBuTnZBZWJYZWZ0OXBRbjI1Q0d5WC1jMzJFZUNfeFk4cVl1RFZQVDhTbDY4YUZOTDlvalg2LVA1TGo3bkhySk90bUtZOHdwZW5fVm5VVEtIc3FMckNQSGNMUkxaNDFJaWc?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-09T05:20:08Z",
-     "reliability": "reconnu",
-     "title": "« Il est clair qu’il doit y avoir une sanction » : Joshua Kimmich espère une réduction de sa suspension après son carton rouge, actualités et rumeurs du Bayern Munich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "fr",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmJwVXk1UWVaWVY1SXpyLXJZbFJDZUw0SWc5YjVLX0JvVWZ1YkZoVk56UkJaSW42cklOSUc1OHd2dm15UmF6RE82OTRMazNrZ010cGVESThENUdJSmJMMWZPRTJtM0p2a3czS01MOHRnVjZKcGduVzBmVkhMTmFta1JnQjF1Z2p5dEFKMDdseFVjbllNdFFrZW5CS1JwMHlHMUl4d0ZBZHpRRHBndkxXX1pBalFpZDQ?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-11T09:29:57Z",
-     "reliability": "reconnu",
-     "title": "Prises de bec : Olise provoque la colère des joueurs du Bayern Munich"
-    },
-    {
-     "domain": "goal.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEdmZklnUFgyLWpCOHJqQUtPcU9TZzFJUzJpNDdyYl9zeDd1VktWaGszTTVvd0N4RW50RzFUQ0VoZmNrZlFEaDhKOWJTT1FSUTE1alFnRm0wbE5SZXAwSWEzQzdKQVZGdk4yYk40TEM4VmQ4b3dFOWhvNUxQTTVEZ3lVbnFQZjU3dGpnNGtkNGtxR3pnT3VuSXlOa3RxNEpPQnYw?oc=5",
-     "media": "Goal.com",
-     "published_at": "2026-12-11T09:29:59Z",
-     "reliability": "reconnu",
-     "title": "Verbal clashes: Olise angers Bayern Munich team-mates"
-    },
-    {
-     "domain": "livescore.com",
-     "lang": "en",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOV25jZTNMd1dDMGZuTVdpLXhrWFpGWTdlbEJMMUladHBwbjdEbXR5dFNaZnAwZjFHWm5EMmV2czBvWlo5NTlZXzlJU2hEVkttemdPekp6MDhOZ2JCbk1ZbThaNFFOaFRrWjAzRjdRMGV2eUVScnNrMXBwZmpBSVFpeUEzUGE4S21fam5GWlc2NEh5aFdhLU8tZThJNllwU1doSm1lcUlqcGJqTkxBZ0FrclVxME40NzdBbEVmdFF1SGF2TUlqNF9lRnFlNnlNbUtxUi1xZDNqR0pqLUZJeFdKaWIxTVo2X2xsYVNuanNocjc1VnhXTFJ5VWVjcGplU1hqeDByLU9RelQ2QVFIejk5QmY3aVkxTTNs?oc=5",
-     "media": "LiveScore",
-     "published_at": "2026-12-03T13:35:43Z",
-     "reliability": "non classé",
-     "title": "'Everyone knows Jo!' - Bayern Munich launch official appeal over Joshua Kimmich ban as Vincent Kompany reveals surprise captain choice"
-    }
-   ],
-   "summary_fr": "Joshua Kimmich aurait provoqué la colère du Bayern Munich.",
-   "tone": "negatif",
-   "why_fr": "Un conflit interne impliquant un milieu de terrain majeur peut affecter la concentration de l'équipe."
   },
   {
    "category": "contrat_transfert",

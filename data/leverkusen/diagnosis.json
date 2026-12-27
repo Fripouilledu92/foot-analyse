@@ -90,7 +90,7 @@
     "decision": "non confirmée : n'a rien modifié",
     "fiabilite": "moyenne (un seul média reconnu)",
     "impact": "moyen",
-    "nb_sources": 6,
+    "nb_sources": 5,
     "personnes": [
      "Ibrahim Maza"
     ],
@@ -104,12 +104,6 @@
       "reliability": "reconnu"
      },
      {
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWGxfMXk0cGxsQy15eGxra0F5X0FpM0k5R2JRUWFfdU5TcjZXN1dpLXhKd0hnVDNWd2gwc0h3QmEtemExMWI0VWxhQUFVR191c2k3YVVDS2F3QTgxM3BfbjY3cXYxRVhLejMxMnFNT1pnTGN0dzVwVld4dkNmd3FYZ0hCTE5DWFZBZEtlVkFtNks2QlY5V0o4M0VKWUkxajR1WnhTajNFOUh5RE5EMTd6NnRwM3l2dGpPQ0ZiTg?oc=5",
-      "media": "Foot Mercato",
-      "published_at": "2026-11-27T16:52:00Z",
-      "reliability": "non classé"
-     },
-     {
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYnhWbV9OUzU2YjZUVERBRVJrbDJxVXZIdEtLTVJNQjI4dWZhNTVfblV2WDVyUUZ2Q0JpRWF4eEFxQXRPZ3R5Yi1uMUhaVHZkYVJ1XzNvY185MjhKQnRlY0xMMy1iUk92VVIzV29OQlktajhKNHlNbHlFV21kTml5akpLNHY2NllSV2g0WA?oc=5",
       "media": "Sports.fr",
       "published_at": "2026-11-28T12:40:00Z",
@@ -119,6 +113,12 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE14bWp6VFBXNUpndUZVWk1OWExXYnp3TVIyWUFhTllsakdQN0VQR2MtNUx6SGowaWJ3MG5YVUQ3azNGTWcxNFc4VVRDemlVMXp4X1JRTXFYbkRlTWY3VUZGRThteTc3ay1vYzlGYXpTdw?oc=5",
       "media": "OneFootball",
       "published_at": "2026-11-30T16:24:33Z",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KeXdqQVNNNl9PX3E4a2xycGpidlRpb3IwbDVGX281bDVvRmtrbDg3S1BzdGJCZlFwazRCaWdNOThPVm1uUUFxMmh4TjJZb0RpQVlfMlBnVXVNdW1Yb2c?oc=5",
+      "media": "OneFootball",
+      "published_at": "2026-12-02T19:21:11Z",
       "reliability": "non classé"
      }
     ],
@@ -314,8 +314,8 @@
      "Ibrahim Maza",
      "Jarell Quansah",
      "Lukeba",
-     "Martín Demichelis",
-     "Martínez",
+     "Martin Demichelis",
+     "Martinez",
      "Patrik Schick",
      "Reitz"
     ],
@@ -697,7 +697,66 @@
   },
   "internal_issues": [],
   "minor_announcements": 1,
-  "motivation_next": null,
+  "motivation_next": {
+   "competition": "Bundesliga",
+   "components": [
+    {
+     "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
+     "key": "stake",
+     "label": "Enjeu réel du match",
+     "raw": "objectif le plus en jeu : Titre ; 33 % de chances en cas de victoire, 18 % en cas de défaite, soit 15 points d'écart",
+     "value": 55,
+     "weight": 35
+    },
+    {
+     "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
+     "key": "priority",
+     "label": "Priorité dans le calendrier",
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
+     "weight": 10
+    },
+    {
+     "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
+     "key": "tone",
+     "label": "Ton des déclarations",
+     "raw": "2 déclaration(s) : 1 positive(s), 0 négative(s)",
+     "value": 75,
+     "weight": 17
+    },
+    {
+     "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
+     "key": "momentum",
+     "label": "Confiance",
+     "raw": "8 victoire(s) de suite",
+     "value": 100,
+     "weight": 12
+    },
+    {
+     "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
+     "key": "freshness",
+     "label": "Fraîcheur",
+     "raw": "repos inconnu : calendrier complet de cette équipe non couvert",
+     "value": null,
+     "weight": 10
+    },
+    {
+     "definition": "critère 6 (volume de duels et d'engagement) ; N/A tant qu'aucun match de la saison n'est noté",
+     "key": "desire",
+     "label": "Envie montrée sur le terrain",
+     "raw": "moyenne du critère 6 des joueurs sur les derniers matchs notés",
+     "value": 47,
+     "weight": 13
+    }
+   ],
+   "confidence": "faible",
+   "coverage_pct": 90,
+   "home": false,
+   "kickoff": "2027-01-10T16:30:00Z",
+   "kind": "estimation",
+   "opponent": "Hamburger SV",
+   "value": 69
+  },
   "players_in_form": [
    {
     "assists": 1,
@@ -1116,18 +1175,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "Le Bayer Leverkusen réalise une première partie de saison très convaincante sur la scène nationale et européenne. La dynamique sportive est excellente malgré la récente déception en coupe. La gestion de l'effectif et le maintien des cadres seront cruciaux pour la suite.",
-  "confiance": "élevé",
-  "contexte_fr": "Leverkusen occupe actuellement la première place du classement en Bundesliga après quatorze matchs joués. Les modèles statistiques estiment une probabilité de 27.4 pour cent pour le titre et de 90.9 pour cent pour une place dans le top quatre. En Ligue Europa, l'équipe se positionne également très bien pour la qualification directe.",
-  "facts_hash": "d7105664f44c",
-  "forme_fr": "Le Bayer 04 Leverkusen affiche une excellente forme récente avec une série de cinq victoires consécutives toutes compétitions confondues. L'équipe a notamment battu Eintracht Frankfurt 4-1 et pris la tête de la Bundesliga. L'entraîneur Carles Martínez bénéficie d'une forte reconnaissance médiatique pour ces performances.",
-  "generated_at": "2026-12-26T15:20:42Z",
+  "conclusion_fr": "Le Bayer 04 Leverkusen réalise un parcours remarquable en ce moment. Les estimations statistiques lui accordent de bonnes chances de figurer parmi les premiers en fin de saison. La dynamique actuelle reste très favorable malgré un calendrier exigeant.",
+  "confiance": "moyen",
+  "contexte_fr": "Le Bayer 04 Leverkusen occupe la première place de Bundesliga avec trente et un points après quatorze matchs joués. En Ligue Europa, le club est positionné au deuxième rang de sa phase. L'entraîneur Carles Martínez bénéficie d'une forte reconnaissance médiatique pour le travail accompli.",
+  "facts_hash": "4f0bcc1c0ed6",
+  "forme_fr": "Le Bayer 04 Leverkusen affiche une excellente forme récente avec huit victoires de suite en championnat. L'équipe a battu l'Eintracht Frankfurt 4-1 et pris la tête du classement de Bundesliga. Ses performances offensives et défensives restent solides sur les derniers matchs.",
+  "generated_at": "2026-12-27T17:22:27Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "points_faibles_fr": "Malgré les bons résultats, l'équipe a connu une élimination difficile en coupe contre Leipzig, concédant un but en fin de prolongation. Les notes des critères collectifs du jeu restent médianes selon les données disponibles. Certaines rumeurs de transfert non confirmées concernent des mouvements de joueurs pour l'hiver.",
-  "points_forts_fr": "L'attaque est particulièrement efficace avec des performances de haut niveau et une moyenne élevée de buts par match. La solidité mentale est également un atout majeur, illustrée par une excellente capacité à réagir lorsque l'équipe est menée au score. De plus, des joueurs clés comme Ibrahim Maza ont prolongé leur contrat, stabilisant l'effectif."
+  "model": "gemini-flash-lite-latest",
+  "points_faibles_fr": "L'effectif a montré des difficultés à préserver sa cage inviolée de manière constante. Les statistiques de jeu collectif restent proches de la moyenne. L'équipe a également concédé une défaite douloureuse en prolongation face à Leipzig.",
+  "points_forts_fr": "L'attaque est particulièrement efficace avec une moyenne de buts élevée par match. Le mental est également un point fort notable, notamment grâce à la solidité de l'équipe lorsqu'elle est menée au score. Le club s'appuie en outre sur des buteurs performants comme Patrik Schick."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Bayer 04 Leverkusen",
- "updated_at": "2026-12-27T16:09:14Z"
+ "updated_at": "2026-12-27T17:22:27Z"
 }
