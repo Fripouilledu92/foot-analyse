@@ -547,7 +547,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
+       "raw": "2.33 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
        "value": 49,
        "weight": 5
       },
@@ -898,6 +898,51 @@
    "events": [
     {
      "categorie": "contrat_transfert",
+     "cle": "piste-gustavo-varela-barca-atletico",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Gustavo Varela",
+      "João Félix"
+     ],
+     "resume": "Une future recrue potentielle du Barça et de l'Atlético bouscule le marché.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "rumeur-depart-simeone-arabie-saoudite",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Diego Simeone",
+      "Inzaghi"
+     ],
+     "resume": "Inzaghi serait la clé d'un scénario fou qui mènerait Simeone en Arabie Saoudite.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "debat-futur-simeone-cycle-epuise",
+     "confirme": false,
+     "date": "2026-12-26",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Diego Simeone",
+      "Miró"
+     ],
+     "resume": "Miró s'est montré catégorique sur le débat concernant l'avenir de Simeone en estimant qu'il s'agit d'un cycle déjà épuisé.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
      "cle": "piste-transfert-le-normand-inter",
      "confirme": true,
      "date": "2026-12-24",
@@ -980,20 +1025,6 @@
      ],
      "resume": "L'Atlético de Madrid cible un latéral : \"Il y a une très bonne entente pour qu'il arrive en hiver\".",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "piste-gustavo-varela-barca-atletico",
-     "confirme": false,
-     "date": "2026-12-23",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Gustavo Varela"
-     ],
-     "resume": "Une future recrue potentielle du Barça et de l'Atlético bouscule le marché.",
-     "ton": "neutre"
     },
     {
      "categorie": "resultat_match",
@@ -1279,7 +1310,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (10 matchs), moyenne 2.41",
+       "raw": "2.5 pt par match en menant à la mi-temps (10 matchs), moyenne 2.4",
        "value": 58,
        "weight": 5
       },
@@ -1351,8 +1382,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "5 déclaration(s) : 3 positive(s), 1 négative(s)",
-       "value": 70,
+       "raw": "7 déclaration(s) : 3 positive(s), 3 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -1383,7 +1414,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 57
+     "value": 53
     },
     "rest_days": 7.0,
     "win_stats": {
@@ -1674,36 +1705,28 @@
  "key": "fd-564813",
  "kickoff": "2027-01-09T13:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le Racing de Santander présente des difficultés défensives importantes avec une moyenne élevée de buts encaissés par match. L'équipe montre toutefois une certaine capacité de réaction lorsqu'elle se retrouve menée au score.",
+  "adversaire_fr": "Le Real Racing Club de Santander présente une défense en difficulté avec un nombre important de buts encaissés à l'extérieur. L'équipe montre toutefois une certaine capacité de réaction lorsqu'elle est menée au score.",
   "available": true,
-  "conclusion_fr": "N/A. Le modèle statistique estime la victoire de l'Atlético de Madrid à 79.0 %, le match nul à 11.6 % et la victoire du Racing de Santander à 9.4 %.",
+  "conclusion_fr": "La victoire du Club Atlético de Madrid est estimée probable par le modèle statistique. Le niveau de confiance est moyen en raison des incertitudes inhérentes à la forme globale des deux formations.",
   "confiance": "moyen",
-  "enjeux_fr": "L'Atlético de Madrid vise une place en Ligue des champions dans le top 4. De son côté, le Racing de Santander cherche à assurer son maintien en Primera Division.",
-  "facts_hash": "4e08e2547a63",
-  "generated_at": "2026-12-26T13:06:09Z",
+  "enjeux_fr": "L'Atlético de Madrid vise une place en Ligue des champions dans le top 4 avec un enjeu fort sur la fin de saison. Le Real Racing Club de Santander combat pour son maintien en Primera Division.",
+  "facts_hash": "aca27ad795ae",
+  "generated_at": "2026-12-27T18:18:47Z",
   "joueurs_cles": [
    "Alejandro Grimaldo",
    "Álex Baena",
-   "Giuliano Simeone",
    "Jonathan David",
-   "Kang-in Lee",
-   "Julián Álvarez",
-   "Marc Pubill",
-   "Marcos Llorente",
    "Yassir Zabiri",
-   "Pablo García",
-   "Canales",
-   "Andrés Martín",
-   "Sergio Martínez"
+   "Canales"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne en raison des estimations du modèle statistique et des écarts de forme et de classement entre les deux équipes.",
-  "rapport_de_force_fr": "L'Atlético de Madrid bénéficie d'une meilleure forme récente et d'un avantage au classement. Les estimations statistiques placent l'Atlético de Madrid comme net favori de la rencontre.",
-  "scenario_fr": "L'Atlético de Madrid devrait confisquer le ballon et se procurer de nombreuses occasions face à une défense adverse perméable. Le Racing de Santander pourrait tenter de réagir en contre ou en fin de match, mais le modèle anticipe des scores probables largement favorables aux locaux."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur un modèle statistique avec des couvertures partielles de données, malgré un écart net de forme et de position au classement.",
+  "rapport_de_force_fr": "L'Atlético de Madrid domine nettement les estimations de forme et de dynamique par rapport à son adversaire. Le modèle statistique confère une large supériorité au Club Atlético de Madrid à domicile.",
+  "scenario_fr": "Le Club Atlético de Madrid devrait imposer sa domination offensive face à une défense adverse perméable. Le modèle statistique anticipe une rencontre avec des buts et de l'animation, avec des scores probables à l'avantage de l'équipe locale."
  },
  "opponent": "Real Racing Club de Santander",
  "opponent_fd_id": 5335,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T18:03:35Z"
+ "updated_at": "2026-12-27T18:18:47Z"
 }
