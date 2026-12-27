@@ -3,6 +3,20 @@
   "absences": [
    {
     "categorie": "blessure",
+    "cle": "blessure-taylor-coscia",
+    "confirme": false,
+    "date": "2026-12-27",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Taylor"
+    ],
+    "resume": "Gêne à la cuisse pour Taylor contre l'Inter : sans gravité mais évalué.",
+    "ton": "neutre"
+   },
+   {
+    "categorie": "blessure",
     "cle": "incertitude-taylor-tavares-atalanta",
     "confirme": true,
     "date": "2026-12-27",
@@ -157,6 +171,52 @@
    }
   ],
   "announcements": [
+   {
+    "categorie": "blessure",
+    "cle": "blessure-taylor-coscia",
+    "confirme": false,
+    "date": "2026-12-27",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [
+     "Taylor"
+    ],
+    "pourquoi": "Une gêne musculaire d'un joueur, même non préoccupante, nécessite une évaluation médicale qui peut impoter sa participation au prochain match.",
+    "resume": "Gêne à la cuisse pour Taylor contre l'Inter : sans gravité mais évalué.",
+    "sources": [
+     {
+      "link": "https://www.tuttomercatoweb.com/serie-a/lazio-fastidio-coscia-taylor-inter-preoccupa-valutato-2307558",
+      "media": "TuttoMercatoWeb",
+      "published_at": "2026-12-27T21:37:58Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
+   {
+    "categorie": "avant_match",
+    "cle": "calendrier-janvier-surcharge",
+    "confirme": false,
+    "date": "2026-12-27",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "moyen",
+    "nb_sources": 1,
+    "personnes": [],
+    "pourquoi": "Un calendrier surchargé en janvier impose une gestion physique intense de l'effectif qui peut influencer les performances.",
+    "resume": "En Serie A, parcours du combattant en janvier avec six matchs pour la Lazio.",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRmdzbzhYOThhUHZCZlVJVXk2MmlnbzEwUXJsU0szYkNDQkduS0haN2xyeUJfNXZMMzUzeEtpbElzLVFpVlJ3TTZwU2lJM1dZbUxkMVctVHhIUm9hMFZkXzdhcVB5LWpHYkhjMVo1bEJlNDl6UXJnOGVScnJlZ1FZWENuZzRiNmwxUXhqTnpTcXpJTXdjbXRtbl9JZ1JHNk9Yb2tpMExpYjdBQXlzOXVyYzRJb0RCaENFZzNQdlNfaUdOd2RudUh2X2lhRURtc2J0UFFTN3hURnFRTTNjVnNCbjYtR3l5YTZPS3o5WFpxWWrSAfYBQVVfeXFMUHg3cDhlanNJbFN4LV9jWTVhdGV2SjA2ZURfbE1TYnNJTWlPRm9iUTVBa2ROLXZ5S0hiVTVzYU9keEFNRkVUOW1fRVRkektwdFNQc1pRU1R5dFMtaXV5R3VyX1kzLTBqLUM3bi1ISEJBVWdPcDRTYk9GeU83ZDY0czdVSHAyZ1ZMODBFSUJYUUZxTTFRZjdqTS1INUhGTVYxSUFBa1hsNjBhcWItM2FMaWR4VURGd0ZRYVljd1RwTUo5MHdmVExmMk9VdXZQYkRJRmZaU2FleXR2MklQbGFCY0p5d3hmcjdRc1NrMzNzRDB4Zko5RkdB?oc=5",
+      "media": "ANSA",
+      "published_at": "2026-12-27T17:15:14Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "neutre"
+   },
    {
     "categorie": "contrat_transfert",
     "cle": "mercato-hiver-lazio-objectifs",
@@ -3322,7 +3382,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
+     "raw": "2.56 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
      "value": 63,
      "weight": 5
     },
@@ -3447,7 +3507,7 @@
     "ton": "positif"
    }
   ],
-  "minor_announcements": 74,
+  "minor_announcements": 75,
   "motivation_next": {
    "competition": "Serie A",
    "components": [
@@ -3471,7 +3531,7 @@
      "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
      "key": "tone",
      "label": "Ton des déclarations",
-     "raw": "65 déclaration(s) : 54 positive(s), 1 négative(s)",
+     "raw": "66 déclaration(s) : 55 positive(s), 1 négative(s)",
      "value": 91,
      "weight": 25
     },
@@ -3635,11 +3695,11 @@
    "coach_source": "effectif officiel",
    "criterion_14_coach_motivation": {
     "confidence": "faible",
-    "declarations": 22,
+    "declarations": 23,
     "definition": "ton des déclarations publiques confirmées sur 14 jours (50 = neutre), jugé par IA sur les titres",
     "kind": "estimation",
     "negatives": 0,
-    "positives": 19,
+    "positives": 20,
     "value": 93
    },
    "criterion_15_assistant_motivation": {
@@ -3852,5 +3912,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "SS Lazio",
- "updated_at": "2026-12-27T20:36:28Z"
+ "updated_at": "2026-12-27T20:54:51Z"
 }

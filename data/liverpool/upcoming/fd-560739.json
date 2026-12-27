@@ -590,7 +590,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -947,43 +947,13 @@
   "team": {
    "events": [
     {
-     "categorie": "autre",
-     "cle": "declaration-alisson-soutien-isak",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Alexander Isak",
-      "Alisson Becker"
-     ],
-     "resume": "Pourquoi Alexander Isak a-t-il soudainement perdu son sens du but ?",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "chiesa-exil-liverpool-janvier",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 14,
-     "personnes": [
-      "Andoni Iraola",
-      "Federico Chiesa"
-     ],
-     "resume": "Federico Chiesa pourrait quitter Liverpool.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "hull-city-vs-liverpool-26-12-2026",
      "confirme": true,
      "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 29,
+     "nb_sources": 43,
      "personnes": [
       "Alexander Isak",
       "Alexis Mac Allister",
@@ -998,6 +968,21 @@
       "Virgil Van Dijk"
      ],
      "resume": "Résumé de Premier League : Hull City 1-1 Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "chiesa-exil-liverpool-janvier",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Andoni Iraola",
+      "Federico Chiesa"
+     ],
+     "resume": "Federico Chiesa pourrait quitter Liverpool.",
      "ton": "neutre"
     },
     {
@@ -1021,11 +1006,12 @@
      "date": "2026-12-26",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 20,
      "personnes": [
       "Andoni Iraola",
       "Dean Holden",
-      "Joe Gomez"
+      "Joe Gomez",
+      "John Egan"
      ],
      "resume": "Ce qu'ont déclaré Andoni Iraola et Joe Gomez après le match Hull City - Liverpool.",
      "ton": "neutre"
@@ -1048,6 +1034,22 @@
      "ton": "negatif"
     },
     {
+     "categorie": "resultat_match",
+     "cle": "hull-city-liverpool-26-12-2026",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Andoni Iraola",
+      "Jacquet",
+      "Mac Allister"
+     ],
+     "resume": "Liverpool accroché à Hull.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-balde-liverpool",
      "confirme": true,
@@ -1056,7 +1058,7 @@
      "impact": "moyen",
      "nb_sources": 13,
      "personnes": [
-      "Alejandro Baldé",
+      "Alejandro Balde",
       "Álex Baldé"
      ],
      "resume": "Le Liverpool est à l'affût pour Alejandro Balde qui n'exclut pas un départ.",
@@ -1299,7 +1301,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitike",
+      "Hugo Ekitiké",
       "Leoni",
       "Meunier"
      ],
@@ -1797,7 +1799,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 79,
        "weight": 5
       },
@@ -1869,8 +1871,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "16 déclaration(s) : 4 positive(s), 4 négative(s)",
-       "value": 50,
+       "raw": "17 déclaration(s) : 5 positive(s), 4 négative(s)",
+       "value": 53,
        "weight": 25
       },
       {
@@ -1901,7 +1903,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2213,13 +2215,13 @@
  "key": "fd-560739",
  "kickoff": "2027-01-05T20:15:00Z",
  "narrative": {
-  "adversaire_fr": "Sunderland AFC affiche une assise défensive correcte mais peine offensivement sur l'ensemble de sa saison. L'équipe à domicile montre néanmoins de la solidité lorsqu'elle parvient à mener au score à la mi-temps.",
+  "adversaire_fr": "Sunderland affiche des difficultés sur le plan offensif en championnat tout en cherchant à capitaliser sur sa récente dynamique à domicile. L'équipe concède un nombre important de buts par match sur la saison.",
   "available": true,
-  "conclusion_fr": "N/A. Le modèle statistique suggère une estimation de victoire pour Liverpool FC, mais la prudence reste de mise.",
+  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des écarts de forme. Liverpool part avec un léger avantage mais Sunderland reste accrocheur à domicile.",
   "confiance": "moyen",
-  "enjeux_fr": "Liverpool FC lutte pour une place en Ligue des champions, tandis que Sunderland AFC cherche à assurer son maintien en Premier League.",
-  "facts_hash": "1770755374d5",
-  "generated_at": "2026-12-27T17:48:02Z",
+  "enjeux_fr": "Liverpool cherche à consolider sa place dans le top quatre pour se qualifier en Ligue des champions. De son côté, Sunderland lutte pour son maintien en Premier League.",
+  "facts_hash": "08a28a070247",
+  "generated_at": "2026-12-27T20:54:51Z",
   "joueurs_cles": [
    "Alexander Isak",
    "Florian Wirtz",
@@ -2228,12 +2230,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est moyen en raison des incertitudes sur les dynamiques et des données partielles sur certains critères de jeu.",
-  "rapport_de_force_fr": "Liverpool FC dispose d'une meilleure forme et d'une motivation supérieure selon les indices comparables. Les estimations statistiques donnent l'équipe visiteuse légèrement favorite pour ce déplacement.",
-  "scenario_fr": "Un match équilibré où Liverpool FC cherchera à imposer son jeu face à un adversaire regroupé. Les estimations de buts attendus penchent en faveur des visiteurs, mais la rencontre reste ouverte."
+  "pourquoi_confiance_fr": "La confiance est moyenne car les estimations reposent sur un modèle statistique avec des indicateurs de forme et de motivation dont la couverture et la certitude varient.",
+  "rapport_de_force_fr": "Liverpool présente une meilleure forme récente et un avantage en matière de motivation selon les estimations. Le modèle statistique donne Liverpool légèrement favori pour ce déplacement à l'extérieur.",
+  "scenario_fr": "Le modèle statistique anticipe un match relativement équilibré où Liverpool pourrait dominer les occasions. Des scores probables incluent un match nul ou une courte victoire des visiteurs."
  },
  "opponent": "Sunderland AFC",
  "opponent_fd_id": 71,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T20:49:31Z"
+ "updated_at": "2026-12-27T20:54:51Z"
 }

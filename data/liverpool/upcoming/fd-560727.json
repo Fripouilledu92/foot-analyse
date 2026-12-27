@@ -598,15 +598,15 @@
        "definition": "points pris dans les matchs où l'équipe perdait à la mi-temps ; 50 = la moyenne, 100 = le double",
        "key": "comeback",
        "label": "Mental · réaction quand l'équipe est menée",
-       "raw": "0.12 pt par match en étant menée à la mi-temps (8 matchs), moyenne des compétitions 0.42",
-       "value": 15,
+       "raw": "0.11 pt par match en étant menée à la mi-temps (9 matchs), moyenne des compétitions 0.42",
+       "value": 13,
        "weight": 5
       },
       {
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -622,8 +622,8 @@
        "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
        "key": "stamina",
        "label": "Physique · fin de match",
-       "raw": "-0.5 but d'écart par match en seconde période",
-       "value": 35,
+       "raw": "-0.53 but d'écart par match en seconde période",
+       "value": 34,
        "weight": 6
       },
       {
@@ -745,7 +745,7 @@
        "both_pct": 44.4,
        "conceded": 8,
        "conceded_pct": 88.9,
-       "first_half_scored_pct": 50.0,
+       "first_half_scored_pct": 44.4,
        "played": 9,
        "scored": 5,
        "scored_pct": 55.6
@@ -756,7 +756,7 @@
        "both_pct": 47.1,
        "conceded": 15,
        "conceded_pct": 88.2,
-       "first_half_scored_pct": 25.0,
+       "first_half_scored_pct": 23.5,
        "played": 17,
        "scored": 10,
        "scored_pct": 58.8
@@ -949,43 +949,13 @@
   "team": {
    "events": [
     {
-     "categorie": "autre",
-     "cle": "declaration-alisson-soutien-isak",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Alexander Isak",
-      "Alisson Becker"
-     ],
-     "resume": "Pourquoi Alexander Isak a-t-il soudainement perdu son sens du but ?",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "chiesa-exil-liverpool-janvier",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 14,
-     "personnes": [
-      "Andoni Iraola",
-      "Federico Chiesa"
-     ],
-     "resume": "Federico Chiesa pourrait quitter Liverpool.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "hull-city-vs-liverpool-26-12-2026",
      "confirme": true,
      "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 29,
+     "nb_sources": 43,
      "personnes": [
       "Alexander Isak",
       "Alexis Mac Allister",
@@ -1000,6 +970,21 @@
       "Virgil Van Dijk"
      ],
      "resume": "Résumé de Premier League : Hull City 1-1 Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "chiesa-exil-liverpool-janvier",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Andoni Iraola",
+      "Federico Chiesa"
+     ],
+     "resume": "Federico Chiesa pourrait quitter Liverpool.",
      "ton": "neutre"
     },
     {
@@ -1023,11 +1008,12 @@
      "date": "2026-12-26",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 20,
      "personnes": [
       "Andoni Iraola",
       "Dean Holden",
-      "Joe Gomez"
+      "Joe Gomez",
+      "John Egan"
      ],
      "resume": "Ce qu'ont déclaré Andoni Iraola et Joe Gomez après le match Hull City - Liverpool.",
      "ton": "neutre"
@@ -1050,6 +1036,22 @@
      "ton": "negatif"
     },
     {
+     "categorie": "resultat_match",
+     "cle": "hull-city-liverpool-26-12-2026",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Andoni Iraola",
+      "Jacquet",
+      "Mac Allister"
+     ],
+     "resume": "Liverpool accroché à Hull.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-balde-liverpool",
      "confirme": true,
@@ -1058,7 +1060,7 @@
      "impact": "moyen",
      "nb_sources": 13,
      "personnes": [
-      "Alejandro Baldé",
+      "Alejandro Balde",
       "Álex Baldé"
      ],
      "resume": "Le Liverpool est à l'affût pour Alejandro Balde qui n'exclut pas un départ.",
@@ -1301,7 +1303,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitike",
+      "Hugo Ekitiké",
       "Leoni",
       "Meunier"
      ],
@@ -1799,7 +1801,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 79,
        "weight": 5
       },
@@ -1871,8 +1873,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "16 déclaration(s) : 4 positive(s), 4 négative(s)",
-       "value": 50,
+       "raw": "17 déclaration(s) : 5 positive(s), 4 négative(s)",
+       "value": 53,
        "weight": 25
       },
       {
@@ -1903,7 +1905,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 55
+     "value": 56
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -2215,30 +2217,29 @@
  "key": "fd-560727",
  "kickoff": "2027-01-02T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Coventry City FC présente des difficultés défensives importantes avec plus de deux buts encaissés par match en moyenne. L'équipe peine particulièrement à l'extérieur avec une seule victoire en huit rencontres.",
+  "adversaire_fr": "Coventry City FC présente des difficultés défensives importantes avec une moyenne de buts encaissés élevée sur ses derniers matchs. L'équipe a également un indice de fraîcheur et de fin de match en retrait.",
   "available": true,
-  "conclusion_fr": "Liverpool FC est largement favori de cette confrontation face à une équipe en difficulté. Le niveau de confiance est moyen en raison des incertitudes de l'effectif.",
+  "conclusion_fr": "Le modèle statistique donne Liverpool FC largement favori avec une estimation de 76,6 % de chances de victoire. Le niveau de confiance est moyen en raison des incertitudes sur l'effectif.",
   "confiance": "moyen",
-  "enjeux_fr": "Liverpool FC vise une place en Ligue des champions en occupant la quatrième position du classement. Coventry City FC lutte pour son maintien à la seizième place du championnat.",
-  "facts_hash": "b7ec2560ff46",
-  "generated_at": "2026-12-27T17:48:02Z",
+  "enjeux_fr": "Liverpool FC vise une place dans le top quatre pour la Ligue des champions, tandis que Coventry City FC cherche à assurer son maintien dans l'élite. Les deux équipes ont un besoin impératif de points pour leurs objectifs respectifs.",
+  "facts_hash": "72b01fed6fd4",
+  "generated_at": "2026-12-27T20:54:51Z",
   "joueurs_cles": [
    "Alexander Isak",
-   "Florian Wirtz",
    "Cody Gakpo",
+   "Florian Wirtz",
    "Jack Rudoni",
    "Tatsuhiro Sakamoto",
-   "Taiwo Awoniyi",
-   "Brandon Thomas-Asante"
+   "Taiwo Awoniyi"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le modèle statistique indique une supériorité nette de Liverpool FC mais la couverture de certaines données et la présence de blessés modèrent la certitude.",
-  "rapport_de_force_fr": "Liverpool FC possède une forme supérieure avec une note de 64 contre 30 pour son adversaire. En revanche, Coventry City FC affiche une motivation légèrement plus élevée grâce aux enjeux du maintien.",
-  "scenario_fr": "Liverpool FC devrait dominer la rencontre en s'appuyant sur sa solidité et ses occasions créées. Le modèle statistique donne une estimation favorable aux locaux avec une probabilité de victoire de 75.5 pour cent."
+  "pourquoi_confiance_fr": "La confiance est moyenne car, bien que l'écart de forme soit très prononcé en faveur de Liverpool FC, plusieurs données d'absents et de composition restent incertaines ou non confirmées.",
+  "rapport_de_force_fr": "Liverpool FC possède un net avantage sur le plan de la forme avec une note de 66 contre 30 pour Coventry City FC. La motivation est proche entre les deux formations, avec un léger avantage pour les visiteurs sur l'enjeu réel.",
+  "scenario_fr": "Liverpool FC devrait confisquer le ballon et dominer les occasions en s'appuyant sur ses points forts offensifs. Coventry City FC tentera de résister mais pourrait céder face à la pression exercée en fin de rencontre."
  },
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T20:49:31Z"
+ "updated_at": "2026-12-27T20:54:51Z"
 }

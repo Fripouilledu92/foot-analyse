@@ -588,7 +588,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.5 pt par match en menant à la mi-temps (12 matchs), moyenne 2.4",
+       "raw": "2.5 pt par match en menant à la mi-temps (12 matchs), moyenne 2.41",
        "value": 58,
        "weight": 5
       },
@@ -987,43 +987,13 @@
   "team": {
    "events": [
     {
-     "categorie": "autre",
-     "cle": "declaration-alisson-soutien-isak",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Alexander Isak",
-      "Alisson Becker"
-     ],
-     "resume": "Pourquoi Alexander Isak a-t-il soudainement perdu son sens du but ?",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "chiesa-exil-liverpool-janvier",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 14,
-     "personnes": [
-      "Andoni Iraola",
-      "Federico Chiesa"
-     ],
-     "resume": "Federico Chiesa pourrait quitter Liverpool.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "hull-city-vs-liverpool-26-12-2026",
      "confirme": true,
      "date": "2026-12-27",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 29,
+     "nb_sources": 43,
      "personnes": [
       "Alexander Isak",
       "Alexis Mac Allister",
@@ -1038,6 +1008,21 @@
       "Virgil Van Dijk"
      ],
      "resume": "Résumé de Premier League : Hull City 1-1 Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "chiesa-exil-liverpool-janvier",
+     "confirme": true,
+     "date": "2026-12-27",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Andoni Iraola",
+      "Federico Chiesa"
+     ],
+     "resume": "Federico Chiesa pourrait quitter Liverpool.",
      "ton": "neutre"
     },
     {
@@ -1061,11 +1046,12 @@
      "date": "2026-12-26",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 16,
+     "nb_sources": 20,
      "personnes": [
       "Andoni Iraola",
       "Dean Holden",
-      "Joe Gomez"
+      "Joe Gomez",
+      "John Egan"
      ],
      "resume": "Ce qu'ont déclaré Andoni Iraola et Joe Gomez après le match Hull City - Liverpool.",
      "ton": "neutre"
@@ -1088,6 +1074,22 @@
      "ton": "negatif"
     },
     {
+     "categorie": "resultat_match",
+     "cle": "hull-city-liverpool-26-12-2026",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Andoni Iraola",
+      "Jacquet",
+      "Mac Allister"
+     ],
+     "resume": "Liverpool accroché à Hull.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "rumeur-transfert-balde-liverpool",
      "confirme": true,
@@ -1096,7 +1098,7 @@
      "impact": "moyen",
      "nb_sources": 13,
      "personnes": [
-      "Alejandro Baldé",
+      "Alejandro Balde",
       "Álex Baldé"
      ],
      "resume": "Le Liverpool est à l'affût pour Alejandro Balde qui n'exclut pas un départ.",
@@ -1339,7 +1341,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitike",
+      "Hugo Ekitiké",
       "Leoni",
       "Meunier"
      ],
@@ -1837,7 +1839,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 79,
        "weight": 5
       },
@@ -1909,8 +1911,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "16 déclaration(s) : 4 positive(s), 4 négative(s)",
-       "value": 50,
+       "raw": "17 déclaration(s) : 5 positive(s), 4 négative(s)",
+       "value": 53,
        "weight": 25
       },
       {
@@ -1941,7 +1943,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 62
+     "value": 63
     },
     "rest_days": 4.1,
     "win_stats": {
@@ -2253,29 +2255,27 @@
  "key": "fd-560714",
  "kickoff": "2026-12-30T20:15:00Z",
  "narrative": {
-  "adversaire_fr": "Aston Villa FC s'appuie sur une solidité défensive remarquable et une attaque efficace lors de ses récentes sorties, affichant une série de trois victoires consécutives en Premier League.",
+  "adversaire_fr": "Aston Villa FC reste sur une série de trois victoires consécutives en Premier League. L'équipe locale montre une très grande efficacité offensive et défensive récente.",
   "available": true,
-  "conclusion_fr": "N/A. Le modèle statistique évalue une estimation de victoire pour Aston Villa FC à 41.9%, un match nul à 25.3% et une victoire de Liverpool à 32.8%.",
+  "conclusion_fr": "Niveau de confiance moyen car les dynamiques récentes et les statistiques de forme divergent des classements globaux. Le modèle statistique donne Aston Villa FC vainqueur à 41.3 pour cent.",
   "confiance": "moyen",
-  "enjeux_fr": "Aston Villa FC lutte pour une place en Europe avec un enjeu réel élevé, tandis que Liverpool cherche à consolider sa position dans le top 4 qualificatif pour la Ligue des champions.",
-  "facts_hash": "306ccc64edae",
-  "generated_at": "2026-12-27T17:48:02Z",
+  "enjeux_fr": "Aston Villa FC vise une place en Europe avec un enjeu fort sur son classement. Liverpool FC cherche à conforter sa position dans le top quatre pour la Ligue des champions.",
+  "facts_hash": "b9d979fd5ee7",
+  "generated_at": "2026-12-27T20:54:51Z",
   "joueurs_cles": [
    "Nicolas Jackson",
-   "Alysson",
-   "John McGinn",
    "Alexander Isak",
-   "Florian Wirtz",
-   "Cody Gakpo"
+   "John McGinn",
+   "Florian Wirtz"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car les notes de couverture des profils et des composantes reposent en partie sur des estimations, malgré des données statistiques complètes sur les matchs joués.",
-  "rapport_de_force_fr": "Aston Villa FC présente une meilleure note de forme et une dynamique supérieure sur les derniers matchs par rapport à Liverpool, bien que le modèle statistique estime la rencontre très ouverte avec des probabilités proches.",
-  "scenario_fr": "Le match devrait offrir un visage équilibré avec des buts des deux côtés, les deux équipes affichant des statistiques de buts marqués importantes et des dynamiques offensives solides."
+  "pourquoi_confiance_fr": "La confiance est moyenne en raison des écarts de forme favorables à Aston Villa FC mais nuancés par les historiques de la saison et l'absence de compositions officielles confirmées.",
+  "rapport_de_force_fr": "Aston Villa FC possède une meilleure note de forme et une dynamique supérieure sur les derniers matchs. Les estimations statistiques placent Aston Villa FC légèrement en faveur à domicile face à Liverpool FC.",
+  "scenario_fr": "Un match équilibré où Aston Villa FC cherchera à imposer son rythme récent. Les deux formations devraient se procurer des occasions dans un style de jeu ouvert mais prudent."
  },
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T20:49:31Z"
+ "updated_at": "2026-12-27T20:54:51Z"
 }

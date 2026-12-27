@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 59,
-    "team": 48
+    "team": 47
    }
   },
   "head_to_head": [
@@ -205,8 +205,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 32.9,
-   "away_win": 45.3,
+   "away_clean_sheet": 33.0,
+   "away_win": 45.4,
    "base": {
     "away_win": 42.6,
     "draw": 26.4,
@@ -217,9 +217,9 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -13,
-    "goal_shift_pct": -4.2,
+    "goal_shift_pct": -4.3,
     "level_note": null,
-    "motivation_gap": -11
+    "motivation_gap": -12
    },
    "draw": 26.1,
    "expected_goals": {
@@ -227,7 +227,7 @@
     "home": 1.11
    },
    "home_clean_sheet": 23.0,
-   "home_win": 28.6,
+   "home_win": 28.5,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -283,7 +283,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 47.6,
+   "over_2_5": 47.7,
    "score_grid": [
     [
      7.6,
@@ -296,7 +296,7 @@
      8.4,
      12.4,
      9.1,
-     4.4,
+     4.5,
      1.6
     ],
     [
@@ -330,17 +330,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 45.4,
-     "detail": "forme : avantage Liverpool FC (13 pts) ; motivation et enjeu : avantage Liverpool FC (11 pts)",
+     "away_win": 45.5,
+     "detail": "forme : avantage Liverpool FC (13 pts) ; motivation et enjeu : avantage Liverpool FC (12 pts)",
      "draw": 26.0,
-     "home_win": 28.6,
+     "home_win": 28.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 45.3,
+     "away_win": 45.4,
      "detail": "Équilibré contre Équilibré : presque neutre",
      "draw": 26.1,
-     "home_win": 28.6,
+     "home_win": 28.5,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -353,9 +353,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 45.4,
+     "away_win": 45.5,
      "draw": 26.0,
-     "home_win": 28.6
+     "home_win": 28.5
     },
     "effect": "presque neutre",
     "home": {
@@ -659,7 +659,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.4",
+       "raw": "2.75 pt par match en menant à la mi-temps (8 matchs), moyenne 2.41",
        "value": 79,
        "weight": 5
       },
@@ -1172,6 +1172,20 @@
      "ton": "positif"
     },
     {
+     "categorie": "declaration",
+     "cle": "declaration-regis-le-bris-apres-everton-sunderland",
+     "confirme": true,
+     "date": "2026-12-26",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Régis Le Bris"
+     ],
+     "resume": "Interview d'après-match de Régis Le Bris après Everton-Sunderland.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "blessure",
      "cle": "absence-sadiki-retour-brobbey-contre-nottingham-forest",
      "confirme": true,
@@ -1345,7 +1359,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Régis Le Bris",
+      "Regis le Bris",
       "Trai Hume"
      ],
      "resume": "Conférence de presse de Regis le Bris avant le match Sunderland contre Crystal Palace.",
@@ -1402,7 +1416,7 @@
      "impact": "moyen",
      "nb_sources": 6,
      "personnes": [
-      "Régis Le Bris"
+      "Regis le Bris"
      ],
      "resume": "Ce qu'a déclaré Regis le Bris après la défaite de Sunderland contre Crystal Palace 1-0.",
      "ton": "negatif"
@@ -1473,7 +1487,7 @@
      "nb_sources": 6,
      "personnes": [
       "Malick Fofana",
-      "Regis Le Bris"
+      "Régis Le Bris"
      ],
      "resume": "La situation de Malick Fofana à Sunderland devient de plus en plus difficile après une nouvelle mauvaise prestation.",
      "ton": "negatif"
@@ -1743,7 +1757,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.4",
+       "raw": "3.0 pt par match en menant à la mi-temps (3 matchs), moyenne 2.41",
        "value": 100,
        "weight": 5
       },
@@ -1815,8 +1829,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "6 déclaration(s) : 1 positive(s), 1 négative(s)",
-       "value": 50,
+       "raw": "6 déclaration(s) : 0 positive(s), 1 négative(s)",
+       "value": 42,
        "weight": 25
       },
       {
@@ -1847,7 +1861,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 54
+     "value": 52
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2109,5 +2123,5 @@
  "opponent": "Liverpool FC",
  "opponent_fd_id": 64,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-27T20:49:31Z"
+ "updated_at": "2026-12-27T20:54:51Z"
 }
