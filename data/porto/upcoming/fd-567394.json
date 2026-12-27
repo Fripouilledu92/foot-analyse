@@ -2,7 +2,7 @@
  "competition": "Primeira Liga",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-26T21:51:11Z",
+   "fetched_at": "2026-12-27T13:15:24Z",
    "link": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -39,15 +39,53 @@
     "raw_factor": 0.967
    },
    "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
-    "absent": 0,
-    "availability": 100,
-    "doubtful": 0,
-    "factor": 1.0,
-    "factor_defense": 1.0,
+    "absent": 1,
+    "availability": 98,
+    "doubtful": 1,
+    "factor": 1.001,
+    "factor_defense": 0.98,
     "goal_share_missing_pct": 0.0,
-    "list": [],
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 20,
+      "chance_share_pct": 2.2,
+      "chances_created": 5,
+      "goals": 0,
+      "key": false,
+      "missed": 11,
+      "player": "Santiago Gimenez",
+      "reason": "cheville",
+      "seen": {
+       "goals_against": 0.55,
+       "goals_against_season": 0.95,
+       "goals_for": 2.27,
+       "goals_for_season": 2.24,
+       "matches": 11,
+       "points_per_game": 2.73
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 11 match(s) : 2,27 but(s) marqué(s) par match contre 2,24 en moyenne, 0,55 encaissé(s) contre 0,95 ; déjà absent d'environ 11 des 21 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 20,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 0,
+      "player": "Vasco Sousa",
+      "reason": "jambe cassée",
+      "seen": null,
+      "status": "incertain",
+      "weight": "sans effet mesurable",
+      "why": "joue très peu d'après les feuilles de match observées"
+     }
+    ],
     "raw_factor": 1.0
    }
   },
@@ -232,25 +270,25 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 2.1,
-    "draw": 4.5,
-    "home": -6.6
+    "away": 2.3,
+    "draw": 5.4,
+    "home": -7.7
    },
    "implied": {
-    "away": 6.3,
-    "draw": 11.7,
-    "home": 82.0
+    "away": 6.1,
+    "draw": 10.8,
+    "home": 83.1
    },
-   "margin_pct": 13.9,
+   "margin_pct": 9.3,
    "model": {
     "away": 8.4,
     "draw": 16.2,
     "home": 75.4
    },
    "odds": {
-    "away": 14.0,
-    "draw": 7.5,
-    "home": 1.07
+    "away": 15.0,
+    "draw": 8.5,
+    "home": 1.1
    },
    "open": {
     "at": "2026-12-24T23:53:51Z",
@@ -261,14 +299,14 @@
     }
    },
    "previous": {
-    "at": "2026-12-24T23:31:38Z",
+    "at": "2026-12-26T11:01:57Z",
     "odds": {
-     "away": 20.22,
-     "draw": 9.53,
-     "home": 1.09
+     "away": 14.0,
+     "draw": 7.5,
+     "home": 1.07
     }
    },
-   "seen_at": "2026-12-26T11:01:57Z",
+   "seen_at": "2026-12-27T13:16:11Z",
    "stale": null
   },
   "match": {
@@ -286,8 +324,8 @@
      "draw": 18.7,
      "home_win": 70.3
     },
-    "factor_away": 0.989,
-    "factor_home": 1.002,
+    "factor_away": 0.969,
+    "factor_home": 1.003,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
@@ -362,14 +400,14 @@
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 44.3,
+    "model_pct": 44.4,
     "past": {
      "both_pct": 53.9,
      "matches": 747
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.6,
+   "over_2_5": 62.7,
    "score_grid": [
     [
      3.9,
@@ -380,7 +418,7 @@
     ],
     [
      10.2,
-     6.7,
+     6.6,
      2.2,
      0.5,
      0.1
@@ -412,14 +450,14 @@
      "away_win": 9.8,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
      "draw": 16.6,
-     "home_win": 73.7,
+     "home_win": 73.6,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 9.6,
-     "detail": "1 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
-     "draw": 16.5,
-     "home_win": 73.9,
+     "away_win": 9.4,
+     "detail": "2 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
+     "draw": 16.4,
+     "home_win": 74.3,
      "label": "Absents et composition"
     },
     {
@@ -1029,7 +1067,7 @@
    }
   },
   "probable": {
-   "fetched_at": "2026-12-26T21:51:11Z",
+   "fetched_at": "2026-12-27T13:15:24Z",
    "link": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
    "opponent": {
     "lines": [
@@ -1102,7 +1140,7 @@
      "date": "2026-12-26",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 11,
+     "nb_sources": 12,
      "personnes": [
       "Farioli",
       "Santiago Giménez"
@@ -2292,7 +2330,7 @@
      "before_last": {
       "date": "2026-12-21T20:45:00Z",
       "match": "4-3 contre FC Famalicão",
-      "value": 78
+      "value": 77
      },
      "components": [
       {
@@ -2387,8 +2425,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 100,
+       "raw": "1 absent(s) et 1 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 98,
        "weight": 7
       },
       {
@@ -2789,5 +2827,5 @@
  "opponent": "CD Nacional",
  "opponent_fd_id": 5529,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-26T23:38:44Z"
+ "updated_at": "2026-12-27T13:16:21Z"
 }
