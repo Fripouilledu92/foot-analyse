@@ -58,12 +58,12 @@
    {
     "categorie": "contrat_transfert",
     "cle": "depart-araujo-monterrey",
-    "confirme": false,
+    "confirme": true,
     "date": "2026-12-27",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "moyenne (un seul média reconnu)",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 1,
+    "nb_sources": 2,
     "personnes": [
      "Julian Araujo"
     ],
@@ -72,6 +72,12 @@
     "sources": [
      {
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NOC1qRVR1LTBhN1hQQTZtcHF3ZUxIMnd6bnlDbVhWdW1sWEdWRzVMbEtLYTFsU0hQTW9Wd0k2eG54RDJGSDVVYkpCaE1BMFhKdWd3NTNMNmFmSGtPRDdXQmoyaXZKdU1vTkpr?oc=5",
+      "media": "BBC",
+      "published_at": "2026-12-27T18:56:59Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vaVhQUi1RUXlnWFhISjl0bTRwSEU3UXlfeDVPUTVMUElDMkZESHRUaVVPd3U3MXA2Z1FLNU9RYThQQVlGeXB2eERidC1EOWNodkp6aHEyUlJsV0hfTGttWEg0WllpNUxN?oc=5",
       "media": "BBC",
       "published_at": "2026-12-27T18:56:59Z",
       "reliability": "reconnu"
@@ -858,11 +864,11 @@
    {
     "categorie": "contrat_transfert",
     "cle": "depart-araujo-monterrey",
-    "confirme": false,
+    "confirme": true,
     "date": "2026-12-27",
-    "fiabilite": "moyenne (un seul média reconnu)",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
     "impact": "moyen",
-    "nb_sources": 1,
+    "nb_sources": 2,
     "personnes": [
      "Julian Araujo"
     ],
@@ -1095,7 +1101,7 @@
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
      "raw": "1-4 contre Arsenal FC, buts attendus 1.72 à 3.71 ; 1-1 contre Coventry City FC, buts attendus 1.84 à 1.24 ; 0-1 contre Tottenham Hotspur FC, buts attendus inconnus",
-     "value": 30,
+     "value": 29,
      "weight": 10
     },
     {
@@ -1126,8 +1132,8 @@
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.99 but de performance encaissé par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.26 encaissé par match sur la saison",
-     "value": 41,
+     "raw": "1.99 but de performance encaissé par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.26 encaissé par match sur la saison",
+     "value": 40,
      "weight": 7
     },
     {
@@ -1150,7 +1156,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
+     "raw": "2.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
      "value": 42,
      "weight": 5
     },
@@ -1198,7 +1204,7 @@
    "confidence": "moyen",
    "coverage_pct": 89,
    "kind": "estimation",
-   "value": 36
+   "value": 35
   },
   "internal_issues": [],
   "minor_announcements": 11,
@@ -1209,16 +1215,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 6 % de chances en cas de victoire, 2 % en cas de défaite, soit 4 points d'écart",
-     "value": 19,
+     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 5 % de chances en cas de victoire, 2 % en cas de défaite, soit 3 points d'écart",
+     "value": 16,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "aucun match à plus fort enjeu dans les 4 jours",
-     "value": 100,
+     "raw": "match à plus fort enjeu tout proche : Aston Villa FC (Premier League)",
+     "value": 96,
      "weight": 10
     },
     {
@@ -1260,7 +1266,7 @@
    "kickoff": "2026-12-30T19:30:00Z",
    "kind": "estimation",
    "opponent": "Crystal Palace FC",
-   "value": 48
+   "value": 47
   },
   "players_in_form": [
    {
@@ -1409,17 +1415,17 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 0.7
+      "probability": 0.5
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 3.8
+      "probability": 3.6
      },
      {
       "key": "safe",
       "label": "Maintien",
-      "probability": 99.9
+      "probability": 99.8
      }
     ]
    }
@@ -1469,7 +1475,7 @@
     "goals_against": 23,
     "goals_for": 22,
     "lost": 6,
-    "matchday": 17,
+    "matchday": 18,
     "played": 17,
     "points": 23,
     "points_gap": {
@@ -1679,5 +1685,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Bournemouth",
- "updated_at": "2026-12-27T23:38:40Z"
+ "updated_at": "2026-12-28T13:18:22Z"
 }
