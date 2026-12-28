@@ -86,34 +86,12 @@
    "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
    "team": {
     "absent": 3,
-    "availability": 93,
+    "availability": 91,
     "doubtful": 0,
-    "factor": 1.01,
-    "factor_defense": 0.99,
-    "goal_share_missing_pct": 2.4,
+    "factor": 1.009,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
     "list": [
-     {
-      "assists": 0,
-      "chance_matches": 14,
-      "chance_share_pct": 6.8,
-      "chances_created": 15,
-      "goals": 1,
-      "key": true,
-      "missed": 9,
-      "player": "Dan Neil",
-      "reason": "raison non précisée",
-      "seen": {
-       "goals_against": 1.0,
-       "goals_against_season": 0.84,
-       "goals_for": 3.33,
-       "goals_for_season": 2.16,
-       "matches": 3,
-       "points_per_game": 3.0
-      },
-      "status": "absent",
-      "weight": "moyen",
-      "why": "sans lui sur 3 match(s) : 3,33 but(s) marqué(s) par match contre 2,16 en moyenne, 1,0 encaissé(s) contre 0,84 ; déjà absent d'environ 9 des 19 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; titulaire habituel d'après les feuilles de match observées"
-     },
      {
       "assists": 0,
       "chance_matches": 14,
@@ -157,9 +135,31 @@
       "status": "absent",
       "weight": "sans effet mesurable",
       "why": "sans lui sur 12 match(s) : 2,25 but(s) marqué(s) par match contre 2,16 en moyenne, 0,67 encaissé(s) contre 0,84 ; déjà absent d'environ 12 des 19 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 14,
+      "chance_share_pct": 6.8,
+      "chances_created": 15,
+      "goals": 0,
+      "key": true,
+      "missed": 3,
+      "player": "Dan Neil",
+      "reason": "raison non précisée",
+      "seen": {
+       "goals_against": 1.0,
+       "goals_against_season": 0.84,
+       "goals_for": 3.33,
+       "goals_for_season": 2.16,
+       "matches": 3,
+       "points_per_game": 3.0
+      },
+      "status": "absent",
+      "weight": "moyen",
+      "why": "sans lui sur 3 match(s) : 3,33 but(s) marqué(s) par match contre 2,16 en moyenne, 1,0 encaissé(s) contre 0,84 ; a déjà manqué environ 3 des 19 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 0.988
+    "raw_factor": 1.0
    }
   },
   "breaking": [
@@ -199,7 +199,7 @@
    },
    {
     "confirmed": true,
-    "detail": "Dan Neil (1 buts, 0 passes décisives) est annoncé absent : raison non précisée.",
+    "detail": "Dan Neil (0 buts, 0 passes décisives) est annoncé absent : raison non précisée.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
     "level": "fort",
@@ -422,8 +422,8 @@
      "draw": 12.7,
      "home_win": 78.3
     },
-    "factor_away": 0.947,
-    "factor_home": 1.07,
+    "factor_away": 0.957,
+    "factor_home": 1.069,
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
@@ -552,10 +552,10 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 8.6,
+     "away_win": 8.7,
      "detail": "6 joueur(s) absent(s) annoncé(s), pesés selon ce qu'ils changent vraiment",
      "draw": 13.6,
-     "home_win": 77.8,
+     "home_win": 77.6,
      "label": "Absents et composition"
     },
     {
@@ -1060,9 +1060,9 @@
     "competition": "SPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 5,
-     "top1_pct": 42,
-     "top3_pct": 75,
+     "scorers": 10,
+     "top1_pct": 29,
+     "top3_pct": 53,
      "top_scorer": "Joe Westley"
     },
     "finishing": -1.1,
@@ -1113,6 +1113,41 @@
      "goals": 1,
      "played": 14,
      "player": "Joe Bevan"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 1,
+     "played": 16,
+     "player": "Ethan Hamilton"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 1,
+     "played": 11,
+     "player": "Ashley Hay"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 1,
+     "played": 15,
+     "player": "Drey Wright"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 1,
+     "played": 9,
+     "player": "Joe Wright"
+    },
+    {
+     "assists": 0,
+     "competition": "SPL",
+     "goals": 1,
+     "played": 4,
+     "player": "Alfie Harrison"
     },
     {
      "assists": 3,
@@ -1939,8 +1974,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 2.4 % des buts de l'équipe manquants",
-       "value": 93,
+       "raw": "3 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 91,
        "weight": 7
       },
       {
@@ -2185,9 +2220,9 @@
     "competition": "SPL",
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
-     "scorers": 11,
-     "top1_pct": 32,
-     "top3_pct": 56,
+     "scorers": 7,
+     "top1_pct": 38,
+     "top3_pct": 67,
      "top_scorer": "Ryan Naderi"
     },
     "finishing": -7.1,
@@ -2252,34 +2287,6 @@
      "goals": 1,
      "played": 14,
      "player": "Djeidi Gassama"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 10,
-     "player": "Kevin Kelsy"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 10,
-     "player": "Dan Neil"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 3,
-     "player": "Bojan Miovski"
-    },
-    {
-     "assists": 0,
-     "competition": "SPL",
-     "goals": 1,
-     "played": 2,
-     "player": "Thelo Aasgaard"
     }
    ],
    "standing": {
@@ -2316,5 +2323,5 @@
  "opponent": "Dundee",
  "opponent_fd_id": 900284,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-28T13:18:22Z"
+ "updated_at": "2026-12-28T14:37:11Z"
 }
