@@ -3,6 +3,61 @@
   "absences": [],
   "announcements": [
    {
+    "categorie": "avant_match",
+    "cle": "om-brest-avant-match",
+    "confirme": false,
+    "date": "2026-12-28",
+    "decision": "non confirmée : n'a rien modifié",
+    "fiabilite": "moyenne (un seul média reconnu)",
+    "impact": "fort",
+    "nb_sources": 1,
+    "personnes": [
+     "Bruno Genesio"
+    ],
+    "pourquoi": "Le retour de l'ensemble des joueurs à disposition renforce les options de l'entraîneur pour aborder cette rencontre de championnat.",
+    "resume": "L'OM reprend l'entraînement au complet avant son déplacement à Brest, avec un groupe au grand complet pour l'entraîneur Bruno Genesio.",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/L-om-va-retrouver-les-chemins-de-l-entrainement-au-complet-avant-de-se-deplacer-a-brest-en-ligue-1/1753594",
+      "media": "L'Équipe",
+      "published_at": "2026-12-28T19:46:34Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "positif"
+   },
+   {
+    "categorie": "contrat_transfert",
+    "cle": "om-cadres-attaques-mercato",
+    "confirme": true,
+    "date": "2026-12-28",
+    "decision": "prise en compte dans l'analyse",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "fort",
+    "nb_sources": 2,
+    "personnes": [
+     "Jeffrey De Lange",
+     "Théo Vermot"
+    ],
+    "pourquoi": "Le départ potentiel de joueurs cadres pendant le mercato peut affaiblir significativement l'ossature de l'équipe.",
+    "resume": "L’Olympique de Marseille est sérieusement attaqué pour deux cadres.",
+    "sources": [
+     {
+      "link": "https://www.footmercato.net/a4946599489074978688-lom-serieusement-attaque-pour-deux-cadres",
+      "media": "Foot Mercato",
+      "published_at": "2026-12-22T08:19:32Z",
+      "reliability": "reconnu"
+     },
+     {
+      "link": "https://www.lequipe.fr/Football/Article/-c-est-dangereux-si-de-lange-se-blesse-l-om-et-sa-drole-de-doublure-theo-vermot-qui-n-a-encore-jamais-joue-un-match-chez-les-pros/1753582",
+      "media": "L'Équipe",
+      "published_at": "2026-12-28T18:55:00Z",
+      "reliability": "reconnu"
+     }
+    ],
+    "ton": "negatif"
+   },
+   {
     "categorie": "contrat_transfert",
     "cle": "quatre-joueurs-marche-transferts-hiver",
     "confirme": true,
@@ -185,28 +240,6 @@
      }
     ],
     "ton": "positif"
-   },
-   {
-    "categorie": "contrat_transfert",
-    "cle": "om-cadres-attaques-mercato",
-    "confirme": false,
-    "date": "2026-12-22",
-    "decision": "non confirmée : n'a rien modifié",
-    "fiabilite": "moyenne (un seul média reconnu)",
-    "impact": "fort",
-    "nb_sources": 1,
-    "personnes": [],
-    "pourquoi": "Le départ potentiel de joueurs cadres pendant le mercato peut affaiblir significativement l'ossature de l'équipe.",
-    "resume": "L’Olympique de Marseille est sérieusement attaqué pour deux cadres.",
-    "sources": [
-     {
-      "link": "https://www.footmercato.net/a4946599489074978688-lom-serieusement-attaque-pour-deux-cadres",
-      "media": "Foot Mercato",
-      "published_at": "2026-12-22T08:19:32Z",
-      "reliability": "reconnu"
-     }
-    ],
-    "ton": "negatif"
    },
    {
     "categorie": "contrat_transfert",
@@ -775,6 +808,21 @@
   "contracts": [
    {
     "categorie": "contrat_transfert",
+    "cle": "om-cadres-attaques-mercato",
+    "confirme": true,
+    "date": "2026-12-28",
+    "fiabilite": "bonne (plusieurs médias reconnus)",
+    "impact": "fort",
+    "nb_sources": 2,
+    "personnes": [
+     "Jeffrey De Lange",
+     "Théo Vermot"
+    ],
+    "resume": "L’Olympique de Marseille est sérieusement attaqué pour deux cadres.",
+    "ton": "negatif"
+   },
+   {
+    "categorie": "contrat_transfert",
     "cle": "quatre-joueurs-marche-transferts-hiver",
     "confirme": true,
     "date": "2026-12-28",
@@ -832,18 +880,6 @@
     "personnes": [],
     "resume": "L’OL, l’OM et Rennes se disputent Lucas Calodat, la révélation du Mans.",
     "ton": "neutre"
-   },
-   {
-    "categorie": "contrat_transfert",
-    "cle": "om-cadres-attaques-mercato",
-    "confirme": false,
-    "date": "2026-12-22",
-    "fiabilite": "moyenne (un seul média reconnu)",
-    "impact": "fort",
-    "nb_sources": 1,
-    "personnes": [],
-    "resume": "L’Olympique de Marseille est sérieusement attaqué pour deux cadres.",
-    "ton": "negatif"
    },
    {
     "categorie": "contrat_transfert",
@@ -1131,7 +1167,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.5 pt par match en menant à la mi-temps (6 matchs), moyenne 2.41",
+     "raw": "2.5 pt par match en menant à la mi-temps (6 matchs), moyenne 2.4",
      "value": 58,
      "weight": 5
     },
@@ -1679,19 +1715,18 @@
  },
  "narrative": {
   "available": true,
-  "conclusion_fr": "L'Olympique de Marseille réalise une saison solide en Ligue 1 avec un objectif principal de qualification en Ligue des champions bien engagé. Malgré des sanctions et des dossiers disciplinaires, l'équipe conserve une dynamique sportive positive à l'approche de la seconde partie de saison.",
+  "conclusion_fr": "L'Olympique de Marseille réalise une saison sportivement solide en Ligue 1 malgré les turbulences institutionnelles. La capacité de l'équipe à maintenir ses performances sera déterminante pour atteindre ses objectifs européens.",
   "confiance": "moyen",
-  "confiance_note": "L'IA proposait « élevé » ; ramené à « moyen » car les données disponibles ne permettent pas davantage.",
-  "contexte_fr": "L'équipe évolue sous la direction de Bruno Génésio avec un style de jeu équilibré. Le prochain match de Ligue 1 se jouera à l'extérieur contre le Stade Brestois 29. L'effectif doit gérer le contexte extra-sportif lié aux sanctions administratives et disciplinaires.",
-  "facts_hash": "34045137ac4d",
-  "forme_fr": "L'Olympique de Marseille affiche une dynamique positive avec plusieurs victoires récentes toutes compétitions confondues. L'équipe montre de la solidité à l'extérieur et occupe la deuxième place en Ligue 1. Les performances offensives s'appuient notamment sur Amine Gouiri, meilleur buteur.",
-  "generated_at": "2026-12-28T19:48:46Z",
+  "contexte_fr": "L'entraîneur Bruno Genesio prépare son groupe pour le prochain déplacement en championnat face au Stade Brestois. Le club doit composer avec des dossiers extra-sportifs importants, incluant des sanctions de l'UEFA et des décisions de la DNCG. Les estimations indiquent de fortes chances de qualification pour la Ligue des champions.",
+  "facts_hash": "de0e1405c7aa",
+  "forme_fr": "L'Olympique de Marseille affiche une bonne dynamique récente avec plusieurs victoires en championnat. L'équipe a notamment battu l'Olympique Lyonnais et l'OGC Nice lors de ses derniers matchs. Elle occupe actuellement la deuxième place de la Ligue 1.",
+  "generated_at": "2026-12-28T22:36:21Z",
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "points_faibles_fr": "Les difficultés mentales lorsque l'équipe est menée à la mi-temps, avec aucun point pris dans cette configuration. Des performances en retrait face aux équipes de la première moitié de tableau. Le club fait également face à des sanctions de l'UEFA et à un point de retrait de la DNCG qui pèsent sur l'environnement.",
-  "points_forts_fr": "L'efficacité offensive avec 1.65 but par match sur la saison et un bon rendement des attaquants. La solidité défensive observée lors des derniers matchs et le bon parcours en championnat avec une forte probabilité d'atteindre le top 4. L'absence de défaite sur les 5 derniers matchs témoigne d'une bonne régularité actuelle."
+  "points_faibles_fr": "L'équipe rencontre des difficultés majeures lorsqu'elle est menée au score, sans parvenir à inverser la tendance. Par ailleurs, la défense concède un nombre important de tirs par match. Le club fait aussi face à des sanctions administratives et disciplinaires.",
+  "points_forts_fr": "L'efficacité offensive est portée par Amine Gouiri, meilleur buteur de l'équipe. La défense se montre solide, notamment grâce au duo composé par Nayef Aguerd et Egan-Riley. La solidité de l'équipe lorsqu'elle mène au score constitue également un atout."
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Olympique de Marseille",
- "updated_at": "2026-12-28T22:04:21Z"
+ "updated_at": "2026-12-28T22:36:21Z"
 }
