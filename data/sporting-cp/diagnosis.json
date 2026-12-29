@@ -152,7 +152,7 @@
     "impact": "moyen",
     "nb_sources": 2,
     "personnes": [
-     "Braganca"
+     "Bragança"
     ],
     "pourquoi": "Le départ définitif d'un joueur modifie la profondeur de l'effectif et l'économie du club.",
     "resume": "Le Sporting est confiant quant au rachat de Braganca par le Torino selon la presse portugaise.",
@@ -433,7 +433,7 @@
     "impact": "moyen",
     "nb_sources": 2,
     "personnes": [
-     "Braganca"
+     "Bragança"
     ],
     "resume": "Le Sporting est confiant quant au rachat de Braganca par le Torino selon la presse portugaise.",
     "ton": "neutre"
@@ -807,16 +807,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 96 % en cas de défaite, soit 2 points d'écart",
-     "value": 17,
+     "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 99 % de chances en cas de victoire, 96 % en cas de défaite, soit 3 points d'écart",
+     "value": 19,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : CD Santa Clara (Primeira Liga)",
-     "value": 99,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -839,8 +839,8 @@
      "definition": "jours de repos avant le match ; 100 à partir de 7 jours. Les matchs de coupe nationale ne sont pas comptés",
      "key": "freshness",
      "label": "Fraîcheur",
-     "raw": "7.0 jours depuis le match précédent connu",
-     "value": 100,
+     "raw": "4.0 jours depuis le match précédent connu",
+     "value": 65,
      "weight": 10
     },
     {
@@ -854,11 +854,11 @@
    ],
    "confidence": "faible",
    "coverage_pct": 85,
-   "home": false,
-   "kickoff": "2026-12-29T20:45:00Z",
+   "home": true,
+   "kickoff": "2027-01-02T20:30:00Z",
    "kind": "estimation",
-   "opponent": "Sport Lisboa e Benfica",
-   "value": 52
+   "opponent": "CD Santa Clara",
+   "value": 48
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -992,17 +992,17 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 0.3
+      "probability": 0.2
      },
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 97.6
+      "probability": 97.2
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 99.7
+      "probability": 100.0
      },
      {
       "key": "safe",
@@ -1206,31 +1206,31 @@
    },
    "vs_bottom_half": {
     "clean_sheet_pct": 44.4,
-    "draw": 1,
+    "draw": 2,
     "failed_to_score_pct": 0.0,
     "goals_against_per_game": 0.89,
-    "goals_for_per_game": 2.56,
+    "goals_for_per_game": 2.33,
     "lost": 0,
     "played": 9,
-    "points_per_game": 2.78,
-    "scored_2_plus_pct": 88.9,
+    "points_per_game": 2.56,
+    "scored_2_plus_pct": 77.8,
     "unbeaten_pct": 100.0,
-    "win_pct": 88.9,
-    "won": 8
+    "win_pct": 77.8,
+    "won": 7
    },
    "vs_top_half": {
     "clean_sheet_pct": 16.7,
-    "draw": 2,
+    "draw": 1,
     "failed_to_score_pct": 16.7,
     "goals_against_per_game": 1.33,
-    "goals_for_per_game": 1.83,
+    "goals_for_per_game": 2.17,
     "lost": 2,
     "played": 6,
-    "points_per_game": 1.33,
-    "scored_2_plus_pct": 50.0,
+    "points_per_game": 1.67,
+    "scored_2_plus_pct": 66.7,
     "unbeaten_pct": 66.7,
-    "win_pct": 33.3,
-    "won": 2
+    "win_pct": 50.0,
+    "won": 3
    }
   }
  },
@@ -1249,5 +1249,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Sporting Clube de Portugal",
- "updated_at": "2026-12-29T20:42:26Z"
+ "updated_at": "2026-12-29T20:52:01Z"
 }
