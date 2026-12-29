@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-29T18:21:33Z",
+   "fetched_at": "2026-12-29T18:36:13Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -185,7 +185,7 @@
      }
     ],
     "team": "Brighton & Hove Albion FC",
-    "time": "2026-12-29T18:21:33Z",
+    "time": "2026-12-29T18:36:13Z",
     "title": "Malick Yalcouyé forfait"
    },
    {
@@ -202,7 +202,7 @@
      }
     ],
     "team": "Tottenham Hotspur",
-    "time": "2026-12-29T18:21:33Z",
+    "time": "2026-12-29T18:36:13Z",
     "title": "Composition officielle remaniée"
    }
   ],
@@ -384,7 +384,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-29T18:21:33Z",
+    "captured_at": "2026-12-29T18:36:13Z",
     "coach": null,
     "factor": 0.806,
     "formation": null,
@@ -433,7 +433,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-29T18:21:33Z",
+    "captured_at": "2026-12-29T18:36:13Z",
     "coach": null,
     "factor": 1.0,
     "formation": null,
@@ -1308,35 +1308,64 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "tottenham-brighton",
+     "confirme": true,
+     "date": "2026-12-29",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 34,
+     "personnes": [
+      "Bart Verbruggen",
+      "Chema",
+      "Diego Gomez",
+      "Fabian Hurzeler",
+      "Ferdi Kadioglu",
+      "Jack Hinshelwood",
+      "Jaouen Hadjam",
+      "Kostoulas",
+      "Maxim De Cuyper",
+      "Olivier Boscagli",
+      "Omar Marmoush",
+      "Pascal Gross",
+      "Roberto De Zerbi",
+      "Vuskovic"
+     ],
+     "resume": "Match en direct de Premier League entre Tottenham et Brighton.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "declaration-minteh-rumeurs-liverpool",
-     "confirme": false,
-     "date": "2026-12-28",
-     "fiabilite": "moyenne (un seul média reconnu)",
+     "confirme": true,
+     "date": "2026-12-29",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 7,
      "personnes": [
+      "Omar Marmoush",
+      "Roberto De Zerbi",
       "Yankuba Minteh"
      ],
      "resume": "Liverpool fait une nouvelle tentative pour Yankuba Minteh et le Brighton ouvre à la cession en janvier.",
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "tottenham-brighton",
-     "confirme": true,
-     "date": "2026-12-28",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 17,
+     "categorie": "declaration",
+     "cle": "declaration-hurzeler-van-hecke-vuskovic",
+     "confirme": false,
+     "date": "2026-12-29",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 6,
      "personnes": [
-      "Bart Verbruggen",
-      "Fabian Hürzeler",
-      "Omar Marmoush",
-      "Roberto De Zerbi"
+      "Fabian Hurzeler",
+      "Fabian HÃ¼rzeler",
+      "Jan Paul van Hecke",
+      "Luka Vuskovic"
      ],
-     "resume": "Compositions pour le match Tottenham contre Brighton en Premier League.",
-     "ton": "neutre"
+     "resume": "Fabian Hurzeler fait l'éloge du défenseur spécial de Brighton Luka Vuskovic avant d'affronter Tottenham.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1413,23 +1442,6 @@
      ],
      "resume": "Brighton a surclassé Fulham lors de la journée de Premier League.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-hurzeler-van-hecke-vuskovic",
-     "confirme": false,
-     "date": "2026-12-28",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Fabian HÃ¼rzeler",
-      "Fabian Hürzeler",
-      "Jan Paul van Hecke",
-      "Luka Vuskovic"
-     ],
-     "resume": "Fabian HÃ¼rzeler donne son avis sur Van Hecke, Vuskovic et un accord avec les Spurs.",
-     "ton": "neutre"
     },
     {
      "categorie": "avant_match",
@@ -1659,7 +1671,7 @@
       "Charalampos Kostoulas",
       "Costinha",
       "Diego Gomez",
-      "Fabian Hürzeler",
+      "Fabian Hurzeler",
       "Georginio Rutter",
       "Jack Hinshelwood",
       "Jan Paul van Hecke",
@@ -1963,8 +1975,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "8 déclaration(s) : 3 positive(s), 0 négative(s)",
-       "value": 69,
+       "raw": "9 déclaration(s) : 4 positive(s), 0 négative(s)",
+       "value": 72,
        "weight": 25
       },
       {
@@ -1995,7 +2007,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 65
+     "value": 66
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2272,32 +2284,31 @@
  "key": "fd-560719",
  "kickoff": "2026-12-29T19:30:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC présente une attaque en difficulté avec une moyenne d'un but par match cette saison. L'équipe à domicile doit composer avec une composition officielle remaniée se privant de cadres importants.",
+  "adversaire_fr": "Tottenham Hotspur FC présente des difficultés offensives récentes et s'appuie sur une défense perfectible. L'équipe doit composer avec une composition officielle remaniée pour cette rencontre.",
   "available": true,
-  "conclusion_fr": "Composition officielle remaniée : Tottenham Hotspur : pas titulaires : James Maddison, Dominic Solanke. Brighton & Hove Albion FC s'avance en position de force pour s'imposer à l'extérieur. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux estimations de modèles.",
+  "conclusion_fr": "Composition officielle remaniée : Tottenham Hotspur FC doit se passer de James Maddison et Dominic Solanke dans le onze de départ, ce qui réduit leur potentiel offensif. Le modèle statistique donne Brighton & Hove Albion FC favori pour cette confrontation de Premier League. Le niveau de confiance est faible en raison des incertitudes inhérentes aux estimations de modèles statistiques simples et à la volatilité des dynamiques de groupe.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Tottenham Hotspur FC cherche à se rapprocher des places européennes dans le top 6 de la Premier League. De son côté, Brighton & Hove Albion FC vise le titre et souhaite conforter sa place sur le podium.",
-  "facts_hash": "877bcac6b57e",
-  "generated_at": "2026-12-29T18:21:34Z",
+  "enjeux_fr": "Tottenham Hotspur FC vise une place en Europe en se positionnant parmi les six premiers du classement. Brighton & Hove Albion FC lutte pour le titre en Premier League avec une forte motivation pour s'imposer en déplacement.",
+  "facts_hash": "22a3a9b1b638",
+  "generated_at": "2026-12-29T18:36:15Z",
   "joueurs_cles": [
    "Pascal Groß",
    "Diego Gómez",
    "Maxim De Cuyper",
    "Charalampos Kostoulas",
    "Jack Hinshelwood",
+   "Jan Paul van Hecke",
    "James Maddison",
-   "Dominic Solanke",
-   "Jan Paul van Hecke"
+   "Dominic Solanke"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est limitée à un niveau moyen car, malgré des indicateurs de forme et des compositions favorables à Brighton, le modèle statistique comporte une part d'estimation inévitable.",
-  "rapport_de_force_fr": "Brighton & Hove Albion FC aborde cette rencontre avec un net avantage sur le plan de la forme et de la motivation. Les estimations statistiques placent Brighton en position de favori avec une probabilité de victoire estimée à 55,7 pour cent.",
-  "scenario_fr": "Le modèle statistique anticipe un match où Brighton & Hove Albion FC pourrait prendre le contrôle des opérations face à une formation de Tottenham en manque de repères offensifs. Les scores les plus probables incluent une victoire de Brighton par un ou deux buts d'écart."
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les estimations reposent sur des modèles statistiques avec des composantes de motivation et de forme partiellement incertaines.",
+  "rapport_de_force_fr": "Le modèle statistique estime un avantage pour Brighton & Hove Albion FC avec une probabilité de victoire de 55.7 %, contre 18.7 % pour Tottenham Hotspur FC et 25.6 % de match nul. Brighton affiche une meilleure forme globale et une solidité défensive supérieure.",
+  "scenario_fr": "Brighton & Hove Albion FC devrait confisquer le ballon et imposer son rythme grâce à son style de contrôle. Tottenham Hotspur FC tentera de résister avec une formation inhabituelle mais risque de céder face à l'efficacité offensive adverse."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-29T18:21:34Z"
+ "updated_at": "2026-12-29T18:36:15Z"
 }
