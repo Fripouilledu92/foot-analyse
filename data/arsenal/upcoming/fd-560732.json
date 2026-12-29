@@ -216,8 +216,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 46,
-    "team": 56
+    "opponent": 51,
+    "team": 64
    }
   },
   "head_to_head": [
@@ -247,8 +247,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.6,
-   "away_win": 22.7,
+   "away_clean_sheet": 16.5,
+   "away_win": 22.5,
    "base": {
     "away_win": 24.9,
     "draw": 24.5,
@@ -259,17 +259,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 14,
-    "goal_shift_pct": 4.4,
+    "goal_shift_pct": 4.9,
     "level_note": null,
-    "motivation_gap": 10
+    "motivation_gap": 13
    },
    "draw": 23.9,
    "expected_goals": {
     "away": 1.06,
     "home": 1.8
    },
-   "home_clean_sheet": 34.6,
-   "home_win": 53.4,
+   "home_clean_sheet": 34.8,
+   "home_win": 53.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -305,15 +305,15 @@
    },
    "matchup": {
     "away": {
-     "att": 1.028,
-     "dfn": 0.922,
+     "att": 1.031,
+     "dfn": 0.924,
      "matches": 17,
      "style": "dominatrice",
      "tier": "moyenne"
     },
     "home": {
-     "att": 1.194,
-     "dfn": 0.661,
+     "att": 1.197,
+     "dfn": 0.662,
      "matches": 17,
      "style": "dominatrice",
      "tier": "grosse"
@@ -325,7 +325,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.4,
+   "over_2_5": 54.5,
    "score_grid": [
     [
      5.7,
@@ -338,7 +338,7 @@
      10.3,
      10.9,
      5.8,
-     2.1,
+     2.0,
      0.5
     ],
     [
@@ -349,7 +349,7 @@
      0.5
     ],
     [
-     5.5,
+     5.6,
      5.9,
      3.1,
      1.1,
@@ -357,7 +357,7 @@
     ],
     [
      2.5,
-     2.6,
+     2.7,
      1.4,
      0.5,
      0.1
@@ -372,17 +372,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 22.3,
-     "detail": "forme : avantage Arsenal FC (14 pts) ; motivation et enjeu : avantage Arsenal FC (10 pts)",
-     "draw": 23.2,
-     "home_win": 54.6,
+     "away_win": 22.1,
+     "detail": "forme : avantage Arsenal FC (14 pts) ; motivation et enjeu : avantage Arsenal FC (13 pts)",
+     "draw": 23.1,
+     "home_win": 54.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 22.7,
+     "away_win": 22.5,
      "detail": "Équilibré contre Contrôle : résultat plus incertain",
      "draw": 23.9,
-     "home_win": 53.4,
+     "home_win": 53.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -395,9 +395,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 22.3,
-     "draw": 23.2,
-     "home_win": 54.6
+     "away_win": 22.1,
+     "draw": 23.1,
+     "home_win": 54.9
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -409,7 +409,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 172,
+    "matches": 173,
     "with_xg": 170
    }
   },
@@ -564,7 +564,7 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 39/100 sur les 3 derniers matchs, 49/100 sur les 3 d'avant",
-       "value": 41,
+       "value": 42,
        "weight": 6
       },
       {
@@ -579,7 +579,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.49 but de performance encaissé par match sur les 3 derniers, 1.23 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
+       "raw": "1.49 but de performance encaissé par match sur les 3 derniers, 1.22 attendu contre ces adversaires ; 1.0 encaissé par match sur la saison",
        "value": 49,
        "weight": 7
       },
@@ -659,8 +659,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 36 % de chances en cas de victoire, 24 % en cas de défaite, soit 12 points d'écart",
-       "value": 44,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 40 % de chances en cas de victoire, 24 % en cas de défaite, soit 15 points d'écart",
+       "value": 52,
        "weight": 35
       },
       {
@@ -707,7 +707,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 46
+     "value": 51
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -1076,7 +1076,7 @@
      "personnes": [
       "Antonio Nusa",
       "Mikel Arteta",
-      "Vinicius Junior"
+      "Vinícius Júnior"
      ],
      "resume": "Why Arsenal want to sign Antonio Nusa",
      "ton": "positif"
@@ -1094,8 +1094,8 @@
       "Martin Odegaard",
       "Mikel Arteta",
       "Paul Merson",
-      "Vinicius Junior",
-      "Vinícius Jr"
+      "Vinícius Jr",
+      "Vinícius Júnior"
      ],
      "resume": "L'Arsenal insiste sur Vinicius selon Mundo Deportivo.",
      "ton": "neutre"
@@ -2060,7 +2060,7 @@
      "personnes": [
       "Declan Rice",
       "Havertz",
-      "Jurriën Timber",
+      "Jurrien Timber",
       "Mikel Arteta",
       "Odegaard"
      ],
@@ -2325,16 +2325,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 51 % de chances en cas de victoire, 35 % en cas de défaite, soit 17 points d'écart",
-       "value": 60,
+       "raw": "objectif le plus en jeu : Titre ; 54 % de chances en cas de victoire, 33 % en cas de défaite, soit 21 points d'écart",
+       "value": 72,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Ipswich Town FC (Premier League)",
-       "value": 96,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -2373,7 +2373,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 56
+     "value": 61
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2695,5 +2695,5 @@
  "opponent": "Brentford FC",
  "opponent_fd_id": 402,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-29T22:06:24Z"
+ "updated_at": "2026-12-29T22:18:54Z"
 }
