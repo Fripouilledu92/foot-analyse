@@ -174,7 +174,7 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 48,
+    "opponent": 46,
     "team": 49
    }
   },
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 16.3,
-   "away_win": 29.9,
+   "away_clean_sheet": 16.2,
+   "away_win": 29.6,
    "base": {
     "away_win": 28.5,
     "draw": 18.2,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -9,
-    "goal_shift_pct": -1.6,
+    "goal_shift_pct": -1.3,
     "level_note": null,
-    "motivation_gap": 1
+    "motivation_gap": 3
    },
    "draw": 18.4,
    "expected_goals": {
     "away": 1.43,
-    "home": 1.81
+    "home": 1.82
    },
-   "home_clean_sheet": 23.9,
-   "home_win": 51.7,
+   "home_clean_sheet": 24.0,
+   "home_win": 52.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -273,7 +273,7 @@
    "score_grid": [
     [
      3.9,
-     5.6,
+     5.5,
      4.0,
      1.9,
      0.7
@@ -282,7 +282,7 @@
      7.1,
      10.1,
      7.2,
-     3.5,
+     3.4,
      1.2
     ],
     [
@@ -294,7 +294,7 @@
     ],
     [
      3.9,
-     5.5,
+     5.6,
      4.0,
      1.9,
      0.7
@@ -316,17 +316,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 30.6,
-     "detail": "forme : avantage Juventus FC (9 pts) ; motivation et enjeu : avantage FC Internazionale Milano (1 pts)",
+     "away_win": 30.4,
+     "detail": "forme : avantage Juventus FC (9 pts) ; motivation et enjeu : avantage FC Internazionale Milano (3 pts)",
      "draw": 22.8,
-     "home_win": 46.6,
+     "home_win": 46.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 29.9,
+     "away_win": 29.6,
      "detail": "Spectacle contre Spectacle : favori renforcé",
      "draw": 18.4,
-     "home_win": 51.7,
+     "home_win": 52.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -339,9 +339,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 30.6,
+     "away_win": 30.4,
      "draw": 22.8,
-     "home_win": 46.6
+     "home_win": 46.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -447,20 +447,6 @@
      ],
      "resume": "La Juventus se sentirait trahie par l'Inter après l'échec du pacte électoral à la FIGC.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-conte-reve-juventus",
-     "confirme": false,
-     "date": "2026-12-16",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Antonio Conte"
-     ],
-     "resume": "Antonio Conte déclare que la Juventus était son rêve.",
-     "ton": "positif"
     }
    ],
    "events_note": null,
@@ -723,8 +709,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "7 déclaration(s) : 2 positive(s), 2 négative(s)",
-       "value": 50,
+       "raw": "6 déclaration(s) : 1 positive(s), 2 négative(s)",
+       "value": 42,
        "weight": 25
       },
       {
@@ -755,7 +741,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 48
+     "value": 46
     },
     "rest_days": 4.3,
     "win_stats": {
@@ -1025,16 +1011,39 @@
      "categorie": "contrat_transfert",
      "cle": "interet-mercato-le-normand",
      "confirme": true,
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 8,
+     "nb_sources": 10,
      "personnes": [
       "Cristian Chivu",
       "Robin Le Normand"
      ],
      "resume": "Le Normand idée intrigante pour l'Inter ou échange avec Coppola du Paris FC.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "negociation-contrat-bastoni",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 4,
+     "personnes": [
+      "Akanji",
+      "Alessandro Bastoni",
+      "Di Gennaro",
+      "Dimarco",
+      "Francesco Acerbi",
+      "Hakan Çalhanoğlu",
+      "Mkhitaryan",
+      "Stones",
+      "Thuram",
+      "Zielinski"
+     ],
+     "resume": "L'Inter souhaite prolonger le contrat d'Alessandro Bastoni après des rumeurs l'envoyant au FC Barcelone.",
+     "ton": "positif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1048,6 +1057,24 @@
       "Yerry Mina"
      ],
      "resume": "Le Cagliari se sépare de Mina, son entourage le propose à l'Inter et les nerazzurri réfléchissent.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "statut-titulaire-pio-esposito",
+     "confirme": true,
+     "date": "2026-12-29",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 11,
+     "personnes": [
+      "Cristian Chivu",
+      "Francesco Pio Esposito",
+      "Lautaro Martinez",
+      "Marcus Thuram",
+      "Stankovic"
+     ],
+     "resume": "Des analyses de chiffres expliquent pourquoi Pio Esposito doit être titulaire à l'Inter.",
      "ton": "neutre"
     },
     {
@@ -1289,28 +1316,6 @@
       "Marcus Thuram"
      ],
      "resume": "L'Inter Milan veut prolonger Marcus Thuram.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "negociation-contrat-bastoni",
-     "confirme": true,
-     "date": "2026-12-26",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 3,
-     "personnes": [
-      "Akanji",
-      "Alessandro Bastoni",
-      "Calhanoglu",
-      "Di Gennaro",
-      "Dimarco",
-      "Mkhitaryan",
-      "Stones",
-      "Thuram",
-      "Zielinski"
-     ],
-     "resume": "L'Inter souhaite prolonger le contrat d'Alessandro Bastoni après des rumeurs l'envoyant au FC Barcelone.",
      "ton": "positif"
     },
     {
@@ -2049,24 +2054,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "vie_du_groupe",
-     "cle": "statut-titulaire-pio-esposito",
-     "confirme": true,
-     "date": "2026-12-18",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 10,
-     "personnes": [
-      "Cristian Chivu",
-      "Francesco Pio Esposito",
-      "Lautaro Martinez",
-      "Marcus Thuram",
-      "Stankovic"
-     ],
-     "resume": "Des analyses de chiffres expliquent pourquoi Pio Esposito doit être titulaire à l'Inter.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "interet-mercato-calvin-bassey",
      "confirme": false,
@@ -2404,8 +2391,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "54 déclaration(s) : 16 positive(s), 14 négative(s)",
-       "value": 52,
+       "raw": "54 déclaration(s) : 17 positive(s), 14 négative(s)",
+       "value": 53,
        "weight": 25
       },
       {
@@ -2436,7 +2423,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 52
+     "value": 53
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -2763,5 +2750,5 @@
  "opponent": "Juventus FC",
  "opponent_fd_id": 109,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T13:18:15Z"
+ "updated_at": "2026-12-30T14:40:00Z"
 }
