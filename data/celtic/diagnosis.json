@@ -1185,15 +1185,6 @@
   "form_away_last5": {
    "detail": [
     {
-     "competition": "EL",
-     "date": "2026-11-26T20:00:00Z",
-     "goals_against": 1,
-     "goals_for": 2,
-     "home": false,
-     "opponent": "Torreense",
-     "result": "V"
-    },
-    {
      "competition": "SPL",
      "date": "2026-11-29T15:00:00Z",
      "goals_against": 3,
@@ -1228,13 +1219,22 @@
      "home": false,
      "opponent": "Aberdeen",
      "result": "V"
+    },
+    {
+     "competition": "SPL",
+     "date": "2026-12-30T19:45:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Dundee United",
+     "result": "V"
     }
    ],
    "goals_against": 7,
    "goals_for": 12,
    "matches": 5,
    "points": 12,
-   "sequence": "VDVVV"
+   "sequence": "DVVVV"
   },
   "form_home_last5": {
    "detail": [
@@ -1294,15 +1294,6 @@
    "detail": [
     {
      "competition": "SPL",
-     "date": "2026-12-02T19:45:00Z",
-     "goals_against": 1,
-     "goals_for": 3,
-     "home": false,
-     "opponent": "Dundee",
-     "result": "V"
-    },
-    {
-     "competition": "SPL",
      "date": "2026-12-05T15:00:00Z",
      "goals_against": 1,
      "goals_for": 5,
@@ -1336,26 +1327,35 @@
      "home": true,
      "opponent": "Motherwell",
      "result": "N"
+    },
+    {
+     "competition": "SPL",
+     "date": "2026-12-30T19:45:00Z",
+     "goals_against": 1,
+     "goals_for": 2,
+     "home": false,
+     "opponent": "Dundee United",
+     "result": "V"
     }
    ],
    "goals_against": 5,
-   "goals_for": 15,
+   "goals_for": 14,
    "matches": 5,
    "points": 13,
-   "sequence": "VVVVN"
+   "sequence": "VVVNV"
   },
   "form_score": {
    "before_last": {
-    "date": "2026-12-26T15:00:00Z",
-    "match": "1-1 contre Motherwell",
-    "value": 88
+    "date": "2026-12-30T19:45:00Z",
+    "match": "2-1 contre Dundee United",
+    "value": 80
    },
    "components": [
     {
      "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
      "key": "recent",
      "label": "Résultats · 3 derniers matchs",
-     "raw": "7 pts sur 9 ; adversaires : Omonia (moyen), Aberdeen (moyen), Motherwell (moyen)",
+     "raw": "7 pts sur 9 ; adversaires : Aberdeen (moyen), Motherwell (moyen), Dundee United (moyen)",
      "value": 76,
      "weight": 14
     },
@@ -1363,40 +1363,40 @@
      "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
      "key": "chances",
      "label": "Occasions · 3 derniers matchs",
-     "raw": "3-2 contre Omonia, buts attendus inconnus ; 3-0 contre Aberdeen, buts attendus 1.98 à 0.34 ; 1-1 contre Motherwell, buts attendus 2.91 à 0.96",
-     "value": 87,
+     "raw": "3-0 contre Aberdeen, buts attendus 1.98 à 0.34 ; 1-1 contre Motherwell, buts attendus 2.91 à 0.96 ; 2-1 contre Dundee United, buts attendus inconnus",
+     "value": 84,
      "weight": 10
     },
     {
      "definition": "points par match depuis le début de la saison, rapportés à 3",
      "key": "season",
      "label": "Résultats · saison (historique)",
-     "raw": "2.12 pt par match sur 25 matchs",
-     "value": 71,
+     "raw": "2.15 pt par match sur 26 matchs",
+     "value": 72,
      "weight": 8
     },
     {
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 82/100 sur les 3 derniers matchs, 79/100 sur les 3 d'avant",
-     "value": 61,
+     "raw": "performance 80/100 sur les 3 derniers matchs, 97/100 sur les 3 d'avant",
+     "value": 50,
      "weight": 6
     },
     {
      "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
      "key": "attack",
      "label": "Efficacité · attaque",
-     "raw": "2.48 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 2.24 but par match sur la saison",
-     "value": 88,
+     "raw": "2.15 but de performance par match sur les 3 derniers, 1.55 attendu contre ces adversaires ; 2.23 but par match sur la saison",
+     "value": 77,
      "weight": 7
     },
     {
      "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
      "key": "defense",
      "label": "Efficacité · défense",
-     "raw": "1.05 but de performance encaissé par match sur les 3 derniers, 1.46 attendu contre ces adversaires ; 1.24 encaissé par match sur la saison",
-     "value": 71,
+     "raw": "0.72 but de performance encaissé par match sur les 3 derniers, 1.36 attendu contre ces adversaires ; 1.23 encaissé par match sur la saison",
+     "value": 81,
      "weight": 7
     },
     {
@@ -1435,7 +1435,7 @@
      "definition": "écart de buts en seconde période, par match ; 50 = équilibre. Indice de fraîcheur en fin de match",
      "key": "stamina",
      "label": "Physique · fin de match",
-     "raw": "0.68 but d'écart par match en seconde période",
+     "raw": "0.7 but d'écart par match en seconde période",
      "value": 71,
      "weight": 6
     },
@@ -1459,15 +1459,15 @@
      "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
      "key": "load",
      "label": "Physique · charge de matchs",
-     "raw": "2 match(s) joué(s) sur les 14 derniers jours",
-     "value": 100,
+     "raw": "3 match(s) joué(s) sur les 14 derniers jours",
+     "value": 80,
      "weight": 2
     }
    ],
    "confidence": "faible",
    "coverage_pct": 72,
    "kind": "estimation",
-   "value": 80
+   "value": 78
   },
   "internal_issues": [
    {
@@ -1534,7 +1534,7 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Titre ; 47 % de chances en cas de victoire, 16 % en cas de défaite, soit 32 points d'écart",
+     "raw": "objectif le plus en jeu : Titre ; 50 % de chances en cas de victoire, 14 % en cas de défaite, soit 36 points d'écart",
      "value": 100,
      "weight": 35
     },
@@ -1558,8 +1558,8 @@
      "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
      "key": "momentum",
      "label": "Confiance",
-     "raw": "dernier match nul",
-     "value": 50,
+     "raw": "1 victoire(s) de suite",
+     "value": 62,
      "weight": 12
     },
     {
@@ -1585,7 +1585,7 @@
    "kickoff": "2027-01-03T12:00:00Z",
    "kind": "estimation",
    "opponent": "Rangers",
-   "value": 85
+   "value": 87
   },
   "players_in_form": null,
   "players_note": "aucun match de la saison en cours n'a encore été noté",
@@ -1726,7 +1726,7 @@
      {
       "key": "title",
       "label": "Titre",
-      "probability": 32.2
+      "probability": 29.5
      },
      {
       "key": "top4",
@@ -1747,10 +1747,10 @@
    }
   },
   "season_record": {
-   "goals_against": 31,
-   "goals_for": 56,
-   "played": 25,
-   "sequence": "VVVVVVDDVDVDVNDVVVVDVVVVN"
+   "goals_against": 32,
+   "goals_for": 58,
+   "played": 26,
+   "sequence": "VVVVVVDDVDVDVNDVVVVDVVVVNV"
   },
   "staff": {
    "coach": null,
@@ -1787,27 +1787,27 @@
    "SPL": {
     "competition": "Premiership (Écosse)",
     "draw": 2,
-    "goal_difference": 28,
-    "goals_against": 17,
-    "goals_for": 45,
+    "goal_difference": 29,
+    "goals_against": 18,
+    "goals_for": 47,
     "lost": 3,
     "matchday": null,
-    "played": 19,
-    "points": 44,
+    "played": 20,
+    "points": 47,
     "points_gap": {
      "18e (premier relégable)": null,
      "1er": -4,
-     "4e (dernière place en Ligue des champions)": 15,
-     "6e (Europe)": 21
+     "4e (dernière place en Ligue des champions)": 18,
+     "6e (Europe)": 24
     },
     "position": 2,
     "teams": 12,
-    "won": 14
+    "won": 15
    }
   },
   "style": {
    "close_pct": 50,
-   "goals_per_match": 3.67,
+   "goals_per_match": 3.58,
    "label": "Spectacle",
    "matches": 12,
    "text": "beaucoup de buts et des matchs qui basculent nettement"
@@ -1815,31 +1815,31 @@
   "team": "Celtic",
   "win_stats": {
    "away": {
-    "clean_sheet_pct": 25.0,
+    "clean_sheet_pct": 23.1,
     "draw": 0,
-    "failed_to_score_pct": 8.3,
-    "goals_against_per_game": 1.33,
+    "failed_to_score_pct": 7.7,
+    "goals_against_per_game": 1.31,
     "goals_for_per_game": 2.08,
     "lost": 3,
-    "played": 12,
-    "points_per_game": 2.25,
-    "scored_2_plus_pct": 66.7,
-    "unbeaten_pct": 75.0,
-    "win_pct": 75.0,
-    "won": 9
+    "played": 13,
+    "points_per_game": 2.31,
+    "scored_2_plus_pct": 69.2,
+    "unbeaten_pct": 76.9,
+    "win_pct": 76.9,
+    "won": 10
    },
    "btts": {
     "away": {
-     "both": 8,
-     "both_pct": 66.7,
-     "conceded": 9,
-     "conceded_pct": 75.0,
-     "first_half_scored_pct": 55.6,
-     "played": 12,
-     "scored": 11,
-     "scored_pct": 91.7
+     "both": 9,
+     "both_pct": 69.2,
+     "conceded": 10,
+     "conceded_pct": 76.9,
+     "first_half_scored_pct": 60.0,
+     "played": 13,
+     "scored": 12,
+     "scored_pct": 92.3
     },
-    "before_last": 66.7,
+    "before_last": 68.0,
     "home": {
      "both": 9,
      "both_pct": 69.2,
@@ -1850,16 +1850,16 @@
      "scored": 12,
      "scored_pct": 92.3
     },
-    "last5": "11101",
+    "last5": "11011",
     "overall": {
-     "both": 17,
-     "both_pct": 68.0,
-     "conceded": 19,
-     "conceded_pct": 76.0,
-     "first_half_scored_pct": 57.9,
-     "played": 25,
-     "scored": 23,
-     "scored_pct": 92.0
+     "both": 18,
+     "both_pct": 69.2,
+     "conceded": 20,
+     "conceded_pct": 76.9,
+     "first_half_scored_pct": 60.0,
+     "played": 26,
+     "scored": 24,
+     "scored_pct": 92.3
     }
    },
    "by_competition": {
@@ -1878,18 +1878,18 @@
      "won": 3
     },
     "SPL": {
-     "clean_sheet_pct": 31.6,
+     "clean_sheet_pct": 30.0,
      "draw": 2,
-     "failed_to_score_pct": 10.5,
-     "goals_against_per_game": 0.89,
-     "goals_for_per_game": 2.37,
+     "failed_to_score_pct": 10.0,
+     "goals_against_per_game": 0.9,
+     "goals_for_per_game": 2.35,
      "lost": 3,
-     "played": 19,
-     "points_per_game": 2.32,
-     "scored_2_plus_pct": 63.2,
-     "unbeaten_pct": 84.2,
-     "win_pct": 73.7,
-     "won": 14
+     "played": 20,
+     "points_per_game": 2.35,
+     "scored_2_plus_pct": 65.0,
+     "unbeaten_pct": 85.0,
+     "win_pct": 75.0,
+     "won": 15
     }
    },
    "home": {
@@ -1910,8 +1910,8 @@
     "clean_sheet_pct": 20.0,
     "draw": 1,
     "failed_to_score_pct": 0.0,
-    "goals_against_per_game": 1.2,
-    "goals_for_per_game": 2.6,
+    "goals_against_per_game": 1.1,
+    "goals_for_per_game": 2.5,
     "lost": 1,
     "played": 10,
     "points_per_game": 2.5,
@@ -1925,7 +1925,7 @@
     "draw": 1,
     "failed_to_score_pct": 0.0,
     "goals_against_per_game": 1.0,
-    "goals_for_per_game": 3.0,
+    "goals_for_per_game": 2.8,
     "lost": 0,
     "played": 5,
     "points_per_game": 2.6,
@@ -1935,24 +1935,24 @@
     "won": 4
    },
    "overall": {
-    "clean_sheet_pct": 24.0,
+    "clean_sheet_pct": 23.1,
     "draw": 2,
-    "failed_to_score_pct": 8.0,
-    "goals_against_per_game": 1.24,
-    "goals_for_per_game": 2.24,
+    "failed_to_score_pct": 7.7,
+    "goals_against_per_game": 1.23,
+    "goals_for_per_game": 2.23,
     "lost": 6,
-    "played": 25,
-    "points_per_game": 2.12,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 76.0,
-    "win_pct": 68.0,
-    "won": 17
+    "played": 26,
+    "points_per_game": 2.15,
+    "scored_2_plus_pct": 61.5,
+    "unbeaten_pct": 76.9,
+    "win_pct": 69.2,
+    "won": 18
    },
    "streaks": {
     "current_losses": 0,
-    "current_unbeaten": 5,
-    "current_winless": 1,
-    "current_wins": 0,
+    "current_unbeaten": 6,
+    "current_winless": 0,
+    "current_wins": 1,
     "longest_unbeaten": 6,
     "longest_wins": 6
    },
@@ -1971,18 +1971,18 @@
     "won": 10
    },
    "vs_top_half": {
-    "clean_sheet_pct": 12.5,
+    "clean_sheet_pct": 11.1,
     "draw": 1,
-    "failed_to_score_pct": 25.0,
-    "goals_against_per_game": 1.38,
+    "failed_to_score_pct": 22.2,
+    "goals_against_per_game": 1.33,
     "goals_for_per_game": 2.0,
     "lost": 3,
-    "played": 8,
-    "points_per_game": 1.62,
-    "scored_2_plus_pct": 50.0,
-    "unbeaten_pct": 62.5,
-    "win_pct": 50.0,
-    "won": 4
+    "played": 9,
+    "points_per_game": 1.78,
+    "scored_2_plus_pct": 55.6,
+    "unbeaten_pct": 66.7,
+    "win_pct": 55.6,
+    "won": 5
    }
   }
  },
@@ -1992,5 +1992,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "Celtic",
- "updated_at": "2026-12-30T21:37:59Z"
+ "updated_at": "2026-12-30T21:51:44Z"
 }

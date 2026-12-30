@@ -223,8 +223,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 31,
-    "team": 65
+    "opponent": 29,
+    "team": 64
    }
   },
   "head_to_head": [],
@@ -281,7 +281,7 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 14.2,
+   "away_clean_sheet": 14.1,
    "away_win": 10.2,
    "base": {
     "away_win": 14.5,
@@ -293,14 +293,14 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 37,
-    "goal_shift_pct": 13.3,
+    "goal_shift_pct": 13.5,
     "level_note": null,
-    "motivation_gap": 34
+    "motivation_gap": 35
    },
    "draw": 17.9,
    "expected_goals": {
     "away": 0.66,
-    "home": 1.95
+    "home": 1.96
    },
    "home_clean_sheet": 51.5,
    "home_win": 71.9,
@@ -310,7 +310,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 14.3
+     "probability": 14.2
     },
     {
      "away": 0,
@@ -320,7 +320,7 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.5
+     "probability": 9.4
     },
     {
      "away": 1,
@@ -339,15 +339,15 @@
    },
    "matchup": {
     "away": {
-     "att": 0.845,
-     "dfn": 1.004,
+     "att": 0.844,
+     "dfn": 1.003,
      "matches": 18,
      "style": "fragile",
      "tier": "petite"
     },
     "home": {
-     "att": 0.984,
-     "dfn": 0.732,
+     "att": 0.983,
+     "dfn": 0.731,
      "matches": 18,
      "style": "fermée",
      "tier": "moyenne"
@@ -359,7 +359,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.6,
+   "over_2_5": 48.7,
    "score_grid": [
     [
      7.3,
@@ -369,8 +369,8 @@
      0.1
     ],
     [
-     14.3,
-     9.5,
+     14.2,
+     9.4,
      3.1,
      0.7,
      0.1
@@ -390,8 +390,8 @@
      0.1
     ],
     [
-     4.4,
-     2.9,
+     4.5,
+     3.0,
      1.0,
      0.2,
      0.0
@@ -407,7 +407,7 @@
     },
     {
      "away_win": 11.7,
-     "detail": "forme : avantage Leeds United FC (37 pts) ; motivation et enjeu : avantage Leeds United FC (34 pts)",
+     "detail": "forme : avantage Leeds United FC (37 pts) ; motivation et enjeu : avantage Leeds United FC (35 pts)",
      "draw": 20.3,
      "home_win": 68.0,
      "label": "Forme et motivation"
@@ -443,7 +443,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 175,
+    "matches": 178,
     "with_xg": 170
    }
   },
@@ -684,14 +684,14 @@
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
        "raw": "performance 23/100 sur les 3 derniers matchs, 36/100 sur les 3 d'avant",
-       "value": 35,
+       "value": 36,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.54 but de performance par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "raw": "0.54 but de performance par match sur les 3 derniers, 1.4 attendu contre ces adversaires ; 1.0 but par match sur la saison",
        "value": 26,
        "weight": 7
       },
@@ -699,8 +699,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 1.26 attendu contre ces adversaires ; 1.39 encaissé par match sur la saison",
-       "value": 49,
+       "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 1.27 attendu contre ces adversaires ; 1.39 encaissé par match sur la saison",
+       "value": 50,
        "weight": 7
       },
       {
@@ -779,8 +779,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 96 % de chances en cas de victoire, 90 % en cas de défaite, soit 6 points d'écart",
-       "value": 27,
+       "raw": "objectif le plus en jeu : Maintien ; 97 % de chances en cas de victoire, 93 % en cas de défaite, soit 4 points d'écart",
+       "value": 22,
        "weight": 35
       },
       {
@@ -827,7 +827,7 @@
      "confidence": "faible",
      "coverage_pct": 74,
      "kind": "estimation",
-     "value": 31
+     "value": 29
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -2088,8 +2088,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 53 % de chances en cas de victoire, 33 % en cas de défaite, soit 20 points d'écart",
-       "value": 65,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 50 % de chances en cas de victoire, 31 % en cas de défaite, soit 19 points d'écart",
+       "value": 62,
        "weight": 35
       },
       {
@@ -2136,7 +2136,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 72
+     "value": 71
     },
     "rest_days": 3.0,
     "win_stats": {
@@ -2415,5 +2415,5 @@
  "opponent": "Everton FC",
  "opponent_fd_id": 62,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T21:37:59Z"
+ "updated_at": "2026-12-30T21:51:44Z"
 }
