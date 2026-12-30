@@ -204,7 +204,7 @@
      "Fraîcheur"
     ],
     "opponent": 69,
-    "team": 52
+    "team": 54
    }
   },
   "head_to_head": [
@@ -234,29 +234,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 21.9,
-   "away_win": 27.4,
+   "away_clean_sheet": 22.0,
+   "away_win": 27.6,
    "base": {
     "away_win": 29.1,
     "draw": 26.0,
     "home_win": 44.9
    },
-   "both_score": 56.8,
+   "both_score": 56.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -2,
-    "goal_shift_pct": -2.9,
+    "goal_shift_pct": -2.6,
     "level_note": null,
-    "motivation_gap": -17
+    "motivation_gap": -15
    },
    "draw": 25.8,
    "expected_goals": {
     "away": 1.1,
-    "home": 1.52
+    "home": 1.51
    },
-   "home_clean_sheet": 33.4,
-   "home_win": 46.8,
+   "home_clean_sheet": 33.2,
+   "home_win": 46.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -283,7 +283,7 @@
     {
      "away": 1,
      "home": 0,
-     "probability": 8.0
+     "probability": 8.1
     }
    ],
    "matches_used": {
@@ -292,31 +292,31 @@
    },
    "matchup": {
     "away": {
-     "att": 1.268,
-     "dfn": 0.87,
+     "att": 1.267,
+     "dfn": 0.869,
      "matches": 18,
      "style": "dominatrice",
      "tier": "grosse"
     },
     "home": {
-     "att": 0.983,
-     "dfn": 0.731,
+     "att": 0.981,
+     "dfn": 0.73,
      "matches": 18,
      "style": "fermée",
      "tier": "moyenne"
     },
-    "model_pct": 52.0,
+    "model_pct": 52.1,
     "past": {
      "both_pct": 55.6,
      "matches": 880
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.6,
+   "over_2_5": 48.5,
    "score_grid": [
     [
      7.3,
-     8.0,
+     8.1,
      4.4,
      1.6,
      0.4
@@ -325,7 +325,7 @@
      11.1,
      12.2,
      6.7,
-     2.4,
+     2.5,
      0.7
     ],
     [
@@ -336,7 +336,7 @@
      0.5
     ],
     [
-     4.3,
+     4.2,
      4.7,
      2.6,
      0.9,
@@ -359,17 +359,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 27.4,
-     "detail": "forme : avantage Leeds United FC (2 pts) ; motivation et enjeu : avantage Leeds United FC (17 pts)",
+     "away_win": 27.6,
+     "detail": "forme : avantage Leeds United FC (2 pts) ; motivation et enjeu : avantage Leeds United FC (15 pts)",
      "draw": 25.6,
-     "home_win": 46.9,
+     "home_win": 46.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 27.4,
+     "away_win": 27.6,
      "detail": "Contrôle contre Équilibré : presque neutre",
      "draw": 25.8,
-     "home_win": 46.8,
+     "home_win": 46.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -382,9 +382,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 27.4,
+     "away_win": 27.6,
      "draw": 25.6,
-     "home_win": 46.9
+     "home_win": 46.7
     },
     "effect": "presque neutre",
     "home": {
@@ -396,7 +396,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 178,
+    "matches": 179,
     "with_xg": 170
    }
   },
@@ -550,7 +550,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 73/100 sur les 3 derniers matchs, 44/100 sur les 3 d'avant",
+       "raw": "performance 73/100 sur les 3 derniers matchs, 43/100 sur les 3 d'avant",
        "value": 72,
        "weight": 6
       },
@@ -559,7 +559,7 @@
        "key": "attack",
        "label": "Efficacité · attaque",
        "raw": "2.95 but de performance par match sur les 3 derniers, 1.38 attendu contre ces adversaires ; 1.5 but par match sur la saison",
-       "value": 98,
+       "value": 97,
        "weight": 7
       },
       {
@@ -646,7 +646,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 54 % de chances en cas de victoire, 32 % en cas de défaite, soit 22 points d'écart",
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 52 % de chances en cas de victoire, 30 % en cas de défaite, soit 22 points d'écart",
        "value": 69,
        "weight": 35
       },
@@ -935,8 +935,8 @@
     "points_gap": {
      "18e (premier relégable)": 17,
      "1er": -11,
-     "4e (dernière place en Ligue des champions)": -1,
-     "6e (Europe)": 0
+     "4e (dernière place en Ligue des champions)": -3,
+     "6e (Europe)": 1
     },
     "position": 5,
     "teams": 20,
@@ -989,7 +989,7 @@
       "Doku",
       "Enzo Maresca",
       "Erling Haaland",
-      "Geronimo Rulli",
+      "Gerónimo Rulli",
       "Gianluigi Donnarumma",
       "James Trafford",
       "Joe Hart",
@@ -1011,8 +1011,8 @@
      "personnes": [
       "Enzo Maresca",
       "Holmes Junior",
-      "Rayan Ait-Nouri",
-      "Rayan A t-Nouri"
+      "Rayan A t-Nouri",
+      "Rayan Aït-Nouri"
      ],
      "resume": "La Juventus s'intéresse à Rayan Ait-Nouri de Manchester City.",
      "ton": "neutre"
@@ -1188,7 +1188,7 @@
      "nb_sources": 7,
      "personnes": [
       "Bernardo Silva",
-      "Marc Guehi"
+      "Marc Guéhi"
      ],
      "resume": "Marc Guéhi qualifie le match nul contre Arsenal de tournant pour Manchester City.",
      "ton": "positif"
@@ -1341,7 +1341,7 @@
       "Enzo Maresca",
       "Erling Haaland",
       "Gianluigi Donnarumma",
-      "Jérémy Doku"
+      "Jeremy Doku"
      ],
      "resume": "Manchester City bat Newcastle malgré une erreur de Donnarumma.",
      "ton": "positif"
@@ -1794,7 +1794,7 @@
      "before_last": {
       "date": "2026-12-29T20:15:00Z",
       "match": "0-0 contre Everton FC",
-      "value": 70
+      "value": 71
      },
      "components": [
       {
@@ -1825,8 +1825,8 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 76/100 sur les 3 derniers matchs, 56/100 sur les 3 d'avant",
-       "value": 68,
+       "raw": "performance 76/100 sur les 3 derniers matchs, 57/100 sur les 3 d'avant",
+       "value": 67,
        "weight": 6
       },
       {
@@ -1921,8 +1921,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 76 % de chances en cas de victoire, 60 % en cas de défaite, soit 16 points d'écart",
-       "value": 54,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 75 % de chances en cas de victoire, 57 % en cas de défaite, soit 18 points d'écart",
+       "value": 57,
        "weight": 35
       },
       {
@@ -1969,7 +1969,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 61
+     "value": 62
     },
     "rest_days": 3.2,
     "win_stats": {
@@ -2238,8 +2238,8 @@
     "points_gap": {
      "18e (premier relégable)": 22,
      "1er": -6,
-     "4e (dernière place en Ligue des champions)": 4,
-     "6e (Europe)": 5
+     "4e (dernière place en Ligue des champions)": 2,
+     "6e (Europe)": 6
     },
     "position": 2,
     "teams": 20,
@@ -2283,5 +2283,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T22:08:15Z"
+ "updated_at": "2026-12-30T22:18:57Z"
 }
