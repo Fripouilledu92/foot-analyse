@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Absent à Hull samedi, Bradley Barcola retrouve une place de titulaire avec Liverpool à Aston Villa.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "barcola-retour-aston-villa",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/Absent-a-hull-samedi-bradley-barcola-retrouve-une-place-de-titulaire-avec-liverpool-a-aston-villa/1753908",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-30T19:14:38Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 16,
    "matches": [
@@ -962,12 +981,27 @@
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 4,
+     "nb_sources": 5,
      "personnes": [
       "Cody Gakpo"
      ],
      "resume": "Tottenham veut piquer Cody Gakpo à Liverpool",
      "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "barcola-retour-aston-villa",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Andoni Iraola",
+      "Bradley Barcola"
+     ],
+     "resume": "Absent à Hull samedi, Bradley Barcola retrouve une place de titulaire avec Liverpool à Aston Villa.",
+     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -993,6 +1027,49 @@
       "Wirtz"
      ],
      "resume": "Composition pour le match de Premier League entre Hull City et Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "aston-villa-vs-liverpool-26-12-2026",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Alisson",
+      "Araujo",
+      "Barcola",
+      "Frimpong",
+      "Isak",
+      "Jacquet",
+      "Mac Allister",
+      "Nyoni",
+      "Szoboszlai",
+      "Tsimikas",
+      "Wirtz"
+     ],
+     "resume": "Suivi en direct du match Aston Villa contre Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "situation-chiesa-koumas-liverpool",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Andoni Iraola",
+      "Federico Chiesa",
+      "Garnacho",
+      "Konstantinos Tsimikas",
+      "Leoni",
+      "Lewis Koumas"
+     ],
+     "resume": "Rapport : Chiesa approuve un transfert à la Roma alors que la décision de Liverpool se profile.",
      "ton": "neutre"
     },
     {
@@ -1022,6 +1099,36 @@
      "ton": "neutre"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "d0248afbcabd6bbc",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Jeremie Frimpong"
+     ],
+     "resume": "Le BVB envisagerait un prêt de Jeremie Frimpong, joueur de Liverpool",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "liverpool-offre-60-millions-mercato",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 18,
+     "personnes": [
+      "Andoni Iraola",
+      "Mohamed Salah",
+      "Yankuba Minteh"
+     ],
+     "resume": "Le transfert attendu de Liverpool est une surprise qui balaie toutes les spéculations.",
+     "ton": "positif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "aston-villa-liverpool-30-12-2026",
      "confirme": true,
@@ -1046,22 +1153,6 @@
      ],
      "resume": "Ibrahima Konaté déclare qu'il ne sait pas s'il peut parler de ce qui s'est réellement passé avec Liverpool.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "liverpool-offre-60-millions-mercato",
-     "confirme": true,
-     "date": "2026-12-29",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [
-      "Andoni Iraola",
-      "Mohamed Salah",
-      "Yankuba Minteh"
-     ],
-     "resume": "Le transfert attendu de Liverpool est une surprise qui balaie toutes les spéculations.",
-     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -1454,7 +1545,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitiké",
+      "Hugo Ekitike",
       "Leoni",
       "Meunier"
      ],
@@ -1923,8 +2014,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "19 déclaration(s) : 6 positive(s), 2 négative(s)",
-       "value": 61,
+       "raw": "21 déclaration(s) : 7 positive(s), 2 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -2291,5 +2382,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T20:06:02Z"
+ "updated_at": "2026-12-30T20:21:51Z"
 }

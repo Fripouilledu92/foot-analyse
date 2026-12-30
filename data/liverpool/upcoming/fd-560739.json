@@ -2,7 +2,26 @@
  "competition": "Premier League",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Absent à Hull samedi, Bradley Barcola retrouve une place de titulaire avec Liverpool à Aston Villa.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "barcola-retour-aston-villa",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://www.lequipe.fr/Football/Actualites/Absent-a-hull-samedi-bradley-barcola-retrouve-une-place-de-titulaire-avec-liverpool-a-aston-villa/1753908",
+      "media": "L'Équipe",
+      "reliability": "reconnu"
+     }
+    ],
+    "team": "Liverpool FC",
+    "time": "2026-12-30T19:14:38Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -953,12 +972,27 @@
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 4,
+     "nb_sources": 5,
      "personnes": [
       "Cody Gakpo"
      ],
      "resume": "Tottenham veut piquer Cody Gakpo à Liverpool",
      "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "barcola-retour-aston-villa",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [
+      "Andoni Iraola",
+      "Bradley Barcola"
+     ],
+     "resume": "Absent à Hull samedi, Bradley Barcola retrouve une place de titulaire avec Liverpool à Aston Villa.",
+     "ton": "positif"
     },
     {
      "categorie": "avant_match",
@@ -984,6 +1018,49 @@
       "Wirtz"
      ],
      "resume": "Composition pour le match de Premier League entre Hull City et Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "aston-villa-vs-liverpool-26-12-2026",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Alisson",
+      "Araujo",
+      "Barcola",
+      "Frimpong",
+      "Isak",
+      "Jacquet",
+      "Mac Allister",
+      "Nyoni",
+      "Szoboszlai",
+      "Tsimikas",
+      "Wirtz"
+     ],
+     "resume": "Suivi en direct du match Aston Villa contre Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "situation-chiesa-koumas-liverpool",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 12,
+     "personnes": [
+      "Andoni Iraola",
+      "Federico Chiesa",
+      "Garnacho",
+      "Konstantinos Tsimikas",
+      "Leoni",
+      "Lewis Koumas"
+     ],
+     "resume": "Rapport : Chiesa approuve un transfert à la Roma alors que la décision de Liverpool se profile.",
      "ton": "neutre"
     },
     {
@@ -1013,6 +1090,36 @@
      "ton": "neutre"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "d0248afbcabd6bbc",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Jeremie Frimpong"
+     ],
+     "resume": "Le BVB envisagerait un prêt de Jeremie Frimpong, joueur de Liverpool",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "liverpool-offre-60-millions-mercato",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 18,
+     "personnes": [
+      "Andoni Iraola",
+      "Mohamed Salah",
+      "Yankuba Minteh"
+     ],
+     "resume": "Le transfert attendu de Liverpool est une surprise qui balaie toutes les spéculations.",
+     "ton": "positif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "aston-villa-liverpool-30-12-2026",
      "confirme": true,
@@ -1037,22 +1144,6 @@
      ],
      "resume": "Ibrahima Konaté déclare qu'il ne sait pas s'il peut parler de ce qui s'est réellement passé avec Liverpool.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "liverpool-offre-60-millions-mercato",
-     "confirme": true,
-     "date": "2026-12-29",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 17,
-     "personnes": [
-      "Andoni Iraola",
-      "Mohamed Salah",
-      "Yankuba Minteh"
-     ],
-     "resume": "Le transfert attendu de Liverpool est une surprise qui balaie toutes les spéculations.",
-     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -1445,7 +1536,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitiké",
+      "Hugo Ekitike",
       "Leoni",
       "Meunier"
      ],
@@ -1914,8 +2005,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "19 déclaration(s) : 6 positive(s), 2 négative(s)",
-       "value": 61,
+       "raw": "21 déclaration(s) : 7 positive(s), 2 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -2258,29 +2349,29 @@
  "key": "fd-560739",
  "kickoff": "2027-01-05T20:15:00Z",
  "narrative": {
-  "adversaire_fr": "Sunderland AFC affiche des difficultés offensives sur la saison avec 0,91 but par match et s'appuie principalement sur une solidité relative lorsqu'il mène à la mi-temps. L'équipe reste sur une victoire contre Everton FC mais possède un bilan global négatif à domicile.",
+  "adversaire_fr": "Sunderland AFC affiche une moyenne de 1,09 point par match cette saison et s'appuie sur une solidité lorsqu'il mène à la mi-temps. L'équipe a récemment battu Everton FC et fait match nul contre Crystal Palace FC.",
   "available": true,
-  "conclusion_fr": "N/A. L'analyse statistique donne l'avantage à Liverpool FC avec un niveau de confiance moyen en raison des dynamiques et des profils comparés des deux formations.",
+  "conclusion_fr": "Liverpool part favori pour s'imposer en déplacement, avec un niveau de confiance moyen. Ce choix repose sur l'écart favorable de forme et de résultats entre les deux formations sur l'ensemble de la saison.",
   "confiance": "moyen",
-  "enjeux_fr": "Liverpool FC vise une place en Ligue des champions en se positionnant dans le top 4. De son côté, Sunderland AFC lutte pour son maintien en Premier League.",
-  "facts_hash": "cc31aed70f4c",
-  "generated_at": "2026-12-30T18:06:46Z",
+  "enjeux_fr": "Liverpool FC vise une place dans les quatre premiers pour se qualifier en Ligue des champions, tandis que Sunderland AFC lutte pour son maintien en Premier League.",
+  "facts_hash": "d89cdff02cff",
+  "generated_at": "2026-12-30T20:21:51Z",
   "joueurs_cles": [
    "Alexander Isak",
-   "Florian Wirtz",
    "Cody Gakpo",
+   "Florian Wirtz",
    "Wilson Isidor",
    "Enzo Le Fée",
    "Brian Brobbey"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle s'appuie sur des estimations de forme et de motivation avec des données partielles, malgré un avantage net pour Liverpool FC dans les indicateurs.",
-  "rapport_de_force_fr": "Liverpool FC dispose d'une meilleure note de forme et d'une motivation supérieure par rapport à Sunderland AFC. Le modèle statistique estime la probabilité de victoire de Liverpool FC à environ 48,8 pour cent, contre 26,1 pour cent pour Sunderland AFC.",
-  "scenario_fr": "Liverpool FC devrait dominer la possession et imposer son rythme face à un bloc adverse prudent. Les occasions créées par les visiteurs pourraient faire la différence en seconde période."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car l'analyse s'appuie sur des estimations statistiques et des écarts de forme modérés, malgré la position supérieure de Liverpool au classement.",
+  "rapport_de_force_fr": "Liverpool possède une meilleure note de forme et un avantage dans la motivation par rapport à Sunderland. Le modèle statistique estime la probabilité de victoire de Liverpool à environ 49 %, contre 26 % pour Sunderland.",
+  "scenario_fr": "Le modèle de buts anticipe une rencontre où Liverpool devrait se procurer davantage d'occasions et prendre l'ascendant à l'extérieur. Un score de 1-1 ou de 0-1 fait partie des estimations les plus probables."
  },
  "opponent": "Sunderland AFC",
  "opponent_fd_id": 71,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T20:06:02Z"
+ "updated_at": "2026-12-30T20:21:51Z"
 }
