@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-30T18:06:39Z",
+   "fetched_at": "2026-12-30T18:22:26Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -99,24 +99,7 @@
   "breaking": [
    {
     "confirmed": true,
-    "detail": "Coventry City : pas titulaires : Jack Rudoni (4 buts, 3 passes, absent du groupe), Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Coventry City",
-    "time": "2026-12-30T18:06:39Z",
-    "title": "Composition officielle remaniée"
-   },
-   {
-    "confirmed": true,
-    "detail": "Brentford : pas titulaire : Kevin Schade (4 buts, 0 passes, absent du groupe)",
+    "detail": "Brentford : pas titulaire : Dango Ouattara (3 buts, 3 passes, remplaçant)",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "composition",
     "level": "moyen",
@@ -128,7 +111,24 @@
      }
     ],
     "team": "Brentford",
-    "time": "2026-12-30T18:06:39Z",
+    "time": "2026-12-30T18:22:26Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "Coventry City : pas titulaire : Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Coventry City",
+    "time": "2026-12-30T18:22:26Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -310,17 +310,17 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-30T18:06:39Z",
+    "captured_at": "2026-12-30T18:22:26Z",
     "coach": null,
-    "factor": 0.833,
+    "factor": 0.944,
     "formation": null,
-    "goal_share_missing_pct": 33.3,
+    "goal_share_missing_pct": 11.1,
     "key_players": [
      {
       "assists": 3,
       "goals": 4,
       "name": "Jack Rudoni",
-      "status": "absent du groupe"
+      "status": "titulaire"
      },
      {
       "assists": 3,
@@ -341,35 +341,34 @@
       "status": "absent du groupe"
      }
     ],
-    "level": "fort",
+    "level": "moyen",
     "missing_key": [
-     "Jack Rudoni",
      "Taiwo Awoniyi"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Ethan Pinnock",
      "Bobby Thomas",
+     "Jack Rudoni",
+     "Matt Grimes",
      "Tatsuhiro Sakamoto",
      "Stephen Mfuni",
+     "Frank Onyeka",
      "Carl Rushworth",
      "Brandon Thomas-Asante",
-     "Aurèle Amenda",
      "Milan van Ewijk",
-     "Victor Torp",
-     "Yann Gboho",
-     "Gustavo Hamer"
+     "Yann Gboho"
     ],
-    "summary_fr": "Coventry City : pas titulaires : Jack Rudoni (4 buts, 3 passes, absent du groupe), Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Coventry City : pas titulaire : Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
     "team": "Coventry City",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-30T18:06:39Z",
+    "captured_at": "2026-12-30T18:22:26Z",
     "coach": null,
-    "factor": 0.931,
+    "factor": 0.948,
     "formation": null,
-    "goal_share_missing_pct": 13.8,
+    "goal_share_missing_pct": 10.3,
     "key_players": [
      {
       "assists": 1,
@@ -387,7 +386,7 @@
       "assists": 3,
       "goals": 3,
       "name": "Dango Ouattara",
-      "status": "titulaire"
+      "status": "remplaçant"
      },
      {
       "assists": 4,
@@ -399,20 +398,20 @@
       "assists": 0,
       "goals": 4,
       "name": "Kevin Schade",
-      "status": "absent du groupe"
+      "status": "titulaire"
      }
     ],
     "level": "moyen",
     "missing_key": [
-     "Kevin Schade"
+     "Dango Ouattara"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Caoimhín Kelleher",
      "Sepp van den Berg",
+     "Yegor Yarmolyuk",
+     "Kevin Schade",
      "Igor Thiago",
-     "Dango Ouattara",
-     "Mamadou Sangaré",
      "Jaidon Anthony",
      "Kristoffer Ajer",
      "Keane Lewis-Potter",
@@ -420,7 +419,7 @@
      "Vitaly Janelt",
      "Michael Kayode"
     ],
-    "summary_fr": "Brentford : pas titulaire : Kevin Schade (4 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Brentford : pas titulaire : Dango Ouattara (3 buts, 3 passes, remplaçant)",
     "team": "Brentford",
     "usual_starters_in_xi": null
    }
@@ -428,9 +427,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 11.1,
-    "draw": -4.5,
-    "home": -6.6
+    "away": 8.3,
+    "draw": -4.4,
+    "home": -3.9
    },
    "implied": {
     "away": 54.5,
@@ -439,9 +438,9 @@
    },
    "margin_pct": 10.6,
    "model": {
-    "away": 65.6,
-    "draw": 18.1,
-    "home": 16.3
+    "away": 62.8,
+    "draw": 18.2,
+    "home": 19.0
    },
    "odds": {
     "away": 1.66,
@@ -482,19 +481,19 @@
      "draw": 17.8,
      "home_win": 20.6
     },
-    "factor_away": 0.931,
-    "factor_home": 0.833,
+    "factor_away": 0.948,
+    "factor_home": 0.944,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 38.5,
-   "away_win": 65.6,
+   "away_clean_sheet": 33.9,
+   "away_win": 62.8,
    "base": {
     "away_win": 61.6,
     "draw": 17.8,
     "home_win": 20.6
    },
-   "both_score": 53.5,
+   "both_score": 55.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -503,30 +502,20 @@
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 18.1,
+   "draw": 18.2,
    "expected_goals": {
-    "away": 1.85,
-    "home": 0.95
+    "away": 1.88,
+    "home": 1.08
    },
-   "home_clean_sheet": 15.8,
-   "home_win": 16.3,
+   "home_clean_sheet": 15.2,
+   "home_win": 19.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
-     "home": 0,
-     "probability": 11.2
-    },
-    {
-     "away": 1,
      "home": 1,
-     "probability": 10.7
-    },
-    {
-     "away": 2,
-     "home": 0,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 2,
@@ -534,9 +523,19 @@
      "probability": 9.9
     },
     {
-     "away": 3,
+     "away": 1,
      "home": 0,
-     "probability": 6.4
+     "probability": 9.7
+    },
+    {
+     "away": 2,
+     "home": 0,
+     "probability": 9.2
+    },
+    {
+     "away": 3,
+     "home": 1,
+     "probability": 6.2
     }
    ],
    "matches_used": {
@@ -558,49 +557,49 @@
      "style": "fragile",
      "tier": "petite"
     },
-    "model_pct": 51.8,
+    "model_pct": 56.0,
     "past": {
      "both_pct": 53.1,
      "matches": 1112
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 53.1,
+   "over_2_5": 56.8,
    "score_grid": [
     [
-     6.1,
-     11.2,
-     10.4,
-     6.4,
-     3.0
+     5.2,
+     9.7,
+     9.2,
+     5.7,
+     2.7
     ],
     [
-     5.8,
-     10.7,
+     5.6,
+     10.5,
      9.9,
-     6.1,
-     2.8
+     6.2,
+     2.9
     ],
     [
-     2.8,
-     5.1,
-     4.7,
-     2.9,
-     1.3
+     3.0,
+     5.7,
+     5.3,
+     3.4,
+     1.6
     ],
     [
-     0.9,
-     1.6,
-     1.5,
-     0.9,
-     0.4
+     1.1,
+     2.0,
+     1.9,
+     1.2,
+     0.6
     ],
     [
-     0.2,
-     0.4,
-     0.4,
-     0.2,
-     0.1
+     0.3,
+     0.6,
+     0.5,
+     0.3,
+     0.2
     ]
    ],
    "steps": [
@@ -612,24 +611,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 56.7,
+     "away_win": 54.4,
      "detail": "composition officielle",
-     "draw": 23.0,
-     "home_win": 20.3,
+     "draw": 22.8,
+     "home_win": 22.8,
      "label": "Absents et composition"
     },
     {
-     "away_win": 58.4,
+     "away_win": 56.1,
      "detail": "forme : avantage Brentford FC (18 pts) ; motivation et enjeu : avantage Coventry City FC (7 pts)",
-     "draw": 22.5,
-     "home_win": 19.1,
+     "draw": 22.4,
+     "home_win": 21.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 65.6,
+     "away_win": 62.8,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 18.1,
-     "home_win": 16.3,
+     "draw": 18.2,
+     "home_win": 19.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -642,9 +641,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 58.4,
-     "draw": 22.5,
-     "home_win": 19.1
+     "away_win": 56.1,
+     "draw": 22.4,
+     "home_win": 21.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -2226,5 +2225,5 @@
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T18:06:46Z"
+ "updated_at": "2026-12-30T18:22:32Z"
 }

@@ -960,18 +960,81 @@
    "events": [
     {
      "categorie": "contrat_transfert",
-     "cle": "transfert-mastantuono-como",
+     "cle": "transfert-ivan-romero-como",
      "confirme": true,
-     "date": "2026-12-29",
+     "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 2,
+     "personnes": [
+      "Cesc Fàbregas",
+      "Ivan Romero"
+     ],
+     "resume": "L'attaquant de Levante Iván Romero est dans l'agenda du Como de Cesc Fabregas.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-nico-paz-choix-como",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 17,
+     "personnes": [
+      "Cesc Fàbregas",
+      "Nico Paz"
+     ],
+     "resume": "Nico Paz estime que rester à Côme est le meilleur choix à ce stade de sa carrière.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-mastantuono-como",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 9,
      "personnes": [
       "Franco Mastantuono",
+      "Nico Paz",
       "Paratici"
      ],
      "resume": "Le cas Mastantuono est observé par Naples et Como.",
      "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-couto-fabregas",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Cesc Fàbregas",
+      "Couto"
+     ],
+     "resume": "Couto évoque les offres estivales et sa venue à Como pour l'appel de Fabregas, avec 5 passes décisives et maintenant un but.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-douvikas-ramon",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 6,
+     "personnes": [
+      "Cesc Fàbregas",
+      "Douvikas",
+      "Jacobo Ramon",
+      "Nico Paz"
+     ],
+     "resume": "Douvikas évoque la connexion avec Como, l'importance de Fabregas et le lien avec Nico Paz en parlant du match contre la Juventus.",
+     "ton": "positif"
     },
     {
      "categorie": "vie_du_groupe",
@@ -1468,8 +1531,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "14 déclaration(s) : 9 positive(s), 0 négative(s)",
-       "value": 82,
+       "raw": "16 déclaration(s) : 11 positive(s), 0 négative(s)",
+       "value": 84,
        "weight": 25
       },
       {
@@ -1500,7 +1563,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 64
+     "value": 65
     },
     "rest_days": 3.1,
     "win_stats": {
@@ -1798,27 +1861,33 @@
  "key": "fd-558466",
  "kickoff": "2027-01-06T17:00:00Z",
  "narrative": {
-  "adversaire_fr": "Atalanta BC possède une attaque prolifique mais encaisse beaucoup de buts en championnat. L'équipe à domicile montre de bonnes dispositions offensives récentes mais reste fragile défensivement.",
+  "adversaire_fr": "Atalanta BC présente une efficacité offensive élevée sur ses derniers matchs mais encaisse plus de buts en moyenne sur la saison. L'équipe a montré de bonnes performances récentes avec plusieurs victoires en Serie A et en Coupe d'Europe.",
   "available": true,
-  "conclusion_fr": "N/A. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux estimations de forme et aux dynamiques variables des deux clubs.",
+  "conclusion_fr": "N/A. Le modèle accorde une estimation de victoire de 47,8 pourcent pour Como 1907 et 29,8 pourcent pour Atalanta BC. Le niveau de confiance est moyen en raison des indicateurs de forme.",
   "confiance": "moyen",
-  "enjeux_fr": "Atalanta BC vise une place européenne en occupant la neuvième place du classement. Como 1907 lutte pour sa qualification en Ligue des champions avec une cinquième position actuelle. Les deux formations ont des objectifs élevés dans cette première partie de saison en Serie A.",
-  "facts_hash": "d84c3d0fec3d",
-  "generated_at": "2026-12-30T16:20:13Z",
+  "enjeux_fr": "Atalanta BC vise une place européenne dans le top six, tandis que Como 1907 lutte pour une place en Ligue des champions. L'enjeu est plus important pour Como 1907 qui possède un objectif plus élevé en championnat.",
+  "facts_hash": "bb1832a66073",
+  "generated_at": "2026-12-30T18:22:32Z",
   "joueurs_cles": [
-   "Nikola Krstović",
-   "Charles De Ketelaere",
    "Anastasios Douvikas",
-   "Nico Paz"
+   "Nico Paz",
+   "Jacobo Ramón",
+   "Martin Baturina",
+   "Nikola Krstović",
+   "Franck Kessié",
+   "Eljif Elmas",
+   "Charles De Ketelaere",
+   "Éderson",
+   "Gianluca Scamacca"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
-  "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "Le modèle repose sur des estimations statistiques et des indicateurs de forme corrects mais comporte une part d'incertitude sur la motivation réelle et les compositions finales.",
-  "rapport_de_force_fr": "Como 1907 dispose d'une note de forme supérieure à celle d'Atalanta BC. La motivation penche également en faveur de Como 1907 selon les indicateurs d'enjeu et de dynamique. Le modèle statistique donne Como 1907 légèrement favori à l'extérieur.",
-  "scenario_fr": "Le modèle statistique anticipe un match ouvert avec des buts des deux côtés. Les scores les plus probables incluent un match nul ou une courte victoire de Como 1907. L'efficacité offensive des deux équipes devrait peser sur le déroulement de la rencontre."
+  "model": "gemini-flash-lite-latest",
+  "pourquoi_confiance_fr": "La confiance est moyenne car elle s'appuie sur une estimation de modèle statistique et des scores de forme avec des données partielles mais cohérentes.",
+  "rapport_de_force_fr": "Como 1907 affiche une meilleure note de forme avec 73 points contre 62 pour Atalanta BC. La motivation est également en faveur de Como 1907 avec 56 points contre 33 pour son adversaire.",
+  "scenario_fr": "Le modèle statistique estime une plus forte probabilité de victoire pour Como 1907 à l'extérieur. Le match pourrait être ouvert avec des buts des deux côtés selon les statistiques récentes de l'Atalanta."
  },
  "opponent": "Atalanta BC",
  "opponent_fd_id": 102,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T18:06:46Z"
+ "updated_at": "2026-12-30T18:22:32Z"
 }

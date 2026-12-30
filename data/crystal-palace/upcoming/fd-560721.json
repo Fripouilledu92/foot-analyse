@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-30T18:06:39Z",
+   "fetched_at": "2026-12-30T18:22:26Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -177,7 +177,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2026-12-30T18:06:39Z",
+    "time": "2026-12-30T18:22:26Z",
     "title": "Ben Chilwell forfait"
    },
    {
@@ -194,7 +194,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2026-12-30T18:06:39Z",
+    "time": "2026-12-30T18:22:26Z",
     "title": "Ismaïla Sarr forfait"
    },
    {
@@ -211,7 +211,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2026-12-30T18:06:39Z",
+    "time": "2026-12-30T18:22:26Z",
     "title": "Chadi Riad forfait"
    },
    {
@@ -228,7 +228,24 @@
      }
     ],
     "team": "Crystal Palace",
-    "time": "2026-12-30T18:06:39Z",
+    "time": "2026-12-30T18:22:26Z",
+    "title": "Cadre absent du onze de départ"
+   },
+   {
+    "confirmed": true,
+    "detail": "AFC Bournemouth : pas titulaire : Marcus Tavernier (6 buts, 1 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "AFC Bournemouth",
+    "time": "2026-12-30T18:22:26Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -410,11 +427,11 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-30T18:06:39Z",
+    "captured_at": "2026-12-30T18:22:26Z",
     "coach": null,
-    "factor": 1.0,
+    "factor": 0.919,
     "formation": null,
-    "goal_share_missing_pct": 0.0,
+    "goal_share_missing_pct": 16.2,
     "key_players": [
      {
       "assists": 5,
@@ -426,7 +443,7 @@
       "assists": 1,
       "goals": 6,
       "name": "Marcus Tavernier",
-      "status": "titulaire"
+      "status": "remplaçant"
      },
      {
       "assists": 3,
@@ -435,28 +452,30 @@
       "status": "titulaire"
      }
     ],
-    "level": null,
-    "missing_key": [],
+    "level": "moyen",
+    "missing_key": [
+     "Marcus Tavernier"
+    ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Djordje Petrovic",
+     "Lewis Cook",
      "James Hill",
      "Julio Soler",
-     "Alex Scott",
      "Evanilson",
+     "Ryan Christie",
      "Tyler Adams",
      "António Silva",
-     "Adam Smith",
-     "Marcus Tavernier",
      "Justin Kluivert",
+     "Junior Kroupi",
      "Rayan"
     ],
-    "summary_fr": "AFC Bournemouth : tous les joueurs décisifs sont titulaires",
+    "summary_fr": "AFC Bournemouth : pas titulaire : Marcus Tavernier (6 buts, 1 passes, remplaçant)",
     "team": "AFC Bournemouth",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-30T18:06:39Z",
+    "captured_at": "2026-12-30T18:22:26Z",
     "coach": null,
     "factor": 0.931,
     "formation": null,
@@ -508,8 +527,8 @@
      "Adam Wharton",
      "Jørgen Strand Larsen",
      "Darío Osorio",
-     "Chris Richards",
-     "Óscar Mingueza"
+     "Anan Khalaili",
+     "Chris Richards"
     ],
     "summary_fr": "Crystal Palace : pas titulaire : Jean-Philippe Mateta (5 buts, 0 passes, absent du groupe)",
     "team": "Crystal Palace",
@@ -519,9 +538,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.1,
-    "draw": -1.3,
-    "home": 1.3
+    "away": -3.0,
+    "draw": -0.4,
+    "home": 3.5
    },
    "implied": {
     "away": 47.0,
@@ -530,9 +549,9 @@
    },
    "margin_pct": 9.6,
    "model": {
-    "away": 47.1,
-    "draw": 24.0,
-    "home": 28.9
+    "away": 44.0,
+    "draw": 24.9,
+    "home": 31.1
    },
    "odds": {
     "away": 1.94,
@@ -573,19 +592,19 @@
      "draw": 23.6,
      "home_win": 29.1
     },
-    "factor_away": 1.0,
+    "factor_away": 0.919,
     "factor_home": 0.931,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
    "away_clean_sheet": 25.5,
-   "away_win": 47.1,
+   "away_win": 44.0,
    "base": {
     "away_win": 47.3,
     "draw": 23.6,
     "home_win": 29.1
    },
-   "both_score": 56.7,
+   "both_score": 55.8,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -594,40 +613,40 @@
     "level_note": null,
     "motivation_gap": 15
    },
-   "draw": 24.0,
+   "draw": 24.9,
    "expected_goals": {
-    "away": 1.84,
+    "away": 1.69,
     "home": 1.37
    },
-   "home_clean_sheet": 15.9,
-   "home_win": 28.9,
+   "home_clean_sheet": 18.4,
+   "home_win": 31.1,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 10.2
+     "probability": 10.9
     },
     {
      "away": 2,
      "home": 1,
-     "probability": 9.4
+     "probability": 9.2
     },
     {
      "away": 1,
      "home": 0,
-     "probability": 7.4
+     "probability": 7.9
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 7.0
+     "probability": 7.4
     },
     {
      "away": 2,
      "home": 0,
-     "probability": 6.9
+     "probability": 6.7
     }
    ],
    "matches_used": {
@@ -649,49 +668,49 @@
      "style": "fragile",
      "tier": "petite"
     },
-    "model_pct": 62.7,
+    "model_pct": 60.8,
     "past": {
      "both_pct": 53.1,
      "matches": 1112
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 62.2,
+   "over_2_5": 59.0,
    "score_grid": [
     [
-     4.0,
-     7.4,
-     6.9,
-     4.2,
-     1.9
-    ],
-    [
-     5.5,
-     10.2,
-     9.4,
-     5.8,
-     2.6
-    ],
-    [
+     4.7,
+     7.9,
+     6.7,
      3.8,
-     7.0,
+     1.6
+    ],
+    [
      6.4,
-     3.9,
-     1.8
+     10.9,
+     9.2,
+     5.2,
+     2.2
     ],
     [
-     1.7,
-     3.2,
+     4.4,
+     7.4,
+     6.3,
+     3.5,
+     1.5
+    ],
+    [
+     2.0,
+     3.4,
      2.9,
-     1.8,
-     0.8
+     1.6,
+     0.7
     ],
     [
-     0.6,
-     1.1,
+     0.7,
+     1.2,
      1.0,
      0.6,
-     0.3
+     0.2
     ]
    ],
    "steps": [
@@ -703,24 +722,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 51.0,
+     "away_win": 47.5,
      "detail": "composition officielle",
-     "draw": 22.3,
-     "home_win": 26.7,
+     "draw": 23.4,
+     "home_win": 29.1,
      "label": "Absents et composition"
     },
     {
-     "away_win": 48.7,
+     "away_win": 45.2,
      "detail": "forme : avantage Crystal Palace FC (5 pts) ; motivation et enjeu : avantage Crystal Palace FC (15 pts)",
-     "draw": 22.7,
-     "home_win": 28.6,
+     "draw": 23.7,
+     "home_win": 31.1,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 47.1,
+     "away_win": 44.0,
      "detail": "Chaos contre Équilibré : résultat plus incertain",
-     "draw": 24.0,
-     "home_win": 28.9,
+     "draw": 24.9,
+     "home_win": 31.1,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -733,9 +752,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 48.7,
-     "draw": 22.7,
-     "home_win": 28.6
+     "away_win": 45.2,
+     "draw": 23.7,
+     "home_win": 31.1
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -2433,5 +2452,5 @@
  "opponent": "AFC Bournemouth",
  "opponent_fd_id": 1044,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T18:06:46Z"
+ "updated_at": "2026-12-30T18:22:32Z"
 }
