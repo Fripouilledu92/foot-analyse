@@ -1,7 +1,56 @@
 {
  "competition": "Premier League",
  "facts": {
-  "absences": null,
+  "absences": {
+   "fetched_at": "2026-12-30T16:19:06Z",
+   "link": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+   "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
+   "opponent": {
+    "absent": 1,
+    "availability": 97,
+    "doubtful": 0,
+    "factor": 0.998,
+    "factor_defense": 1.002,
+    "goal_share_missing_pct": 0.0,
+    "list": [
+     {
+      "assists": 0,
+      "chance_matches": 18,
+      "chance_share_pct": 2.1,
+      "chances_created": 3,
+      "goals": 0,
+      "key": false,
+      "missed": 4,
+      "player": "Brenden Aaronson",
+      "reason": "cheville",
+      "seen": {
+       "goals_against": 0.5,
+       "goals_against_season": 0.78,
+       "goals_for": 2.0,
+       "goals_for_season": 1.5,
+       "matches": 4,
+       "points_per_game": 1.75
+      },
+      "status": "absent",
+      "weight": "sans effet mesurable",
+      "why": "sans lui sur 4 match(s) : 2,0 but(s) marqué(s) par match contre 1,5 en moyenne, 0,5 encaissé(s) contre 0,78 ; a déjà manqué environ 4 des 18 matchs joués"
+     }
+    ],
+    "raw_factor": 1.0
+   },
+   "press": true,
+   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; noms relevés par lecture automatique sans IA, moins fiable ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "team": {
+    "absent": 0,
+    "availability": 100,
+    "doubtful": 0,
+    "factor": 1.0,
+    "factor_defense": 1.0,
+    "goal_share_missing_pct": 0.0,
+    "list": [],
+    "raw_factor": 1.0
+   }
+  },
   "breaking": [],
   "common_opponents": {
    "count": 18,
@@ -143,7 +192,6 @@
     "confidence": "moyen",
     "left_out": [
      "Jeu · 16 critères collectifs",
-     "Physique · joueurs disponibles",
      "Physique · charge réelle des titulaires"
     ],
     "on": [
@@ -157,10 +205,11 @@
      "Mental · solidité quand l'équipe mène",
      "Mental · rebond après une défaite",
      "Physique · fin de match",
+     "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 73,
-    "team": 33
+    "opponent": 75,
+    "team": 38
    },
    "motivation": {
     "confidence": "faible",
@@ -183,9 +232,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -10.9,
-    "draw": -7.2,
-    "home": 18.1
+    "away": -10.7,
+    "draw": -7.0,
+    "home": 17.7
    },
    "implied": {
     "away": 21.6,
@@ -194,9 +243,9 @@
    },
    "margin_pct": 7.5,
    "model": {
-    "away": 10.7,
-    "draw": 18.3,
-    "home": 71.0
+    "away": 10.9,
+    "draw": 18.5,
+    "home": 70.6
    },
    "odds": {
     "away": 4.3,
@@ -232,29 +281,29 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 14.5,
-   "away_win": 10.7,
+   "away_clean_sheet": 14.8,
+   "away_win": 10.9,
    "base": {
     "away_win": 14.5,
     "draw": 21.3,
     "home_win": 64.2
    },
-   "both_score": 52.8,
+   "both_score": 52.9,
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -40,
-    "goal_shift_pct": -10.4,
+    "form_gap": -37,
+    "goal_shift_pct": -9.9,
     "level_note": null,
     "motivation_gap": -20
    },
-   "draw": 18.3,
+   "draw": 18.5,
    "expected_goals": {
-    "away": 0.67,
-    "home": 1.93
+    "away": 0.68,
+    "home": 1.91
    },
-   "home_clean_sheet": 51.0,
-   "home_win": 71.0,
+   "home_clean_sheet": 50.8,
+   "home_win": 70.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -266,12 +315,12 @@
     {
      "away": 0,
      "home": 2,
-     "probability": 13.8
+     "probability": 13.7
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 9.6
+     "probability": 9.7
     },
     {
      "away": 1,
@@ -281,7 +330,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 8.9
+     "probability": 8.8
     }
    ],
    "matches_used": {
@@ -303,46 +352,46 @@
      "style": "fermée",
      "tier": "moyenne"
     },
-    "model_pct": 41.9,
+    "model_pct": 42.0,
     "past": {
      "both_pct": 53.0,
      "matches": 1231
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.2,
+   "over_2_5": 47.9,
    "score_grid": [
     [
-     7.4,
-     5.0,
+     7.5,
+     5.1,
      1.7,
      0.4,
      0.1
     ],
     [
      14.3,
-     9.6,
+     9.7,
+     3.3,
+     0.7,
+     0.1
+    ],
+    [
+     13.7,
+     9.3,
      3.2,
      0.7,
      0.1
     ],
     [
-     13.8,
-     9.3,
-     3.1,
-     0.7,
-     0.1
-    ],
-    [
-     8.9,
-     6.0,
+     8.8,
+     5.9,
      2.0,
      0.5,
      0.1
     ],
     [
-     4.3,
-     2.9,
+     4.2,
+     2.8,
      1.0,
      0.2,
      0.0
@@ -357,17 +406,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 12.2,
-     "detail": "forme : avantage Leeds United FC (40 pts) ; motivation et enjeu : avantage Leeds United FC (20 pts)",
-     "draw": 20.7,
-     "home_win": 67.2,
+     "away_win": 12.4,
+     "detail": "forme : avantage Leeds United FC (37 pts) ; motivation et enjeu : avantage Leeds United FC (20 pts)",
+     "draw": 20.9,
+     "home_win": 66.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.7,
+     "away_win": 10.9,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 18.3,
-     "home_win": 71.0,
+     "draw": 18.5,
+     "home_win": 70.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -380,9 +429,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 12.2,
-     "draw": 20.7,
-     "home_win": 67.2
+     "away_win": 12.4,
+     "draw": 20.9,
+     "home_win": 66.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -517,7 +566,7 @@
      "before_last": {
       "date": "2026-12-29T19:30:00Z",
       "match": "5-0 contre Hull City AFC",
-      "value": 57
+      "value": 60
      },
      "components": [
       {
@@ -612,8 +661,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 97,
        "weight": 7
       },
       {
@@ -634,9 +683,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 72,
+     "coverage_pct": 79,
      "kind": "estimation",
-     "value": 73
+     "value": 75
     },
     "motivation": {
      "components": [
@@ -941,7 +990,57 @@
     "won": 8
    }
   },
-  "probable": null,
+  "probable": {
+   "fetched_at": "2026-12-30T16:19:06Z",
+   "link": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+   "opponent": {
+    "lines": [
+     1,
+     3,
+     4,
+     3
+    ],
+    "name": "Leeds United",
+    "xi": [
+     "Trafford",
+     "Rodon",
+     "Elvedi",
+     "Muharemovic",
+     "Bogle",
+     "Ampadu",
+     "Stach",
+     "Justin",
+     "Longstaff",
+     "Calvert-Lewin",
+     "Wilson"
+    ]
+   },
+   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
+   "team": {
+    "lines": [
+     1,
+     4,
+     2,
+     3,
+     1
+    ],
+    "name": "Everton",
+    "xi": [
+     "Pickford",
+     "O'Brien",
+     "Tarkowski",
+     "Branthwaite",
+     "Mykolenko",
+     "Armstrong",
+     "Garner",
+     "Alcaraz",
+     "Dewsbury-Hall",
+     "Grealish",
+     "Barry"
+    ]
+   },
+   "updated": "30 Dec 2026 15:13"
+  },
   "team": {
    "events": [
     {
@@ -1549,7 +1648,7 @@
      "impact": "moyen",
      "nb_sources": 9,
      "personnes": [
-      "Luis Suárez"
+      "Luis Suarez"
      ],
      "resume": "Everton et Luis Suárez : le Sporting rejette une offre de 45 millions.",
      "ton": "negatif"
@@ -1589,7 +1688,7 @@
      "impact": "moyen",
      "nb_sources": 3,
      "personnes": [
-      "Fares Ghedjemis"
+      "Farès Ghedjemis"
      ],
      "resume": "Les dernières informations concernant le transfert de 17 millions de livres de Farès Ghedjemis à Everton.",
      "ton": "neutre"
@@ -2196,7 +2295,7 @@
      "before_last": {
       "date": "2026-12-29T20:15:00Z",
       "match": "0-0 contre Manchester City FC",
-      "value": 33
+      "value": 37
      },
      "components": [
       {
@@ -2291,8 +2390,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": null,
-       "value": null,
+       "raw": "0 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
+       "value": 100,
        "weight": 7
       },
       {
@@ -2313,9 +2412,9 @@
       }
      ],
      "confidence": "moyen",
-     "coverage_pct": 89,
+     "coverage_pct": 96,
      "kind": "estimation",
-     "value": 35
+     "value": 40
     },
     "motivation": {
      "components": [
@@ -2624,5 +2723,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T14:40:00Z"
+ "updated_at": "2026-12-30T16:20:13Z"
 }
