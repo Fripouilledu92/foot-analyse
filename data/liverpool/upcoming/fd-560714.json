@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-30T18:50:09Z",
+   "fetched_at": "2026-12-30T19:10:10Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -56,12 +56,12 @@
    "press": false,
    "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
-    "absent": 6,
+    "absent": 5,
     "availability": 0,
     "doubtful": 0,
-    "factor": 0.629,
-    "factor_defense": 1.176,
-    "goal_share_missing_pct": 21.4,
+    "factor": 0.7,
+    "factor_defense": 1.156,
+    "goal_share_missing_pct": 14.3,
     "list": [
      {
       "assists": 3,
@@ -106,28 +106,6 @@
       "status": "absent",
       "weight": "fort",
       "why": "sans lui sur 5 match(s) : 1,0 but(s) marqué(s) par match contre 1,83 en moyenne, 1,6 encaissé(s) contre 1,26 ; a déjà manqué environ 5 des 23 matchs joués ; titulaire habituel d'après les feuilles de match observées"
-     },
-     {
-      "assists": 1,
-      "chance_matches": 17,
-      "chance_share_pct": 6.5,
-      "chances_created": 15,
-      "goals": 3,
-      "key": true,
-      "missed": 4,
-      "player": "Bradley Barcola",
-      "reason": "blessure (sans précision)",
-      "seen": {
-       "goals_against": 1.25,
-       "goals_against_season": 1.26,
-       "goals_for": 1.25,
-       "goals_for_season": 1.83,
-       "matches": 4,
-       "points_per_game": 1.0
-      },
-      "status": "absent",
-      "weight": "fort",
-      "why": "sans lui sur 4 match(s) : 1,25 but(s) marqué(s) par match contre 1,83 en moyenne, 1,25 encaissé(s) contre 1,26 ; a déjà manqué environ 4 des 23 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      },
      {
       "assists": 0,
@@ -189,7 +167,7 @@
       "why": "sans lui sur 3 match(s) : 1,0 but(s) marqué(s) par match contre 1,83 en moyenne, 0,67 encaissé(s) contre 1,26 ; a déjà manqué environ 3 des 23 matchs joués ; titulaire habituel d'après les feuilles de match observées"
      }
     ],
-    "raw_factor": 0.893
+    "raw_factor": 0.929
    }
   },
   "breaking": [
@@ -207,7 +185,7 @@
      }
     ],
     "team": "Aston Villa FC",
-    "time": "2026-12-30T18:50:09Z",
+    "time": "2026-12-30T19:10:10Z",
     "title": "João Gomes forfait"
    },
    {
@@ -224,25 +202,8 @@
      }
     ],
     "team": "Liverpool FC",
-    "time": "2026-12-30T18:50:09Z",
+    "time": "2026-12-30T19:10:10Z",
     "title": "Virgil van Dijk forfait"
-   },
-   {
-    "confirmed": true,
-    "detail": "Bradley Barcola (3 buts, 1 passes décisives) est annoncé absent : blessure (sans précision).",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "absent",
-    "level": "fort",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Liverpool FC",
-    "time": "2026-12-30T18:50:09Z",
-    "title": "Bradley Barcola forfait"
    },
    {
     "confirmed": true,
@@ -258,7 +219,7 @@
      }
     ],
     "team": "Liverpool FC",
-    "time": "2026-12-30T18:50:09Z",
+    "time": "2026-12-30T19:10:10Z",
     "title": "Conor Bradley forfait"
    },
    {
@@ -275,8 +236,25 @@
      }
     ],
     "team": "Liverpool FC",
-    "time": "2026-12-30T18:50:09Z",
+    "time": "2026-12-30T19:10:10Z",
     "title": "Cody Gakpo forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Aston Villa : pas titulaires : Alysson (8 buts, 0 passes, remplaçant), Ross Barkley (3 buts, 1 passes, remplaçant)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Aston Villa",
+    "time": "2026-12-30T19:10:10Z",
+    "title": "Composition officielle remaniée"
    },
    {
     "confirmed": true,
@@ -292,24 +270,7 @@
      }
     ],
     "team": "Liverpool",
-    "time": "2026-12-30T18:50:09Z",
-    "title": "Cadre absent du onze de départ"
-   },
-   {
-    "confirmed": true,
-    "detail": "Aston Villa : pas titulaire : Alysson (8 buts, 0 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "moyen",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Aston Villa",
-    "time": "2026-12-30T18:50:09Z",
+    "time": "2026-12-30T19:10:10Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -485,17 +446,17 @@
      "Fraîcheur"
     ],
     "opponent": 67,
-    "team": 59
+    "team": 60
    }
   },
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2026-12-30T18:50:09Z",
+    "captured_at": "2026-12-30T19:10:10Z",
     "coach": null,
-    "factor": 0.909,
+    "factor": 0.875,
     "formation": null,
-    "goal_share_missing_pct": 18.2,
+    "goal_share_missing_pct": 25.0,
     "key_players": [
      {
       "assists": 1,
@@ -513,7 +474,7 @@
       "assists": 0,
       "goals": 8,
       "name": "Alysson",
-      "status": "absent du groupe"
+      "status": "remplaçant"
      },
      {
       "assists": 5,
@@ -525,33 +486,34 @@
       "assists": 1,
       "goals": 3,
       "name": "Ross Barkley",
-      "status": "titulaire"
+      "status": "remplaçant"
      }
     ],
-    "level": "moyen",
+    "level": "fort",
     "missing_key": [
-     "Alysson"
+     "Alysson",
+     "Ross Barkley"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Zion Suzuki",
      "Matty Cash",
      "Taylor Harwood-Bellis",
-     "Ross Barkley",
+     "Tyrone Mings",
      "John McGinn",
      "Boubacar Kamara",
-     "Emiliano Buendía",
      "Nicolas Jackson",
      "Pau Torres",
+     "Ibrahim Mbaye",
      "Ian Maatsen",
      "Johan Manzambi"
     ],
-    "summary_fr": "Aston Villa : pas titulaire : Alysson (8 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Aston Villa : pas titulaires : Alysson (8 buts, 0 passes, remplaçant), Ross Barkley (3 buts, 1 passes, remplaçant)",
     "team": "Aston Villa",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2026-12-30T18:50:09Z",
+    "captured_at": "2026-12-30T19:10:10Z",
     "coach": null,
     "factor": 0.964,
     "formation": null,
@@ -595,16 +557,16 @@
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Alisson",
-     "Joe Gomez",
      "Jérémy Jacquet",
      "Florian Wirtz",
      "Dominik Szoboszlai",
      "Alexander Isak",
      "Alexis Mac Allister",
      "Konstantinos Tsimikas",
+     "Bradley Barcola",
+     "Jeremie Frimpong",
      "Ronald Araujo",
-     "Trey Nyoni",
-     "Rio Ngumoha"
+     "Trey Nyoni"
     ],
     "summary_fr": "Liverpool : pas titulaire : Cody Gakpo (3 buts, 3 passes, absent du groupe)",
     "team": "Liverpool",
@@ -614,9 +576,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -2.0,
-    "draw": 2.6,
-    "home": -0.6
+    "away": -1.0,
+    "draw": 2.9,
+    "home": -1.9
    },
    "implied": {
     "away": 38.3,
@@ -625,9 +587,9 @@
    },
    "margin_pct": 11.1,
    "model": {
-    "away": 36.3,
-    "draw": 26.0,
-    "home": 37.7
+    "away": 37.3,
+    "draw": 26.3,
+    "home": 36.4
    },
    "odds": {
     "away": 2.35,
@@ -669,59 +631,59 @@
      "home_win": 37.6
     },
     "factor_away": 0.964,
-    "factor_home": 0.909,
+    "factor_home": 0.875,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 24.3,
-   "away_win": 36.3,
+   "away_clean_sheet": 25.7,
+   "away_win": 37.3,
    "base": {
     "away_win": 37.3,
     "draw": 25.1,
     "home_win": 37.6
    },
-   "both_score": 57.3,
+   "both_score": 56.9,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -13,
-    "goal_shift_pct": -3.7,
+    "goal_shift_pct": -3.6,
     "level_note": null,
-    "motivation_gap": -8
+    "motivation_gap": -7
    },
-   "draw": 26.0,
+   "draw": 26.3,
    "expected_goals": {
     "away": 1.38,
-    "home": 1.41
+    "home": 1.36
    },
-   "home_clean_sheet": 25.2,
-   "home_win": 37.7,
+   "home_clean_sheet": 25.1,
+   "home_win": 36.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 1,
      "home": 1,
-     "probability": 11.9
-    },
-    {
-     "away": 0,
-     "home": 1,
-     "probability": 8.7
+     "probability": 12.1
     },
     {
      "away": 1,
      "home": 0,
+     "probability": 8.9
+    },
+    {
+     "away": 0,
+     "home": 1,
+     "probability": 8.8
+    },
+    {
+     "away": 2,
+     "home": 1,
      "probability": 8.4
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.4
-    },
-    {
-     "away": 2,
-     "home": 1,
      "probability": 8.2
     }
    ],
@@ -744,49 +706,49 @@
      "style": "dominatrice",
      "tier": "moyenne"
     },
-    "model_pct": 56.6,
+    "model_pct": 55.6,
     "past": {
      "both_pct": 57.4,
      "matches": 305
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 52.9,
+   "over_2_5": 51.6,
    "score_grid": [
     [
-     6.1,
-     8.4,
-     5.8,
-     2.7,
-     0.9
+     6.5,
+     8.9,
+     6.2,
+     2.8,
+     1.0
     ],
     [
-     8.7,
-     11.9,
-     8.2,
-     3.8,
+     8.8,
+     12.1,
+     8.4,
+     3.9,
      1.3
     ],
     [
-     6.1,
-     8.4,
-     5.8,
-     2.7,
+     6.0,
+     8.2,
+     5.7,
+     2.6,
      0.9
     ],
     [
-     2.9,
-     4.0,
      2.7,
-     1.3,
+     3.7,
+     2.6,
+     1.2,
      0.4
     ],
     [
-     1.0,
-     1.4,
-     1.0,
+     0.9,
+     1.3,
+     0.9,
      0.4,
-     0.2
+     0.1
     ]
    ],
    "steps": [
@@ -798,24 +760,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 39.0,
+     "away_win": 40.0,
      "detail": "composition officielle",
-     "draw": 25.3,
-     "home_win": 35.7,
+     "draw": 25.5,
+     "home_win": 34.4,
      "label": "Absents et composition"
     },
     {
-     "away_win": 36.6,
-     "detail": "forme : avantage Aston Villa FC (13 pts) ; motivation et enjeu : avantage Aston Villa FC (8 pts)",
-     "draw": 25.3,
-     "home_win": 38.1,
+     "away_win": 37.7,
+     "detail": "forme : avantage Aston Villa FC (13 pts) ; motivation et enjeu : avantage Aston Villa FC (7 pts)",
+     "draw": 25.6,
+     "home_win": 36.7,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 36.3,
+     "away_win": 37.3,
      "detail": "Équilibré contre Équilibré : résultat plus incertain",
-     "draw": 26.0,
-     "home_win": 37.7,
+     "draw": 26.3,
+     "home_win": 36.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -828,9 +790,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 36.6,
-     "draw": 25.3,
-     "home_win": 38.1
+     "away_win": 37.7,
+     "draw": 25.6,
+     "home_win": 36.7
     },
     "effect": "résultat plus incertain",
     "home": {
@@ -1450,6 +1412,72 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "tottenham-veut-piquer-cody-gakpo",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 4,
+     "personnes": [
+      "Cody Gakpo"
+     ],
+     "resume": "Tottenham veut piquer Cody Gakpo à Liverpool",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "hull-city-liverpool-compositions",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Alisson",
+      "Andoni Iraola",
+      "Araujo",
+      "Bradley Barcola",
+      "Cody Gakpo",
+      "Frimpong",
+      "Isak",
+      "Jacquet",
+      "Mac Allister",
+      "Nyoni",
+      "Szoboszlai",
+      "Tsimikas",
+      "Wirtz"
+     ],
+     "resume": "Composition pour le match de Premier League entre Hull City et Liverpool.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "33093dc1f3afb975",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "« Si Liverpool décide de ne pas me prolonger... »",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-konate-depart-real",
+     "confirme": true,
+     "date": "2026-12-30",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Ibrahima Konate"
+     ],
+     "resume": "Actualités de Liverpool : Konaté affirme que la raison de son départ des Reds « n'est pas ce que les supporters pensent ».",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "aston-villa-liverpool-30-12-2026",
      "confirme": true,
@@ -1574,34 +1602,6 @@
      ],
      "resume": "Alisson Becker soutient Liverpool pour mettre fin à la série d'Aston Villa.",
      "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "tottenham-veut-piquer-cody-gakpo",
-     "confirme": true,
-     "date": "2026-12-29",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Cody Gakpo"
-     ],
-     "resume": "Tottenham veut piquer Cody Gakpo à Liverpool",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "declaration-konate-depart-real",
-     "confirme": false,
-     "date": "2026-12-29",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 1,
-     "personnes": [
-      "Ibrahima Konate"
-     ],
-     "resume": "Ibrahima Konaté s'exprime sur son départ de Liverpool et sur son ambition de devenir le meilleur défenseur central du monde.",
-     "ton": "neutre"
     },
     {
      "categorie": "autre",
@@ -1758,23 +1758,6 @@
      "ton": "neutre"
     },
     {
-     "categorie": "avant_match",
-     "cle": "hull-city-liverpool-compositions",
-     "confirme": true,
-     "date": "2026-12-26",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Andoni Iraola",
-      "Bradley Barcola",
-      "Cody Gakpo",
-      "Wirtz"
-     ],
-     "resume": "Composition pour le match de Premier League entre Hull City et Liverpool.",
-     "ton": "neutre"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "interet-transfert-tottenham-chelsea",
      "confirme": true,
@@ -1927,7 +1910,7 @@
       "Conor Bradley",
       "Gakpo",
       "Gravenberch",
-      "Hugo Ekitiké",
+      "Hugo Ekitike",
       "Leoni",
       "Meunier"
      ],
@@ -2348,7 +2331,7 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "6 absent(s) et 0 incertain(s) annoncés ; 21.4 % des buts de l'équipe manquants",
+       "raw": "5 absent(s) et 0 incertain(s) annoncés ; 14.3 % des buts de l'équipe manquants",
        "value": 0,
        "weight": 7
       },
@@ -2396,8 +2379,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "17 déclaration(s) : 5 positive(s), 2 négative(s)",
-       "value": 59,
+       "raw": "19 déclaration(s) : 6 positive(s), 2 négative(s)",
+       "value": 61,
        "weight": 25
       },
       {
@@ -2428,7 +2411,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 63
+     "value": 64
     },
     "rest_days": 4.1,
     "win_stats": {
@@ -2740,18 +2723,17 @@
  "key": "fd-560714",
  "kickoff": "2026-12-30T20:15:00Z",
  "narrative": {
-  "adversaire_fr": "Aston Villa FC s'appuie sur une bonne dynamique récente avec trois victoires de suite et une défense solide sur ses derniers matchs. L'équipe doit toutefois composer avec l'absence de João Gomes au milieu de terrain.",
+  "adversaire_fr": "Aston Villa présente une attaque performante sur ses derniers matchs et une défense très solide. L'équipe devra toutefois composer avec l'absence de João Gomes au milieu de terrain.",
   "available": true,
-  "conclusion_fr": "En raison des compositions officielles et des absences notables comme celle d'Alysson pour Aston Villa et de plusieurs cadres pour Liverpool, l'estimation des buts a été corrigée. Le niveau de confiance est faible en raison de la forte incertitude statistique et des nombreux absents des deux côtés.",
+  "conclusion_fr": "En raison de la composition officielle d'Aston Villa avec des remplaçants notables et des absences de cadres des deux côtés, le modèle anticipe un match très incertain. Le niveau de confiance est faible en raison des nombreuses incertitudes sur les compos.",
   "confiance": "faible",
-  "enjeux_fr": "Aston Villa FC vise une place en Europe avec 59 % de chances en cas de victoire, tandis que Liverpool FC cherche à intégrer le top 4 pour la Ligue des champions. Les deux équipes se tiennent de près au classement avec seulement deux points d'écart.",
-  "facts_hash": "e69950bc8d9e",
-  "generated_at": "2026-12-30T18:22:32Z",
+  "enjeux_fr": "Aston Villa FC et Liverpool FC s'affrontent pour une place dans le top 6 et la Ligue des champions. Les deux formations visent la victoire pour conforter leurs ambitions européennes en cette fin de phase aller.",
+  "facts_hash": "edd4e4ad3e8b",
+  "generated_at": "2026-12-30T19:10:19Z",
   "joueurs_cles": [
    "Nicolas Jackson",
    "Johan Manzambi",
    "John McGinn",
-   "Ross Barkley",
    "Florian Wirtz",
    "Alexander Isak",
    "Dominik Szoboszlai",
@@ -2759,12 +2741,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-3.5-flash-lite",
-  "pourquoi_confiance_fr": "La confiance est faible car les cotes et les probabilités du modèle montrent un résultat très indécis avec des écarts minimes, et plusieurs cadres sont absents ou incertains dans les deux effectifs.",
-  "rapport_de_force_fr": "Aston Villa FC présente une meilleure note de forme de 76 contre 61 pour Liverpool FC et bénéficie de l'avantage du terrain. La motivation est également estimée légèrement supérieure pour Aston Villa FC, affichant 67 contre 63 pour son adversaire.",
-  "scenario_fr": "Le modèle statistique indique un match très équilibré avec des probabilités proches de 37,7 % pour une victoire d'Aston Villa FC et 36,3 % pour Liverpool FC, le score le plus probable étant un match nul 1-1. Les deux formations chercheront à imposer leur jeu dans un style équilibré."
+  "pourquoi_confiance_fr": "La confiance est faible en raison de la complexité des absences de dernière minute et de l'écart très serré entre les estimations des deux équipes.",
+  "rapport_de_force_fr": "Aston Villa dispose d'une meilleure note de forme récente et d'une dynamique positive. Les estimations statistiques placent les deux équipes à un niveau très proche, avec des chances de victoire presque égales.",
+  "scenario_fr": "Le match s'annonce équilibré entre deux blocs cherchant à faire la différence. Les occasions de part et d'autre pourraient mener à un score de parité ou à un écart minime."
  },
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T18:50:17Z"
+ "updated_at": "2026-12-30T19:10:19Z"
 }
