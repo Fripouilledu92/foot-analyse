@@ -415,8 +415,8 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -676,7 +676,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
+       "raw": "aucune déclaration relayée par une source reconnue",
        "value": null,
        "weight": 25
       },
@@ -933,6 +933,18 @@
   "team": {
    "events": [
     {
+     "categorie": "resultat_match",
+     "cle": "sevilla-1-0-real-betis",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Real Betis s'incline 1-0 face à Séville en Liga.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "vie_du_groupe",
      "cle": "betis-vs-d-alaves-18",
      "confirme": false,
@@ -974,6 +986,18 @@
       "Manuel Pellegrini"
      ],
      "resume": "Pellegrini passe du miracle à l'histoire.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "resultat_match",
+     "cle": "sevilla-0-2-real-betis",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "fort",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Le Real Betis s'impose 2-0 sur la pelouse de Séville en Liga.",
      "ton": "positif"
     },
     {
@@ -1120,8 +1144,8 @@
      "personnes": [
       "Abde Ezzalzouli",
       "Abdessamad Ezzalzouli",
-      "Angel Haro",
-      "Ez Abde"
+      "Ez Abde",
+      "Ángel Haro"
      ],
      "resume": "Le Betis s'attend au départ d'Abde Ezzalzouli courtisé par le PSG.",
      "ton": "neutre"
@@ -2141,5 +2165,5 @@
  "opponent": "RCD Espanyol de Barcelona",
  "opponent_fd_id": 80,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-31T22:00:46Z"
+ "updated_at": "2026-12-31T22:08:38Z"
 }
