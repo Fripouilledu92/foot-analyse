@@ -1214,6 +1214,34 @@
    "events": [
     {
      "categorie": "declaration",
+     "cle": "declaration-genesio-mercato-hiver",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio jette un froid sur le mercato d'hiver de l'OM en rappelant les contraintes financières.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-genesio-dncg-mercato",
+     "confirme": true,
+     "date": "2026-12-31",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Bruno Genesio"
+     ],
+     "resume": "Bruno Genesio rappelle les contraintes financières de l'OM sous la pression de la DNCG.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
      "cle": "declaration-himad-abdelli-jeu",
      "confirme": false,
      "date": "2026-12-31",
@@ -1234,13 +1262,27 @@
      "date": "2026-12-31",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 3,
+     "nb_sources": 5,
      "personnes": [
       "Bruno Genesio",
       "Keyliane Abdallah"
      ],
      "resume": "Bruno Genesio qualifie d'épisode regrettable la vidéo polémique de Keyliane Abdallah.",
      "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-lorenzi-mercato-hiver",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Grégory Lorenzi"
+     ],
+     "resume": "Grégory Lorenzi fait le point sur les intentions de l'OM et annonce qu'il n'y aura pas de folie cet hiver.",
+     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1859,7 +1901,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "13 déclaration(s) : 2 positive(s), 2 négative(s)",
+       "raw": "16 déclaration(s) : 2 positive(s), 2 négative(s)",
        "value": 50,
        "weight": 25
       },
@@ -2161,32 +2203,27 @@
  "key": "fd-559587",
  "kickoff": "2027-01-02T16:00:00Z",
  "narrative": {
-  "adversaire_fr": "Le Stade Brestois 29 présente une attaque efficace sur la saison mais sort de deux défaites consécutives en championnat. Leur solidité en fin de match montre un léger déficit avec un écart négatif en seconde période.",
+  "adversaire_fr": "Le Stade Brestois 29 doit composer avec des absences notables en attaque, dont plusieurs joueurs malades ou forfaits. Cette situation pèse sur son potentiel offensif habituel.",
   "available": true,
-  "conclusion_fr": "Le niveau de confiance est moyen en raison des estimations statistiques et des écarts serrés entre les deux équipes. Les estimations du modèle restent des indications et non des certitudes.",
-  "confiance": "moyen",
-  "enjeux_fr": "L'Olympique de Marseille vise une place dans les quatre premiers pour atteindre la Ligue des champions, tout comme le Stade Brestois 29 qui lutte pour les mêmes objectifs européens. Les deux formations chercheront à l'emporter pour capitaliser sur leurs positions respectives au classement de Ligue 1.",
-  "facts_hash": "f85e3f3b55ef",
-  "generated_at": "2026-12-30T17:51:33Z",
+  "conclusion_fr": "En raison des forfaits officialisés de Pathe Mboup, Mama Balde et Kamory Doumbia côté brestois, l'estimation de buts de cette équipe a été corrigée. Le niveau de confiance est faible en raison des incertitudes statistiques et des données limitées sur la motivation adverse.",
+  "confiance": "faible",
+  "enjeux_fr": "L'Olympique de Marseille vise une place en Ligue des champions pour conforter sa deuxième place au classement. Le Stade Brestois 29 cherche également à se rapprocher du top 4 européen pour espérer une qualification.",
+  "facts_hash": "848468fa0824",
+  "generated_at": "2026-12-31T14:36:48Z",
   "joueurs_cles": [
    "Amine Gouiri",
-   "Ludovic Ajorque",
-   "Kamory Doumbia",
    "Igor Paixão",
-   "Amine Harit",
-   "Himad Abdelli",
-   "Noah Edjouma",
-   "Pathé Mboup",
-   "Mama Baldé"
+   "Ludovic Ajorque",
+   "Himad Abdelli"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est moyenne car le modèle statistique indique un match ouvert et incertain malgré l'avantage de forme de l'Olympique de Marseille et certains manques de données de motivation pour l'adversaire.",
-  "rapport_de_force_fr": "L'Olympique de Marseille dispose d'un avantage en termes de forme avec une note de 59 contre 42 pour le Stade Brestois 29, ainsi que sur la motivation avec 58 contre N/A. Les estimations statistiques donnent l'Olympique de Marseille légèrement favori mais le modèle indique un résultat incertain face à un adversaire à domicile.",
-  "scenario_fr": "Le modèle statistique anticipe un match équilibré avec des buts des deux côtés, les scores probables incluant le match nul 1-1 ou une courte victoire de chaque équipe. Les deux équipes chercheront à exploiter leurs forces offensives dans un style de jeu équilibré."
+  "pourquoi_confiance_fr": "La confiance est faible car plusieurs composantes de motivation et de fraîcheur sont absentes ou estimées avec des données partielles, et les forfaits majeurs de dernière minute modifient l'équilibre habituel des forces.",
+  "rapport_de_force_fr": "L'Olympique de Marseille affiche une meilleure forme récente avec une note de 63 contre 44 pour le Stade Brestois 29. L'écart de motivation est faible entre les deux formations.",
+  "scenario_fr": "Le modèle statistique estime un léger avantage pour l'équipe à domicile, mais le match s'annonce équilibré. Les deux équipes devraient chercher à marquer dans un style de jeu ni fermé ni débridé."
  },
  "opponent": "Stade Brestois 29",
  "opponent_fd_id": 512,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-31T13:16:03Z"
+ "updated_at": "2026-12-31T14:36:48Z"
 }
