@@ -2,44 +2,37 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2026-12-30T18:21:49Z",
-   "link": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+   "fetched_at": "2026-12-31T13:15:46Z",
+   "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
     "absent": 1,
-    "availability": 97,
+    "availability": 95,
     "doubtful": 0,
-    "factor": 0.998,
-    "factor_defense": 1.002,
+    "factor": 1.0,
+    "factor_defense": 1.0,
     "goal_share_missing_pct": 0.0,
     "list": [
      {
       "assists": 0,
       "chance_matches": 18,
-      "chance_share_pct": 2.1,
-      "chances_created": 3,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
       "goals": 0,
       "key": false,
-      "missed": 4,
-      "player": "Brenden Aaronson",
-      "reason": "cheville",
-      "seen": {
-       "goals_against": 0.5,
-       "goals_against_season": 0.78,
-       "goals_for": 2.0,
-       "goals_for_season": 1.5,
-       "matches": 4,
-       "points_per_game": 1.75
-      },
+      "missed": 0,
+      "player": "Mateo Joseph",
+      "reason": "rupture : ligament croisé du genou, retour prévu le 01/02/2027",
+      "seen": null,
       "status": "absent",
       "weight": "sans effet mesurable",
-      "why": "sans lui sur 4 match(s) : 2,0 but(s) marqué(s) par match contre 1,5 en moyenne, 0,5 encaissé(s) contre 0,78 ; a déjà manqué environ 4 des 18 matchs joués"
+      "why": "joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 1.0
    },
-   "press": true,
-   "source": "Sports Mole (avant-match de presse, une seule source : compté pour moitié ; seuls les noms reconnus dans le groupe de l'équipe sont gardés)",
+   "press": false,
+   "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
     "absent": 0,
     "availability": 100,
@@ -51,7 +44,42 @@
     "raw_factor": 1.0
    }
   },
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": true,
+    "detail": "Everton : pas titulaire : Thierno Barry (7 buts, 2 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Everton",
+    "time": "2026-12-31T13:15:46Z",
+    "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": true,
+    "detail": "Leeds United : pas titulaire : Anton Stach (3 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "moyen",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Leeds United",
+    "time": "2026-12-31T13:15:46Z",
+    "title": "Cadre absent du onze de départ"
+   }
+  ],
   "common_opponents": {
    "count": 18,
    "matches": [
@@ -208,8 +236,8 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 74,
-    "team": 38
+    "opponent": 73,
+    "team": 39
    },
    "motivation": {
     "confidence": "faible",
@@ -228,29 +256,132 @@
    }
   },
   "head_to_head": [],
-  "lineup": null,
+  "lineup": {
+   "opponent": {
+    "captured_at": "2026-12-31T13:15:46Z",
+    "coach": null,
+    "factor": 0.944,
+    "formation": null,
+    "goal_share_missing_pct": 11.1,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 10,
+      "name": "Dominic Calvert-Lewin",
+      "status": "titulaire"
+     },
+     {
+      "assists": 3,
+      "goals": 2,
+      "name": "Sean Longstaff",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 4,
+      "name": "Noah Okafor",
+      "status": "titulaire"
+     },
+     {
+      "assists": 0,
+      "goals": 3,
+      "name": "Anton Stach",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 0,
+      "goals": 2,
+      "name": "Jayden Bogle",
+      "status": "titulaire"
+     }
+    ],
+    "level": "moyen",
+    "missing_key": [
+     "Anton Stach"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "James Trafford",
+     "Jayden Bogle",
+     "Ethan Ampadu",
+     "Tarik Muharemović",
+     "Joe Rodon",
+     "Sean Longstaff",
+     "Dominic Calvert-Lewin",
+     "Noah Okafor",
+     "Ao Tanaka",
+     "James Justin",
+     "Nico Elvedi"
+    ],
+    "summary_fr": "Leeds United : pas titulaire : Anton Stach (3 buts, 0 passes, absent du groupe)",
+    "team": "Leeds United",
+    "usual_starters_in_xi": null
+   },
+   "team": {
+    "captured_at": "2026-12-31T13:15:46Z",
+    "coach": null,
+    "factor": 0.806,
+    "formation": null,
+    "goal_share_missing_pct": 38.9,
+    "key_players": [
+     {
+      "assists": 2,
+      "goals": 7,
+      "name": "Thierno Barry",
+      "status": "absent du groupe"
+     },
+     {
+      "assists": 1,
+      "goals": 4,
+      "name": "Kiernan Dewsbury Hall",
+      "status": "titulaire"
+     }
+    ],
+    "level": "fort",
+    "missing_key": [
+     "Thierno Barry"
+    ],
+    "source": "sportmonks.com (composition officielle)",
+    "starters": [
+     "Jordan Pickford",
+     "Jarrad Branthwaite",
+     "James Tarkowski",
+     "Kiernan Dewsbury-Hall",
+     "Jack Grealish",
+     "Jake O'Brien",
+     "Vitaliy Mykolenko",
+     "Brennan Johnson",
+     "Carlos Alcaraz",
+     "James Garner",
+     "Harrison Armstrong"
+    ],
+    "summary_fr": "Everton : pas titulaire : Thierno Barry (7 buts, 2 passes, absent du groupe)",
+    "team": "Everton",
+    "usual_starters_in_xi": null
+   }
+  },
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -10.9,
-    "draw": -7.2,
-    "home": 18.1
+    "away": -11.5,
+    "draw": -5.9,
+    "home": 17.4
    },
    "implied": {
     "away": 21.6,
-    "draw": 25.5,
-    "home": 52.9
+    "draw": 26.2,
+    "home": 52.2
    },
-   "margin_pct": 7.5,
+   "margin_pct": 7.6,
    "model": {
-    "away": 10.7,
-    "draw": 18.3,
-    "home": 71.0
+    "away": 10.1,
+    "draw": 20.3,
+    "home": 69.6
    },
    "odds": {
     "away": 4.3,
-    "draw": 3.65,
-    "home": 1.76
+    "draw": 3.55,
+    "home": 1.78
    },
    "open": {
     "at": "2026-12-27T13:16:11Z",
@@ -261,14 +392,14 @@
     }
    },
    "previous": {
-    "at": "2026-12-29T13:11:54Z",
+    "at": "2026-12-30T13:17:55Z",
     "odds": {
-     "away": 4.0,
-     "draw": 3.55,
-     "home": 1.84
+     "away": 4.3,
+     "draw": 3.65,
+     "home": 1.76
     }
    },
-   "seen_at": "2026-12-30T13:17:55Z",
+   "seen_at": "2026-12-31T13:15:44Z",
    "stale": null
   },
   "match": {
@@ -280,57 +411,67 @@
    "round": "REGULAR_SEASON"
   },
   "model": {
-   "available": true,
-   "away_clean_sheet": 14.6,
-   "away_win": 10.7,
-   "base": {
-    "away_win": 14.5,
-    "draw": 21.3,
-    "home_win": 64.2
+   "adjustment": {
+    "before": {
+     "away_win": 16.1,
+     "draw": 22.5,
+     "home_win": 61.4
+    },
+    "factor_away": 0.806,
+    "factor_home": 0.944,
+    "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
-   "both_score": 52.9,
-   "confidence": "moyen",
+   "available": true,
+   "away_clean_sheet": 17.7,
+   "away_win": 10.1,
+   "base": {
+    "away_win": 16.1,
+    "draw": 22.5,
+    "home_win": 61.4
+   },
+   "both_score": 50.0,
+   "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": -36,
-    "goal_shift_pct": -10.5,
+    "form_gap": -34,
+    "goal_shift_pct": -10.1,
     "level_note": null,
     "motivation_gap": -26
    },
-   "draw": 18.3,
+   "draw": 20.3,
    "expected_goals": {
-    "away": 0.67,
-    "home": 1.93
+    "away": 0.56,
+    "home": 1.73
    },
-   "home_clean_sheet": 51.0,
-   "home_win": 71.0,
+   "home_clean_sheet": 57.1,
+   "home_win": 69.6,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 1,
-     "probability": 14.3
+     "probability": 17.5
     },
     {
      "away": 0,
      "home": 2,
-     "probability": 13.8
+     "probability": 15.1
+    },
+    {
+     "away": 0,
+     "home": 0,
+     "probability": 10.1
     },
     {
      "away": 1,
      "home": 1,
-     "probability": 9.6
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.3
+     "probability": 9.8
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.9
+     "probability": 8.7
     }
    ],
    "matches_used": {
@@ -339,84 +480,91 @@
    },
    "matchup": {
     "away": {
-     "att": 0.84,
-     "dfn": 0.997,
+     "att": 0.828,
+     "dfn": 0.972,
      "matches": 18,
      "style": "fermée",
      "tier": "petite"
     },
     "home": {
-     "att": 0.977,
-     "dfn": 0.728,
+     "att": 0.986,
+     "dfn": 0.712,
      "matches": 18,
      "style": "fermée",
      "tier": "moyenne"
     },
-    "model_pct": 41.9,
+    "model_pct": 35.3,
     "past": {
      "both_pct": 53.7,
      "matches": 136
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 48.2,
+   "over_2_5": 40.1,
    "score_grid": [
     [
-     7.4,
-     5.0,
-     1.7,
-     0.4,
-     0.1
+     10.1,
+     5.7,
+     1.6,
+     0.3,
+     0.0
     ],
     [
-     14.3,
-     9.6,
-     3.2,
-     0.7,
-     0.1
-    ],
-    [
-     13.8,
-     9.3,
-     3.1,
-     0.7,
-     0.1
-    ],
-    [
-     8.9,
-     6.0,
-     2.0,
+     17.5,
+     9.8,
+     2.8,
      0.5,
      0.1
     ],
     [
-     4.3,
-     2.9,
-     1.0,
-     0.2,
+     15.1,
+     8.5,
+     2.4,
+     0.4,
+     0.1
+    ],
+    [
+     8.7,
+     4.9,
+     1.4,
+     0.3,
+     0.0
+    ],
+    [
+     3.8,
+     2.1,
+     0.6,
+     0.1,
      0.0
     ]
    ],
    "steps": [
     {
-     "away_win": 15.9,
+     "away_win": 17.5,
      "detail": "buts marqués et encaissés, qualité des occasions, force des adversaires, avantage du terrain",
-     "draw": 23.3,
-     "home_win": 60.7,
+     "draw": 24.4,
+     "home_win": 58.2,
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 12.2,
-     "detail": "forme : avantage Leeds United FC (36 pts) ; motivation et enjeu : avantage Leeds United FC (26 pts)",
-     "draw": 20.7,
-     "home_win": 67.2,
+     "away_win": 14.8,
+     "detail": "composition officielle",
+     "draw": 25.3,
+     "home_win": 59.9,
+     "label": "Absents et composition"
+    },
+    {
+     "away_win": 11.5,
+     "detail": "forme : avantage Leeds United FC (34 pts) ; motivation et enjeu : avantage Leeds United FC (26 pts)",
+     "draw": 22.6,
+     "home_win": 65.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.7,
+     "away_win": 10.1,
      "detail": "Contrôle contre Équilibré : favori renforcé",
-     "draw": 18.3,
-     "home_win": 71.0,
+     "draw": 20.3,
+     "home_win": 69.6,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -429,9 +577,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 12.2,
-     "draw": 20.7,
-     "home_win": 67.2
+     "away_win": 11.5,
+     "draw": 22.6,
+     "home_win": 65.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -444,7 +592,7 @@
    },
    "xg_coverage": {
     "matches": 180,
-    "with_xg": 170
+    "with_xg": 180
    }
   },
   "opponent": {
@@ -578,10 +726,10 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "3-0 contre Fulham FC, buts attendus 3.93 à 0.32 ; 0-2 contre Aston Villa FC, buts attendus 0.76 à 1.66 ; 5-0 contre Hull City AFC, buts attendus inconnus",
+       "raw": "3-0 contre Fulham FC, buts attendus 3.93 à 0.32 ; 0-2 contre Aston Villa FC, buts attendus 0.76 à 1.66 ; 5-0 contre Hull City AFC, buts attendus 2.31 à 0.14",
        "value": 79,
        "weight": 10
       },
@@ -605,16 +753,16 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.95 but de performance par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 1.5 but par match sur la saison",
-       "value": 94,
+       "raw": "2.5 but de performance par match sur les 3 derniers, 1.43 attendu contre ces adversaires ; 1.5 but par match sur la saison",
+       "value": 82,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "0.66 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
-       "value": 91,
+       "raw": "0.69 but de performance encaissé par match sur les 3 derniers, 1.39 attendu contre ces adversaires ; 0.78 encaissé par match sur la saison",
+       "value": 90,
        "weight": 7
       },
       {
@@ -662,7 +810,7 @@
        "key": "absent",
        "label": "Physique · joueurs disponibles",
        "raw": "1 absent(s) et 0 incertain(s) annoncés ; 0.0 % des buts de l'équipe manquants",
-       "value": 97,
+       "value": 95,
        "weight": 7
       },
       {
@@ -685,7 +833,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 74
+     "value": 73
     },
     "motivation": {
      "components": [
@@ -912,18 +1060,18 @@
      "top3_pct": 74,
      "top_scorer": "Dominic Calvert-Lewin"
     },
-    "finishing": -4.1,
-    "goals_against": 0.82,
-    "goals_for": 1.29,
-    "goals_prevented": 5.5,
-    "matches": 17,
-    "on_target_against": 4.0,
-    "on_target_for": 3.9,
-    "save_pct": 79.4,
-    "shots_against": 12.5,
-    "shots_for": 12.9,
-    "xg_against": 1.15,
-    "xg_for": 1.54
+    "finishing": -1.5,
+    "goals_against": 0.78,
+    "goals_for": 1.5,
+    "goals_prevented": 5.6,
+    "matches": 18,
+    "on_target_against": 3.9,
+    "on_target_for": 4.1,
+    "save_pct": 80.0,
+    "shots_against": 11.9,
+    "shots_for": 13.0,
+    "xg_against": 1.09,
+    "xg_for": 1.58
    },
    "scorers": [
     {
@@ -976,7 +1124,7 @@
     "goals_against": 14,
     "goals_for": 27,
     "lost": 4,
-    "matchday": 18,
+    "matchday": 19,
     "played": 18,
     "points": 30,
     "points_gap": {
@@ -990,57 +1138,7 @@
     "won": 8
    }
   },
-  "probable": {
-   "fetched_at": "2026-12-30T18:21:49Z",
-   "link": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
-   "opponent": {
-    "lines": [
-     1,
-     3,
-     4,
-     3
-    ],
-    "name": "Leeds United",
-    "xi": [
-     "Trafford",
-     "Rodon",
-     "Elvedi",
-     "Muharemovic",
-     "Bogle",
-     "Ampadu",
-     "Stach",
-     "Justin",
-     "Longstaff",
-     "Calvert-Lewin",
-     "Wilson"
-    ]
-   },
-   "source": "Sports Mole (onze probable de la rédaction, pas la composition officielle)",
-   "team": {
-    "lines": [
-     1,
-     4,
-     2,
-     3,
-     1
-    ],
-    "name": "Everton",
-    "xi": [
-     "Pickford",
-     "O'Brien",
-     "Tarkowski",
-     "Branthwaite",
-     "Mykolenko",
-     "Armstrong",
-     "Garner",
-     "Alcaraz",
-     "Dewsbury-Hall",
-     "Grealish",
-     "Barry"
-    ]
-   },
-   "updated": "30 Dec 2026 15:13"
-  },
+  "probable": null,
   "team": {
    "events": [
     {
@@ -1724,7 +1822,7 @@
      "impact": "moyen",
      "nb_sources": 3,
      "personnes": [
-      "Fares Ghedjemis"
+      "Farès Ghedjemis"
      ],
      "resume": "Les dernières informations concernant le transfert de 17 millions de livres de Farès Ghedjemis à Everton.",
      "ton": "neutre"
@@ -2185,35 +2283,6 @@
      ],
      "resume": "Fleetwood contre Everton en direct.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "alan-stubbs-discute-situation-david-moyes-everton",
-     "confirme": false,
-     "date": "2026-12-17",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Alan Stubbs",
-      "David Moyes"
-     ],
-     "resume": "Alan Stubbs évoque des discussions en coulisses concernant David Moyes à Everton au milieu d'un gros problème.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "everton-facteur-transfert-zeki-amdouni",
-     "confirme": false,
-     "date": "2026-12-17",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Zeki Amdouni"
-     ],
-     "resume": "Burnley est informé qu'un facteur lié à Everton pourrait forcer le transfert de Zeki Amdouni.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -2343,11 +2412,11 @@
        "weight": 14
       },
       {
-       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels (1 match(s) concerné(s))",
+       "definition": "occasions créées moins occasions concédées (buts attendus), comparées à ce qu'une équipe moyenne obtient contre les mêmes adversaires ; 50 = normal. Une défaite 1-0 avec 3 buts attendus contre 0,1 donne une note haute. Quand la source ne donne pas les buts attendus (coupes d'Europe, matchs très récents), ils sont estimés d'après les tirs (dans la surface et cadrés) ; sans tirs connus, on prend les buts réels",
        "key": "chances",
        "label": "Occasions · 3 derniers matchs",
-       "raw": "1-2 contre Nottingham Forest FC, buts attendus 0.81 à 2.67 ; 0-2 contre Sunderland AFC, buts attendus 1.41 à 1.04 ; 0-0 contre Manchester City FC, buts attendus inconnus",
-       "value": 34,
+       "raw": "1-2 contre Nottingham Forest FC, buts attendus 0.81 à 2.67 ; 0-2 contre Sunderland AFC, buts attendus 1.41 à 1.04 ; 0-0 contre Manchester City FC, buts attendus 0.85 à 0.54",
+       "value": 37,
        "weight": 10
       },
       {
@@ -2362,24 +2431,24 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 23/100 sur les 3 derniers matchs, 36/100 sur les 3 d'avant",
-       "value": 36,
+       "raw": "performance 25/100 sur les 3 derniers matchs, 36/100 sur les 3 d'avant",
+       "value": 37,
        "weight": 6
       },
       {
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "0.54 but de performance par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.0 but par match sur la saison",
-       "value": 26,
+       "raw": "0.68 but de performance par match sur les 3 derniers, 1.41 attendu contre ces adversaires ; 1.0 but par match sur la saison",
+       "value": 29,
        "weight": 7
       },
       {
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.28 but de performance encaissé par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 1.39 encaissé par match sur la saison",
-       "value": 50,
+       "raw": "1.38 but de performance encaissé par match sur les 3 derniers, 1.28 attendu contre ces adversaires ; 1.39 encaissé par match sur la saison",
+       "value": 48,
        "weight": 7
       },
       {
@@ -2677,18 +2746,18 @@
      "top3_pct": 100,
      "top_scorer": "Thierno Barry"
     },
-    "finishing": -4.3,
-    "goals_against": 1.47,
-    "goals_for": 1.06,
-    "goals_prevented": 2.9,
-    "matches": 17,
-    "on_target_against": 4.5,
-    "on_target_for": 4.3,
-    "save_pct": 67.1,
-    "shots_against": 15.6,
-    "shots_for": 13.6,
-    "xg_against": 1.64,
-    "xg_for": 1.31
+    "finishing": -5.1,
+    "goals_against": 1.39,
+    "goals_for": 1.0,
+    "goals_prevented": 3.4,
+    "matches": 18,
+    "on_target_against": 4.3,
+    "on_target_for": 4.2,
+    "save_pct": 67.5,
+    "shots_against": 15.3,
+    "shots_for": 13.4,
+    "xg_against": 1.58,
+    "xg_for": 1.28
    },
    "scorers": [
     {
@@ -2713,7 +2782,7 @@
     "goals_against": 25,
     "goals_for": 18,
     "lost": 7,
-    "matchday": 18,
+    "matchday": 19,
     "played": 18,
     "points": 19,
     "points_gap": {
@@ -2756,5 +2825,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2026-12-30T23:33:11Z"
+ "updated_at": "2026-12-31T13:16:03Z"
 }
