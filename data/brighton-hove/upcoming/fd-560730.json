@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2027-01-01T14:25:29Z",
+   "fetched_at": "2027-01-01T22:30:45Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -49,10 +49,10 @@
    "press": false,
    "source": "sportmonks.com (joueurs indisponibles)",
    "team": {
-    "absent": 4,
-    "availability": 70,
+    "absent": 5,
+    "availability": 67,
     "doubtful": 0,
-    "factor": 0.879,
+    "factor": 0.878,
     "factor_defense": 0.98,
     "goal_share_missing_pct": 4.4,
     "list": [
@@ -143,6 +143,28 @@
       "status": "absent",
       "weight": "l'équipe fait mieux sans lui",
       "why": "sans lui sur 9 match(s) : 1,78 but(s) marqué(s) par match contre 1,96 en moyenne, 0,33 encaissé(s) contre 0,65 ; a déjà manqué environ 9 des 23 matchs joués ; titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 18,
+      "chance_share_pct": 0.0,
+      "chances_created": 0,
+      "goals": 0,
+      "key": false,
+      "missed": 17,
+      "player": "Zadok Yohanna",
+      "reason": "blessure : ischio-jambiers",
+      "seen": {
+       "goals_against": 0.71,
+       "goals_against_season": 0.65,
+       "goals_for": 1.94,
+       "goals_for_season": 1.96,
+       "matches": 17,
+       "points_per_game": 1.82
+      },
+      "status": "absent",
+      "weight": "faible",
+      "why": "sans lui sur 17 match(s) : 1,94 but(s) marqué(s) par match contre 1,96 en moyenne, 0,71 encaissé(s) contre 0,65 ; déjà absent d'environ 17 des 23 matchs joués : c'est en grande partie déjà dans les chiffres de l'équipe ; joue très peu d'après les feuilles de match observées"
      }
     ],
     "raw_factor": 0.978
@@ -163,7 +185,7 @@
      }
     ],
     "team": "Brighton & Hove Albion FC",
-    "time": "2027-01-01T14:25:29Z",
+    "time": "2027-01-01T22:30:45Z",
     "title": "Malick Yalcouyé forfait"
    },
    {
@@ -180,7 +202,7 @@
      }
     ],
     "team": "Manchester United",
-    "time": "2027-01-01T14:25:29Z",
+    "time": "2027-01-01T22:30:45Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -362,7 +384,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2027-01-01T14:25:29Z",
+    "captured_at": "2027-01-01T22:30:45Z",
     "coach": null,
     "factor": 0.917,
     "formation": null,
@@ -416,7 +438,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2027-01-01T14:25:29Z",
+    "captured_at": "2027-01-01T22:30:45Z",
     "coach": null,
     "factor": 1.0,
     "formation": null,
@@ -709,6 +731,21 @@
   "opponent": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "recrutement-cibles-transferts",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Mark van Bommel",
+      "Ruben van Bommel"
+     ],
+     "resume": "Manchester United s'intéresse à Ruben van Bommel, le fils de Mark.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "pochettino-sauver-man-utd",
      "confirme": true,
@@ -791,18 +828,6 @@
       "Amad Diallo"
      ],
      "resume": "Le PSG est en danger dans le dossier Amad Diallo.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "recrutement-cibles-transferts",
-     "confirme": false,
-     "date": "2026-12-29",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [],
-     "resume": "Les cibles de transfert de Manchester United doivent corriger une faiblesse majeure.",
      "ton": "neutre"
     },
     {
@@ -1416,14 +1441,9 @@
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 63,
+     "nb_sources": 18,
      "personnes": [
-      "Bart Verbruggen",
-      "Chema Andrés",
-      "Fabian Hürzeler",
-      "Luka Vušković",
-      "Pascal Gross",
-      "Pascal Groß"
+      "Bart Verbruggen"
      ],
      "resume": "Bournemouth et Brighton font match nul 0-0 en Premier League.",
      "ton": "neutre"
@@ -1549,7 +1569,7 @@
      "impact": "moyen",
      "nb_sources": 9,
      "personnes": [
-      "Fabian Hürzeler",
+      "Fabian Hurzeler",
       "Luka Vuskovic"
      ],
      "resume": "Bournemouth 0-0 Brighton : les déclarations de Fabian Hurzeler.",
@@ -1649,9 +1669,8 @@
      "date": "2026-12-27",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 1,
      "personnes": [
-      "Fabian Hurzeler",
       "Jack Hinshelwood"
      ],
      "resume": "Jack Hinshelwood évoque les rumeurs de transfert entendues par sa grand-mère et la saison incroyable de Brighton.",
@@ -1981,8 +2000,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "4 absent(s) et 0 incertain(s) annoncés ; 4.4 % des buts de l'équipe manquants",
-       "value": 70,
+       "raw": "5 absent(s) et 0 incertain(s) annoncés ; 4.4 % des buts de l'équipe manquants",
+       "value": 67,
        "weight": 7
       },
       {
@@ -2338,14 +2357,13 @@
  "key": "fd-560730",
  "kickoff": "2027-01-02T12:30:00Z",
  "narrative": {
-  "adversaire_fr": "Manchester United se déplace avec une dynamique récente en légère amélioration mais reste sur des difficultés récurrentes à l'extérieur. L'équipe doit composer avec des absences notables dans son onze de départ.",
+  "adversaire_fr": "Manchester United présente des difficultés défensives importantes avec une moyenne de buts encaissés élevée sur la saison. L'équipe peine en déplacement et concède beaucoup d'occasions. Elle reste cependant sur une série de victoires en championnat.",
   "available": true,
-  "conclusion_fr": "Manchester United : pas titulaire : Matheus Cunha (6 buts, 2 passes, absent du groupe). Brighton aborde cette rencontre avec un net avantage sur le plan de la forme et des statistiques. Le niveau de confiance est moyen en raison des incertitudes inhérentes aux confrontations de Premier League.",
+  "conclusion_fr": "Manchester United : pas titulaire : Matheus Cunha (6 buts, 2 passes, absent du groupe). Brighton & Hove Albion FC part avec les faveurs des pronostics pour s'imposer à domicile. Le niveau de confiance pour ce scénario est faible en raison de la volatilité des performances.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Brighton & Hove Albion FC lutte pour les places européennes et le haut du classement, tandis que Manchester United cherche à s'éloigner de la zone de relégation. Les deux équipes ont des objectifs de saison très différents, ce qui pèse sur leur motivation respective.",
-  "facts_hash": "f37ef3badf23",
-  "generated_at": "2027-01-01T14:25:36Z",
+  "enjeux_fr": "Brighton & Hove Albion FC vise le haut du classement avec un objectif de titre potentiel. Manchester United cherche à assurer son maintien en Premier League. L'enjeu est donc très fort pour les deux formations aux ambitions différentes.",
+  "facts_hash": "68f134198f01",
+  "generated_at": "2027-01-01T22:30:59Z",
   "joueurs_cles": [
    "Pascal Groß",
    "Charalampos Kostoulas",
@@ -2354,17 +2372,16 @@
    "Jack Hinshelwood",
    "Bruno Fernandes",
    "Bryan Mbeumo",
-   "Youri Tielemans",
-   "Matheus Cunha"
+   "Youri Tielemans"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Bien que les indicateurs de forme et les estimations du modèle penchent nettement en faveur de Brighton, le football de Premier League réserve souvent des surprises et la confiance dans les composantes reste mesurée.",
-  "rapport_de_force_fr": "Brighton présente une meilleure note de forme et l'avantage de jouer à domicile. Les estimations statistiques donnent l'équipe locale nettement favorite, avec un modèle plaçant la probabilité de victoire à un niveau élevé.",
-  "scenario_fr": "Brighton devrait dominer les phases de possession et imposer son rythme grâce à sa solidité à domicile. Manchester United tentera de procéder en contre-attaque, mais l'absence de certains cadres pourrait limiter son efficacité offensive."
+  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les estimations du modèle et la motivation comportent des incertitudes inhérentes aux dynamiques de championnat.",
+  "rapport_de_force_fr": "Brighton & Hove Albion FC possède une note de forme supérieure à celle de son adversaire. Le modèle statistique donne Brighton & Hove Albion FC comme favori pour cette rencontre. Les estimations indiquent une probabilité de victoire de 74.3 % pour l'équipe à domicile.",
+  "scenario_fr": "Brighton & Hove Albion FC devrait confisquer le ballon et imposer son rythme à domicile. Manchester United tentera de procéder en contre-attaque en s'appuyant sur ses individualités. Le match pourrait voir plusieurs buts au vu des profils des deux équipes."
  },
  "opponent": "Manchester United FC",
  "opponent_fd_id": 66,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T16:03:34Z"
+ "updated_at": "2027-01-01T22:30:59Z"
 }
