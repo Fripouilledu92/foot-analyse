@@ -1278,6 +1278,22 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-depart-donnarumma-inter",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 59,
+     "personnes": [
+      "Enzo Maresca",
+      "Gianluigi Donnarumma",
+      "Phil Foden"
+     ],
+     "resume": "Donnarumma dit oui à l'Inter, l'opération est réalisable.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-maresca-rulli",
      "confirme": true,
@@ -1294,18 +1310,19 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "rumeur-depart-donnarumma-inter",
+     "cle": "rumeur-depart-cherki-janvier",
      "confirme": true,
      "date": "2027-01-01",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 58,
+     "nb_sources": 30,
      "personnes": [
+      "Enzo Fernández",
       "Enzo Maresca",
-      "Gianluigi Donnarumma",
-      "Phil Foden"
+      "Pep Guardiola",
+      "Rayan Cherki"
      ],
-     "resume": "Donnarumma dit oui à l'Inter, l'opération est réalisable.",
+     "resume": "Cherki envisage son avenir à Manchester City.",
      "ton": "negatif"
     },
     {
@@ -1319,8 +1336,8 @@
      "personnes": [
       "Enzo Maresca",
       "Holmes Junior",
-      "Rayan Ait-Nouri",
-      "Rayan A t-Nouri"
+      "Rayan A t-Nouri",
+      "Rayan Aït-Nouri"
      ],
      "resume": "La Juventus s'intéresse à Rayan Ait-Nouri de Manchester City.",
      "ton": "neutre"
@@ -1398,7 +1415,7 @@
       "Doku",
       "Enzo Maresca",
       "Erling Haaland",
-      "Gerónimo Rulli",
+      "Geronimo Rulli",
       "Gianluigi Donnarumma",
       "James Trafford",
       "Joe Hart",
@@ -1428,37 +1445,20 @@
      "ton": "positif"
     },
     {
-     "categorie": "contrat_transfert",
-     "cle": "rumeur-depart-cherki-janvier",
-     "confirme": true,
-     "date": "2026-12-30",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 29,
-     "personnes": [
-      "Enzo Fernández",
-      "Enzo Maresca",
-      "Pep Guardiola",
-      "Rayan Cherki"
-     ],
-     "resume": "Cherki envisage son avenir à Manchester City.",
-     "ton": "negatif"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "manchester-city-everton-2027",
      "confirme": true,
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
+     "impact": "moyen",
+     "nb_sources": 22,
      "personnes": [
       "Enzo Maresca",
       "Geronimo Rulli",
       "Gianluigi Donnarumma",
       "Rayan Cherki"
      ],
-     "resume": "Donnarumma est remplaçant et Rulli sauve Manchester City lors du match nul 0-0 contre Everton.",
+     "resume": "City est frustré par Everton.",
      "ton": "neutre"
     },
     {
@@ -1479,20 +1479,21 @@
      "ton": "neutre"
     },
     {
-     "categorie": "declaration",
+     "categorie": "resultat_match",
      "cle": "donnarumma-banc-remplacement",
      "confirme": true,
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 18,
      "personnes": [
+      "David Moyes",
       "Enzo Maresca",
       "Geronimo Rulli",
       "Gianluigi Donnarumma"
      ],
-     "resume": "Manchester City : Maresca laisse l'engagement de Donnarumma ouvert.",
-     "ton": "neutre"
+     "resume": "Grâce au remplaçant de Donnarumma, Rulli sauve Man City à Everton.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1516,14 +1517,14 @@
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 27,
+     "nb_sources": 31,
      "personnes": [
       "Enzo Maresca",
       "Erling Haaland",
       "Gianluigi Donnarumma",
       "Marc Guehi"
      ],
-     "resume": "Enzo Maresca press conference: Everton vs Man City",
+     "resume": "Everton - Manchester City : compositions et convocations pour le match de Premier League.",
      "ton": "neutre"
     },
     {
@@ -1601,7 +1602,7 @@
      "nb_sources": 7,
      "personnes": [
       "Bernardo Silva",
-      "Marc Guéhi"
+      "Marc Guehi"
      ],
      "resume": "Marc Guéhi qualifie le match nul contre Arsenal de tournant pour Manchester City.",
      "ton": "positif"
@@ -1691,7 +1692,7 @@
       "Enzo Maresca",
       "Erling Haaland",
       "Gianluigi Donnarumma",
-      "Jérémy Doku"
+      "Jeremy Doku"
      ],
      "resume": "Manchester City bat Newcastle malgré une erreur de Donnarumma.",
      "ton": "positif"
@@ -2254,7 +2255,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "24 déclaration(s) : 9 positive(s), 2 négative(s)",
+       "raw": "23 déclaration(s) : 9 positive(s), 2 négative(s)",
        "value": 65,
        "weight": 25
       },
@@ -2570,13 +2571,14 @@
  "key": "fd-560731",
  "kickoff": "2027-01-03T16:30:00Z",
  "narrative": {
-  "adversaire_fr": "Tottenham Hotspur FC se déplace avec plusieurs absences notables dans son effectif et présente un profil de jeu plutôt fermé à l'extérieur. L'équipe peine à renverser le score lorsqu'elle est menée à la mi-temps.",
+  "adversaire_fr": "Tottenham Hotspur FC se déplace avec plusieurs absences notables dans son effectif et présente un bilan mitigé lors de ses derniers matchs. L'équipe a montré des difficultés récurrentes lorsqu'elle se trouve menée au score depuis le début de la saison.",
   "available": true,
-  "conclusion_fr": "En raison des forfaits officialisés de Martin Dubravka et Marmoush côté Tottenham, ainsi que de Mateo Kovacic pour Manchester City, les estimations de buts ont été ajustées. Le niveau de confiance est faible en raison des incertitudes inhérentes aux dynamiques de fin de match et aux absences.",
+  "conclusion_fr": "Martin Dubravka et Marmoush sont forfait pour Tottenham Hotspur FC, tandis que Mateo Kovacic est absent du côté de Manchester City FC. Le niveau de confiance est moyen en raison des incertitudes inhérentes à ce type de choc en Premier League et des écarts serrés observés dans le jeu.",
   "confiance": "faible",
-  "enjeux_fr": "Manchester City FC vise une place dans le top quatre pour atteindre la Ligue des champions, tandis que Tottenham Hotspur FC lutte pour se rapprocher des places européennes. La victoire est primordiale pour les deux formations afin de consolider leurs objectifs respectifs en Premier League.",
-  "facts_hash": "305457493c11",
-  "generated_at": "2027-01-01T12:18:27Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Manchester City FC vise une place dans le top 4 pour se qualifier en Ligue des champions, tandis que Tottenham Hotspur FC espère encore accrocher une place européenne en fin de saison. La victoire est donc capitale pour les deux formations afin de progresser vers leurs objectifs respectifs.",
+  "facts_hash": "9b39bf6d389e",
+  "generated_at": "2027-01-01T12:48:32Z",
   "joueurs_cles": [
    "Erling Haaland",
    "Rayan Cherki",
@@ -2586,12 +2588,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est faible car les notes de motivation reposent sur des estimations partielles et les écarts de performance restent fragiles malgré les statistiques du modèle.",
-  "rapport_de_force_fr": "Manchester City dispose d'un avantage sensible sur le plan de la forme récente et de la motivation globale par rapport à son adversaire. Le modèle statistique confère une estimation de 51,6 % de chances de victoire pour l'équipe hôte contre 22,1 % pour les visiteurs.",
-  "scenario_fr": "Manchester City devrait conférer le rythme de la rencontre et chercher à faire la différence en seconde période grâce à sa supériorité technique. Tottenham tentera de résister en bloc bas et de miser sur des transitions rapides."
+  "pourquoi_confiance_fr": "Le modèle statistique s'appuie sur des données de forme et de buts cohérentes, mais la présence de plusieurs absences importantes et les aléas d'un match de haut de tableau modèrent la certitude du résultat.",
+  "rapport_de_force_fr": "Manchester City FC dispose d'une meilleure note de forme et d'une motivation supérieure par rapport à son adversaire. Le modèle statistique donne Manchester City FC favori avec une estimation de victoire à 51,6 %, contre 22,1 % pour Tottenham Hotspur FC.",
+  "scenario_fr": "Manchester City FC devrait confisquer le ballon et imposer son rythme à domicile face à un bloc adverse compact. Tottenham Hotspur FC cherchera à exploiter les contres, mais le manque de fraîcheur et les forfaits pèseront dans le secteur offensif."
  },
  "opponent": "Tottenham Hotspur FC",
  "opponent_fd_id": 73,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T12:36:37Z"
+ "updated_at": "2027-01-01T12:48:32Z"
 }

@@ -959,6 +959,22 @@
   "team": {
    "events": [
     {
+     "categorie": "contrat_transfert",
+     "cle": "rumeur-depart-donnarumma-inter",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 59,
+     "personnes": [
+      "Enzo Maresca",
+      "Gianluigi Donnarumma",
+      "Phil Foden"
+     ],
+     "resume": "Donnarumma dit oui à l'Inter, l'opération est réalisable.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-maresca-rulli",
      "confirme": true,
@@ -975,18 +991,19 @@
     },
     {
      "categorie": "contrat_transfert",
-     "cle": "rumeur-depart-donnarumma-inter",
+     "cle": "rumeur-depart-cherki-janvier",
      "confirme": true,
      "date": "2027-01-01",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 58,
+     "nb_sources": 30,
      "personnes": [
+      "Enzo Fernández",
       "Enzo Maresca",
-      "Gianluigi Donnarumma",
-      "Phil Foden"
+      "Pep Guardiola",
+      "Rayan Cherki"
      ],
-     "resume": "Donnarumma dit oui à l'Inter, l'opération est réalisable.",
+     "resume": "Cherki envisage son avenir à Manchester City.",
      "ton": "negatif"
     },
     {
@@ -1000,8 +1017,8 @@
      "personnes": [
       "Enzo Maresca",
       "Holmes Junior",
-      "Rayan Ait-Nouri",
-      "Rayan A t-Nouri"
+      "Rayan A t-Nouri",
+      "Rayan Aït-Nouri"
      ],
      "resume": "La Juventus s'intéresse à Rayan Ait-Nouri de Manchester City.",
      "ton": "neutre"
@@ -1079,7 +1096,7 @@
       "Doku",
       "Enzo Maresca",
       "Erling Haaland",
-      "Gerónimo Rulli",
+      "Geronimo Rulli",
       "Gianluigi Donnarumma",
       "James Trafford",
       "Joe Hart",
@@ -1109,37 +1126,20 @@
      "ton": "positif"
     },
     {
-     "categorie": "contrat_transfert",
-     "cle": "rumeur-depart-cherki-janvier",
-     "confirme": true,
-     "date": "2026-12-30",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 29,
-     "personnes": [
-      "Enzo Fernández",
-      "Enzo Maresca",
-      "Pep Guardiola",
-      "Rayan Cherki"
-     ],
-     "resume": "Cherki envisage son avenir à Manchester City.",
-     "ton": "negatif"
-    },
-    {
      "categorie": "resultat_match",
      "cle": "manchester-city-everton-2027",
      "confirme": true,
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
+     "impact": "moyen",
+     "nb_sources": 22,
      "personnes": [
       "Enzo Maresca",
       "Geronimo Rulli",
       "Gianluigi Donnarumma",
       "Rayan Cherki"
      ],
-     "resume": "Donnarumma est remplaçant et Rulli sauve Manchester City lors du match nul 0-0 contre Everton.",
+     "resume": "City est frustré par Everton.",
      "ton": "neutre"
     },
     {
@@ -1160,20 +1160,21 @@
      "ton": "neutre"
     },
     {
-     "categorie": "declaration",
+     "categorie": "resultat_match",
      "cle": "donnarumma-banc-remplacement",
      "confirme": true,
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 6,
+     "nb_sources": 18,
      "personnes": [
+      "David Moyes",
       "Enzo Maresca",
       "Geronimo Rulli",
       "Gianluigi Donnarumma"
      ],
-     "resume": "Manchester City : Maresca laisse l'engagement de Donnarumma ouvert.",
-     "ton": "neutre"
+     "resume": "Grâce au remplaçant de Donnarumma, Rulli sauve Man City à Everton.",
+     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1197,14 +1198,14 @@
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 27,
+     "nb_sources": 31,
      "personnes": [
       "Enzo Maresca",
       "Erling Haaland",
       "Gianluigi Donnarumma",
       "Marc Guehi"
      ],
-     "resume": "Enzo Maresca press conference: Everton vs Man City",
+     "resume": "Everton - Manchester City : compositions et convocations pour le match de Premier League.",
      "ton": "neutre"
     },
     {
@@ -1282,7 +1283,7 @@
      "nb_sources": 7,
      "personnes": [
       "Bernardo Silva",
-      "Marc Guéhi"
+      "Marc Guehi"
      ],
      "resume": "Marc Guéhi qualifie le match nul contre Arsenal de tournant pour Manchester City.",
      "ton": "positif"
@@ -1372,7 +1373,7 @@
       "Enzo Maresca",
       "Erling Haaland",
       "Gianluigi Donnarumma",
-      "Jérémy Doku"
+      "Jeremy Doku"
      ],
      "resume": "Manchester City bat Newcastle malgré une erreur de Donnarumma.",
      "ton": "positif"
@@ -1935,7 +1936,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "24 déclaration(s) : 9 positive(s), 2 négative(s)",
+       "raw": "23 déclaration(s) : 9 positive(s), 2 négative(s)",
        "value": 65,
        "weight": 25
       },
@@ -2272,5 +2273,5 @@
  "opponent": "Leeds United FC",
  "opponent_fd_id": 341,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T12:36:37Z"
+ "updated_at": "2027-01-01T12:48:32Z"
 }
