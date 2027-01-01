@@ -2,7 +2,31 @@
  "competition": "Serie A",
  "facts": {
   "absences": null,
-  "breaking": [],
+  "breaking": [
+   {
+    "confirmed": false,
+    "detail": "Gattuso confirme que Rovella manquera le match contre la Fiorentina.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "rovella-forfait-fiorentina",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTEEza0pIWGpuNG1KYnlYemJDZEJaMGI1WFdEUkFLRVBfMHVHWTdrNEUxbUtZd3NobGFwb3NlYmRXNDNoWTJRZy1XU01KbzZBWEZOemt3SmZjWFViSmxLbnRnVUdOQTNtY0FhZXpvekVrZXE1V2haSkpDZ2g4R3Z5VUxDaWs0ZGNoQ1E0MEkzY055NW5kRHgzaG5POUF3YTdGaUdUUUIweEI?oc=5",
+      "media": "Tu Futbolero",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZE96MldNa0F4UmlXNnAtWkx0TnBNY0M3bXBPaGNJSHhDNkpRODNhMGVXSV9yRlcwaUlveDZ0bFhFQnc5dUhNWWVyUDZKRk41VG9QenZ4LXQ0R3cwZk1RV29sdUpvNnZLWVVQaElxY09oeHVXRVFfb09qNFhpSGtUTjgwbTRhR1VnLXlUeG9KRU5qZDNzZ2lldWlZc1V2UQ?oc=5",
+      "media": "Tu Futbolero",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "SS Lazio",
+    "time": "2027-01-01T13:33:12Z",
+    "title": "Blessure, forfait ou retour"
+   }
+  ],
   "common_opponents": {
    "count": 14,
    "matches": [
@@ -994,6 +1018,55 @@
   "team": {
    "events": [
     {
+     "categorie": "declaration",
+     "cle": "lotito-declaration-scudetto",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Claudio Lotito",
+      "Gennaro Gattuso"
+     ],
+     "resume": "Gattuso se montre combatif en conférence de presse en estimant qu'il est fou de parler de scudetto.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-hiver-lazio-sans-depense",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 34,
+     "personnes": [
+      "Angelo Fabiani",
+      "Claudio Lotito",
+      "Davide Frattesi",
+      "Edon Zhegrova",
+      "Gennaro Gattuso",
+      "Man"
+     ],
+     "resume": "La Lazio dément le blocage de son mercato.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "rovella-forfait-fiorentina",
+     "confirme": false,
+     "date": "2027-01-01",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [
+      "Gattuso",
+      "Rovella"
+     ],
+     "resume": "Gattuso confirme que Rovella manquera le match contre la Fiorentina.",
+     "ton": "negatif"
+    },
+    {
      "categorie": "avant_match",
      "cle": "lazio-rythme-saison",
      "confirme": true,
@@ -1096,40 +1169,6 @@
      "personnes": [],
      "resume": "La Lazio se déplace à Florence pour un match aux dynamiques opposées au classement.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "lotito-declaration-scudetto",
-     "confirme": false,
-     "date": "2026-12-30",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Claudio Lotito",
-      "Gennaro Gattuso"
-     ],
-     "resume": "Le président Lotito a motivé l'équipe de Gattuso en évoquant la possibilité de rester en haut du classement lors des trois prochains matches.",
-     "ton": "positif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "mercato-hiver-lazio-sans-depense",
-     "confirme": true,
-     "date": "2026-12-30",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 27,
-     "personnes": [
-      "Angelo Fabiani",
-      "Claudio Lotito",
-      "Davide Frattesi",
-      "Edon Zhegrova",
-      "Gennaro Gattuso",
-      "Man"
-     ],
-     "resume": "La Lazio dément le blocage de son mercato.",
-     "ton": "positif"
     },
     {
      "categorie": "blessure",
@@ -2430,7 +2469,7 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "72 déclaration(s) : 59 positive(s), 1 négative(s)",
+       "raw": "72 déclaration(s) : 58 positive(s), 1 négative(s)",
        "value": 90,
        "weight": 25
       },
@@ -2765,5 +2804,5 @@
  "opponent": "FC Internazionale Milano",
  "opponent_fd_id": 108,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T11:19:41Z"
+ "updated_at": "2027-01-01T14:52:53Z"
 }
