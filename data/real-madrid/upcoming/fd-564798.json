@@ -492,16 +492,16 @@
     "confidence": "faible",
     "left_out": [
      "Priorité dans le calendrier",
-     "Ton des déclarations",
      "Fraîcheur",
      "Envie montrée sur le terrain"
     ],
     "on": [
      "Enjeu réel du match",
+     "Ton des déclarations",
      "Confiance"
     ],
-    "opponent": 79,
-    "team": 34
+    "opponent": 82,
+    "team": 39
    }
   },
   "head_to_head": [],
@@ -509,9 +509,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -0.1,
-    "draw": 2.1,
-    "home": -2.0
+    "away": -0.2,
+    "draw": 2.0,
+    "home": -1.8
    },
    "implied": {
     "away": 4.3,
@@ -520,9 +520,9 @@
    },
    "margin_pct": 5.1,
    "model": {
-    "away": 4.2,
-    "draw": 9.7,
-    "home": 86.1
+    "away": 4.1,
+    "draw": 9.6,
+    "home": 86.3
    },
    "odds": {
     "away": 22.0,
@@ -568,8 +568,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 8.9,
-   "away_win": 4.2,
+   "away_clean_sheet": 8.8,
+   "away_win": 4.1,
    "base": {
     "away_win": 4.2,
     "draw": 9.2,
@@ -580,17 +580,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": 34,
-    "goal_shift_pct": 0.1,
+    "goal_shift_pct": 0.4,
     "level_note": null,
-    "motivation_gap": -45
+    "motivation_gap": -43
    },
-   "draw": 9.7,
+   "draw": 9.6,
    "expected_goals": {
     "away": 0.51,
-    "home": 2.42
+    "home": 2.43
    },
-   "home_clean_sheet": 59.8,
-   "home_win": 86.1,
+   "home_clean_sheet": 59.9,
+   "home_win": 86.3,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -602,7 +602,7 @@
     {
      "away": 0,
      "home": 1,
-     "probability": 12.9
+     "probability": 12.8
     },
     {
      "away": 0,
@@ -617,7 +617,7 @@
     {
      "away": 0,
      "home": 4,
-     "probability": 7.6
+     "probability": 7.7
     }
    ],
    "matches_used": {
@@ -646,7 +646,7 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 56.2,
+   "over_2_5": 56.3,
    "score_grid": [
     [
      5.3,
@@ -656,7 +656,7 @@
      0.0
     ],
     [
-     12.9,
+     12.8,
      6.6,
      1.7,
      0.3,
@@ -665,7 +665,7 @@
     [
      15.6,
      8.0,
-     2.1,
+     2.0,
      0.4,
      0.0
     ],
@@ -677,7 +677,7 @@
      0.0
     ],
     [
-     7.6,
+     7.7,
      3.9,
      1.0,
      0.2,
@@ -700,17 +700,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 6.1,
-     "detail": "forme : avantage Real Madrid CF (34 pts) ; motivation et enjeu : avantage Getafe CF (45 pts)",
-     "draw": 14.3,
-     "home_win": 79.6,
+     "away_win": 6.0,
+     "detail": "forme : avantage Real Madrid CF (34 pts) ; motivation et enjeu : avantage Getafe CF (43 pts)",
+     "draw": 14.2,
+     "home_win": 79.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 4.2,
+     "away_win": 4.1,
      "detail": "Spectacle contre Contrôle : favori renforcé",
-     "draw": 9.7,
-     "home_win": 86.1,
+     "draw": 9.6,
+     "home_win": 86.3,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -723,9 +723,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 6.1,
-     "draw": 14.3,
-     "home_win": 79.6
+     "away_win": 6.0,
+     "draw": 14.2,
+     "home_win": 79.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -742,8 +742,21 @@
    }
   },
   "opponent": {
-   "events": null,
-   "events_note": "presse de l'adversaire suivie seulement pour le prochain match",
+   "events": [
+    {
+     "categorie": "avant_match",
+     "cle": "preparation-match-real-madrid",
+     "confirme": false,
+     "date": "2026-12-30",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [],
+     "resume": "Getafe prépare déjà son duel face au Real Madrid.",
+     "ton": "neutre"
+    }
+   ],
+   "events_note": null,
    "fallback": null,
    "form_last5": {
     "detail": [
@@ -1003,9 +1016,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "presse de cette équipe non suivie",
-       "value": null,
-       "weight": 25
+       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
+       "value": 100,
+       "weight": 8
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1032,8 +1045,10 @@
        "weight": 13
       }
      ],
-     "reason": "trop peu de données pour calculer cette note",
-     "value": null
+     "confidence": "faible",
+     "coverage_pct": 62,
+     "kind": "estimation",
+     "value": 82
     },
     "rest_days": null,
     "win_stats": {
@@ -1458,9 +1473,9 @@
      "personnes": [
       "Ancelotti",
       "Endrick",
-      "Florentino Perez",
+      "Florentino Pérez",
       "Giovanni Branchini",
-      "Jose Mourinho",
+      "José Mourinho",
       "Mastantuono",
       "Raúl Asencio",
       "Rodrygo",
@@ -1594,7 +1609,7 @@
      "nb_sources": 12,
      "personnes": [
       "Antonio Rüdiger",
-      "Arda Güler",
+      "Arda Guler",
       "Endrick"
      ],
      "resume": "Arda Güler sans pitié.",
@@ -1635,7 +1650,7 @@
      "impact": "moyen",
      "nb_sources": 3,
      "personnes": [
-      "Vinicius"
+      "Vinícius"
      ],
      "resume": "Última chance: Vinícius diante de uma equação difícil no Real Madrid",
      "ton": "negatif"
@@ -1650,7 +1665,7 @@
      "nb_sources": 21,
      "personnes": [
       "Vinicius Jr",
-      "Vinícius Júnior",
+      "Vinicius Junior",
       "Yan Diomande"
      ],
      "resume": "L'Arsenal penserait à Vinicius dès le mois de janvier !",
@@ -1731,7 +1746,7 @@
       "Carlo Ancelotti",
       "Jose Mourinho",
       "Kylian Mbappé",
-      "Vinícius Júnior",
+      "Vinicius Junior",
       "Yan Diomande"
      ],
      "resume": "Vinicius déclare traverser un moment difficile.",
@@ -1834,7 +1849,7 @@
      "personnes": [
       "José Mourinho",
       "Vinicius Jr",
-      "Vinícius Júnior",
+      "Vinicius Junior",
       "Yan Diomandé"
      ],
      "resume": "Mourinho assoit Vinícius, mais le Real Madrid ferme la porte.",
@@ -1894,7 +1909,7 @@
      "impact": "moyen",
      "nb_sources": 8,
      "personnes": [
-      "Vinicius Junior"
+      "Vinicius Júnior"
      ],
      "resume": "Vinicius et le Real Madrid, un « trône de papier » : 2026, l'année des crises et de la fin des privilèges.",
      "ton": "negatif"
@@ -1912,7 +1927,7 @@
       "Bernardo Silva",
       "Dean Huijsen",
       "José Mourinho",
-      "Vinícius Júnior"
+      "Vinicius Junior"
      ],
      "resume": "Mourinho confirme la titularisation de Vinicius.",
      "ton": "positif"
@@ -2884,14 +2899,14 @@
  "key": "fd-564798",
  "kickoff": "2027-01-03T15:15:00Z",
  "narrative": {
-  "adversaire_fr": "Getafe CF présente une attaque en difficulté avec une moyenne de buts très faible par match sur la saison. L'équipe a également montré des lacunes défensives importantes lors de ses déplacements en championnat. Elle doit composer avec des absences notables dans son effectif pour ce déplacement difficile.",
+  "adversaire_fr": "Getafe CF présente de grandes difficultés à l'extérieur avec seulement 1 victoire en 11 matchs et une moyenne de 0,27 but marqué par match hors de ses bases. L'équipe encaisse en moyenne 1,57 but par match sur l'ensemble de la saison de championnat.",
   "available": true,
-  "conclusion_fr": "En raison des forfaits confirmés de Ramon Terrats et Mario Martin pour Getafe, ainsi que de Thibaut Courtois et Dean Huijsen pour le Real Madrid, le scénario penche largement en faveur des locaux. Le niveau de confiance est moyen en raison des incertitudes inhérentes au football, mais les indicateurs de forme restent très favorables au Real Madrid.",
+  "conclusion_fr": "Malgré les forfaits de Thibaut Courtois et Dean Huijsen d'un côté, et ceux de Mario Martin et Ramon Terrats de l'autre, le Real Madrid CF est largement favori. Le niveau de confiance est élevé en raison de l'écart important de forme et des statistiques à domicile.",
   "confiance": "faible",
-  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le Real Madrid CF vise la victoire pour se rapprocher de la tête du classement en Liga et maintenir la pression sur ses rivaux dans la course au titre. De son côté, Getafe CF cherche à s'éloigner de la zone de relégation pour assurer rapidement son maintien cette saison. Les deux formations ont donc un besoin impératif de points avec des objectifs très différents au classement.",
-  "facts_hash": "6b39e8753815",
-  "generated_at": "2027-01-01T14:52:53Z",
+  "confiance_note": "L'IA proposait « élevé » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Le Real Madrid CF vise la tête du classement de la Primera Division et lutte pour le titre. Getafe CF cherche à s'éloigner de la zone de relégation pour assurer son maintien.",
+  "facts_hash": "e84edd73143e",
+  "generated_at": "2027-01-01T16:03:34Z",
   "joueurs_cles": [
    "Kylian Mbappé",
    "Jude Bellingham",
@@ -2901,12 +2916,12 @@
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La supériorité du Real Madrid en termes de forme et de qualité d'effectif est évidente, mais les absences dans les deux camps et le score de motivation incomplet pour l'adversaire incitent à la prudence.",
-  "rapport_de_force_fr": "Le Real Madrid dispose d'une nette supériorité sur le plan de la forme récente et des statistiques globales à domicile. Getafe souffre d'un déficit important de performance offensive et d'un bilan très délicat à l'extérieur. Le modèle statistique confère ainsi un net avantage aux locaux pour cette rencontre.",
-  "scenario_fr": "Le Real Madrid devrait monopoliser le ballon et imposer un rythme soutenu dès les premières minutes. Getafe va probablement tenter de résister en bloc bas pour limiter les dégâts face à la puissance offensive adverse. Les Madrilegues chercheront à faire la différence rapidement pour se mettre à l'abri."
+  "pourquoi_confiance_fr": "La supériorité du Real Madrid CF est validée par ses excellents résultats à domicile, sa dynamique récente et un écart de forme de 34 points en sa faveur.",
+  "rapport_de_force_fr": "Le Real Madrid CF possède une nette supériorité avec une note de forme de 86 contre 57 pour Getafe CF. Le modèle statistique estime les probabilités de victoire à 86,3 % pour le Real Madrid CF et 4,1 % pour Getafe CF.",
+  "scenario_fr": "Le Real Madrid CF devrait dominer les débats à domicile en s'appuyant sur son attaque prolifique et sa solidité. Getafe CF tentera de résister en bloc bas pour limiter les dégâts face à un adversaire très supérieur."
  },
  "opponent": "Getafe CF",
  "opponent_fd_id": 82,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T15:04:14Z"
+ "updated_at": "2027-01-01T16:03:34Z"
 }
