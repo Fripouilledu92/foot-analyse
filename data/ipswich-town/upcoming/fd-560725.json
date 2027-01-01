@@ -85,6 +85,29 @@
     "team": "Arsenal",
     "time": "2027-01-01T14:25:29Z",
     "title": "Composition officielle remaniée"
+   },
+   {
+    "confirmed": false,
+    "detail": "Ipswich subit un nouveau revers en matière de blessures à quelques jours d'affronter Arsenal.",
+    "effect": "Non confirmée : affichée pour information, elle ne modifie ni l'analyse ni les probabilités.",
+    "key": "blessure-ipswich-avant-arsenal",
+    "kind": "presse",
+    "level": "fort",
+    "sources": [
+     {
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMVBxQ2RPazJmVEZ5QURkaDBTdjhYZHFKSHRVU3ZManh6R2dtTjJOSTlrM3FCOXJETU1LampRTGVaUXdiYVNZejhOT3JocTRERVo2OV8zdFMxTjFpTlBUNlB5YlVWdHkyWms3NE5QT1ZySU1YWEpXa1hVRlNCQTJ0UGRWTVVYaDRnLUM4b2h30gGTAUFVX3lxTE1oSmg0ZkRjQk92Ykc3WTR2dE54ZlVPZ0R4Q1M5V1dGdXNxc1JXLV9BaDJvRGZsXy1xMmw1WHlfaHlPal93UlVEd1B4emxGWEUxZnVJZWFYM21Sb2cxcEd4LW9UNlpkSk5RZnZOQlhRYnVoXy1qek1acGRIQmRzUFk1NmtFaFJSYnlab1hiLWVvWGd0dw?oc=5",
+      "media": "Football London",
+      "reliability": "non classé"
+     },
+     {
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50d0NNbWMwYlRyNnZ3ckxYeHU2ZTB6UXRQQUpGc2ozaERGRkFva2xwaFZYSGNEOUEzT1hDYnpXaW5wcVJHYW5sNmRiMGpaQllyZUZNV3l1WkRCTGV6V0FvMTFEUzVuaThneEZWdQ?oc=5",
+      "media": "Daily Cannon",
+      "reliability": "non classé"
+     }
+    ],
+    "team": "Ipswich Town FC",
+    "time": "2027-01-01T11:40:39Z",
+    "title": "Blessure, forfait ou retour"
    }
   ],
   "common_opponents": {
@@ -259,7 +282,7 @@
      "Fraîcheur"
     ],
     "opponent": 58,
-    "team": 54
+    "team": 55
    }
   },
   "head_to_head": [],
@@ -461,16 +484,16 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -29,
-    "goal_shift_pct": -6.2,
+    "goal_shift_pct": -6.1,
     "level_note": null,
-    "motivation_gap": -4
+    "motivation_gap": -3
    },
    "draw": 19.0,
    "expected_goals": {
     "away": 0.63,
-    "home": 2.24
+    "home": 2.23
    },
-   "home_clean_sheet": 53.5,
+   "home_clean_sheet": 53.4,
    "home_win": 71.0,
    "kind": "estimation",
    "levels": null,
@@ -488,12 +511,12 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 10.7
+     "probability": 10.6
     },
     {
      "away": 1,
      "home": 2,
-     "probability": 8.9
+     "probability": 9.0
     },
     {
      "away": 1,
@@ -520,14 +543,14 @@
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 41.5,
+    "model_pct": 41.6,
     "past": {
      "both_pct": 47.8,
      "matches": 1558
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.5,
+   "over_2_5": 54.4,
    "score_grid": [
     [
      5.7,
@@ -545,20 +568,20 @@
     ],
     [
      14.3,
-     8.9,
+     9.0,
      2.8,
      0.6,
      0.1
     ],
     [
-     10.7,
+     10.6,
      6.7,
      2.1,
      0.4,
      0.1
     ],
     [
-     6.0,
+     5.9,
      3.7,
      1.2,
      0.2,
@@ -582,7 +605,7 @@
     },
     {
      "away_win": 8.9,
-     "detail": "forme : avantage Arsenal FC (29 pts) ; motivation et enjeu : avantage Arsenal FC (4 pts)",
+     "detail": "forme : avantage Arsenal FC (29 pts) ; motivation et enjeu : avantage Arsenal FC (3 pts)",
      "draw": 17.0,
      "home_win": 74.1,
      "label": "Forme et motivation"
@@ -1319,17 +1342,60 @@
   "team": {
    "events": [
     {
+     "categorie": "blessure",
+     "cle": "blessure-ipswich-avant-arsenal",
+     "confirme": false,
+     "date": "2027-01-01",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 2,
+     "personnes": [],
+     "resume": "Ipswich subit un nouveau revers en matière de blessures à quelques jours d'affronter Arsenal.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "avant_match",
+     "cle": "ipswich-arsenal-avant-match",
+     "confirme": false,
+     "date": "2027-01-01",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [],
+     "resume": "Ipswich Town affronte Arsenal en cherchant à quitter la dernière place.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "sone-aluko-maintient-commande-ipswich",
      "confirme": false,
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "fiabilite": "moyenne (un seul média reconnu)",
      "impact": "moyen",
-     "nb_sources": 2,
+     "nb_sources": 4,
      "personnes": [
       "Sone Aluko"
      ],
      "resume": "Sone Aluko s'exprime sur sa position d'entraîneur par intérim à Ipswich.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-rumeurs-ipswich",
+     "confirme": false,
+     "date": "2027-01-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 14,
+     "personnes": [
+      "Barry",
+      "Corberán",
+      "Gary O'Neil",
+      "Maxwell Woledzi",
+      "Vitao",
+      "Vítor Pereira"
+     ],
+     "resume": "Ipswich Town reprend contact pour recruter Vitao, défenseur de l'Atlético Mineiro à 20 M€ suivi par le Real Madrid et Everton.",
      "ton": "neutre"
     },
     {
@@ -1349,18 +1415,6 @@
      ],
      "resume": "Le Chelsea inflige une défaite 4-0 à Ipswich.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "ipswich-arsenal-avant-match",
-     "confirme": false,
-     "date": "2026-12-31",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
-     "resume": "Ipswich Town affronte Arsenal en cherchant à quitter la dernière place.",
-     "ton": "neutre"
     },
     {
      "categorie": "declaration",
@@ -1428,7 +1482,7 @@
      "nb_sources": 76,
      "personnes": [
       "Anthony Barry",
-      "Carlos Corberán",
+      "Carlos Corberan",
       "Gary O’Neil",
       "Marcelo Bielsa",
       "Martin Drury",
@@ -1522,25 +1576,6 @@
       "Keith Andrews"
      ],
      "resume": "Composition d'Ipswich Town pour le match de Premier League face à Brentford le 26 décembre 2026.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "mercato-rumeurs-ipswich",
-     "confirme": false,
-     "date": "2026-12-26",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 13,
-     "personnes": [
-      "Barry",
-      "Corberán",
-      "Gary O'Neil",
-      "Maxwell Woledzi",
-      "Vitao",
-      "Vítor Pereira"
-     ],
-     "resume": "Ipswich Town reprend contact pour recruter Vitao, défenseur de l'Atlético Mineiro à 20 M€ suivi par le Real Madrid et Everton.",
      "ton": "neutre"
     },
     {
@@ -1666,7 +1701,7 @@
      "personnes": [
       "Darnell Furlong",
       "Davis",
-      "Diego Gómez",
+      "Diego Gomez",
       "Enciso",
       "Evan Ferguson",
       "Exequiel Palacios",
@@ -1851,7 +1886,7 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Dara O’Shea",
+      "Dara O'Shea",
       "Gary O'Neil",
       "Gary O’Neill"
      ],
@@ -1900,21 +1935,6 @@
       "O'Neil"
      ],
      "resume": "Ipswich cherche un gardien : Nick Pope et Mike Penders dans le viseur.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "mercato-janvier-cibles-oneil",
-     "confirme": false,
-     "date": "2026-12-18",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [
-      "Andersen",
-      "O'Neil"
-     ],
-     "resume": "Les Blues s'intéressent au défenseur de Fulham Andersen.",
      "ton": "neutre"
     }
    ],
@@ -2176,8 +2196,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "14 déclaration(s) : 3 positive(s), 4 négative(s)",
-       "value": 46,
+       "raw": "15 déclaration(s) : 4 positive(s), 4 négative(s)",
+       "value": 50,
        "weight": 25
       },
       {
@@ -2208,7 +2228,7 @@
      "confidence": "faible",
      "coverage_pct": 88,
      "kind": "estimation",
-     "value": 58
+     "value": 59
     },
     "rest_days": 2.8,
     "win_stats": {
@@ -2470,5 +2490,5 @@
  "opponent": "Arsenal FC",
  "opponent_fd_id": 57,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T14:52:53Z"
+ "updated_at": "2027-01-01T15:04:14Z"
 }
