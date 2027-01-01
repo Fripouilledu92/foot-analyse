@@ -1087,11 +1087,40 @@
      "date": "2027-01-01",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 8,
+     "nb_sources": 10,
      "personnes": [
       "Thibaut Courtois"
      ],
-     "resume": "Thibaut Courtois a été touché à l'entraînement du Real Madrid et a dû quitter ses coéquipiers.",
+     "resume": "Dur coup pour le Real Madrid avec la blessure de Thibaut Courtois à la cheville lors d'un entraînement.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "real-madrid-victime-principale-blessures",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Endrick",
+      "Mbappé"
+     ],
+     "resume": "Le Real Madrid est la plus grande victime des blessures en Espagne.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-endrick",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Endrick"
+     ],
+     "resume": "C'est une terrible nouvelle pour Endrick.",
      "ton": "negatif"
     },
     {
@@ -1107,6 +1136,44 @@
      ],
      "resume": "Le retour de Rodrygo sur les terrains est imminent et il pourrait intégrer le groupe pour affronter Getafe.",
      "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "volonte-depart-endrick-milan",
+     "confirme": true,
+     "date": "2026-12-31",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 136,
+     "personnes": [
+      "Ancelotti",
+      "Endrick",
+      "Florentino Pérez",
+      "Giovanni Branchini",
+      "Jose Mourinho",
+      "Mastantuono",
+      "Raúl Asencio",
+      "Rodrygo",
+      "Ruben Amorim",
+      "Vinícius Júnior",
+      "Yan Diomande"
+     ],
+     "resume": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "mourinho-ouvre-porte-depart-star",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Mourinho"
+     ],
+     "resume": "Mourinho ouvre la porte au départ d'une star du Real Madrid cet été.",
+     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1256,29 +1323,6 @@
      ],
      "resume": "En 2027, le Real Madrid ne veut pas répéter l'erreur Vinicius avec Mbappé.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "volonte-depart-endrick-milan",
-     "confirme": true,
-     "date": "2026-12-28",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 132,
-     "personnes": [
-      "Ancelotti",
-      "Endrick",
-      "Florentino Perez",
-      "Giovanni Branchini",
-      "José Mourinho",
-      "Raúl Asencio",
-      "Rodrygo",
-      "Ruben Amorim",
-      "Vinícius Júnior",
-      "Yan Diomande"
-     ],
-     "resume": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1434,18 +1478,6 @@
     },
     {
      "categorie": "blessure",
-     "cle": "real-madrid-victime-principale-blessures",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 5,
-     "personnes": [],
-     "resume": "Le Real Madrid est la plus grande victime des blessures en Espagne.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
      "cle": "lesion-surprise-derniere-heure",
      "confirme": true,
      "date": "2026-12-27",
@@ -1467,7 +1499,7 @@
      "impact": "fort",
      "nb_sources": 16,
      "personnes": [
-      "Raul Asencio"
+      "Raúl Asencio"
      ],
      "resume": "Rechute pour le défenseur du Real Madrid Raul Asencio, opéré d'un tibia.",
      "ton": "negatif"
@@ -1499,7 +1531,7 @@
       "Bernardo Silva",
       "Dean Huijsen",
       "José Mourinho",
-      "Vinícius Júnior"
+      "Vinícius Junior"
      ],
      "resume": "Mourinho confirme la titularisation de Vinicius.",
      "ton": "positif"
@@ -2152,8 +2184,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "38 déclaration(s) : 15 positive(s), 5 négative(s)",
-       "value": 63,
+       "raw": "40 déclaration(s) : 15 positive(s), 5 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -2489,30 +2521,29 @@
  "key": "fd-564798",
  "kickoff": "2027-01-03T15:15:00Z",
  "narrative": {
-  "adversaire_fr": "Getafe peine particulièrement à l'extérieur avec une seule victoire en onze déplacements et un total de seulement 0.27 but marqué par match hors de ses bases. L'équipe montre une efficacité offensive très limitée et une défense fragile.",
+  "adversaire_fr": "Getafe CF rencontre de grandes difficultés à l'extérieur avec un pourcentage de victoires très faible. L'équipe encaisse en moyenne 1.73 buts par match loin de ses bases.",
   "available": true,
-  "conclusion_fr": "Compte tenu des alertes de dernière minute concernant la blessure de Thibaut Courtois et le forfait de longue durée d'Endrick, le Real Madrid reste le grand favori selon les estimations du modèle. Le niveau de confiance est élevé en raison de l'écart conséquent de forme et des statistiques globales des deux formations.",
+  "conclusion_fr": "Le Real Madrid enregistre les forfaits importants de Thibaut Courtois et Endrick. Le modèle statistique donne le Real Madrid largement favori avec une probabilité de victoire de 87.1 pour cent.",
   "confiance": "moyen",
   "confiance_note": "L'IA proposait « élevé » ; ramené à « moyen » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le Real Madrid cherche à se rapprocher du sommet de la Liga pour maintenir ses espoirs de titre. Getafe lutte de son côté pour s'éloigner de la zone de relégation.",
-  "facts_hash": "8da459aa1921",
-  "generated_at": "2027-01-01T11:49:22Z",
+  "enjeux_fr": "Le Real Madrid CF vise la victoire pour rester au contact de la tête du classement en Liga. Getafe CF lutte pour son maintien et cherche des points précieux à l'extérieur.",
+  "facts_hash": "9a691e90e5f0",
+  "generated_at": "2027-01-01T12:18:27Z",
   "joueurs_cles": [
    "Kylian Mbappé",
    "Jude Bellingham",
    "Arda Guler",
-   "Vinicius Junior",
    "Enes Ünal",
    "Martin Satriano"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "L'écart de forme très net en faveur du Real Madrid et les difficultés majeures de Getafe à l'extérieur justifient pleinement ce niveau de confiance.",
-  "rapport_de_force_fr": "Le Real Madrid affiche une forme bien supérieure avec une note de 86 contre 54 pour Getafe. Les Madrilènes possèdent l'avantage du terrain et de nettes supériorités statistiques dans tous les secteurs de jeu.",
-  "scenario_fr": "Le Real Madrid devrait confisquer le ballon et multiplier les occasions face à un bloc défensif en difficulté. Les locaux ont les capacités pour imposer leur rythme et marquer rapidement en fin de match."
+  "pourquoi_confiance_fr": "La supériorité globale du Real Madrid dans les statistiques de forme, les résultats de la saison et l'avantage net du terrain soutiennent cette estimation.",
+  "rapport_de_force_fr": "Le Real Madrid possède une note de forme nettement supérieure à celle de Getafe. Cependant, Getafe affiche une motivation plus élevée portée par son enjeu de maintien.",
+  "scenario_fr": "Le Real Madrid devrait monopoliser le ballon et imposer un rythme offensif élevé à domicile. Getafe tentera de résister en bloc bas pour exploiter d'éventuelles transitions rapides."
  },
  "opponent": "Getafe CF",
  "opponent_fd_id": 82,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T12:03:46Z"
+ "updated_at": "2027-01-01T12:18:27Z"
 }

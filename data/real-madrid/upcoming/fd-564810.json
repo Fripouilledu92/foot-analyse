@@ -1110,11 +1110,40 @@
      "date": "2027-01-01",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "fort",
-     "nb_sources": 8,
+     "nb_sources": 10,
      "personnes": [
       "Thibaut Courtois"
      ],
-     "resume": "Thibaut Courtois a été touché à l'entraînement du Real Madrid et a dû quitter ses coéquipiers.",
+     "resume": "Dur coup pour le Real Madrid avec la blessure de Thibaut Courtois à la cheville lors d'un entraînement.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "real-madrid-victime-principale-blessures",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 6,
+     "personnes": [
+      "Endrick",
+      "Mbappé"
+     ],
+     "resume": "Le Real Madrid est la plus grande victime des blessures en Espagne.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessure-endrick",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Endrick"
+     ],
+     "resume": "C'est une terrible nouvelle pour Endrick.",
      "ton": "negatif"
     },
     {
@@ -1130,6 +1159,44 @@
      ],
      "resume": "Le retour de Rodrygo sur les terrains est imminent et il pourrait intégrer le groupe pour affronter Getafe.",
      "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "volonte-depart-endrick-milan",
+     "confirme": true,
+     "date": "2026-12-31",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 136,
+     "personnes": [
+      "Ancelotti",
+      "Endrick",
+      "Florentino Pérez",
+      "Giovanni Branchini",
+      "Jose Mourinho",
+      "Mastantuono",
+      "Raúl Asencio",
+      "Rodrygo",
+      "Ruben Amorim",
+      "Vinícius Júnior",
+      "Yan Diomande"
+     ],
+     "resume": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "mourinho-ouvre-porte-depart-star",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 3,
+     "personnes": [
+      "Mourinho"
+     ],
+     "resume": "Mourinho ouvre la porte au départ d'une star du Real Madrid cet été.",
+     "ton": "neutre"
     },
     {
      "categorie": "blessure",
@@ -1279,29 +1346,6 @@
      ],
      "resume": "En 2027, le Real Madrid ne veut pas répéter l'erreur Vinicius avec Mbappé.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "volonte-depart-endrick-milan",
-     "confirme": true,
-     "date": "2026-12-28",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 132,
-     "personnes": [
-      "Ancelotti",
-      "Endrick",
-      "Florentino Perez",
-      "Giovanni Branchini",
-      "José Mourinho",
-      "Raúl Asencio",
-      "Rodrygo",
-      "Ruben Amorim",
-      "Vinícius Júnior",
-      "Yan Diomande"
-     ],
-     "resume": "Endrick prévient Mourinho et le Real Madrid qu'il veut aller à Milan.",
-     "ton": "negatif"
     },
     {
      "categorie": "declaration",
@@ -1457,18 +1501,6 @@
     },
     {
      "categorie": "blessure",
-     "cle": "real-madrid-victime-principale-blessures",
-     "confirme": true,
-     "date": "2026-12-27",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 5,
-     "personnes": [],
-     "resume": "Le Real Madrid est la plus grande victime des blessures en Espagne.",
-     "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
      "cle": "lesion-surprise-derniere-heure",
      "confirme": true,
      "date": "2026-12-27",
@@ -1490,7 +1522,7 @@
      "impact": "fort",
      "nb_sources": 16,
      "personnes": [
-      "Raul Asencio"
+      "Raúl Asencio"
      ],
      "resume": "Rechute pour le défenseur du Real Madrid Raul Asencio, opéré d'un tibia.",
      "ton": "negatif"
@@ -1522,7 +1554,7 @@
       "Bernardo Silva",
       "Dean Huijsen",
       "José Mourinho",
-      "Vinícius Júnior"
+      "Vinícius Junior"
      ],
      "resume": "Mourinho confirme la titularisation de Vinicius.",
      "ton": "positif"
@@ -2175,8 +2207,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "38 déclaration(s) : 15 positive(s), 5 négative(s)",
-       "value": 63,
+       "raw": "40 déclaration(s) : 15 positive(s), 5 négative(s)",
+       "value": 62,
        "weight": 25
       },
       {
@@ -2207,7 +2239,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 54
+     "value": 53
     },
     "rest_days": 6.2,
     "win_stats": {
@@ -2512,31 +2544,29 @@
  "key": "fd-564810",
  "kickoff": "2027-01-09T20:00:00Z",
  "narrative": {
-  "adversaire_fr": "Levante UD présente de grandes difficultés à l'extérieur cette saison en Primera Division. L'équipe encaisse un nombre élevé de buts par match.",
+  "adversaire_fr": "Levante UD rencontre de grandes difficultés à l'extérieur avec des statistiques défensives fragiles. L'équipe encaisse un nombre élevé de buts par match et peine à s'imposer loin de ses bases.",
   "available": true,
-  "conclusion_fr": "Suite aux forfaits confirmés de Thibaut Courtois et d'Endrick, le Real Madrid reste grand favori de cette rencontre. Le niveau de confiance est élevé en raison de l'écart important de forme et de la qualité de l'effectif local.",
+  "conclusion_fr": "En tenant compte des absences et des dynamiques actuelles, le Real Madrid CF dispose des armes nécessaires pour s'imposer. Le niveau de confiance est moyen en raison des incertitudes de fin d'année.",
   "confiance": "moyen",
-  "confiance_note": "L'IA proposait « élevé » ; ramené à « moyen » car les données disponibles ne permettent pas davantage.",
-  "enjeux_fr": "Le Real Madrid cherche à combler son écart avec le leader de la Liga. Levante UD lutte pour son maintien en fin de classement.",
-  "facts_hash": "9b775b3576e4",
-  "generated_at": "2027-01-01T11:49:22Z",
+  "enjeux_fr": "Le Real Madrid CF vise le titre en Primera Division pour se rapprocher de la tête du classement. Levante UD lutte pour son maintien et cherche de précieux points à l'extérieur.",
+  "facts_hash": "765cbec028dc",
+  "generated_at": "2027-01-01T12:18:27Z",
   "joueurs_cles": [
    "Kylian Mbappé",
    "Jude Bellingham",
    "Arda Guler",
    "Vinicius Junior",
    "Brugui",
-   "Iván Romero",
-   "Petar Ratkov"
+   "Iván Romero"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "La confiance est élevée car le Real Madrid possède des statistiques largement supérieures à domicile et un indice de forme nettement supérieur à son adversaire.",
-  "rapport_de_force_fr": "Le Real Madrid affiche une forme très supérieure à celle de Levante UD. Le modèle statistique estime une nette domination des locaux avec une probabilité de victoire de 87,8 pour cent.",
-  "scenario_fr": "Le Real Madrid devrait monopoliser le ballon et imposer son rythme dès l'entame de match. Levante UD tentera de résister en bloc mais pourrait céder face aux offensives madrilènes."
+  "pourquoi_confiance_fr": "Malgré l'écart important de forme et les statistiques favorables du Real Madrid CF, les diverses blessures et la volatilité des indicateurs de motivation incitent à la prudence.",
+  "rapport_de_force_fr": "Le Real Madrid CF possède une nette supériorité en matière de forme et de résultats cette saison. Les estimations placent le Real Madrid CF comme grand favori de cette rencontre.",
+  "scenario_fr": "Le Real Madrid CF devrait dominer les débats et se procurer de nombreuses occasions face à une défense adverse en difficulté. Le modèle statistique anticipe une rencontre avec des buts et un net avantage pour l'équipe locale."
  },
  "opponent": "Levante UD",
  "opponent_fd_id": 88,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-01T12:03:46Z"
+ "updated_at": "2027-01-01T12:18:27Z"
 }
