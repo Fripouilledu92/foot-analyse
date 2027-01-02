@@ -1280,7 +1280,7 @@
      "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
      "key": "trend",
      "label": "Dynamique · 3 derniers contre 3 d'avant",
-     "raw": "performance 50/100 sur les 3 derniers matchs, 15/100 sur les 3 d'avant",
+     "raw": "performance 50/100 sur les 3 derniers matchs, 16/100 sur les 3 d'avant",
      "value": 67,
      "weight": 6
     },
@@ -1320,7 +1320,7 @@
      "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
      "key": "hold",
      "label": "Mental · solidité quand l'équipe mène",
-     "raw": "2.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.41",
+     "raw": "2.0 pt par match en menant à la mi-temps (9 matchs), moyenne 2.4",
      "value": 42,
      "weight": 5
     },
@@ -1395,16 +1395,16 @@
      "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
      "key": "stake",
      "label": "Enjeu réel du match",
-     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 5 points d'écart",
-     "value": 20,
+     "raw": "objectif le plus en jeu : Europe (6 premiers) ; 9 % de chances en cas de victoire, 2 % en cas de défaite, soit 7 points d'écart",
+     "value": 24,
      "weight": 35
     },
     {
      "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
      "key": "priority",
      "label": "Priorité dans le calendrier",
-     "raw": "match à plus fort enjeu tout proche : Brighton & Hove Albion FC (Premier League)",
-     "value": 97,
+     "raw": "aucun match à plus fort enjeu dans les 4 jours",
+     "value": 100,
      "weight": 10
     },
     {
@@ -1446,7 +1446,7 @@
    "kickoff": "2027-01-02T17:30:00Z",
    "kind": "estimation",
    "opponent": "Aston Villa FC",
-   "value": 49
+   "value": 51
   },
   "players_in_form": [
    {
@@ -1550,21 +1550,21 @@
     "assists": 1,
     "competition": "PL",
     "goals": 6,
-    "played": 18,
+    "played": 19,
     "player": "Marcus Tavernier"
    },
    {
     "assists": 5,
     "competition": "PL",
     "goals": 6,
-    "played": 18,
+    "played": 19,
     "player": "Evanilson"
    },
    {
     "assists": 3,
     "competition": "PL",
     "goals": 4,
-    "played": 15,
+    "played": 16,
     "player": "Justin Kluivert"
    }
   ],
@@ -1595,12 +1595,12 @@
      {
       "key": "top4",
       "label": "Ligue des champions (4 premiers)",
-      "probability": 0.8
+      "probability": 0.9
      },
      {
       "key": "top6",
       "label": "Europe (6 premiers)",
-      "probability": 5.4
+      "probability": 5.6
      },
      {
       "key": "safe",
@@ -1659,12 +1659,12 @@
     "played": 18,
     "points": 26,
     "points_gap": {
-     "18e (premier relégable)": 10,
-     "1er": -16,
-     "4e (dernière place en Ligue des champions)": -8,
-     "6e (Europe)": -3
+     "18e (premier relégable)": 12,
+     "1er": -18,
+     "4e (dernière place en Ligue des champions)": -9,
+     "6e (Europe)": -4
     },
-    "position": 10,
+    "position": 11,
     "teams": 20,
     "won": 7
    }
@@ -1821,31 +1821,31 @@
     "longest_wins": 10
    },
    "vs_bottom_half": {
-    "clean_sheet_pct": 40.0,
+    "clean_sheet_pct": 44.4,
     "draw": 2,
-    "failed_to_score_pct": 20.0,
-    "goals_against_per_game": 0.7,
-    "goals_for_per_game": 1.5,
-    "lost": 2,
-    "played": 10,
-    "points_per_game": 2.0,
-    "scored_2_plus_pct": 60.0,
-    "unbeaten_pct": 80.0,
-    "win_pct": 60.0,
+    "failed_to_score_pct": 11.1,
+    "goals_against_per_game": 0.56,
+    "goals_for_per_game": 1.67,
+    "lost": 1,
+    "played": 9,
+    "points_per_game": 2.22,
+    "scored_2_plus_pct": 66.7,
+    "unbeaten_pct": 88.9,
+    "win_pct": 66.7,
     "won": 6
    },
    "vs_top_half": {
-    "clean_sheet_pct": 25.0,
+    "clean_sheet_pct": 22.2,
     "draw": 3,
-    "failed_to_score_pct": 25.0,
+    "failed_to_score_pct": 33.3,
     "goals_against_per_game": 2.0,
-    "goals_for_per_game": 1.12,
-    "lost": 4,
-    "played": 8,
-    "points_per_game": 0.75,
-    "scored_2_plus_pct": 37.5,
-    "unbeaten_pct": 50.0,
-    "win_pct": 12.5,
+    "goals_for_per_game": 1.0,
+    "lost": 5,
+    "played": 9,
+    "points_per_game": 0.67,
+    "scored_2_plus_pct": 33.3,
+    "unbeaten_pct": 44.4,
+    "win_pct": 11.1,
     "won": 1
    }
   }
@@ -1865,5 +1865,5 @@
  },
  "sources": "football-data.org, api-football.com, presse (voir chaque annonce)",
  "team": "AFC Bournemouth",
- "updated_at": "2027-01-02T16:53:21Z"
+ "updated_at": "2027-01-02T17:07:32Z"
 }
