@@ -177,6 +177,7 @@ def main():
                      "frozen": bool(p.get("frozen")),
                      "probs": {"home": m["home_win"], "draw": m["draw"], "away": m["away_win"]} if m.get("available") else None,
                      "odds": ((p.get("facts") or {}).get("market") or {}).get("odds"),
+                     "book": ((p.get("facts") or {}).get("market") or {}).get("bookmaker"),
                      # Les deux marquent, et la chance de chaque équipe de marquer (= l'autre ne garde pas sa cage inviolée).
                      "btts": {"both": m["both_score"], "home": round(100 - m["away_clean_sheet"], 1),
                               "away": round(100 - m["home_clean_sheet"], 1)} if m.get("available") else None}
