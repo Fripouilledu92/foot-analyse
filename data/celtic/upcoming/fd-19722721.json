@@ -993,7 +993,7 @@
      "date": "2027-01-02",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 5,
+     "nb_sources": 6,
      "personnes": [],
      "resume": "Les secteurs clés que le Celtic doit cibler lors du mercato de janvier.",
      "ton": "neutre"
@@ -1017,8 +1017,10 @@
      "date": "2027-01-01",
      "fiabilite": "faible (aucune source reconnue)",
      "impact": "moyen",
-     "nb_sources": 2,
-     "personnes": [],
+     "nb_sources": 7,
+     "personnes": [
+      "Cameron Carter-Vickers"
+     ],
      "resume": "Rangers contre Celtic en Scottish Premiership.",
      "ton": "neutre"
     },
@@ -1026,15 +1028,15 @@
      "categorie": "resultat_match",
      "cle": "camilo-duran-media-attention-goals",
      "confirme": true,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "fiabilite": "bonne (plusieurs médias reconnus)",
      "impact": "moyen",
-     "nb_sources": 11,
+     "nb_sources": 12,
      "personnes": [
       "Benjamin",
       "Bert Esselink",
       "Callum McGregor",
-      "Camilo Duran",
+      "Camilo Durán",
       "Colby Donovan",
       "Dylan Tait",
       "Hyun-jun Yang",
@@ -1044,16 +1046,31 @@
      "ton": "positif"
     },
     {
-     "categorie": "avant_match",
-     "cle": "avant-match-old-firm-derby-faiblesse",
+     "categorie": "resultat_match",
+     "cle": "dundee-united-celtic-resultat",
      "confirme": false,
-     "date": "2026-12-30",
+     "date": "2026-12-31",
      "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
+     "impact": "fort",
      "nb_sources": 1,
      "personnes": [],
-     "resume": "Les Rangers obtiennent un coup de pouce majeur pour le match contre le Celtic.",
+     "resume": "Résultat et fiche du match Dundee United 1-2 Celtic du 30-12-2026 en Scottish Premiership.",
      "ton": "positif"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "blessures-multiples-celtic-decembre",
+     "confirme": false,
+     "date": "2026-12-31",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "fort",
+     "nb_sources": 3,
+     "personnes": [
+      "Benjamin Nygren",
+      "Hogh"
+     ],
+     "resume": "Les soucis de blessures s'accumulent pour le Celtic avant les matchs capitaux à Tannadice et Ibrox.",
+     "ton": "negatif"
     },
     {
      "categorie": "contrat_transfert",
@@ -1078,7 +1095,7 @@
      "impact": "fort",
      "nb_sources": 4,
      "personnes": [
-      "Martin O'Neill"
+      "Martin O’Neill"
      ],
      "resume": "Martin O'Neill fait face à un test crucial à Tannadice tandis que les plans de transfert de janvier s'accélèrent.",
      "ton": "neutre"
@@ -1212,21 +1229,6 @@
      "personnes": [],
      "resume": "Les échecs de recrutement du Celtic sur tout le terrain ont provoqué le résultat contre Motherwell.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "blessures-multiples-celtic-decembre",
-     "confirme": false,
-     "date": "2026-12-29",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "fort",
-     "nb_sources": 2,
-     "personnes": [
-      "Hogh",
-      "Nygren"
-     ],
-     "resume": "O'Neill suggère un retour rapide pour les joueurs blessés Hogh et Nygren.",
-     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1688,9 +1690,9 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "1 déclaration(s) : 1 positive(s), 0 négative(s)",
-       "value": 100,
-       "weight": 8
+       "raw": "2 déclaration(s) : 1 positive(s), 1 négative(s)",
+       "value": 50,
+       "weight": 17
       },
       {
        "definition": "série en cours : chaque victoire de suite ajoute, chaque défaite retire ; 50 = neutre",
@@ -1718,9 +1720,9 @@
       }
      ],
      "confidence": "faible",
-     "coverage_pct": 85,
+     "coverage_pct": 87,
      "kind": "estimation",
-     "value": 59
+     "value": 54
     },
     "rest_days": 4.2,
     "win_stats": {
@@ -2045,5 +2047,5 @@
  "opponent": "Hibernian",
  "opponent_fd_id": 900066,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T12:07:03Z"
+ "updated_at": "2027-01-02T12:21:50Z"
 }
