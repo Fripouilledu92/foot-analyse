@@ -330,7 +330,7 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 52,
+    "opponent": 47,
     "team": 51
    }
   },
@@ -339,9 +339,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 0.4,
-    "draw": 1.2,
-    "home": -1.6
+    "away": 0.6,
+    "draw": 1.4,
+    "home": -2.0
    },
    "implied": {
     "away": 10.4,
@@ -350,9 +350,9 @@
    },
    "margin_pct": 7.1,
    "model": {
-    "away": 10.8,
-    "draw": 16.1,
-    "home": 73.1
+    "away": 11.0,
+    "draw": 16.3,
+    "home": 72.7
    },
    "odds": {
     "away": 9.0,
@@ -398,8 +398,8 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 12.3,
-   "away_win": 10.8,
+   "away_clean_sheet": 12.5,
+   "away_win": 11.0,
    "base": {
     "away_win": 13.7,
     "draw": 18.1,
@@ -410,24 +410,24 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -32,
-    "goal_shift_pct": -6.3,
+    "goal_shift_pct": -5.6,
     "level_note": null,
-    "motivation_gap": -1
+    "motivation_gap": 4
    },
-   "draw": 16.1,
+   "draw": 16.3,
    "expected_goals": {
     "away": 0.78,
-    "home": 2.09
+    "home": 2.08
    },
-   "home_clean_sheet": 45.9,
-   "home_win": 73.1,
+   "home_clean_sheet": 45.7,
+   "home_win": 72.7,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 12.4
+     "probability": 12.3
     },
     {
      "away": 0,
@@ -442,12 +442,12 @@
     {
      "away": 1,
      "home": 1,
-     "probability": 9.2
+     "probability": 9.3
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 8.7
+     "probability": 8.6
     }
    ],
    "matches_used": {
@@ -469,45 +469,45 @@
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 47.4,
+    "model_pct": 47.5,
     "past": {
      "both_pct": 47.8,
      "matches": 1558
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 54.7,
+   "over_2_5": 54.5,
    "score_grid": [
     [
      5.7,
-     4.4,
-     1.7,
-     0.4,
+     4.5,
+     1.8,
+     0.5,
      0.1
     ],
     [
      11.9,
-     9.2,
-     3.6,
-     0.9,
+     9.3,
+     3.7,
+     1.0,
      0.2
     ],
     [
-     12.4,
+     12.3,
      9.7,
      3.8,
      1.0,
      0.2
     ],
     [
-     8.7,
+     8.6,
      6.7,
      2.6,
      0.7,
      0.1
     ],
     [
-     4.5,
+     4.4,
      3.5,
      1.4,
      0.4,
@@ -530,17 +530,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 12.8,
-     "detail": "forme : avantage Como 1907 (32 pts) ; motivation et enjeu : avantage Como 1907 (1 pts)",
-     "draw": 19.4,
-     "home_win": 67.8,
+     "away_win": 13.0,
+     "detail": "forme : avantage Como 1907 (32 pts) ; motivation et enjeu : avantage US Lecce (4 pts)",
+     "draw": 19.6,
+     "home_win": 67.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 10.8,
+     "away_win": 11.0,
      "detail": "Contrôle contre Contrôle : favori renforcé",
-     "draw": 16.1,
-     "home_win": 73.1,
+     "draw": 16.3,
+     "home_win": 72.7,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -553,9 +553,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 12.8,
-     "draw": 19.4,
-     "home_win": 67.8
+     "away_win": 13.0,
+     "draw": 19.6,
+     "home_win": 67.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -567,7 +567,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 161,
+    "matches": 162,
     "with_xg": 160
    }
   },
@@ -817,8 +817,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 45 % de chances en cas de victoire, 29 % en cas de défaite, soit 16 points d'écart",
-       "value": 53,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 45 % de chances en cas de victoire, 32 % en cas de défaite, soit 13 points d'écart",
+       "value": 46,
        "weight": 35
       },
       {
@@ -1014,7 +1014,7 @@
       "draw": 1,
       "failed_to_score_pct": 11.1,
       "goals_against_per_game": 0.78,
-      "goals_for_per_game": 2.0,
+      "goals_for_per_game": 1.89,
       "lost": 1,
       "played": 9,
       "points_per_game": 2.44,
@@ -1028,7 +1028,7 @@
       "draw": 2,
       "failed_to_score_pct": 42.9,
       "goals_against_per_game": 1.0,
-      "goals_for_per_game": 1.14,
+      "goals_for_per_game": 1.29,
       "lost": 2,
       "played": 7,
       "points_per_game": 1.57,
@@ -1336,8 +1336,8 @@
      "impact": "fort",
      "nb_sources": 40,
      "personnes": [
+      "Antonio Calabro",
       "Antonio Conte",
-      "António Calabro",
       "Cannavaro",
       "Del Rosso",
       "Eusebio Di Francesco",
@@ -1438,8 +1438,8 @@
      "confirme": true,
      "date": "2026-12-30",
      "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 12,
+     "impact": "fort",
+     "nb_sources": 11,
      "personnes": [
       "Berisha",
       "Dembele",
@@ -1449,7 +1449,7 @@
       "Pierotti",
       "Tiago Gabriel"
      ],
-     "resume": "Point sur les joueurs suspendus, blessés et les temps de recuperation pour la saison 2026/27.",
+     "resume": "Joueurs suspendus et indisponibles de Lecce pour la saison 2026/2027, avec les infortunés et les temps de récupération.",
      "ton": "neutre"
     },
     {
@@ -1911,7 +1911,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 35/100 sur les 3 derniers matchs, 32/100 sur les 3 d'avant",
+       "raw": "performance 35/100 sur les 3 derniers matchs, 33/100 sur les 3 d'avant",
        "value": 47,
        "weight": 6
       },
@@ -2016,7 +2016,7 @@
        "key": "priority",
        "label": "Priorité dans le calendrier",
        "raw": "match à plus fort enjeu tout proche : Parma Calcio 1913 (Serie A)",
-       "value": 89,
+       "value": 75,
        "weight": 10
       },
       {
@@ -2055,7 +2055,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 57
+     "value": 55
     },
     "rest_days": null,
     "win_stats": {
@@ -2188,32 +2188,32 @@
       "longest_wins": 1
      },
      "vs_bottom_half": {
-      "clean_sheet_pct": 28.6,
-      "draw": 1,
+      "clean_sheet_pct": 42.9,
+      "draw": 0,
       "failed_to_score_pct": 28.6,
-      "goals_against_per_game": 1.0,
+      "goals_against_per_game": 0.86,
       "goals_for_per_game": 1.43,
       "lost": 3,
       "played": 7,
-      "points_per_game": 1.43,
+      "points_per_game": 1.71,
       "scored_2_plus_pct": 42.9,
       "unbeaten_pct": 57.1,
-      "win_pct": 42.9,
-      "won": 3
+      "win_pct": 57.1,
+      "won": 4
      },
      "vs_top_half": {
-      "clean_sheet_pct": 11.1,
-      "draw": 0,
+      "clean_sheet_pct": 0.0,
+      "draw": 1,
       "failed_to_score_pct": 44.4,
-      "goals_against_per_game": 2.89,
+      "goals_against_per_game": 3.0,
       "goals_for_per_game": 0.56,
       "lost": 8,
       "played": 9,
-      "points_per_game": 0.33,
+      "points_per_game": 0.11,
       "scored_2_plus_pct": 0.0,
       "unbeaten_pct": 11.1,
-      "win_pct": 11.1,
-      "won": 1
+      "win_pct": 0.0,
+      "won": 0
      }
     }
    },
@@ -2289,5 +2289,5 @@
  "opponent": "Como 1907",
  "opponent_fd_id": 7397,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T15:53:41Z"
+ "updated_at": "2027-01-02T16:06:27Z"
 }
