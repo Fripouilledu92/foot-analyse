@@ -2,7 +2,7 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2027-01-02T13:36:47Z",
+   "fetched_at": "2027-01-02T13:52:22Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
@@ -148,8 +148,25 @@
      }
     ],
     "team": "Liverpool FC",
-    "time": "2027-01-02T13:36:47Z",
+    "time": "2027-01-02T13:52:22Z",
     "title": "Conor Bradley forfait"
+   },
+   {
+    "confirmed": true,
+    "detail": "Coventry City : pas titulaires : Tatsuhiro Sakamoto (3 buts, 0 passes, remplaçant), Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "composition",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Coventry City",
+    "time": "2027-01-02T13:52:22Z",
+    "title": "Composition officielle remaniée"
    },
    {
     "confirmed": true,
@@ -165,24 +182,7 @@
      }
     ],
     "team": "Liverpool",
-    "time": "2027-01-02T13:36:47Z",
-    "title": "Cadre absent du onze de départ"
-   },
-   {
-    "confirmed": true,
-    "detail": "Coventry City : pas titulaire : Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
-    "effect": "L'estimation de buts de cette équipe a été corrigée.",
-    "kind": "composition",
-    "level": "moyen",
-    "sources": [
-     {
-      "link": null,
-      "media": "API-Football",
-      "reliability": "officiel"
-     }
-    ],
-    "team": "Coventry City",
-    "time": "2027-01-02T13:36:47Z",
+    "time": "2027-01-02T13:52:22Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -364,11 +364,11 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2027-01-02T13:36:47Z",
+    "captured_at": "2027-01-02T13:52:22Z",
     "coach": null,
-    "factor": 0.947,
+    "factor": 0.868,
     "formation": null,
-    "goal_share_missing_pct": 10.5,
+    "goal_share_missing_pct": 26.3,
     "key_players": [
      {
       "assists": 3,
@@ -386,7 +386,7 @@
       "assists": 0,
       "goals": 3,
       "name": "Tatsuhiro Sakamoto",
-      "status": "titulaire"
+      "status": "remplaçant"
      },
      {
       "assists": 0,
@@ -395,17 +395,18 @@
       "status": "absent du groupe"
      }
     ],
-    "level": "moyen",
+    "level": "fort",
     "missing_key": [
+     "Tatsuhiro Sakamoto",
      "Taiwo Awoniyi"
     ],
     "source": "sportmonks.com (composition officielle)",
     "starters": [
-     "Ethan Pinnock",
      "Jay Dasilva",
      "Bobby Thomas",
      "Jack Rudoni",
-     "Tatsuhiro Sakamoto",
+     "Caleb Yirenkyi",
+     "Stephen Mfuni",
      "Carl Rushworth",
      "Brandon Thomas-Asante",
      "Aurèle Amenda",
@@ -413,12 +414,12 @@
      "Victor Torp",
      "Gustavo Hamer"
     ],
-    "summary_fr": "Coventry City : pas titulaire : Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
+    "summary_fr": "Coventry City : pas titulaires : Tatsuhiro Sakamoto (3 buts, 0 passes, remplaçant), Taiwo Awoniyi (2 buts, 0 passes, absent du groupe)",
     "team": "Coventry City",
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2027-01-02T13:36:47Z",
+    "captured_at": "2027-01-02T13:52:22Z",
     "coach": null,
     "factor": 0.968,
     "formation": null,
@@ -462,15 +463,15 @@
     "source": "sportmonks.com (composition officielle)",
     "starters": [
      "Alisson",
-     "Joe Gomez",
      "Jérémy Jacquet",
      "Milos Kerkez",
      "Florian Wirtz",
      "Dominik Szoboszlai",
      "Alexander Isak",
      "Alexis Mac Allister",
+     "Bradley Barcola",
+     "Jeremie Frimpong",
      "Ronald Araujo",
-     "Trey Nyoni",
      "Rio Ngumoha"
     ],
     "summary_fr": "Liverpool : pas titulaire : Cody Gakpo (3 buts, 3 passes, absent du groupe)",
@@ -481,9 +482,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -1.6,
-    "draw": -2.2,
-    "home": 3.9
+    "away": -2.6,
+    "draw": -2.7,
+    "home": 5.4
    },
    "implied": {
     "away": 9.7,
@@ -492,9 +493,9 @@
    },
    "margin_pct": 8.0,
    "model": {
-    "away": 8.1,
-    "draw": 11.5,
-    "home": 80.4
+    "away": 7.1,
+    "draw": 11.0,
+    "home": 81.9
    },
    "odds": {
     "away": 9.5,
@@ -535,19 +536,19 @@
      "draw": 12.6,
      "home_win": 77.4
     },
-    "factor_away": 0.947,
+    "factor_away": 0.868,
     "factor_home": 0.968,
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
    "away_clean_sheet": 8.3,
-   "away_win": 8.1,
+   "away_win": 7.1,
    "base": {
     "away_win": 10.0,
     "draw": 12.6,
     "home_win": 77.4
    },
-   "both_score": 49.5,
+   "both_score": 48.3,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
@@ -556,40 +557,40 @@
     "level_note": null,
     "motivation_gap": -7
    },
-   "draw": 11.5,
+   "draw": 11.0,
    "expected_goals": {
-    "away": 0.85,
+    "away": 0.78,
     "home": 2.5
    },
-   "home_clean_sheet": 42.9,
-   "home_win": 80.4,
+   "home_clean_sheet": 46.0,
+   "home_win": 81.9,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 11.0
-    },
-    {
-     "away": 1,
-     "home": 2,
-     "probability": 9.3
+     "probability": 11.8
     },
     {
      "away": 0,
      "home": 3,
-     "probability": 9.2
+     "probability": 9.8
     },
     {
      "away": 0,
      "home": 1,
-     "probability": 8.8
+     "probability": 9.5
+    },
+    {
+     "away": 1,
+     "home": 2,
+     "probability": 9.2
     },
     {
      "away": 1,
      "home": 3,
-     "probability": 7.8
+     "probability": 7.6
     }
    ],
    "matches_used": {
@@ -611,48 +612,48 @@
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 52.4,
+    "model_pct": 49.5,
     "past": {
      "both_pct": 47.8,
      "matches": 1558
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 64.9,
+   "over_2_5": 63.4,
    "score_grid": [
     [
-     3.5,
+     3.8,
      3.0,
-     1.3,
-     0.4,
+     1.1,
+     0.3,
      0.1
     ],
     [
-     8.8,
-     7.5,
-     3.2,
-     0.9,
-     0.2
+     9.5,
+     7.4,
+     2.9,
+     0.7,
+     0.1
     ],
     [
-     11.0,
-     9.3,
-     4.0,
-     1.1,
-     0.2
-    ],
-    [
+     11.8,
      9.2,
-     7.8,
-     3.3,
+     3.6,
      0.9,
      0.2
     ],
     [
-     5.7,
+     9.8,
+     7.6,
+     3.0,
+     0.8,
+     0.1
+    ],
+    [
+     6.1,
      4.8,
-     2.1,
-     0.6,
+     1.8,
+     0.5,
      0.1
     ]
    ],
@@ -665,24 +666,24 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 12.5,
+     "away_win": 11.2,
      "detail": "composition officielle",
-     "draw": 17.4,
-     "home_win": 70.1,
+     "draw": 17.0,
+     "home_win": 71.8,
      "label": "Absents et composition"
     },
     {
-     "away_win": 10.7,
+     "away_win": 9.6,
      "detail": "forme : avantage Liverpool FC (32 pts) ; motivation et enjeu : avantage Coventry City FC (7 pts)",
-     "draw": 16.0,
-     "home_win": 73.3,
+     "draw": 15.6,
+     "home_win": 74.8,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 8.1,
+     "away_win": 7.1,
      "detail": "Équilibré contre Spectacle : favori renforcé",
-     "draw": 11.5,
-     "home_win": 80.4,
+     "draw": 11.0,
+     "home_win": 81.9,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -695,9 +696,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 10.7,
-     "draw": 16.0,
-     "home_win": 73.3
+     "away_win": 9.6,
+     "draw": 15.6,
+     "home_win": 74.8
     },
     "effect": "favori renforcé",
     "home": {
@@ -1654,7 +1655,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Ibrahima Konate"
+      "Ibrahima Konaté"
      ],
      "resume": "Actualités de Liverpool : Konaté affirme que la raison de son départ des Reds « n'est pas ce que les supporters pensent ».",
      "ton": "neutre"
@@ -2072,7 +2073,7 @@
      "personnes": [
       "Andoni Iraola",
       "Conor Bradley",
-      "Hugo Ekitiké"
+      "Hugo Ekitike"
      ],
      "resume": "La convalescence d'Hugo Ekitike est plus lente que prévu selon son entraîneur à Liverpool, Andoni Iraola.",
      "ton": "negatif"
@@ -2778,27 +2779,31 @@
  "key": "fd-560727",
  "kickoff": "2027-01-02T15:00:00Z",
  "narrative": {
-  "adversaire_fr": "Coventry City FC présente une défense en difficulté avec 2.22 buts encaissés par match sur la saison. L'équipe reste sur une série de deux défaites consécutives en Premier League.",
+  "adversaire_fr": "Coventry City traverse une période difficile avec deux défaites de suite et une défense très perméable. L'équipe encaisse en moyenne 2,22 buts par match en championnat.",
   "available": true,
-  "conclusion_fr": "Conor Bradley est forfait pour Liverpool FC, tandis que Cody Gakpo et Taiwo Awoniyi sont absents du groupe de départ. La victoire de Liverpool FC est estimée à 80.4 pour cent par le modèle statistique. Le niveau de confiance est évalué à faible en raison des incertitudes inhérentes au modèle.",
+  "conclusion_fr": "Le modèle statistique accorde un large avantage à Liverpool malgré quelques absences notables dans le onze de départ. Le niveau de confiance est moyen en raison des incertitudes inhérentes à la gestion de l'effectif.",
   "confiance": "faible",
-  "enjeux_fr": "Liverpool FC lutte pour une place en Ligue des champions en occupant la cinquième position au classement. Coventry City FC cherche à assurer son maintien en se positionnant à la dix-septième place du championnat.",
-  "facts_hash": "89773d1615b0",
-  "generated_at": "2027-01-02T11:21:48Z",
+  "confiance_note": "L'IA proposait « moyen » ; ramené à « faible » car les données disponibles ne permettent pas davantage.",
+  "enjeux_fr": "Liverpool cherche à conforter sa place dans le top quatre pour atteindre la Ligue des champions. De son côté, Coventry City lutte pour son maintien en Premier League.",
+  "facts_hash": "bf1ebca8e8bd",
+  "generated_at": "2027-01-02T13:52:27Z",
   "joueurs_cles": [
-   "Alexander Isak",
    "Florian Wirtz",
+   "Alexander Isak",
+   "Dominik Szoboszlai",
+   "Alexis Mac Allister",
    "Jack Rudoni",
-   "Brandon Thomas-Asante"
+   "Brandon Thomas-Asante",
+   "Tatsuhiro Sakamoto"
   ],
   "kind": "opinion rédigée par IA à partir des faits ci-dessus",
   "model": "gemini-flash-lite-latest",
-  "pourquoi_confiance_fr": "Le niveau de confiance est faible car les estimations reposent sur un modèle statistique simple dont les composantes de motivation affichent une faible certitude.",
-  "rapport_de_force_fr": "Liverpool FC dispose d'un net avantage sur la forme récente avec une note de 72 contre 40 pour Coventry City FC. L'écart de motivation est faible mais favorable à Coventry City FC avec 54 points contre 47 pour Liverpool FC.",
-  "scenario_fr": "Liverpool FC devrait dominer la rencontre à domicile en profitant des largesses défensives de son adversaire. Le modèle statistique anticipe une supériorité nette des locaux avec des scores probables en leur faveur."
+  "pourquoi_confiance_fr": "La confiance est moyenne car, bien que Liverpool soit largement favori sur le papier et dans la forme récente, l'écart de motivation et les absences modifient les équilibres habituels de l'équipe.",
+  "rapport_de_force_fr": "Liverpool possède une nette supériorité avec une note de forme de 72 contre 40 pour Coventry City. En revanche, Coventry montre une motivation légèrement supérieure axée sur son objectif de maintien.",
+  "scenario_fr": "Liverpool devrait confisquer le ballon et imposer son rythme face à une équipe de Coventry en difficulté à l'extérieur. Le modèle statistique estime les probabilités de victoire à 81,9 % pour Liverpool, 11,0 % pour un match nul et 7,1 % pour une victoire de Coventry."
  },
  "opponent": "Coventry City FC",
  "opponent_fd_id": 1076,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T13:36:51Z"
+ "updated_at": "2027-01-02T13:52:27Z"
 }
