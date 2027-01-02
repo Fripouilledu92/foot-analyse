@@ -2,15 +2,15 @@
  "competition": "Premier League",
  "facts": {
   "absences": {
-   "fetched_at": "2027-01-02T09:59:06Z",
+   "fetched_at": "2027-01-02T13:06:32Z",
    "link": null,
    "method": "chaque absent est pesé selon sa part des buts et, dès que deux matchs de son équipe ont été observés, sa part des occasions créées, puis corrigé par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués",
    "opponent": {
-    "absent": 5,
-    "availability": 26,
+    "absent": 6,
+    "availability": 0,
     "doubtful": 0,
-    "factor": 0.79,
-    "factor_defense": 1.15,
+    "factor": 0.648,
+    "factor_defense": 1.164,
     "goal_share_missing_pct": 13.9,
     "list": [
      {
@@ -115,6 +115,28 @@
       "status": "absent",
       "weight": "moyen",
       "why": "titulaire habituel d'après les feuilles de match observées"
+     },
+     {
+      "assists": 0,
+      "chance_matches": 18,
+      "chance_share_pct": 4.3,
+      "chances_created": 6,
+      "goals": 0,
+      "key": true,
+      "missed": 7,
+      "player": "Quinten Timber",
+      "reason": "blessure : cheville, retour prévu le 03/01/2027",
+      "seen": {
+       "goals_against": 2.14,
+       "goals_against_season": 2.08,
+       "goals_for": 0.57,
+       "goals_for_season": 1.5,
+       "matches": 7,
+       "points_per_game": 0.29
+      },
+      "status": "absent",
+      "weight": "fort",
+      "why": "sans lui sur 7 match(s) : 0,57 but(s) marqué(s) par match contre 1,5 en moyenne, 2,14 encaissé(s) contre 2,08 ; a déjà manqué environ 7 des 24 matchs joués"
      }
     ],
     "raw_factor": 0.931
@@ -158,6 +180,23 @@
   "breaking": [
    {
     "confirmed": true,
+    "detail": "Quinten Timber (0 buts, 0 passes décisives) est annoncé absent : blessure : cheville, retour prévu le 03/01/2027.",
+    "effect": "L'estimation de buts de cette équipe a été corrigée.",
+    "kind": "absent",
+    "level": "fort",
+    "sources": [
+     {
+      "link": null,
+      "media": "API-Football",
+      "reliability": "officiel"
+     }
+    ],
+    "team": "Crystal Palace FC",
+    "time": "2027-01-02T13:06:32Z",
+    "title": "Quinten Timber forfait"
+   },
+   {
+    "confirmed": true,
     "detail": "Daichi Kamada (0 buts, 0 passes décisives) est annoncé absent : suspendu (cumul de cartons jaunes), retour prévu le 03/01/2027.",
     "effect": "L'estimation de buts de cette équipe a été corrigée.",
     "kind": "absent",
@@ -170,7 +209,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Daichi Kamada forfait"
    },
    {
@@ -187,7 +226,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Ben Chilwell forfait"
    },
    {
@@ -204,7 +243,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Ismaïla Sarr forfait"
    },
    {
@@ -221,7 +260,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Chadi Riad forfait"
    },
    {
@@ -238,7 +277,7 @@
      }
     ],
     "team": "Crystal Palace FC",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Jean-Philippe Mateta forfait"
    },
    {
@@ -255,7 +294,7 @@
      }
     ],
     "team": "Crystal Palace",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Composition officielle remaniée"
    },
    {
@@ -272,7 +311,7 @@
      }
     ],
     "team": "Brentford",
-    "time": "2027-01-02T09:59:06Z",
+    "time": "2027-01-02T13:06:32Z",
     "title": "Cadre absent du onze de départ"
    }
   ],
@@ -432,7 +471,7 @@
      "Physique · joueurs disponibles",
      "Physique · charge de matchs"
     ],
-    "opponent": 32,
+    "opponent": 30,
     "team": 57
    },
    "motivation": {
@@ -454,7 +493,7 @@
   "head_to_head": [],
   "lineup": {
    "opponent": {
-    "captured_at": "2027-01-02T09:59:06Z",
+    "captured_at": "2027-01-02T13:06:32Z",
     "coach": null,
     "factor": 0.861,
     "formation": null,
@@ -516,7 +555,7 @@
     "usual_starters_in_xi": null
    },
    "team": {
-    "captured_at": "2027-01-02T09:59:06Z",
+    "captured_at": "2027-01-02T13:06:32Z",
     "coach": null,
     "factor": 0.953,
     "formation": null,
@@ -579,9 +618,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": -6.8,
-    "draw": -5.8,
-    "home": 12.6
+    "away": -7.0,
+    "draw": -5.9,
+    "home": 12.9
    },
    "implied": {
     "away": 18.1,
@@ -590,9 +629,9 @@
    },
    "margin_pct": 8.4,
    "model": {
-    "away": 11.3,
-    "draw": 16.2,
-    "home": 72.5
+    "away": 11.1,
+    "draw": 16.1,
+    "home": 72.8
    },
    "odds": {
     "away": 5.1,
@@ -639,7 +678,7 @@
    },
    "available": true,
    "away_clean_sheet": 7.9,
-   "away_win": 11.3,
+   "away_win": 11.1,
    "base": {
     "away_win": 15.6,
     "draw": 17.9,
@@ -649,25 +688,25 @@
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 25,
-    "goal_shift_pct": 7.8,
+    "form_gap": 27,
+    "goal_shift_pct": 8.3,
     "level_note": null,
     "motivation_gap": 17
    },
-   "draw": 16.2,
+   "draw": 16.1,
    "expected_goals": {
     "away": 0.89,
-    "home": 2.53
+    "home": 2.54
    },
-   "home_clean_sheet": 41.0,
-   "home_win": 72.5,
+   "home_clean_sheet": 41.1,
+   "home_win": 72.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
     {
      "away": 0,
      "home": 2,
-     "probability": 10.4
+     "probability": 10.5
     },
     {
      "away": 1,
@@ -677,7 +716,7 @@
     {
      "away": 0,
      "home": 3,
-     "probability": 8.8
+     "probability": 8.9
     },
     {
      "away": 0,
@@ -716,10 +755,10 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 66.5,
+   "over_2_5": 66.6,
    "score_grid": [
     [
-     3.3,
+     3.2,
      2.9,
      1.3,
      0.4,
@@ -727,20 +766,20 @@
     ],
     [
      8.2,
-     7.4,
-     3.3,
+     7.3,
+     3.2,
      1.0,
      0.2
     ],
     [
-     10.4,
+     10.5,
      9.3,
-     4.2,
+     4.1,
      1.2,
      0.3
     ],
     [
-     8.8,
+     8.9,
      7.9,
      3.5,
      1.0,
@@ -770,17 +809,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 11.1,
-     "detail": "forme : avantage Brentford FC (25 pts) ; motivation et enjeu : avantage Brentford FC (17 pts)",
-     "draw": 16.0,
-     "home_win": 72.9,
+     "away_win": 11.0,
+     "detail": "forme : avantage Brentford FC (27 pts) ; motivation et enjeu : avantage Brentford FC (17 pts)",
+     "draw": 15.9,
+     "home_win": 73.2,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 11.3,
+     "away_win": 11.1,
      "detail": "Contrôle contre Chaos : presque neutre",
-     "draw": 16.2,
-     "home_win": 72.5,
+     "draw": 16.1,
+     "home_win": 72.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -793,9 +832,9 @@
      "text": "beaucoup de buts et des matchs indécis jusqu'au bout"
     },
     "before": {
-     "away_win": 11.1,
-     "draw": 16.0,
-     "home_win": 72.9
+     "away_win": 11.0,
+     "draw": 15.9,
+     "home_win": 73.2
     },
     "effect": "presque neutre",
     "home": {
@@ -946,7 +985,7 @@
      "before_last": {
       "date": "2026-12-30T19:30:00Z",
       "match": "0-2 contre AFC Bournemouth",
-      "value": 41
+      "value": 39
      },
      "components": [
       {
@@ -1041,8 +1080,8 @@
        "definition": "liste officielle des blessés et suspendus pour le prochain match ; chaque absent retire des points selon ce qu'il change vraiment : sa part des buts, corrigée par les résultats de l'équipe sans lui et par les matchs qu'il a déjà manqués. N/A hors veille et jour de match",
        "key": "absent",
        "label": "Physique · joueurs disponibles",
-       "raw": "5 absent(s) et 0 incertain(s) annoncés ; 13.9 % des buts de l'équipe manquants",
-       "value": 26,
+       "raw": "6 absent(s) et 0 incertain(s) annoncés ; 13.9 % des buts de l'équipe manquants",
+       "value": 0,
        "weight": 7
       },
       {
@@ -1065,7 +1104,7 @@
      "confidence": "faible",
      "coverage_pct": 79,
      "kind": "estimation",
-     "value": 32
+     "value": 30
     },
     "motivation": {
      "components": [
@@ -1663,7 +1702,7 @@
      "impact": "moyen",
      "nb_sources": 10,
      "personnes": [
-      "Mamadou Sangaré"
+      "Mamadou Sangare"
      ],
      "resume": "Brentford fixe un prix élevé pour Mamadou Sangaré suite à ses bonnes performances.",
      "ton": "neutre"
@@ -2417,5 +2456,5 @@
  "opponent": "Crystal Palace FC",
  "opponent_fd_id": 354,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T12:35:41Z"
+ "updated_at": "2027-01-02T13:06:38Z"
 }

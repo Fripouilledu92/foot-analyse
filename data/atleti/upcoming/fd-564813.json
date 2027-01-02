@@ -628,7 +628,7 @@
        "definition": "nombre de matchs sur 14 jours ; plus il y en a, plus la note baisse. Coupes nationales non comptées",
        "key": "load",
        "label": "Physique · charge de matchs",
-       "raw": "1 match(s) joué(s) sur les 14 derniers jours",
+       "raw": "0 match(s) joué(s) sur les 14 derniers jours",
        "value": 100,
        "weight": 2
       }
@@ -938,6 +938,121 @@
   "team": {
    "events": [
     {
+     "categorie": "avant_match",
+     "cle": "rayo-atletico-laliga-j18",
+     "confirme": true,
+     "date": "2027-01-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 11,
+     "personnes": [
+      "Ademola Lookman",
+      "Alex Baena",
+      "Alexander Sørloth",
+      "Diego Simeone",
+      "Jonathan David",
+      "Julián Álvarez",
+      "Morten Hjulmand"
+     ],
+     "resume": "Suivez le direct du match de Liga entre le Rayo Vallecano et l'Atlético de Madrid.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "vie_du_groupe",
+     "cle": "tensions-direction-simeone",
+     "confirme": true,
+     "date": "2027-01-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 27,
+     "personnes": [
+      "Diego Simeone",
+      "Mateu Alemany"
+     ],
+     "resume": "L'Atlético de Madrid est en ébullition après les propos de Diego Simeone.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "piste-transfert-le-normand-inter",
+     "confirme": true,
+     "date": "2027-01-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 35,
+     "personnes": [
+      "Robin Le Normand"
+     ],
+     "resume": "L'Inter et l'Atletico se retrouvent autour de la situation de Robin Le Normand.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "hancko-retour-hjulmand-entrainement",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 8,
+     "personnes": [
+      "Ademola Lookman",
+      "Alex Baena",
+      "Alexander Sørloth",
+      "David Hancko",
+      "Diego Simeone",
+      "Jonathan David",
+      "Julian Alvarez",
+      "Morten Hjulmand"
+     ],
+     "resume": "Hancko revient, Hjulmand trotte et Simeone a son onze en tête.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "piste-lisandro-martinez-atletico",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 5,
+     "personnes": [
+      "Lisandro Martínez"
+     ],
+     "resume": "Lisandro Martinez veut rejoindre l'Espagne : l'Atlético de Madrid face à Chelsea et Liverpool pour le défenseur de Manchester United.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "blessure",
+     "cle": "retour-julian-alvarez-entrainement",
+     "confirme": true,
+     "date": "2027-01-01",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "fort",
+     "nb_sources": 7,
+     "personnes": [
+      "Diego Simeone",
+      "Juan Musso",
+      "Juli%u00e1n %u00c1lvarez",
+      "Julián Álvarez"
+     ],
+     "resume": "Julián Álvarez fait son retour dans le groupe de l'Atlético pour le début de l'année 2027.",
+     "ton": "positif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "simeone-expose-realite-atletico",
+     "confirme": false,
+     "date": "2027-01-01",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 2,
+     "personnes": [
+      "Diego Simeone"
+     ],
+     "resume": "Diego Simeone a déclaré en conférence de presse de Nouvel An que les arrivées futures doivent être importantes pour l'équipe.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "contrat_transfert",
      "cle": "piste-lookman-atletico",
      "confirme": false,
@@ -964,34 +1079,6 @@
       "Alexander Sørloth"
      ],
      "resume": "Sorloth, levier du marché.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "avant_match",
-     "cle": "rayo-atletico-laliga-j18",
-     "confirme": false,
-     "date": "2027-01-01",
-     "fiabilite": "faible (aucune source reconnue)",
-     "impact": "moyen",
-     "nb_sources": 1,
-     "personnes": [
-      "Julián Álvarez"
-     ],
-     "resume": "La reprise de Julián Álvarez et l'encadrement du match face au Rayo.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "piste-transfert-le-normand-inter",
-     "confirme": true,
-     "date": "2027-01-01",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 34,
-     "personnes": [
-      "Robin Le Normand"
-     ],
-     "resume": "L'Inter et l'Atletico se retrouvent autour de la situation de Robin Le Normand.",
      "ton": "neutre"
     },
     {
@@ -1070,20 +1157,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "vie_du_groupe",
-     "cle": "tensions-direction-simeone",
-     "confirme": true,
-     "date": "2026-12-31",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 23,
-     "personnes": [
-      "Diego Simeone"
-     ],
-     "resume": "L'Atlético de Madrid est en ébullition après les propos de Diego Simeone.",
-     "ton": "negatif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "piste-fagioli-atletico",
      "confirme": false,
@@ -1141,23 +1214,6 @@
      ],
      "resume": "Romano indique qu'Amad Diallo pourrait quitter Manchester United, avec un intérêt de Milan, de l'Atlético de Madrid et du Paris Saint-Germain.",
      "ton": "neutre"
-    },
-    {
-     "categorie": "blessure",
-     "cle": "retour-julian-alvarez-entrainement",
-     "confirme": true,
-     "date": "2026-12-29",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 6,
-     "personnes": [
-      "Diego Simeone",
-      "Juan Musso",
-      "Juli%u00e1n %u00c1lvarez",
-      "Julián Álvarez"
-     ],
-     "resume": "Julián Álvarez est rétabli de sa contusion, a repris l'entraînement collectif et postule pour le onze de départ face au Rayo Vallecano.",
-     "ton": "positif"
     },
     {
      "categorie": "declaration",
@@ -1296,7 +1352,7 @@
      "impact": "moyen",
      "nb_sources": 2,
      "personnes": [
-      "Julián Alvarez"
+      "Julián Álvarez"
      ],
      "resume": "Julián Álvarez, anatomie d'une chute : d'idole du Metropolitano à demander pardon.",
      "ton": "negatif"
@@ -1338,18 +1394,6 @@
      "personnes": [],
      "resume": "L'Atlético est la deuxième équipe la plus touchée par les blessures.",
      "ton": "negatif"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "piste-lisandro-martinez-atletico",
-     "confirme": false,
-     "date": "2026-12-22",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "fort",
-     "nb_sources": 4,
-     "personnes": [],
-     "resume": "Lisandro Martinez veut rejoindre l'Espagne : l'Atlético de Madrid face à Chelsea et Liverpool pour le défenseur de Manchester United.",
-     "ton": "neutre"
     }
    ],
    "form_last5": {
@@ -1610,8 +1654,8 @@
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "14 déclaration(s) : 8 positive(s), 4 négative(s)",
-       "value": 64,
+       "raw": "15 déclaration(s) : 8 positive(s), 4 négative(s)",
+       "value": 63,
        "weight": 25
       },
       {
@@ -1964,5 +2008,5 @@
  "opponent": "Real Racing Club de Santander",
  "opponent_fd_id": 5335,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T12:53:59Z"
+ "updated_at": "2027-01-02T13:06:38Z"
 }
