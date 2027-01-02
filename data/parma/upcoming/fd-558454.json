@@ -160,7 +160,7 @@
      "Physique · charge de matchs"
     ],
     "opponent": 28,
-    "team": 30
+    "team": 31
    },
    "motivation": {
     "confidence": "faible",
@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 61,
-    "team": 71
+    "opponent": 48,
+    "team": 56
    }
   },
   "head_to_head": [],
@@ -192,7 +192,7 @@
   "model": {
    "available": true,
    "away_clean_sheet": 29.0,
-   "away_win": 38.9,
+   "away_win": 39.0,
    "base": {
     "away_win": 40.1,
     "draw": 26.6,
@@ -202,18 +202,18 @@
    "confidence": "moyen",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
-    "form_gap": 2,
-    "goal_shift_pct": 1.9,
+    "form_gap": 3,
+    "goal_shift_pct": 1.8,
     "level_note": null,
-    "motivation_gap": 10
+    "motivation_gap": 8
    },
    "draw": 26.6,
    "expected_goals": {
     "away": 1.33,
     "home": 1.24
    },
-   "home_clean_sheet": 26.4,
-   "home_win": 34.5,
+   "home_clean_sheet": 26.3,
+   "home_win": 34.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -249,15 +249,15 @@
    },
    "matchup": {
     "away": {
-     "att": 0.618,
-     "dfn": 1.141,
+     "att": 0.616,
+     "dfn": 1.137,
      "matches": 17,
      "style": "fragile",
      "tier": "petite"
     },
     "home": {
-     "att": 0.55,
-     "dfn": 1.214,
+     "att": 0.548,
+     "dfn": 1.21,
      "matches": 16,
      "style": "fragile",
      "tier": "petite"
@@ -286,7 +286,7 @@
      1.2
     ],
     [
-     5.9,
+     5.8,
      7.8,
      5.2,
      2.3,
@@ -317,16 +317,16 @@
     },
     {
      "away_win": 39.0,
-     "detail": "forme : avantage Parma Calcio 1913 (2 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (10 pts)",
+     "detail": "forme : avantage Parma Calcio 1913 (3 pts) ; motivation et enjeu : avantage Parma Calcio 1913 (8 pts)",
      "draw": 26.5,
-     "home_win": 34.5,
+     "home_win": 34.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 38.9,
+     "away_win": 39.0,
      "detail": "Contrôle contre Verrou : presque neutre",
      "draw": 26.6,
-     "home_win": 34.5,
+     "home_win": 34.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -341,7 +341,7 @@
     "before": {
      "away_win": 39.0,
      "draw": 26.5,
-     "home_win": 34.5
+     "home_win": 34.4
     },
     "effect": "presque neutre",
     "home": {
@@ -353,7 +353,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 162,
+    "matches": 163,
     "with_xg": 160
    }
   },
@@ -603,8 +603,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 36 % de chances en cas de victoire, 17 % en cas de défaite, soit 19 points d'écart",
-       "value": 68,
+       "raw": "objectif le plus en jeu : Maintien ; 27 % de chances en cas de victoire, 14 % en cas de défaite, soit 13 points d'écart",
+       "value": 48,
        "weight": 35
       },
       {
@@ -651,7 +651,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 61
+     "value": 48
     },
     "rest_days": 4.9,
     "win_stats": {
@@ -1304,7 +1304,7 @@
        "definition": "évolution de la performance (résultat et occasions, corrigés par le niveau des adversaires) entre les 3 derniers matchs et les 3 précédents, relevée ou abaissée selon le niveau actuel ; 50 = stable à un niveau moyen",
        "key": "trend",
        "label": "Dynamique · 3 derniers contre 3 d'avant",
-       "raw": "performance 25/100 sur les 3 derniers matchs, 15/100 sur les 3 d'avant",
+       "raw": "performance 26/100 sur les 3 derniers matchs, 15/100 sur les 3 d'avant",
        "value": 48,
        "weight": 6
       },
@@ -1320,8 +1320,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "2.05 but de performance encaissé par match sur les 3 derniers, 1.6 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
-       "value": 37,
+       "raw": "2.05 but de performance encaissé par match sur les 3 derniers, 1.65 attendu contre ces adversaires ; 1.88 encaissé par match sur la saison",
+       "value": 39,
        "weight": 7
       },
       {
@@ -1344,7 +1344,7 @@
        "definition": "points pris dans les matchs où l'équipe menait à la mi-temps ; 50 = la moyenne, 100 = les gagner tous",
        "key": "hold",
        "label": "Mental · solidité quand l'équipe mène",
-       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.4",
+       "raw": "2.25 pt par match en menant à la mi-temps (4 matchs), moyenne 2.41",
        "value": 47,
        "weight": 5
       },
@@ -1400,16 +1400,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 48 % de chances en cas de victoire, 23 % en cas de défaite, soit 24 points d'écart",
-       "value": 83,
+       "raw": "objectif le plus en jeu : Maintien ; 39 % de chances en cas de victoire, 22 % en cas de défaite, soit 16 points d'écart",
+       "value": 59,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : US Lecce (Serie A)",
+       "value": 88,
        "weight": 10
       },
       {
@@ -1448,7 +1448,7 @@
      "confidence": "faible",
      "coverage_pct": 87,
      "kind": "estimation",
-     "value": 60
+     "value": 49
     },
     "rest_days": 4.0,
     "win_stats": {
@@ -1675,5 +1675,5 @@
  "opponent": "Venezia FC",
  "opponent_fd_id": 454,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T16:06:27Z"
+ "updated_at": "2027-01-02T16:22:31Z"
 }
