@@ -175,7 +175,7 @@
      "Fraîcheur"
     ],
     "opponent": 64,
-    "team": 70
+    "team": 69
    }
   },
   "head_to_head": [],
@@ -191,8 +191,8 @@
   },
   "model": {
    "available": true,
-   "away_clean_sheet": 15.8,
-   "away_win": 25.6,
+   "away_clean_sheet": 15.7,
+   "away_win": 25.5,
    "base": {
     "away_win": 25.4,
     "draw": 21.6,
@@ -203,17 +203,17 @@
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -4,
-    "goal_shift_pct": 0.1,
+    "goal_shift_pct": -0.0,
     "level_note": null,
-    "motivation_gap": 6
+    "motivation_gap": 5
    },
-   "draw": 21.6,
+   "draw": 21.5,
    "expected_goals": {
-    "away": 1.26,
+    "away": 1.25,
     "home": 1.85
    },
    "home_clean_sheet": 28.5,
-   "home_win": 52.8,
+   "home_win": 53.0,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -262,7 +262,7 @@
      "style": "fragile",
      "tier": "petite"
     },
-    "model_pct": 60.3,
+    "model_pct": 60.2,
     "past": {
      "both_pct": 51.1,
      "matches": 1256
@@ -316,17 +316,17 @@
      "label": "Résultats et occasions de la saison"
     },
     {
-     "away_win": 26.0,
-     "detail": "forme : avantage ACF Fiorentina (4 pts) ; motivation et enjeu : avantage US Lecce (6 pts)",
-     "draw": 22.8,
-     "home_win": 51.2,
+     "away_win": 25.9,
+     "detail": "forme : avantage ACF Fiorentina (4 pts) ; motivation et enjeu : avantage US Lecce (5 pts)",
+     "draw": 22.7,
+     "home_win": 51.4,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 25.6,
+     "away_win": 25.5,
      "detail": "Équilibré contre Contrôle : favori renforcé",
-     "draw": 21.6,
-     "home_win": 52.8,
+     "draw": 21.5,
+     "home_win": 53.0,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -339,9 +339,9 @@
      "text": "des matchs réglés nettement, dans un sens ou dans l'autre"
     },
     "before": {
-     "away_win": 26.0,
-     "draw": 22.8,
-     "home_win": 51.2
+     "away_win": 25.9,
+     "draw": 22.7,
+     "home_win": 51.4
     },
     "effect": "favori renforcé",
     "home": {
@@ -353,7 +353,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 160,
+    "matches": 161,
     "with_xg": 160
    }
   },
@@ -483,7 +483,7 @@
        "definition": "points pris sur les 3 derniers matchs, rapportés au maximum, avec un bonus quand l'adversaire est fort et un malus quand il est faible (niveau tiré de ses buts marqués et encaissés dans son championnat, et du niveau de ce championnat)",
        "key": "recent",
        "label": "Résultats · 3 derniers matchs",
-       "raw": "3 pts sur 9 ; adversaires : Cagliari Calcio (faible), Parma Calcio 1913 (faible), Bologna FC 1909 (moyen)",
+       "raw": "3 pts sur 9 ; adversaires : Cagliari Calcio (moyen), Parma Calcio 1913 (faible), Bologna FC 1909 (moyen)",
        "value": 32,
        "weight": 14
       },
@@ -515,7 +515,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "1.72 but de performance par match sur les 3 derniers, 1.5 attendu contre ces adversaires ; 1.31 but par match sur la saison",
+       "raw": "1.72 but de performance par match sur les 3 derniers, 1.49 attendu contre ces adversaires ; 1.31 but par match sur la saison",
        "value": 52,
        "weight": 7
       },
@@ -523,8 +523,8 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.29 but de performance encaissé par match sur les 3 derniers, 1.06 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
-       "value": 36,
+       "raw": "1.29 but de performance encaissé par match sur les 3 derniers, 1.08 attendu contre ces adversaires ; 2.12 encaissé par match sur la saison",
+       "value": 37,
        "weight": 7
       },
       {
@@ -603,8 +603,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 75 % de chances en cas de victoire, 54 % en cas de défaite, soit 21 points d'écart",
-       "value": 73,
+       "raw": "objectif le plus en jeu : Maintien ; 74 % de chances en cas de victoire, 53 % en cas de défaite, soit 21 points d'écart",
+       "value": 74,
        "weight": 35
       },
       {
@@ -840,28 +840,28 @@
      "assists": null,
      "competition": "SA",
      "goals": 7,
-     "played": 16,
+     "played": 17,
      "player": "Mateo Pellegrino"
     },
     {
      "assists": null,
      "competition": "SA",
      "goals": 4,
-     "played": 16,
+     "played": 17,
      "player": "Franco Mastantuono"
     },
     {
      "assists": 2,
      "competition": "SA",
      "goals": 3,
-     "played": 16,
+     "played": 17,
      "player": "Alieu Njie"
     },
     {
      "assists": 4,
      "competition": "SA",
      "goals": 2,
-     "played": 16,
+     "played": 17,
      "player": "Álex Jiménez"
     }
    ],
@@ -1543,16 +1543,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Maintien ; 65 % de chances en cas de victoire, 41 % en cas de défaite, soit 25 points d'écart",
-       "value": 84,
+       "raw": "objectif le plus en jeu : Maintien ; 65 % de chances en cas de victoire, 41 % en cas de défaite, soit 24 points d'écart",
+       "value": 82,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "match à plus fort enjeu tout proche : Parma Calcio 1913 (Serie A)",
-       "value": 91,
+       "raw": "aucun match à plus fort enjeu dans les 4 jours",
+       "value": 100,
        "weight": 10
       },
       {
@@ -1825,5 +1825,5 @@
  "opponent": "ACF Fiorentina",
  "opponent_fd_id": 99,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T13:22:39Z"
+ "updated_at": "2027-01-02T13:36:51Z"
 }
