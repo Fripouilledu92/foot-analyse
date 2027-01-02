@@ -174,8 +174,8 @@
      "Confiance",
      "Fraîcheur"
     ],
-    "opponent": 54,
-    "team": 51
+    "opponent": 55,
+    "team": 52
    }
   },
   "head_to_head": [],
@@ -353,7 +353,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 161,
+    "matches": 160,
     "with_xg": 160
    }
   },
@@ -603,8 +603,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Titre ; 77 % de chances en cas de victoire, 65 % en cas de défaite, soit 13 points d'écart",
-       "value": 48,
+       "raw": "objectif le plus en jeu : Titre ; 79 % de chances en cas de victoire, 66 % en cas de défaite, soit 13 points d'écart",
+       "value": 49,
        "weight": 35
       },
       {
@@ -651,7 +651,7 @@
      "confidence": "faible",
      "coverage_pct": 54,
      "kind": "estimation",
-     "value": 54
+     "value": 55
     },
     "rest_days": 3.7,
     "win_stats": {
@@ -785,31 +785,31 @@
      },
      "vs_bottom_half": {
       "clean_sheet_pct": 33.3,
-      "draw": 1,
+      "draw": 0,
       "failed_to_score_pct": 0.0,
       "goals_against_per_game": 0.78,
-      "goals_for_per_game": 2.44,
+      "goals_for_per_game": 2.56,
       "lost": 0,
       "played": 9,
-      "points_per_game": 2.78,
-      "scored_2_plus_pct": 77.8,
+      "points_per_game": 3.0,
+      "scored_2_plus_pct": 88.9,
       "unbeaten_pct": 100.0,
-      "win_pct": 88.9,
-      "won": 8
+      "win_pct": 100.0,
+      "won": 9
      },
      "vs_top_half": {
       "clean_sheet_pct": 28.6,
-      "draw": 2,
+      "draw": 3,
       "failed_to_score_pct": 0.0,
       "goals_against_per_game": 1.14,
-      "goals_for_per_game": 2.57,
+      "goals_for_per_game": 2.43,
       "lost": 0,
       "played": 7,
-      "points_per_game": 2.43,
-      "scored_2_plus_pct": 85.7,
+      "points_per_game": 2.14,
+      "scored_2_plus_pct": 71.4,
       "unbeaten_pct": 100.0,
-      "win_pct": 71.4,
-      "won": 5
+      "win_pct": 57.1,
+      "won": 4
      }
     }
    },
@@ -818,9 +818,9 @@
     "depth": {
      "note": "sur les buteurs connus du classement des buteurs",
      "scorers": 9,
-     "top1_pct": 21,
-     "top3_pct": 56,
-     "top_scorer": "Tijjani Noslin"
+     "top1_pct": 20,
+     "top3_pct": 57,
+     "top_scorer": "Davide Frattesi"
     },
     "finishing": 13.1,
     "goals_against": 0.94,
@@ -837,18 +837,18 @@
    },
    "scorers": [
     {
+     "assists": 1,
+     "competition": "SA",
+     "goals": 7,
+     "played": 17,
+     "player": "Davide Frattesi"
+    },
+    {
      "assists": 5,
      "competition": "SA",
      "goals": 7,
      "played": 17,
      "player": "Tijjani Noslin"
-    },
-    {
-     "assists": 1,
-     "competition": "SA",
-     "goals": 6,
-     "played": 17,
-     "player": "Davide Frattesi"
     },
     {
      "assists": 4,
@@ -904,8 +904,8 @@
     "competition": "Serie A",
     "draw": 3,
     "goal_difference": 24,
-    "goals_against": 16,
-    "goals_for": 40,
+    "goals_against": 17,
+    "goals_for": 41,
     "lost": 1,
     "matchday": 17,
     "played": 17,
@@ -925,6 +925,63 @@
   "team": {
    "events": [
     {
+     "categorie": "vie_du_groupe",
+     "cle": "tensions-allegri-fabregas",
+     "confirme": false,
+     "date": "2027-01-02",
+     "fiabilite": "moyenne (un seul média reconnu)",
+     "impact": "moyen",
+     "nb_sources": 5,
+     "personnes": [
+      "Allegri",
+      "Cesc Fabregas"
+     ],
+     "resume": "Rétrospective des moments de Milan en 2026, incluant le clash entre Allegri et Cesc.",
+     "ton": "negatif"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "avenir-cesc-como",
+     "confirme": true,
+     "date": "2027-01-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 15,
+     "personnes": [
+      "Cesc Fabregas"
+     ],
+     "resume": "Cesc Fabregas se confie sur ses doutes, le miracle de Côme et son avenir en Premier League.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "declaration",
+     "cle": "declaration-iovine-effectif-court",
+     "confirme": false,
+     "date": "2027-01-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Alessandro Iovine"
+     ],
+     "resume": "Iovine évoque son rôle au sein de Como et souligne l'impact d'un effectif court avec la question d'un attaquant.",
+     "ton": "neutre"
+    },
+    {
+     "categorie": "contrat_transfert",
+     "cle": "transfert-assane-diao-sporting",
+     "confirme": false,
+     "date": "2027-01-02",
+     "fiabilite": "faible (aucune source reconnue)",
+     "impact": "moyen",
+     "nb_sources": 1,
+     "personnes": [
+      "Assane Diao"
+     ],
+     "resume": "Le Sporting est dans la course pour Assane Diao du Como 1907.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "declaration",
      "cle": "declaration-fabregas-louange-nico-paz",
      "confirme": false,
@@ -940,6 +997,21 @@
      "ton": "positif"
     },
     {
+     "categorie": "contrat_transfert",
+     "cle": "mercato-janvier-como-ambitions",
+     "confirme": true,
+     "date": "2027-01-02",
+     "fiabilite": "bonne (plusieurs médias reconnus)",
+     "impact": "moyen",
+     "nb_sources": 7,
+     "personnes": [
+      "Cesc Fàbregas",
+      "Franco Mastantuono"
+     ],
+     "resume": "Ouverture du mercato avec la recherche d'un attaquant pour Como.",
+     "ton": "neutre"
+    },
+    {
      "categorie": "avant_match",
      "cle": "avant-match-como",
      "confirme": true,
@@ -951,21 +1023,6 @@
       "Baturina"
      ],
      "resume": "Côme reçoit Lecce au stade Sinigaglia pour son prochain match.",
-     "ton": "neutre"
-    },
-    {
-     "categorie": "contrat_transfert",
-     "cle": "mercato-janvier-como-ambitions",
-     "confirme": true,
-     "date": "2027-01-02",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "moyen",
-     "nb_sources": 6,
-     "personnes": [
-      "Cesc Fàbregas",
-      "Franco Mastantuono"
-     ],
-     "resume": "Ouverture du mercato avec la recherche d'un attaquant pour Como.",
      "ton": "neutre"
     },
     {
@@ -984,21 +1041,6 @@
      "ton": "positif"
     },
     {
-     "categorie": "vie_du_groupe",
-     "cle": "tensions-allegri-fabregas",
-     "confirme": false,
-     "date": "2027-01-01",
-     "fiabilite": "moyenne (un seul média reconnu)",
-     "impact": "moyen",
-     "nb_sources": 4,
-     "personnes": [
-      "Allegri",
-      "Cesc Fàbregas"
-     ],
-     "resume": "Rétrospective des moments de Milan en 2026, incluant le clash entre Allegri et Cesc.",
-     "ton": "negatif"
-    },
-    {
      "categorie": "contrat_transfert",
      "cle": "transfert-jacobo-ramon-chelsea",
      "confirme": true,
@@ -1007,7 +1049,7 @@
      "impact": "fort",
      "nb_sources": 9,
      "personnes": [
-      "Jacobo Ramón"
+      "Jacobo Ramon"
      ],
      "resume": "Le défenseur du Como Jacobo Ramon est devenu une cible prioritaire pour Chelsea.",
      "ton": "neutre"
@@ -1049,7 +1091,7 @@
      "impact": "fort",
      "nb_sources": 15,
      "personnes": [
-      "Cesc Fàbregas",
+      "Cesc Fabregas",
       "Emegha",
       "Liberali",
       "Nico Paz",
@@ -1084,7 +1126,7 @@
      "nb_sources": 2,
      "personnes": [
       "Cesc Fàbregas",
-      "Iván Romero"
+      "Ivan Romero"
      ],
      "resume": "L'attaquant de Levante Iván Romero est dans l'agenda du Como de Cesc Fabregas.",
      "ton": "neutre"
@@ -1151,20 +1193,6 @@
      ],
      "resume": "Jesus Rodriguez est de retour à l'entraînement collectif avec Côme et vise le match contre Lecce.",
      "ton": "positif"
-    },
-    {
-     "categorie": "declaration",
-     "cle": "avenir-cesc-como",
-     "confirme": true,
-     "date": "2026-12-28",
-     "fiabilite": "bonne (plusieurs médias reconnus)",
-     "impact": "fort",
-     "nb_sources": 3,
-     "personnes": [
-      "Cesc Fàbregas"
-     ],
-     "resume": "Como évoque le rôle de Cesc Fabregas et s'interroge sur la suite du projet avec lui.",
-     "ton": "neutre"
     },
     {
      "categorie": "contrat_transfert",
@@ -1515,24 +1543,24 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 50 % de chances en cas de victoire, 34 % en cas de défaite, soit 15 points d'écart",
-       "value": 52,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 51 % de chances en cas de victoire, 35 % en cas de défaite, soit 16 points d'écart",
+       "value": 53,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Atalanta BC (Serie A)",
+       "value": 93,
        "weight": 10
       },
       {
        "definition": "ton des déclarations publiques sur 14 jours (source reconnue), jugé par IA sur les titres ; 50 = neutre. Poids plein à partir de 3 déclarations",
        "key": "tone",
        "label": "Ton des déclarations",
-       "raw": "18 déclaration(s) : 12 positive(s), 0 négative(s)",
-       "value": 83,
+       "raw": "18 déclaration(s) : 13 positive(s), 0 négative(s)",
+       "value": 86,
        "weight": 25
       },
       {
@@ -1714,7 +1742,7 @@
       "draw": 1,
       "failed_to_score_pct": 11.1,
       "goals_against_per_game": 0.78,
-      "goals_for_per_game": 1.89,
+      "goals_for_per_game": 2.0,
       "lost": 1,
       "played": 9,
       "points_per_game": 2.44,
@@ -1728,7 +1756,7 @@
       "draw": 2,
       "failed_to_score_pct": 42.9,
       "goals_against_per_game": 1.0,
-      "goals_for_per_game": 1.29,
+      "goals_for_per_game": 1.14,
       "lost": 2,
       "played": 7,
       "points_per_game": 1.57,
@@ -1894,5 +1922,5 @@
  "opponent": "SS Lazio",
  "opponent_fd_id": 110,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T14:52:05Z"
+ "updated_at": "2027-01-02T15:07:18Z"
 }
