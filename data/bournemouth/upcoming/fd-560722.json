@@ -341,7 +341,7 @@
      "Fraîcheur"
     ],
     "opponent": 47,
-    "team": 37
+    "team": 34
    }
   },
   "head_to_head": [],
@@ -459,9 +459,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.2,
+    "away": 1.5,
     "draw": -0.7,
-    "home": -0.5
+    "home": -0.8
    },
    "implied": {
     "away": 30.1,
@@ -470,9 +470,9 @@
    },
    "margin_pct": 10.7,
    "model": {
-    "away": 31.3,
+    "away": 31.6,
     "draw": 24.0,
-    "home": 44.7
+    "home": 44.4
    },
    "odds": {
     "away": 3.0,
@@ -518,29 +518,29 @@
     "reason": "composition officielle : buts attendus réduits de la moitié de la part des buts marquée par les cadres non titulaires"
    },
    "available": true,
-   "away_clean_sheet": 20.2,
-   "away_win": 31.3,
+   "away_clean_sheet": 20.4,
+   "away_win": 31.6,
    "base": {
     "away_win": 30.6,
     "draw": 22.4,
     "home_win": 47.0
    },
-   "both_score": 57.0,
+   "both_score": 57.1,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -12,
-    "goal_shift_pct": -3.8,
+    "goal_shift_pct": -4.3,
     "level_note": null,
-    "motivation_gap": -10
+    "motivation_gap": -13
    },
    "draw": 24.0,
    "expected_goals": {
     "away": 1.31,
-    "home": 1.6
+    "home": 1.59
    },
-   "home_clean_sheet": 27.0,
-   "home_win": 44.7,
+   "home_clean_sheet": 26.9,
+   "home_win": 44.4,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -576,15 +576,15 @@
    },
    "matchup": {
     "away": {
-     "att": 1.165,
-     "dfn": 1.073,
+     "att": 1.161,
+     "dfn": 1.07,
      "matches": 18,
      "style": "ouverte",
      "tier": "moyenne"
     },
     "home": {
-     "att": 1.057,
-     "dfn": 0.832,
+     "att": 1.054,
+     "dfn": 0.829,
      "matches": 18,
      "style": "dominatrice",
      "tier": "moyenne"
@@ -596,13 +596,13 @@
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 55.6,
+   "over_2_5": 55.5,
    "score_grid": [
     [
      5.5,
      7.2,
      4.7,
-     2.0,
+     2.1,
      0.7
     ],
     [
@@ -613,7 +613,7 @@
      1.1
     ],
     [
-     7.0,
+     6.9,
      9.1,
      6.0,
      2.6,
@@ -621,7 +621,7 @@
     ],
     [
      3.7,
-     4.9,
+     4.8,
      3.2,
      1.4,
      0.5
@@ -650,17 +650,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 31.3,
-     "detail": "forme : avantage Aston Villa FC (12 pts) ; motivation et enjeu : avantage Aston Villa FC (10 pts)",
+     "away_win": 31.6,
+     "detail": "forme : avantage Aston Villa FC (12 pts) ; motivation et enjeu : avantage Aston Villa FC (13 pts)",
      "draw": 24.5,
-     "home_win": 44.2,
+     "home_win": 43.9,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 31.3,
+     "away_win": 31.6,
      "detail": "Équilibré contre Équilibré : favori renforcé",
      "draw": 24.0,
-     "home_win": 44.7,
+     "home_win": 44.4,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -673,9 +673,9 @@
      "text": "ni fermé ni débridé"
     },
     "before": {
-     "away_win": 31.3,
+     "away_win": 31.6,
      "draw": 24.5,
-     "home_win": 44.2
+     "home_win": 43.9
     },
     "effect": "favori renforcé",
     "home": {
@@ -687,7 +687,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 181,
+    "matches": 182,
     "with_xg": 180
    }
   },
@@ -916,7 +916,7 @@
        "definition": "défense des 3 derniers matchs (moitié buts réels, moitié buts attendus concédés) comparée à ce qu'une équipe moyenne encaisse contre les mêmes adversaires, à 60 % ; saison à 40 %. 50 = la moyenne, 100 = 0,4 fois la moyenne",
        "key": "defense",
        "label": "Efficacité · défense",
-       "raw": "1.71 but de performance encaissé par match sur les 3 derniers, 1.85 attendu contre ces adversaires ; 1.5 encaissé par match sur la saison",
+       "raw": "1.71 but de performance encaissé par match sur les 3 derniers, 1.84 attendu contre ces adversaires ; 1.5 encaissé par match sur la saison",
        "value": 55,
        "weight": 7
       },
@@ -996,7 +996,7 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 28 % de chances en cas de victoire, 14 % en cas de défaite, soit 15 points d'écart",
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 29 % de chances en cas de victoire, 15 % en cas de défaite, soit 15 points d'écart",
        "value": 41,
        "weight": 35
       },
@@ -1325,9 +1325,9 @@
     "played": 18,
     "points": 28,
     "points_gap": {
-     "18e (premier relégable)": 15,
-     "1er": -13,
-     "4e (dernière place en Ligue des champions)": -5,
+     "18e (premier relégable)": 12,
+     "1er": -14,
+     "4e (dernière place en Ligue des champions)": -6,
      "6e (Europe)": -1
     },
     "position": 8,
@@ -1509,7 +1509,7 @@
      "impact": "moyen",
      "nb_sources": 6,
      "personnes": [
-      "Julián Araujo"
+      "Julian Araujo"
      ],
      "resume": "Julian Araujo quitte Bournemouth pour rejoindre le club mexicain de CF Monterrey en prêt.",
      "ton": "neutre"
@@ -1974,16 +1974,16 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 10 % de chances en cas de victoire, 2 % en cas de défaite, soit 8 points d'écart",
-       "value": 26,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 8 % de chances en cas de victoire, 3 % en cas de défaite, soit 5 points d'écart",
+       "value": 20,
        "weight": 35
       },
       {
        "definition": "baisse si un match à plus fort enjeu est programmé dans les 4 jours : risque de rotation ou de gestion",
        "key": "priority",
        "label": "Priorité dans le calendrier",
-       "raw": "aucun match à plus fort enjeu dans les 4 jours",
-       "value": 100,
+       "raw": "match à plus fort enjeu tout proche : Brighton & Hove Albion FC (Premier League)",
+       "value": 97,
        "weight": 10
       },
       {
@@ -2022,7 +2022,7 @@
      "confidence": "faible",
      "coverage_pct": 100,
      "kind": "estimation",
-     "value": 52
+     "value": 49
     },
     "rest_days": 2.9,
     "win_stats": {
@@ -2254,9 +2254,9 @@
     "played": 18,
     "points": 26,
     "points_gap": {
-     "18e (premier relégable)": 13,
-     "1er": -15,
-     "4e (dernière place en Ligue des champions)": -7,
+     "18e (premier relégable)": 10,
+     "1er": -16,
+     "4e (dernière place en Ligue des champions)": -8,
      "6e (Europe)": -3
     },
     "position": 10,
@@ -2294,5 +2294,5 @@
  "opponent": "Aston Villa FC",
  "opponent_fd_id": 58,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T15:07:18Z"
+ "updated_at": "2027-01-02T15:22:10Z"
 }

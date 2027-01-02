@@ -285,8 +285,8 @@
      "Enjeu réel du match",
      "Confiance"
     ],
-    "opponent": 33,
-    "team": 35
+    "opponent": 37,
+    "team": 42
    }
   },
   "head_to_head": [],
@@ -294,9 +294,9 @@
   "market": {
    "bookmaker": "Winamax",
    "gap": {
-    "away": 1.5,
-    "draw": -2.9,
-    "home": 1.3
+    "away": 1.2,
+    "draw": -3.0,
+    "home": 1.7
    },
    "implied": {
     "away": 17.8,
@@ -305,9 +305,9 @@
    },
    "margin_pct": 10.5,
    "model": {
-    "away": 19.3,
-    "draw": 13.3,
-    "home": 67.4
+    "away": 19.0,
+    "draw": 13.2,
+    "home": 67.8
    },
    "odds": {
     "away": 5.1,
@@ -353,29 +353,29 @@
     "reason": "liste officielle des absents : chaque absent pèse selon sa part des buts, corrigée par ce que l'équipe fait réellement sans lui et par les matchs qu'il a déjà manqués"
    },
    "available": true,
-   "away_clean_sheet": 6.2,
-   "away_win": 19.3,
+   "away_clean_sheet": 6.1,
+   "away_win": 19.0,
    "base": {
     "away_win": 16.1,
     "draw": 11.9,
     "home_win": 72.0
    },
-   "both_score": 64.8,
+   "both_score": 64.7,
    "confidence": "faible",
    "context": {
     "explanation": "buts attendus déplacés selon l'écart de forme (poids 0,20) et de motivation (poids 0,15), dans la limite de 15 %",
     "form_gap": -13,
-    "goal_shift_pct": -2.3,
+    "goal_shift_pct": -1.8,
     "level_note": null,
-    "motivation_gap": 2
+    "motivation_gap": 5
    },
-   "draw": 13.3,
+   "draw": 13.2,
    "expected_goals": {
-    "away": 1.67,
-    "home": 2.79
+    "away": 1.66,
+    "home": 2.8
    },
-   "home_clean_sheet": 18.8,
-   "home_win": 67.4,
+   "home_clean_sheet": 19.0,
+   "home_win": 67.8,
    "kind": "estimation",
    "levels": null,
    "likely_scores": [
@@ -411,7 +411,7 @@
    },
    "matchup": {
     "away": {
-     "att": 1.474,
+     "att": 1.475,
      "dfn": 1.267,
      "matches": 16,
      "style": "ouverte",
@@ -424,14 +424,14 @@
      "style": "dominatrice",
      "tier": "grosse"
     },
-    "model_pct": 76.2,
+    "model_pct": 76.1,
     "past": {
      "both_pct": 57.0,
      "matches": 477
     }
    },
    "method": "modèle de buts (marqués et encaissés, avantage du terrain), corrigé par les absents officiels ou la composition, puis par l'écart de forme et de motivation entre les deux équipes. L'enjeu du match est compris dans la motivation.",
-   "over_2_5": 82.1,
+   "over_2_5": 82.2,
    "score_grid": [
     [
      1.2,
@@ -452,17 +452,17 @@
      7.5,
      6.3,
      3.5,
-     1.5
+     1.4
     ],
     [
      4.2,
      7.0,
      5.8,
-     3.3,
-     1.4
+     3.2,
+     1.3
     ],
     [
-     2.9,
+     3.0,
      4.9,
      4.1,
      2.3,
@@ -485,17 +485,17 @@
      "label": "Absents et composition"
     },
     {
-     "away_win": 21.6,
-     "detail": "forme : avantage Frosinone Calcio (13 pts) ; motivation et enjeu : avantage AS Roma (2 pts)",
-     "draw": 17.3,
-     "home_win": 61.1,
+     "away_win": 21.4,
+     "detail": "forme : avantage Frosinone Calcio (13 pts) ; motivation et enjeu : avantage AS Roma (5 pts)",
+     "draw": 17.2,
+     "home_win": 61.5,
      "label": "Forme et motivation"
     },
     {
-     "away_win": 19.3,
+     "away_win": 19.0,
      "detail": "Spectacle contre Spectacle : favori renforcé",
-     "draw": 13.3,
-     "home_win": 67.4,
+     "draw": 13.2,
+     "home_win": 67.8,
      "label": "Style de jeu des deux équipes"
     }
    ],
@@ -508,9 +508,9 @@
      "text": "beaucoup de buts et des matchs qui basculent nettement"
     },
     "before": {
-     "away_win": 21.6,
-     "draw": 17.3,
-     "home_win": 61.1
+     "away_win": 21.4,
+     "draw": 17.2,
+     "home_win": 61.5
     },
     "effect": "favori renforcé",
     "home": {
@@ -522,7 +522,7 @@
     }
    },
    "xg_coverage": {
-    "matches": 160,
+    "matches": 161,
     "with_xg": 160
    }
   },
@@ -725,7 +725,7 @@
        "definition": "attaque des 3 derniers matchs (moitié buts réels, moitié buts attendus) comparée à ce qu'une équipe moyenne marque contre les mêmes adversaires, à 60 % ; buts de la saison à 40 %. 50 = la moyenne, 100 = 1,75 fois la moyenne",
        "key": "attack",
        "label": "Efficacité · attaque",
-       "raw": "2.69 but de performance par match sur les 3 derniers, 1.55 attendu contre ces adversaires ; 2.31 but par match sur la saison",
+       "raw": "2.69 but de performance par match sur les 3 derniers, 1.54 attendu contre ces adversaires ; 2.31 but par match sur la saison",
        "value": 93,
        "weight": 7
       },
@@ -813,8 +813,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 31 % de chances en cas de victoire, 22 % en cas de défaite, soit 9 points d'écart",
-       "value": 30,
+       "raw": "objectif le plus en jeu : Europe (6 premiers) ; 34 % de chances en cas de victoire, 22 % en cas de défaite, soit 12 points d'écart",
+       "value": 35,
        "weight": 35
       },
       {
@@ -1622,7 +1622,7 @@
      "nb_sources": 9,
      "personnes": [
       "Alejandro Garnacho",
-      "Koné"
+      "Kone"
      ],
      "resume": "L'AS Roma s'intéresse à Alejandro Garnacho.",
      "ton": "positif"
@@ -2453,8 +2453,8 @@
        "definition": "écart entre les chances d'atteindre l'objectif de saison en cas de victoire et en cas de défaite, d'après une simulation de la fin de saison. Une équipe déjà assurée de son objectif a un enjeu faible",
        "key": "stake",
        "label": "Enjeu réel du match",
-       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 89 % de chances en cas de victoire, 80 % en cas de défaite, soit 9 points d'écart",
-       "value": 35,
+       "raw": "objectif le plus en jeu : Ligue des champions (4 premiers) ; 89 % de chances en cas de victoire, 76 % en cas de défaite, soit 13 points d'écart",
+       "value": 44,
        "weight": 35
       },
       {
@@ -2501,7 +2501,7 @@
      "confidence": "faible",
      "coverage_pct": 78,
      "kind": "estimation",
-     "value": 48
+     "value": 51
     },
     "rest_days": null,
     "win_stats": {
@@ -2829,5 +2829,5 @@
  "opponent": "Frosinone Calcio",
  "opponent_fd_id": 470,
  "round": "REGULAR_SEASON",
- "updated_at": "2027-01-02T15:07:18Z"
+ "updated_at": "2027-01-02T15:22:10Z"
 }
